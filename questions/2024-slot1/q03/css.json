@@ -1,19 +1,41 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of five sentences on a philosopher's case for animals does not belong in the paragraph the other four make.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences form one argument from animal interests to human duties; one sentence classes the theory instead."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The pronoun at the start of 3, which needs the name given in 4.",
+  "ways": [
+    "build the chain, find the spare",
+    "test each sentence as the spare"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It seems to repeat 3, so it looks spare."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It could look like a second introduction once 4 is in place."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It reads as background history, apart from the argument."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "Its talk of direct duties might seem to belong with 2 rather than the chain."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "very near"
     }
   }
 }

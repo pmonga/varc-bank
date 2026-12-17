@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Where a given sentence comparing the brain to an orderly home space fits in a paragraph on how the brain evolved.",
+  "kind": "place-sentence",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The line after the first gap speaks of not being free to place things as you like, which needs the home image before it."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The second line of the paragraph, after gap 1.",
+  "ways": [
+    "read what follows each gap",
+    "strike out the gaps"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The paragraph ends on a house image, so another home image might seem to close it."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Gap 2 follows the haphazard layout, which the sentence could seem to sum up."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Gap 3 sits just before the old-house comparison, which also speaks of a home."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

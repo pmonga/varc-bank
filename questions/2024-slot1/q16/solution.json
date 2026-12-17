@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the tone of the line and its paragraph",
+      "steps": [
+        "The line calls the field once all-powerful and says times have changed: a dry, mocking note about its former pride.",
+        "The paragraph then says economists, once closed, now borrow from history and psychology.",
+        "Choice 1 joins a mocking tone with that content: choice 1."
+      ],
+      "skills": [
+        "S-read-tone",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-tone-words",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out by content, then by tone",
+      "steps": [
+        "Choices 2 and 3 speak of failed predictions and crises, which the paragraph does not mention.",
+        "Choice 4 has the author against borrowing, but paragraph 4 says the humanities can help; the author favours it.",
+        "Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-read-tone"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-tone-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Prediction of markets is not mentioned; the paragraph is about openness to other fields."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Crises and their handling are not mentioned."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The author welcomes the borrowing, as paragraph 4's offer of the humanities shows."
+    }
+  ],
+  "check": "Choice 1's content is paragraph 2's, and its tone fits the mocking 'once almighty' and the military images of ramparts and empire.",
+  "sure": "sure",
   "doubt": null
 }

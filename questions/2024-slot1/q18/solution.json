@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "say what the paragraph does",
+      "steps": [
+        "Paragraph 1: Becker took market methods into crime and family life, but let no other field into economics.",
+        "Its point: economists of that kind exported their tools and imported nothing.",
+        "Choice 3 says this: choice 3."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 says they benefited; the paragraph does not speak of gain.",
+        "Choice 2 reverses the direction: they lent, they did not borrow.",
+        "Choice 4 speaks of guarding against poaching by others, which the paragraph does not say. Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The paragraph does not say they gained from this."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It reverses the paragraph: Becker exported, and refused to borrow."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The paragraph speaks of economists invading others' fields, not of guarding against others."
+    }
+  ],
+  "check": "Choice 3 holds both halves of paragraph 1: market tools taken outward, and nothing let in.",
+  "sure": "sure",
   "doubt": null
 }

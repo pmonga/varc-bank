@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why the animals have earned a flattering new name.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      7,
+      8
+    ],
+    "in_our_words": "The last two paragraphs say the animals' digging traps moisture and helps seeds grow, and give the admiring name."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The word 'new nickname' in the last paragraph, then the sentence before it.",
+  "ways": [
+    "go to the new nickname",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Revival is the topic of the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Numbers rose from twenty to about a hundred."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A surge of rain is named in paragraph 7."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "far"
     }
   }
 }

@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read what follows each gap",
+      "steps": [
+        "The sentence says that grasping the region's role makes sense of events far beyond Asia.",
+        "The line after gap 4 opens on a pointing word that needs a thing named just before it, and says that thing lets us see links missed by looking only at the West.",
+        "Only the new sentence names such a thing (the grasp of the region's role): it goes in gap 4, choice 4."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    },
+    {
+      "name": "strike out the gaps",
+      "steps": [
+        "Gap 1 sits between the claim of high development and the claim of being central; the new sentence speaks of understanding, which nothing there sets up.",
+        "Gaps 2 and 3 sit inside the account of the routes and what travelled on them; a claim about understanding breaks that account.",
+        "Gap 4 is left, and the closing line leans on it: choice 4."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Gap 3 falls between the harms the routes carried and the image of a nervous system; a claim about understanding cuts that run."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Gap 2 falls between the routes and what they carried; the sentence about understanding has nothing to tie to there."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Gap 1 comes before the region is shown to be central, so the sentence's point about its role would come too early."
+    }
+  ],
+  "check": "Read the paragraph with the sentence in gap 4: the last line's pointing word now has its thing, and the move from the region's place to why knowing it matters is smooth.",
+  "sure": "sure",
   "doubt": null
 }

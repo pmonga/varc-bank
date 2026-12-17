@@ -1,19 +1,40 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which fact, if true, would most undo the passage's main argument.",
+  "kind": "strengthen-weaken",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "in_our_words": "The argument rests on platforms and studios controlling and cutting access to works, with each other form of keeping also failing."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Naming the main claim: access is insecure because those who host the works control it.",
+  "ways": [
+    "state the claim, find what removes it",
+    "weigh the reach of each"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It answers a doubt stated outright in paragraph 2."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It answers the moving-abroad example, which is vivid."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It answers the decay of files in paragraph 3, and speaks of keeping works forever."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

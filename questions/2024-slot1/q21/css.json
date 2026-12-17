@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which description does not fit the animal as the passage describes it.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "The first two paragraphs describe the animal's snout, striped rump, size among bandicoots, pouch and digging."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The NOT in the stem, then the list of traits in paragraphs 1 and 2.",
+  "ways": [
+    "untangle the stem, check each trait",
+    "strike out the stated ones"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Elongated muzzle is a rewording, which may seem a twist."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Look of a rat may seem a stretch from a nickname."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Back is not the word the passage uses for where the stripes are."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "very near"
     }
   }
 }

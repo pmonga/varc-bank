@@ -1,6 +1,37 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Whether films and other works stay within reach when streaming platforms, digital purchases and physical copies all fail in their own ways.",
+  "kind_of_writing": "A cultural commentary, an argued opinion piece.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Opens on a platform quietly pulling titles and a denied report of old episodes being altered, which critics took as proof that platforms control access."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Doubts the usual cure of owning discs: they decay and need players; bought downloads hang on region and account and cannot be copied."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Even files without copy locks face shifting formats and slow decay, held off only by copying them again and again."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Grants that loss is old: a director destroyed his own film, and a vault fire took most of one studio's silent films."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Contrasts then and now: then a film was expected to vanish; now studios boast of their catalogues yet cut access themselves for short-term gain."
+    }
+  ],
+  "tone": "Wry and sceptical; critical of studios and platforms."
 }

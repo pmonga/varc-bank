@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read what follows each gap",
+      "steps": [
+        "The sentence says the music took in many feelings but kept them balanced and mild.",
+        "After gap 3 comes a line saying extremes of loudness, rhythm and colour do not occur: the detail of that balance.",
+        "So the sentence goes in gap 3, which is choice 2."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out the gaps",
+      "steps": [
+        "Gaps 1 and 2 sit in the history of the English music boom, where a claim about the music's sound does not belong.",
+        "Gap 4 follows the line on extremes, so the general claim would come after its own detail.",
+        "Gap 3 is left: choice 2."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Gap 1 is in the history of publishing, before the music's character is discussed."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Gap 4 puts the general claim after the detail that explains it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Gap 2 is in the comparison with literature, before the music's character is discussed."
+    }
+  ],
+  "check": "With the sentence in gap 3: texture, then the music's balanced handling of feeling, then no extremes, then smooth rhythms; general to detail.",
+  "sure": "sure",
   "doubt": null
 }

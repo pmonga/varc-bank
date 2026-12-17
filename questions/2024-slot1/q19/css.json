@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which summary best keeps the point of a short text on why some codes seem natural.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The text says the most widespread codes only seem natural, and that this hides the coding behind them."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The 'however' that says codes have still intervened.",
+  "ways": [
+    "find what the text builds to",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It uses the text's own early learning and ideology."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It uses naturalised and universal, and ends on hiding the coding."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Universal and hiding are in the text."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

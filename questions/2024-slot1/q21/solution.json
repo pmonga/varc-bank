@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "2",
+  "ways": [
+    {
+      "name": "untangle the stem, check each trait",
+      "steps": [
+        "NOT: three choices give traits the passage gives; find the one it does not.",
+        "Paragraphs 1 and 2 give: long slender snout, black stripes on the rump, smallest bandicoot, a pouch, shallow hidden shelters it digs, a rat nickname.",
+        "Choice 2 calls it the smallest striped marsupial; the passage says smallest bandicoot only: choice 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the stated ones",
+      "steps": [
+        "Choice 1: shallow digging and a long muzzle are both stated.",
+        "Choice 3: the rat nickname, the pouch and the slender snout are stated.",
+        "Choice 4: thin nose, stripes and pouch are stated, the stripes on the hind part. Choice 2 is left, with its claim on all marsupials."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Both traits are stated: it digs shallow shelters, and its muzzle is called too long."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The rat nickname, the pouch and the slender snout are all in the first two paragraphs."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The thin snout, the stripes and the pouch are all stated; the stripes are on the hind part of the back."
+    }
+  ],
+  "check": "Choice 2's 'smallest' reaches past bandicoots to all striped marsupials, a claim the passage never makes.",
+  "sure": "not sure",
+  "doubt": "The rival is 4. The passage puts the stripes on the animal's rump, not its back, so a strict reader may count 'striped back' as the trait not given. Our answer rests on choice 2 calling it the smallest striped marsupial, when the passage says only that it is the smallest bandicoot; a rump is part of the back, so choice 4 is a looser but fair wording."
 }

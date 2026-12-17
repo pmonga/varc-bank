@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which statement agrees with the passage (asked through a double negative).",
+  "kind": "author-agrees",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      5,
+      7
+    ],
+    "in_our_words": "The closing sentence warns that craft thrives only without too much organisation; earlier paragraphs set the craft movement as a reaction and agile as a creative model."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The double negative in the stem, which turns into a search for the consistent choice.",
+  "ways": [
+    "untangle the stem, then match the close",
+    "strike out what clashes"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It sounds like praise of craft, which the passage gives."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Both names appear together in paragraph 3, so a tie seems likely."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Agile and the guilds both appear as cases of craft-like work."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "far"
     }
   }
 }

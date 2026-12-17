@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which summary best keeps the point of a short text on mapmakers and their readers.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The text moves from mapmakers' past neglect of readers to their new interest in whether maps work well, because of change in readers' tools."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The turn word that marks the change from past to present.",
+  "ways": [
+    "find what the text builds to",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Its words for what is tested echo the text's last line."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Demanding readers are in the text."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Technical change is in the text."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

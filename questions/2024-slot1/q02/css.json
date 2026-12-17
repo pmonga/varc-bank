@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which summary best keeps the point of a short text on animal abilities and feelings.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The last sentence of the text gives the reason animal feelings resemble ours: a shared part of the brain."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The closing sentence, where the text explains rather than lists.",
+  "ways": [
+    "find what the text builds to",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It links two things the text does mention, senses and feelings."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It says something the text plainly holds, so it feels safe."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The dog example at the start is vivid and easy to remember."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

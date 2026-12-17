@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Where a given sentence about the restraint of Renaissance music fits in a paragraph on English music of the time.",
+  "kind": "place-sentence",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "After gap 3 the paragraph lists the extremes the music avoids, which needs a general claim of balance before it."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The line on extremes that do not occur, after gap 3.",
+  "ways": [
+    "read what follows each gap",
+    "strike out the gaps"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Gap 1 follows the surge of new secular music, which a claim about that music's feeling might seem to describe."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Gap 4 also sits in the account of the music's character."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Gap 2 follows talk of a golden age, which a claim about the music might seem to fill."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

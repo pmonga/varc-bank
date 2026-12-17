@@ -1,6 +1,49 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Craft work in an age of machines: what it is, who buys it, why workers want it, and how far it can go as a source of jobs.",
+  "kind_of_writing": "A newspaper essay that reports and weighs an academic study.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Says craft is more than longing for the past: it asks for whole-product skill, devotion and personal judgment."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Sets craft against management thinking, which prized efficiency and sameness and called craft backward."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Traces the clash to the rise of standard parts and mass-made goods in the 1800s, and the waves of craft revival that answered it, the newest moved by care for the environment."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Names two markets: buyers who pay more for quality, and buyers who back local makers or have goods mended to spare the environment."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Gives the pull for workers: freedom of choice and a more satisfying job, with machines left the dull tasks; agile software teams are the present example."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Turns to doubt: can crafts make many jobs, when retraining displaced workers is hard and rules favour big firms?"
+    },
+    {
+      "paragraphs": [
+        7
+      ],
+      "what_it_does": "Adds from history that craft does not by itself bring creativity: the old guilds shut out newcomers and wore down the young; craft does best when loosely organised."
+    }
+  ],
+  "tone": "Measured and sympathetic to craft, turning sceptical at the close."
 }

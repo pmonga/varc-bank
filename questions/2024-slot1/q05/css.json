@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What, by inference, the old guilds and mass production had in common.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      5,
+      7
+    ],
+    "in_our_words": "The last paragraph says craft does not ensure creativity and the guilds stifled it; earlier paragraphs set mass production against craft's room for judgment."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The last paragraph, which names the guilds.",
+  "ways": [
+    "go to the guilds, then to mass work",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It echoes the guilds' shutting out of newcomers, which the passage stresses."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It echoes the guilds' long ladder of ranks."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Quality is a theme of the passage, in the market for premium goods."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

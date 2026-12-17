@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "state the claim, find what removes it",
+      "steps": [
+        "The main claim: in the digital age, access to the works people paid for is insecure, at the mercy of platforms and studios.",
+        "A fact that undoes it must make that access secure across platforms and over time.",
+        "Choice 2, a promise of lasting, platform-free access to the original works, does this: choice 2."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "weigh the reach of each",
+      "steps": [
+        "Choice 1 settles only discs, one side point.",
+        "Choice 3 settles only moving abroad, and only for streaming.",
+        "Choice 4 settles only data decay; removal and editing by platforms remain. Choice 2 reaches the whole claim."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It answers only the doubt about discs; platforms' control is untouched."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It answers only the loss on moving abroad; removal and alteration stand."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It answers only file decay; platforms can still pull or alter works."
+    }
+  ],
+  "check": "With choice 2 true, pulled titles, altered episodes, locked downloads and studio removals all lose their force; the main claim falls.",
+  "sure": "sure",
   "doubt": null
 }

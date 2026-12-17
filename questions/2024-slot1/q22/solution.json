@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read the word where it stands",
+      "steps": [
+        "Paragraph 6: the fenced areas have been cleared of rabbits and cats.",
+        "An exclosure is a fence that keeps animals out, not in: here, invasive ones.",
+        "Choice 4: barring entry to invasive species."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 names a result of digging, not what the fence does.",
+        "Choice 2 lumps bilbies, which are protected, with cats, and speaks of the whole desert.",
+        "Choice 3 speaks of the islands, which were free of predators by nature. Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Land recovery comes from the animals' digging, not from the fences."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Bilbies are among the protected animals, and the fences enclose small areas, not the whole desert."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The islands were free of predators already; the fences are on the mainland reserve."
+    }
+  ],
+  "check": "Choice 4 fits the word's sense (keeping out) and paragraph 6 (fenced areas cleared of rabbits and cats).",
+  "sure": "sure",
   "doubt": null
 }

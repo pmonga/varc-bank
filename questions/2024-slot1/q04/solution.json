@@ -1,8 +1,58 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "build the chain, find the spare",
+      "steps": [
+        "5 opens: use of city public transport is falling, which is puzzling.",
+        "3 gives the usual blame for this trend; 4 offers a likelier, deeper cause: less need to travel.",
+        "1 adds another cause with its adding word: more ways to get about.",
+        "5, 3, 4, 1 all deal with why use is falling; 2, a general rule about more riders bringing better service, is the odd one: 2."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test the topic of each",
+      "steps": [
+        "Four sentences are about the fall in use and its causes.",
+        "2 speaks of what happens when use rises, a general rule, not a cause of the fall.",
+        "Strike 2."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Its adding word ties it to 4 as a further cause of the fall."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Its pointing phrase for the trend needs 5, and it gives the common blame that 4 then answers."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It weighs the causes in 3 and offers the likelier one; the paragraph turns on it."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It is the opener: it states the puzzle the others try to explain."
+    }
+  ],
+  "check": "Read 5, 3, 4, 1: puzzle, usual blame, likelier cause, a further cause; 2 has no link into this and points the other way.",
+  "sure": "sure",
   "doubt": null
 }

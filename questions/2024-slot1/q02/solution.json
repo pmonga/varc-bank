@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find what the text builds to",
+      "steps": [
+        "The text lists animal powers, then animal feelings, and ends on why the feelings are no surprise: we share the brain parts that seat them.",
+        "The point it builds to is feelings shared with us, explained by shared brain structure.",
+        "Choice 2 holds both the feelings and the reason; it is the answer."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 makes the senses the cause of feelings: a cause the text never gives.",
+        "Choice 4 keeps only the opening examples and adds danger-sensing.",
+        "Choice 3 is true but leaves out the reason the text ends on; choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It invents a cause: the text ties feelings to shared brain parts, not to keen senses or movement."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "True as far as it goes, but it drops the explanation that the text closes on."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It keeps one early example and stretches it into a claim about danger the text does not make."
+    }
+  ],
+  "check": "Choice 2 against the text: feelings shown, as in us, and the shared seat of feeling as the reason; nothing added.",
+  "sure": "sure",
   "doubt": null
 }

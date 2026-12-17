@@ -2,7 +2,7 @@
   "id": "2024-s1-q06",
   "section": "VARC",
   "area": "RC",
-  "kind": null,
+  "kind": "author-agrees",
   "source": {
     "exam": "CAT",
     "year": 2024,
@@ -17,8 +17,15 @@
     "official": false,
     "agrees_with_ours": null
   },
-  "status": "draft",
-  "review": [],
+  "status": "solved",
+  "review": [
+    {
+      "by": "agent",
+      "note": "0017",
+      "what": "first blind solve",
+      "on": "2026-12-17"
+    }
+  ],
   "made": "taken as it is",
   "created": "2026-12-17",
   "updated": "2026-12-17",

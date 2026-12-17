@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why the author doubts that crafts can make many jobs today.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      6
+    ],
+    "in_our_words": "The paragraph of doubt names the difficulty of retraining and the advantage rules give to large firms."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The paragraph that opens with the broader question of jobs.",
+  "ways": [
+    "go to the paragraph of doubt",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It sounds like common sense about small-scale work."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It echoes the retraining point closely."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The guilds' resistance to newcomers is stated, in the next paragraph."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

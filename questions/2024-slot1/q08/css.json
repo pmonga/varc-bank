@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which choice is not given as a cause of the latest interest in crafts.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      3,
+      4
+    ],
+    "in_our_words": "The newest craft movement is tied to environmental concern, and the two markets to quality and local support; a taste for one-off objects is not named as a cause."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The EXCEPT in the stem, then the end of paragraph 3.",
+  "ways": [
+    "find each stated cause, keep the one left",
+    "tie each choice to a line"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The environment is named in paragraph 3, away from the two markets, so a reader who reads only paragraph 4 may think it missing."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is given as a market, not as a cause of the revival, so it can look like the one not named as a cause."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It too is given as a market rather than a cause, and its local angle is not in paragraph 3."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

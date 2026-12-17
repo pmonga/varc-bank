@@ -1,6 +1,37 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "How economics has moved from exporting its methods to borrowing from other fields, and what politics and the humanities must add to the study of economic stories.",
+  "kind_of_writing": "An academic essay, part review and part argument.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Economists have carried their methods into other fields while taking nothing back; Becker stands for this proud, one-way stance."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "The field has lost its standing; some economists now borrow and work with others, as with history and with psychology in behavioural economics."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Spells out the old assumption this overturns: wants come first and choices merely reveal them, shown with everyday examples."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Psychologists and some economists grant that people are not textbook maximisers; here the humanities can help the study of economic stories."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Argues that politics and institutions are needed: Shiller ties stories to behaviour and outcomes but drops the institutions that once stood between them."
+    }
+  ],
+  "tone": "Analytical and critical, with some irony about the field's former pride."
 }
