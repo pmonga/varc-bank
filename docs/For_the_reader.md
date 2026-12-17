@@ -25,12 +25,29 @@ How paths are written: fields joined by `.`; `[]` for each item of a list (`ways
 | `past_papers/keys/<year>-slot<slot>.json` | the second site's key, one file a paper, 24 files | `read-keys.ts` |
 | `study/skills.md`, `study/knowledge.md` | the shared lists of skill and knowledge ids that a way names | ours; a proposal |
 | `study/kinds.md`, `study/modules.md`, `study/lists-proposal.md`, `study/counts.json` | the lists proposed in note 0086, and their counts by code | ours and `lists.ts`; a proposal |
+| `checks/for-a-person.json` | the list for a person (note 0088): every question a person must settle or glance at, in three groups; ids and short fields only. `for-a-person.ts --check` ends with 1 if it is not what the records give | `for-a-person.ts` |
 
 **Ids.** A question: `<year>-s<slot>-q<NN>` (made up: `2099-s1-q07`). A passage: `<year>-s<slot>-p<n>` (`2099-s1-p2`). A paper on the command line: `<year>-<slot>`; in a folder name: `<year>-slot<slot>`.
 
 **A question and its passage.** `question.json`'s `passage` holds the passage's id, or `null` for a question that stands alone. `passage.json`'s `questions` lists the ids of its questions, in order. A passage is held once.
 
 **Areas.** RC: a question tied to a passage (438). VA: a question that stands alone (204). The area is by code: no passage, VA.
+
+### `for-a-person.json` (by `for-a-person.ts`; one file, in `checks/`)
+
+- `made_by`: string. The program that wrote it.
+- `settled`: boolean, always `false`. Nothing on the list is settled.
+- `key_source`: string, closed: `2iim`. `key_official`: boolean, always `false`.
+- `counts`: object. `counts.all`, `counts.settle`, `counts.glance`, `counts.no_key`.
+- `by_paper`: object, by paper `<year>-<slot>`, newest first; `by_paper.<paper>` holds `by_paper.<paper>.settle`, `by_paper.<paper>.glance`, `by_paper.<paper>.no_key`.
+- `questions`: list, ordered by group (`settle`, `glance`, `no_key`), then newest paper first, then by number.
+- `questions[].id`, `questions[].year`, `questions[].slot`, `questions[].number`: the question's id, year, slot and number.
+- `questions[].group`: string, closed: `settle` (`key-compare.json` says `differ`: a person decides between the two cases), `glance` (re-solved after the key was read, and now agrees: a person checks the new solution holds), `no_key` (the key has no entry: a person gives the answer or confirms ours).
+- `questions[].kind`: string. The kind, from `metadata.json`.
+- `questions[].ours`: string. Our answer. `questions[].key`: string or null. The second site's key.
+- `questions[].sure`: string, `sure` or `not sure`. `questions[].status`: string, the record's status.
+- `questions[].cases_in`: list of strings. The fields of the record where the cases are written (`solution.json: doubt`, `solution.json: ways`).
+
 
 ## 3. The files of a question
 
