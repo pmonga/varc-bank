@@ -1,0 +1,55 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "the two parts, then test",
+      "steps": [
+        "The passage says people imagine other pasts for many reasons and lists them.",
+        "It ends that the ability grows through childhood and helps in reading others' beliefs.",
+        "A summary must keep the many reasons and the growth in childhood.",
+        "Only 3 keeps both. Choose 3."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out the faults",
+      "steps": [
+        "1 keeps one use only and twists it: intentions are affected, not understood.",
+        "4 adds reversing actions, which the passage never says.",
+        "2 keeps the many reasons but picks one late detail and drops development.",
+        "3 is left. Choose 3."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It keeps one use of such thinking, and twists it: the passage says intentions are affected, not understood."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It singles out one late detail and leaves out the growth through childhood."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Imagining another past does not reverse any action, past or future."
+    }
+  ],
+  "check": "Many reasons and growth across childhood are the passage's two halves; 3 alone holds both.",
+  "sure": "sure",
+  "doubt": null
+}

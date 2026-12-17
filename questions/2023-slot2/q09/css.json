@@ -1,0 +1,38 @@
+{
+  "asks": "Which is not a reason the passage gives for resale firms lagging in Britain.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      6
+    ],
+    "in_our_words": "Paragraph 6 gives the reasons: brands resist cheap resale of their stock, many young buyers expect only new goods, and brands put their name first unless recycling pays; paragraph 3 shows thrifting is popular."
+  },
+  "entry_point": "Turn the EXCEPT, then tick off the last paragraph's reasons one by one.",
+  "ways": [
+    "turn the stem, then check the last paragraph",
+    "spot the overstatement"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The cost point is in a quoted voice, so it may not seem the author's reason."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Brand image is said in other words than the passage's."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Devalued is not the passage's word."
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "far"
+    }
+  }
+}

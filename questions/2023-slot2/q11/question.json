@@ -1,0 +1,30 @@
+{
+  "id": "2023-s2-q11",
+  "year": 2023,
+  "slot": 2,
+  "number": 11,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The act of “thrifting”, as described in the passage, can be considered ironic because it:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "has created environmental problems."
+    },
+    {
+      "id": "2",
+      "text": "is not cost-effective for retailers"
+    },
+    {
+      "id": "3",
+      "text": "offers luxury clothing at cut-rate prices."
+    },
+    {
+      "id": "4",
+      "text": "is an anti-consumerist attitude."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s2-p2",
+  "from": "past_papers/read/cracku/2023/slot2/varc/q011.json"
+}

@@ -1,0 +1,37 @@
+{
+  "asks": "Which choice would not weaken the claim that facts do not speak by themselves.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "The third paragraph says facts speak only when the historian calls them, choosing which and in what order and setting; selection and arrangement sway opinion."
+  },
+  "entry_point": "Turn the EXCEPT: three choices make facts independent; find the one that does not.",
+  "ways": [
+    "turn the stem, then test each",
+    "find the one that agrees"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Talk of truth value sounds like a neutral point of logic, not a challenge."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Its long wording hides that it denies any role to context."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Order seems a small matter, so it may be read as harmless."
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "far"
+    }
+  }
+}

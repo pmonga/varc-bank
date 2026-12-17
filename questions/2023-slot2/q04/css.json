@@ -1,0 +1,38 @@
+{
+  "asks": "Which choice does not describe the common-sense view of history.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      3
+    ],
+    "in_our_words": "Paragraph 1 sets out the positivist, common-sense view of history as settled facts found in records; paragraph 3 borrows a definition of science as selective to support the author's opposite view."
+  },
+  "entry_point": "Sort the choices into the view attacked and the author's own.",
+  "ways": [
+    "turn the stem, then test each",
+    "whose view is it"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Ancient engravings sounds like a detail the passage may not give."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The word only looks like an overstatement."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It likens history to science, as choice 3 does, so the two blur."
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find what the passage builds to",
+      "steps": [
+        "Heatwaves are growing, and some groups are more at risk; adapting is a policy concern.",
+        "Even those at risk do not see themselves so, and warnings do not work as meant.",
+        "So how heat is told matters, and the news media are central to warning.",
+        "The passage builds to the media's role, given that warnings fall short.",
+        "4 holds both: news helps warn, and must work better. Choose 4."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the faults",
+      "steps": [
+        "1 calls policies ineffective, which the passage does not, and leaves out the media.",
+        "2 keeps vulnerability and failure but drops the media, the point the passage ends on.",
+        "3 keeps the media but drops the failure of warnings and adds an enormous risk.",
+        "4 is left. Choose 4."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It calls public policy ineffective, which the passage does not, and leaves out the news media."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It keeps vulnerability but drops the role of the media that the passage closes on."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It leaves out that warnings are not working, the reason the passage turns to the media."
+    }
+  ],
+  "check": "The passage moves from warnings that fail to how heat is told in the news; 4 keeps both steps.",
+  "sure": "not sure",
+  "doubt": "The rival is 3. It keeps the danger and the media's central role in warning, the passage's first and last points, and a reader may count the need to improve as implied rather than said. Our answer rests on the failure of warnings being the hinge that leads the passage to the media; 3 drops that, while 4 keeps it, though 4 says nothing of the risk itself."
+}

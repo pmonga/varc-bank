@@ -1,0 +1,38 @@
+{
+  "asks": "What would undermine the passage's main point.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 4 asks whether second-hand buyers check that their buying helps; paragraph 5 says older garments shed more fibres and advises well-made, long-lasting pieces."
+  },
+  "entry_point": "Name the central idea first: second-hand buying is not as green as it looks.",
+  "ways": [
+    "name the central idea, then find what breaks it",
+    "strike out the rest"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The first paragraph speaks of online shopping, so the choice seems to belong."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Landfill harm fills paragraph 2, so removing it seems to break the case."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The named brands are in the passage, and recycling sounds like a cure."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

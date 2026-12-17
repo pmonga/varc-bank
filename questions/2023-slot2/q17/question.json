@@ -1,0 +1,34 @@
+{
+  "id": "2023-s2-q17",
+  "year": 2023,
+  "slot": 2,
+  "number": 17,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five jumbled up sentences (labelled 1, 2, 3, 4 and 5), related to a topic, are given below. Four of them can be put together to form a coherent paragraph. Identify the odd sentence and key in the number of that sentence as your answer.\n1. Self-care particularly links to loneliness, behavioural problems, and negative academic outcomes.\n2. “Latchkey children” refers to children who routinely return home from school to empty homes and take care of themselves for extended periods of time.\n3. Although self-care generally points to negative outcomes, it is important to consider that the bulk of research has yet to track long-term consequences.\n4. In research and practice, the phrase “children in self-care” has come to replace \"latchkey\" in an effort to more accurately reflect the nature of their circumstances.\n5. Although parents might believe that self-care would be beneficial for development, recent research has found quite the opposite.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Self-care particularly links to loneliness, behavioural problems, and negative academic outcomes."
+    },
+    {
+      "number": 2,
+      "text": "“Latchkey children” refers to children who routinely return home from school to empty homes and take care of themselves for extended periods of time."
+    },
+    {
+      "number": 3,
+      "text": "Although self-care generally points to negative outcomes, it is important to consider that the bulk of research has yet to track long-term consequences."
+    },
+    {
+      "number": 4,
+      "text": "In research and practice, the phrase “children in self-care” has come to replace \"latchkey\" in an effort to more accurately reflect the nature of their circumstances."
+    },
+    {
+      "number": 5,
+      "text": "Although parents might believe that self-care would be beneficial for development, recent research has found quite the opposite."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2023/slot2/varc/q017.json"
+}

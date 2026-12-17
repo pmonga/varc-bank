@@ -1,0 +1,54 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find where each quote sits",
+      "steps": [
+        "Choices 1, 3 and 4 come from paragraph 1, the book's signs of decline now.",
+        "Choice 2 comes from paragraph 3, about America in the late nineteenth century.",
+        "Those were ills that liberal reformers then fixed, not signs of decline today. Choose 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "what each serves",
+      "steps": [
+        "In paragraph 3 the old ills serve the reviewer's point that liberalism reformed itself.",
+        "So they show recovery, not present decline.",
+        "Choose 2."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The book lists work turned to drudgery among the present signs of decay."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "A degraded democracy is one of the book's present signs."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The gap between claims and lived reality is the book's main charge about today."
+    }
+  ],
+  "check": "Only 2 is about an earlier time, and the passage uses it to show recovery.",
+  "sure": "sure",
+  "doubt": null
+}

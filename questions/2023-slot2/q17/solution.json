@@ -1,0 +1,58 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "build the paragraph",
+      "steps": [
+        "2 defines the old term; 4 says a newer phrase replaced it, so 4 follows 2.",
+        "5 sets what parents may hope against what research found; 1 names the harms research links to self-care, so 1 follows 5.",
+        "2, 4, 5, 1 runs from the term to the findings and is complete.",
+        "3 turns to what research has not yet tracked, a new thread on the limits of the evidence. The odd one is 3."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "find the theme",
+      "steps": [
+        "The theme: what these children are called and what research finds about them.",
+        "3 alone qualifies the evidence rather than reporting it.",
+        "Drop it: 3."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It gives the harms that make 5's finding concrete."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It defines the term the paragraph is about."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It moves from the old name to self-care, the term the rest use."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It sets the hope against what research found, and leads to 1."
+    }
+  ],
+  "check": "2, 4, 5, 1 reads as definition, renaming, finding and detail; 3 adds a caveat about long-term study that none of them asks for.",
+  "sure": "not sure",
+  "doubt": "The rival is 1. The paragraph can run 2, 4, 5, 3, with 3 summing up 5's finding as negative and adding its caveat; then 1's list of harms is the sentence that can go. Our answer rests on 1 following 5 as its detail and on 3 opening a further thread on what research has not yet tracked; all five sentences share one topic, so the line is thin."
+}

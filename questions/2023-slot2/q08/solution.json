@@ -1,0 +1,55 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "name the central idea, then find what breaks it",
+      "steps": [
+        "The central idea: second-hand buying is offered as the green answer to fast fashion, but may not help as much as buyers think.",
+        "The reason given: older, worn clothes shed more microfibres.",
+        "The passage's own remedy is well-made pieces that shed less and last longer.",
+        "If second-hand shops sold only such clothes, the doubt about thrifting would fall away. Choose 3."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out the rest",
+      "steps": [
+        "1: buying online is only the opening image; it does not touch the doubt about thrifting.",
+        "2: it removes one harm of landfill, but fibre shedding stays, and the doubt stands.",
+        "4: more stock for vintage shops adds worn clothes; the shedding problem stays.",
+        "3 is left. Choose 3."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Buying online is only the passage's opening image; it neither proves nor breaks the doubt about second-hand shopping."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Landfill burning is one harm among several; the case that second-hand buying may not help would still stand."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Brands feeding vintage shops would add worn stock, which leaves the shedding problem in place."
+    }
+  ],
+  "check": "The central idea rests on worn clothes shedding fibres; only 3 takes that ground away.",
+  "sure": "not sure",
+  "doubt": "The rival is 2. If the central idea is read as the harm of clothing waste that drives the call for second-hand buying, clothes no longer burnt in landfills would take much of that harm away and so undermine it. Our answer reads the central idea as the doubt whether thrifting really helps, which rests on worn clothes shedding fibres; choice 3 removes that ground, while choice 2 leaves it untouched."
+}

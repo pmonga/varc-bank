@@ -1,0 +1,37 @@
+{
+  "asks": "Which made-up show would do best across the EU, by the passage alone.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "Paragraph 3 says comedy travels badly, while crime puzzles and violent historical drama have wide appeal, and that some countries' shows export poorly."
+  },
+  "entry_point": "Find the passage's list of what travels and what does not.",
+  "ways": [
+    "match the genre",
+    "strike out the rest"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "An international star seems to promise wide appeal."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Science fiction is popular in general, outside the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Spanning two continents seems to promise reach."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

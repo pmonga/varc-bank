@@ -1,0 +1,30 @@
+{
+  "id": "2023-s2-q13",
+  "year": 2023,
+  "slot": 2,
+  "number": 13,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Based on information provided in the passage, all of the following are true, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "European television productions have the potential to become global hits."
+    },
+    {
+      "id": "2",
+      "text": "Netflix has been able to transform itself into a truly European entity."
+    },
+    {
+      "id": "3",
+      "text": "only half of Netflix’s original programming in the EU is now produced in America."
+    },
+    {
+      "id": "4",
+      "text": "national broadcasters dominate in the EU in terms of total television viewing hours."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s2-p3",
+  "from": "past_papers/read/cracku/2023/slot2/varc/q013.json"
+}

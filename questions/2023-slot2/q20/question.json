@@ -1,0 +1,30 @@
+{
+  "id": "2023-s2-q20",
+  "year": 2023,
+  "slot": 2,
+  "number": 20,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author of the passage refers to “the Davos elite” to illustrate his views on:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the unlikelihood of a return to the liberalism of the past as long as the rich continue to benefit from the decline in liberal values."
+    },
+    {
+      "id": "2",
+      "text": "the way the debate around liberalism has been captured by the rich who have managed to insulate themselves from economic hardships."
+    },
+    {
+      "id": "3",
+      "text": "the hypocrisy of the liberal rich, who profess to subscribe to liberal values while cornering most of the wealth."
+    },
+    {
+      "id": "4",
+      "text": "the fact that the rise in liberalism had led to a greater interest in shared futures from unlikely social classes."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s2-p4",
+  "from": "past_papers/read/cracku/2023/slot2/varc/q020.json"
+}

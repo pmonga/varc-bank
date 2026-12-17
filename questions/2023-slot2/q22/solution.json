@@ -1,0 +1,55 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "turn the stem, then find what the author accepts",
+      "steps": [
+        "Restate: find the one claim the author would agree with.",
+        "He says the book fixes on a narrow essence of liberalism and misses its power to reform.",
+        "He reads the book as a warning, not a funeral speech.",
+        "So he thinks the talk of collapse goes too far and misreads liberalism's nature. Choose 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the rest",
+      "steps": [
+        "2 assumes liberalism is dying, which the author denies.",
+        "4 is the book's narrow definition, which the author rejects.",
+        "3 sets the dominance in the last century and reform as its price; the passage speaks of four centuries and of reform in the late 1800s.",
+        "1 is left. Choose 1."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The author does not accept that liberalism is dying, so a search for a substitute is what he argues against."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage dates liberalism's success over four centuries and its reform to the late nineteenth century, so the choice misplaces both."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The author calls this account of liberalism's essence a fixation and too narrow."
+    }
+  ],
+  "check": "The author's two charges, a narrow essence and a missed power of renewal, are the two halves of 1.",
+  "sure": "not sure",
+  "doubt": "The rival is 3. The author does show liberalism reforming itself to survive, and a reader may take the last hundred-odd years loosely, so 3 could be a claim he would accept. Our answer rests on 3 putting the dominance in a single century and making reform its price, while 1 matches both of the author's charges against the book; yet he also grants the recent record is dismal, which softens exaggerated."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2023-s2-q08",
+  "year": 2023,
+  "slot": 2,
+  "number": 8,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The central idea of the passage would be undermined if:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "customers bought all their clothes online."
+    },
+    {
+      "id": "2",
+      "text": "clothes were not thrown and burnt in landfills"
+    },
+    {
+      "id": "3",
+      "text": "second-hand stores sold only high-quality clothes."
+    },
+    {
+      "id": "4",
+      "text": "Primark and Boohoo recycled their clothes for vintage stores"
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s2-p2",
+  "from": "past_papers/read/cracku/2023/slot2/varc/q008.json"
+}

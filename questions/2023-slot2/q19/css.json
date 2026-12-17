@@ -1,0 +1,29 @@
+{
+  "asks": "The order of four sentences on consciousness as an emergent property of the brain.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The four sentences of the question: the claim that consciousness emerges, the rule that the whole has what the parts lack, the case of single neurons likened to ants, and the turn to what neurons do together."
+  },
+  "entry_point": "The claim that names emergence opens; Nonetheless must follow the sentence that denies any single neuron the trait.",
+  "ways": [
+    "opener, then the pairs",
+    "test the rival"
+  ],
+  "traps": [
+    {
+      "choice": "4132",
+      "why_tempting": "2's opening Although reads like a closing caveat."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "4132",
+      "closeness": "very near"
+    }
+  }
+}

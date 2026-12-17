@@ -1,0 +1,30 @@
+{
+  "id": "2023-s2-q04",
+  "year": 2023,
+  "slot": 2,
+  "number": 4,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following describe the “common-sense view” of history, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "real history can be found in ancient engravings and archival documents."
+    },
+    {
+      "id": "2",
+      "text": "only the positivist methods can lead to credible historical knowledge."
+    },
+    {
+      "id": "3",
+      "text": "history is like science: a selective system of cognitive orientations to reality."
+    },
+    {
+      "id": "4",
+      "text": "history can be objective like the sciences if it is derived from historical facts."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s2-p1",
+  "from": "past_papers/read/cracku/2023/slot2/varc/q004.json"
+}

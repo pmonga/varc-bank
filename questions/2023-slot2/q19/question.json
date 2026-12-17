@@ -1,0 +1,30 @@
+{
+  "id": "2023-s2-q19",
+  "year": 2023,
+  "slot": 2,
+  "number": 19,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.\n1. Like the ants that make up a colony, no single neuron holds complex information like self-awareness, hope or pride.\n2. Although the human brain is not yet understood enough to identify the mechanism by which emergence functions, most neurobiologists agree that complex interconnections among the parts give rise to qualities that belong only to the whole.\n3. Nonetheless, the sum of all neurons in the nervous system generate complex human emotions like fear and joy, none of which can be attributed to a single neuron.\n4. Human consciousness is often called an emergent property of the human brain.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Like the ants that make up a colony, no single neuron holds complex information like self-awareness, hope or pride."
+    },
+    {
+      "number": 2,
+      "text": "Although the human brain is not yet understood enough to identify the mechanism by which emergence functions, most neurobiologists agree that complex interconnections among the parts give rise to qualities that belong only to the whole."
+    },
+    {
+      "number": 3,
+      "text": "Nonetheless, the sum of all neurons in the nervous system generate complex human emotions like fear and joy, none of which can be attributed to a single neuron."
+    },
+    {
+      "number": 4,
+      "text": "Human consciousness is often called an emergent property of the human brain."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2023/slot2/varc/q019.json"
+}

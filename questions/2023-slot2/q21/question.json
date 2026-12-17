@@ -1,0 +1,30 @@
+{
+  "id": "2023-s2-q21",
+  "year": 2023,
+  "slot": 2,
+  "number": 21,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following statements are evidence of the decline of liberalism today, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "“And technological advances are reducing ever more areas of work into meaningless drudgery.”"
+    },
+    {
+      "id": "2",
+      "text": "“. . . the creation of a business aristocracy, the rise of vast companies . . .”"
+    },
+    {
+      "id": "3",
+      "text": "“Democracy has degenerated into a theatre of the absurd.”"
+    },
+    {
+      "id": "4",
+      "text": "“‘The gap between liberalism’s claims about itself and the lived reality of the citizenry’ is now so wide that ‘the lie can no longer be accepted,’. . .”"
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s2-p4",
+  "from": "past_papers/read/cracku/2023/slot2/varc/q021.json"
+}

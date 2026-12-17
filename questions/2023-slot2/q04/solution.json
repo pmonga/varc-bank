@@ -1,0 +1,56 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "turn the stem, then test each",
+      "steps": [
+        "Restate: find the one choice that is not part of the common-sense view.",
+        "1 fits paragraph 1: the facts are there in documents and inscriptions.",
+        "2 fits the positivists, whose method of facts first and conclusions after is that view.",
+        "4 fits: the positivists wanted history as a science built on settled facts.",
+        "3 is the phrase the author borrows for his own view of history as selective, the opposite. Choose 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "whose view is it",
+      "steps": [
+        "Sort each choice by who holds it: the common-sense side or the author.",
+        "Only 3 is the author's, from the definition of science he cites in paragraph 3 to show history is selective.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The common-sense view holds that facts are found in records such as inscriptions and documents."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "That view is the positivists', whose method is to fix the facts first and draw conclusions after."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The positivists sought history as a science built on settled facts, the heart of that view."
+    }
+  ],
+  "check": "The selective-system phrase is used in paragraph 3 for the author's own claim that the historian selects; the common-sense view says the reverse.",
+  "sure": "sure",
+  "doubt": null
+}

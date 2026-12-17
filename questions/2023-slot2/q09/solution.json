@@ -1,0 +1,55 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "turn the stem, then check the last paragraph",
+      "steps": [
+        "Restate: find the reason the passage does not give.",
+        "1 is given: recycling does not yet pay.",
+        "2 is given: brands put their name before sustainability.",
+        "3 is given: brands do not want their newest stock sold cheaper.",
+        "4 goes too far: paragraph 3 shows thrifting is popular in London, and only one generation is unused to it. Choose 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "spot the overstatement",
+      "steps": [
+        "A sweeping claim about a whole people is a usual fault.",
+        "4 says the British do not buy second-hand at all, against paragraph 3.",
+        "Choose 4."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The industry figure in the last paragraph ties the brands' stance to recycling not paying."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The same figure says the brands put their name ahead of sustainability."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The brands would rather not see their latest stock sold round the world at lower prices."
+    }
+  ],
+  "check": "Paragraph 3 shows thrifting is in fashion in London, so 4 cannot be a reason the passage gives.",
+  "sure": "sure",
+  "doubt": null
+}

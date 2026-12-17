@@ -1,0 +1,52 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "match the genre",
+      "steps": [
+        "Paragraph 3 says crime puzzles and bloody historical clashes travel well.",
+        "It says comedy struggles and some German shows export poorly.",
+        "A murder mystery is a crime puzzle. Choose 3."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the rest",
+      "steps": [
+        "1: comedy is the kind that struggles abroad.",
+        "2: German shows are said not to be built for export.",
+        "4: romance is never named, and a blend of Europe and America recalls the placeless feel the passage criticises.",
+        "3 is left. Choose 3."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Comedy is the kind the passage says struggles across borders, star or no star."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "German productions are described as not built for export."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Romance is never named as travelling well, and an Atlantic blend recalls the placeless shows the passage faults."
+    }
+  ],
+  "check": "Only 3 belongs to a kind of show the passage says has wide appeal.",
+  "sure": "sure",
+  "doubt": null
+}

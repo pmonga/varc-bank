@@ -1,0 +1,38 @@
+{
+  "asks": "What the mention of the forum's elite illustrates.",
+  "kind": "purpose-of-part",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      4
+    ],
+    "in_our_words": "Paragraph 1 pictures private jets carrying guests to a forum on a shared future; paragraph 4 names greed, shown by that elite piling up perks, as liberalism's chief enemy."
+  },
+  "entry_point": "Find both places the forum appears and what point each serves.",
+  "ways": [
+    "go to both mentions",
+    "strike out the rest"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It links the rich to the fall of liberal values, as the passage partly does."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Rich people at a forum seem to dominate the debate."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It echoes the forum's theme of a shared future."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "asks": "The order of four sentences on Western views of African tradition and a novel that treats the clash.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The four sentences of the question: a Western stance that denies a native tradition, a rebuttal, a novel voicing the clash, and its author's treatment of it."
+  },
+  "entry_point": "The sentence that states the Western stance can only open; However with their must follow it.",
+  "ways": [
+    "opener, then the pairs",
+    "test the rival"
+  ],
+  "traps": [
+    {
+      "choice": "4123",
+      "why_tempting": "2's harsh picture of the Western side seems to be what 3 rebuts."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "4123",
+      "closeness": "near"
+    }
+  }
+}

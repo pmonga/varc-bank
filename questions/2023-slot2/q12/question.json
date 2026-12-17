@@ -1,0 +1,30 @@
+{
+  "id": "2023-s2-q12",
+  "year": 2023,
+  "slot": 2,
+  "number": 12,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nHeatwaves are becoming longer, frequent and intense due to climate change. The impacts of extreme heat are unevenly experienced; with older people and young children, those with pre-existing medical conditions and on low incomes significantly more vulnerable. Adaptation to heatwaves is a significant public policy concern. Research conducted among at-risk people in the UK reveals that even vulnerable people do not perceive themselves as at risk of extreme heat; therefore, early warnings of extreme heat events do not perform as intended. This suggests that understanding how extreme heat is narrated is very important. The news media play a central role in this process and can help warn people about the potential danger, as well as about impacts on infrastructure and society.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Protection from heat waves is important but current reports and public policies seem ineffective."
+    },
+    {
+      "id": "2",
+      "text": "People are vulnerable to heatwaves caused due to climate change, measures taken are ineffective."
+    },
+    {
+      "id": "3",
+      "text": "Heatwaves pose an enormous risk; the media plays a pivotal role in alerting people to this danger."
+    },
+    {
+      "id": "4",
+      "text": "News stories help in warning about heatwaves, but they have to become more effective."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2023/slot2/varc/q012.json"
+}

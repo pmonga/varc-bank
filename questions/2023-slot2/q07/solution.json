@@ -1,0 +1,55 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "follow the pointer",
+      "steps": [
+        "The sentence after gap 2 speaks of this distinction between developing and advanced economies.",
+        "The definition before gap 2 speaks only of two sectors inside poor economies; it sets them against no rich ones.",
+        "The missing sentence makes that contrast, so it must sit at gap 2.",
+        "Gap 2 is choice 2. Choose 2."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test each gap",
+      "steps": [
+        "Gap 1: the sentence would use dualism before the paragraph defines it.",
+        "Gap 3: the text there tells of forces widening a gap today; an old belief breaks it.",
+        "Gap 4: it would split the widening disparities from their result for policymakers.",
+        "Gap 2 is left. Choose 2."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "At gap 1 the sentence would use dualism before the paragraph defines it."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "At gap 3 it would break the account of forces widening the gap with an old belief."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "At gap 4 it would come between the widening disparities and what they mean for rich countries' policymakers."
+    }
+  ],
+  "check": "With the sentence at gap 2: definition, the long-held contrast with rich countries, the pointer to that contrast, and the claim it no longer holds.",
+  "sure": "sure",
+  "doubt": null
+}

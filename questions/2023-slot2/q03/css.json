@@ -1,0 +1,38 @@
+{
+  "asks": "What a book on the battle by the author, on his own reasoning, would centre on.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "Paragraph 2 makes date and place a precondition left to helper sciences; paragraph 3 says the battle matters only because historians judge it major, and that history is selective interpretation."
+  },
+  "entry_point": "Recall what the author calls the historian's essential job, then find the choice that does it.",
+  "ways": [
+    "carry the author's view to the new case",
+    "strike out the fact-gathering choices"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "A detailed timeline sounds like careful history."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Documents and inscriptions are named in the passage, so the choice feels grounded."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It has the author's word interpretation and names the helper sciences from the passage."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

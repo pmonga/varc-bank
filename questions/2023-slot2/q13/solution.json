@@ -1,0 +1,55 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "turn the stem, then test each",
+      "steps": [
+        "Restate: find the one claim the passage does not support.",
+        "1: paragraph 2 shows a French crime show becoming a world hit.",
+        "3: paragraph 2 gives the American share of Netflix's own shows as half.",
+        "4: paragraph 3 says streamers have about a third of viewing, so national broadcasters lead.",
+        "2: paragraph 4 says the big decisions still rest with American executives. Choose 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "spot the overstatement",
+      "steps": [
+        "Truly European is a strong claim.",
+        "Paragraph 4 says the reverse: offices in Europe, decisions in America.",
+        "Choose 2."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 2 shows a French series becoming a hit around the world."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 2 gives the American share of original content as half, down from three quarters."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 3 puts streaming at about a third of viewing hours, so national broadcasters still lead."
+    }
+  ],
+  "check": "Offices across Europe do not make Netflix European while American executives make the big calls.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,39 @@
+{
+  "asks": "Why the passage's account of thrifting is ironic.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 3 presents thrifting as the planet-saving trend, paragraph 4 doubts it works, and paragraph 5 shows worn clothes shed more fibres into the water."
+  },
+  "entry_point": "Irony means a result against the aim: find the harm caused by the green step.",
+  "ways": [
+    "find the turn against the aim",
+    "strike out the rest"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Cost-effective is a phrase from the last paragraph."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Luxury and lower prices both appear in paragraph 6."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Buying to post online for show may look like a contradiction of its own."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "far"
+    }
+  }
+}

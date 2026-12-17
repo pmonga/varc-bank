@@ -1,0 +1,58 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "chain the facts, find the one left over",
+      "steps": [
+        "4 and 1 pair: 1 names the same novel and calls its ban a forerunner.",
+        "3 turns to the present with a sharp rise in bans; 5 backs it with the library body's count.",
+        "4, 1, 3, 5 runs from an earlier case to today's surge.",
+        "2 is a general moral claim about authors' courage that no sentence leads to or needs. The odd one is 2."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "find the theme",
+      "steps": [
+        "The theme is the growth of book bans in the US, told through a case and figures.",
+        "2 alone argues a value about authors instead of reporting the trend.",
+        "Drop it: 2."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It takes up the novel named in 4 and links its ban to the later wave."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It makes the turn to the present surge that 5 measures."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It gives the earlier case that 1 comments on."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It gives the count that backs the rise stated in 3."
+    }
+  ],
+  "check": "4, 1, 3, 5 reads as one account; adding 2 brings in authors' courage, which none of the others mentions.",
+  "sure": "sure",
+  "doubt": null
+}

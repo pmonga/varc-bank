@@ -1,0 +1,54 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the author's turn",
+      "steps": [
+        "The author turns in paragraph 5: the nervous politicians should not be.",
+        "He says American firms often help Europe integrate, and shared shows give Europeans something in common.",
+        "That is a unifying force. Choose 1."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "author or others",
+      "steps": [
+        "3 is the officials' fear, which the author answers.",
+        "2 and 4 are not raised at all.",
+        "1 is left. Choose 1."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The passage speaks of no gap in entertainment that Netflix fills."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The threat is the view of officials in Brussels and the capitals, which the author rejects."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "No economic danger from Netflix is argued; the economics in paragraph 2 favour European shows."
+    }
+  ],
+  "check": "The closing paragraph makes shared viewing a basis for what Europeans hold in common.",
+  "sure": "sure",
+  "doubt": null
+}

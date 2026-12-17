@@ -1,0 +1,39 @@
+{
+  "asks": "Which is not a ground on which the author faults the book's conclusions.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "Paragraph 2 faults the narrow essence; paragraph 3 the missed self-reform; paragraph 4 grants the lesson of premodern liberty but rejects the book's verdict of death."
+  },
+  "entry_point": "Turn the EXCEPT and look for the point the author praises.",
+  "ways": [
+    "turn the stem, then test each",
+    "praise or blame"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Its wording about a decline reversing itself is unlike the passage's."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Pessimism is never named, so it may seem not to be a fault."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Very narrow sounds stronger than the passage's charge."
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

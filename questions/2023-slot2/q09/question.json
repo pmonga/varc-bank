@@ -1,0 +1,30 @@
+{
+  "id": "2023-s2-q09",
+  "year": 2023,
+  "slot": 2,
+  "number": 9,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the author, companies like ThredUP have not caught on in the UK for all of the following reasons EXCEPT that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "recycling is currently not financially attractive for luxury brands."
+    },
+    {
+      "id": "2",
+      "text": "luxury brands want to maintain their brand image."
+    },
+    {
+      "id": "3",
+      "text": "luxury brands do not like their product to be devalued."
+    },
+    {
+      "id": "4",
+      "text": "the British don’t buy second-hand clothing."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s2-p2",
+  "from": "past_papers/read/cracku/2023/slot2/varc/q009.json"
+}

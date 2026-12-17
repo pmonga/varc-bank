@@ -1,0 +1,41 @@
+{
+  "asks": "Which of five sentences on children left alone after school does not belong.",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The five sentences of the question: a definition of the old term, its replacement by a newer phrase, parents' hope against research, the harms linked, and a caveat on long-term study."
+  },
+  "entry_point": "Pair the definition with the renaming, and the finding with its list of harms.",
+  "ways": [
+    "build the paragraph",
+    "find the theme"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "A list of harms can look like a detail that could be dropped."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "A definition in quotation marks can look apart from the research."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A note on naming can look like an aside."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "Parents' belief brings in a new voice."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "very near"
+    }
+  }
+}

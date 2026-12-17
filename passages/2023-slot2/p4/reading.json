@@ -1,0 +1,31 @@
+{
+  "subject": "A critical review of a book that claims liberalism is collapsing from its own success and contradictions.",
+  "kind_of_writing": "A book review that argues against the book's conclusion.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Sets out the book's case: liberalism beat all rivals and is now falling apart; signs are a new aloof elite of merit, a degraded democracy and drudging work; the gap between its claims and daily life is too wide; the reviewer adds the picture of private jets flown to a forum on a shared future."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Grants that the author captures a mood shared by left and right, then asks whether it proves failure, and gives the first fault: the book reduces liberalism to freeing individuals, while liberalism holds many traditions that weigh rights against duties."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Gives the second fault: the book misses liberalism's power to reform itself, shown by late nineteenth-century America, whose like ills were met by reformers within the liberal tradition."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Concedes the recent record is poor and that premodern ideas of liberty as self-mastery teach much; names greed, seen in the forum's elite, as the real enemy; rejects escaping liberalism itself, and reads the book as a warning to do better."
+    }
+  ],
+  "tone": "Fair-minded but critical, measured, with irony toward the wealthy elite."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2023-s2-q23",
+  "year": 2023,
+  "slot": 2,
+  "number": 23,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author of the passage faults Deneen’s conclusions for all of the following reasons, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "its repeated harking back to premodern notions of liberty."
+    },
+    {
+      "id": "2",
+      "text": "its failure to note historical instances in which the process of declining liberalism has managed to reverse itself."
+    },
+    {
+      "id": "3",
+      "text": "its extreme pessimism about the future of liberalism today and predictions of an ultimate decline."
+    },
+    {
+      "id": "4",
+      "text": "its very narrow definition of liberalism limited to individual freedoms."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s2-p4",
+  "from": "past_papers/read/cracku/2023/slot2/varc/q023.json"
+}

@@ -1,0 +1,52 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "from the passage's own advice",
+      "steps": [
+        "Fast fashion is cheap clothing bought fast and thrown away fast, as paragraphs 1 and 2 show.",
+        "Its opposite would be clothing kept a long time.",
+        "Paragraph 5 advises well-made pieces that last.",
+        "Choose 1."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the rest",
+      "steps": [
+        "2 and 4 each name one harm, not the opposite of fast turnover.",
+        "3 is about where clothes are sold, not how long they last.",
+        "1 is left. Choose 1."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Not leaking dye is one mark of less harmful waste, not what makes fashion slow."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Where clothes are sold does not make them slow; second-hand stock can still be worn and short-lived."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage speaks of shedding less, not none, and shedding is not the opposite of speed."
+    }
+  ],
+  "check": "Slow against fast means bought rarely and kept long; quality and long life is the path the passage itself recommends.",
+  "sure": "sure",
+  "doubt": null
+}

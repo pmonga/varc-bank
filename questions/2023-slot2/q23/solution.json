@@ -1,0 +1,56 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "turn the stem, then test each",
+      "steps": [
+        "Restate: find what the author does not fault.",
+        "2 is faulted in paragraph 3: missing liberalism's power to reform.",
+        "3 is faulted in paragraph 4: the author rejects reading the book as a funeral speech.",
+        "4 is faulted in paragraph 2: too narrow an essence.",
+        "1: the author says the book is right that premodern ideas teach much. Choose 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "praise or blame",
+      "steps": [
+        "Sort each choice by the author's verdict on it.",
+        "Only premodern liberty falls among what he calls right.",
+        "Choose 1."
+      ],
+      "skills": [
+        "S-read-tone",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-tone-words",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 3 faults the book for missing liberalism's power to reform itself."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 4 rejects reading the book as a funeral speech, a fault of its gloom."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 2 faults the reduction of liberalism to freeing individuals."
+    }
+  ],
+  "check": "Paragraph 4 openly agrees on premodern liberty; the other three are named as faults.",
+  "sure": "sure",
+  "doubt": null
+}

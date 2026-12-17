@@ -1,0 +1,39 @@
+{
+  "asks": "Which claim the author would agree with.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "Paragraph 2 faults the book's narrow essence of liberalism; paragraph 3 its blindness to self-reform; paragraph 4 grants a poor record but reads the book as a call to do better."
+  },
+  "entry_point": "Turn the double negative: find the one claim the author holds.",
+  "ways": [
+    "turn the stem, then find what the author accepts",
+    "strike out the rest"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The author grants the record is dismal, so looking for a substitute can seem fair."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Self-reform is the author's own point in paragraph 3."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Freeing individuals sounds like a fair account of liberalism."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}
