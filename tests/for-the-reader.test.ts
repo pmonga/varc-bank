@@ -108,3 +108,24 @@ describe("docs/For_the_reader.md names every field of every record", () => {
     expect(missing).toEqual([]);
   });
 });
+
+describe("docs/For_the_reader.md says where a lone question's direction line is (note 0090)", () => {
+  it("the page's line on question.json's `text` states the count, from the records, of questions that stand alone with direction null", () => {
+    let count = 0;
+    for (const f of files()) {
+      if (kindOf(f) !== "question.json") continue;
+      const q = JSON.parse(readFileSync(join(ROOT, f), "utf8")) as { passage: string | null; direction: string | null };
+      if (q.passage === null && q.direction === null) count++;
+    }
+    expect(count, "no question stands alone with direction null").toBeGreaterThan(0);
+    const secs = sections(readFileSync(PAGE, "utf8"));
+    const sec = secs.find((s) => s.heading.includes(KINDS["question.json"].heading));
+    expect(sec, "no section headed `question.json`").toBeDefined();
+    const page = readFileSync(PAGE, "utf8").split("\n");
+    const at = page.findIndex((l) => l === sec!.heading);
+    const line = page.slice(at + 1).find((l) => l.startsWith("- `text`:"));
+    expect(line, "no line on `text` in the section of question.json").toBeDefined();
+    const numbers = (line!.match(/\d+/g) ?? []).map(Number);
+    expect(numbers, `the line on \`text\` does not state ${count}, the questions that stand alone with direction null`).toContain(count);
+  });
+});
