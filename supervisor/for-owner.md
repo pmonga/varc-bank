@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 01:05 IST. CAT 2017 slot 1 keyed (notes 0071 and 0072, merged and checked).** All checks pass (227 tests); my count from the files is the same.
+  - 34 questions: 27 agree (all validated), 5 differ (q07, q08, q19, q20 not sure; q30 sure), 2 without a key (q03, q05: their page does not match ours there; nothing guessed). The 5 differs are read again in 0079 (sent).
+  - **All 23 keyed papers: 537 validated, 41 differ, 7 without a key.**
+  - Next: the differs of 2020, 2019, 2018 (0073 running, 0074, 0075), then CAT 2017 slot 2, the last paper, solved and keyed (0076 to 0078), then 2017-1's differs (0079).
+
 - **18 Dec 2026, 00:38 IST. The 3 differing answers of 2021 read again (note 0069, merged and checked).** All checks pass (227 tests); my count from the files is the same.
   - 1 persuaded by the key (2021-1 q14): it names what our first read missed in the passage. I reach the key too.
   - 2 not persuaded (2021-1 q21, 2021-3 q03), now "not sure", both cases written, listed for a person. I lean the key on the first, ours on the second.

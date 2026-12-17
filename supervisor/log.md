@@ -719,3 +719,14 @@ One short entry for each round, newest last.
 - Built 2017 slot 2 in a scratch clone for its numbers: 34 questions, 5 passages, 24 tied, 10 alone, 7 typed (all five sentences); check passes. Clone deleted.
 - Sent **0076** (solve 2017-2, the last paper), **0077** (its key page), **0078** (its key).
 - Queue: 0072, 0073, 0074, 0075, 0076, 0077, 0078.
+
+## Round 61 — Fri 18 Dec 2026, 00:58–01:05 IST
+
+- New: reports on 0071 and 0072; 0072 merged as `3b13fb8`. Agent on 0073 (since 00:55). No new owner entry.
+- **0071 (`d316af6`, the key page of 2017 slot 1): sound.** Diff is BANK_STATUS only; 3 requests, one host, 45 of 80 across runs; raw-keys not tracked; no set-cookie kept.
+- **Merge reviewed: `3b13fb8` (0072, the 2iim key of 2017 slot 1). Sound.** Only the 2017-1 key file, 32 metadata files (key, status, review, version only), the compare file, BANK_STATUS. Other key files the same bytes. No code, test, config, package, passages, study, raw or protected change; no request.
+- Ran in my copy on `3b13fb8`: types pass; `npm test` 227 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 23 papers.
+- My count: 537 validated, 560 agree, 41 differ, 7 no key. Matches the report.
+- 2017-1: 5 differ (q07, q08, q19, q20, q30; q30 sure); 2 no key (q03, q05: what their page shows, not a reader gap). On q08 my round-60 lean was the key's.
+- Sent **0079** (the 5 differs of 2017-1, as 0075).
+- Queue: 0073 (running), 0074, 0075, 0076, 0077, 0078, 0079.
