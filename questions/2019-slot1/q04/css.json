@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the two named start-ups are used to show across the whole passage.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      4
+    ],
+    "in_our_words": "The two firms first stand for an escape from too much choice, then are shown widening their ranges, so they may become what they stood against."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The word overall in the stem, which sends the reader to the second place the firms appear.",
+  "ways": [
+    "follow the two firms through the passage",
+    "strike out the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is what paragraph 2 says about them, and a reader who stops there picks it."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It picks up the passage's concern for poorer Americans."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It picks up the passage's talk of how goods are spread."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "very near"
     }
   }
 }

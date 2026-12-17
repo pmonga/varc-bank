@@ -1,8 +1,60 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "5",
+  "ways": [
+    {
+      "name": "follow the suffixes to what they stood for",
+      "steps": [
+        "Sentence 4 opens: a historian calls three suffixes embodied symbols.",
+        "Sentence 3 points back with these to the suffixes and compares them to a knight's shield, worn to proclaim.",
+        "Sentence 1 reads each suffix in turn, ending on the one that meant control above all.",
+        "Sentence 2 opens on an it that takes that last suffix, and grows control into a whole age's belief that anything can be managed: 4-3-1-2.",
+        "Sentence 5, on the pride of gaining the suffix, repeats what 3's shield already says and, put between 1 and 2, cuts the step from control to managing: 5 is the odd one."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test each sentence for need",
+      "steps": [
+        "4 must open; 3 needs 4's suffixes for its these; 1 is needed so that a single suffix, the one for control, stands out.",
+        "2's it needs a single suffix before it; 1 gives it, and 2's managing grows from 1's control.",
+        "5 adds only that the suffix was a proud emblem, already said by the shield in 3: it goes."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It narrows the three suffixes to the one for control, which 2's it and its point about managing need."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It takes the suffix for control to the age's faith in managing everything, the paragraph's close."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Its these points back to the suffixes of 4 and gives the image of the shield."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It opens, naming the three suffixes and the historian's term for them."
+    }
+  ],
+  "check": "Read 4-3-1-2: the suffixes as symbols, the shield, what each meant, and the age the control suffix stood for; 5 would only repeat the shield's pride.",
+  "sure": "not sure",
+  "doubt": "Rival: 2 is the odd one. Case for it: 4-3-1-5 closes neatly on the pride of the electronic and atomic age, and 2 widens the subject to a whole cultural mode. We keep 2 because its point on managing grows straight out of 1's control and 5 repeats 3; but every sentence can be fitted into a chain, so a careful reader could drop 2 instead."
 }

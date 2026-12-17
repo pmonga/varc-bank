@@ -1,0 +1,74 @@
+{
+  "q14": {
+    "pairs": [
+      [
+        "4",
+        "1"
+      ],
+      [
+        "1",
+        "2"
+      ],
+      [
+        "2",
+        "3"
+      ]
+    ],
+    "first": "4",
+    "way": "chain the pointing words"
+  },
+  "q21": {
+    "pairs": [
+      [
+        "2",
+        "3"
+      ],
+      [
+        "3",
+        "4"
+      ],
+      [
+        "4",
+        "1"
+      ]
+    ],
+    "first": "2",
+    "way": "follow the comparison step by step"
+  },
+  "q27": {
+    "pairs": [
+      [
+        "3",
+        "2"
+      ],
+      [
+        "2",
+        "4"
+      ],
+      [
+        "4",
+        "1"
+      ]
+    ],
+    "first": "3",
+    "way": "start from the case and widen"
+  },
+  "q28": {
+    "pairs": [
+      [
+        "3",
+        "2"
+      ],
+      [
+        "4",
+        "1"
+      ],
+      [
+        "2",
+        "4"
+      ]
+    ],
+    "first": "3",
+    "way": "pair the need with its answer"
+  }
+}

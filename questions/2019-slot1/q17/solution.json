@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read the sentence before the clause",
+      "steps": [
+        "Paragraph 1 opens by tying a phrase to an anticapitalist longing for a golden age before industry.",
+        "The next sentence says folk may look cosy and fixed; that look comes from the longing just named, for a preindustrial past.",
+        "Choice 2: choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out by where each choice belongs",
+      "steps": [
+        "Choice 1 is from paragraph 3, about folk being fashionable now, not why it looks fixed.",
+        "Choices 3 and 4 are what the second half of the sentence says against the cosy look: folk is disputed.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "That image is from paragraph 3, on folk's present fashion, not on why it looks fixed."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Being used for political ends is the contest the sentence sets against the cosy look."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Debate over folk is what the sentence says lies under the cosy look, not its cause."
+    }
+  ],
+  "check": "The but in the sentence sets the cosy look against the disputes; so the look's cause is the other thing named, the dream of a preindustrial past.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "seek support for each choice",
+      "steps": [
+        "Turn the stem: three choices can be inferred about buyers; find the one that cannot.",
+        "Choice 1: paragraph 1 says many options make choosing harder. Choice 2: paragraph 2 says the new firms sell confidence in their goods, which implies buyers lacked it amid plenty. Choice 4: paragraph 1 says tired buyers follow influencers on a photo app.",
+        "Choice 3, that buyers prefer start-ups to established firms, has no ground: the passage only says some start-ups claim to offer a way out: choice 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "look for the claim outside the text",
+      "steps": [
+        "A choice that compares two groups the passage never compares is outside the text.",
+        "The passage never sets start-ups against older firms in buyers' eyes; choice 3 does.",
+        "The other three each rest on a line of paragraph 1 or 2: choice 3."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 1 says this outright: many options lead to worse, harder choices."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 2 says the firms sell confidence in their goods, which implies plenty had worn that confidence down."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 1 says buyers worn out by choice turn to influencers and the goods they show."
+    }
+  ],
+  "check": "Search the passage for any comparison of buyers' taste for new firms over old: there is none, while each other choice has its line.",
+  "sure": "sure",
   "doubt": null
 }

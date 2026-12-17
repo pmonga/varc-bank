@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which supposed statement would add least to the author's forecast of what will happen to firms that sell few products.",
+  "kind": "strengthen-weaken",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "The forecast rests on investors wanting growth that a small range cannot bring, so the firms will widen; a statement that such growth comes without widening takes the ground from under it."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Stating the forecast and the reason it rests on before reading the choices.",
+  "ways": [
+    "say the prediction, then test each choice against it",
+    "find the choice that cuts the prediction's reason"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It moves to class, a theme of paragraph 3, and may look off the point of paragraph 4."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It speaks of trust, which the forecast never mentions."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is about government and rivals, which the passage never mentions, so it looks the least related."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "very near"
     }
   }
 }

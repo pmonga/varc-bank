@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "put the passage's account together",
+      "steps": [
+        "Paragraph 1: Galland heard the tale from Diyab and printed it among the Arabian Nights.",
+        "Paragraphs 2 and 3: the tale may be drawn from Diyab's own life.",
+        "Choice 1 joins both: choice 1."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by the facts",
+      "steps": [
+        "Choice 2: the memoir was written decades after Galland's version, and Galland heard the tale told, so he did not draw it from the memoir.",
+        "Choices 3 and 4: no manuscript before Galland's has been found, and the tale may be newer than the medieval tales.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Galland heard the tale from Diyab; the memoir came decades after Galland's version."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "No earlier manuscript is known, and the passage suggests the tale is a later creation."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage gives no medieval manuscript as Diyab's source; it says the tale may be his own."
+    }
+  ],
+  "check": "Choice 1 agrees with every fact the passage gives: the teller, the hearer, the printing and the life behind the tale.",
+  "sure": "sure",
   "doubt": null
 }

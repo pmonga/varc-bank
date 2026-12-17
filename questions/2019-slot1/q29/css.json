@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the example of residents of wealthy enclaves is used to show.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      6
+    ],
+    "in_our_words": "Such residents keep their identity by setting themselves above others and keeping class and race apart, a dark form of attachment to place."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The sentence on the residents in paragraph 6.",
+  "ways": [
+    "read the example in its sentence",
+    "strike out the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It speaks of design, a theme of paragraph 5."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Its words come from the sentences on either side."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It names race and class, as the passage does."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "far"
     }
   }
 }

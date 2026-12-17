@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the writer means to flag by calling the birds' heat gain paradoxical.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      4,
+      6
+    ],
+    "in_our_words": "It is odd that a surface colder than the air should let the bird gain heat: cold outside helps keep the body warm."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The clause the word sits in: a colder surface drawing heat from the air.",
+  "ways": [
+    "read the sentence the word sits in",
+    "strike out the reversals"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It has cold and warm parts, as the answer has, but in the wrong places."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It names the two kinds of heat transfer the passage explains next."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Every fact in it is true, so it feels safe."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one sentence",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

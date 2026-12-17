@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The main reason, by the passage, that tellers still return to the tale.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "Beyond its drama, the tale tells of an Easterner's encounter with Paris, which still speaks to the present."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The not only in the paragraph's first sentence, which says there is more than drama.",
+  "ways": [
+    "read the paragraph on why tellers return",
+    "strike out the faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Rags-to-riches is the tale's well-known shape and is named in paragraph 3."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It quotes the first half of Horta's words."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "French Orientalism is named in the passage."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

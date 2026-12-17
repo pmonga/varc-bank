@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which supposition would undo the reversal of viewpoint the passage describes.",
+  "kind": "strengthen-weaken",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "The reversal rests on the match between Diyab's memoir of the palace and the palace in the tale; without it the tale is no longer an Easterner's view of France."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Naming the evidence the reversal rests on.",
+  "ways": [
+    "say what the inversion is, then find what removes its ground",
+    "strike out what leaves the inversion standing"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It changes the very palace the evidence rests on."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It speaks of French fairy tales, the old account, and so seems to bear on the reversal."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Galland's silence about Diyab is part of the story, so changing it can seem to matter."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

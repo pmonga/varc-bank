@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which supposed change in the data would leave the study's finding standing.",
+  "kind": "strengthen-weaken",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      4,
+      6
+    ],
+    "in_our_words": "The finding is that the outer feathers were colder than the air, so heat could flow in; the feet were already the warmest part, above the air."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Noting that the feet were already above the air's temperature.",
+  "ways": [
+    "say the finding, then test each change",
+    "check each choice against the numbers"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It speaks of the feathers' material, which the study did not measure, so it can seem beside the point."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "A change in air temperature can look like mere background."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It keeps the same digits, only without the minus signs, so a reader can miss the change."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "far"
     }
   }
 }

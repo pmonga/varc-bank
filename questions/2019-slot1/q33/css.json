@@ -1,19 +1,40 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which statement does not run against the passage's arguments.",
+  "kind": "author-agrees",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      3,
+      5,
+      6
+    ],
+    "in_our_words": "The passage doubts design can make the bond, says the bond varies greatly, ranks no sense first, and counts patriotism among the bond's dark forms."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Turning the stem into a search for the choice the passage would accept.",
+  "ways": [
+    "test each choice against the arguments",
+    "find the choice the passage states"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Collaboration sounds like a fair answer to the passage's doubt."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Within a culture can seem to narrow the claim enough to fit."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The passage does name touch and smell as a response."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

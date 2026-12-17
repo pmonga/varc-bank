@@ -1,6 +1,39 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "How emperor penguins may win back a little heat from freezing air by keeping the outside of their feathers colder than the air.",
+  "kind_of_writing": "A popular science report of a published study.",
+  "run": [
+    {
+      "paragraphs": [
+        1,
+        2
+      ],
+      "what_it_does": "States the finding: the outer feathers stay below the air's temperature while the thick coat keeps the body warm."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Gives the evidence: heat images over a month, with the readings showing nearly all the outer surface colder than the air and below freezing; a computer model is brought in."
+    },
+    {
+      "paragraphs": [
+        4,
+        5
+      ],
+      "what_it_does": "Gives the model's result, an odd one: the birds may draw a trace of heat from the air, by the gap between two ways heat moves."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Explains the two ways: the warm body loses heat outward by radiation, made up by eating; the colder feathers may gain a little back from the moving air by convection."
+    },
+    {
+      "paragraphs": [
+        7
+      ],
+      "what_it_does": "Weighs it: little of that heat may reach the body, but it offsets some loss, and in a long fast while breeding every bit matters."
+    }
+  ],
+  "tone": "Neutral and explanatory, with mild wonder at the birds."
 }

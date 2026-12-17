@@ -1,19 +1,33 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on a Latin phrase and how metaphors are mistranslated.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "A phrase and its common rendering, the scholars' correction, the case named as a mistranslation, and the general point about metaphors across languages."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The it at the start of 4, which needs the mistranslation before it.",
+  "ways": [
+    "start from the case and widen",
+    "test the orders that move one sentence"
+  ],
+  "traps": [
+    {
+      "choice": "1324",
+      "why_tempting": "1 reads like a thesis, and a general claim first is a common shape."
+    },
+    {
+      "choice": "2341",
+      "why_tempting": "2 names the phrase in full and could seem able to open."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 5,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1324",
+      "closeness": "very near"
     }
   }
 }

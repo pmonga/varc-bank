@@ -1,8 +1,82 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2341",
+  "ways": [
+    {
+      "name": "follow the comparison step by step",
+      "steps": [
+        "Opener: 3 and 4 speak of mind-reading as known and 1 gives cases; 2 is the one that says what mind-reading is. 2 opens.",
+        "Pair 2-3: 2 calls mind-reading a lost instinct; 3 gives the reason, that it looks like literacy, a skill not in our genes. A claim and its reason, and 3 names literacy for the first time with a gloss.",
+        "Pair 3-4: 4 restates literacy as print-reading and goes on with the comparison 3 opened, point by point, marked by its like mind-reading.",
+        "Pair 4-1: 4 ends on a general claim, that both suffer from disorders of growth; 1 gives the cases, one disorder for each. A general claim and its case.",
+        "Order 2341."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "test the orders that move one sentence",
+      "steps": [
+        "Moving 2 later (3241, 3421, 3412) leaves mind-reading undefined at the start and the lost instinct with no reason after it: they fail.",
+        "Moving 3 after 4 (2431) or to the end (2413) has 4 carry on a comparison not yet made, and puts literacy's first gloss after print-reading has been used: they fail.",
+        "Moving 4 in front of 3 (2431 again) or to the front (4231) breaks 2-3 or opens on a comparison with nothing before it: they fail.",
+        "Moving 1 forward (1234, 2134, 2314) gives the cases of disorder before any disorder is named: they fail.",
+        "All nine fail on a link: 2341."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2413",
+      "why_wrong": "3 would come after 4 has already likened print-reading to mind-reading, so its first gloss of literacy is late."
+    },
+    {
+      "choice": "2431",
+      "why_wrong": "4 carries on a likeness that 3 has not yet drawn."
+    },
+    {
+      "choice": "2314",
+      "why_wrong": "1's disorders come before 4 names disorders of growth."
+    },
+    {
+      "choice": "2134",
+      "why_wrong": "1's cases come before any disorder is named, and break the claim and reason of 2-3."
+    },
+    {
+      "choice": "1234",
+      "why_wrong": "It opens on cases of disorder before mind-reading is defined."
+    },
+    {
+      "choice": "3241",
+      "why_wrong": "3 opens on mind-reading before 2 says what it is."
+    },
+    {
+      "choice": "3412",
+      "why_wrong": "It opens on mind-reading undefined and puts 2's definition last."
+    },
+    {
+      "choice": "3421",
+      "why_wrong": "It opens on mind-reading undefined and puts 2's definition in the middle."
+    },
+    {
+      "choice": "4231",
+      "why_wrong": "4 opens on a likeness with nothing before it."
+    }
+  ],
+  "check": "Read 2341: what mind-reading is, why it is not inborn, how it matches print-reading, and the matching disorders; each sentence uses only what came before.",
+  "sure": "sure",
   "doubt": null
 }

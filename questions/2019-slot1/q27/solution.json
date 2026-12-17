@@ -1,8 +1,82 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "3241",
+  "ways": [
+    {
+      "name": "start from the case and widen",
+      "steps": [
+        "Opener: 4 opens on an it that needs a thing before it, and 2 corrects a rendering that must first be given; 3 gives the phrase and its usual rendering, and 1 is a general claim that could open or close. Choose by what the others need: 3 must come before 2.",
+        "Pair 3-2: 3 gives the common rendering of the Latin phrase; 2 corrects it, saying scholars find a gentler sense, of plucking. A claim and its correction.",
+        "Pair 2-4: 4's it points to the mistranslation 2 has just shown, and calls it a telling case of how we mistranslate.",
+        "Pair 4-1: 1 widens 4's point from one mistranslated metaphor to metaphors across languages and what small gaps between them do to our view of the world. This pair rests on a link of words and a widening, not a pointing word: it is the weakest pair.",
+        "Order 3241."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "test the orders that move one sentence",
+      "steps": [
+        "Moving 1 to the front (1324) gives a general claim first and then the case; it keeps 3-2 and 2-4 and fails on no link. It survives.",
+        "Moving 1 elsewhere (3124, 3214) splits the claim and its correction or the it from its thing: they fail.",
+        "Moving 3 later (2341, 2431) or 2 away from 3 (3421, 4321, 2413) leaves 2 correcting a rendering not yet given, or 4's it with no thing before it: they fail.",
+        "Moving 4 earlier (3412, 4321) puts its it before the mistranslation is shown: they fail.",
+        "Eight fail on a link; 1324 does not: the answer stays 3241, with 1324 as a rival."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1324",
+      "why_wrong": "A general claim first, then the case, also reads well; we close on 1 because it widens 4's point on mistranslation to languages at large, but no link forbids 1324."
+    },
+    {
+      "choice": "3124",
+      "why_wrong": "1 splits the rendering in 3 from its correction in 2."
+    },
+    {
+      "choice": "3214",
+      "why_wrong": "1 splits 4's it from the mistranslation it points to."
+    },
+    {
+      "choice": "2341",
+      "why_wrong": "2 corrects a rendering of the phrase before 3 has given it."
+    },
+    {
+      "choice": "2431",
+      "why_wrong": "2 corrects a rendering not yet given, and 4's it points across 3."
+    },
+    {
+      "choice": "2413",
+      "why_wrong": "2 opens on a correction with nothing to correct."
+    },
+    {
+      "choice": "3412",
+      "why_wrong": "4's it comes before the mistranslation is shown."
+    },
+    {
+      "choice": "3421",
+      "why_wrong": "4's it comes before 2 shows the mistranslation."
+    },
+    {
+      "choice": "4321",
+      "why_wrong": "4 opens on an it that points to nothing."
+    }
+  ],
+  "check": "Read 3241: the phrase and its common sense, the scholars' truer sense, the case named as a telling mistranslation, then the wider claim about metaphors; every pointing word has its thing.",
+  "sure": "not sure",
+  "doubt": "Rival order: 1324. Case for it: 1 is a general claim with a concession, a common way to open, and 3, 2 and 4 then give the case and name it; 1's talk of our view of the world even meets 3's talk of seeing the world differently. We close on 1 because it picks up 4's metaphors across languages and widens it, but no pointing word or connective fixes 1's place."
 }

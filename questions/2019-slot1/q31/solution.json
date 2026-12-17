@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read the sentence with its reason",
+      "steps": [
+        "Paragraph 5: the bond differs from person to person (paragraph 1) and fades; it cannot be planned for or measured.",
+        "So people's feelings for places are personal and cannot be built into a design.",
+        "Choice 4: choice 4."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the faults",
+      "steps": [
+        "Choice 1 says the new planning achieved a rich sense of place; the passage doubts it.",
+        "Choice 2 says architects cannot themselves feel the bond, which is not the point.",
+        "Choice 3 says philosophers would design well; the passage says they describe the bond best, not that they design.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-context-clues"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage says such design may disappoint, not that it achieved a rich sense of place."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The point is about the feeling being hard to design, not about architects lacking it."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Philosophers are said to describe the bond best, not to design for it."
+    }
+  ],
+  "check": "Choice 4 gives the reason the sentence rests on: responses differ by person and so escape design and measure.",
+  "sure": "sure",
   "doubt": null
 }

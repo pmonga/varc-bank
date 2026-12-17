@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the claim the text builds to",
+      "steps": [
+        "The text defines reference to absent things, then argues that thinking of absent things must come before talking of them.",
+        "It ends on that order: the power to call up absent things in thought is a condition for meaningful symbols.",
+        "Choice 4 says thought about absent things comes before human communication: choice 4."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the faults",
+      "steps": [
+        "Choice 1 takes a side remark (thoughts arrive for no clear reason) as the point, and adds that the power is only human.",
+        "Choice 2 widens to all speech, which the text does not claim.",
+        "Choice 3 adds that only humans can do this, which the text does not say.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It makes a passing remark the point and adds a claim that the power is only human."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It stretches the claim to every act of speech and drops the absent things."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It adds that only humans can think of absent things, which the text never says."
+    }
+  ],
+  "check": "Choice 4 keeps the order the text argues for, thought of absent things first and communication after, and adds nothing.",
+  "sure": "sure",
   "doubt": null
 }

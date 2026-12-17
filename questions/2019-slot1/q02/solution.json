@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "match the core claims",
+      "steps": [
+        "The core: the book said advertisers probed hidden motives through interviews and used them to sway buyers.",
+        "It was not about messages below the threshold of notice; the persuasion was by messages people could perceive yet did not notice working on them.",
+        "Choice 1 alone has hidden motives, persuasion above the threshold, and people unaware of being swayed: choice 1."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by the threshold",
+      "steps": [
+        "The text denies that the book was about the subliminal: choices 2 and 4, which say it was, go.",
+        "Choice 3 says the targets know they are being persuaded, the reverse of the text: it goes.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It puts the persuasion at the subliminal level and on conscious thought, which the text denies."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It says the targets are aware of being swayed; the text says they are not."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It repeats the critics' mistake the text corrects: the book was not about the subliminal."
+    }
+  ],
+  "check": "Choice 1 keeps the hidden motives, the above-threshold messages and the lack of awareness, and adds nothing.",
+  "sure": "sure",
   "doubt": null
 }

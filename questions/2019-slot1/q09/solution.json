@@ -1,8 +1,59 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "build the line from prejudice to pushback",
+      "steps": [
+        "Sentence 5 opens: for ages the deaf were pushed aside, as people thought language came only through hearing speech.",
+        "Sentence 2 gives a case of that belief, marked as an example; sentence 3 gives another, a legal one.",
+        "Sentence 4 points back to this prejudice and tells how pushing against it began, with a formal sign language.",
+        "Sentence 1 turns to whether that sign language was new, citing gestures used between tribes; the line 5-2-3-4 does not need it: 1 is the odd one."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "find the change of subject",
+      "steps": [
+        "Four sentences share one subject: the belief that shut out the deaf and the first push against it.",
+        "Sentence 1 is on another subject: where the idea of signing came from.",
+        "Its pointing opening could follow 4, but it leads away from the paragraph's line: 1 goes."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It is the example, so marked, of the belief that 5 states."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It is a second case of the same exclusion, the prejudice that 4 points back to."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It is the turn of the paragraph: the push against the prejudice."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It opens the paragraph, naming the exclusion and the belief behind it."
+    }
+  ],
+  "check": "Read 5-2-3-4: belief, two cases, the start of the pushback; it is whole, and 1 would open a question about the novelty of signing.",
+  "sure": "sure",
   "doubt": null
 }

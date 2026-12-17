@@ -1,8 +1,60 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "1",
+  "ways": [
+    {
+      "name": "build the two-sided paragraph",
+      "steps": [
+        "Sentence 4 opens: it names the topic and says scholars hold opposing views on how identity bears on results.",
+        "Sentence 3 follows: it splits firms into those with mixed, many-sided identities and those with narrow ones, the term the views are about.",
+        "The two opposing views are 5 (mixed identities help) and 2 (mixed identities confuse); the word for the others in 2 needs the group named in 5 before it, and the two sides oppose as 4 promised.",
+        "Sentence 1 is a third view, on the same side as 2, in other words (actors, a penalty for not fitting a category); the paragraph 4-3-5-2 does not need it: 1 is the odd one."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test each sentence for need",
+      "steps": [
+        "4 is the only sentence that can open; 3 sets up the term; both stay.",
+        "5 is the only view in favour; without it the opposing views promised in 4 are missing: it stays.",
+        "2 and 1 both argue against mixed identities; one of them is spare.",
+        "2 shares the exact term of 3 and 5 and its opening word answers 5; 1 brings new terms and a narrower claim: 1 goes."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It is the second side of the debate 4 promises, and its opening word answers the believers named in 5."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It defines the mixed and narrow identities that 5 and 2 argue over."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It opens the paragraph and sets up the opposing views."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It is the only view in favour of mixed identities, the side the debate needs."
+    }
+  ],
+  "check": "Read 4-3-5-2: topic, the term, one side, the other side; nothing is missing, and 1 would add a second voice on the side 2 already holds.",
+  "sure": "not sure",
+  "doubt": "Rival: 2 is the odd one. Case for it: 4-3-1-5 also reads as a debate, 1 against mixed identities and 5 for them, and 1 links to 3 by the word for categories. We keep 1 out because the opening word of 2 answers the group named in 5, while 1 uses other terms; but a careful reader could drop 2 instead."
 }

@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the term for fear of places means in the passage.",
+  "kind": "meaning-in-context",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      6
+    ],
+    "in_our_words": "The term names dread or anxiety felt towards certain places, the dark twin of the bond with place."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The dash before the term, which glosses it.",
+  "ways": [
+    "read the term where it is used",
+    "strike out the misreadings"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Topography looks like the root."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is built on the passage's main term."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Homeland is named in the same paragraph."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one sentence",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "far"
     }
   }
 }

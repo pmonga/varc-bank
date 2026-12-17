@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the comparison",
+      "steps": [
+        "Paragraph 3 compares two things: a radical's bold prints now on polite sofas, and radical folk scholars whose work led to music thought narrow and conservative.",
+        "The shared point: what was radical has come to look conformist.",
+        "Choice 3: choice 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the faults",
+      "steps": [
+        "Choices 1 and 2 speak of folk's popularity and spread, which the next sentence of paragraph 3 makes, not the comparison.",
+        "Choice 4 turns the change round, from tame to radical.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The comparison is about radical turning tame, not about folk staying popular."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Folk's spread into fashion is the point of a later sentence, not of the comparison."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It reverses the change: the radical became genteel, not the other way round."
+    }
+  ],
+  "check": "Both halves of the comparison move from radical to tame, as choice 3 says.",
+  "sure": "sure",
   "doubt": null
 }

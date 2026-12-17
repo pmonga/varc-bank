@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which plan for a new food brand the author would most likely back.",
+  "kind": "author-agrees",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      3
+    ],
+    "in_our_words": "The author dislikes a flood of options and regrets that basic goods such as fresh food are out of reach for poorer buyers."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Seeing that the choices vary on two things, the number of products and the price, and finding the author's view on each.",
+  "ways": [
+    "apply both of the author's concerns",
+    "strike out by each concern"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It keeps the low price, the answer to one concern."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It keeps the small range, the answer to the concern a reader meets first; the firms of paragraph 2 also charge middle prices."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It might seem to offer the variety and quality a brand needs to grow, as paragraph 4 says investors want."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

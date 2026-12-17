@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What two phrases in one sentence on convection refer to.",
+  "kind": "meaning-in-context",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      6
+    ],
+    "in_our_words": "The circling cold air is still warmer than the feathers, gives them a trace of heat, and moves away cooler. The stem's paragraph 3 is paragraph 6 here, since the reader split the passage at page breaks."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The sentence's own order: air comes in, touches the feathers, gives heat, leaves cooler.",
+  "ways": [
+    "read the sentence the stem points to",
+    "strike out the wrong air"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It has the air falling in temperature after convection, which is half right."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It sounds technical and speaks of the plumage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It links to the metabolism named earlier in the paragraph."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one sentence",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

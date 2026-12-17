@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "test each view against the passage",
+      "steps": [
+        "Turn the stem: find the view the author would reject.",
+        "The author stresses change, dispute and tension in folk (paragraphs 1 and 4); choice 1 says that with each change folk stays poised and uniform.",
+        "Sameness through change runs against the author's picture of contested, ever-shifting folk: choice 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "find support for the other three",
+      "steps": [
+        "Choice 2: Sharp's view that each singer changes what he dislikes supports variety from improvisation (paragraph 4).",
+        "Choice 3: folk is shaped by each era's spark yet keeps its antique air (paragraphs 3 to 6).",
+        "Choice 4: folk is in fashion again and shapes artists and designers (paragraph 3).",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Sharp's account of singers changing songs supports it."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage shows folk shaped by each era while keeping an old air."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage says folk is again in fashion and shapes artists and designers."
+    }
+  ],
+  "check": "Paragraph 4 says newness brings tension, and paragraph 1 that folk has always been disputed; poise and sameness clash with both.",
+  "sure": "sure",
   "doubt": null
 }

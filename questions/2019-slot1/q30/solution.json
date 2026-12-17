@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "apply the definition",
+      "steps": [
+        "Paragraph 1: the term means the feeling bond between people and a place; paragraph 6 counts love of homeland as one form of it.",
+        "Calling one's land a mother or father is such a bond to a place.",
+        "Choice 2: choice 2."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out the faults",
+      "steps": [
+        "Choice 1 is about a sense of terrain's shape, not a feeling for a place.",
+        "Choice 3 calls wanderers fearful of places, a misuse of the opposite term.",
+        "Choice 4 is about a language, not a place.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-context-clues"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It takes the term for a sense of terrain, not a bond of feeling with a place."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Low attachment is not fear of places, and the passage says nothing of wanderers."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Refusing a language is not a bond with a place."
+    }
+  ],
+  "check": "Choice 2 is a feeling bond between a people and their land, the definition of paragraph 1, and the passage itself names love of homeland as one form.",
+  "sure": "sure",
   "doubt": null
 }

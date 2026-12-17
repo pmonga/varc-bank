@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the point the text builds to",
+      "steps": [
+        "The text sets pure physics against engineering, then argues that engineers often rely on theories physics calls false, as these are easier and work better in the real world.",
+        "So engineering knowledge rests on physics yet is its own, shaped by real conditions.",
+        "Choice 1 says that: choice 1."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the faults",
+      "steps": [
+        "Choice 2 makes bridges and reactors the ground of the difference; they are only examples of use.",
+        "Choice 3 adds a strict one-way rule the text does not state, and misses its point.",
+        "Choice 4 speaks of design constraints, which the text does not discuss.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Bridges and reactors are only examples; the difference is in the kind of knowledge."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It adds a strict one-way rule and misses that engineers use what physics rejects."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It brings in design constraints and results, which the text does not treat."
+    }
+  ],
+  "check": "Choice 1 keeps both parts: engineering draws on physics, and its knowledge differs because it meets real conditions.",
+  "sure": "sure",
   "doubt": null
 }

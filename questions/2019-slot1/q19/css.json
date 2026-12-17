@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of four is not a cause of variety within British folk.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      4
+    ],
+    "in_our_words": "Oral passing on, obscure ancient origins and a heathen strain all make room for many forms; being both in and out of fashion is a matter of standing."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Asking of each choice whether it would add forms to folk.",
+  "ways": [
+    "ask of each choice whether it makes folk varied",
+    "tell a state from a cause"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Pagan traces can seem a mere flavour, not a cause."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The passage says oral passing on is now a looser idea, which may seem to undo it."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Old origins can seem a reason for sameness, not variety."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

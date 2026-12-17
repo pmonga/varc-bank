@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "4",
+  "ways": [
+    {
+      "name": "test each choice against the arguments",
+      "steps": [
+        "Turn the stem: find the one choice that fits the passage.",
+        "Choice 1 says new urbanism succeeded, against the passage's doubt that it can (paragraph 5). Choice 2 says ties vary little, against paragraph 1. Choice 3 ranks touch and smell first, which the passage never does, and paragraph 3 gives the deeper bond to a known place.",
+        "Choice 4 says the author presents love of homeland as a dark form of the bond; paragraph 6 does just that: choice 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "find the choice the passage states",
+      "steps": [
+        "Paragraph 6 turns to the dark side of the bond and opens with patriotism used for war and cleansing.",
+        "Choice 4 restates that.",
+        "The others each go beyond or against the passage: choice 4."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage says such design is perhaps bound to disappoint; a success runs against it."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 1 says the bond varies greatly in strength from person to person."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage lists touch and smell as a third response, ranks none first, and calls the bond to a known place deeper than sight."
+    }
+  ],
+  "check": "Choice 4 is what paragraph 6 does: it names love of homeland among the darker bonds with place.",
+  "sure": "not sure",
+  "doubt": "Rival: choice 3. Case for it: the passage ranks only the known-place bond above sight and never ranks touch and smell, so calling them fundamental might be read as adding to the passage, not contradicting it. We hold that choice 4 is plainly what the passage does, while choice 3 sets a ranking the passage does not give and sits ill with its deeper bond to a known place."
 }

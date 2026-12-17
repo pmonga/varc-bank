@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why, by the author's account, folk can look cosy and fixed.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Folk is tied to a longing for a golden age before industry, which gives it a settled, old look; under it lie disputes."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The but that splits the sentence into the look and what lies under it.",
+  "ways": [
+    "read the sentence before the clause",
+    "strike out by where each choice belongs"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Its antique veneer sounds like fossilised."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is in the same sentence as the clause."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It too is in the same sentence."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

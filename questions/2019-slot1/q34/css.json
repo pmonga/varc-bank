@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which summary best keeps the point of a text on how engineers' knowledge differs from physicists'.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Engineers lean on physics but often use theories physics rejects, as these are simpler and work better in real conditions."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The in fact sentence, which says engineers rely on theories physics calls false.",
+  "ways": [
+    "find the point the text builds to",
+    "strike out the faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It repeats the text's examples."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Pure and applied science are the text's terms."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Real-world success is close to the text's ending."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

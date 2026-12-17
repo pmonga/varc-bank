@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the sentence the stem points to",
+      "steps": [
+        "The stem's sentence is the last one of the paragraph on radiation and convection, paragraph 6 as read here.",
+        "The air that circles the birds is still cold, but warmer than the even colder feathers; it gives them a little heat and moves off cooler.",
+        "So the first phrase is the cold air that is warmer than the feathers, the second is that air after giving up heat: choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out the wrong air",
+      "steps": [
+        "Choice 2 says the air was warmed by heat from the bodies; the sentence speaks of convection, not radiation.",
+        "Choice 3 speaks of air trapped in the feathers, and choice 4 of air inside the body; the sentence speaks of the outside air moving past.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It credits the air's warmth to heat from the bodies, while the sentence explains convection from the air to the feathers."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The sentence is about the outside air circling the birds, not air held in the feathers."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The sentence never speaks of air inside the body."
+    }
+  ],
+  "check": "Choice 1 reads straight into the sentence: cold air, warmer than the feathers, gives up a little heat and leaves cooler.",
+  "sure": "sure",
   "doubt": null
 }

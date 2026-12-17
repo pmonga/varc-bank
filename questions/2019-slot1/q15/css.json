@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which view on folk the author would be least likely to share.",
+  "kind": "author-agrees",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      4
+    ],
+    "in_our_words": "Folk keeps changing, and change brings tension and dispute; it does not stay uniform."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The words for poise and sameness in choice 1, set against the tension the author names.",
+  "ways": [
+    "test each view against the passage",
+    "find support for the other three"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Democratising is a strong word the passage does not use."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Contradictory sounds negative, though the passage does show folk as both old and new."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Intellectually relevant goes beyond fashion, which is what the passage mainly says."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "far"
     }
   }
 }
