@@ -1,15 +1,15 @@
 {
-  "answer": "32514",
+  "answer": "43512",
   "ways": [
     {
-      "name": "the man, his work, the practical side, the need",
+      "name": "the need, the man, his practical bent, his work",
       "steps": [
-        "3 points back to nothing and draws Johnson's character; 2 needs that character, 5 needs a Johnson already shown, and 1 needs his work on words before it: 3 opens.",
-        "3-2: 2's his character points back to the character 3 has just drawn, common sense raised to genius and plain popular instincts.",
-        "2-5: 5's same Johnson points back to the Johnson just shown and sets the man of practical use beside the man who found comfort in words.",
-        "5-1: 1 restates 5's practical use of language as his practical handling of English (a restating sentence after what it restates); 1's his definitions needs the compiling of 2 before it.",
-        "1-4: 4's practical champion restates 1's practical Johnson and widens to why his age needed such a dictionary, a close.",
-        "So 3, 2, 5, 1, 4."
+        "4 opens: it sets out what readers of the age needed and speaks of a champion with a, not yet named; a man the paragraph has already named four times would not come back as a champion with no name.",
+        "4-3: 3 names him in full, Samuel Johnson, the first naming, and draws him: common sense and plain instincts.",
+        "3-5: 5 gives the stone he kicked at Berkeley, a case of the common sense 3 has just claimed, and its same Johnson ties the case to the man of daily practical words.",
+        "5-1: 1 restates the practical use of 5 as his practical handling of English; 1's his definitions leans on the dictionary 4 has named.",
+        "1-2: 2 closes: the language with many shades in 1 becomes a language of coarse complexity, and his character points back to the man drawn in 3 and 5, so the man and the language meet.",
+        "So 4, 3, 5, 1, 2."
       ],
       "skills": [
         "S-order-sentences",
@@ -22,25 +22,12 @@
       ]
     },
     {
-      "name": "the sixteen one-move orders tried",
+      "name": "our first order weighed against it",
       "steps": [
-        "23514: 2 opens on his character with no character drawn; fails.",
-        "25314: 2 opens, and 3 cuts 5 from 1; fails.",
-        "25134: 2 opens on his character; fails.",
-        "25143: 2 opens on his character; fails.",
-        "35214: 2 cuts 5 from 1, and 2's his character no longer follows 3; fails.",
-        "35124: 1's his definitions comes before any compiling or dictionary is named; fails.",
-        "35142: the same: his definitions before any dictionary; fails.",
-        "53214: 5's same Johnson has no Johnson before it; fails.",
-        "32154: 1's practical handling comes before the claim it restates, and 5 cuts 1 from 4; fails.",
-        "32145: 5 last is cut from 1 and jumps back to Berkeley; fails.",
-        "13254: 1 opens, his definitions with nothing before; fails.",
-        "31254: 1 before 2: his definitions before the compiling; fails.",
-        "32541: 4 cuts 5 from 1; fails.",
-        "43251: survives on links: 4 sets out the age's need, 3 names the man, and 2, 5, 1 follow; it loses only the 1-4 echo.",
-        "34251: 4 cuts 3 from 2, so 2's his character no longer follows the character drawn; fails.",
-        "32451: survives weakly: 4 after 2's compiling gives the need, and 5's same Johnson can still point back; it loses 2-5 and 1-4.",
-        "Two survive on links (43251, 32451); so the order is marked not sure, with 43251 the nearest."
+        "32514 ends on 4, whose champion is brought in with a, as if new, after Johnson has been named and drawn all through.",
+        "In 32514 the inner torment of 2 parts 3's common sense from 5's stone, the case that proves it.",
+        "43512 keeps 5-1 and gains 4-3 (the unnamed champion named) and 3-5 (a claim, then its case); 2's his character still has a character before it.",
+        "So 43512."
       ],
       "skills": [
         "S-order-sentences",
@@ -55,19 +42,23 @@
   ],
   "wrong": [
     {
+      "choice": "32514",
+      "why_wrong": "Our first answer: 4 last brings back a named man as an unnamed champion, and 2 cuts 3's common sense from the stone of 5 that shows it."
+    },
+    {
       "choice": "43251",
-      "why_wrong": "Holds on links, but it ends on the definitions and leaves 4's practical champion cut off from the practical Johnson it restates."
+      "why_wrong": "2 straight after 3 puts the hidden torment between the common sense and the stone that proves it."
     },
     {
-      "choice": "32451",
-      "why_wrong": "4 parts the comfort in words of 2 from 5, whose same Johnson sets the practical man beside it."
+      "choice": "35124",
+      "why_wrong": "1's his definitions comes before any dictionary is named, and 4's champion comes last as if new."
     },
     {
-      "choice": "35142",
-      "why_wrong": "1's his definitions comes before any compiling or dictionary is named."
+      "choice": "34512",
+      "why_wrong": "4 between 3 and 5 parts the claim of common sense from its case, and its unnamed champion follows a man named in full."
     }
   ],
-  "check": "Read in order: the man, his comfort in a language like himself, the same man's practical bent, his practical definitions, and the age that needed such a definer.",
+  "check": "Read in order: the age's need and an unnamed champion, the man named and drawn, the stone that shows his bent, his practical definitions, and a language like the man.",
   "sure": "not sure",
-  "doubt": "Rival 43251 (and, more weakly, 32451): 4 can open by setting out what the age needed, with a champion not yet named, and 3 then names him; 2, 5 and 1 follow as before and 1 closes. The only link this breaks is the echo of practical between 1 and 4, a repeated word, not a pointing word. 32451 keeps all but 2-5, putting the age's need straight after the compiling."
+  "doubt": "Our old answer, 32514: 2's his character can sit straight after 3, which has just drawn that character, and 4 can close by widening to the age that needed such a man. Against it: 4 names its champion with a, the form of a first mention, which fits before the naming in 3, not after it; and 2 then cuts 3's claim of common sense from 5, its case. 2 as a close is the softer link of the key's order, held by the echo of 1's many shades and by his character."
 }

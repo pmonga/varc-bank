@@ -1,11 +1,13 @@
 {
-  "answer": "1",
+  "answer": "3",
   "ways": [
     {
-      "name": "the frame of the whole",
+      "name": "follow where the passage is going",
       "steps": [
-        "Paragraph 1 brings in the subnivium as a vital ecosystem few have heard of; the rest says what it is, what keeps it stable and how a warming climate threatens it.",
-        "Choice 1 covers the whole."
+        "Paragraphs 1 and 2 bring in the space under the snow and why it keeps creatures warm: the ground the rest needs.",
+        "Paragraph 3 ends by turning to what climate change will do to it; paragraph 4 sets out depth and density of snow, and paragraph 5 opens by saying both hang on temperature, so 4 is laid down for 5's case.",
+        "Paragraph 5 gives the effect, a colder and less steady layer as rain falls on snow; paragraph 6 gives what a colder layer does to plants.",
+        "From the end of 3 to the end, the passage is building and showing the effect of a warming climate: choice 3."
       ],
       "skills": [
         "S-main-point"
@@ -18,9 +20,9 @@
     {
       "name": "strike out by faults",
       "steps": [
+        "1 names the opening's hook, an ecosystem few know, but the passage does not stop at making it known; four of its six paragraphs serve the climate case.",
         "2 adds food, which the passage does not give.",
-        "3 covers paragraphs 5 and 6 only.",
-        "4 takes a device of paragraphs 1 and 4 for the aim. 1 stands."
+        "4 takes a device of paragraphs 1 and 4 for the aim. 3 stands."
       ],
       "skills": [
         "S-eliminate"
@@ -32,19 +34,19 @@
   ],
   "wrong": [
     {
-      "choice": "2",
-      "why_wrong": "The passage speaks of shelter and warmth, not food."
+      "choice": "1",
+      "why_wrong": "Our first answer: it fits paragraphs 1 and 2, but the passage turns at the end of 3 and uses 4 to 6 for the climate case; an introduction is the means, not the aim."
     },
     {
-      "choice": "3",
-      "why_wrong": "A large part, but a part: the first half explains what the subnivium is."
+      "choice": "2",
+      "why_wrong": "The passage speaks of shelter and warmth, not food."
     },
     {
       "choice": "4",
       "why_wrong": "The blanket image is a tool to explain, not the purpose."
     }
   ],
-  "check": "The opening line on an ecosystem you have never heard of frames everything after as an introduction.",
-  "sure": "sure",
-  "doubt": null
+  "check": "Paragraph 4's depth and density are there so that paragraph 5 can say temperature acts on them; the passage builds toward the effect of warming, choice 3.",
+  "sure": "not sure",
+  "doubt": "Our old answer, 1: paragraph 1 frames the whole as an ecosystem the reader has never heard of, and paragraphs 2 and 4 explain how it works, which is what introducing it means; climate change can be read as one part of that portrait. Against it: from the end of paragraph 3 every paragraph serves the effect of climate change, and 4's facts are laid down for 5; choice 3's outline is the larger share. A purpose question where the opening and the bulk point two ways."
 }
