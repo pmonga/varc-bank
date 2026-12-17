@@ -27,6 +27,10 @@
  * order (`matched.how` says so); and a paper with no row in the latest run's inventory has its kept page found from what the fetch
  * program kept in earlier runs (`findKeptPages`), with no request.
  *
+ * Note 0052 (the site's page of CAT 2019): each group in its own `ol.ques`, the group's passage the `p` just before that list, outside it
+ * (only `br` between; taken only where the list holds no `p` of its own); and a typed mark in digits alone in one `b`, the words after it
+ * checked as a lettered mark's are (note 0041).
+ *
  * It refuses a paper that is not built, does not pass `check-records.ts --solved`, or is not committed (`paperReady`, as fetch.ts).
  * It never opens our solution or metadata: no answer of ours is compared with the key here.
  */
@@ -54,6 +58,8 @@ const TYPED = /^\s*(\d+)\s*$/;
 const LETTERS = "ABCDEFGHI";
 /** Note 0041: a typed mark in letters, alone in one `b` of the tip (as "CABD", or "C" with that sentence's words after it). */
 const TYPED_LETTERS = /^\s*([A-I]{1,9})\s*$/;
+/** Note 0052: a typed mark in digits, alone in one `b` of the tip (as "2341", or "2" with that sentence's words after it). */
+const TYPED_DIGITS = /^\s*([1-9]{1,9})\s*$/;
 
 // ---- the page -------------------------------------------------------------------------------------------------------------------
 
@@ -108,8 +114,24 @@ function markOf(li: HTMLElement, hasChoices: boolean): TheirMark | null {
   // checked against the sentence it names
   const tl = !hasChoices && bs.length === 1 ? TYPED_LETTERS.exec(bs[0]) : null;
   if (tl) return { letter: null, typed: [...tl[1]].map((x) => String(LETTERS.indexOf(x) + 1)).join(""), words };
+  // note 0052: on a question with no choices, a typed mark in digits in one `b`, the words after it kept and checked in the same way
+  const td = !hasChoices && bs.length === 1 ? TYPED_DIGITS.exec(bs[0]) : null;
+  if (td) return { letter: null, typed: td[1], words };
   const t = TYPED.exec(words);
   return bs.length === 0 && t ? { letter: null, typed: t[1], words } : null;
+}
+
+/** Note 0052: the `p` element just before `el` among its parent's children, with only `br` and blank text between; else null. */
+function pBefore(el: HTMLElement): HTMLElement | null {
+  const sibs = el.parentNode?.childNodes ?? [];
+  for (let i = sibs.indexOf(el) - 1; i >= 0; i--) {
+    const c = sibs[i];
+    if (c instanceof TextNode) { if (c.text.trim() === "") continue; return null; }
+    if (!(c instanceof HTMLElement)) continue;
+    if (tag(c) === "br") continue;
+    return tag(c) === "p" ? c : null;
+  }
+  return null;
 }
 
 /** What one kept page holds, as the reader takes it out (above). Nothing else of the page is kept. */
@@ -118,6 +140,12 @@ export function readKeyPage(html: string): TheirPage {
   const out: TheirPage = { passages: [], questions: [] };
   for (const list of doc.querySelectorAll("ol.ques")) {
     let group: number | null = null;
+    // note 0052: a list that holds no `p` of its own takes the `p` just before it (only `br` between) as its passage, as the site's page
+    // of CAT 2019 sets it; a `p` of direction lines taken so matches none of ours, and its questions are matched among ours that stand alone
+    if (!kids(list).some((c) => tag(c) === "p")) {
+      const before = pBefore(list);
+      if (before) { const n = out.passages.length + 1; out.passages.push({ n, text: lines(before) }); group = n; }
+    }
     for (const c of kids(list)) {
       if (tag(c) === "p") { const n = out.passages.length + 1; out.passages.push({ n, text: lines(c) }); group = n; continue; }
       if (tag(c) !== "li") continue;
