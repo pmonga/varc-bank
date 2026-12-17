@@ -1,0 +1,233 @@
+/**
+ * The proofs of the key's reader and matcher, and of the copy check (the bank's note 0028). Every page and every paper here is made up
+ * (tests/keys_made_up.ts, tests/bank_made_up.ts). No word of a real key page is in this file.
+ */
+import { execFileSync } from "node:child_process";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { afterEach, describe, expect, it } from "vitest";
+import { BAR, MARGIN, matchPaper, readKeyPage, readKeys, type Ours } from "../scripts/pastpapers/read-keys.js";
+import { copyCheck } from "../scripts/pastpapers/check-copy.js";
+import { DIRECTION, PARAS, SLOT, YEAR, fresh, solved } from "./bank_made_up.js";
+import { EXPLANATION, EXPLANATION_WORDS, HEADING, SOUND_PAGE, THEIR_Q1, THEIR_Q2, THEIR_Q3, THEIR_Q4, THEIR_Q5, page } from "./keys_made_up.js";
+
+const made: string[] = [];
+afterEach(() => { for (const root of made.splice(0)) rmSync(root, { recursive: true, force: true }); });
+
+const git = (root: string, ...args: string[]): string => execFileSync("git", args, { cwd: root, encoding: "utf8" });
+/** A made-up git repo in the test's own temporary folder; its made-up name and email are set in that repo only. */
+function repo(root: string): string {
+  made.push(root);
+  git(root, "init", "-q");
+  git(root, "config", "user.name", "made-up tester");
+  git(root, "config", "user.email", "made-up");
+  git(root, "config", "commit.gpgsign", "false");
+  writeFileSync(join(root, ".gitignore"), "past_papers/raw-keys/\n");
+  return root;
+}
+const commitAll = (root: string): void => { git(root, "add", "-A"); git(root, "commit", "-q", "-m", "made-up commit"); };
+/** The kept page of the made-up paper, where the fetch program keeps it, with its row in the kept inventory. */
+function keep(root: string, html: string): void {
+  const d = join(root, "past_papers", "raw-keys");
+  mkdirSync(d, { recursive: true });
+  writeFileSync(join(d, "made-up-page.body"), html);
+  writeFileSync(join(d, "inventory.json"), JSON.stringify({ source: "2iim", rows: [{ year: YEAR, slot: SLOT, page: 1, got: "got", why: null, status: 200, bytes: html.length, file: "made-up-page.body" }] }));
+}
+/** A solved, committed made-up paper whose kept page is `html`. */
+function ready(html: string): string { const root = repo(solved()); keep(root, html); commitAll(root); return root; }
+const keyFile = (root: string): any => JSON.parse(readFileSync(join(root, "past_papers", "keys", `${YEAR}-slot${SLOT}.json`), "utf8"));
+const id = (n: number) => `${YEAR}-s${SLOT}-q0${n}`;
+
+describe("the key's reader and matcher (note 0028)", () => {
+  it("reads only the question, its choices, its passage and the mark; never the other tooltip", () => {
+    const p = readKeyPage(SOUND_PAGE);
+    expect(p.passages.length).toBe(1);
+    expect(p.questions.length).toBe(5);
+    expect(p.questions.map((q) => q.group)).toEqual([1, 1, 1, 1, 1]);
+    expect(p.questions[0].mark).toEqual({ letter: "B", typed: null, words: "to set up a surprise" });
+    expect(p.questions[4].mark).toEqual({ letter: null, typed: "4321", words: "4321" });
+    expect(p.questions[4].sentences.map((s) => s.number)).toEqual([1, 2, 3, 4]);
+    expect(JSON.stringify(p).toLowerCase()).not.toMatch(new RegExp(EXPLANATION_WORDS.join("|")));
+  });
+
+  it("matches a passage and its questions when their order differs from ours, and each choice by its words when their choice order differs", () => {
+    const root = ready(SOUND_PAGE);
+    const r = readKeys({ root, year: YEAR, slot: SLOT });
+    expect(r.code).toBe(0);
+    const k = keyFile(root);
+    expect(k.source).toBe("2iim");
+    expect(k.official).toBe(false);
+    expect(Object.keys(k.questions)).toEqual([1, 2, 3, 4, 5].map(id));
+    // their B (4th of theirs, "D") is our q1's choice 2; their q2's "B" is our choice 2; their q5's "B" is our choice 3
+    expect(k.questions[id(1)].key).toBe("2");
+    expect(k.questions[id(2)].key).toBe("2");
+    expect(k.questions[id(5)].key).toBe("3");
+    expect(k.questions[id(1)].matched.how).toBe("passage then question");
+    expect(k.questions[id(5)].matched.how).toBe("alone");
+    for (const n of [1, 2]) expect(k.questions[id(n)].matched.passage.score).toBeGreaterThanOrEqual(BAR);
+    for (const n of [1, 2, 3, 4, 5]) {
+      const q = k.questions[id(n)];
+      expect(q.why_none).toBeNull();
+      expect(q.matched.question.score).toBeGreaterThanOrEqual(BAR);
+      expect(q.matched.question.margin).toBeGreaterThanOrEqual(MARGIN);
+    }
+  });
+
+  it("rewrites a typed order, and the number of one sentence, into our numbering when their sentences are in another order", () => {
+    const root = ready(SOUND_PAGE);
+    expect(readKeys({ root, year: YEAR, slot: SLOT }).code).toBe(0);
+    const k = keyFile(root);
+    expect(k.questions[id(3)].key).toBe("2413");
+    expect(k.questions[id(4)].key).toBe("3");
+    expect(k.questions[id(3)].matched.sentences.lowest_score).toBeGreaterThanOrEqual(BAR);
+  });
+
+  it("a typed order with a sentence that matches none of ours surely gets no key", () => {
+    const q3 = { ...THEIR_Q3, stem: THEIR_Q3.stem.map((l, i) => (i === 2 ? "2. Walruses hum quietly near frozen harbour lamps at noon." : l)) };
+    const root = ready(page([{ passage: PARAS, questions: [THEIR_Q2, THEIR_Q1, THEIR_Q5, THEIR_Q4, q3] }]));
+    expect(readKeys({ root, year: YEAR, slot: SLOT }).code).toBe(0);
+    const q = keyFile(root).questions[id(3)];
+    expect(q.key).toBeNull();
+    expect(q.why_none).toMatch(/sentence/);
+  });
+
+  it("a question with a weak match gets no key, and its reason", () => {
+    const weak = { ...THEIR_Q5, choices: ["kettles hum", "cups chip", "spoons bend", "saucers crack"], mark: "A" };
+    const root = ready(page([{ passage: PARAS, questions: [THEIR_Q2, THEIR_Q1, weak, THEIR_Q4, THEIR_Q3] }]));
+    expect(readKeys({ root, year: YEAR, slot: SLOT }).code).toBe(0);
+    const q = keyFile(root).questions[id(5)];
+    expect(q.key).toBeNull();
+    expect(q.matched).toBeNull();
+    expect(q.why_none).toMatch(/weak/);
+    expect(keyFile(root).questions[id(1)].key).toBe("2");
+  });
+
+  it("a question with a tied match gets no key, and its reason", () => {
+    const ours: Ours = { passages: [], questions: [
+      { id: "x-q01", passage: null, form: "choice", words: "Which of these birds sings at dawn near the river bank", choices: [{ id: "1", text: "the wren" }, { id: "2", text: "the owl" }], sentences: [] },
+      { id: "x-q02", passage: null, form: "choice", words: "Which of these birds sings at dusk near the river bank", choices: [{ id: "1", text: "the wren" }, { id: "2", text: "the owl" }], sentences: [] },
+    ] };
+    const theirs = readKeyPage(page([{ passage: null, questions: [{ stem: ["Which of these birds sings at noon near the river bank"], choices: ["the owl", "the wren"], mark: "A" }] }]));
+    const m = matchPaper(theirs, ours);
+    for (const q of ["x-q01", "x-q02"]) { expect(m[q].key).toBeNull(); expect(m[q].why_none).toMatch(/tied/); }
+  });
+
+  it("two of their questions matched to one of ours: no key for any of them, listed", () => {
+    const root = ready(page([{ passage: PARAS, questions: [THEIR_Q2, THEIR_Q1, THEIR_Q5, THEIR_Q4, THEIR_Q3, THEIR_Q5] }]));
+    const r = readKeys({ root, year: YEAR, slot: SLOT });
+    expect(r.code).toBe(0);
+    const q = keyFile(root).questions[id(5)];
+    expect(q.key).toBeNull();
+    expect(q.why_none).toMatch(/two/);
+    expect(r.lines.join("\n")).toMatch(/q05: no key/);
+  });
+
+  it("two of their passages matched to one of ours: no key for their questions", () => {
+    const root = ready(page([{ passage: PARAS, questions: [THEIR_Q2] }, { passage: PARAS, questions: [THEIR_Q1] }]));
+    expect(readKeys({ root, year: YEAR, slot: SLOT }).code).toBe(0);
+    for (const n of [1, 2]) { const q = keyFile(root).questions[id(n)]; expect(q.key).toBeNull(); expect(q.why_none).toMatch(/passage/); }
+  });
+
+  it("matches their passages to ours by words when the passages are in another order", () => {
+    const A = ["Owls nest in the hollow trunks of very old oaks across the northern woods every spring season"];
+    const B = ["Barges carry coal and grain slowly down the wide canal toward the southern port each autumn"];
+    const ours: Ours = {
+      passages: [{ id: "x-p1", text: A.join("\n") }, { id: "x-p2", text: B.join("\n") }],
+      questions: [
+        { id: "x-q01", passage: "x-p1", form: "choice", words: "Where do the owls nest", choices: [{ id: "1", text: "in old oaks" }, { id: "2", text: "in barns" }], sentences: [] },
+        { id: "x-q02", passage: "x-p2", form: "choice", words: "Where do the owls nest", choices: [{ id: "1", text: "at the port" }, { id: "2", text: "in old oaks" }], sentences: [] },
+      ],
+    };
+    const theirs = readKeyPage(page([
+      { passage: B, questions: [{ stem: ["Where do the owls nest"], choices: ["in old oaks", "at the port"], mark: "A" }] },
+      { passage: A, questions: [{ stem: ["Where do the owls nest"], choices: ["in barns", "in old oaks"], mark: "B" }] },
+    ]));
+    const m = matchPaper(theirs, ours);
+    expect(m["x-q01"].key).toBe("1");
+    expect(m["x-q02"].key).toBe("2");
+    expect(m["x-q01"].matched!.how).toBe("passage then question");
+  });
+
+  it("the made-up explanation's words are nowhere in the key file or the program's output, and no address or text of theirs is", () => {
+    const root = ready(SOUND_PAGE);
+    const r = readKeys({ root, year: YEAR, slot: SLOT });
+    const file = readFileSync(join(root, "past_papers", "keys", `${YEAR}-slot${SLOT}.json`), "utf8");
+    for (const text of [file.toLowerCase(), r.lines.join("\n").toLowerCase()]) {
+      for (const w of EXPLANATION_WORDS) expect(text).not.toContain(w);
+      expect(text).not.toContain("example.invalid");
+      expect(text).not.toContain("surprise");
+      expect(text).not.toContain("saffron");
+    }
+    expect(EXPLANATION.toLowerCase()).toContain(EXPLANATION_WORDS[0]);
+  });
+
+  it("writes the same bytes on a second run", () => {
+    const root = ready(SOUND_PAGE);
+    readKeys({ root, year: YEAR, slot: SLOT });
+    const a = readFileSync(join(root, "past_papers", "keys", `${YEAR}-slot${SLOT}.json`), "utf8");
+    readKeys({ root, year: YEAR, slot: SLOT });
+    expect(readFileSync(join(root, "past_papers", "keys", `${YEAR}-slot${SLOT}.json`), "utf8")).toBe(a);
+  });
+
+  it("refuses an unsolved paper, and an uncommitted one, and writes nothing", () => {
+    const unsolved = repo(fresh()); keep(unsolved, SOUND_PAGE); commitAll(unsolved);
+    const a = readKeys({ root: unsolved, year: YEAR, slot: SLOT });
+    expect(a.code).toBe(1);
+    expect(a.lines.join("\n")).toMatch(/not solved/);
+    const uncommitted = repo(solved()); keep(uncommitted, SOUND_PAGE);
+    const b = readKeys({ root: uncommitted, year: YEAR, slot: SLOT });
+    expect(b.code).toBe(1);
+    expect(b.lines.join("\n")).toMatch(/not committed/);
+    for (const root of [unsolved, uncommitted]) expect(existsSync(join(root, "past_papers", "keys"))).toBe(false);
+  });
+
+  it("refuses a paper with no kept page", () => {
+    const root = repo(solved()); commitAll(root);
+    const r = readKeys({ root, year: YEAR, slot: SLOT });
+    expect(r.code).toBe(1);
+    expect(r.lines.join("\n")).toMatch(/no kept page/);
+  });
+});
+
+describe("the copy check (note 0028)", () => {
+  const eight = (s: string) => s.split(" ").slice(0, 8).join(" ");
+
+  it("fails on a tracked file that holds eight words in a row of the page, and names the file, never the words", () => {
+    const root = ready(SOUND_PAGE);
+    mkdirSync(join(root, "study"), { recursive: true });
+    writeFileSync(join(root, "study", "notes.md"), `A note of ours. ${eight(HEADING)} and more.\n`);
+    commitAll(root);
+    const r = copyCheck(root);
+    expect(r.code).toBe(1);
+    expect(r.problems).toEqual([expect.stringContaining("study/notes.md")]);
+    expect(r.problems.join("\n").toLowerCase()).not.toContain("tortoise");
+  });
+
+  it("passes when the same eight words are also in the paper's read file", () => {
+    const root = ready(SOUND_PAGE);
+    writeFileSync(join(root, "study", "notes.md"), `A note of ours. ${eight(PARAS[0])} and more.\n`);
+    commitAll(root);
+    expect(copyCheck(root)).toMatchObject({ code: 0, problems: [] });
+  });
+
+  it("passes when the eight words are in the read file's direction line (the paper's own words, kept apart from the passage's text)", () => {
+    const root = ready(page([{ passage: [DIRECTION, ...PARAS], questions: [THEIR_Q2, THEIR_Q1, THEIR_Q5, THEIR_Q4, THEIR_Q3] }]));
+    writeFileSync(join(root, "study", "notes.md"), `A note of ours. ${eight(DIRECTION)} and more.\n`);
+    commitAll(root);
+    expect(copyCheck(root)).toMatchObject({ code: 0, problems: [] });
+  });
+
+  it("does not look at a file that is not tracked, nor at past_papers/read", () => {
+    const root = ready(SOUND_PAGE);
+    writeFileSync(join(root, "loose.md"), `${HEADING}\n`);
+    expect(copyCheck(root).code).toBe(0);
+  });
+
+  it("says so and ends with 0 where the kept key pages are missing", () => {
+    const root = repo(solved()); commitAll(root);
+    const r = copyCheck(root);
+    expect(r.code).toBe(0);
+    expect(r.message).toMatch(/no kept key pages/);
+  });
+});
