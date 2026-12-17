@@ -5,17 +5,17 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "The four sentences: one defines the device, one says how a phone reads its signal and distance, one gives a shop's use of it, one lists the many trades now using it."
+    "in_our_words": "The four sentences: one defines the device, one says how a phone reads its signal and distance, one lists the many trades now using it to track and reach customers, one gives a shop doing both."
   },
-  "entry_point": "The sentence that defines the device must open; the one that names it as already known can only come late.",
+  "entry_point": "The sentence that defines the device must open; then ask whether the shop case shows the claim of use or follows from it.",
   "ways": [
-    "definition first, then the chain",
+    "definition, working, uses, a case",
     "test the two closes"
   ],
   "traps": [
     {
-      "choice": "4312",
-      "why_tempting": "The list of trades also points back to the devices and could follow the account of how they work."
+      "choice": "4321",
+      "why_tempting": "The shop's judging of nearness follows straight from the distance reading, and the list of trades can read as a widening close; our first solve chose it."
     },
     {
       "choice": "4231",
@@ -23,11 +23,11 @@
     }
   ],
   "measures": {
-    "steps": 4,
+    "steps": 5,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "4312",
-      "closeness": "near"
+      "choice": "4321",
+      "closeness": "very near"
     }
   }
 }

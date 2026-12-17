@@ -1,13 +1,13 @@
 {
-  "answer": "2",
+  "answer": "4",
   "ways": [
     {
-      "name": "find the paragraph's claim",
+      "name": "find the paragraph's frame",
       "steps": [
-        "Paragraph 4 says technologies, as settings, shape those within them, like laws and customs.",
-        "Its central claim is that each of these favours some sides of human nature over others, and so stands for its people.",
-        "The examples (property, parental care, the car) illustrate it.",
-        "Choice 2 holds that claim: technology favours some sides of human nature, as laws and customs do."
+        "Paragraph 4 says technologies, as settings, shape those in them, and so are like laws and customs.",
+        "It then names all three together as institutions, and says what they share: each stands for its people by favouring some sides of their nature.",
+        "The examples (property, parental care, the car) show that shared work, one for each kind.",
+        "The argument is a likeness of kind: technology belongs with laws and customs as institutions. Choice 4 says that and adds nothing the paragraph lacks. Choose 4."
       ],
       "skills": [
         "S-main-point",
@@ -19,12 +19,12 @@
       ]
     },
     {
-      "name": "strike the parts",
+      "name": "strike the faults",
       "steps": [
-        "Choice 1 says they are unlike: against the paragraph.",
+        "Choice 1 stresses that they are unlike: against the paragraph.",
         "Choice 3 is one example.",
-        "Choice 4 keeps only the likeness and drops what they have in common: favouring some sides of human nature.",
-        "Choice 2 is left."
+        "Choice 2 keeps the favouring of some sides of human nature but adds that technology does it as well as laws and customs do: a measure of degree the paragraph never gives.",
+        "Choice 4 is left."
       ],
       "skills": [
         "S-eliminate",
@@ -42,15 +42,15 @@
       "why_wrong": "It stresses unlikeness, while the paragraph stresses likeness."
     },
     {
-      "choice": "3",
-      "why_wrong": "It is the paragraph's example, not its point."
+      "choice": "2",
+      "why_wrong": "Our first answer. It holds the shared work of favouring some sides of human nature, but claims technology does it to the same effect as laws and customs; the paragraph compares them in kind and never rates how well each does it."
     },
     {
-      "choice": "4",
-      "why_wrong": "It keeps the comparison but not the claim about favouring sides of human nature that the comparison serves."
+      "choice": "3",
+      "why_wrong": "It is the paragraph's example, not its point."
     }
   ],
-  "check": "The examples all show an institution favouring one human interest; the summary must name that, as choice 2 does.",
+  "check": "The paragraph opens on the likeness, names all three as institutions, and gives one example for each; choice 4 holds that likeness and claims no more.",
   "sure": "not sure",
-  "doubt": "The rival is choice 4. The paragraph's first move is to set technology beside laws and customs as alike institutions, and choice 4 says just that with no addition, while choice 2 adds that technology does it as effectively, a measure the paragraph never gives. Ours rests on the shared work of favouring some sides of human nature being the paragraph's point."
+  "doubt": "Our first answer was choice 2. Its case: the paragraph's weight lies on what the three share, favouring some sides of human nature, and choice 4 leaves that out. It is weaker because choice 2 adds a claim of equal effect that the paragraph never makes, while choice 4, though thin, is true to it."
 }

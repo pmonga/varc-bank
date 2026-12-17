@@ -1,14 +1,14 @@
 {
-  "answer": "1243",
+  "answer": "2143",
   "ways": [
     {
-      "name": "finding, cause, counter-view, reply",
+      "name": "claim, case, counter-view, reply",
       "steps": [
-        "1 opens with a finding: leaders now place offices with commutes in mind, since their best inventors lost most when commutes grew.",
-        "2 explains that finding: short commutes mean more office time and face-to-face work, and less strain. 1 then 2.",
-        "4 brings in another reading of the same link: some take it as a case for working from home. It needs the link already set out.",
-        "3 answers 4 with this is not always so: remote work does not by itself bring creativity. 4 then 3.",
-        "So 1243."
+        "2 states the general claim: short commutes help new ideas, by more office time, more working face to face and less strain. It needs nothing before it.",
+        "1 gives the case: some leaders now choose where offices go for that reason, since their best inventors lost most when commutes grew. 2 then 1.",
+        "1 ends on long commutes and lost output; 4 opens by naming that very link and reading it another way, as a case for working from home. 1 then 4.",
+        "3 answers 4: that does not always hold, since remote work does not by itself bring new ideas. 4 then 3.",
+        "So 2143."
       ],
       "skills": [
         "S-order-sentences",
@@ -20,11 +20,11 @@
       ]
     },
     {
-      "name": "fix the firm pair",
+      "name": "fix the firm pairs",
       "steps": [
         "3 begins by denying a claim; the only claim it can deny is 4's case for home working: 4 then 3.",
-        "4 speaks of the link as known, so it cannot open; 1 gives the link with its evidence, so 1 opens.",
-        "That leaves 2: it explains 1's finding and is placed after it: 1243."
+        "4 speaks of the link between long commutes and output as already shown; only 1 shows it, in its last words: 1 then 4.",
+        "2 cannot sit between 1 and 4 without parting that link, and after 3 it would bring the case for the office back once it is answered; it opens: 2143."
       ],
       "skills": [
         "S-order-sentences",
@@ -38,15 +38,15 @@
   ],
   "wrong": [
     {
-      "choice": "1432",
-      "why_wrong": "It puts the cause of the commute effect after the reply on home working, far from the finding it explains."
+      "choice": "1243",
+      "why_wrong": "Our first answer. 2 does explain 1's finding, but set between 1 and 4 it parts 4's reference to the link from the words in 1 that give it."
     },
     {
-      "choice": "2143",
-      "why_wrong": "2 states a cause before the finding it explains, so the paragraph opens on an answer to a question not yet raised."
+      "choice": "1432",
+      "why_wrong": "It keeps 1, 4 and 3 linked, but leaves the general claim to the end, after 3 has already answered the home-working view."
     }
   ],
-  "check": "Read 1243: the finding, why shorter commutes help, the home-working reading of it, and the reply that office contact still matters.",
+  "check": "Read 2143: why short commutes help, the leaders and the inventors who lost most to long commutes, the home-working reading of that link, and the reply that office contact still matters.",
   "sure": "not sure",
-  "doubt": "The rival order is 1432. There 4 follows 1 at once (the link just shown), 3 rejects the home-working view, and 2 closes by saying why short commutes and office time aid new ideas, which rounds off 3's point on chats in the office. Both orders keep 1 first and 4 before 3; ours rests on 2 explaining 1's finding straight away."
+  "doubt": "Our first answer was 1243. Its case: 1 is a finding and 2 explains it at once, so 1 opens. It is weaker because 4 points back to a link between long commutes and output, which 1 states in its last words, so 1 and 4 belong side by side. A second rival is 1432, where 2 closes after 3's word on office talk; it keeps the same links but ends on a claim already answered."
 }

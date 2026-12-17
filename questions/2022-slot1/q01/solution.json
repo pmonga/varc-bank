@@ -1,31 +1,31 @@
 {
-  "answer": "3",
+  "answer": "2",
   "ways": [
     {
-      "name": "link to what follows",
+      "name": "follow the run of reasons",
       "steps": [
-        "The sentence names a reason couples marry in secret: escaping the strain of a big event.",
-        "Look at what follows each gap. After gap 3 comes a therapist whose practice deals with wedding stress, saying secret weddings are on the rise.",
-        "A writer brings in a stress expert right after naming stress as a draw; the sentence sets her up.",
-        "Gap 2 is followed by an add-on reason that already closes the list of causes, and gap 4 sits inside the therapist's own speech, where the sentence's own quote marks would clash.",
-        "So gap 3."
+        "The sentence gives one reason couples marry in secret: it spares them the strain of a big day.",
+        "Before gap 2 the piece gives its first reasons, health and money, and says it is no surprise that few want to send invites.",
+        "After gap 2 comes a line that opens with Plus and says a celebrity fashion cannot hurt: a light, last addition to a list of reasons.",
+        "A main reason belongs in the list before that last, lighter add-on, not after it.",
+        "After gap 3 the therapist says secret weddings are growing more common, which takes up the celebrity line's word on the fashion; the sentence at gap 3 would cut that link. So gap 2."
       ],
       "skills": [
         "S-place-sentence",
         "S-sentence-links"
       ],
       "knowledge": [
-        "K-paragraph-roles",
-        "K-reference-words"
+        "K-signal-words",
+        "K-paragraph-roles"
       ]
     },
     {
       "name": "try each gap",
       "steps": [
-        "Gap 1: the next line turns to what couples do instead of a big party; the sentence would speak of the secret choice before it is named. Out.",
-        "Gap 2: possible as one more reason, but the line on celebrities then adds a second loose reason and the expert arrives with no lead-in.",
-        "Gap 4: inside a quoted speech; the sentence is the writer's voice, with its own double quotes. Out.",
-        "Gap 3 joins the reasons to the expert on stress. Keep 3."
+        "Gap 1: the secret ceremony is first named in the next line, so a line on its appeal cannot come before it. Out.",
+        "Gap 3: the sentence would bring a main reason back after the list has been capped, and would part the fashion from the therapist's word that the trend is growing. Out.",
+        "Gap 4: it sits inside the therapist's quoted words, while the sentence is in the writer's voice. Out.",
+        "Gap 2: health and money, then the strain of the day, then the celebrity add-on, then the expert on the trend. Keep 2."
       ],
       "skills": [
         "S-place-sentence",
@@ -43,15 +43,15 @@
       "why_wrong": "The secret ceremony is first named only in the next line, so a line on the appeal of marrying in secret cannot come before it."
     },
     {
-      "choice": "2",
-      "why_wrong": "It can sit among the reasons, but then the expert on wedding stress comes in with nothing that leads to her, and the line on celebrities already adds the last reason."
+      "choice": "3",
+      "why_wrong": "Our first answer. It leans on the therapist's practice dealing with wedding stress, but the therapist's first words are on the trend growing, which follows the celebrity fashion; and a main reason placed after the Plus line comes back to the list once it is capped."
     },
     {
       "choice": "4",
-      "why_wrong": "That gap is inside the therapist's words; the sentence speaks in the writer's voice and carries its own double quotes."
+      "why_wrong": "That gap is inside the therapist's words; the sentence speaks in the writer's voice and carries its own quote marks."
     }
   ],
-  "check": "Read with the sentence in gap 3: reasons of money and health, the celebrity fashion, then the stress the couple avoids, then the stress therapist confirming the trend. Each step leads to the next.",
+  "check": "Read with the sentence in gap 2: health and money, the strain of a big day, the celebrity add-on, then the therapist on the trend. Each step leads to the next.",
   "sure": "not sure",
-  "doubt": "The rival is gap 2. There the sentence joins the run of reasons (health, money, stress) and the word that adds the celebrity reason then caps the list; the expert's line on the trend can follow the celebrity fashion directly. Our gap 3 rests on the sentence leading into the stress therapist; both gaps read well."
+  "doubt": "Our first answer was gap 3. Its case: the sentence names stress, and the expert brought in next runs a practice on wedding stress, so the sentence sets her up. It is weaker because her own words speak of the trend and of the spotlight, not of anxiety, and the Plus line reads as the last of the reasons."
 }

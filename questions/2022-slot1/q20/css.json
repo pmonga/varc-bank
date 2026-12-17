@@ -5,12 +5,12 @@
     "paragraphs": [
       4
     ],
-    "in_our_words": "Technologies, like laws and customs, shape and stand for those who live under them by favouring certain sides of their nature."
+    "in_our_words": "Technologies, like laws and customs, are institutions that shape and stand for those who live under them by favouring certain sides of their nature."
   },
-  "entry_point": "Find the general claim the three examples serve.",
+  "entry_point": "Find the likeness the paragraph draws, and test each choice for a claim the paragraph never makes.",
   "ways": [
-    "find the paragraph's claim",
-    "strike the parts"
+    "find the paragraph's frame",
+    "strike the faults"
   ],
   "traps": [
     {
@@ -18,19 +18,19 @@
       "why_tempting": "It uses the word comparable from the paragraph."
     },
     {
-      "choice": "3",
-      "why_tempting": "It is stated in the paragraph."
+      "choice": "2",
+      "why_tempting": "It holds the shared work of favouring some sides of human nature, with an added measure that is easy to pass over; our first solve chose it."
     },
     {
-      "choice": "4",
-      "why_tempting": "It is the likeness the paragraph opens with, stated without addition."
+      "choice": "3",
+      "why_tempting": "It is stated in the paragraph."
     }
   ],
   "measures": {
     "steps": 4,
     "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": "4",
+      "choice": "2",
       "closeness": "very near"
     }
   }
