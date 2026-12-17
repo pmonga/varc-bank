@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **17 Dec 2026, 23:31 IST. The 9 differing answers of 2023 read again (note 0059), and the 2017/2018 typed-question mend done (0060); both merged and checked.** All checks pass (224 tests); my count from the files is the same.
+  - 2023: 5 persuaded by the key, 4 not (2023-1 q05; 2023-2 q19, q21, q22), listed for a person. I read all 9 with my own answer first. I reach the key on 4 of the 5 persuaded; on 2023-1 q21 I would hold our first answer, so it goes on the person list too. The 4 not persuaded truly argue.
+  - **All keyed papers: 450 validated, 33 differ, 6 without a key.** 2022's 11 differs go next (0065, sent).
+  - 0060: all 28 typed questions of 2017 and 2018 now read whole in a trial build; nothing solved changed.
+  - **One slip, reported by the agent itself:** in 0060 it ran a tool from outside the repo once, so npm downloaded its own copy of that tool. No paper site was touched and the results were rerun with the repo's copy. Against the bank's rule; harmless here. The next note forbids it in words.
+  - **For a person so far: 11 questions:** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-1 q21, 2023-2 q19, 2023-2 q21, 2023-2 q22.
+
 - **17 Dec 2026, 23:17 IST. CAT 2019 slot 2 is solved (note 0056) and its key page kept (0057); both checked.** 34 questions: 29 sure, 5 not sure (q17, q18, q19, q29, q33); each names its rival and its case. I read 12 with my own answer first and agree with all 12. All checks pass (209 tests). 3 requests, all fine (36 of the allowed 80). **20 papers of 24 solved; all of 2019 is done** (2017 to 2019 had two slots each). Its key is read in 0058 (running).
   - Next, as you asked on 17 Dec (7:34 pm): the mend for the 2017/2018 typed questions first (0060: 9 questions whose sentences the build misreads, 5 of which the check did not catch). Then CAT 2018 slot 1 solved and keyed (0061 to 0063).
 

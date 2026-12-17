@@ -1,5 +1,28 @@
 # The supervisor's state
 
+**Written:** Thu 17 Dec 2026, 23:31 IST, round 52.
+
+- **Head of `main` last reviewed:** `10c167c` (0060). **Sound.** Also `fdef941` (0059). **Sound.**
+  - 0059 files: only the 9 question folders of 2023, `checks/2023-slot1/order-pairs.json`, three 2023 key-compare files, BANK_STATUS. No code, test, passages, raw, study or protected change; no request.
+  - 0060 files: records.ts (sentencesOf: `^\s*(\d{1,2})\s*[.:)]\s*(.*\S)`; "l" as 1 only where no 1 and a 2), check-records.ts (typed < 4 fails), tests/bank.test.ts (+15, 209→224; one old gap test mended "2)"→"2-", same failure asserted), BANK_STATUS. Read whole. No data file changed. Package files same.
+  - Ran in my copy on `10c167c`: types 0; 224 tests; check.ts 0; check-copy 0; check-records --solved 0 for all 20 papers.
+  - My count: validated 450 (394 sure, 56 not sure); agree 467; differ 33; no key 6. Matches 0059's report.
+  - **My read of 2023's 9, answer first:** reach the key on 2023-1 q07, q24; 2023-2 q12; 2023-3 q12. **2023-1 q21 (persuaded): I lean our first answer (1)**; added to the person list. Not persuaded: q05 and 2023-2 q19 I lean the key mildly; 2023-2 q21, q22 I lean ours. All truly argue. 0 to change by note.
+  - **0060 slip (agent's own report):** ran `npx tsx` from its scratch folder; npm downloaded tsx 4.23.16 and ran it. Breaks CLAUDE.md "never run a file not in this repo"; no paper site; rerun with repo's tsx. Not section 11. Rule 2 of 0065 forbids it; put the same line in every note from now.
+  - Low: the 0060 label regex allows no space after the mark, so a typed line like "3.5 million" would read as a sentence. 0 such in 2017–2025 (proof and scratch builds). Watch only.
+- **Sent round 52:** **0065** (2022 differs re-read, copy of 0059; 11: 2022-1 q01 q06 q09 q11 q20 q24; 2022-2 q13; 2022-3 q01 q11 q20 q22; 5 sure; orders 2022-1 q11, 2022-3 q01 q22; place 2022-1 q01 q24, 2022-3 q11; rule 2: tools only from the repo).
+- **Queue (round 52):** 0061 (running since 23:26 IST), 0062, 0063, 0064, 0065.
+- **On 0061 merge look for:** as 0056 (round 44); read 8 + every not sure + every order, answer first (`~/scratch-varc/r41/show.sh`); typed sentences 4/5 each (2018-1: q02 4, q04 5, q20 4, q21 4, q22 5, q27 5, q28 4).
+- **On 0062, 0063 merge look for:** as 0057/0058: 0062 only BANK_STATUS, raw-keys tracked 0, ≤ 39 of 80 requests; 0063 only 2018-1 key file, metadata, compare, BANK_STATUS; my count after.
+- **On 0064 merge look for:** read-keys.ts diff whole (rule by position, not words; bar 0.8 / margin 0.2 untouched); test added, fail-before named; sha256 of every other key file same; only formerly unkeyed entries changed; metadata only of newly keyed; my count after.
+- **On 0065 merge look for:** as 0059: only the 11 folders + 2022 pairs (orders persuaded only) + compare + BANK_STATUS; none validated; read all 11, answer first (`~/scratch-varc/r48/showp.sh <bank> <paper> <q>`); no tool outside the repo. Then send 2021 differs (3: 2021-1 q14 q21; 2021-3 q03), then 2020 (5: 2020-1 q01 q12; 2020-2 q09 q15; 2020-3 q23), then 2019 (2019-1 q09 q20; 2019-2 q30 q33).
+- **Next notes:** solve 2018-2 (+ page + key) after I read 0061; then 2017-1 (tell it: p2 para 5 ends without a stop, as read; decided round 49), 2017-2. BANK_STATUS double 0039 line (low). Add the "tools only from the repo" rule to each.
+- **For a person so far (11):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-1 q21, 2023-2 q19, 2023-2 q21, 2023-2 q22.
+- **Open with the owner:** none of mine.
+
+## Earlier rounds
+
+- **Round 51 (23:24 IST):**
 **Written:** Thu 17 Dec 2026, 23:24 IST, round 51.
 
 - **Head of `main` last reviewed:** `274c49a` (0058, the 2iim key of 2019-2). **Sound.**
@@ -18,8 +41,6 @@
 - **Next notes:** solve 2018-2 (+ page + key) after I read 0061; then 2017-1 (tell it: p2 para 5 ends without a stop, as read; decided round 49), 2017-2. 2022 differs after I read 0059. BANK_STATUS double 0039 line (low).
 - **For a person so far (from re-reads):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14.
 - **Open with the owner:** none of mine.
-
-## Earlier rounds
 
 - **Round 50 (23:16 IST):**
 **Written:** Thu 17 Dec 2026, 23:16 IST, round 50.

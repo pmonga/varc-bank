@@ -624,3 +624,14 @@ One short entry for each round, newest last.
 - 2019-2 q17, q18 have no key: their page sets the typed direction line apart (0052's shape). It will come again in 2018/2017, where typed questions are many.
 - Sent **0064** (the key reader reads a direction line set apart, by a closed rule of place, test first; bar and margin unchanged; only unkeyed entries of 2019-2, and 2018-1 if 0063 is merged, may change; then key.ts and key-compare for those).
 - Queue: 0059 (running), 0060, 0061, 0062, 0063, 0064.
+
+## Round 52 — Thu 17 Dec 2026, 23:28–23:31 IST
+
+- New: reports on 0059 (merged `fdef941`) and 0060 (merged `10c167c`). Agent on 0061 (since 23:26). No new owner entry.
+- **Merges reviewed: `fdef941` (0059, the 9 differs of 2023 read again) and `10c167c` (0060, typed sentences read whole). Sound.** 0059: only the 9 folders, one pairs file, three compare files, BANK_STATUS; no request. 0060: records.ts, check-records.ts, one test file, BANK_STATUS, read whole: a closed rule, no meaning judged; tests 209→224, only added, one mended (same failure asserted), none loosened; no data file changed.
+- Ran in my copy on `10c167c`: types pass; `npm test` 224 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 20 papers.
+- My count: 450 validated, 467 agree, 33 differ, 6 no key. Matches.
+- Read all 9 of 2023 myself, my answer first. I reach the key on 4 of the 5 persuaded; 2023-1 q21 I would hold our first answer: added to the person list. The 4 not persuaded truly argue. Each persuaded names a thing in the passage. 0 to change.
+- 0060's agent ran `npx tsx` once from outside the repo, so npm downloaded its own tsx (its own report). Against `CLAUDE.md`; no paper site; rerun with the repo's tool. Not section 11. In `for-owner.md`; 0065 forbids it in words, and so will each note after.
+- Sent **0065** (the 11 differs of 2022, as 0059).
+- Queue: 0061 (running), 0062, 0063, 0064, 0065.
