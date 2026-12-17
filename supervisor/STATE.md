@@ -1,5 +1,21 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 03:08 IST, round 76.
+
+- **Head of `main` last reviewed:** `0b66d61` (0090, the two page mends). **Sound.**
+  - Diff from `01845e5`: only `docs/For_the_reader.md` (3 lines), `tests/for-the-reader.test.ts` (+1 test, counts lone questions with direction null and needs that number on the page's `text` line), BANK_STATUS. No skip/only/todo, no address, no secret, no record/code/package/protected change; no request.
+  - Ran in my copy on `0b66d61`: types 0; 279 tests; check.ts 0; `scripts/pastpapers/check-copy.ts` 0 (trivially: no raw-keys in my copy; path is pastpapers/, not bank/); check-notes 0; lists --check 0; for-a-person --check 0; check-records --solved 0 for all 24 papers.
+  - My count: 204 lone questions, 6 with direction set: as the page says (198).
+- **Queue (round 76):** empty. **The agent is idle** since 02:56 IST, waiting on the planning chat: the lists (for-owner Open 02:36) and the learning-note shape (Open 02:58). Said in for-owner Taken in 03:08.
+- **Next notes, when from-owner answers:** lists decided -> note mending records to decided ids (139 if as proposed) and skills.md/knowledge.md (+ docs/For_the_reader.md section 8 line on lists). Shape stands -> learning notes in batches (a few skills a note), with whatever changes it rules; mend the 0089 slip (mistake "borrows a word" points to ex3 choice 4 whose line says "outside the text") in the first batch. BANK_STATUS double 0039 line (low; fold into a later note). Any future fetch note's gate names check-copy.
+- **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
+- **Open with the owner:** the lists (02:36 IST); the learning-note shape (02:58 IST).
+
+## Earlier rounds
+
+- **Round 75 (02:58 IST):**
+# The supervisor's state
+
 **Written:** Fri 18 Dec 2026, 02:58 IST, round 75.
 
 - **Head of `main` last reviewed:** `01845e5` (0089, the learning-note sample). **Sound.**
@@ -13,7 +29,7 @@
 - **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
 - **Open with the owner:** the lists (02:36 IST); the learning-note shape (02:58 IST).
 
-## Earlier rounds
+
 
 - **Round 74 (02:51 IST):**
 **Written:** Fri 18 Dec 2026, 02:51 IST, round 74.

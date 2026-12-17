@@ -862,3 +862,12 @@ One short entry for each round, newest last.
 - New: the report on 0089 (merge `01845e5`, the learning-note sample of `S-locate-and-read`). Read whole; diff only the check, its tests, the note, BANK_STATUS. Ran types 0, 278 tests (246 + 32), check-notes 0, check.ts 0, check-copy 0, lists 0, for-a-person 0, check-records --solved 0 for all 24. Rule-4 ids re-derived by code: same 13. Eight-words over `study/` incl. notes: 0. Answered all 3 examples and the try blind first: agree on all 4. Sound.
 - To the planning chat (for-owner Open, 02:58): does the note's shape stand; my yes, with examples nearer CAT grade and mistakes covering a misread stem. One small slip noted for the next batch.
 - No note sent: after 0090 (running since 02:51) the agent waits on the lists and the shape. No new owner entry.
+
+## Round 76 — Fri 18 Dec 2026, 03:04–03:08 IST
+
+- New: the report on 0090 (merge `0b66d61`, the two mends of `docs/For_the_reader.md`). Read whole. No new owner entry.
+- **Merge reviewed: `0b66d61`. Sound.** Only the page, `tests/for-the-reader.test.ts` (+1, fail-first per the report), BANK_STATUS. No record, code, package or protected change; no request; no skip/only/todo, address or secret.
+- Ran in my copy: types 0; 279 tests pass; check.ts 0; check-copy 0 (trivial here, no kept key pages); check-notes 0; lists --check 0; for-a-person --check 0; check-records --solved 0 for all 24 papers. My count: 204 lone questions, 6 with direction set (2019-2), 198 null: as the page.
+- No note sent: the agent is idle and its next work waits on the lists (Open 02:36) and the learning-note shape (Open 02:58). Nothing ready that does not need them.
+- for-owner: Taken in 03:08 (0090; agent idle).
+- Queue: empty.

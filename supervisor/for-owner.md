@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 03:08 IST. The two mends of the page for the product's reader are in (note 0090, merged and checked). No record changed.** All checks pass (279 tests, up 1).
+  - The page now says plainly that 198 of the 204 questions that stand alone keep the paper's direction line at the head of `text` (the other 6, all 2019 slot 2, set it apart), and that `text` is shown whole. My own count is the same. A test fails if that number leaves the page.
+  - It now says the shape of the records stands (your word of 17 Dec), not a draft.
+  - **The agent is idle now.** Its next work waits on your two Open questions: the lists (02:36 IST) and the learning-note shape (02:58 IST). Nothing else is ready that does not need them.
+
 - **18 Dec 2026, 02:44 IST. The page for the product's reader is in (note 0087), and the list for a person by code (note 0088). Both merged and checked.** All checks pass (246 tests, up 8).
   - `docs/For_the_reader.md`: every field of every record (176 paths), what it means, its values with counts, and which statuses may be shown ("validated" as settled; "solved" not; the key never official). What a student sees and passages word for word are written as open. A test fails if a field is left off the page.
   - Two things on it are not right for a reader; sent **0090** to mend them, no record changes: (1) a question that stands alone keeps the paper's direction line inside its `text` (198 of 204); the page will say so plainly. (2) It calls the record's shape a draft; you decided it on 17 Dec ("keep it"); the page will say it stands.
