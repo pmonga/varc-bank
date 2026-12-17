@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 00:38 IST, round 59.
+
+- **Head of `main` last reviewed:** `4a6e327` (0069, the 3 differs of 2021 read again). **Sound.**
+  - Files: only the 3 question folders (2021-1 q14 metadata/solution/css; 2021-1 q21, 2021-3 q03 metadata/solution), the two compare files (2021-1, 2021-3), BANK_STATUS. No code, test, config, package, passages, study, raw or protected change. No request; no explanation or key page opened (report).
+  - All 3: status solved, not sure, review entry note 0069; none validated. q14 persuaded (answer = key 1, agrees_with_ours true, version 3); q21, q03 not persuaded.
+  - Ran in my copy on `4a6e327`: types 0; 227 tests; check.ts 0; check-copy 0; check-records --solved 0 for all 22 papers (ids as `2021-1`).
+  - My count: validated 510 (444 sure, 66 not sure); agree 533; differ 36; no key 5. Matches the report.
+  - **My read, answer first:** q14 I reach the key (1 states the passage's hedged hypothesis as fact; the record names that). q21 I lean the key mildly. q03 I lean ours. 0 to change.
+- **Sent round 59:** **0075** (2018 differs, copy of 0074: 2018-1 q01 q04 q22 q28; 2018-2 q17 q25 q27 q28; all typed: summary 1, odd-one-out 4, orders 3; stops if 0074 not on main).
+- **Queue (round 59):** 0070 (running since 00:29 IST), 0071, 0072, 0073, 0074, 0075.
+- **On 0070 merge look for:** as 0066; 2017-1 typed 7 all 5 sentences; order pairs of 4 orders, 16 rivals each; read 8 + every not sure + every order, answer first (`~/scratch-varc/r41/show.sh <bank> 2017-slot1 qNN`).
+- **On 0071, 0072:** as 0067/0068 (count: `node ~/scratch-varc/r33/count.js ~/dev/varc-bank`; check-records takes `--paper 2017-1`). **On 0073:** as 0069, 5 folders. **On 0074:** as 0069, 5 folders; 2019-2 pairs file only if q18 persuaded. **On 0075:** as 0069, 8 folders; 2018 pairs files only for persuaded orders; read all 8 answer first (`~/scratch-varc/r48/showp.sh`).
+- **Next notes:** 2017-2 solve (+ page + key; build first in scratch for its numbers), then 2017-1 and 2017-2 differs. Then step 5 (the lists proposal) once all 24 solved. No-key left (5: 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21) for a later look or a person. BANK_STATUS double 0039 line (low).
+- **For a person so far (19):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-1 q21, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03.
+- **Open with the owner:** none of mine.
+
+## Earlier rounds
+
+- **Round 58 (00:30 IST):**
 **Written:** Fri 18 Dec 2026, 00:30 IST, round 58.
 
 - **Head of `main` last reviewed:** `2ce597c` (0068, the 2iim key of 2018-2). **Sound.** Also `836f8af` (0067): diff is BANK_STATUS only; report: 3 requests, one host (`online.2iim.com`), 200s, 42 of 80 across runs; raw-keys tracked 0; set-cookie 0.
@@ -16,7 +35,6 @@
 - **For a person so far (17):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-1 q21, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22.
 - **Open with the owner:** none of mine.
 
-## Earlier rounds
 
 - **Round 57 (00:22 IST):**
 **Written:** Fri 18 Dec 2026, 00:22 IST, round 57.
