@@ -1,6 +1,23 @@
 # The supervisor's state
 
-**Written:** Thu 17 Dec 2026, 21:42 IST, round 39.
+**Written:** Thu 17 Dec 2026, 21:50 IST, round 40.
+
+- **Head of `main` last reviewed:** `aec1c4b` (0046, the 2iim key of 2020-2 read, into records, compared). **Sound.** Files: key file 2020-slot2, 25 metadata.json of 2020-2 (key fields only; q10 unchanged), compare file, BANK_STATUS. No code, config, test, package, .gitignore, passages, study, raw or protected change. Key file holds no site text (only why_none, our words). raw-keys tracked 0.
+  - Ran in my copy on `aec1c4b`: types; 190 tests; check.ts 0; check-copy 0; `check-records --paper <y>-<s> --solved` 0 for all 17 papers; 8-word runs 2020-slot2 0 (`node ~/scratch-varc/runs.js ~/dev/varc-bank 2020-slot2`).
+  - My count (`~/scratch-varc/r33/count.js`): validated 321; agree 370; differ 40 (18 sure, 22 not sure); no key 2 (2020-1 q21, 2020-2 q10). Matches the report.
+  - 2020-2 differs: q09 (typed, ours 5, key 4, not sure), q15 (ours 1, key 4, sure). Join the differs waiting on the planning chat's yes to re-read.
+  - **Decided (owner's to overrule):** 2020-2 q10 stays without a key (page labels two sentences B.); no hand keying, no reader mend. In for-owner.
+- **Queue (round 40):** 0047 (running since 21:41 IST), 0048, 0049.
+- **On 0047 merge look for:** as 0042; read 8 (q02,05,08,11,14,17,20,23) + every not sure + the orders, answer first.
+- **On 0048 merge look for:** only BANK_STATUS; raw-keys tracked 0; across runs ≤ 30 of 80.
+- **On 0049 merge look for:** as 0041/0046; only 2020-3's metadata + key + compare file; my count after.
+- **Next notes:** solve 2019-1 after I read 0047 (copy of 0047; 34 q, 5 passages, 7 typed by round-29 scratch build: find typed by read files with no choices); resend of 0040 when the planning chat mends the design page; the differs (now 40, incl. 2020-1 q01/q12, 2020-2 q09/q15) when the planning chat says yes; 2017/2018 reader mend before their builds; BANK_STATUS double 0039 line (low).
+- **Open with the owner (unchanged):** 0040 vs design section 1 (21:03); the 33 differs re-read (20:58); explanations fetch (recommend no). from-owner.md unchanged since 19:33 IST.
+
+## Earlier rounds
+
+- **Round 39 (21:42 IST):**
+
 
 - **Head of `main` last reviewed:** `1ace029` (0045, the 2iim page of 2020-2 fetched). **Sound.** Only BANK_STATUS changed (one line). raw-keys tracked 0 (my copy has no raw-keys folder; the request count is the report's: 3 this note, 27 of 80 across runs, all 200, one host).
   - Ran in my copy on `1ace029`: types; 190 tests; check.ts 0.
@@ -13,7 +30,7 @@
 - **Next notes:** solve 2019-1 after I read 0047 (copy of 0047; 34 q, 5 passages, 7 typed by round-29 scratch build: find typed by read files with no choices); resend of 0040 when the planning chat mends the design page; the 33 differs of 2021–2024 when the planning chat says yes; 2017/2018 reader mend before their builds; BANK_STATUS double 0039 line (low).
 - **Open with the owner (unchanged):** 0040 vs design section 1 (21:03); the 33 differs re-read (20:58); explanations fetch (recommend no). from-owner.md unchanged since 19:33 IST.
 
-## Earlier rounds
+
 
 - **Round 38 (21:36 IST):**
 

@@ -8,6 +8,10 @@ Nothing.
 
 ## Taken in (no question)
 
+- **17 Dec 2026, 21:50 IST. CAT 2020 slot 2's key read and compared (note 0046, merged and checked).** 26 questions: 23 agree, 2 differ (q09 not sure, q15 sure), 1 without a key (q10). 19 validated. All checks pass (190 tests); my count from the files is the same.
+  - **All 17 keyed papers:** 370 agree, 40 differ, 2 without a key; 321 validated. Sure: 323 agree, 18 differ. Not sure: 47 agree, 22 differ.
+  - On this paper both our answers and the key lean to choice 1 (11 and 10 of 21): it is the paper's, not the solver's.
+
 - **17 Dec 2026, 21:21 IST. CAT 2020 slot 2 is solved (note 0042) and checked by my read.** 26 questions: 21 sure, 5 not sure; each not sure names its rival and its case. The page marks no key for this paper. I read 12 with my own answer first and agree with all 12. All checks pass (176 tests). 17 papers of 24 solved. Next: 2020 slot 2's key (0045, 0046), then CAT 2020 slot 3 solved, its key page kept and its key compared (0047–0049).
 
 - **17 Dec 2026, 21:03 IST. CAT 2020 slot 1's key page is kept (note 0039: 3 requests, all fine, 24 of the allowed 80 so far). Note 0040 was not done** (see Open: the design page and your entry 3 disagree). 277 questions are validated. Next: 2020 slot 1's key read and compared (0041, running), the solve of 2020 slot 2 (0042), two small mends of the key program (0043, 0044), then 2020 slot 2's key page (0045).
@@ -120,6 +124,8 @@ Nothing.
   - What waits on it: nothing. The work goes on without the explanations.
 
 ## Decided for you (yours to overrule)
+
+- **17 Dec 2026, 21:50 IST. CAT 2020 slot 2 q10 stays without a key, for a person.** The site's page labels two of its four sentences with the same letter, so the program cannot tell which is which. Keying it by hand would be a guess. It joins 2020 slot 1 q21 as the second question with no key. Nothing waits on it.
 
 - **17 Dec 2026, 21:36 IST. Seven more questions now have a key, all agreeing with our sure answer (note 0044, merged and checked).** Five in 2021 and two in 2020 slot 1, where two of our choices were near-alike and their marked choice is word for word one of ours. Now 347 agree with the key, 38 differ, 1 has no key; 302 validated. The agent asked a person to look at 2020 slot 1 q24, where two choices have the same words in a different order. I looked at the counts: only one of ours has their words in their order, so the match is exact. I let it stand as validated. Nothing waits on this.
 

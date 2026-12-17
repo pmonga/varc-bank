@@ -506,3 +506,13 @@ One short entry for each round, newest last.
 - Ran in my copy on `1ace029`: types pass; `npm test` 190 pass; `check.ts` 0.
 - No note sent: the queue holds four (0046–0049); 2019-1's solve waits on my read of 0047.
 - Queue: 0046 (running), 0047, 0048, 0049.
+
+## Round 40 — Thu 17 Dec 2026, 21:46–21:50 IST
+
+- New: report on 0046. Agent on 0047 (since 21:41). No new owner entry.
+- **Merge reviewed: `aec1c4b` (0046, the 2iim key of 2020 slot 2 read, into the records, compared). Sound.** Files: key file, 25 metadata.json of 2020-2 (key fields only), compare file, BANK_STATUS. No code, config, test, package, passages, study, raw or protected change. Key file holds no site text; raw-keys tracked 0; no secret.
+- Ran in my copy on `aec1c4b`: types pass; `npm test` 190 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 17 papers; 8-word runs for 2020-2: 0.
+- My count: 370 agree, 40 differ, 2 no key; validated 321. Matches the report.
+- Decided, the owner's to overrule: 2020-2 q10 stays without a key (the page labels two sentences alike; keying by hand would be a guess). In `for-owner.md` under "Decided for you".
+- No note sent: the queue holds three (0047–0049); 2019-1's solve waits on my read of 0047.
+- Queue: 0047 (running), 0048, 0049.
