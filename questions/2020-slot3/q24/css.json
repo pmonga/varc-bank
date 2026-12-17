@@ -1,0 +1,37 @@
+{
+  "asks": "The best summary of a short passage on autonomy in aesthetic political representation.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The representative's autonomy needs disinterestedness, which is not indifference, and it does not excuse a lack of responsibility."
+  },
+  "entry_point": "The verb that says what autonomy needs.",
+  "ways": [
+    "match what autonomy depends on",
+    "strike out the twists"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It differs from the answer by one phrase on how autonomy and disinterestedness relate."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It keeps the contrast of disinterestedness and indifference, the passage's most striking line."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It keeps the contrast and sounds technical, as the passage does."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "very near"
+    }
+  }
+}

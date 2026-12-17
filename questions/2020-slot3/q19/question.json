@@ -1,0 +1,30 @@
+{
+  "id": "2020-s3-q19",
+  "year": 2020,
+  "slot": 3,
+  "number": 19,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "None of the following views is expressed in the passage EXCEPT that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "most people agree with Hobbes’ pessimistic view of human nature as being intrinsically untrustworthy and selfish."
+    },
+    {
+      "id": "2",
+      "text": "Hobbes and Rousseau disagreed on the fundamental nature of humans, but both believed in the need for a strong state."
+    },
+    {
+      "id": "3",
+      "text": "Bregman agrees with Hobbes that firm leadership is needed to ensure property rights and regulate strife."
+    },
+    {
+      "id": "4",
+      "text": "the author of the review believes in the veneer theory of human nature."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s3-p4",
+  "from": "past_papers/read/cracku/2020/slot3/varc/q019.json"
+}

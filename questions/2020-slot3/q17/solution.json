@@ -1,0 +1,52 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read the lines on Said",
+      "steps": [
+        "Paragraph 2 says Said's work became a model for showing cultural imperialism in travel texts.",
+        "It showed how the political or economic fact of rule leans on discourses that make it seem legitimate.",
+        "So cultural imperialism served to justify colonial rule: choice 4."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the overreach",
+      "steps": [
+        "Choice 1 ranks one form of imperialism above the other; the text ranks nothing.",
+        "Choice 2 sets the picture against the facts; the text ties the picture to the West's view of itself.",
+        "Choice 3 condemns westerners in general; the text speaks of the representations, not of people at large.",
+        "Choice 4 is left: choice 4."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The text ties cultural forms to domination; it never weighs one as more significant."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The text speaks of how pictures of others served the West's sense of itself, not of a gap from the facts."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It turns the racist representations into a sweeping judgment of westerners as people."
+    }
+  ],
+  "check": "Legitimating discourse is a justification: choice 4 matches the last sentence of paragraph 2.",
+  "sure": "sure",
+  "doubt": null
+}

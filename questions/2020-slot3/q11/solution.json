@@ -1,0 +1,52 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "match the writer's stated aim",
+      "steps": [
+        "Paragraph 1 says the gap between finance and the public must narrow, as many bright people lack the basics insiders take for granted.",
+        "The writer hopes to speak across that gap to ordinary readers.",
+        "A curriculum that spreads financial literacy among the many serves that aim: choice 3."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "strike out what the passage does not ask for",
+      "steps": [
+        "Choice 1, finer market policy, and choice 4, taking all banks into state hands, are never proposed.",
+        "Choice 2 is about research, which serves experts, not the public the writer wants to reach.",
+        "Choice 3 is left: choice 3."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The writer speaks of extending laws, not of tuning policy to market swings, and the book's aim is public knowledge."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "More research serves insiders; the writer's concern is the public's grasp of the basics."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Nothing in the passage proposes the state taking over all financial firms; this is far too strong."
+    }
+  ],
+  "check": "The gap between finance and the public is the writer's concern; teaching the public the basics is the one choice that narrows it.",
+  "sure": "sure",
+  "doubt": null
+}

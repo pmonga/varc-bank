@@ -1,0 +1,30 @@
+{
+  "id": "2020-s3-q11",
+  "year": 2020,
+  "slot": 3,
+  "number": 11,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the passage, the author is likely to be supportive of which one of the\nfollowing programmes?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Economic policies that are more sensitively calibrated to the fluctuations of the\nmarket."
+    },
+    {
+      "id": "2",
+      "text": "An educational curriculum that promotes economic research"
+    },
+    {
+      "id": "3",
+      "text": "An educational curriculum that promotes developing financial literacy in the masses."
+    },
+    {
+      "id": "4",
+      "text": "The complete nationalisation of all financial institutions"
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s3-p2",
+  "from": "past_papers/read/cracku/2020/slot3/varc/q011.json"
+}

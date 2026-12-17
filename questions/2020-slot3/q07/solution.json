@@ -1,0 +1,56 @@
+{
+  "answer": "3142",
+  "ways": [
+    {
+      "name": "introduce, describe, sort",
+      "steps": [
+        "Find what the others need before them. Sentence 3 names the seven gods of luck in full; sentences 1, 4 and 2 all point to that group (each one, they, the others), so 3 opens.",
+        "Sentence 1 says each one stands for a different side of good fortune; the pointing phrase needs the group of seven, and it spells out the luck 3 speaks of: a claim and its spelling out, the pair 3-1.",
+        "Sentence 2 speaks of the others, which needs a part of the group already set apart; sentence 4 sets apart the two native gods. A pointing word and what it points to: the pair 4-2.",
+        "Sentence 1 must sit right after 3, so 4-2 comes after it: 3142."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "move one sentence and test",
+      "steps": [
+        "Move 3 later (1342, 1432, 1423): the paragraph would open on each one, with no group named; each fails.",
+        "Move 1 (3412, 3421): in 3412 it splits the two from the others; in 3421 its pointing phrase would fall on the others just named, the foreign gods only, while it means all seven; each fails.",
+        "Move 4 (4312, 3124): 4 first opens on they with nothing named; in 3124, the others comes before the two are set apart; each fails.",
+        "Move 2 (2314, 3214): the others comes before the two are set apart; each fails. No near rival stands: 3142."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3421",
+      "why_wrong": "Sentence 1 at the end would make its pointing phrase fall on the others just named, the foreign gods, though it speaks of all seven."
+    },
+    {
+      "choice": "3124",
+      "why_wrong": "Sentence 2 speaks of the others before sentence 4 sets apart the two native gods."
+    },
+    {
+      "choice": "1342",
+      "why_wrong": "It opens on a pointing phrase with no group named before it."
+    }
+  ],
+  "check": "Read 3142: the seven are named, each one's role is given, then the two native gods, then the rest.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,37 @@
+{
+  "asks": "The main point of the passage's last paragraph.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "After long years of each-for-oneself thinking, the crisis shows plainly that everyone is in it together."
+  },
+  "entry_point": "The irony the paragraph names: individualism against a shared fate.",
+  "ways": [
+    "find the point the paragraph turns on",
+    "strike out the twists"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It borrows the paragraph's words on who you are and on being crazy."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The paragraph does look ahead to a decade of politics shaped by the crisis."
+    },
+    {
+      "choice": "1",
+      "why_tempting": "It names the individualism of the West, a term from the paragraph."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

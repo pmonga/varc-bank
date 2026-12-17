@@ -1,0 +1,37 @@
+{
+  "asks": "Which one view the passage does express.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The opening says most people see others as selfish and unsafe, which is how Hobbes saw our natural state."
+  },
+  "entry_point": "The turn in the stem, and the opening claim about what most people think.",
+  "ways": [
+    "find the one view the passage states",
+    "strike out the views the passage does not hold"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "The reviewer doubts the book's hope, which might seem to put the reviewer on the side of the veneer theory."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Both thinkers and the strong state are named in the first paragraph."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Firm leadership and property appear in the passage."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

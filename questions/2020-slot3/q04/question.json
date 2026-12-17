@@ -1,0 +1,30 @@
+{
+  "id": "2020-s3-q04",
+  "year": 2020,
+  "slot": 3,
+  "number": 4,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author is least likely to agree with the view that the increase in screen-time is fuelled by the fact that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "screens provide social contact in an increasingly isolating world"
+    },
+    {
+      "id": "2",
+      "text": "there is a growth in computer-based teaching in public schools"
+    },
+    {
+      "id": "3",
+      "text": "some workers face punitive action if they are not online"
+    },
+    {
+      "id": "4",
+      "text": "with falling costs, people are streaming more content on their devices"
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s3-p1",
+  "from": "past_papers/read/cracku/2020/slot3/varc/q004.json"
+}

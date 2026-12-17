@@ -1,0 +1,40 @@
+{
+  "asks": "Which claim about screen time the writer would be least ready to accept.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      3,
+      5,
+      6
+    ],
+    "in_our_words": "The harms are listed in the third and fifth paragraphs; the last paragraph grants that screens fill a gap, but the piece holds that real contact is falling, not rising."
+  },
+  "entry_point": "The turn in the stem: three choices are endorsed harms, one is not.",
+  "ways": [
+    "find the choice that is not a harm the writer names",
+    "strike out what the passage states"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "A reader who loses the turn in the stem picks the first harm that is plainly in the text."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The link to depression is given for adults through one study only, so it may look weaker than the rest."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The word addictive is not used; the text speaks of hooking, so a reader may think it is not stated."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

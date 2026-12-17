@@ -1,0 +1,30 @@
+{
+  "id": "2020-s3-q01",
+  "year": 2020,
+  "slot": 3,
+  "number": 1,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which of the following statements about the negative effects of screen time is the author least likely to endorse?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "It is shown to have adverse effects on young children’s learning"
+    },
+    {
+      "id": "2",
+      "text": "It increases human contact as it fills an isolation void."
+    },
+    {
+      "id": "3",
+      "text": "It can cause depression in viewers."
+    },
+    {
+      "id": "4",
+      "text": "It is designed to be addictive."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s3-p1",
+  "from": "past_papers/read/cracku/2020/slot3/varc/q001.json"
+}

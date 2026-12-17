@@ -1,0 +1,37 @@
+{
+  "asks": "The order of four sentences on antitrust law, the Chicago school and big tech.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "A school sets a standard, its trust in markets lets firms grow unchecked, and the lack of enforcement is why new law is now called for."
+  },
+  "entry_point": "The pointing word that opens sentence 1, which binds it to the school named in sentence 4.",
+  "ways": [
+    "cause, effect, conclusion",
+    "move one sentence and test"
+  ],
+  "traps": [
+    {
+      "choice": "2413",
+      "why_tempting": "Opening on the striking facts and then explaining them is a common way to build a paragraph."
+    },
+    {
+      "choice": "4132",
+      "why_tempting": "The school's doubt of the courts leads straight to the lack of enforcement in sentence 3."
+    },
+    {
+      "choice": "3412",
+      "why_tempting": "Sentence 3 reads like a thesis that the rest explains."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "2413",
+      "closeness": "very near"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "asks": "Which cause of rising screen time the writer would be least ready to accept.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      4,
+      6
+    ],
+    "in_our_words": "The writer names schools, work and loneliness as drivers, and the firms' push throughout; nothing is said of cost or streaming."
+  },
+  "entry_point": "The turn in the stem: three causes are the writer's, one is not.",
+  "ways": [
+    "find the cause the passage never gives",
+    "strike out each cause the passage names"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It comes in the last paragraph as a plain fact rather than a blame, so it may seem the writer does not count it as a cause."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The schools story is told as the firms' doing, so one may think the writer treats it as a trick rather than a cause."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The punishment is told with a bill against it, so a reader may think it is only a side point."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

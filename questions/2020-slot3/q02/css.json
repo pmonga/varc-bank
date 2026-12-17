@@ -1,0 +1,38 @@
+{
+  "asks": "Which quoted line of the passage backs the claim that the rich pay to stay off screens.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      4
+    ],
+    "in_our_words": "The fourth paragraph ends by making ease with people a mark of class, right after setting rich children's low screen time against poor children's high screen time."
+  },
+  "entry_point": "The idea of class in the claim: look for the one quoted line that also speaks of class.",
+  "ways": [
+    "match the claim to a line on wealth and contact",
+    "strike out the lines that speak of no class"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It comes from the paragraph on the free web being the same for rich and poor, so it seems to touch class."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is about why people stay on screens, which feels close to the topic of the claim."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It sits next to the lines on the rich opting out, so a reader may take it as their reason and so as support."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

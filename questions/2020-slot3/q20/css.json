@@ -1,0 +1,37 @@
+{
+  "asks": "How the book's author sees the fall of civilisations.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "The author of the book holds, citing modern scholars, that collapse brought relief: freedom for slaves and flowering culture."
+  },
+  "entry_point": "The sentence that sets the dark-age view against the reprieve view.",
+  "ways": [
+    "read the lines on collapse",
+    "strike out the other views"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "The veneer theory is named in the next paragraph, right beside collapse."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It is the traditional view, stated in the same sentence."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A reprieve is a pause, which may read as a passing phase."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

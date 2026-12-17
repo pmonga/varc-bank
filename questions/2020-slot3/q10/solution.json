@@ -1,0 +1,53 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the point the paragraph turns on",
+      "steps": [
+        "The last paragraph calls it ironic that after decades of individualism, the crisis shows everyone shares one fate.",
+        "So the crisis cannot be met each for oneself: the old individualism gives way to a common stake.",
+        "Choice 4, that individualism must be put aside to face the crisis, is that point: choice 4."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out the twists",
+      "steps": [
+        "Choice 1 says the crisis will strengthen individualism; the paragraph says the reverse.",
+        "Choice 2 builds on an aside about what one would be mad to like; the paragraph does not argue that the crisis is real.",
+        "Choice 3 speaks of new ideologies rising; the paragraph says only that the crisis will shape politics for years.",
+        "Choice 4 is left: choice 4."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It turns the paragraph round: the crisis exposes individualism, it does not strengthen it."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It takes an aside on what no one could like and makes it a claim that the crisis exists."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The paragraph says the aftermath will rule politics for years, not that other ideologies will arise."
+    }
+  ],
+  "check": "The irony the paragraph names is individualism meeting a shared fate; choice 4 states what that asks of us.",
+  "sure": "sure",
+  "doubt": null
+}

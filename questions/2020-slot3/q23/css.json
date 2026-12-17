@@ -1,0 +1,33 @@
+{
+  "asks": "Which of five sentences on automated hate-speech detection does not fit the paragraph the others make.",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "One sentence names the detection, one says how it works, one gives a flaw, and one an example of the flaw; one more is a general remark on machine bias."
+  },
+  "entry_point": "The pointing word that opens sentence 4, and the example marker that opens sentence 5.",
+  "ways": [
+    "build the paragraph the links allow",
+    "test each sentence's fit"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "Sentence 5's mention of training data seems to tie it to sentence 1, leaving 3 out."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "It is the longest and most specific, and may seem a digression."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "very near"
+    }
+  }
+}

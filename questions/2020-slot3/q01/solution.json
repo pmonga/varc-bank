@@ -1,0 +1,55 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find the choice that is not a harm the writer names",
+      "steps": [
+        "Turn the stem round: three choices are harms of screens the writer would accept; find the one the writer would not.",
+        "Harm to children's learning, low mood in adults and design to hook users all appear in paragraphs 3 and 5 as harms.",
+        "Choice 2 calls screens a source of more contact with people; paragraph 6 says only that screens fill a gap left by lost meeting places, and the whole piece says real contact is getting rarer: choice 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out what the passage states",
+      "steps": [
+        "Choice 1: paragraph 3 gives lower scores for children with long screen time; struck out.",
+        "Choice 3: paragraph 3 links screen time to depression in adults; struck out.",
+        "Choice 4: paragraph 5 says experts are hired to hook minds to screens; struck out.",
+        "Choice 2 is left, and it runs against the writer's claim that contact is turning scarce: choice 2."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 3 reports lower test scores for children who spend long hours on screens, so the writer would endorse it."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 3 cites a study tying screen time to depression in adults, so the writer would endorse it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 5 says firms hire experts to keep people on screens as long as they can, which is design to hook."
+    }
+  ],
+  "check": "Read choice 2 against paragraphs 1 and 5: the writer says contact with people is growing rare, so a claim that screens add to it cannot be the writer's.",
+  "sure": "sure",
+  "doubt": null
+}

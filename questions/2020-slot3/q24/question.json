@@ -1,0 +1,30 @@
+{
+  "id": "2020-s3-q24",
+  "year": 2020,
+  "slot": 3,
+  "number": 24,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nAesthetic political representation urges us to realize that ‘the representative has autonomy with regard to the people represented’ but autonomy then is not an excuse to abandon one’s responsibility. Aesthetic autonomy requires cultivation of ‘disinterestedness’ on the part of actors which is not indifference. To have disinterestedness, that is, to have comportment towards the beautiful that is devoid of all ulterior references to use - requires a kind of aesthetic commitment; it is the liberation of ourselves for the release of what has proper worth only in itself.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Aesthetic political representation advocates autonomy for the representatives manifested through disinterestedness which itself is different from indifference."
+    },
+    {
+      "id": "2",
+      "text": "Aesthetic political representation advocates autonomy for the representatives drawing from disinterestedness, which itself is different from indifference."
+    },
+    {
+      "id": "3",
+      "text": "Disinterestedness is different from indifference as the former means a non-subjective evaluation of things which is what constitutes aesthetic political representation"
+    },
+    {
+      "id": "4",
+      "text": "Disinterestedness, as distinct from indifference, is the basis of political representation."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2020/slot3/varc/q024.json"
+}

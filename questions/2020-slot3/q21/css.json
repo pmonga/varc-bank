@@ -1,0 +1,38 @@
+{
+  "asks": "Why the book sets the life of foragers against that of farmers.",
+  "kind": "purpose-of-part",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "The book sides with Rousseau that people start good and society corrupts; the contrast of foragers and farmers is its picture of that fall."
+  },
+  "entry_point": "The first paragraph's statement that the book sides with Rousseau.",
+  "ways": [
+    "tie the contrast to the book's thesis",
+    "strike out the side points"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The book praises the small, property-less bands, so a call for simpler societies seems near."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Population growth is discussed at length in paragraph 3."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The foragers are said to live in harmony with nature."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

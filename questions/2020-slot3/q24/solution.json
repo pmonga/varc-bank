@@ -1,0 +1,55 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "match what autonomy depends on",
+      "steps": [
+        "The passage says the representative has autonomy, which is no licence to drop responsibility; that autonomy requires disinterestedness; and disinterestedness is not indifference.",
+        "So autonomy depends on, draws on, disinterestedness, which is set apart from indifference.",
+        "Choice 2 says autonomy draws from disinterestedness, which differs from indifference: choice 2."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-academic-vocabulary"
+      ]
+    },
+    {
+      "name": "strike out the twists",
+      "steps": [
+        "Choice 3 adds a non-subjective evaluation and makes it the whole of the representation.",
+        "Choice 4 drops autonomy and makes disinterestedness the base of all political representation.",
+        "Choice 1 says autonomy is shown through disinterestedness; the passage says autonomy requires it, a condition, not a display.",
+        "Choice 2 is left: choice 2."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It makes disinterestedness the way autonomy shows itself, while the passage makes it what autonomy requires."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It adds an idea of non-subjective evaluation and makes it what the representation consists in."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It drops autonomy and widens the claim to all political representation."
+    }
+  ],
+  "check": "Requires means depends on: choice 2's drawing from keeps that, and keeps the line between disinterestedness and indifference.",
+  "sure": "not sure",
+  "doubt": "Choice 1 is the rival: it keeps every part of choice 2, and a reader may take autonomy being shown through disinterestedness as close enough to autonomy requiring it; the case for 2 is only that drawing from keeps the dependence the passage states."
+}

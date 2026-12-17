@@ -1,0 +1,56 @@
+{
+  "answer": "2341",
+  "ways": [
+    {
+      "name": "define, build, apply, narrow",
+      "steps": [
+        "Find what the others need before them. Sentence 2 defines the term exaptation and needs nothing before it; sentence 3 uses that term as already known (it says its picture is consistent with exaptation), so 2 comes right before 3: the pair 2-3, a term and its use.",
+        "Sentence 3 lays out the picture of the body as nested dolls; sentence 4 names both the exaptation idea and the doll-like organisation as ideas already given, and carries them over to the nervous system. A summing-up sentence comes after what it sums up: the pair 3-4.",
+        "Sentence 4 first names the central nervous system and gives its short form; sentence 1 uses the short form bare and speaks of nested parts of that system, applying the doll picture. The short form points back to where it was set: the pair 4-1.",
+        "So the order is 2, 3, 4, 1: 2341."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "move one sentence and test",
+      "steps": [
+        "Move 2 later (3241, 3421, 3412): 3 would lean on exaptation before it is defined; each fails.",
+        "Move 3 (2431, 2413): 4 would call the doll organisation a known idea before 3 sets it out; each fails.",
+        "Move 4 (4231, 2314): 4 first would take up both ideas before either is given; 2314 puts 1's short form and nested parts before 4 brings in the nervous system; each fails.",
+        "Move 1 (1234, 2134): 1 would use the short form for the nervous system before 4 gives it; each fails. No near rival stands: 2341."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2314",
+      "why_wrong": "Sentence 1 uses the short form of the nervous system and its nested parts before sentence 4 introduces that system."
+    },
+    {
+      "choice": "3241",
+      "why_wrong": "Sentence 3 relies on exaptation as a known term before sentence 2 defines it."
+    },
+    {
+      "choice": "2431",
+      "why_wrong": "Sentence 4 treats the doll-like organisation as an idea already set out before sentence 3 sets it out."
+    }
+  ],
+  "check": "Read 2341: a term is defined, a picture consistent with it is drawn, both are carried to the brain, and the last line shows the nested picture inside the brain.",
+  "sure": "sure",
+  "doubt": null
+}

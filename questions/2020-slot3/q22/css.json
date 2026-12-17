@@ -1,0 +1,39 @@
+{
+  "asks": "On which point the reviewer and the book's author differ.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      3,
+      4
+    ],
+    "in_our_words": "The book casts civilisation as coercive and unjust; the reviewer says the truth lies between the views and humanity is both."
+  },
+  "entry_point": "The reviewer's verdicts: the truth lies between, and the choice is false.",
+  "ways": [
+    "find where the reviewer departs from the book",
+    "strike out the points of agreement or silence"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The reviewer does bring up growth of knowledge with settlement as a point the book misses."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The reviewer's objection is set right after the line on property-less living."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Pathogens open the paragraph where the reviewer begins to object."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

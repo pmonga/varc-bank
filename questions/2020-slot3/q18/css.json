@@ -1,0 +1,39 @@
+{
+  "asks": "Which kind of writing travel writing is most like, by the passage.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "Across the passage, travel writing is a narrative of one's own journey, tied to finding or forming a self."
+  },
+  "entry_point": "The self in every paragraph: finding oneself, defining the self, women's sense of themselves.",
+  "ways": [
+    "find what runs through all three paragraphs",
+    "strike out the far genres"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The longest paragraph is about empire, politics and power."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The last paragraph is on feminist studies of travel writing."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The writings discussed are from past centuries."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

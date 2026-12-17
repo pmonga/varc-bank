@@ -1,0 +1,30 @@
+{
+  "id": "2020-s3-q26",
+  "year": 2020,
+  "slot": 3,
+  "number": 26,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. It advocated a conservative approach to antitrust enforcement that espouses faith in efficient markets and voiced suspicion regarding the merits of judicial intervention to correct anticompetitive practices.\n2. Many industries have consistently gained market share, the lion’s share - without any official concern; the most successful technology companies have grown into veritable titans, on the premise that they advance ‘public interest’.\n3. That the new anticompetitive risks posed by tech giants like Google, Facebook, and Amazon, necessitate new legal solutions could be attributed to the dearth of enforcement actions against monopolies and the few cases challenging mergers in the USA.\n4. The criterion of ‘consumer welfare standard’ and the principle that antitrust law should serve consumer interests and that it should protect competition rather than individual competitors was an antitrust law introduced by, and named after, the 'Chicago school'.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "It advocated a conservative approach to antitrust enforcement that espouses faith in efficient markets and voiced suspicion regarding the merits of judicial intervention to correct anticompetitive practices."
+    },
+    {
+      "number": 2,
+      "text": "Many industries have consistently gained market share, the lion’s share - without any official concern; the most successful technology companies have grown into veritable titans, on the premise that they advance ‘public interest’."
+    },
+    {
+      "number": 3,
+      "text": "That the new anticompetitive risks posed by tech giants like Google, Facebook, and Amazon, necessitate new legal solutions could be attributed to the dearth of enforcement actions against monopolies and the few cases challenging mergers in the USA."
+    },
+    {
+      "number": 4,
+      "text": "The criterion of ‘consumer welfare standard’ and the principle that antitrust law should serve consumer interests and that it should protect competition rather than individual competitors was an antitrust law introduced by, and named after, the 'Chicago school'."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2020/slot3/varc/q026.json"
+}

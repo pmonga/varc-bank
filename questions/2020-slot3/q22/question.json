@@ -1,0 +1,30 @@
+{
+  "id": "2020-s3-q22",
+  "year": 2020,
+  "slot": 3,
+  "number": 22,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author has differing views from Bregman regarding:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the role of agriculture in the advancement of knowledge."
+    },
+    {
+      "id": "2",
+      "text": "the role of pathogens in the spread of infectious diseases."
+    },
+    {
+      "id": "3",
+      "text": "a property-less mode of living being socially harmonious."
+    },
+    {
+      "id": "4",
+      "text": "a civilised society being coercive and unjust."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s3-p4",
+  "from": "past_papers/read/cracku/2020/slot3/varc/q022.json"
+}

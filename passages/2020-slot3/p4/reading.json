@@ -1,0 +1,31 @@
+{
+  "subject": "A review of a book that argues people are at heart good, and that civilisation rather than nature made them worse.",
+  "kind_of_writing": "A book review: it reports the book's case and weighs it.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Sets out the common dark view of other people, ties it to Hobbes, and says the author of the book sides with Rousseau's view that society put people in chains."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Gives the book's picture of a long happy age of foragers ended by farming, which brought property and war."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Grants the point on disease, then objects that farming also brought far larger numbers, which make life and knowledge more complex; questions the book's reading of the fall of civilisations and puts the truth between the two views."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Reports the book's dismissal of the fear of collapse, praises its hopeful evidence, and closes that Hobbes against Rousseau is a false choice, since people are both."
+    }
+  ],
+  "tone": "Fair and appreciative, but sceptical: the reviewer admires the book and finds its case one-sided."
+}

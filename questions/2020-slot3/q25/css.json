@@ -1,0 +1,37 @@
+{
+  "asks": "The best summary of a passage comparing genetic and metabolic theory.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "A claim that metabolic theory may found ecology as genetic theory does evolutionary biology, then a long account of genetic theory's varied models as its strength."
+  },
+  "entry_point": "The opening comparison between the two theories and their fields.",
+  "ways": [
+    "keep the comparison the passage opens with",
+    "strike out the twists and gaps"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "It states the lesson the long body of the passage draws."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It keeps both theories and the range of models, only with a stronger verb."
+    },
+    {
+      "choice": "1",
+      "why_tempting": "It keeps both theories and the many models."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "very near"
+    }
+  }
+}

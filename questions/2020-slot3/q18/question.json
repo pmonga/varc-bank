@@ -1,0 +1,30 @@
+{
+  "id": "2020-s3-q18",
+  "year": 2020,
+  "slot": 3,
+  "number": 18,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "From the passage, we can infer that travel writing is most similar to:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "political journalism"
+    },
+    {
+      "id": "2",
+      "text": "feminist writing"
+    },
+    {
+      "id": "3",
+      "text": "autobiographical writing."
+    },
+    {
+      "id": "4",
+      "text": "historical fiction."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s3-p3",
+  "from": "past_papers/read/cracku/2020/slot3/varc/q018.json"
+}

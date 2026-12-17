@@ -1,0 +1,30 @@
+{
+  "id": "2020-s3-q10",
+  "year": 2020,
+  "slot": 3,
+  "number": 10,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following best captures the main argument of the last paragraph of\nthe passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The aftermath of the crisis will strengthen the central ideology of individualism in the\nWestern world"
+    },
+    {
+      "id": "2",
+      "text": "Whoever you are, you would be crazy to think that there is no crisis."
+    },
+    {
+      "id": "3",
+      "text": "In the decades to come, other ideologies will emerge in the aftermath of the crisis."
+    },
+    {
+      "id": "4",
+      "text": "The ideology of individualism must be set aside in order to deal with the crisis."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s3-p2",
+  "from": "past_papers/read/cracku/2020/slot3/varc/q010.json"
+}

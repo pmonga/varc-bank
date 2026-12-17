@@ -1,0 +1,30 @@
+{
+  "id": "2020-s3-q14",
+  "year": 2020,
+  "slot": 3,
+  "number": 14,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "From the passage, we can infer that feminist scholars’ understanding of the experiences of Victorian women travellers is influenced by all of the following EXCEPT scholars':",
+  "choices": [
+    {
+      "id": "1",
+      "text": "awareness of gender issues in Victorian society"
+    },
+    {
+      "id": "2",
+      "text": "knowledge of class tensions in Victorian society"
+    },
+    {
+      "id": "3",
+      "text": "perspective that they bring to their research"
+    },
+    {
+      "id": "4",
+      "text": "awareness of the ways in which identity is formed"
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s3-p3",
+  "from": "past_papers/read/cracku/2020/slot3/varc/q014.json"
+}

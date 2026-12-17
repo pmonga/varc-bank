@@ -1,0 +1,33 @@
+{
+  "asks": "The order of four sentences on seven Japanese gods of luck.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "A group is named, then what each member stands for; two members are set apart, then the rest are described."
+  },
+  "entry_point": "The pointing phrases: each one, they and the others all need the group, and the others needs the two set apart.",
+  "ways": [
+    "introduce, describe, sort",
+    "move one sentence and test"
+  ],
+  "traps": [
+    {
+      "choice": "3421",
+      "why_tempting": "Giving the origins first and the meaning last also reads smoothly at a glance."
+    },
+    {
+      "choice": "3124",
+      "why_tempting": "It keeps 3-1 and may seem to need only the last two in any order."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "3421",
+      "closeness": "near"
+    }
+  }
+}

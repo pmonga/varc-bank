@@ -1,0 +1,60 @@
+{
+  "answer": "4123",
+  "ways": [
+    {
+      "name": "cause, effect, conclusion",
+      "steps": [
+        "Find what the others need before them. Sentence 1 opens on it, a pointing word that needs a school of thought; sentence 4 names the Chicago school and its standard. A pointing word and what it points to: the pair 4-1.",
+        "Sentence 1 says the school trusted markets and doubted that courts should step in; sentence 2 gives what followed: firms took the lion's share with no official concern, and tech firms grew huge on the premise that they serve the public. A claim and the case that bears it out: the pair 1-2.",
+        "Sentence 2 speaks of the most successful tech firms in general; sentence 3 names the giants and draws the end: the call for new legal tools comes from how seldom monopolies were pursued, which restates the lack of official concern. A restating sentence after what it restates: the pair 2-3.",
+        "Sentence 4 needs nothing before it and so opens: 4123."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "move one sentence and test",
+      "steps": [
+        "Move 4 later (1423, 1243, 1234): the paragraph would open on it with nothing to point to; each fails.",
+        "Move 1 (4213, 4231): its pointing word would fall on the firms of 2 or on the claim of 3, not on the school; each fails.",
+        "Move 3 (3412, 4312, 4132): 4312 splits 4 from 1's pointing word and fails; 3412 and 4132 put the conclusion before the case it rests on, but no pointing word forbids them.",
+        "Move 2 (2413, 4213): 4213 fails as above; 2413 opens on the case and lets the school explain it, and no pointing word forbids it."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2413",
+      "why_wrong": "Opening on the firms' growth and then explaining it by the school leaves sentence 3 to follow the school's doubt of the courts directly; it reads, but it breaks the step from the school's approach to its effect on the market."
+    },
+    {
+      "choice": "4132",
+      "why_wrong": "It draws the conclusion about new legal tools before the case of the firms' unchecked growth that it rests on."
+    },
+    {
+      "choice": "3412",
+      "why_wrong": "It opens on the conclusion, whose talk of the new risks treats the tech giants as already in view."
+    },
+    {
+      "choice": "4213",
+      "why_wrong": "Sentence 1's pointing word would fall on the firms of sentence 2, not on the school."
+    }
+  ],
+  "check": "Read 4123: a school and its standard, its trust in markets, the unchecked growth that followed, and the call for new law that the lack of enforcement explains.",
+  "sure": "not sure",
+  "doubt": "The rival order is 2413: it opens on the unchecked growth of firms, explains it by the Chicago school's standard and its doubt of the courts, and closes on the call for new law; it fails on no link, as the premise of serving the public in 2 can lead to the consumer standard of 4, and 1's doubt of the courts can lead to 3's lack of enforcement. 4132 and 3412 also fail on no link, only on the run of cause and case."
+}

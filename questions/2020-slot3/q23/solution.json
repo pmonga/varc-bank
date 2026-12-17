@@ -1,0 +1,59 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "build the paragraph the links allow",
+      "steps": [
+        "Sentence 2 names hate-speech detection and its purpose; sentence 4 opens on it, which points back to that detection: the pair 2-4.",
+        "Sentence 3 turns to a flaw of the present detection models: they miss context.",
+        "Sentence 5 opens on for instance and shows the flaw: the models cannot tell whether a group's name is used to harm, which is a failure to read context: the pair 3-5, a claim and its case.",
+        "Sentence 1 speaks of machine learning in general picking up human biases; the paragraph 2-4-3-5 is whole without it: sentence 1."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test each sentence's fit",
+      "steps": [
+        "Remove 2: sentence 4 opens on it with nothing to point to.",
+        "Remove 4 or 5: a step of the account or the case of the flaw is lost.",
+        "Remove 3: 2-4-1-5 can read, but 5's case is about telling use in context, not about human-like bias.",
+        "Remove 1: 2-4-3-5 is one line on detection, its flaw and a case: sentence 1 is the odd one."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It names the detection that sentence 4's pointing word needs, so it opens the paragraph."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It states the flaw, missing context, of which sentence 5 is the example."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It says how the detection named in 2 works, and the paragraph needs it before the flaw."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It is the example the claim of missing context calls for."
+    }
+  ],
+  "check": "Read 2, 4, 3, 5: what detection is, how it works, what it misses, and an example of what it misses.",
+  "sure": "not sure",
+  "doubt": "Sentence 3 is the rival. Sentence 5 also says the models are trained on unbalanced data, which fits sentence 1's point on learning bias from training data, so 2-4-1-5 can stand with 3 as the odd one; the case for 1 as odd is that it speaks of machine learning in general and that 5's example is chiefly about reading words in context."
+}

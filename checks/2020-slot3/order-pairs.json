@@ -1,0 +1,52 @@
+{
+  "q05": {
+    "pairs": [
+      [
+        "2",
+        "3"
+      ],
+      [
+        "3",
+        "4"
+      ],
+      [
+        "4",
+        "1"
+      ]
+    ],
+    "first": "2",
+    "way": "define, build, apply, narrow"
+  },
+  "q07": {
+    "pairs": [
+      [
+        "3",
+        "1"
+      ],
+      [
+        "4",
+        "2"
+      ]
+    ],
+    "first": "3",
+    "way": "introduce, describe, sort"
+  },
+  "q26": {
+    "pairs": [
+      [
+        "4",
+        "1"
+      ],
+      [
+        "1",
+        "2"
+      ],
+      [
+        "2",
+        "3"
+      ]
+    ],
+    "first": "4",
+    "way": "cause, effect, conclusion"
+  }
+}

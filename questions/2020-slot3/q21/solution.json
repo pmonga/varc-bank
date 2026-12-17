@@ -1,0 +1,53 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "tie the contrast to the book's thesis",
+      "steps": [
+        "The book holds, with Rousseau, that people are good by nature and civilisation corrupted them.",
+        "Its contrast sets a long happy age of foragers against farming, which brought property, war and greed.",
+        "So the contrast serves the thesis: people are decent, and what we call progress made them worse: choice 4."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "strike out the side points",
+      "steps": [
+        "Choice 1 turns the contrast into a call to build simpler societies, which the book does not make.",
+        "Choice 2 names population growth, which is the reviewer's point against the book, not the book's aim.",
+        "Choice 3 makes the point a green one; harmony with nature is a detail of the picture, not its purpose.",
+        "Choice 4 is left: choice 4."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The book praises the foragers' life but is not said to urge a return to simpler societies."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Population growth is the reviewer's objection, which the book is said to miss."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Harmony with nature is part of the picture, but the point is human goodness, not green living."
+    }
+  ],
+  "check": "The contrast backs the side the book takes with Rousseau, set out in paragraph 1: choice 4.",
+  "sure": "sure",
+  "doubt": null
+}

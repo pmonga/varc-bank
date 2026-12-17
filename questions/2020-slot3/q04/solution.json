@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the cause the passage never gives",
+      "steps": [
+        "Turn the stem round: three choices are causes of more screen time that the writer gives; find the one the writer does not.",
+        "Laptops in public schools (paragraph 4), workers punished for being offline and screens filling a lonely gap (paragraph 6) are all given.",
+        "Cheaper devices and more streaming appear nowhere; the writer lays the rise on the firms' push and on social forces: choice 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out each cause the passage names",
+      "steps": [
+        "Choice 1: paragraph 6, screens fill a gap left by lost gathering places; struck out.",
+        "Choice 2: paragraph 4, schools were pressed to give a laptop to each pupil; struck out.",
+        "Choice 3: paragraph 6, workers may be penalised for being offline; struck out.",
+        "Choice 4 is left: choice 4."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 6 says screens fill a real gap in an isolating culture, so the writer would agree."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 4 describes the drive to put a laptop in each public-school pupil's hands, so the writer would agree."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 6 says a worker can be punished for being unavailable offline, so the writer would agree."
+    }
+  ],
+  "check": "Search the passage for price or streaming: neither appears, while the other three causes each have a line.",
+  "sure": "sure",
+  "doubt": null
+}

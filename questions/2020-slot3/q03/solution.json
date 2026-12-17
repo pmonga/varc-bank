@@ -1,0 +1,53 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read the lines around the phrase",
+      "steps": [
+        "Paragraph 5 says the big firms have muddled the public, telling poorer people that screens are good for them and their children.",
+        "Paragraph 4 gives what those same firms do: they pushed laptops for every pupil in public schools, while their own families pick schools nearly free of screens.",
+        "Selling screens to others while keeping them from one's own children is the muddle: choice 4."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out what is not said",
+      "steps": [
+        "Choice 1: nothing in the passage says the firms argue for privacy.",
+        "Choice 2: the experts are said to work at hooking users, not that findings are hidden.",
+        "Choice 3: the bill to disconnect is a small movement of others; nothing ties the firms to backing it.",
+        "Choice 4 is left: choice 4."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage never says the firms push for privacy; it says the rich can buy their way out of being mined."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The experts on staff are said to hook users, not to have findings that are kept hidden."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The bill on switching off is not tied to the firms, and no work programmes of theirs are named."
+    }
+  ],
+  "check": "Paragraph 5 says the poor are told screens are good; paragraph 4 shows the firms keeping screens from their own children: that gap is the confusion.",
+  "sure": "sure",
+  "doubt": null
+}

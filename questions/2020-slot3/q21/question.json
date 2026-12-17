@@ -1,0 +1,30 @@
+{
+  "id": "2020-s3-q21",
+  "year": 2020,
+  "slot": 3,
+  "number": 21,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the author, the main reason why Bregman contrasts life in pre-agricultural societies with agricultural societies is to:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "advocate the promotion of less complex societies as a basis for greater security and prosperity"
+    },
+    {
+      "id": "2",
+      "text": "highlight the enormous impact that settled farming had on population growth"
+    },
+    {
+      "id": "3",
+      "text": "make the argument that an environmentally conscious lifestyle is a more harmonious way of living."
+    },
+    {
+      "id": "4",
+      "text": "bolster his argument that people are basically decent, but progress as we know it can make them selfish."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s3-p4",
+  "from": "past_papers/read/cracku/2020/slot3/varc/q021.json"
+}

@@ -1,0 +1,54 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the one view the passage states",
+      "steps": [
+        "Turn the stem round: three views are not in the passage; find the one that is.",
+        "Paragraph 1 says most people seem to share a dark view of others as selfish and untrustworthy, and that this is how Hobbes saw our natural state.",
+        "So most people hold Hobbes's view of human nature: choice 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the views the passage does not hold",
+      "steps": [
+        "Choice 2: Rousseau blamed the coercion of civilisation; he did not want a strong state.",
+        "Choice 3: the book's author sides with Rousseau, not with Hobbes.",
+        "Choice 4: the reviewer says humanity is both, and the veneer theory is the one the book rejects; nothing makes it the reviewer's.",
+        "Choice 1 is left: choice 1."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Rousseau is given as blaming the coercive powers of civilisation, so he did not hold that a strong state is needed."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The book's author is said to side with Rousseau, so he does not agree with Hobbes."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The reviewer says humanity holds both natures; nowhere is the veneer theory taken as the reviewer's own."
+    }
+  ],
+  "check": "The first paragraph pairs the common dark view of others with Hobbes's picture: choice 1 says that.",
+  "sure": "sure",
+  "doubt": null
+}

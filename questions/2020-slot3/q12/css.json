@@ -1,0 +1,38 @@
+{
+  "asks": "Which claim would not support the passage's arguments.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "The first paragraph argues for closing the gap in knowledge; the second treats the crisis as exposing the ruling individualism."
+  },
+  "entry_point": "The turn in the stem, and the irony of the last paragraph.",
+  "ways": [
+    "find the choice that cuts against the passage",
+    "check each choice for support"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "The passage does not say that crises can be averted, so this may seem unsupported."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "International relations are not named in the passage."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The word arcane is not used, so it may seem outside the text."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "asks": "What the passage says Said's book did.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "Said showed that the fact of rule depended on writing that made it seem rightful, travel writing among it."
+  },
+  "entry_point": "The last sentence of paragraph 2, on legitimating discourses.",
+  "ways": [
+    "read the lines on Said",
+    "strike out the overreach"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "The paragraph uses the word racist of the representations."
+    },
+    {
+      "choice": "1",
+      "why_tempting": "Both kinds of imperialism are named."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Representation is a key word in the lines on Said."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

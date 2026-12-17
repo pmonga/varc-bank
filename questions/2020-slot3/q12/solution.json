@@ -1,0 +1,55 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the choice that cuts against the passage",
+      "steps": [
+        "Turn the stem round: three choices back the passage; find the one that does not.",
+        "The passage treats the crisis as a blow to the ruling individualism: the irony is that a crisis shows all share one fate.",
+        "Choice 1 says a system can fail while its ideology stands; that cuts the tie the passage draws between the crisis and the ideology: choice 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "check each choice for support",
+      "steps": [
+        "Choice 2, that finance has grown obscure, backs the gap between insiders and the public.",
+        "Choice 3, that the story reaches into wider fields and mass psychology, backs the writer's claim that the story is rich and wide.",
+        "Choice 4, that changing beliefs could avert crises, fits the writer's link between the ruling ideology and the crisis.",
+        "Choice 1 is left: choice 1."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "If finance is obscure, the gap with the public the writer wants to close is real, which supports the passage."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "A story that spans many fields, psychology among them, backs the claim that it is gripping and wide."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage links the crisis to a ruling ideology, so saying beliefs matter to crises is in line with it."
+    }
+  ],
+  "check": "Choice 1 would leave individualism untouched by the crisis, which is the reverse of the irony the last paragraph draws.",
+  "sure": "sure",
+  "doubt": null
+}

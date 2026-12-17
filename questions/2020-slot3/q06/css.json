@@ -1,0 +1,33 @@
+{
+  "asks": "Which of five sentences on femininity and appearance does not fit the paragraph the others make.",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Three sentences make a tight run from an idea of femininity to its measure by looks; one more draws who is punished by that measure, and one brings in the media as a new actor."
+  },
+  "entry_point": "The tight pair 1-5 and the sentence 2 that follows them; then ask which of the two present-tense sentences the run needs.",
+  "ways": [
+    "build the paragraph the links allow",
+    "test each sentence's fit"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "It is in the present tense and names groups of women, so it can look like a turn away from the past account in 1, 5 and 2."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It is the one that names industries, and so may seem to stray toward business."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "very near"
+    }
+  }
+}

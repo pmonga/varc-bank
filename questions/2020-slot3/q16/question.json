@@ -1,0 +1,30 @@
+{
+  "id": "2020-s3-q16",
+  "year": 2020,
+  "slot": 3,
+  "number": 16,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "From the passage, it can be inferred that scholars argue that Victorian women\nexperienced self-development through their travels because:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "they developed a feminist perspective of the world."
+    },
+    {
+      "id": "2",
+      "text": "they were from the progressive middle- and upper-classes of society."
+    },
+    {
+      "id": "3",
+      "text": "they were on a quest to discover their diverse identities."
+    },
+    {
+      "id": "4",
+      "text": "their identity was redefined when they were away from home."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s3-p3",
+  "from": "past_papers/read/cracku/2020/slot3/varc/q016.json"
+}
