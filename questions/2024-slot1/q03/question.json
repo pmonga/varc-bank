@@ -1,0 +1,34 @@
+{
+  "id": "2024-s1-q03",
+  "year": 2024,
+  "slot": 1,
+  "number": 3,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five jumbled up sentences (labelled 1, 2, 3, 4 and 5), related to a topic, are given below. Four of them can be put together to form a coherent paragraph. Identify the odd sentence and key in the number of that sentence as your answer.\n1. Animals have an interest in fulfilling their basic needs, but also in avoiding suffering, and thus we ought to extend moral consideration.\n2. Singer viewed himself as a utilitarian, and presents a direct moral theory concerning animal rights, in contrast to indirect positions, such as welfarist views.\n3. He argued for extending moral consideration to animals because, similar to humans, animals have certain significant interests.\n4. The event that publicly announced animal rights as a legitimate issue within contemporary philosophy was Peter Singer’s Animal Liberation text in 1975.\n5. As such, we ought to view their interests alongside and equal to human interests, which results in humans having direct moral duties towards animals.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Animals have an interest in fulfilling their basic needs, but also in avoiding suffering, and thus we ought to extend moral consideration."
+    },
+    {
+      "number": 2,
+      "text": "Singer viewed himself as a utilitarian, and presents a direct moral theory concerning animal rights, in contrast to indirect positions, such as welfarist views."
+    },
+    {
+      "number": 3,
+      "text": "He argued for extending moral consideration to animals because, similar to humans, animals have certain significant interests."
+    },
+    {
+      "number": 4,
+      "text": "The event that publicly announced animal rights as a legitimate issue within contemporary philosophy was Peter Singer’s Animal Liberation text in 1975."
+    },
+    {
+      "number": 5,
+      "text": "As such, we ought to view their interests alongside and equal to human interests, which results in humans having direct moral duties towards animals."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2024/slot1/varc/q003.json"
+}

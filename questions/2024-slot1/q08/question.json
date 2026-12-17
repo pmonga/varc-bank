@@ -1,0 +1,30 @@
+{
+  "id": "2024-s1-q08",
+  "year": 2024,
+  "slot": 1,
+  "number": 8,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The most recent revival in interest in the crafts is a result of the emergence of all of the following EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "support for individual creations as opposed to mass-produced objects"
+    },
+    {
+      "id": "2",
+      "text": "concerns about the environmental impact of mass production."
+    },
+    {
+      "id": "3",
+      "text": "a niche market for discerning buyers of quality products."
+    },
+    {
+      "id": "4",
+      "text": "a greater interest in buying locally produced goods."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s1-p1",
+  "from": "past_papers/read/cracku/2024/slot1/varc/q008.json"
+}

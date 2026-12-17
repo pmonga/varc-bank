@@ -1,0 +1,30 @@
+{
+  "id": "2024-s1-q15",
+  "year": 2024,
+  "slot": 1,
+  "number": 15,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "We can infer from the passage that the term '‘homo economicus” refers to someone who",
+  "choices": [
+    {
+      "id": "1",
+      "text": "is not influenced by the preferences and choices of others."
+    },
+    {
+      "id": "2",
+      "text": "believes in borrowing and collaborating with other disciplines in their work."
+    },
+    {
+      "id": "3",
+      "text": "makes rational decisions based on their own preferences."
+    },
+    {
+      "id": "4",
+      "text": "maximises their opportunities based on nonmarket choices."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s1-p3",
+  "from": "past_papers/read/cracku/2024/slot1/varc/q015.json"
+}

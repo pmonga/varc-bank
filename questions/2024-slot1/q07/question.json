@@ -1,0 +1,30 @@
+{
+  "id": "2024-s1-q07",
+  "year": 2024,
+  "slot": 1,
+  "number": 7,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author questions the ability of crafts to create substantial employment opportunities presently because",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the low scale of crafts production will not be able to absorb the mass of redundant labour."
+    },
+    {
+      "id": "2",
+      "text": "regulatory requirements could make it difficult for small crafts outfits to compete."
+    },
+    {
+      "id": "3",
+      "text": "workers made redundant by automation are unlikely to opt for crafts-related work."
+    },
+    {
+      "id": "4",
+      "text": "crafts guilds tend to resist new entrants and are unlikely to accept large numbers of trainees."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s1-p1",
+  "from": "past_papers/read/cracku/2024/slot1/varc/q007.json"
+}

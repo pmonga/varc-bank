@@ -1,0 +1,30 @@
+{
+  "id": "2024-s1-q05",
+  "year": 2024,
+  "slot": 1,
+  "number": 5,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "We can infer from the passage that medieval crafts guilds resembled mass production in that both",
+  "choices": [
+    {
+      "id": "1",
+      "text": "did not necessarily promote creativity."
+    },
+    {
+      "id": "2",
+      "text": "discouraged innovation by restricting entry through strict rules"
+    },
+    {
+      "id": "3",
+      "text": "did not always employ egalitarian production processes."
+    },
+    {
+      "id": "4",
+      "text": "focused excessively on product quality"
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s1-p1",
+  "from": "past_papers/read/cracku/2024/slot1/varc/q005.json"
+}

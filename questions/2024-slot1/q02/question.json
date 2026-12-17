@@ -1,0 +1,30 @@
+{
+  "id": "2024-s1-q02",
+  "year": 2024,
+  "slot": 1,
+  "number": 2,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nScientific research shows that many animals are very intelligent and have sensory and motor abilities that dwarf ours. Dogs are able to detect diseases such as cancer and diabetes and warn humans of impending heart attacks and strokes. Elephants, whales, hippopotamuses, giraffes, and alligators use low-frequency sounds to communicate over long distances, often miles. Many animals also display wide-ranging emotions, including joy, happiness, empathy, compassion, grief, and even resentment and embarrassment. It’s not surprising that animals share many emotions with us because we also share brain structures, located in the limbic system, that are the seat of our emotions.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The advanced sensory and motor abilities of animals is the reason why they can display wide-ranging emotions"
+    },
+    {
+      "id": "2",
+      "text": "The similarity in brain structure explains why animals show emotions typically associated with humans"
+    },
+    {
+      "id": "3",
+      "text": "Animals can show emotions which are typically associated with humans."
+    },
+    {
+      "id": "4",
+      "text": "Animals are more intelligent than us in sensing danger and detecting diseases."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2024/slot1/varc/q002.json"
+}

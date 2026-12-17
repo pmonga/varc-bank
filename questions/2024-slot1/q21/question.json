@@ -1,0 +1,30 @@
+{
+  "id": "2024-s1-q21",
+  "year": 2024,
+  "slot": 1,
+  "number": 21,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following options does NOT represent the characteristics of the western barred bandicoot?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Shallow diggers having an elongated muzzle"
+    },
+    {
+      "id": "2",
+      "text": "Smallest black striped marsupial that uses camouflage and dig"
+    },
+    {
+      "id": "3",
+      "text": "Look of a rat but with a baby pouch and a slender snout"
+    },
+    {
+      "id": "4",
+      "text": "Long thin nose, black striped back, pouch for joeys"
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s1-p4",
+  "from": "past_papers/read/cracku/2024/slot1/varc/q021.json"
+}

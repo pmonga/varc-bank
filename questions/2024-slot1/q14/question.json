@@ -1,0 +1,30 @@
+{
+  "id": "2024-s1-q14",
+  "year": 2024,
+  "slot": 1,
+  "number": 14,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "“Netflix had begun editing old episodes of Stranger Things to retroactively improve their visual effects.” What is the purpose of this example used in the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "To show that streaming services are controlling access to the cultural commons rather than expanding it."
+    },
+    {
+      "id": "2",
+      "text": "To show how unsubstantiated reports are leading to an increase in the level of distrust towards streaming services"
+    },
+    {
+      "id": "3",
+      "text": "To show a practice that justifies the fears of people who feel streaming services cannot be trusted to be custodians of cultural artefacts like film."
+    },
+    {
+      "id": "4",
+      "text": "To show that art in the digital age, specifically film, is no longer sacrosanct, and may be changed to suit changing tastes or technology"
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s1-p2",
+  "from": "past_papers/read/cracku/2024/slot1/varc/q014.json"
+}

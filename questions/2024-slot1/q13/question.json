@@ -1,0 +1,30 @@
+{
+  "id": "2024-s1-q13",
+  "year": 2024,
+  "slot": 1,
+  "number": 13,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which of the following statements is suggested by the sentence “Back then, at least, cinema was defined by its ephemerality: the sense that a film was as good as gone once it left your local cinema”?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Around a century ago, people were more accepting of not having access to films once they left the local cinema."
+    },
+    {
+      "id": "2",
+      "text": "Today, films are expected to be available for a long time, since they are no longer tied solely to their stay at the local cinema"
+    },
+    {
+      "id": "3",
+      "text": "Cinema is now no longer as ephemeral as it used to be earlier, because the technology used for creating and preserving films has improved manifold"
+    },
+    {
+      "id": "4",
+      "text": "Presently, there is no reason why film studios should remove access to films once they have left the local cinema"
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s1-p2",
+  "from": "past_papers/read/cracku/2024/slot1/varc/q013.json"
+}

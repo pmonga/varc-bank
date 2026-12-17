@@ -1,0 +1,30 @@
+{
+  "id": "2024-s1-q16",
+  "year": 2024,
+  "slot": 1,
+  "number": 16,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "“Times have changed for the once almighty discipline.” We can infer from this statement and the associated paragraph that the author is being",
+  "choices": [
+    {
+      "id": "1",
+      "text": "sarcastic about how economists, who earlier shunned other disciplines, are now beginning to incorporate them in their analyses"
+    },
+    {
+      "id": "2",
+      "text": "disparaging of economists’ inability to precisely predict market behaviour, and are now borrowing from other disciplines to remedy this"
+    },
+    {
+      "id": "3",
+      "text": "judgemental about the ability of economic tools to accurately manage crises leading to the downfall of this lofty science."
+    },
+    {
+      "id": "4",
+      "text": "critical of economists’ openly borrowing and collaborating across disciplines to explain how humans make decisions"
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s1-p3",
+  "from": "past_papers/read/cracku/2024/slot1/varc/q016.json"
+}

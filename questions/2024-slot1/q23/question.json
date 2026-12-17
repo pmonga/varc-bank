@@ -1,0 +1,30 @@
+{
+  "id": "2024-s1-q23",
+  "year": 2024,
+  "slot": 1,
+  "number": 23,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements provides a gist of this passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The onslaught of animals, such as cattle, rabbits and housecats, brought in by the British led to the extinction of the western barred bandicoot."
+    },
+    {
+      "id": "2",
+      "text": "The negligent attitude of the British colonists towards these bandicoots evidenced by the names given to them led to their annihilation."
+    },
+    {
+      "id": "3",
+      "text": "Marsupials are going extinct due to the colonial era transformation of the ecosystem which also destroyed natural vegetation"
+    },
+    {
+      "id": "4",
+      "text": "A type of bandicoots was nearly wiped out by invasive species but rescuers now pin hopes on a remnant island population."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s1-p4",
+  "from": "past_papers/read/cracku/2024/slot1/varc/q023.json"
+}

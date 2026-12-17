@@ -1,0 +1,30 @@
+{
+  "id": "2024-s1-q18",
+  "year": 2024,
+  "slot": 1,
+  "number": 18,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In the first paragraph the author is making the point that economists like Becker",
+  "choices": [
+    {
+      "id": "1",
+      "text": "benefitted from the application of their principles and concepts to non-economic phenomena."
+    },
+    {
+      "id": "2",
+      "text": "had begun to borrow concepts from other disciplines but were averse to the latter applying economic principles."
+    },
+    {
+      "id": "3",
+      "text": "used economics to analyse non-market behaviour, without incorporating perspectives from other areas of inquiry."
+    },
+    {
+      "id": "4",
+      "text": "tended to guard their discipline from poaching by academics from other subject areas."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s1-p3",
+  "from": "past_papers/read/cracku/2024/slot1/varc/q018.json"
+}

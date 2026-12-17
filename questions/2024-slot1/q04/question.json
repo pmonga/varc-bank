@@ -1,0 +1,34 @@
+{
+  "id": "2024-s1-q04",
+  "year": 2024,
+  "slot": 1,
+  "number": 4,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five jumbled up sentences (labelled 1, 2, 3, 4 and 5), related to a topic, are given below. Four of them can be put together to form a coherent paragraph. Identify the odd sentence and key in the number of that sentence as your answer.\n1. Urbanites also have more and better options for getting around: Uber is ubiquitous; easy-to-rent dockless bicycles are spreading; battery-powered scooters will be next.\n2. When more people use buses or trains the service usually improves because public-transport agencies run more buses and trains.\n3. Worsening services on public transport, terrorist attacks in some urban metros and a rise in fares have been blamed for this trend.\n4. It seems more likely that public transport is being squeezed structurally as people’s need to travel is diminishing as a result of smartphones, videoconferencing, online shopping and so on.\n5. There has been a puzzling decline in the use of urban public transport in many countries in the west, despite the growth in urban populations and rising employment.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Urbanites also have more and better options for getting around: Uber is ubiquitous; easy-to-rent dockless bicycles are spreading; battery-powered scooters will be next."
+    },
+    {
+      "number": 2,
+      "text": "When more people use buses or trains the service usually improves because public-transport agencies run more buses and trains."
+    },
+    {
+      "number": 3,
+      "text": "Worsening services on public transport, terrorist attacks in some urban metros and a rise in fares have been blamed for this trend."
+    },
+    {
+      "number": 4,
+      "text": "It seems more likely that public transport is being squeezed structurally as people’s need to travel is diminishing as a result of smartphones, videoconferencing, online shopping and so on."
+    },
+    {
+      "number": 5,
+      "text": "There has been a puzzling decline in the use of urban public transport in many countries in the west, despite the growth in urban populations and rising employment."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2024/slot1/varc/q004.json"
+}

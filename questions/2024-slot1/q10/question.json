@@ -1,0 +1,30 @@
+{
+  "id": "2024-s1-q10",
+  "year": 2024,
+  "slot": 1,
+  "number": 10,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit.\nSentence: The brain isn’t organized the way you might set up your home office or bathroom medicine cabinet.\nParagraph: ___(1)___. You can’t just put things anywhere you want to. The evolved architecture of the brain is haphazard and disjointed, and incorporates multiple systems, each of which has a mind of its own. ___(2)___. Evolution doesn’t design things and it doesn’t build systems—it settles on systems that, historically, conveyed a survival benefit. There is no overarching, grand planner engineering the systems so that they work harmoniously together. ___(3)___. The brain is more like a big, old house with piecemeal renovations done on every floor, and less like new construction. ___(4)___.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Option 4"
+    },
+    {
+      "id": "2",
+      "text": "Option 1"
+    },
+    {
+      "id": "3",
+      "text": "Option 2"
+    },
+    {
+      "id": "4",
+      "text": "Option 3"
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2024/slot1/varc/q010.json"
+}
