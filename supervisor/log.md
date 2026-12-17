@@ -75,3 +75,23 @@ One short entry for each round, newest last.
 - Found: the second solver knew the first's not-sure ids from `BANK_STATUS.md` (the report says so). Small; in STATE for the next second-solve note.
 - Sent 0006 (two small check mends: `checks/` in `check-records.ts`'s eight-words test; a proof of `key.ts`'s committed guard). Needs no owner's word and touches no record, so it cannot be undone by the planning chat's read.
 - Queue: 0005 (running), 0006. Then stop for the planning chat's read of the sample.
+
+## Round 6 — Thu 17 Dec 2026, 15:43–15:47 IST
+
+- New: reports on 0005 and 0006. Agent idle, nothing queued.
+- **Merge reviewed: `b6b117d` (0005). Sound.**
+  - Files: no protected file, no package file. `past_papers/`: read files and the inventory's time only; `raw/` untouched. `config/pastpapers.json`: a `passage_direction` list of 5 forms, nothing else.
+  - Fetch program read: `fetch.ts` changed by one line (writes `direction` into the passage file). No manner touched. `read.ts` splits leading listed lines; `check.ts` fails on a passage text that starts with a listed line.
+  - Re-ran the reader `--kept-only` in a scratch clone: 0 requests; every read file byte-identical to `main`, only the inventory's time differs. So no hand edits.
+  - Counts mine: 102 passages, 97 with direction, 5 without. `check.ts` counts unchanged.
+  - Records: 0 changed `answer` or `sure` lines; `solution.json` diffs are ordinal words only. Read p1, p3, p4 against q02, q03, q12–q15, q21, q22 rests_on and mentions: all right. Found: q13 and q15 `in_our_words` keep a leftover bracket from 0003 that now says nothing. Small; in STATE.
+  - Tests: 79 → 91; one old test mended (a real direction line swapped for a made-up one); no `.skip`/`.only`/`.todo`.
+- **Merge reviewed: `e8768e0` (0006). Sound.**
+  - Files: only `scripts/bank/{check-records,key}.ts`, `tests/bank.test.ts`, `BANK_STATUS.md`. `committed()` behaves as the old guard. The test's git name and email are made up, set only in its temp repo, no `@`.
+  - Tests: 91 → 97; nothing loosened.
+- Ran in my copy (package files unchanged): `npm run types` passes; `npm test` 97 pass; `check.ts` 0; `check-records.ts --paper 2025-1 --solved` all pass (now over `checks/` too).
+- Eight-words search by code, every 8-word run of every read file against `tests/`, `scripts/`, `study/`, `checks/`, `config/`, `BANK_STATUS.md` and our records: hits only in `config/` (the direction list itself) and `tests/` (16 runs of the sentence-order direction line, 26 before). No passage or question text. Secrets: none.
+- Decided, the owner's to overrule: a passage's direction may be two lines (5 passages); the second solve is left in its old paragraph numbering. Both in `for-owner.md`.
+- Put the sample under "Taken in" in `for-owner.md`, with four points for the planning chat.
+- Sent nothing: `from-owner.md` says stop after the sample until it is read. The agent is idle on purpose.
+- Queue: empty.

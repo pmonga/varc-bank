@@ -1,20 +1,24 @@
 # The supervisor's state
 
-**Written:** Thu 17 Dec 2026, 15:32 IST, round 5.
+**Written:** Thu 17 Dec 2026, 15:46 IST, round 6.
 
-- **Head of `main` last reviewed:** `d0f527d` (merge of 0004). Sound: see the log, round 5.
-- **The agent:** on note 0005 since 15:29 IST.
-- **Queued:**
-  - 0005 (running) — the direction line out of the passage: the reader (kept-only) puts it in a `direction` field of the passage read file; `passage.json` and `question.json` carry `direction`; 2025 slot 1's paragraph numbers lowered by one, by code, and paragraph mentions in our sentences mended by hand; no answer changed.
-  - 0006 — two small mends: `check-records.ts` runs the eight-words test over `checks/` (one copy of the code, `copiedInFolder`); `key.ts`'s "committed" guard moved into a function and proved in a temporary `git init` repo. Changes no record. Needs 0005 on `main`. Sent so the agent is not idle while the planning chat reads the sample.
-- **The sample's result so far (0003 + 0004):** 24 questions, 23 agree, 1 disagrees: q01 (VA, typed order), first 3142, second 2143, both not sure. Listed for a person, not settled. My own read of q01: 2143, not sure (does not settle it). Not sure: first 5 (q01, q02, q06, q10, q17), second 4 (same less q06), either 5. My blind reads so far, 18 questions (q01–q04, q06, q07, q09, q10, q12, q13, q15–q19, q21, q22, q24): every one of the 17 agreed answers I agree with.
-- **To look for when 0005 merges:** `past_papers/raw/` untouched; read files changed only by a reader run (no hand edits: re-run the reader in a scratch copy and diff); 97 passages with `direction`, 5 without (my count); `check.ts` counts unchanged; `git diff` of `solution.json` shows only paragraph numbers, no `answer` line; each renumbered `rests_on` read against the passage for two or three questions (q13 and q15 are the ones 0003 says use the shifted numbers); `compare.ts` still 23/1; no direction line or passage text in tests or report.
-- **To look for when 0006 merges:** only `scripts/bank/`, `tests/`, `BANK_STATUS.md` changed; the guard's behaviour the same (read `main()` before and after); the test's git name/email made up and set only in its temp repo; no test loosened; `check-records.ts --solved` passes over `checks/`.
-- **After 0005 merges (whatever 0006 is doing):** put the sample (0002–0005) under "Taken in" in `for-owner.md` for the planning chat: the shape, 23 of 24 agree, q01 listed, and these for its decision: (a) 0003 asks for an "assumption" kind (q23 filed under strengthen-weaken); (b) the draft lists, 13 skills and 10 knowledge entries; (c) a question that stands alone has `rests_on.paragraphs` `[1]`. No further paper until it has read it. After 0006 nothing is planned; I judged no other note worth the risk of rework before the shape is read.
-- **Findings not yet in a note:**
-  - **For the next second-solve note:** `BANK_STATUS.md` names the first solve's not-sure questions, and the agent must read it first; so the second solver knew those five flags (0004's report says so). Small leak. In the next such note, say the first solve's line in `BANK_STATUS.md` names its doubts, and ask the first solve's note to keep its `BANK_STATUS.md` line to counts, not ids.
-  - Choice "1" is the answer of 9 of 20 choice questions in both solves. I read q02, q07, q10, q13 (all "1"): each sound on its own. Watch the next paper.
-  - The summary question of 2025 slot 1 (a VA question) holds its direction line in `text`, as the page gave it. Look again when the shape is settled.
-  - `CLAUDE.md` says the user agent's contact is the company's name; the code takes it from `ATP_PASTPAPERS_CONTACT` on the box. No fetch is allowed for VARC, so nothing waits on it.
-  - 2020 slot 3 p3 ends without a full stop: the page's own. (So does sentence 3 of 2025 s1 q01: the page's own.)
+- **Head of `main` last reviewed:** `e8768e0` (merge of 0006). 0005 (`b6b117d`) and 0006 sound: see the log, round 6.
+- **The agent:** idle since 15:41 IST. Nothing queued. **This is on purpose:** `from-owner.md` (17 Dec, entry 1) says stop after the sample paper until the planning chat has read it.
+- **Queued:** nothing.
+- **The sample is in `for-owner.md` under "Taken in" (15:44),** with four points for the planning chat: the record shape; an "assumption" kind (q23); the draft lists (13 skills, 10 knowledge); standalone questions' `rests_on` `[1]`.
+- **Next, when the planning chat's read is in `from-owner.md`:**
+  1. One note for whatever the read changes in the shape or lists (if anything), on 2025 slot 1.
+  2. Then the solve of CAT 2025 slot 2 (newest first), a paper per note, and its second blind solve in a note of its own. Mind the leak below. Gate from then: my read (handbook 6.9 and 9).
+  3. Fold into the first of these the small mends below (do not send them alone).
+- **Small mends, not yet in a note:**
+  - q13 and q15: their `css.json` `rests_on.in_our_words` each end with a leftover bracket from 0003 ("the paper's nth paragraph is the record's nth"), now saying nothing. Take it out.
+- **Findings for later notes:**
+  - **For the next second-solve note:** `BANK_STATUS.md` names the first solve's not-sure questions, and the agent reads it first; so the second solver knew those flags (0004's report). In the next solve note, ask its `BANK_STATUS.md` line to give counts, not ids; in the second-solve note, say so.
+  - Choice "1" is the answer of 9 of 20 choice questions in 2025 slot 1, in both solves; each I read is sound. Watch the next paper.
+  - The summary question of 2025 slot 1 holds its direction line in `text`, as the page gave it. Look again when the shape is settled.
+  - `tests/` hold 16 eight-word runs of the paper's sentence-order direction line (boilerplate, not a passage or question; 26 before 0005). Not a fault; noted.
+  - `checks/2025-slot1/second-solve.json` names paragraphs 3 times in the old numbering: left as written (decided, in `for-owner.md`).
+  - `CLAUDE.md` says the user agent's contact is the company's name; the code takes it from `ATP_PASTPAPERS_CONTACT`. No fetch is allowed for VARC; nothing waits on it.
+  - 2020 slot 3 p3 ends without a full stop: the page's own.
+- **The sample's result:** 24 questions, 23 agree, 1 differs: q01 (typed order), first 3142, second 2143, both not sure; my read 2143, not sure. Listed for a person. Not sure in either: 5 (q01, q02, q06, q10, q17). My blind reads: 18 questions, all 17 agreed answers I agree with.
 - **Open with the owner:** `decisions.md` section 5 (the VARC key's source; a lawyer's look; who the teacher is). Nothing new from me.

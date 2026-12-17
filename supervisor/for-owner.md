@@ -12,6 +12,9 @@ Nothing yet.
 
 ## Decided for you (yours to overrule)
 
+- **17 Dec 2026, 15:44 IST. A passage's direction may be two lines.** In 5 of 102 passages (2022 slot 1 p1–p4, 2023 slot 3 p4) the page puts a second short heading line under the usual one. Both go into the passage's direction, each on its line, so the passage's text is its own. I let it stand.
+- **17 Dec 2026, 15:44 IST. The second blind solve is left as it was written.** It names paragraphs 3 times in the old numbering (the direction line counted as paragraph 1). It is the record of a blind solve, and only its answers are compared, so I did not have it rewritten.
+
 - **17 Dec 2026, 15:25 IST. A record our solve has filled is marked "solved".** The check knew only draft, validated and active. Note 0003 added "solved", allowed only when the solve and its structure record are both filled and a review entry names who solved it. It makes the check stricter, not looser. I let it stand.
 
 - **17 Dec 2026, 15:18 IST. The paper's direction line is not part of a passage.** Most passages, as read from the pages, begin with the line telling the student a passage and its questions follow. I ruled it out of the passage: paragraphs and word counts are the passage's own, and the line is kept apart, as found. Note 0005 makes the change and mends the sample's paragraph numbers; no answer changes.
@@ -19,6 +22,18 @@ Nothing yet.
 - **17 Dec 2026, 15:05 IST. The shape of a question's records, for the sample.** Note 0002 builds it as I proposed from the design copy, section 4: one folder for each question (question, solution, structure, metadata) and one for each passage (its text as it was, by code; and our reading of it, in our words). The page's key is kept out of every record until our solve is committed, then filled by code and compared. It is a proposal: the planning chat reads it with the sample paper (CAT 2025 slot 1) and may change it.
 
 ## Taken in (no question)
+
+- **17 Dec 2026, 15:44 IST. The sample paper, CAT 2025 slot 1, is solved twice and checked (notes 0002 to 0006). The bank stops here until the planning chat has read it.**
+  - **Done:** 24 questions in 4 passages and 8 that stand alone, each in the whole form (question, solution, structure record, metadata) and each passage with our reading of it. Every wrong choice says why it is wrong; every question has two ways. The page marks no key for this paper.
+  - **Two blind solves:** 23 of 24 agree. 1 differs: q01, a sentence-order question; both solvers were not sure. I read it as the second solve did, also not sure. It is listed for a person, not settled. Not sure in either solve: 5 (q01, q02, q06, q10, q17).
+  - **My read as a teacher:** 18 of 24 questions solved by me first. I agree with all 17 agreed answers I read.
+  - **The checks:** 97 tests pass; the read check and the records check pass; no request was made; no text of a passage or question in our own words (checked by code, eight words in a row).
+  - **For the planning chat to decide when it reads it** (my view in brackets):
+    1. The shape of the records (as proposed under "Decided for you", 15:05). [Keep it.]
+    2. A kind of its own for the "assumption" question: q23 is filed under strengthen-weaken for now. [Yes, a kind of its own.]
+    3. The draft lists: 13 skills and 10 knowledge entries in `study/`. [A first draft from one paper; let them grow with the next papers, then decide.]
+    4. A question that stands alone points at "paragraph 1" of its own text. [Fine as it is.]
+  - **What waits on the read:** the solve of the next paper, CAT 2025 slot 2. I write its note in the first round after the read is in `from-owner.md`, with any change the read asks for. The agent is idle until then.
 
 - **17 Dec 2026, 15:05 IST. The VARC section is read out (note 0001), with no request made.** 642 questions in 24 papers: 102 passages with 438 questions, 204 that stand alone, 111 typed. 15 carry a key from the page, marked not official. I checked it: my own counts match; every passage is tied to the right questions in the three papers I read; no protected file and no fetch manner touched; the tests pass.
 
