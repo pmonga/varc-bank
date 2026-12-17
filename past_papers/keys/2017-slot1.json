@@ -1,0 +1,645 @@
+{
+  "source": "2iim",
+  "official": false,
+  "questions": {
+    "2017-s1-q01": {
+      "key": "3",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.997,
+          "margin": 0.647
+        },
+        "question": {
+          "score": 0.972,
+          "margin": 0.639
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.769
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q02": {
+      "key": "1",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.997,
+          "margin": 0.647
+        },
+        "question": {
+          "score": 0.986,
+          "margin": 0.683
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.6
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q03": {
+      "key": null,
+      "matched": null,
+      "why_none": "their nearest question's match was weak (score 0.745, margin 0.465)"
+    },
+    "2017-s1-q04": {
+      "key": "3",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.997,
+          "margin": 0.647
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.709
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.619
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q05": {
+      "key": null,
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.997,
+          "margin": 0.647
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.652
+        },
+        "choice": null,
+        "sentences": null
+      },
+      "why_none": "the words of their mark differ from the choice its letter names"
+    },
+    "2017-s1-q06": {
+      "key": "1",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.997,
+          "margin": 0.647
+        },
+        "question": {
+          "score": 0.98,
+          "margin": 0.688
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.733
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q07": {
+      "key": "3",
+      "matched": {
+        "how": "alone",
+        "passage": null,
+        "question": {
+          "score": 0.958,
+          "margin": 0.686
+        },
+        "choice": {
+          "score": 0.945,
+          "margin": 0.677
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q08": {
+      "key": "1",
+      "matched": {
+        "how": "alone",
+        "passage": null,
+        "question": {
+          "score": 0.893,
+          "margin": 0.633
+        },
+        "choice": null,
+        "sentences": {
+          "count": 5,
+          "lowest_score": 1,
+          "smallest_margin": 0.736
+        }
+      },
+      "why_none": null
+    },
+    "2017-s1-q09": {
+      "key": "1",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.996,
+          "margin": 0.644
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.537
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.565
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q10": {
+      "key": "4",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.996,
+          "margin": 0.644
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.565
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.778
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q11": {
+      "key": "3",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.996,
+          "margin": 0.644
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.658
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.556
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q12": {
+      "key": "3",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.996,
+          "margin": 0.644
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.655
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.7
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q13": {
+      "key": "2",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.996,
+          "margin": 0.644
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.537
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.667
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q14": {
+      "key": "2",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.996,
+          "margin": 0.644
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.724
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.733
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q15": {
+      "key": "3",
+      "matched": {
+        "how": "alone",
+        "passage": null,
+        "question": {
+          "score": 0.879,
+          "margin": 0.561
+        },
+        "choice": null,
+        "sentences": {
+          "count": 5,
+          "lowest_score": 1,
+          "smallest_margin": 0.684
+        }
+      },
+      "why_none": null
+    },
+    "2017-s1-q16": {
+      "key": "3",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 1,
+          "margin": 0.739
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.688
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.852
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q17": {
+      "key": "2",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 1,
+          "margin": 0.739
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.711
+        },
+        "choice": {
+          "score": 1,
+          "margin": 1
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q18": {
+      "key": "3",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 1,
+          "margin": 0.739
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.688
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.714
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q19": {
+      "key": "32145",
+      "matched": {
+        "how": "alone",
+        "passage": null,
+        "question": {
+          "score": 0.881,
+          "margin": 0.58
+        },
+        "choice": null,
+        "sentences": {
+          "count": 5,
+          "lowest_score": 0.961,
+          "smallest_margin": 0.798
+        }
+      },
+      "why_none": null
+    },
+    "2017-s1-q20": {
+      "key": "2",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.985,
+          "margin": 0.639
+        },
+        "question": {
+          "score": 0.957,
+          "margin": 0.727
+        },
+        "choice": {
+          "score": 0.9,
+          "margin": 0.374
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q21": {
+      "key": "2",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.985,
+          "margin": 0.639
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.657
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.667
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q22": {
+      "key": "2",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.985,
+          "margin": 0.639
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.657
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.765
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q23": {
+      "key": "3",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.985,
+          "margin": 0.639
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.689
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.857
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q24": {
+      "key": "4",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.985,
+          "margin": 0.639
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.714
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.5
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q25": {
+      "key": "1",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.985,
+          "margin": 0.639
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.786
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.333
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q26": {
+      "key": "15243",
+      "matched": {
+        "how": "alone",
+        "passage": null,
+        "question": {
+          "score": 0.851,
+          "margin": 0.542
+        },
+        "choice": null,
+        "sentences": {
+          "count": 5,
+          "lowest_score": 1,
+          "smallest_margin": 0.667
+        }
+      },
+      "why_none": null
+    },
+    "2017-s1-q27": {
+      "key": "54132",
+      "matched": {
+        "how": "alone",
+        "passage": null,
+        "question": {
+          "score": 0.816,
+          "margin": 0.53
+        },
+        "choice": null,
+        "sentences": {
+          "count": 5,
+          "lowest_score": 1,
+          "smallest_margin": 0.641
+        }
+      },
+      "why_none": null
+    },
+    "2017-s1-q28": {
+      "key": "3",
+      "matched": {
+        "how": "alone",
+        "passage": null,
+        "question": {
+          "score": 0.963,
+          "margin": 0.665
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.774
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q29": {
+      "key": "4",
+      "matched": {
+        "how": "alone",
+        "passage": null,
+        "question": {
+          "score": 0.902,
+          "margin": 0.631
+        },
+        "choice": null,
+        "sentences": {
+          "count": 5,
+          "lowest_score": 1,
+          "smallest_margin": 0.725
+        }
+      },
+      "why_none": null
+    },
+    "2017-s1-q30": {
+      "key": "54123",
+      "matched": {
+        "how": "alone",
+        "passage": null,
+        "question": {
+          "score": 0.85,
+          "margin": 0.544
+        },
+        "choice": null,
+        "sentences": {
+          "count": 5,
+          "lowest_score": 0.969,
+          "smallest_margin": 0.624
+        }
+      },
+      "why_none": null
+    },
+    "2017-s1-q31": {
+      "key": "3",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 1,
+          "margin": 0.69
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.748
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.818
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q32": {
+      "key": "1",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 1,
+          "margin": 0.69
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.754
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.789
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q33": {
+      "key": "4",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 1,
+          "margin": 0.69
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.748
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.786
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2017-s1-q34": {
+      "key": "3",
+      "matched": {
+        "how": "alone",
+        "passage": null,
+        "question": {
+          "score": 0.957,
+          "margin": 0.649
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.45
+        },
+        "sentences": null
+      },
+      "why_none": null
+    }
+  }
+}
