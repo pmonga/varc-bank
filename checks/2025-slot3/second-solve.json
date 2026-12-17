@@ -1,0 +1,288 @@
+[
+  {
+    "id": "2025-s3-q01",
+    "answer": "2143",
+    "why": "Sentence 2 opens: some candidates put their picture on their leaflet, and the power of the photo needs study. Sentence 1 gives the first step of that study, the bond the picture makes between the man and the voter. Sentence 4 draws from that bond a return to a fatherly, elite kind of election, and sentence 3 widens to the general charge that the photo replaces politics with a way of being.",
+    "wrong": [
+      {"choice": "2134", "why_wrong": "Sentence 3 is the broad summing up (the photo as a weapon against thought); put before 4, it leaves the narrower point on fatherly elections hanging after the general close, and 4 no longer follows from the personal bond of 1."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s3-q02",
+    "answer": "2",
+    "why": "Paragraph 1 says the tribal mind lets the planes of being and of time fuse freely, so seas fly and beasts talk, and that it ties feeling to the motif of the tale. Things passing easily from one kind of being to another is what choice 2 names.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "The self-aware form belongs to the secular mode, where a human creator takes God's place; the passage sets tribal tales against it."},
+      {"choice": "3", "why_wrong": "Paragraph 1 says plainly that tribal work does have its rules and conventions."},
+      {"choice": "4", "why_wrong": "The passage never calls tribal tales crude or undeveloped; it treats their way of seeing with respect."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s3-q03",
+    "answer": "4",
+    "why": "Paragraph 2 sets the two apart by what each deals with: images give sense to the space around us, and memory links us across time. Choice 4 says just this.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "Both halves are not the stated contrast; the passage calls image-making an inborn gift, but never says memory alone is central to the mind, so no difference is drawn this way."},
+      {"choice": "2", "why_wrong": "This is about which faculty tribal artists lean on, not what makes the two faculties differ."},
+      {"choice": "3", "why_wrong": "The passage calls imagination inborn, not something that must be trained; the cultivated kind is set against tribal memory only in passing, and this is not the main difference."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s3-q04",
+    "answer": "1",
+    "why": "Paragraph 3: unable to rule over land, tribal groups turned to mastering time, and their rite of speaking with the dead in a trance is given as the proof of that urge. So the worship is a way to hold power over time.",
+    "wrong": [
+      {"choice": "2", "why_wrong": "It says how the ancestors are honoured (by clay and wooden figures), not why they are worshipped."},
+      {"choice": "3", "why_wrong": "The knowledge system built on memory is a separate point in the same paragraph; it is not the reason for the worship."},
+      {"choice": "4", "why_wrong": "The passage says the opposite: they saw that rule over land was not for them."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s3-q05",
+    "answer": "4",
+    "why": "The claim is that tribal imagining fuses levels of being and time, keeps no fixed order, and mixes art with daily life. Talk with the dead turning up in tales fits that fusion of planes and harms nothing, so it is the exception.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "Paragraph 4 says a tribal epic may start from a small daily event and paintings blend with living space; leaving out the ordinary would go against that."},
+      {"choice": "2", "why_wrong": "The passage says tribal tales follow no set order of time; a neat start, middle and end would weaken it."},
+      {"choice": "3", "why_wrong": "Seas flying and mountains swimming are not a rational, scientific picture of nature; if tales kept to science, the dreamlike claim would fall."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s3-q06",
+    "answer": "4312",
+    "why": "Sentence 4 brings in the newest, gender-free name. Sentence 3 begins with what those activists did and adds that grammar's gender is not about sex. Sentence 1 gives a known activist who turns the new name down, and sentence 2 closes with figures showing how few use it.",
+    "wrong": [
+      {"choice": "2431", "why_wrong": "Opening on the figures makes the tiny share for the new name come before the name has been brought in; the word for a summed-up population also reads like a close, not an opening."}
+    ],
+    "sure": "not sure",
+    "doubt": "2431: sentence 4 speaks of one more name, which needs earlier names, and sentence 2 is the only one that names the older ones, so it could open; the activist's refusal would then close the paragraph."
+  },
+  {
+    "id": "2025-s3-q07",
+    "answer": "1",
+    "why": "Four sentences make one line: music is found everywhere and draws on many parts of the brain (2), taking part in it is very hard work for the mind and found in every culture (5), the urge to make music runs through all societies (4), and this bond is woven into who we are (3). Sentence 1 turns to feeling and to research on it, a topic the others never touch.",
+    "wrong": [
+      {"choice": "2", "why_wrong": "It belongs: it opens the theme of a universal pursuit that uses many brain resources, which 5 then builds on."},
+      {"choice": "3", "why_wrong": "It belongs: its pointer to an inborn bond needs 4's universal urge just before it."},
+      {"choice": "4", "why_wrong": "It belongs: it gives the universal urge that 3 points back to."},
+      {"choice": "5", "why_wrong": "It belongs: it carries on 2's point on the brain, calling music among the hardest things the mind does."}
+    ],
+    "sure": "not sure",
+    "doubt": "2 or 5: the two say nearly the same thing, so one may be the spare; then 4, 3 and 1 could run as an opening for a study of music and feeling, ending on the research into emotion."
+  },
+  {
+    "id": "2025-s3-q08",
+    "answer": "2",
+    "why": "The passage gives three reasons for going back to the tailor: not wanting what everyone else wears, seeing the waste of fast fashion, and wanting a made-to-fit garment without a high price. Choice 2 holds all three: a move from sameness and waste toward fitted, fairly priced clothes.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "It keeps price, fit and style but drops the waste and the wish to stand apart, two of the three reasons."},
+      {"choice": "3", "why_wrong": "It says every Indian shopper, while the passage speaks only of the mindful one; and it gets the brands wrong, since the fast-fashion chains are not the costly option."},
+      {"choice": "4", "why_wrong": "The passage calls fast fashion wasteful, not costly branded clothes, and speaks of a careful few, not people in general."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s3-q09",
+    "answer": "1",
+    "why": "The order is: the family and its ill males, then the bad behaviour, then where on the X chromosome the fault lay, then the exact point change in the MAOA gene. Narrowing from a region to a single gene puts the sentence at blank 3, which is choice 1.",
+    "wrong": [
+      {"choice": "2", "why_wrong": "Blank 4 is after the point change has been found; going back to a broad region after the exact fault is named runs the wrong way."},
+      {"choice": "3", "why_wrong": "Blank 2 would split the syndrome from the line that lists its behaviour, which must follow it at once."},
+      {"choice": "4", "why_wrong": "Blank 1 comes before the family and its affected males are brought in, so the sentence's males would have nothing to refer to."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s3-q10",
+    "answer": "3",
+    "why": "Utilitarianism, as paragraph 3 puts it, aims at the greatest total wellbeing. Choice 3 gives more weight to the worst-off instead of raising the total, a steady and full turn away from that aim.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "Ranking policies by total social welfare is the utilitarian rule itself."},
+      {"choice": "2", "why_wrong": "It begins with fixed rules whatever the results, but then judges by the widest social good, which brings the utilitarian test back in; it is mixed, not opposite."},
+      {"choice": "4", "why_wrong": "It wears the duty label but picks the option with the highest total benefit, which is utilitarian in practice."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s3-q11",
+    "answer": "3",
+    "why": "The passage sets the pull of a neutral machine judge against doubt that it grasps morals, fears that encoding ethics flattens it, notes that AI can reason from fixed axioms at scale, and uses physics to show many theories sharing one structure. Choice 3 has each of these.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "The passage does not throw out formal methods or bar AI from every role; it raises doubts and then looks at how formalising works."},
+      {"choice": "2", "why_wrong": "It says encoding keeps nuance, the reverse of paragraph 2's worry, and that physics points to one unified theory, when the passage stresses that theories stay many."},
+      {"choice": "4", "why_wrong": "Paragraph 2 treats copying human judgement as a risk, not as progress; the passage does not argue AI should take charge."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s3-q12",
+    "answer": "1",
+    "why": "If, as in physics, each theory covers its own part of the field, then a machine working from fixed starting points must first know which theory fits the case in hand. Without a sound way of choosing, the comparison gives no guide to practice.",
+    "wrong": [
+      {"choice": "2", "why_wrong": "This is far stronger than needed: the plan can work with a rule for overlaps; cases need not always sit in one area alone."},
+      {"choice": "3", "why_wrong": "It goes against the comparison, which rests on many theories each with its own scope, not one master code."},
+      {"choice": "4", "why_wrong": "The passage says ethical theories diverge; if all gave the same answer, the comparison with differing physical theories would be pointless."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s3-q13",
+    "answer": "4",
+    "why": "Nothing in the passage foresees all ethics merging into one system, and it never calls context needless; paragraph 2 says the reverse, and paragraphs 4 and 5 stress theories that keep diverging. So choice 4 cannot be inferred.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "Paragraphs 4 and 5 support it: theories in both fields start from a few postulates, share that form, and still differ."},
+      {"choice": "2", "why_wrong": "This is paragraph 2's deeper concern almost point for point."},
+      {"choice": "3", "why_wrong": "Paragraph 1 gives the appeal of a judge free of bias and inconsistency, and paragraph 2 asks whether it really grasps morals; the details of bribes and tiredness are a fair stretch of that."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s3-q14",
+    "answer": "1",
+    "why": "Sentence 5 brings in the deep-sea nodules, 2 says the team found they also make oxygen (the also answers 5's not only), 4 says why that is a surprise, and 3 tells how the team worked. Sentence 1, on plankton at the surface, is about a different source, and 4 already gives the usual view of where oxygen comes from.",
+    "wrong": [
+      {"choice": "2", "why_wrong": "It is the finding itself, and its also ties back to 5."},
+      {"choice": "3", "why_wrong": "It belongs: it tells how the team named in 2 did the work."},
+      {"choice": "4", "why_wrong": "It belongs: it explains why the finding in 2 is unexpected."},
+      {"choice": "5", "why_wrong": "It belongs: it names the rocks that 2's they refers to."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s3-q15",
+    "answer": "4",
+    "why": "The passage's end point is that what we call knowledge of the past does not logically depend on the past, because a memory-belief is wholly made of what is present now. Choice 4 gives both the conclusion and its reason.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "It narrows the point to a single remembered event possibly being made up, and misses that the past itself need not have existed and the present-only nature of the belief."},
+      {"choice": "2", "why_wrong": "Its first half is muddled, and it leans on the five-minute example, which is an illustration, not the essence."},
+      {"choice": "3", "why_wrong": "It is close, but leaves out why: that the whole belief happens now; and it misses the claim of logical independence that the passage ends on."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s3-q16",
+    "answer": "1",
+    "why": "Blank 1 follows the claim that growth now needs inequality; the sentence shows how, with the gains of growth going to wealth instead of to living standards. It also brings in wealth, so the next line can begin by setting wealth against wages. Choice 1 is blank 1.",
+    "wrong": [
+      {"choice": "2", "why_wrong": "Blank 4 is at the end, after capital income has risen by design; the sentence could sum up there, but then wealth enters the paragraph with no lead-in."},
+      {"choice": "3", "why_wrong": "Blank 3 follows the point on lost checks to inequality and comes before the link of wealth and income; the sentence on productivity breaks that line."},
+      {"choice": "4", "why_wrong": "Blank 2 sits between the sources of wealth and the restatement that begins with in other words, which must follow those sources directly."}
+    ],
+    "sure": "not sure",
+    "doubt": "2 (blank 4): the last line says capital income was raised by design while wages stood still, and the sentence would close the paragraph by saying where productivity gains now go."
+  },
+  {
+    "id": "2025-s3-q17",
+    "answer": "1",
+    "why": "Paragraph 2: the dispute grew into one on forest policy as a whole once it was shown that the draft copied the Act of 1878, which itself rested on the colonial state seizing ownership. So the draft carrying on colonial control is the reason.",
+    "wrong": [
+      {"choice": "2", "why_wrong": "The passage does not judge the officials' defence unjust; and the defence and protest are the first dispute, not why it grew."},
+      {"choice": "3", "why_wrong": "This is the ground of the first, narrower dispute in paragraph 1, not of its widening."},
+      {"choice": "4", "why_wrong": "Commerce and revenue are charged to the British system of forestry, not said of the draft itself; and they are not what widened the dispute."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s3-q18",
+    "answer": "4",
+    "why": "The passage says German experts were brought in to run the forests and that colonial forestry shut out villagers. Germans known for trampling forest peoples' rights would fit that story or even support it, so it does not weaken it.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "It would put the forests' loss on the tribals, against the passage's account of the railways' demand and of the villagers' fair claim."},
+      {"choice": "2", "why_wrong": "Paragraph 2 says the colonial taking of ownership had little earlier precedent; denial of access by earlier rulers would undercut that."},
+      {"choice": "3", "why_wrong": "Paragraph 4 says railway timber came from cutting India's own forests; imported timber would knock out that account."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s3-q19",
+    "answer": "3",
+    "why": "The passage ties heavy forest loss to the railways' needs, not to either law, and the draft was shelved, so it caused nothing. Fights, a colonial line of descent and state control are shared by both.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "Both drew bitter debate: the draft in 1982 and the older Act inside the colonial service (paragraph 4)."},
+      {"choice": "2", "why_wrong": "The older Act is the colonial state's, and the draft was modelled closely on it."},
+      {"choice": "4", "why_wrong": "The older Act took ownership for the state, and the draft would have widened state officials' control over produce and entry."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s3-q20",
+    "answer": "4",
+    "why": "Paragraph 3: the critics' main demand, which the state still refuses, is to give degraded forest land to people and communities to plant. Choice 4 names that reform.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "The state's claim is what stands now; the critics want it given up, so it is no reform yet to come."},
+      {"choice": "2", "why_wrong": "The state has already stopped harmful practices such as clear-cutting natural forests; a full ban is not what the critics are said to be waiting for."},
+      {"choice": "3", "why_wrong": "Ending the use of forests for revenue and stopping harmful felling show this has, in part, already been done."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s3-q21",
+    "answer": "4",
+    "why": "Each term in choice 4 is the core of one paragraph in turn: dams as the bodily form of a drive to master nature (1), damming as never neutral (2), costs and gains never weighed by the people (3), and the forces, alternative power among them, that have slowed building (4).",
+    "wrong": [
+      {"choice": "1", "why_wrong": "Livelihoods and algae are both details inside paragraph 2, and the quarter century is a passing time mark; the set does not cover the passage's main lines."},
+      {"choice": "2", "why_wrong": "Lucrative contracts is a side detail of paragraph 1, and the expected life of old dams is one detail of paragraph 3."},
+      {"choice": "3", "why_wrong": "Paragraph 1's point is that most dams are small and unnoticed, not the giant ones; and worship of modernity is the defence the author questions, not the author's argument."}
+    ],
+    "sure": "not sure",
+    "doubt": "3: sacrifice zone and water impoundment are the closing words of paragraphs 2 and 4, and the temples of modernity open paragraph 3, so this set also follows the passage paragraph by paragraph."
+  },
+  {
+    "id": "2025-s3-q22",
+    "answer": "4",
+    "why": "The two famous dams are named as the showy results of the drive to master nature, and the sentence turns at once to the many smaller dams few notice. The point is that the same drive is behind both large and small.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "The thin blue line on a map is a separate image, about rivers below reservoirs; it is not why the dams are named."},
+      {"choice": "2", "why_wrong": "The messianic word is used of the drive, not of employers, and builders becoming such figures is never said."},
+      {"choice": "3", "why_wrong": "Charismatic is said of the structures, not of the people who made them."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s3-q23",
+    "answer": "1",
+    "why": "Dams are called the bodily form taken by a drive to conquer and control: a concrete case in which an urge shows itself. Example and outward showing is that meaning.",
+    "wrong": [
+      {"choice": "2", "why_wrong": "Concrete fits in part, but viability means being workable, which has no place here."},
+      {"choice": "3", "why_wrong": "Lasting and good timing have nothing to do with giving an idea a physical form."},
+      {"choice": "4", "why_wrong": "Building and making name the work of putting up dams, not the sense of dams as the embodiment of a drive."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s3-q24",
+    "answer": "2",
+    "why": "The passage calls the smaller dams not without weight and blocking most large rivers; it never says they are safer than the big ones. So choice 2 is not a valid inference.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "Paragraph 4: opposition and other power sources have slowed building, yet a new wave keeps the balance on the side of dams."},
+      {"choice": "3", "why_wrong": "Paragraph 2 says that in the American West dams helped take land from Indigenous people."},
+      {"choice": "4", "why_wrong": "Paragraph 3 cites the huge sum spent and doubts a fair return; that the cost may not be justified follows."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  }
+]
