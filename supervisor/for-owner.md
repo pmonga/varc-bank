@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **17 Dec 2026, 20:38 IST. Two more papers solved (CAT 2021 slot 3, CAT 2020 slot 1), and the second site's key pages kept for four papers.** All checks pass (161 tests).
+  - **2021 slot 3 (note 0033):** 24 questions, 21 sure, 3 not sure. No key on the page. I read 11 with my own answer first: I agree with all 11.
+  - **2020 slot 1 (note 0035):** 26 questions, 21 sure, 5 not sure. The first site's page keys 1 question (q01) and it differs from ours. I read 14 with my own answer first: I agree with 12. On q01 I lean to the page's key; on q21 (an order, marked not sure) I lean to our rival order. Both are listed for a person; the second site's key will be compared first.
+  - In 2020 slot 1, one choice (q15) and one sentence (q21) stop part way. The kept page itself cuts them off; our reader is not at fault.
+  - **Key pages (note 0034):** 2022 slot 3 and 2021 slots 1–3 fetched, 6 requests, all fine. Note 0038 reads them and compares; note 0039 fetches 2020 slot 1's page.
+  - 16 papers of 24 solved. As decided at 20:13, no new paper is solved until the 2025 differs (note 0037) are read.
+
 - **17 Dec 2026, 20:13 IST. Our answers against the second site's key: 230 of 264 agree (87%). 34 differ.** (Asked for in entry 3 and entry 4.)
   - **2025, three papers:** 72 questions, 64 agree, 8 differ.
   - **All 11 keyed papers (2022 slots 1–2, 2023, 2024, 2025):** 264 questions, 230 agree, 34 differ, 0 without a key.

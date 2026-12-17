@@ -419,3 +419,14 @@ One short entry for each round, newest last.
 - Sent **0036**: 2iim key into records; "validated" by code for sure+agree (expect 201).
 - Sent **0037**: the 8 differs of 2025 re-read with the key known (sample of this kind).
 - Queue: 0033 (running), 0034, 0035, 0036, 0037.
+
+## Round 31 — Thu 17 Dec 2026, 20:18–20:38 IST
+
+- New: report on 0033. My mailbox copy then went stale: the agent finished 0034 and 0035 and began 0036 during the round; I read those two reports from `origin/mailbox` by git show (read only). No new owner entry.
+- **Merge reviewed: `4063278` (0033, CAT 2021 slot 3). Sound.** Files: only that paper's questions/passages, its pairs file, BANK_STATUS (1 line). 24 solved, 48 ways, 21 sure / 3 not sure (q15, q22, q24); counts mine match. 8-word runs 0. My read (rule as round 15 + the 3 not sure): agree all 11.
+- **Merge reviewed: `95a4042` (0034, key pages of 2022-3, 2021-1..3). Sound.** Diff: BANK_STATUS only. 6 requests, one host, all 200 (report's word; raw-keys not in my copy); 21 across runs.
+- **Merge reviewed: `816ac9c` (0035, CAT 2020 slot 1). Sound.** Files: only that paper's questions/passages, its pairs file, BANK_STATUS. 26 solved, 52 ways, 21 sure / 5 not sure; counts mine match; 8-word runs 0. First-site key q01 differs (4 vs ours 1). Cut-off q15 choice 4 and q21 sentence 4: cut on the kept page itself (grep of the raw body). My read 14 (rule + 5 not sure + q01): agree 12; lean to the key on q01 and to the rival 1324 on q21. Listed, not settled.
+- Ran in my copy on `816ac9c` (after the fetch had ended): types pass; `npm test` 161 pass (no skip/only/todo added); `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 16 papers.
+- Sent **0038**: 2iim key read, put into records and compared for 2022-3, 2021-1..3. Sent **0039**: 2020-1 key page fetched (≤ 3 requests).
+- Hold stands: no new solve until 0037 is read.
+- Queue: 0036 (running), 0037, 0038, 0039.

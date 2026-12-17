@@ -1,8 +1,13 @@
 # The supervisor's state
 
-**Written:** Thu 17 Dec 2026, 20:14 IST, round 30.
+**Written:** Thu 17 Dec 2026, 20:38 IST, round 31.
 
-- **Head of `main` last reviewed:** `d288eda` (merge of 0032, key compare). 0031 (`5a26e13`) and 0032 both sound (round 30).
+- **Head of `main` last reviewed:** `816ac9c` (merge of 0035, 2020 slot 1). 0033 (`4063278`), 0034 (`95a4042`), 0035 all sound (round 31).
+- **Round 31 (mailbox copy was stale: status still said 0034 while the agent was on 0036; I read the 0034/0035 reports from `origin/mailbox` with git show, read only).**
+  - **2021 slot 3 (0033):** 21 sure, 3 not sure (q15 rival 3, q22 rival 2, q24 rival 1234). No page key. 5 typed (orders q01, q14, q24; odd q06, q08). Spread 2/1/10/6 of 19. My read 11 (q02,05,08,11,14,15,17,20,22,23,24), my answer first: agree all 11; q24 doubt fair.
+  - **0034:** only BANK_STATUS; 6 requests (report's word), one host, all 200; 21 across runs of 80.
+  - **2020 slot 1 (0035):** 26 q, 21 sure, 5 not sure (q06, q10, q12, q15, q21). First-site key q01 = 4, ours 1 (sure): differs. 5 typed (orders q03, q21, q26; odd q13, q14). q15 choice 4 and q21 sentence 4 cut off **on the kept raw page itself** (checked by grep): not a reader fault. My read 14 (rule 8 + 5 not sure + q01): agree 12; **q01 I lean to 4 (the key's)**; **q21 I lean to rival 1324**; q12 3 vs 4 close. Counts mine match; 8-word runs 0.
+  - Ran in my copy on `816ac9c`: types; 161 tests; check.ts 0; check-copy 0; --solved 0 for all 16 papers.
 - **THE KEY COUNT (round 30): 264 keyed, 230 agree, 34 differ, 0 no key. Sure 201/14, not sure 29/20. 2025: 64/8.** My count by `~/scratch-varc/r30/count.js` matches. Spread ours 49/54/62/63, key 48/55/62/63: the lean is the paper's. First site 9/9 agree with 2iim. In `for-owner.md` under Taken in.
   - **My gate read is weak:** ~17 of the 34 differs were in my samples (2022–2024); I sided with ours on all but 2024-1 q13. Told the owner.
   - **HOLD: no new solve note** (after 0035, already queued) until 0037 (2025 differs, the sample) is merged and read by me. Decided, in for-owner. Then: the other 26 differs in batches (2024: 10; 2023: 9; 2022: 7), and solves on (mended if 0037 shows a repeated slip). Explanations: none on kept pages (behind solution links, never fetched); asked owner in Open (recommend not fetch).
@@ -22,8 +27,12 @@
   - **The lean to choice 4:** in the compare note (by code), set the spread of the site's keys beside the spread of our answers, paper by paper. Keys lean too → the paper's; only ours lean → the solver's habit: tell the owner in `for-owner.md`.
   - **2017/2018 typed questions with gaps:** the reader is mended first, in its own note, before those papers' build notes (already planned).
   - **After the first three papers' keys are compared:** the counts under "Taken in" (entry 3). That number decides how much is shown to the first students: put it high in that round's `for-owner.md`.
-- **The agent:** on 0033 (since 20:08 IST): the solve of 2021 slot 3.
-- **Queue:** 0033 (running), 0034, 0035, 0036, 0037.
+- **The agent:** on 0036 (since ~20:28 IST).
+- **Queue:** 0036 (running), 0037, 0038, 0039.
+  - **0038** (sent round 31): read-keys + 0036's program + key-compare for 2022-3, 2021-1, 2021-2, 2021-3 only; stops if 0034/0036 not merged; first-site vs 2iim differ (2021-1 q01) → nothing written for that paper. **On merge look for:** 4 key files, only metadata.json of those 4 papers, 4 compare files, BANK_STATUS; my own agree/differ count; totals over 15 papers.
+  - **0039** (sent round 31): fetch the 2iim page of 2020-1 only (copy of 0034; ≤ 3 requests). **On merge look for:** only BANK_STATUS; raw-keys tracked 0; across-runs ≤ 80 (was 21).
+  - **After 0039:** read-keys + into records + compare for 2020-1 (q01: first site 4 vs ours 1; if 2iim also 4 it's a differ).
+  - **Still held:** no new solve note until 0037 is merged and read by me (2020-2 next, copy of 0035).
   - **0035** — solve of 2020 slot 1 (sent round 29; copy of 0033 with 2020-1). Scratch build (clone, deleted): check passed unchanged; **26 q**, 4 passages, 18 tied, 8 alone; typed q03, q21, q26 (4 sentences), q13, q14 (5). Layout files: 2025/2024 only. **On merge look for:** as 0027; 26 questions; no keys/ or key-compare opened.
   - **0034** — key pages fetched for 2022-3, 2021-1, 2021-2, and 2021-3 if merged (sent round 29; copy of 0026). ≤ 2+N requests, one host; no page opened; no key file; no record. **On merge look for:** only BANK_STATUS (1 line); raw-keys tracked 0; request counts (report's word; raw-keys not in my copy); across-runs total ≤ 80 (was 15).
   - **After 0034 merges:** a note running read-keys for those papers (once 0031 is read sound), then the compare (0032's script) for them.
