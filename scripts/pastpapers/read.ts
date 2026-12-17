@@ -23,6 +23,10 @@ export interface ReadPaths {
    * questions after it, up to the next block, stand alone. Nothing of it is kept. */ alone?: string[];
   /** A `passage` block whose words match one of these is the paper's direction for the questions after it, up to the next block:
    * they stand alone, and each keeps the direction's words as found. */ direction?: string[];
+  /** A passage block whose first line matches one of these (the whole line) begins with the paper's direction for the passage (the
+   * line that says a passage follows with its questions): that line is kept, as found, in the passage's `direction`, and left out of
+   * its `text` (the bank's note 0005). Where the next lines are on the list too, they go with it, each on its line. Known by this closed list, not by the page: the page does not mark the line apart the same way
+   * in every paper. A passage whose first line is not on the list keeps its text whole, and its direction is null. */ passage_direction?: string[];
 }
 /** What a page asks that is not open to us: a mark on the page (a sign-in form, a pay wall). */
 export interface Gate { marks: string[] }
@@ -32,7 +36,9 @@ export interface ReadQuestion {
   number: number; sectionLabel: string | null; kind: "choices" | "typed" | null;
   text: string; html: string; pictures: string[]; choices: Choice[]; key: string | null; passage: number | null; direction: string | null;
 }
-export interface ReadPassage { index: number; text: string; html: string; pictures: string[] }
+/** A passage: `text` is the passage's own words; `direction` the paper's line before it, as found, or null (note 0005); `html` the
+ * block as the page has it, whole. */
+export interface ReadPassage { index: number; direction: string | null; text: string; html: string; pictures: string[] }
 export interface ReadPage { questions: ReadQuestion[]; passages: ReadPassage[]; gated: boolean }
 
 const split = (path: string): [string, string | null] => {
@@ -71,6 +77,17 @@ export function textOf(n: HTMLElement): string {
 const str = (v: HTMLElement | string | null): string | null => v === null ? null : typeof v === "string" ? v : textOf(v);
 const pics = (n: HTMLElement | null, path: string): string[] => n ? all(n, path).map((v) => typeof v === "string" ? v : "").filter(Boolean) : [];
 
+/** A passage block's text split into the paper's direction (its first lines, each on the list, in a row; most often one line) and the
+ * passage's own text. A block whose first line is not on the list keeps its text whole, with no direction; a block that is nothing but
+ * such lines is left whole too. */
+export function passageDirection(text: string, list: string[] | undefined): { direction: string | null; rest: string } {
+  const lines = text.split("\n");
+  let k = 0;
+  while (k < lines.length - 1 && (list ?? []).some((rx) => new RegExp(rx, "i").test(lines[k]))) k++;
+  if (k === 0) return { direction: null, rest: text };
+  return { direction: lines.slice(0, k).join("\n"), rest: lines.slice(k).join("\n") };
+}
+
 export function readPage(html: string, p: ReadPaths, gate: Gate): ReadPage {
   const d = parse(html);
   const gated = gate.marks.some((m) => d.querySelector(m) !== null);
@@ -95,7 +112,8 @@ export function readPage(html: string, p: ReadPaths, gate: Gate): ReadPage {
       if (matches(p.alone, text)) current = { passage: null, direction: null, section: undefined };
       else if (matches(p.direction, text)) current = { passage: null, direction: text, section: undefined };
       else {
-        passages.push({ index: passages.length + 1, text, html: n.innerHTML, pictures: pics(n, p.picture) });
+        const { direction, rest } = passageDirection(text, p.passage_direction);
+        passages.push({ index: passages.length + 1, direction, text: rest, html: n.innerHTML, pictures: pics(n, p.picture) });
         current = { passage: passages.length, direction: null, section: undefined };
       }
       continue;

@@ -8,7 +8,9 @@
  *   2. every question file is whole: its number, its text, its choices (two or more, each with an id and words or a picture) or that it
  *      is typed; a key, if any, is one of its choices and marked not official; the passage it names exists, and names it back;
  *   3. no passage is empty: each has words (at least MIN_PASSAGE_WORDS: a shorter block is a direction, not a reading passage), and
- *      at least one question; a typed question (a VARC question that stands alone) has none;
+ *      at least one question; a typed question (a VARC question that stands alone) has none; each passage has its `direction` (the
+ *      paper's line before it, a string on the source's `passage_direction` list, or null), and its text does not begin with a line on
+ *      that list (note 0005);
  *   4. no read file holds a word of the site's solution fields. The kept page's solution fields (the source's `site_solution`) are
  *      looked at here by code only, never printed: no run of SHINGLE words from them, that is not also in the paper's own words on
  *      the same page, is in a read file; no read file has a field named for them, or the marks of their place on the page.
@@ -145,6 +147,10 @@ export function check(o: CheckOptions, config: Config = loadConfig()): Result {
       else if (n < MIN_PASSAGE_WORDS) problems.push(`${at}: ${n} words, fewer than ${MIN_PASSAGE_WORDS}: a direction, not a reading passage`);
       const mine = (named.get(id) ?? []).sort((a, b) => a - b);
       if (!mine.length) problems.push(`${at}: no question names it`);
+      const onList = (t: string): boolean => (s.read.passage_direction ?? []).some((rx) => new RegExp(rx, "i").test(t));
+      if (!("direction" in v) || (v.direction !== null && typeof v.direction !== "string")) problems.push(`${at}: its direction is neither null nor a string`);
+      else if (typeof v.direction === "string" && !v.direction.split("\n").every(onList)) problems.push(`${at}: its direction is not lines on the direction list`);
+      if (typeof v.text === "string" && onList(v.text.split("\n")[0])) problems.push(`${at}: its text begins with a line on the direction list`);
       const listed = Array.isArray(v.questions) ? [...v.questions].sort((a: number, b: number) => a - b) : null;
       if (!listed || listed.join(",") !== mine.join(",")) problems.push(`${at}: its list of questions is not the questions that name it`);
     }

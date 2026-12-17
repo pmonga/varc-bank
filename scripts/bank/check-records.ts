@@ -6,7 +6,7 @@
  * It ends with 0 only if all of these hold, and with 1 if any fails (each failure is named; no text of a paper is printed):
  *   1. every question the read files have for the paper has its folder and four files, and every passage its two; no folder beyond them;
  *      each file has its fields, no others, with the right types;
- *   2. question.json and passage.json are what the build makes from the read files (text, choices, sentences, passage tie, counts):
+ *   2. question.json and passage.json are what the build makes from the read files (text, direction, choices, sentences, passage tie, counts):
  *      so no key is in them;
  *   3. no field named level or time, in any record;
  *   4. metadata: its fields by code; a status past "draft" (solved, validated, active) only with solution.json and css.json filled and

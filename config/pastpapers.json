@@ -54,6 +54,13 @@
         "direction": [
           "^The (four|five|six) sentences .* properly sequenced",
           "^The passage given below is followed by (four|five) alternate summaries"
+        ],
+        "passage_direction": [
+          "^The passage below is accompanied by (a set of )?((three|four|five|six) )?questions\\. (Choose the best answer to each question|Based on the passage, choose the best answer for each question)\\.?$",
+          "^A set of questions accompanies the passage below\\. Choose the best answer to each question\\.$",
+          "^Read the passage carefully and answer the (questions given( below)?|following questions|given questions):?$",
+          "^Read the following passage and answer the questions that follow:?$",
+          "^Comprehension:$"
         ]
       },
       "site_solution": [

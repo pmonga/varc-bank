@@ -47,8 +47,8 @@ export const readJson = (path: string): any => JSON.parse(readFileSync(path, "ut
 export const toJson = (v: unknown): string => JSON.stringify(v, null, 2) + "\n";
 
 /** What the read files of a paper hold, as the records need it. */
-export interface ReadQuestion { number: number; kind: "choices" | "typed"; text: string; choices: { id: string; text: string }[]; passage: string | null; key: string | null; file: string }
-export interface ReadPassage { n: number; id: string; text: string; questions: number[]; file: string }
+export interface ReadQuestion { number: number; kind: "choices" | "typed"; direction: string | null; text: string; choices: { id: string; text: string }[]; passage: string | null; key: string | null; file: string }
+export interface ReadPassage { n: number; id: string; direction: string | null; text: string; questions: number[]; file: string }
 export interface ReadPaper { questions: ReadQuestion[]; passages: ReadPassage[]; problems: string[] }
 
 /** The read files of one paper (by note 0001). The key is read here only for key.ts and the check of the key, never for a record's text. */
@@ -59,17 +59,17 @@ export function readPaper(p: Paper): ReadPaper {
   if (!existsSync(qd)) { out.problems.push(`no read files at ${rel}/${SECTION}`); return out; }
   for (const f of readdirSync(qd).filter((x) => /^q\d+\.json$/.test(x)).sort()) {
     const v = readJson(join(qd, f));
-    out.questions.push({ number: v.number, kind: v.kind, text: v.text, choices: (v.choices ?? []).map((c: any) => ({ id: c.id, text: c.text })),
+    out.questions.push({ number: v.number, kind: v.kind, direction: v.direction ?? null, text: v.text, choices: (v.choices ?? []).map((c: any) => ({ id: c.id, text: c.text })),
       passage: v.passage ?? null, key: v.key ?? null, file: `${rel}/${SECTION}/${f}`.split("\\").join("/") });
   }
   if (existsSync(pd)) for (const f of readdirSync(pd).filter((x) => /^p\d+\.json$/.test(x)).sort((a, b) => parseInt(a.slice(1)) - parseInt(b.slice(1)))) {
     const v = readJson(join(pd, f));
-    out.passages.push({ n: parseInt(f.slice(1)), id: v.id, text: v.text, questions: v.questions ?? [], file: `${rel}/passages/${f}`.split("\\").join("/") });
+    out.passages.push({ n: parseInt(f.slice(1)), id: v.id, direction: v.direction ?? null, text: v.text, questions: v.questions ?? [], file: `${rel}/passages/${f}`.split("\\").join("/") });
   }
   return out;
 }
 
-/** The paragraphs of a passage as the page kept them: the read file's text, split at its line breaks, empty lines left out. */
+/** The paragraphs of a passage as the page kept them: the read file's text (the passage's own, its direction line apart: note 0005), split at its line breaks, empty lines left out. */
 export const paragraphsOf = (text: string): string[] => text.split("\n").filter((x) => x.trim() !== "");
 /** Words, by code: each run of letters or digits between spaces that holds a letter or a digit. */
 export const wordCount = (text: string): number => text.split(/\s+/).filter((x) => /[\p{L}\p{N}]/u.test(x)).length;
