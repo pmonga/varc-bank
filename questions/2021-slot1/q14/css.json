@@ -7,32 +7,32 @@
       2,
       3
     ],
-    "in_our_words": "Each paragraph grounds one of the three; no part says utopias are made of imagined people in imagined worlds."
+    "in_our_words": "The first two paragraphs ground three choices; the third holds the twinship only as a hypothesis to be tested, so a flat statement of it is not drawn."
   },
-  "entry_point": "Turn the stem around and look for the claim that brings something new in.",
+  "entry_point": "Turn the stem around, then ask of each choice how firmly the author holds what it states.",
   "ways": [
-    "turn the stem, then find the claim with no ground",
+    "turn the stem, then weigh how firmly each is held",
     "tick off the three with a ground"
   ],
   "traps": [
     {
-      "choice": "1",
-      "why_tempting": "It is hedged in the passage and stated flat here, so it seems too strong."
-    },
-    {
       "choice": "2",
-      "why_tempting": "One person's utopia is another's dystopia is not said in so many words."
+      "why_tempting": "One person's utopia being another's dystopia is not said in so many words."
     },
     {
       "choice": "3",
-      "why_tempting": "Cultural homogeneity is more than the passage says of outlook and look."
+      "why_tempting": "Cultural homogeneity is a broader phrase than the passage's sameness of look and outlook."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The third paragraph speaks of real communities and the passage never says imaginary, so 4 can seem to add a claim of its own."
     }
   ],
   "measures": {
-    "steps": 3,
+    "steps": 4,
     "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": "1",
+      "choice": "4",
       "closeness": "very near"
     }
   }

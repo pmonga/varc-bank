@@ -1,12 +1,13 @@
 {
-  "answer": "4",
+  "answer": "1",
   "ways": [
     {
-      "name": "turn the stem, then find the claim with no ground",
+      "name": "turn the stem, then weigh how firmly each is held",
       "steps": [
         "Three can be drawn from the passage; find the one that cannot.",
-        "The passage speaks of utopian writing but also of thousands of real communities; it never says utopias are imagined people and customs in imagined worlds.",
-        "Choice 4 adds what the passage does not give."
+        "The third paragraph puts the kinship of the two only as a starting hypothesis: they might be twins, and only if it proves so.",
+        "Choice 1 states that kinship flat, as a settled fact, which the author never does and even fences in with the next lines.",
+        "Choice 1."
       ],
       "skills": [
         "S-untangle-stem",
@@ -20,10 +21,10 @@
     {
       "name": "tick off the three with a ground",
       "steps": [
-        "Choice 1: the third paragraph's working hypothesis, kinship like twins.",
-        "Choice 2: the first paragraph: bearable to people of More's day, dystopian to readers now.",
-        "Choice 3: the second paragraph's sameness in the tradition.",
-        "Choice 4 is left."
+        "Choice 2: the first paragraph shows the same curbs as bearable to people of More's day and as dystopian to readers now; the view changes the verdict.",
+        "Choice 3: the second paragraph says the tradition after More made people alike in look and outlook, and that this sameness ran on into the last century.",
+        "Choice 4: the second paragraph traces a written tradition from More's book through Campanella's literary utopia to the twentieth century; these are invented societies with invented ways.",
+        "Choice 1 is left."
       ],
       "skills": [
         "S-locate-and-read",
@@ -37,19 +38,19 @@
   ],
   "wrong": [
     {
-      "choice": "1",
-      "why_wrong": "The third paragraph takes this as its starting hypothesis, so it can be drawn from the passage."
-    },
-    {
       "choice": "2",
-      "why_wrong": "The first paragraph shows the same curbs bearable to More's readers and dystopian to us, a change of view."
+      "why_wrong": "The first paragraph sets More's readers, who would find the curbs fair, against modern readers, who find them dystopian; the change of view is drawn there."
     },
     {
       "choice": "3",
-      "why_wrong": "The second paragraph says sameness of look and outlook marks much utopian writing."
+      "why_wrong": "The second paragraph says unity and sameness win in much of the tradition and remain a theme well into the last century."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Our first answer. We read it as saying utopias exist only on paper, set against the real communities of the third paragraph; but it says no such thing. It names the literary line the second paragraph traces from More through Campanella, and that line can be drawn."
     }
   ],
-  "check": "Search the passage for imagined worlds and imagined people: there is literary utopia, but nothing says utopias live only in writing, and the third paragraph speaks of real ones.",
+  "check": "Look at the verbs of the third paragraph: a hypothesis, a might, an insofar. The author never asserts the twinship; choice 1 does.",
   "sure": "not sure",
-  "doubt": "The rival is 1. The passage offers kinship as a hypothesis and says the two might be twins; a strict reader may hold that a hedged hypothesis cannot be stated as a fact drawn from the text, and so pick 1. Our answer rests on 4 adding a whole new claim about imagined worlds, while 1 restates the author's own working position."
+  "doubt": "Our old answer was 4. Its case: the passage never calls the people, customs or worlds of utopia imaginary, so that part of 4 is a step beyond the text. It is weaker because the second paragraph plainly sets out a long tradition of written utopias, whose societies are invented, while 1 turns the author's open hypothesis into a fact."
 }
