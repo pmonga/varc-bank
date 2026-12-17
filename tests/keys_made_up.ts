@@ -1,0 +1,73 @@
+/**
+ * A made-up key page for the tests of the key's reader (the bank's note 0028), in the shape the second site's VARC page was found in:
+ * tags and classes only. Every word here is made up; no word of a real page is in this file. It holds the questions of the made-up bank
+ * (tests/bank_made_up.ts), in another order, with their choices and their sentences in another order, and a made-up explanation that
+ * must never come out.
+ */
+import { PARAS } from "./bank_made_up.js";
+
+/** The made-up explanation: words that are nowhere else, so that a test can prove none of them ever comes out. */
+export const EXPLANATION = "Zephyrine quokkas juggle obsidian marmalade beneath velvet lighthouses whenever pelicans recite algebra";
+export const EXPLANATION_WORDS = ["zephyrine", "quokkas", "obsidian", "marmalade", "pelicans"];
+/** A made-up heading, only on the page (in no read file): eight words and more in a row of the page that the paper does not hold. */
+export const HEADING = "Saffron tortoise almanac question listing for the imaginary examination hall";
+
+export interface MadeUpQuestion { stem: string[]; choices: string[]; mark: string }
+
+const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+/** One question block, as found: heading, stem, choices, the "Correct Answer" tooltip, two links, and a second tooltip. */
+function block(q: MadeUpQuestion, i: number): string {
+  const letter = /^[A-Z]$/.test(q.mark) ? q.mark : null;
+  const markInner = letter ? `<b>Choice ${letter}</b><br>${esc(q.choices[letter.charCodeAt(0) - 65] ?? "")}` : esc(q.mark);
+  return `<li><h4>${esc(HEADING.split(" ").slice(0, 5).join(" "))} ${i}</h4><p>${q.stem.map(esc).join("<br>")}</p>
+<div class="group section"><div class="col span_3_of_4"><ol class="choice choice1">${q.choices.map((c) => `<li>${esc(c)}</li>`).join("")}</ol></div>
+<div class="col span_1_of_4"><div class="btn-group">
+<div class="tooltip"><button class="button" style="width:100%">Correct Answer</button><span class="tooltiptext">${markInner}</span></div>
+<a href="https://example.invalid/explained"><button class="button">Made-up solution</button></a>
+<a href="https://example.invalid/video"><button class="button">Video</button></a>
+<div class="tooltip"><button class="button" style="width:100%">Made-up more</button><span class="tooltiptext"><b>${EXPLANATION}</b><br><b>Kettle</b><br><b>Spoon</b></span></div>
+</div></div></div><hr></li>`;
+}
+
+/** A whole made-up page: groups of a passage (or none) and its question blocks, inside `ol.ques`. */
+export function page(groups: { passage: string[] | null; questions: MadeUpQuestion[] }[]): string {
+  let i = 0;
+  const body = groups.map((g) => (g.passage ? `<p align="justify">${g.passage.map(esc).join("<br><br>")}</p>\n` : "") + g.questions.map((q) => block(q, ++i)).join("\n")).join("\n");
+  return `<!DOCTYPE html><html dir="ltr" lang="en"><head><meta charset="utf-8"><title>${esc(HEADING)}</title>
+<script type="application/ld+json">{"name":"${EXPLANATION}"}</script></head><body>
+<div class="wrapper"></div>
+<header class="container bg-light-orange"><div class="group section"><div class="col span_3_of_4"><h1 class="black nomargin">${esc(HEADING)}</h1></div></div></header>
+<section class="container"><div class="group section"><div class="col span_4_of_5"><ol class="ques ques1">
+${body}
+</ol></div></div></section></body></html>`;
+}
+
+/** The made-up bank's q1, q2 and q5 as their page has them: other choice order, marked by letter. */
+export const THEIR_Q1: MadeUpQuestion = { stem: ["What do the keepers' logs mostly record?"], choices: ["the price of oil", "their loneliness", "the museum's plans", "daily things of the cape"], mark: "D" };
+export const THEIR_Q2: MadeUpQuestion = { stem: ["Why does the writer mention the museum?"], choices: ["to mock the keepers", "to set up a surprise", "to date the logs", "to praise it"], mark: "B" };
+export const THEIR_Q5: MadeUpQuestion = { stem: ["Which summary best fits a short note on tea?"], choices: ["tea is green", "tea is grown on hills and drunk widely", "tea cools slowly", "tea is old"], mark: "B" };
+/** The made-up bank's q3 (an order), their sentences in another order: their 1, 2, 3, 4 are our 3, 1, 4, 2. Our 2413 is their 4321. */
+export const THEIR_Q3: MadeUpQuestion = {
+  stem: [
+    "The four sentences (labelled 1, 2, 3, and 4) below, when put in order, make a paragraph. Key in the order of the four numbers.",
+    "1. Finally the loaves cool on wooden racks near the open window.",
+    "2. Then the baker shapes the risen dough into round loaves for the oven.",
+    "3. The mixture is left under a cloth until it has doubled in size.",
+    "4. First the flour and water are mixed with a little salt and yeast.",
+  ], choices: [], mark: "4321",
+};
+/** The made-up bank's q4 (the one that does not belong), their sentences in another order: their 1 is our 3. */
+export const THEIR_Q4: MadeUpQuestion = {
+  stem: [
+    "Five sentences (labelled 1, 2, 3, 4, and 5) are given below. Four make a paragraph; key in the number of the one that does not belong.",
+    "1. Fishermen in the town prefer blue boats painted every spring.",
+    "2. Mangrove roots trap mud that the tide carries in from the bay.",
+    "3. Over years the trapped mud builds new land along the shore.",
+    "4. So the forest both makes the coast and feeds the life within it.",
+    "5. Crabs and small fish shelter among the tangled roots at high water.",
+  ], choices: [], mark: "1",
+};
+
+/** The made-up page as found: the passage, its questions in another order, then the questions that stand alone in another order. */
+export const SOUND_PAGE = page([{ passage: PARAS, questions: [THEIR_Q2, THEIR_Q1, THEIR_Q5, THEIR_Q4, THEIR_Q3] }]);
