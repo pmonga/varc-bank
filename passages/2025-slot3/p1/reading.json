@@ -1,6 +1,31 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "How tribal art and story differ from secular, self-aware creation: they lean on memory and time more than on imagination and space, and they work like dreams.",
+  "kind_of_writing": "An interpretive essay of cultural and art criticism.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Sets the self-aware secular mode against the dreamlike tribal one, where planes of being and of time run together freely and nature itself has feelings; it adds that tribal work still has rules."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Says tribal makers draw on inherited and sensory memory more than on a trained imagination, then defines the two: imagination makes sense of space, memory of time."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Claims the tribal mind is keener on time than on space, reads this as a turn to mastering time after giving up on holding land, and backs it with the ritual of speaking with forebears and a knowledge system built on memory."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Describes the dreamlike handling of space and image in tribal art: loose frames, art merged with daily life, no set order of episodes, and word and picture sharing one grammar."
+    }
+  ],
+  "tone": "Admiring and explanatory; interpretive rather than argumentative."
 }

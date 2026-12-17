@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read the turn",
+      "steps": [
+        "The two giants are given as some results of the drive.",
+        "The sentence turns to the many smaller dams, also its results.",
+        "So the drive shows in small dams too: choose 4."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "1 joins the rivers to the map image, a later point.",
+        "2 and 3 turn the charismatic structures into people.",
+        "4 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The map image concerns reservoirs and changed rivers in general, not these two rivers."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The employers and the urge are separate items; no one is said to become a messiah."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Charisma is said of the structures, not of their builders."
+    }
+  ],
+  "check": "The giants are the few that drew notice; the point that follows is that most dams, small ones, come from the same urge.",
+  "sure": "sure",
   "doubt": null
 }

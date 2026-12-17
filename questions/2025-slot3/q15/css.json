@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The best summary of a passage on beliefs from memory and the past.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph says a memory belief happens wholly in the present; nothing logically needs the remembered event, or any past, to have been; so what passes for knowing the past does not, in logic, depend on there having been one."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Find the conclusion, marked by its final 'hence', and the reason it rests on.",
+  "ways": [
+    "conclusion and reason",
+    "strike out faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It states the first logical point correctly."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It keeps the striking five-minute example."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It follows the passage's own order and wording of the opening."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "very near"
     }
   }
 }

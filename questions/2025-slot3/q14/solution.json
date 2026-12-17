@@ -1,8 +1,58 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "3",
+  "ways": [
+    {
+      "name": "build the core, then the frame",
+      "steps": [
+        "5 then 2: the rocks do more than host life; they also make oxygen on the seafloor.",
+        "4 follows: the finding is a surprise, as oxygen usually needs sunlight.",
+        "1 sets the frame before them: half our oxygen comes from the surface, so the seafloor is the new part.",
+        "1, 5, 2, 4 stand whole; 3 on the method is left. Choose 3."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    },
+    {
+      "name": "ask what each adds",
+      "steps": [
+        "The four that belong tell what was found and why it surprises.",
+        "3 tells how the team worked, a step to a different topic.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It sets the surface against the seafloor and gives the finding its point."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It carries the finding itself and completes the 'not only' of sentence 5."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It explains why the finding matters, the close of the paragraph."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It names the rocks and opens the 'not only' that 2 completes."
+    }
+  ],
+  "check": "Read 1, 5, 2, 4: where oxygen usually comes from, the rocks, what they also do, why that surprises. With 3 put in, the paragraph turns to method and back.",
+  "sure": "not sure",
+  "doubt": "The rival is 1. Sentence 1 is background on where most oxygen is made, and 4 already says oxygen usually comes from plants and sunlight, so 1 can seem extra, leaving 5, 2, 4, 3 with the method last. Our answer rests on 1, 5, 2, 4 making a whole news opening, surface then seafloor then surprise, while the method in 3 starts a new step the four do not need."
 }

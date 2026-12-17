@@ -1,6 +1,31 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "The worldwide spread of dams over the twentieth century and the costs they hid.",
+  "kind_of_writing": "A critical essay of environmental history and comment.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Gives the scale and aims of dam building and the urge to master nature behind it; a few famous giants, but most dams are smaller, unnoticed, and have changed rivers and maps."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Argues that a dam always takes a side: whatever it achieves, it displaces people, served colonial dispossession, and kills river life, so each one is a zone given up for others' gain."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Asks who justified these losses in the name of modern progress, notes costs were rarely weighed or chosen democratically, cites a commission's finding, and points to ageing dams and drought as reasons to rethink now."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Concedes that building has slowed somewhat, then shows that new dams in many countries keep the world tilted toward holding back water."
+    }
+  ],
+  "tone": "Critical and urgent, with an edge of irony."
 }

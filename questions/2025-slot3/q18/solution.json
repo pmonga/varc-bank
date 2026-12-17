@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "turn the stem, then test each",
+      "steps": [
+        "Restate: three facts cut against the account; find the one that does not.",
+        "1 undercuts the dwellers' claim to be stewards.",
+        "2 denies that the colonial seizure lacked precedent.",
+        "3 removes the railway cause of deforestation.",
+        "4 fits a story of outside control harming local rights. Choose 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "find the one that agrees",
+      "steps": [
+        "Look for the fact in tune with the passage's side.",
+        "Only 4 adds to the case against the system the experts built.",
+        "Choose 4."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It casts forest dwellers as the cause of forest loss, against the critics' case for their claims."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It would mean state seizure had a precedent before colonial rule, which the passage denies."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "If railway wood came from abroad, the railway-driven loss of Indian forest the passage reports would fail."
+    }
+  ],
+  "check": "Each of 1, 2 and 3 denies a step of the passage; 4 is consistent with its picture of imposed, rights-blind forestry.",
+  "sure": "sure",
   "doubt": null
 }

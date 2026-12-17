@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why the quarrel over the draft act grew into a quarrel over forest policy.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "The second paragraph says critics showed the draft was closely copied from the colonial act, which had seized ownership, and that colonial forestry carried on after independence."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The second paragraph, where the debate is said to feed a larger one.",
+  "ways": [
+    "go to the lines",
+    "strike out the first quarrel"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Both sides of the first quarrel are in the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is the core complaint, so it looks like the cause."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Commercial exploitation is named in the same paragraph."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

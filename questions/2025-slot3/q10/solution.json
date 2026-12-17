@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the content, not the label",
+      "steps": [
+        "Set the passage's sense: maximise total welfare.",
+        "1 and 4 still rank by total welfare, whatever they are called.",
+        "2 claims to ignore outcomes but judges by the broadest benefit, so it keeps the utilitarian test.",
+        "3 refuses to maximise the total and weights the worst-off: the clearest departure. Choose 3."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-ethics-terms",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "find the one consistent opposite",
+      "steps": [
+        "Check each choice for a part that agrees with utilitarianism.",
+        "Each of 1, 2 and 4 has such a part.",
+        "Only 3 has none in its stated method. Choose 3."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-ethics-terms"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Ranking by overall social welfare is utilitarian; being non-egoist does not oppose it."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It mixes a rule-bound stance with judging by the widest benefit, so it holds on to the utilitarian test."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The duty-based label is a cover; it picks the highest total benefit."
+    }
+  ],
+  "check": "Ask of each choice: does its method still maximise the total? 1, 2 and 4 do in some part; 3 does not.",
+  "sure": "not sure",
+  "doubt": "The rival is 2. A rule kept whatever the outcome is the classic opposite of judging by consequences, and a reader may stop there. Our answer rests on the end of choice 2, which still scores choices by the widest benefit to society, a utilitarian test; choice 3 alone turns away from maximising the total, though it still looks to outcomes, so it is only a partial opposite."
 }

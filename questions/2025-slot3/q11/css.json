@@ -1,19 +1,41 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The best summary of the passage on machine moral judgement.",
+  "kind": "main-idea",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "The passage opens on the appeal of a neutral machine judge, doubts that it grasps morality and warns that encoding flattens ethics, notes axiom-based reasoning suits machines, and uses physics to show many theories built on postulates."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Hold the whole run: appeal, doubt, formal attempt, physics analogy of many theories.",
+  "ways": [
+    "map, then match",
+    "strike out twists"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The second paragraph's doubts are strong enough to read as rejection."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It shares its opening sentence with the right choice."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Growing computing power is in the passage."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

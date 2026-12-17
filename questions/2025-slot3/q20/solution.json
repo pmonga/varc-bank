@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "go to the lines",
+      "steps": [
+        "Go to the third paragraph's list of changes.",
+        "The one refused is handing degraded forest to people to replant.",
+        "Choose 4."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "1 is the state's present stand, not a reform.",
+        "2 is not in the passage as a reform sought.",
+        "3 has in effect happened, with harmful felling stopped.",
+        "4 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The state already claims the land; critics want the reverse."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "No full ban on felling is asked for or reported."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Stopping clear-felling for ecological reasons shows this has begun."
+    }
+  ],
+  "check": "The critics' major demand, still unmet, is the handover of degraded forest to people and communities for planting: choice 4.",
+  "sure": "sure",
   "doubt": null
 }

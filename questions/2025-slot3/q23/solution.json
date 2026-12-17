@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the context",
+      "steps": [
+        "The word joins a physical thing to an abstract drive.",
+        "So it means a case that embodies or shows the drive.",
+        "1 gives that. Choose 1."
+      ],
+      "skills": [
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "2 brings in feasibility, 3 time, 4 the act of building.",
+        "None fits a drive made visible.",
+        "1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-academic-vocabulary"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Viability, being workable, is not in the sense."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Lasting and timeliness have nothing to do with embodying a drive."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The act of building is the dam's making, not its standing for an urge."
+    }
+  ],
+  "check": "Put 'exemplification and manifestation' in place: dams as the physical embodiment and showing of the drive. The sense holds.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Where a sentence on the place of a gene fault fits in a paragraph on a genetic study of aggression.",
+  "kind": "place-sentence",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph goes from the study, to the family and its males, to their behaviour, to the exact mutation found; the sentence narrows the fault to a region of one chromosome."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The sentence speaks of affected males and a region; it needs the males before it and the exact mutation after it.",
+  "ways": [
+    "narrow to the gap",
+    "general to exact"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The end of a paragraph seems a place for a final detail."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It sits right after the males are named."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It follows the study, and a result might seem to come next."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

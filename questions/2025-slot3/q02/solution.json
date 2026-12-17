@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "go to the lines",
+      "steps": [
+        "Go to the first paragraph's account of tribal stories.",
+        "It says the planes of being merge without strain, and feeling is joined to the motif.",
+        "Choice 2, a fluid line between kinds of existence, names that.",
+        "Choose 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "1 is the mark of secular creation, the opposite mode.",
+        "3 is denied: the passage says tribal work still has rules.",
+        "4 is a judgement the passage never makes.",
+        "2 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Self-aware form belongs to the secular mode the passage sets against the tribal one."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage says outright that tribal work keeps its conventions; only space and time do not bind it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage never calls tribal stories crude; it describes them with respect."
+    }
+  ],
+  "check": "The first paragraph moves from the merging of planes of being straight to nature having moods: that merging is the fluidity of choice 2.",
+  "sure": "sure",
   "doubt": null
 }

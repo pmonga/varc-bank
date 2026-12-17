@@ -1,8 +1,48 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "2134",
+  "ways": [
+    {
+      "name": "opener, then the pair",
+      "steps": [
+        "Find the opener: 2 names the practice and says its power must be examined; the others assume it.",
+        "1 answers that call: the portrait creates a personal bond and offers a bodily manner, not only a programme.",
+        "3 widens 1: by putting a manner of being in place of problems and solutions, the photo works against thought and pushes politics aside.",
+        "4 draws a further effect on elections themselves and ends the paragraph: 2134."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test the two orders left",
+      "steps": [
+        "Fix 2 then 1, as both open the topic and answer it.",
+        "Try 2143: the paternal bond follows the personal tie, but then 3 returns to programme against manner, a step back to 1's point.",
+        "Try 2134: 3 restates 1's contrast in general terms, and 4 moves on to the vote as a whole.",
+        "Keep the order with no step back: 2134."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2143",
+      "why_wrong": "It puts the effect on elections before the general claim that grows straight out of sentence 1, so the thought steps back at the end."
+    }
+  ],
+  "check": "Read 2134 through: topic and call for analysis, what the portrait offers, what that does to politics, what it does to elections; each step leans on the one before.",
+  "sure": "not sure",
+  "doubt": "The rival is 2143. Sentence 4 can follow 1 at once, since a personal tie between candidate and voter is the paternal bond it speaks of, and 3 can then close as the widest claim about what photography does to politics. Our order rests on 3 picking up 1's contrast between a programme and a bodily manner; both orders keep 2 and 1 first."
 }

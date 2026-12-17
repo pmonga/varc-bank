@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "test each against both",
+      "steps": [
+        "1: the draft caused a quarrel, and the colonial act came after a long one: common.",
+        "2: the draft copied the colonial act: common.",
+        "4: both extend state control of forests: common.",
+        "3: the forest loss came from railways, and the draft was shelved: not common. Choose 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "spot what neither did",
+      "steps": [
+        "Ask what either act is said to have caused.",
+        "Neither is said to have caused forest loss; the passage even gives stopping it as the draft's purpose.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Both are said to have stirred bitter debate."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The draft was closely modelled on the colonial act."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Both rest on the state's control of forest land, which critics still ask it to give up."
+    }
+  ],
+  "check": "The deforestation in the passage is tied to railways in the 1850s and 60s, and the draft never took effect; so 3 is not common.",
+  "sure": "sure",
   "doubt": null
 }

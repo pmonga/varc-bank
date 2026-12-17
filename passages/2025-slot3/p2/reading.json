@@ -1,6 +1,37 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Whether a machine could serve as a moral judge, and what it would mean to put ethics into formal terms, by comparison with physics.",
+  "kind_of_writing": "A philosophical essay that sets out a hope, raises doubts, and explains by analogy.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Pictures machines given the gravest moral tasks, and grants that such an impartial, steady judge looks like progress."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Raises the doubt: a machine may only copy our judgements with their biases; and, deeper, ethics may rest on intuition, history and context that formal codes flatten, so the depth of moral thought would be lost."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Notes that people have still tried to formalise ethics by taking some claims as axioms, with utilitarian welfare as the example, and that growing computing power suits reasoning from such fixed premises."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Asks what formalising means and turns to physics: many theories, each for a part of nature, some at odds with each other, yet all built by deriving results from a few postulates."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Draws the parallel: ethical theories also map a domain, disagree, justify the same acts differently, and reason from a small set of first principles."
+    }
+  ],
+  "tone": "Questioning and measured; cautious about the hope it opens with."
 }

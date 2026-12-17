@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What must hold for the physics comparison to guide a machine in practice.",
+  "kind": "assumption",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "The fourth paragraph says physics has many theories, each for a part of nature; the fifth says ethics has many theories too; the third says a machine can reason from fixed premises."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Many theories, each for its own cases: a machine must know which one to start from.",
+  "ways": [
+    "find the gap in the chain",
+    "strike out the too strong"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It sounds like the clean fit the analogy suggests."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Translating into one code sounds like formalisation."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It would make the machine's task simple, which seems helpful."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

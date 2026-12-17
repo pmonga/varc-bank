@@ -1,19 +1,29 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on candidates' portraits in election material.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The four sentences of the question: one sets the topic and says the portrait's power needs study, one says what the portrait does for the voter, and two draw larger political effects."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The sentence that names the topic and calls for analysis can only open; the one on the personal tie answers that call.",
+  "ways": [
+    "opener, then the pair",
+    "test the two orders left"
+  ],
+  "traps": [
+    {
+      "choice": "2143",
+      "why_tempting": "Sentence 4's paternal bond seems to follow from the personal tie in 1."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2143",
+      "closeness": "very near"
     }
   }
 }

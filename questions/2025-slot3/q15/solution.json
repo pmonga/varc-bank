@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "conclusion and reason",
+      "steps": [
+        "The conclusion: what we take as knowing the past needs, in logic, no past at all.",
+        "The reason: the belief is all in the present, and needs no real past.",
+        "4 gives both. Choose 4."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out faults",
+      "steps": [
+        "1 adds imagination and drops the conclusion.",
+        "2 turns the point into a claim about what is remembered, and uses the five-minute case as a likeness.",
+        "3 keeps the no-past point but leaves out the present as the ground and the logical independence.",
+        "4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It brings in imagination, which the passage does not, and misses its conclusion."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It says beliefs rest on what is remembered, a muddle, and makes the thought experiment a mere comparison."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It is close, but drops the reason, that all of it happens now, and the key claim of logical independence."
+    }
+  ],
+  "check": "The passage builds to one claim with its ground; choice 4 is that claim with that ground, and nothing added.",
+  "sure": "sure",
   "doubt": null
 }

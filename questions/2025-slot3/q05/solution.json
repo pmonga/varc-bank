@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "turn the stem, then test each",
+      "steps": [
+        "Restate: find the one fact that does not cut against the dreamlike account.",
+        "1 clashes: the passage says tribal art takes in everyday events and living space.",
+        "2 clashes: the passage says no sequence is followed.",
+        "3 clashes: the stories are said to be dreamlike, not ruled by science.",
+        "4 fits: talking with the dead is part of tribal practice in the passage. Choose 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "find the one that agrees",
+      "steps": [
+        "Look for a choice the passage itself supports.",
+        "Only 4 echoes the passage: the ritual of speaking with forebears.",
+        "A fact the passage holds cannot weaken it. Choose 4."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "If tribal art left out daily life, the passage's point that art and life merge would fail."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "A set beginning, middle and end would deny the absence of sequence the passage stresses."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Stories bound by scientific fact would not be dreamlike or fluid."
+    }
+  ],
+  "check": "Three choices contradict a mark the passage gives; choice 4 repeats a practice the passage reports, so it cannot weaken it.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "go to the lines",
+      "steps": [
+        "Go to the opening of the second paragraph.",
+        "The widening came when critics showed the draft copied the colonial act.",
+        "Choose 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the first quarrel",
+      "steps": [
+        "2 and 3 restate the first quarrel, not why it widened.",
+        "4 says the draft furthered commerce; the passage says the draft extended control, and puts commerce on colonial forestry.",
+        "1 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It describes the first quarrel, and the word 'unjustifiably' is a judgement the passage leaves to its sides."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "This is the grassroots charge that began the quarrel, not what widened it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The commercial bent is said of the colonial system of forestry, not given as the draft's aim."
+    }
+  ],
+  "check": "The second paragraph begins with the widening and gives its ground at once: the model was the colonial act. Choice 1 is that ground.",
+  "sure": "sure",
   "doubt": null
 }

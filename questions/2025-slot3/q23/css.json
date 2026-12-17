@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The pair of words that best replaces a word in the first paragraph about dams as the form of a drive.",
+  "kind": "meaning-in-context",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The first paragraph calls dams the physical form taken by an urge to conquer land and rule nature."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Read the phrase: dams are the bodily, concrete form of an abstract urge.",
+  "ways": [
+    "read the context",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Concreteness echoes 'physical' and the dams' concrete."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Durability is a theme of dams later in the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Dams are built things, so construction seems apt."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one sentence",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

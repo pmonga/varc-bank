@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "go to the lines",
+      "steps": [
+        "Go to the ritual in the third paragraph.",
+        "It is given as proof of the urge to master time.",
+        "Choose 1."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "2 says how they worship, not why.",
+        "3 is a separate claim in the same paragraph, about their knowledge.",
+        "4 reverses the passage: they gave up on land.",
+        "1 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It gives the means of the worship, the objects, not its reason."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Their knowledge system is a separate point the paragraph adds; it is not the reason for worship."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage says land was not theirs to rule, so they turned to time instead."
+    }
+  ],
+  "check": "The paragraph's chain: no rule over land, so a turn to rule over time, shown by the ritual of speaking with the dead. Choice 1 is that chain.",
+  "sure": "sure",
   "doubt": null
 }
