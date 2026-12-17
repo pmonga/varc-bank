@@ -1,13 +1,13 @@
 {
-  "answer": "1",
+  "answer": "3",
   "ways": [
     {
-      "name": "find the choice that contradicts a claim",
+      "name": "find the claim the choice strikes",
       "steps": [
-        "List the author's claims: wolves were killed off in France by the 1930s and came back from Italy in the 1990s; the return has local causes; tourism brings money.",
-        "Choice 1 says the wolves had left of their own accord and are coming back; that undoes the claim that hunting and poison wiped them out.",
-        "Choices 2, 3 and 4 clash with no stated claim.",
-        "So 1."
+        "List the author's claims: the wolves were wiped out across France and came back from Italy; their return has local causes; farmers lose by it, but wolf tourism brings money and jobs.",
+        "Choice 3: if wolves attack tourists in Lozère, visitors stay away, and the income that paragraph 5 sets against the farmers' losses shrinks.",
+        "Choice 1 speaks of Lozère alone: wolves leaving one department and coming back fits the national account of paragraph 3.",
+        "So 3."
       ],
       "skills": [
         "S-test-argument",
@@ -22,9 +22,9 @@
       "name": "strike out the neutral and the supporting",
       "steps": [
         "Choice 2 fits the complaints of paragraph 1: it supports.",
-        "Choice 3 adds a new danger, but the author never claims wolves are safe for visitors.",
         "Choice 4 talks of old mines used for grazing, which touches no claim made.",
-        "Choice 1 remains, against the account of extinction in paragraph 3."
+        "Choice 1 is about where wolves went in one department; the claim that hunting and poison killed them is about France as a whole, and paragraph 3 says they have since spread back to places like Lozère.",
+        "Choice 3 remains, against the economic gain of paragraph 5."
       ],
       "skills": [
         "S-eliminate",
@@ -38,19 +38,19 @@
   ],
   "wrong": [
     {
-      "choice": "2",
-      "why_wrong": "Paragraph 1 already lists jobs among the complaints, so this agrees with the author."
+      "choice": "1",
+      "why_wrong": "Our first answer. It speaks of Lozère alone; wolves moving out of one department last century does not deny that they were killed off across France, and their return to Lozère is what paragraph 3 says."
     },
     {
-      "choice": "3",
-      "why_wrong": "The author claims wolf tourism brings income, not that wolves are harmless; attacks would raise a new worry, not refute a claim."
+      "choice": "2",
+      "why_wrong": "Paragraph 1 already lists jobs among the complaints, so this agrees with the author."
     },
     {
       "choice": "4",
       "why_wrong": "Reusing old mines for grazing is not against anything stated; the forest growth is about fields given over to trees."
     }
   ],
-  "check": "Choice 1 contradicts paragraph 3's account that the wolves were killed off, not that they moved away; no other choice meets a claim head on.",
-  "sure": "sure",
-  "doubt": null
+  "check": "Choice 3 hits the one gain the author sets against the farmers' losses, the tourist income of paragraph 5; choice 1 stays within a single department, where the passage makes no claim on how the wolves left.",
+  "sure": "not sure",
+  "doubt": "Our first answer was 1. Its case: to say the wolves migrated out reads against paragraph 3's account that hunting and poison wiped them out. It is weaker because the choice is about Lozère only, and the passage claims nothing about how the wolves left that one department, while 3 strikes the author's closing claim on tourist income. Yet the author never says wolves are safe for visitors, so 3 weakens a gain more than a stated fact."
 }

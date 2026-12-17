@@ -24,10 +24,16 @@
       "note": "0021",
       "what": "first blind solve",
       "on": "2026-12-17"
+    },
+    {
+      "by": "agent",
+      "note": "0059",
+      "what": "re-solved after the key was read",
+      "on": "2026-12-17"
     }
   ],
   "made": "taken as it is",
   "created": "2026-12-17",
   "updated": "2026-12-17",
-  "version": 1
+  "version": 2
 }

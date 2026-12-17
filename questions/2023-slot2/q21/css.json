@@ -16,7 +16,7 @@
   "traps": [
     {
       "choice": "1",
-      "why_tempting": "Its gloomy wording makes it look like the odd one."
+      "why_tempting": "It lays the harm on technology, not on liberal ideas, so it can look like no evidence of liberalism's own decline."
     },
     {
       "choice": "3",
@@ -31,8 +31,8 @@
     "steps": 3,
     "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": "4",
-      "closeness": "far"
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

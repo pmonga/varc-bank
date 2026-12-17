@@ -1,13 +1,13 @@
 {
-  "answer": "4312",
+  "answer": "4123",
   "ways": [
     {
-      "name": "opener, then the pair",
+      "name": "opener, then the chain",
       "steps": [
-        "Sentence 4 opens with the large question: why some crimes are re-examined forever and others forgotten.",
-        "Sentence 3 gives a first, vague answer: unsolved cases offer something an ordinary murder lacks.",
-        "Sentence 1 asks what precisely that something is, the unusual elements, so it follows 3's vague word.",
-        "Sentence 2 answers 1: depravity, or most often mystery; so 1 then 2. Order 4312."
+        "Sentence 4 opens with the large question: why some crimes are looked at again and again and others forgotten.",
+        "Sentence 1 narrows it: what exactly draws a certain audience to a particular case; so 4 then 1.",
+        "Sentence 2 answers 1: depravity, or most often the amount of mystery; so 1 then 2.",
+        "Sentence 3 takes up 2's last word: unsolved cases are that mystery, and they give what an ordinary murder does not. So 2 then 3: 4123."
       ],
       "skills": [
         "S-order-sentences",
@@ -21,10 +21,10 @@
     {
       "name": "fix the pair and test the place of 3",
       "steps": [
-        "Sentence 2's it might be answers sentence 1's question, so 1 then 2.",
-        "Sentence 4 is the widest question and opens.",
-        "Try 3 after 2: it would restate mystery after the answer is given. Try 3 after 4: it gives a vague answer that 1's precisely sharpens.",
-        "Keep 4312."
+        "Sentence 2's it might be answers sentence 1's question, so 1 then 2, and 4, the widest question, opens.",
+        "Try 3 second: it would already name unsolved cases as the draw, and 2 would then offer depravity, which has nothing to do with being unsolved.",
+        "Try 3 last: it follows 2's most frequent answer, mystery, and sharpens it into unsolved cases.",
+        "Keep 4123."
       ],
       "skills": [
         "S-order-sentences",
@@ -38,15 +38,15 @@
   ],
   "wrong": [
     {
-      "choice": "4123",
-      "why_wrong": "It puts the narrower question straight after the wide one with nothing vague for precisely to sharpen, and leaves 3 as a weaker restatement after the answer."
+      "choice": "4312",
+      "why_wrong": "Our first answer. It puts unsolved cases before the question of what draws an audience, so 2's first answer, depravity, steps away from the point 3 has made, and 2's closing mystery has nothing after it to take it up."
     },
     {
       "choice": "3412",
       "why_wrong": "It opens on a claim before the question that it answers."
     }
   ],
-  "check": "Read 4312: the question, a first vague answer, the call to say exactly what, and the answer; each step uses the one before.",
+  "check": "Read 4123: the wide question, the sharper question, the answer that ends on mystery, and the unsolved cases that are that mystery; each step uses the one before.",
   "sure": "not sure",
-  "doubt": "The rival is 4123. Sentence 1 can follow 4 at once, as a narrower form of the same question, 2 answers it with mystery, and 3 then closes by saying that unsolved cases are the ones that offer what ordinary murder does not. Our order rests on 1's precisely needing a vague claim before it, which 3 supplies; both orders keep 4 first and 1 just before 2."
+  "doubt": "Our first answer was 4312. Its case: 1 asks what precisely the draw is, which reads best after a vague answer, and 3's something is that vague answer. It is weaker because 3 names unsolved cases only, so 2's first answer, depravity, would step back from it, while 3 after 2 takes up 2's mystery directly. Both orders keep 4 first and 1 just before 2."
 }

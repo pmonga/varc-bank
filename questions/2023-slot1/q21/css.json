@@ -3,24 +3,25 @@
   "kind": "strengthen-weaken",
   "rests_on": {
     "paragraphs": [
+      1,
       3,
       5
     ],
-    "in_our_words": "Paragraph 3: the wolves were hunted and poisoned to extinction in France by the 1930s and came back from Italy; paragraph 5 gives tourism as an economic gain."
+    "in_our_words": "Paragraph 1: tourists visit a wolf park in Lozère; paragraph 3: the wolves were killed off across France by the 1930s and have spread back to places like Lozère; paragraph 5: wolf tourism brings income and jobs, set against farmers' losses."
   },
-  "entry_point": "The account of how the wolves vanished in paragraph 3.",
+  "entry_point": "The economic gain the author sets against the farmers' losses in paragraph 5.",
   "ways": [
-    "find the choice that contradicts a claim",
+    "find the claim the choice strikes",
     "strike out the neutral and the supporting"
   ],
   "traps": [
     {
-      "choice": "2",
-      "why_tempting": "It is about the region's troubles, so a reader may think any new fact weakens something."
+      "choice": "1",
+      "why_tempting": "It seems to deny paragraph 3's account of how the wolves vanished; our first solve chose it, missing that it speaks of one department only."
     },
     {
-      "choice": "3",
-      "why_tempting": "Attacks on tourists seem to hit the hopeful note on tourism at the end."
+      "choice": "2",
+      "why_tempting": "It is about the region's troubles, so a reader may think any new fact weakens something."
     },
     {
       "choice": "4",
@@ -31,7 +32,7 @@
     "steps": 4,
     "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": "3",
+      "choice": "1",
       "closeness": "near"
     }
   }
