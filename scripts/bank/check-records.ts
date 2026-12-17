@@ -18,7 +18,7 @@
  *   6. a filled css.json: a trap for every wrong choice; the measures set; its kind from the list; its ways the solution's;
  *      a filled reading.json: every field set, its parts on paragraphs the passage has;
  *   7. no eight words in a row of any past passage or question (every read file in past_papers/read) in our records
- *      (solution.json, css.json, reading.json) or anywhere in study/;
+ *      (solution.json, css.json, reading.json) or anywhere in study/ or checks/ (the whole folder; note 0006);
  *   8. with --solved: no record of ours of the paper is still empty, and every metadata has its kind.
  * Records left empty by the build pass without --solved.
  */
@@ -222,7 +222,7 @@ export function checkRecords(o: CheckOptions): CheckResult {
   // 3. no level and no time
   for (const { at, v } of allRecords) walk(v, (k, path) => { if (FORBIDDEN_FIELD.test(k)) problems.push(`${at}: a field ${path}: no level and no time in a record`); }, () => {});
 
-  // 7. no eight words in a row of a past passage or question in ours, or in study/
+  // 7. no eight words in a row of a past passage or question in ours, or in study/ or checks/ (the whole folder)
   const hits = copiedRuns(p.root);
   for (const { at, v } of ours) {
     const where = new Map<string, number>();
@@ -234,7 +234,7 @@ export function checkRecords(o: CheckOptions): CheckResult {
     visit(v, "");
     for (const [path, n] of where) problems.push(`${at}: ${path} holds eight words in a row of a past paper (${n} runs)`);
   }
-  problems.push(...copiedInFolder(p.root, join(p.root, "study"), hits));
+  for (const d of ["study", "checks"]) problems.push(...copiedInFolder(p.root, join(p.root, d), hits));
   return done();
 }
 

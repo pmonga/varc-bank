@@ -43,14 +43,25 @@ export function fillKey(o: KeyOptions): KeyResult {
   return { code: after.code, problems: after.problems, counts };
 }
 
+/**
+ * The guard of the command line (note 0006): are the paper's records (its question and passage folders) built, and is every change
+ * to them committed (`git status --porcelain` on them is empty, so nothing is changed or left out of git)? `why` says why not.
+ */
+export function committed(o: Paper): { ok: boolean; why: string | null } {
+  const p: Paper = { root: resolve(o.root), year: o.year, slot: o.slot };
+  const paths = [questionsDir(p), passagesDir(p)].filter(existsSync).map((x) => relative(p.root, x));
+  if (!paths.length) return { ok: false, why: "is not built" };
+  const dirty = execFileSync("git", ["status", "--porcelain", "--", ...paths], { cwd: p.root, encoding: "utf8" }).trim();
+  return dirty ? { ok: false, why: "is not committed" } : { ok: true, why: null };
+}
+
 function main(): void {
   const { values } = parseArgs({ options: { paper: { type: "string" }, root: { type: "string", default: "." } } });
   if (!values.paper) { console.log("give --paper <year>-<slot>, as 2025-1"); process.exitCode = 1; return; }
   const { year, slot } = parsePaper(values.paper);
   const p: Paper = { root: resolve(values.root!), year, slot };
-  const paths = [questionsDir(p), passagesDir(p)].filter(existsSync).map((x) => relative(p.root, x));
-  const dirty = paths.length ? execFileSync("git", ["status", "--porcelain", "--", ...paths], { cwd: p.root, encoding: "utf8" }).trim() : "not built";
-  if (dirty) { console.log(`FAIL the solve of ${year} slot ${slot} is not committed (or not built): commit it first; no key is filled`); process.exitCode = 1; return; }
+  const c = committed(p);
+  if (!c.ok) { console.log(`FAIL the solve of ${year} slot ${slot} ${c.why}: commit it first; no key is filled`); process.exitCode = 1; return; }
   const r = fillKey({ ...p });
   console.log(`${year} slot ${slot}: ${r.counts.questions} questions, ${r.counts.with_key} with a key from the kept page (not official): ${r.counts.agrees} agree with ours, ${r.counts.differs} differ`);
   for (const x of r.problems) console.log(`FAIL ${x}`);
