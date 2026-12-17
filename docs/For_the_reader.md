@@ -1,0 +1,248 @@
+# For the reader: what each field of the VARC bank means, and what may be shown
+
+**Written:** 17 Dec 2026, note 0087, from the code (`scripts/bank/records.ts`, `build.ts`, `key.ts`, `key-compare.ts`, `compare.ts`, `check-records.ts`, `scripts/pastpapers/read-keys.ts`) and the records as they stand. Where an earlier note and the code differ, the code is written here. The counts are of the bank on that day: 24 papers, 642 questions, 102 passages.
+
+`tests/for-the-reader.test.ts` walks every record and fails if a field path that occurs is not named on this page, in the section of its file. It checks names, not meanings.
+
+How paths are written: fields joined by `.`; `[]` for each item of a list (`ways[].skills`); a placeholder in angle brackets where an object's keys are ids, not field names (`questions.<id>.key`).
+
+## 1. What may be shown: the rulings as they stand
+
+- **"validated" may be shown as settled. "solved" may not.** Nothing is shown to a student as settled before a key agrees with our blind solve or a person has settled it (the planning chat, 17 Dec; `docs/What_the_design_says.md` v1.02, section 1).
+- **The key is the site's reading, not an official key.** Wherever it is shown, it is shown as such. `key.official` is `false` in every record, and the check fails any other value.
+- **What a student is shown from this bank at all is open with the owner.** In the QA bank he ruled that past questions are held for a section of their own and only our made ones are shown; for VARC he has not said. The design copy (section 1, 16 Dec) says students see the past papers with the answer the paper marks and our own solution; how that sits with the QA ruling is his to say. A reader must not decide it.
+- **A past paper's passage is someone else's writing.** Its text is in `passages/` (`passage.json`) and in the question's own record (`question.json`) only, as it was. Whether it may be shown word for word is open (a lawyer's look). Not decided here.
+- **No site's solution, explanation or hints is in any record.** The reader must never look for one. Every solution, way, trap and reading is our own, written from our own solve. A re-solve written after the key was seen says so in `review[].what`. `CLAUDE.md` (rule 5) allows reading the second site's explanation of a question where our answer and the key differ; the notes of the re-solves so far say none was read, and nothing of any explanation is kept.
+- **No level and no time** is kept in any record (the design, section 1). The check fails a field so named.
+
+## 2. Where things are
+
+| Where | What | Written by |
+|---|---|---|
+| `questions/<year>-slot<slot>/q<NN>/` | one folder a question, four files: `question.json`, `solution.json`, `css.json`, `metadata.json`. `NN` is the question's number in its paper, two digits (`q01` to `q34`). | `question.json` and most of `metadata.json` by code (`build.ts`); `solution.json` and `css.json` by our solve; `metadata.json`'s key and status by `key.ts` or a person |
+| `passages/<year>-slot<slot>/p<n>/` | one folder a passage, two files: `passage.json` (code) and `reading.json` (ours). `n` is the passage's place in its paper, from 1, not padded. | as said |
+| `checks/<year>-slot<slot>/` | the paper's checks: `key-compare.json` (all 24 papers), `order-pairs.json` (22 papers; not 2025 slot 1 or 2025 slot 2), `second-solve.json` and `compare.json` (the 3 papers of 2025 only) | code, except `order-pairs.json` and `second-solve.json` (ours) |
+| `past_papers/keys/<year>-slot<slot>.json` | the second site's key, one file a paper, 24 files | `read-keys.ts` |
+| `study/skills.md`, `study/knowledge.md` | the shared lists of skill and knowledge ids that a way names | ours; a proposal |
+| `study/kinds.md`, `study/modules.md`, `study/lists-proposal.md`, `study/counts.json` | the lists proposed in note 0086, and their counts by code | ours and `lists.ts`; a proposal |
+
+**Ids.** A question: `<year>-s<slot>-q<NN>` (made up: `2099-s1-q07`). A passage: `<year>-s<slot>-p<n>` (`2099-s1-p2`). A paper on the command line: `<year>-<slot>`; in a folder name: `<year>-slot<slot>`.
+
+**A question and its passage.** `question.json`'s `passage` holds the passage's id, or `null` for a question that stands alone. `passage.json`'s `questions` lists the ids of its questions, in order. A passage is held once.
+
+**Areas.** RC: a question tied to a passage (438). VA: a question that stands alone (204). The area is by code: no passage, VA.
+
+## 3. The files of a question
+
+### `question.json` (by code, from the read file; never changed by hand)
+
+- `id`: string. The question's id. Never empty.
+- `year`: whole number. The year of the paper (2017 to 2025).
+- `slot`: whole number. The slot (1, 2 or 3).
+- `number`: whole number. The question's number in its paper's VARC section, from 1.
+- `answer_form`: string, closed: `choice` (531) or `typed` (111). A typed question has no choices: the student types digits.
+- `direction`: string or null. A line of the paper's directions set apart from the question's words (6 set, 636 null).
+- `text`: string. The question's words, as the paper gave them; for a typed question, with its numbered sentences in it. Never empty.
+- `choices`: list. Empty for a typed question; four for every choice question in the bank.
+- `choices[].id`: string. The choice's number by its place: `"1"`, `"2"`, `"3"`, `"4"`, in that order. Our answer and the key name a choice by this id.
+- `choices[].text`: string. The choice's words, as the paper gave them.
+- `sentences`: list. For a typed question, its numbered sentences as read by code (4 or 5: 55 have 4, 56 have 5); empty for a choice question.
+- `sentences[].number`: whole number. The sentence's label, 1 to n in a row.
+- `sentences[].text`: string. The sentence's words, without its label.
+- `passage`: string or null. The id of its passage (438), or null (204).
+- `from`: string. The path of the read file it was made from (`past_papers/read/...`).
+
+**How a typed answer is written** (in `solution.json`'s `answer`, the key's value, and the checks): digits only, no spaces. For putting sentences in order (`order-sentences`, 63), every sentence number once, in the order chosen: made up, `"3142"`. For the sentence that does not belong (`odd-one-out`, 48), one sentence number: `"5"`. Two answers agree only when their digits are the same, in the same order (spaces left out).
+
+### `solution.json` (ours: our blind solve)
+
+- `answer`: string. A choice id, or typed digits as above. Never empty once solved.
+- `ways`: list. Every way a student could really use to reach the answer, the shortest sound one first. Every record has 2.
+- `ways[].name`: string. The way's name, unique within the record (made up: "test each choice against the main idea").
+- `ways[].steps`: list of strings. The steps, in order; at least one, none empty.
+- `ways[].skills`: list of strings. Skill ids (`S-...`) from `study/skills.md`.
+- `ways[].knowledge`: list of strings. Knowledge ids (`K-...`) from `study/knowledge.md`.
+- `wrong`: list. For a choice question, and for the sentence that does not belong: one entry for every other choice (or sentence), no more. For a typed order: one entry or more, each another full order, the nearest ones.
+- `wrong[].choice`: string. The wrong choice's id, the other sentence number, or the other order.
+- `wrong[].why_wrong`: string. Why it is wrong, in a line. Never empty.
+- `check`: string. A check of the answer, its own line. Never empty.
+- `sure`: string, closed: `sure` (503) or `not sure` (139). Our solver's own word on the blind solve.
+- `doubt`: string or null. What the doubt is: the rival choice and the case for it. Set on every "not sure" record (the check fails one without), and on 5 "sure" ones as a note; null on 498.
+
+### `css.json` (ours: the structure record)
+
+- `asks`: string. What the question asks, in our words.
+- `kind`: string, closed: one of the kinds in `records.ts` (counts in section 6). An RC kind for RC, a VA kind for VA.
+- `rests_on`: object. Where the answer rests.
+- `rests_on.paragraphs`: list of whole numbers. The passage's paragraph numbers, from 1, as in `passage.json`'s `paragraphs` (paragraph 1 is that list's first item; the direction line is not a paragraph). Never empty. For a question that stands alone, all 204 hold `[1]`: the question's own words taken as one.
+- `rests_on.in_our_words`: string. Where and what, said in our words, never copied.
+- `entry_point`: string. Where a reader should start.
+- `ways`: list of strings. The names of `solution.json`'s ways, the same, in the same order.
+- `traps`: list. What makes a wrong choice tempting. For a choice question, one for every wrong choice; for a typed question, at least one.
+- `traps[].choice`: string. A wrong choice id, sentence number or order, once each.
+- `traps[].why_tempting`: string. Why it tempts.
+- `measures`: object. The measures; no level and no time.
+- `measures.steps`: whole number. The count of steps on the first way (2 to 6 in the bank: 84, 351, 161, 42, 4).
+- `measures.reading_needed`: string, closed: `one sentence` (19), `one paragraph` (177), `whole paragraph` (173), `some paragraphs` (172), `whole passage` (101).
+- `measures.best_wrong`: object. The wrong choice nearest to the answer.
+- `measures.best_wrong.choice`: string. Which one (a wrong choice, as in `traps[].choice`).
+- `measures.best_wrong.closeness`: string, closed: `far` (109), `near` (426), `very near` (107).
+
+### `metadata.json` (by code, but for the status a solve or a person sets)
+
+- `id`: string. The question's id, as in `question.json`.
+- `section`: string, closed: `VARC` (642).
+- `area`: string, closed: `RC` (438) or `VA` (204).
+- `kind`: string or null. The css's `kind`, copied by the build. Null only before a solve (0 now).
+- `source`: object. Where the question came from.
+- `source.exam`: string, closed: `CAT` (642).
+- `source.year`, `source.slot`, `source.number`: whole numbers, as in `question.json`.
+- `source.site`: string. The name of the site whose page the paper was kept from (one value, 642). A name, not an address.
+- `source.read_file`: string. The path of its read file, as `question.json`'s `from`.
+- `key`: object. The key, by code (`key.ts`, rule 4 of note 0036).
+- `key.value`: string or null. The key's answer, written as our answers are (a choice id, or typed digits). Null where no key was found (7).
+- `key.from`: string or null, closed: `2iim` (the second site's key, 635), `the kept page` (the first site's mark, used only where the second site keys nothing; 0 now), or null with no key (7).
+- `key.official`: boolean, always `false`.
+- `key.agrees_with_ours`: boolean or null. Set by code only: true when `key.value` and `solution.json`'s `answer` agree (605), false when not (30), null with no key (7).
+- `status`: string, closed: `draft`, `solved`, `validated`, `active`. See section 4.
+- `review`: list. The record's history, oldest first. Never empty past "draft".
+- `review[].by`: string, closed: `agent` (the bank's agent, solving; 712 entries), `code` (`key.ts`; 566), `person` (a person who settled it; 0 so far).
+- `review[].note`: string. The number of the note under which it was done (made up: `"0099"`).
+- `review[].what`: string. What was done, in a line. The lines that code reads or writes, word for word: `first blind solve` (642), `the 2iim key agrees with a sure solve` (491), `the 2iim key agrees with a not-sure solve; its doubt is kept` (75), `re-solved after the key was read` (69). One other line is in the bank (1 record, a note for a person).
+- `review[].on`: string. The day, `YYYY-MM-DD`.
+- `made`: string, closed: `taken as it is` (642). How the item was made; our own questions will take other values.
+- `created`, `updated`: string. Days, `YYYY-MM-DD`.
+- `version`: whole number from 1. Raised by one each time the record is changed after its first solve: when `key.ts` validates it, when a re-solve after the key rewrites it, and when `key.ts` then writes that record's key again. Not a count of `review` (1: 7, 2: 601, 3: 34).
+
+## 4. The status, `sure` and the key: what each allows
+
+**`status`** (`STATUS` in `records.ts`; the rule is rule 9 of `check-records.ts`):
+
+- `draft` (0): built by code, not solved.
+- `solved` (76): our blind solve has filled `solution.json` and `css.json`, with a review entry. **May not be shown as settled.** A record stays here when there is no key (7), when the key differs (30, each re-read and not persuaded), or when it was re-solved after the key was read, whatever the key now says (69 in all; 39 of them now agree and wait for a person).
+- `validated` (566): **may be shown as settled.** Only when (a) the record has a key, `key.agrees_with_ours` is true, and its review holds no `re-solved after the key was read`: `key.ts` sets this, with a review entry by `code` (491 sure, 75 not sure); or (b) a review entry by `person`, with its note, what and on set (0 so far). **A record whose review holds "re-solved after the key was read" is never validated by code: only a person validates it.** Sources: from-owner.md entry 3; `docs/What_the_design_says.md` v1.02, section 1; notes 0007, 0036, 0043, 0053.
+- `active` (0): shown to a student. The design (section 6) says it needs a further word, which has not come. The check allows it on the same terms as `validated`; nothing sets it.
+
+**`sure` / `doubt`.** "not sure" means our solver could not rule out a rival choice on the passage: `doubt` names the rival and the case for it. A not-sure record that a key validates keeps its doubt and its rival (from-owner.md entry 3): a tutor will meet students who pick it. The check fails a "not sure" record with no doubt, whatever its status.
+
+**The key.** The second site's reading (`key.from` `2iim`), **not an official key**, shown as such wherever shown. `key.agrees_with_ours` is set by code only, never by hand. The key was read only after the paper's solve was committed, so the first solve is blind. A key file's question whose match was not sure has no key (`questions.<id>.why_none` says why), and its record keeps `key.value` null.
+
+## 5. The files of a passage
+
+### `passage.json` (by code, from the read file)
+
+- `id`: string. The passage's id.
+- `year`, `slot`: whole numbers, as above.
+- `direction`: string or null. The paper's direction line above the passage, set apart from its text (97 set, 5 null).
+- `text`: string. The passage as the paper gave it, the direction line apart. Someone else's writing: see section 1.
+- `paragraphs`: list of strings. The text split at its line breaks, empty lines left out. Paragraph n is the list's item n, counting from 1; `rests_on.paragraphs` and `run[].paragraphs` use these numbers.
+- `questions`: list of strings. The ids of its questions, in order.
+- `word_count`: whole number. Words, by code: each run between spaces that holds a letter or a digit.
+- `paragraph_count`: whole number. The length of `paragraphs` (1 to 8).
+- `from`: string. The path of its read file.
+
+### `reading.json` (ours)
+
+- `subject`: string. What the passage is about, in our words.
+- `kind_of_writing`: string. The kind of writing (made up: "an argument against a common view").
+- `run`: list. How the argument runs, part by part, in order. Never empty.
+- `run[].paragraphs`: list of whole numbers. The paragraphs of the part, numbered as in `passage.json`.
+- `run[].what_it_does`: string. What that part does.
+- `tone`: string. The tone, in our words.
+
+## 6. The kinds (`css.json` `kind`, `metadata.json` `kind`)
+
+A closed list in `records.ts` (`KINDS`), with the count of records of each:
+
+- RC (438): `main-idea` 49, `author-agrees` 34, `inference` 112, `purpose-of-part` 40, `strengthen-weaken` 41, `assumption` 3, `tone` 4, `fact-stated` 118, `meaning-in-context` 37.
+- VA (204): `order-sentences` 63 (typed), `odd-one-out` 48 (typed), `summary` 66, `place-sentence` 27, `complete-paragraph` 0.
+
+Skills and knowledge: `study/skills.md` holds one line a skill, `` - `S-<id>` — name — what she can do — rests on: `K-..`, `K-..` ``; `study/knowledge.md` one line an entry, `` - `K-<id>` — name — what she must know ``. 15 skills and 14 knowledge entries; every id a way names is on them (`check-records.ts`).
+
+## 7. The checks of a paper
+
+### `past_papers/keys/<year>-slot<slot>.json` (the second site's key, read by code)
+
+- `source`: string, closed: `2iim` (24 files).
+- `official`: boolean, always `false`.
+- `questions`: object, by question id: one entry for each question of the paper (642).
+- `questions.<id>`: object. The key of one question.
+- `questions.<id>.key`: string or null. The key, written as our answers are (635), or null where the match was not sure (7).
+- `questions.<id>.matched`: object or null. How their question was matched to ours by words; null where none was (1).
+- `questions.<id>.matched.how`: string, closed: `passage then question` (426), `alone` (196), `passage then question then choice by the same words in order` (11), `alone, their block before it joined as its direction line` (5), `alone then choice by the same words in order` (3).
+- `questions.<id>.matched.passage`, `questions.<id>.matched.question`, `questions.<id>.matched.choice`: object or null. The match of the passage, the question and the marked choice (null where not used: no passage, or a typed question).
+- `questions.<id>.matched.passage.score`, `questions.<id>.matched.question.score`, `questions.<id>.matched.choice.score`: number, 0 to 1. How alike the words are.
+- `questions.<id>.matched.passage.margin`, `questions.<id>.matched.question.margin`, `questions.<id>.matched.choice.margin`: number. How far clear of the next best.
+- `questions.<id>.matched.sentences`: object or null. For a typed question, the match of its numbered sentences (108).
+- `questions.<id>.matched.sentences.count`: whole number. How many sentences (4 or 5).
+- `questions.<id>.matched.sentences.lowest_score`: number. The lowest score among them.
+- `questions.<id>.matched.sentences.smallest_margin`: number. The smallest margin among them.
+- `questions.<id>.why_none`: string or null. Why there is no key (7), in a line; null where keyed.
+
+### `key-compare.json` (by `key-compare.ts`; every paper)
+
+Our answers against the second site's key. Nothing is settled by it, and it reads no status.
+
+- `paper`: string. `<year>-<slot>`.
+- `key_source`: string, closed: `2iim`.
+- `key_official`: boolean, always `false`.
+- `settled`: boolean, always `false`.
+- `questions`: list, one for each question.
+- `questions[].id`: string. The question's id.
+- `questions[].ours`: string. Our answer.
+- `questions[].sure`: string, closed: `sure` (503) or `not sure` (139).
+- `questions[].key`: string or null. The key (null: 7).
+- `questions[].result`: string, closed: `agree` (605), `differ` (30), `no key` (7).
+- `questions[].second`: string. The second solve's answer, only where there is one (72).
+- `questions[].first_site`: object. Only where the first site's page marks a key (15).
+- `questions[].first_site.key`: string. The first site's mark.
+- `questions[].first_site.agrees_with_2iim`: boolean or null. Whether it agrees with the second site's key (true for all 15).
+- `totals`: object. Counts: `totals.questions`, `totals.agree`, `totals.differ`, `totals.no_key`.
+- `totals.sure`, `totals.not_sure`: objects. The same counts for sure and for not-sure solves: `totals.sure.questions`, `totals.sure.agree`, `totals.sure.differ`, `totals.sure.no_key`, `totals.not_sure.questions`, `totals.not_sure.agree`, `totals.not_sure.differ`, `totals.not_sure.no_key`.
+- `totals.first_site`: object. The first site's marks against the second's key: `totals.first_site.marks`, `totals.first_site.agree_with_2iim`, `totals.first_site.differ_from_2iim`, `totals.first_site.no_2iim_key`.
+- `spread`: object. Over the questions with four choices: how often each place (1 to 4) is our answer, and the key's.
+- `spread.questions`: whole number. How many such questions.
+- `spread.ours`, `spread.key`: objects, by place `"1"` to `"4"`; `spread.ours.<n>` and `spread.key.<n>` are counts.
+
+### `order-pairs.json` (ours; 22 papers)
+
+For each typed order, the pairs of sentences that its first way fixes, as numbers only. Checked against the answer by `check-records.ts --solved`.
+
+- `<qNN>`: object, by the question's folder name (made up: `q07`), not its full id.
+- `<qNN>.pairs`: list of pairs of sentence numbers (strings), each pair to sit next to each other, in that order, in the answer.
+- `<qNN>.first`: string. The sentence the answer begins with; may be absent.
+- `<qNN>.way`: string. The name of the solution's first way.
+
+### `second-solve.json` (ours; 2025 only)
+
+A second blind solve of a whole paper, written before the compare. A list.
+
+- `[].id`: string. The question's id.
+- `[].answer`: string. The second solve's answer.
+- `[].sure`: string, closed: `sure` (56) or `not sure` (16).
+- `[].why`: string. Its reason, in our words.
+- `[].wrong`: list. Wrong choices, as in `solution.json`.
+- `[].wrong[].choice`: string. A wrong choice.
+- `[].wrong[].why_wrong`: string. Why it is wrong.
+- `[].doubt`: string or null; may be an empty string (36), which means none.
+
+### `compare.json` (by `compare.ts`; 2025 only)
+
+The first and second blind solves compared, on the day it was written. Not kept up to date: 5 of its 72 `first` answers are no longer the record's answer. Settles nothing.
+
+- `paper`: string. `<year>-<slot>`.
+- `settled`: boolean, always `false`.
+- `questions`: list.
+- `questions[].id`: string.
+- `questions[].first`: string. The first solve's answer then.
+- `questions[].second`: string. The second solve's answer.
+- `questions[].agree`: boolean.
+- `questions[].first_sure`, `questions[].second_sure`: string, closed: `sure` or `not sure`.
+- `totals`: object. `totals.questions`, `totals.agree`, `totals.disagree`, `totals.disagree_rc`, `totals.disagree_va`, `totals.first_not_sure`, `totals.second_not_sure`, `totals.either_not_sure`.
+
+## 8. What is not settled yet
+
+- **The lists** (kinds, skills, knowledge, modules) are a proposal until the planning chat decides (note 0086: `study/kinds.md`, `study/modules.md`, `study/lists-proposal.md`). Their ids may change: the proposal drops `complete-paragraph`, turns one skill into a habit, merges three skills into one and drops one knowledge entry. The records will be mended to match in a later note; a reader should take the ids from the files, not from this page.
+- **The shape of the records** is the supervisor's proposal (`records.ts`); a draft until the planning chat decides.
+- **What a student is shown,** and **whether a passage may be shown word for word**: open (section 1).
+- **76 records are "solved", not settled:** 7 with no key, 30 where the key differs, 39 re-solved after the key that now agree. Each waits for a person.
