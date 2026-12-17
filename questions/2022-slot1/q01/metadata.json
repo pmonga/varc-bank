@@ -12,10 +12,10 @@
     "read_file": "past_papers/read/cracku/2022/slot1/varc/q001.json"
   },
   "key": {
-    "value": null,
-    "from": null,
+    "value": "2",
+    "from": "the kept page",
     "official": false,
-    "agrees_with_ours": null
+    "agrees_with_ours": false
   },
   "status": "solved",
   "review": [
