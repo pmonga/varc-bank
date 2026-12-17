@@ -1,0 +1,51 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "keep the core, test the extras",
+      "steps": [
+        "The core: the caterpillar's whistle imitates a bird's alarm call and so sends birds away; the rest is how it whistles and how loud.",
+        "Choice 3 holds just that: a trick of sound, mimicry of alarm calls, used in defence.",
+        "Choice 4 adds camouflage, which the text never names; so 3."
+      ],
+      "skills": [
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "1 has the caterpillar whistle at intervals through a vocal tract; the text has it whistle when pecked, forcing air through holes in its sides.",
+        "2 keeps only the loudness, a detail.",
+        "4 adds camouflage, a hiding by looks the text does not give. 3 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The whistle comes when the caterpillar is pecked, through holes in its sides, not at intervals from a vocal tract."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It keeps only the loudness and drops the mimicry, which is the point."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Camouflage is hiding by looks; the text speaks only of a trick of sound."
+    }
+  ],
+  "check": "Choice 3 holds the trick, the mimicry and its use in defence, and adds nothing.",
+  "sure": "sure",
+  "doubt": null
+}

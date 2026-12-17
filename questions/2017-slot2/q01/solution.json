@@ -1,0 +1,76 @@
+{
+  "answer": "54213",
+  "ways": [
+    {
+      "name": "the hook, then the nitrogen problem, then lightning's part",
+      "steps": [
+        "5 opens: it calls lightning a harm that does good, points back to nothing, and names lightning at its end as a new thing; every other sentence needs nitrogen or its change set out before it.",
+        "4-2: 2's its in the air form is a pointing word back to nitrogen, and the air form answers 4's tons of nitrogen hanging over the land.",
+        "2-1: 2 says the air form must be changed; 1 then says what kind of change, likening it to digestion (a general claim, then its case).",
+        "1-3: 3 speaks of the series of reactions nitrogen needs, with a definite the that points back to the change 1 has just set out; 3 also brings lightning back and ends on the good it does, closing the turn of 5.",
+        "So 5, 4, 2, 1, 3."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "the sixteen one-move orders tried",
+      "steps": [
+        "45213: 5 cuts 4 from 2, so 2's its no longer follows the nitrogen in the air; fails.",
+        "42513: 5 cuts 2 from 1, and 1 then jumps back from lightning to the change nitrogen needs; fails.",
+        "42153: survives on links: 5 brings in lightning just before 3 names it, and 4-2, 2-1 hold; it loses only 5 as an opening hook.",
+        "42135: survives on links, weakly: 5 last restates as a saying what 3 has shown, though it carries no summing word and presents lightning as new.",
+        "52413: 2 after 5 makes its point to lightning, and 4 brings nitrogen in afresh after 2 has used it; fails.",
+        "52143: the same fault, 2's its with no nitrogen before it and 4 too late; fails.",
+        "52134: 2's its with no nitrogen named, and 4 defines nitrogen last; fails.",
+        "25413: 2 opens on its, pointing to nothing; fails.",
+        "54123: survives on links, weakly: 1 can follow 4 (the air, then the need to change), and 2's need of change can lead into 3; it loses only the step from the general need to the digestion likeness.",
+        "54132: 2 last goes back to the need of change after 3 has met it, and closes on nothing; fails.",
+        "15423: 1 opens on nitrogen's change before nitrogen is set out, and 5 cuts it from the rest; fails.",
+        "51423: 1 comes before 4 defines nitrogen, and 1-3 is broken; fails.",
+        "54231: 3 comes before 1, so the reactions start before the change is set out, and 1 closes on nothing; fails.",
+        "35421: 3 opens, and its definite series of reactions has nothing before it; fails.",
+        "53421: 3 second: the reactions nitrogen needs come before its need is set out; fails.",
+        "54321: 3 between 4 and 2 cuts 4-2 and puts the reactions before the need; fails.",
+        "Three survive on links (42153, 42135, 54123); so the order is marked not sure, with 42153 the nearest."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "42153",
+      "why_wrong": "Holds on links, but it spends 5, a line built to open, as a bridge, and repeats lightning at once in 3."
+    },
+    {
+      "choice": "42135",
+      "why_wrong": "5 at the end has no summing word and brings lightning in as new after 3 has already given its work."
+    },
+    {
+      "choice": "54123",
+      "why_wrong": "2 restates the need for change after 1 has given it in finer terms, running from the specific back to the general."
+    },
+    {
+      "choice": "45213",
+      "why_wrong": "5 cuts 2's its away from the nitrogen of 4."
+    }
+  ],
+  "check": "Read in order: a harm that does good, the plenty of nitrogen, its useless air form, the change it needs, and lightning starting that change; each line leans on the one before except the turn from 5 to 4, which the close in 3 answers.",
+  "sure": "not sure",
+  "doubt": "Rival 42153 (and, more weakly, 42135 and 54123): open on nitrogen and its plenty, set out the need of change, then let 5 bring in lightning just before 3 names its work. Every pointing link holds there too, and 5 works as the pivot to lightning rather than a hook. We keep 5 first because it points back to nothing and puts lightning last, as a new thing, the build of an opening line; but that is a judgement of how the sentence is built, not a link, so two careful readers could differ."
+}

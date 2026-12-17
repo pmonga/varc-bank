@@ -1,0 +1,33 @@
+{
+  "asks": "The order of five sentences on nitrogen and the part lightning plays.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Nitrogen is plentiful in the air but useless to plants until changed; lightning starts the change, so a harm does good."
+  },
+  "entry_point": "Sentence 2's its, which must sit after nitrogen in the air is named.",
+  "ways": [
+    "the hook, then the nitrogen problem, then lightning's part",
+    "the sixteen one-move orders tried"
+  ],
+  "traps": [
+    {
+      "choice": "42153",
+      "why_tempting": "It puts the plain facts about nitrogen first and lets 5 lead straight into 3, which reads smoothly."
+    },
+    {
+      "choice": "54123",
+      "why_tempting": "1's mention of the atmosphere seems to follow 4's nitrogen in the air."
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "42153",
+      "closeness": "very near"
+    }
+  }
+}

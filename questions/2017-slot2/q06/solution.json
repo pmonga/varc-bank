@@ -1,0 +1,50 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "say what the whole does",
+      "steps": [
+        "The passage grants the typewriter is outdated, then gives the reasons it is still used: privacy, the care it forces, freedom from distraction.",
+        "That is an account of why use goes on: choice 1."
+      ],
+      "skills": [
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "2 adds a forecast the passage does not make.",
+        "3 keeps the personal gains and drops the governments' reason of privacy.",
+        "4 turns the point round: the narrow use of the typewriter is praised, not counted as fewer options for computers. 1 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The passage explains present use; it makes no forecast."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "A part only: it leaves out the governments' reason of keeping papers private."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The reverse: computers offer more, and that is the typewriter's virtue."
+    }
+  ],
+  "check": "Each part of the paragraph after the opening concession is a reason someone still types: choice 1.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,33 @@
+{
+  "asks": "The order of five sentences on the placebo effect.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Once dismissed, the placebo effect is now studied as a door to the body's self-healing; belief and the clinical setting both count, with lessons for how care is given."
+  },
+  "entry_point": "Sentence 3's however and 1's This, which fix the close.",
+  "ways": [
+    "the old view, the new view, belief, setting, the system",
+    "the sixteen one-move orders tried"
+  ],
+  "traps": [
+    {
+      "choice": "24531",
+      "why_tempting": "4's belief seems to follow straight from 2's fake treatment."
+    },
+    {
+      "choice": "25341",
+      "why_tempting": "3 opens on the placebo effect, like 2 and 5."
+    }
+  ],
+  "measures": {
+    "steps": 6,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "24531",
+      "closeness": "near"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "asks": "Which statement about the Vikings the passage does not support.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "The antler came by Viking ship from Norway, where reindeer shed it; the combs were part of Viking culture; trade came before raids."
+  },
+  "entry_point": "Paragraph 2, where the reindeer and the ships appear.",
+  "ways": [
+    "untangle the stem, then find the claim not held",
+    "check the other three against the text"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It speaks of nations, a firmer word than the passage's markets."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The good health point is reported from a journalist, so it may seem not to hold."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Denmark is itself in Scandinavia, and the network is only called possible."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

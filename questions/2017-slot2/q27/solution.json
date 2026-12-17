@@ -1,0 +1,58 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "keep the timeless theme",
+      "steps": [
+        "2 opens: the tournament's illusion of timelessness.",
+        "2-1: 1's its points to the tournament and its similar impression points to that timelessness.",
+        "3 gives the case: the oldest winner, fourteen years after his first title.",
+        "5 looks ahead: his game does not rest on what fades, so he may go on: timelessness again.",
+        "4 tells how his fortnight went, week by week; it adds nothing to the theme and nothing needs it: 4 is out."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "take each out in turn",
+      "steps": [
+        "Without 2, 1's its and similar have nothing to point to; without 1, the turn to the champion is lost.",
+        "Without 3 or 5 the case or its forward look is lost.",
+        "Without 4 nothing is lost. 4 is out."
+      ],
+      "skills": [
+        "S-odd-sentence"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Its pointing words tie it to 2's timelessness."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It sets the theme the others serve."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It is the case of timelessness: the oldest winner, years after his first title."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It carries the theme forward: a game that does not age."
+    }
+  ],
+  "check": "2, 1, 3, 5: timeless tournament, a timeless champion, the proof of age, and why it may last.",
+  "sure": "sure",
+  "doubt": null
+}

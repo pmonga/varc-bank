@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q32",
+  "year": 2017,
+  "slot": 2,
+  "number": 32,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements can be inferred from the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "In an ecosystem, altering any one element has a ripple effect on all others."
+    },
+    {
+      "id": "2",
+      "text": "Climate change affects temperate and Artie regions more than equatorial or arid ones."
+    },
+    {
+      "id": "3",
+      "text": "A compact layer of wool is warmer than a similarly compact layer of goose down."
+    },
+    {
+      "id": "4",
+      "text": "The loss of the subnivium, while tragic, will affect only temperate and Artic regions."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p5",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q032.json"
+}

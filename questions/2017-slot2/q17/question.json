@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q17",
+  "year": 2017,
+  "slot": 2,
+  "number": 17,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In paragraph 6, the author mentions electrically powered bicycles to argue that",
+  "choices": [
+    {
+      "id": "1",
+      "text": "if Elon Musk were a true visionary, he would invest funds in developing electric bicycles."
+    },
+    {
+      "id": "2",
+      "text": "our fantasies of autonomy might unexpectedly require us to consider electric bicycles."
+    },
+    {
+      "id": "3",
+      "text": "in terms of environmental friendliness and safety, electric bicycles rather than electric cars are the future."
+    },
+    {
+      "id": "4",
+      "text": "electric buses are the best form of public transport."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p3",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q017.json"
+}

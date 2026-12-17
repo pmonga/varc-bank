@@ -1,0 +1,51 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "follow the claim and its use",
+      "steps": [
+        "Paragraph 1 sets the claim against the fierce image: the Vikings may have begun as traders.",
+        "Paragraphs 2 and 3 bring the combs, the source of the antler and the dates as evidence for early trade.",
+        "Choice 3 names both the challenge to the image and the evidence of early trade."
+      ],
+      "skills": [
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "1 is the evidence only, a part of paragraph 2.",
+        "2 has the passage propose a new start date for the Viking Age; it only reports the usual dates.",
+        "4 keeps the raider image and adds craft, where the passage questions that image. 3 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The reindeer combs are the evidence, not the aim: a part taken for the whole."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The usual dates are given in brackets; no other start date is put forward."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage questions the pillager image rather than granting it, and the craft is not its point."
+    }
+  ],
+  "check": "Paragraph 1's claim and paragraph 3's conclusion both say trade came before raids, which is choice 3.",
+  "sure": "sure",
+  "doubt": null
+}

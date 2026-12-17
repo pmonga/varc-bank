@@ -1,0 +1,25 @@
+{
+  "subject": "New evidence that the Vikings began as traders in northern Europe before they turned to raiding.",
+  "kind_of_writing": "A popular science news report on an archaeological study.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Sets the claim against the fierce popular image: the Vikings may have started out trading."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Gives the evidence: antler combs and waste at Danish sites, protein tests showing reindeer antler, which must have come by ship from Norway, and why such combs mattered to the Vikings."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Draws the inference: market sites and dates older than the first raids on Britain point to trade; recalls the usual dates of the Viking Age; suggests a wider network supplying craftsmen."
+    }
+  ],
+  "tone": "Informative and mildly revisionist, hedged throughout (may, suggest, posit, possible)."
+}

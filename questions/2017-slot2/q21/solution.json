@@ -1,0 +1,52 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "untangle the stem, then match paragraph 2",
+      "steps": [
+        "The stem wants the one reason the author does not give.",
+        "Paragraph 2 gives three: mixed people, dense networks and places to meet, and the means of finance and trade to make ideas real.",
+        "1, 2 and 3 are those; cultural activities are not among them: choice 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "test each",
+      "steps": [
+        "1: places to meet by chance, given.",
+        "2: mixed people sparking ideas, given.",
+        "3: finance and organisation making ideas real, given. Only 4 is left."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Given: public spaces where people meet by chance."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Given: diverse people and dense networks spark new ideas."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Given: the means of finance, organisation and trade."
+    }
+  ],
+  "check": "Culture is named only in the last paragraph, as a field where creativity thrives, not as a reason cities foster it.",
+  "sure": "sure",
+  "doubt": null
+}

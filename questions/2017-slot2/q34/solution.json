@@ -1,0 +1,69 @@
+{
+  "answer": "25431",
+  "ways": [
+    {
+      "name": "the old view, the new view, belief, setting, the system",
+      "steps": [
+        "2 defines the placebo effect and says it used to be dismissed; it points back to nothing, and 5's now needs that past before it: 2 opens.",
+        "2-5: 5's now studied answers 2's used to be dismissed, a turn from past to present.",
+        "5-4: 4 spells out 5's self-healing powers: belief can set off changes in the body that could help chronic patients (a claim, then its detail).",
+        "4-3: 3's however and not solely on belief need the claim about belief of 4 just before them.",
+        "3-1: 1's This points to 3's clinical setting, and its bedside manner is that setting's care.",
+        "So 2, 5, 4, 3, 1."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "the sixteen one-move orders tried",
+      "steps": [
+        "52431: 5 opens, its now with no past before it, and the definition comes second; fails.",
+        "54231: 5 opens, and 2 cuts 4 from 3; fails.",
+        "54321: 5 opens, and 2 cuts 3 from 1; fails.",
+        "54312: 5 opens, and 2 closes after 1's system; fails.",
+        "24531: 4 before 5: belief's power comes before 5 brings in self-healing, and 5 cuts 4 from 3's however; fails.",
+        "24351: 5 cuts 3 from 1, so 1's This loses the clinical setting; fails.",
+        "24315: 5 last is cut from 2's used to be, and closes on nothing; fails.",
+        "42531: 4 opens before the effect is defined, and 3's however then follows 5; fails.",
+        "25341: 3's however comes before the belief claim it turns from; fails.",
+        "25314: 1 cuts 3 from 4, and 4 closes after the system; fails.",
+        "32541: 3 opens on however; fails.",
+        "23541: 3's however after the definition, and 1's This then follows 4, not the clinical setting; fails.",
+        "25413: 1's This and bedside manner come before the clinical setting is named; fails.",
+        "12543: 1 opens on This; fails.",
+        "21543: 1's This points to the definition, and bedside manner has nothing to tie to; fails.",
+        "25143: 1 cuts 5 from 4 and comes before the setting; fails.",
+        "None of the sixteen survives on links; the order is sure."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "24531",
+      "why_wrong": "5's new view of self-healing comes after 4 has used it, and 5 parts 4 from 3's however."
+    },
+    {
+      "choice": "25341",
+      "why_wrong": "3's however turns from a belief claim not yet made."
+    }
+  ],
+  "check": "Read in order: what the effect is and how it was dismissed, how it is studied now, the power of belief, the setting as well, and what this means for health care.",
+  "sure": "sure",
+  "doubt": null
+}

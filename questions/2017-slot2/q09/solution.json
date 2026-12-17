@@ -1,0 +1,55 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "the general claim and its list",
+      "steps": [
+        "1 says we have language from birth yet communicate badly.",
+        "3, 4 and 5 each name one way we do it badly: careless words, too much talk, poor listening; each begins with we and gives a fault.",
+        "2 is advice on what we must do to reach our goals; it names no fault, and none of the others needs it: 2 is out."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "take each out in turn",
+      "steps": [
+        "Without 1 the faults have no frame; without 3, 4 or 5 the list loses a member but keeps its line.",
+        "Without 2 nothing is lost, and with it the paragraph turns from finding faults to giving advice. 2 is out."
+      ],
+      "skills": [
+        "S-odd-sentence"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It sets the frame of poor communication that 3, 4 and 5 fill."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "One of the listed faults: words chosen without care."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "One of the listed faults: talking too much."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "One of the listed faults: listening badly."
+    }
+  ],
+  "check": "1, 3, 4, 5 read as a claim and three faults; 2 alone tells us what to do.",
+  "sure": "sure",
+  "doubt": null
+}

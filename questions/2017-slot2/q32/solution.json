@@ -1,0 +1,52 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the ripple in the passage",
+      "steps": [
+        "Paragraph 3 says harm to the subnivium will reach everything from population numbers to nutrient cycling.",
+        "Paragraph 6 shows a chain: shrubs, snow, soil, decay, roots.",
+        "Choice 1 states that ripple as a general rule; it is the one the passage leans towards."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "2: the passage compares no regions.",
+        "3: wool and down are never named; the blanket point is about packing, not stuff.",
+        "4: only goes past anything the passage says. 1 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "No comparison with hot or dry regions is made."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The blanket point turns on air between layers, not on the material, and wool and down are not named."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage never limits the effects to those regions, nor calls the loss tragic."
+    }
+  ],
+  "check": "Paragraphs 3 and 6 both show one change spreading through the system, which is 1 put as a rule.",
+  "sure": "not sure",
+  "doubt": "Rival 4: the subnivium is set in temperate and Arctic lands only, so its loss can be read as touching only them, and 1's any one element and all others go wider than the passage. We keep 1 because the passage itself shows one change spreading through an ecosystem, while 4's only, and its tragic, go past anything said."
+}

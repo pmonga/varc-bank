@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q26",
+  "year": 2017,
+  "slot": 2,
+  "number": 26,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author's conclusions about the most 'creative cities' in the US (paragraph 6) are based on his assumption that",
+  "choices": [
+    {
+      "id": "1",
+      "text": "people who work with their hands are not doing creative work."
+    },
+    {
+      "id": "2",
+      "text": "more than half the population works in non-creative jobs."
+    },
+    {
+      "id": "3",
+      "text": "only artists, musicians, writers, and so on should be valued in a society."
+    },
+    {
+      "id": "4",
+      "text": "most cities ignore or waste the creativity of low-wage workers."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p4",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q026.json"
+}

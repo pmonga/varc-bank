@@ -1,0 +1,31 @@
+{
+  "subject": "Why typewriters still find users in a digital age.",
+  "kind_of_writing": "A short opinion column.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Grants at the start that the typewriter is outdated and names its drawbacks: messy ink, weight, no easy second thoughts."
+    },
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Turns to its virtues: it is personal and private, which is why some government offices in Russia and the US use it."
+    },
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Goes past privacy and nostalgia to the deeper appeal: it forces care and planning before typing and offers no distractions."
+    },
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Closes on the cheering sound of the keys and the carriage."
+    }
+  ],
+  "tone": "Affectionate and wry, appreciative of the machine."
+}

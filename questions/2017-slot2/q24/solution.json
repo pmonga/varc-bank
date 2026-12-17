@@ -1,0 +1,50 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read what Jacobs said",
+      "steps": [
+        "Paragraph 5: all cities are full of creative people; some have more than their share of leaders and institutions that block it.",
+        "So the more creative ones are those without such blockers: choice 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "1 and 4 are not said.",
+        "2 twists the word: the squelchers are the blockers, not the blocked. 3 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "No struggle to keep creativity is mentioned."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "A reversal: in Jacobs's terms the squelchers do the blocking."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Jacobs says every city is full of creative people from the start."
+    }
+  ],
+  "check": "If all cities hold creative people and the less creative have more blockers, the more creative are those with fewer: choice 3.",
+  "sure": "sure",
+  "doubt": null
+}

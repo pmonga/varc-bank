@@ -1,0 +1,34 @@
+{
+  "id": "2017-s2-q10",
+  "year": 2017,
+  "slot": 2,
+  "number": 10,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and coherent short paragraph. Identify the odd one out.\n1. Those geometric symbols and aerodynamic swooshes are more than just skin deep.\n2. The Commonwealth Bank logo — a yellow diamond, with a black chunk sliced out in one corner — is so recognisable that the bank doesn't even use its full name in its advertising.\n3. It's not just logos with hidden shapes; sometimes brands will have meanings or stories within them that are deliberately vague or lost in time, urging you to delve deeper to solve the riddle.\n4. Graphic designers embed cryptic references because it adds a story to the brand; they want people to spend more time with a brand and have that idea that they are an insider if they can understand the hidden message.\n5. But the CommBank logo has more to it than meets the eye, as squirrelled away in that diamond is the Southern Cross constellation.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Those geometric symbols and aerodynamic swooshes are more than just skin deep."
+    },
+    {
+      "number": 2,
+      "text": "The Commonwealth Bank logo — a yellow diamond, with a black chunk sliced out in one corner — is so recognisable that the bank doesn't even use its full name in its advertising."
+    },
+    {
+      "number": 3,
+      "text": "It's not just logos with hidden shapes; sometimes brands will have meanings or stories within them that are deliberately vague or lost in time, urging you to delve deeper to solve the riddle."
+    },
+    {
+      "number": 4,
+      "text": "Graphic designers embed cryptic references because it adds a story to the brand; they want people to spend more time with a brand and have that idea that they are an insider if they can understand the hidden message."
+    },
+    {
+      "number": 5,
+      "text": "But the CommBank logo has more to it than meets the eye, as squirrelled away in that diamond is the Southern Cross constellation."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2017/slot2/varc/q010.json"
+}

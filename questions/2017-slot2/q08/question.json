@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q08",
+  "year": 2017,
+  "slot": 2,
+  "number": 8,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The writer praises typewriters for all the following reasons EXCEPT",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Unlike computers, they can only be used for typing."
+    },
+    {
+      "id": "2",
+      "text": "You cannot revise what you have typed on a typewriter."
+    },
+    {
+      "id": "3",
+      "text": "Typewriters are noisier than computers."
+    },
+    {
+      "id": "4",
+      "text": "Typewriters are messier to use than computers."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p2",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q008.json"
+}

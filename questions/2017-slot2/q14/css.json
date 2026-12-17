@@ -1,0 +1,38 @@
+{
+  "asks": "What the author gives as the main reason for Tesla's strong sales.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "The founder sells a dream people want; that dream of freedom in a private car is the main factor."
+  },
+  "entry_point": "Paragraph 3's opening, which ranks the factor.",
+  "ways": [
+    "follow the reason across paragraphs 2 and 3",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The price is given in paragraph 1."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Governments are mentioned in paragraph 2."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Charging stations are named."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "far"
+    }
+  }
+}

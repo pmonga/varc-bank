@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q18",
+  "year": 2017,
+  "slot": 2,
+  "number": 18,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four summaries. Choose the option that best captures the author's position.\nBoth Socrates and Bacon were very good at asking useful questions. In fact, Socrates is largely credited with coming up with a way of asking questions, 'the Socratic method,' which itself is at the core of the 'scientific method,' popularised by Bacon. The Socratic method disproves arguments by finding exceptions to them, and can therefore lead your opponent to a point where they admit something that contradicts their original position. In common with Socrates, Bacon stressed it was as important to disprove a theory as it was to prove one — and real-world observation and experimentation were key to achieving both aims. Bacon also saw science as a collaborative affair, with scientists working together, challenging each other.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Both Socrates and Bacon advocated clever questioning of the opponents to disprove their arguments and theories."
+    },
+    {
+      "id": "2",
+      "text": "Both Socrates and Bacon advocated challenging arguments and theories by observation and experimentation."
+    },
+    {
+      "id": "3",
+      "text": "Both Socrates and Bacon advocated confirming arguments and theories by finding exceptions."
+    },
+    {
+      "id": "4",
+      "text": "Both Socrates and Bacon advocated examining arguments and theories from both sides to prove them."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2017/slot2/varc/q018.json"
+}

@@ -1,0 +1,52 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read what the study follows",
+      "steps": [
+        "Paragraph 3 names too many of our schools among what stifles creativity.",
+        "Paragraph 4 at once gives the study, in which scores fall steeply through the school years, ending with creativity wrung out of adults.",
+        "So the study backs the charge against schooling: choice 2."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "1 reverses the finding.",
+        "3 blames learning itself, where the passage blames institutions.",
+        "4: technology is never named. 2 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The scores fall with age; they do not rise."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage blames schools and institutions, not learning as such."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Technology plays no part in the passage's account."
+    }
+  ],
+  "check": "The study comes as the case for paragraph 3's claim that schools stifle; that is its use.",
+  "sure": "not sure",
+  "doubt": "Rival 3: the study itself shows only that scores fall as children grow, and says nothing of schools; read on its own, a fall in creativity as children learn more is close to what it shows. And 2 says today of a study from 1968. We keep 2 because the passage sets the study straight after its charge against schools, and nowhere blames learning itself."
+}

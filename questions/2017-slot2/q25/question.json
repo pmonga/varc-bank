@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q25",
+  "year": 2017,
+  "slot": 2,
+  "number": 25,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The 1968 study is used here to show that",
+  "choices": [
+    {
+      "id": "1",
+      "text": "as they get older, children usually learn to be more creative."
+    },
+    {
+      "id": "2",
+      "text": "schooling today does not encourage creative thinking in children."
+    },
+    {
+      "id": "3",
+      "text": "the more children learn, the less creative they become."
+    },
+    {
+      "id": "4",
+      "text": "technology today prevents children from being creative."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p4",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q025.json"
+}

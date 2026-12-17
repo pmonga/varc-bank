@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q23",
+  "year": 2017,
+  "slot": 2,
+  "number": 23,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The central idea of this passage is that",
+  "choices": [
+    {
+      "id": "1",
+      "text": "social interaction is necessary to nurture creativity."
+    },
+    {
+      "id": "2",
+      "text": "creativity and ideas are gradually declining in all societies."
+    },
+    {
+      "id": "3",
+      "text": "the creativity divide is widening in societies in line with socio-economic trends."
+    },
+    {
+      "id": "4",
+      "text": "more people should work in jobs that engage their creative faculties."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p4",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q023.json"
+}

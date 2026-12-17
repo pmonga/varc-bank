@@ -1,0 +1,37 @@
+{
+  "asks": "Which trait of the typewriter the writer does not praise.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The writer praises the typewriter's privacy, the attention it demands, its lack of distractions and its sound; the inky ribbon is only a granted fault."
+  },
+  "entry_point": "The opening list of drawbacks, then the later praise.",
+  "ways": [
+    "untangle the stem, then find the praise",
+    "test each against the text"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Only typing sounds like a limit."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Trouble with second thoughts is listed among the faults in the opening lines."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Noisier sounds like a fault."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

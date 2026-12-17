@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q12",
+  "year": 2017,
+  "slot": 2,
+  "number": 12,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which of the following statements best reflects the author's argument?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Hybrid and electric vehicles signal the end of the age of internal combustion engines."
+    },
+    {
+      "id": "2",
+      "text": "Elon Musk is a remarkably gifted salesman."
+    },
+    {
+      "id": "3",
+      "text": "The private car represents an unattainable myth of independence."
+    },
+    {
+      "id": "4",
+      "text": "The future Uber car will be environmentally friendlier than even the Tesla."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p3",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q012.json"
+}

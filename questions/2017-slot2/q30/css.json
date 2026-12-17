@@ -1,0 +1,39 @@
+{
+  "asks": "Which action the author would support.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      5,
+      6
+    ],
+    "in_our_words": "Climate change, by shortening the snow season and packing the snow, makes the subnivium colder and harms what depends on it."
+  },
+  "entry_point": "Paragraph 3's line on disruptions by climate change.",
+  "ways": [
+    "what the passage's case calls for",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "Shrubs are shown to hold snow and insulate soil."
+    },
+    {
+      "choice": "1",
+      "why_tempting": "Eight inches is the passage's own figure."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Nutrient release is named in paragraph 6."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "very near"
+    }
+  }
+}

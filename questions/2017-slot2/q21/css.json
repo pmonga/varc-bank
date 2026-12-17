@@ -1,0 +1,37 @@
+{
+  "asks": "Which reason for cities fostering creativity the author does not give.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "Cities foster creativity through mixed people, dense networks, places to meet and the means to make ideas real."
+  },
+  "entry_point": "Paragraph 2.",
+  "ways": [
+    "untangle the stem, then match paragraph 2",
+    "test each"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Share new ideas is a step past meeting by chance."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Novel ideas is not quite the passage's wording."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Institutional networks sounds like the bureaucracies the author blames."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

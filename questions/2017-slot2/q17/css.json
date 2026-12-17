@@ -1,0 +1,37 @@
+{
+  "asks": "Why the author mentions electric bicycles at the end.",
+  "kind": "purpose-of-part",
+  "rests_on": {
+    "paragraphs": [
+      6
+    ],
+    "in_our_words": "With cars made public, the only outlet left for the dream of independence is, wryly, the electric bicycle."
+  },
+  "entry_point": "The question that ends paragraph 6.",
+  "ways": [
+    "read the question the bicycles answer",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The founder is the passage's other visionary."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Paragraph 4 weighs pollution and danger."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Public transport is the theme of the paragraph."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

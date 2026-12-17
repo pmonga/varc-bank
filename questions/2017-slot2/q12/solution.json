@@ -1,0 +1,50 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "the thread of the whole",
+      "steps": [
+        "Paragraph 3 makes the private car a stage for myths of self-fulfilment; paragraph 4 calls the electric car the newest fantasy of autonomy; paragraph 6 shows that fantasy ending in public transport.",
+        "That thread is choice 3."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "1 is the opening claim only.",
+        "2 is a point of paragraph 2.",
+        "4 is a comparison never made. 3 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The opening claim, a step to the argument, not the argument."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "A side point of paragraph 2."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "No such comparison of Uber's car and the Tesla is made."
+    }
+  ],
+  "check": "Choice 3 is the thought that paragraphs 3, 4 and 6 each return to, and the close turns on it.",
+  "sure": "sure",
+  "doubt": null
+}

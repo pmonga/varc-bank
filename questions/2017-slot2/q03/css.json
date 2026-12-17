@@ -1,0 +1,39 @@
+{
+  "asks": "The main aim of the passage on the Vikings and the antler combs.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "The passage questions the raider image of the Vikings with finds that show trade in Danish markets before the raids began."
+  },
+  "entry_point": "Paragraph 1, which states the claim.",
+  "ways": [
+    "follow the claim and its use",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Much of the text is about the combs and the reindeer."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Dates fill much of paragraph 3."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It names trade and craft, both in the passage."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "asks": "The order of five sentences on Johnson and his dictionary.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Johnson's plain, practical character shaped his work on the dictionary, which his age and empire needed."
+  },
+  "entry_point": "Sentence 2's his character and 5's same Johnson, which need a Johnson drawn before them.",
+  "ways": [
+    "the man, his work, the practical side, the need",
+    "the sixteen one-move orders tried"
+  ],
+  "traps": [
+    {
+      "choice": "43251",
+      "why_tempting": "Opening on the age's need and then naming the man is a common way to begin."
+    },
+    {
+      "choice": "35142",
+      "why_tempting": "5 and 1 sit well right after 3's plain common sense."
+    }
+  ],
+  "measures": {
+    "steps": 6,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "43251",
+      "closeness": "very near"
+    }
+  }
+}

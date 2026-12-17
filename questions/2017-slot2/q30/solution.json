@@ -1,0 +1,51 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "what the passage's case calls for",
+      "steps": [
+        "The passage treats climate change as the threat: it shortens the snow season, rain packs the snow, and the subnivium grows colder, with harm spreading through the ecosystem (paragraphs 3, 5, 6).",
+        "An author who sets out that harm would back curbing its cause: choice 2."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "1: depth alone does not make a stable layer; density matters too (paragraph 4).",
+        "3: the passage speaks of nutrients released by decay, not of adding any.",
+        "4: shrubs hold snow, but the trouble of a short season is too little snow and rain on it, which shrubs do not cure. 2 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Eight inches is a figure of depth, and the passage says depth alone does not decide stability."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Nothing suggests adding nutrients; nutrient release follows from insulated soil."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Shrubs keep the snow that falls; they do not answer a short snow season, the harm the passage traces to warming."
+    }
+  ],
+  "check": "The thread from paragraph 3 to paragraph 5 is harm from climate change; action against it is the one choice that meets that harm at its cause.",
+  "sure": "not sure",
+  "doubt": "Rival 4: paragraph 6 shows shrubs holding deeper snow and keeping soils warm, so planting them is an action drawn straight from the passage's own facts, while 2 asks for government action, which the passage never mentions. We keep 2 because the passage's whole case is the harm climate change does to the subnivium, and shrubs cannot lengthen a short snow season or stop rain packing the snow."
+}

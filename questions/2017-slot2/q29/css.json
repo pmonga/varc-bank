@@ -1,0 +1,40 @@
+{
+  "asks": "Which statement about the subnivium is not true by the passage.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      4,
+      5,
+      6
+    ],
+    "in_our_words": "Warming shortens the snow season and packs the snow, so the subnivium gets colder; no benefit to it is given."
+  },
+  "entry_point": "Paragraph 5's at first glance.",
+  "ways": [
+    "untangle the stem, then find the false one",
+    "check the other three"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "Established may seem too firm, and the experiment was on plants."
+    },
+    {
+      "choice": "1",
+      "why_tempting": "Depth is said not to be the only factor, which may seem to deny it."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Its numbers might seem altered."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

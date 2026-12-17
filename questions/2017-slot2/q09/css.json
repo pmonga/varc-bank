@@ -1,0 +1,29 @@
+{
+  "asks": "Which of five sentences on how we communicate does not fit the paragraph.",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "We have language from birth but use it poorly: careless words, too much talk, poor listening."
+  },
+  "entry_point": "The run of three sentences that each start with a fault.",
+  "ways": [
+    "the general claim and its list",
+    "take each out in turn"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It alone cites research and is set apart from the we sentences."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "far"
+    }
+  }
+}

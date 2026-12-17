@@ -1,0 +1,41 @@
+{
+  "asks": "The purpose of the passage on the space under the snow.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "The passage introduces the subnivium, explains how it works and what keeps it stable, and shows how climate change threatens it."
+  },
+  "entry_point": "Paragraph 1's last line.",
+  "ways": [
+    "the frame of the whole",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "Climate change runs through the second half."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Shelter for many species is a point of paragraph 2."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The blanket image appears twice."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

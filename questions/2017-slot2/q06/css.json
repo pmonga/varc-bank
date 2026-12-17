@@ -1,0 +1,37 @@
+{
+  "asks": "What the passage as a whole sets out to do.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Though outdated, the typewriter is still used for its privacy, the care it demands and its lack of distractions."
+  },
+  "entry_point": "The turn after the drawbacks, where the virtues begin.",
+  "ways": [
+    "say what the whole does",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Both continued use and obsolete are words of the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Much of the passage is the writer's own gain in focus."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "No distractions sounds like fewer options."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

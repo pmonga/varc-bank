@@ -1,0 +1,53 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "untangle the stem, then match each to a paragraph",
+      "steps": [
+        "The stem wants the one point the author does not make about electric cars.",
+        "Paragraph 4 gives the gain to despots from battery metals (1) and cleaner, quieter cities (2); paragraph 6 has driverless cars end the driver's autonomy (4).",
+        "On traffic, paragraph 6 says jams end once the car becomes a public utility, where driverless electric cars lead; nowhere does it say they will not reduce jams: choice 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "test each",
+      "steps": [
+        "1: made, as despots grown rich on rare materials.",
+        "2: made, as breathable air and streets quiet as Venice.",
+        "4: made, as autonomy coming full circle. Only 3 is left."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Made: paragraph 4 says battery metals would make undeserving despots rich."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Made: paragraph 4 has breathable air and quiet streets."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Made: paragraph 6 has cars that need no driver and then no owner."
+    }
+  ],
+  "check": "The passage links the end of jams to the electric, driverless car's future, the opposite of choice 3.",
+  "sure": "sure",
+  "doubt": null
+}

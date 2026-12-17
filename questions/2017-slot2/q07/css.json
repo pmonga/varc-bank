@@ -1,0 +1,37 @@
+{
+  "asks": "Why some governments still use typewriters, as the passage says.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "A typed page kept locked away can be read by others only if its owner gives it to them, so governments use them for privacy."
+  },
+  "entry_point": "The line naming Russia and the US.",
+  "ways": [
+    "find the governments",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Some offices are said never to have given them up."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Production lines are named in the next line."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Nostalgia is named as a reason, for other buyers."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

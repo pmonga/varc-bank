@@ -1,0 +1,33 @@
+{
+  "asks": "The order of five sentences on why stories are retold.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Stories mirror a world that keeps changing, so each age must retell them in its own way."
+  },
+  "entry_point": "Sentence 1's hence, which marks the close, and 4's And even if, which needs 3.",
+  "ways": [
+    "the world changes, so we retell",
+    "the sixteen one-move orders tried"
+  ],
+  "traps": [
+    {
+      "choice": "23541",
+      "why_tempting": "3 can follow 2 as one more claim about stories."
+    },
+    {
+      "choice": "25431",
+      "why_tempting": "4 and 3 both speak of getting stories right."
+    }
+  ],
+  "measures": {
+    "steps": 6,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "23541",
+      "closeness": "near"
+    }
+  }
+}

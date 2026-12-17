@@ -1,0 +1,50 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "the frame of the whole",
+      "steps": [
+        "Paragraph 1 brings in the subnivium as a vital ecosystem few have heard of; the rest says what it is, what keeps it stable and how a warming climate threatens it.",
+        "Choice 1 covers the whole."
+      ],
+      "skills": [
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "2 adds food, which the passage does not give.",
+        "3 covers paragraphs 5 and 6 only.",
+        "4 takes a device of paragraphs 1 and 4 for the aim. 1 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The passage speaks of shelter and warmth, not food."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "A large part, but a part: the first half explains what the subnivium is."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The blanket image is a tool to explain, not the purpose."
+    }
+  ],
+  "check": "The opening line on an ecosystem you have never heard of frames everything after as an introduction.",
+  "sure": "sure",
+  "doubt": null
+}

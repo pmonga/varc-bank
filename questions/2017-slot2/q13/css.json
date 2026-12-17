@@ -1,0 +1,38 @@
+{
+  "asks": "Which point about electric cars the author does not make.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      4,
+      6
+    ],
+    "in_our_words": "Electric cars would enrich despots with battery metals, clean and quiet cities, and in the end take away the driver's autonomy and the jams with it."
+  },
+  "entry_point": "Paragraph 4's list of changes.",
+  "ways": [
+    "untangle the stem, then match each to a paragraph",
+    "test each"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Making despots rich is not quite supporting their rule."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Noise is raised as a danger too, so it may seem not a plain gain."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Undermine is stronger than the passage's wording."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

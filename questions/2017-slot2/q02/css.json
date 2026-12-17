@@ -1,0 +1,37 @@
+{
+  "asks": "Which summary best gives the point of a short text on a whistling caterpillar.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The caterpillar's whistle seems to copy a bird alarm call, so birds flee; how it whistles and how loud are details."
+  },
+  "entry_point": "The new study's finding, set against the first idea of mere startle.",
+  "ways": [
+    "keep the core, test the extras",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It keeps the warding off of birds."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The loudness is stressed in the last line."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is almost the same as 3, with one extra word slipped in."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "very near"
+    }
+  }
+}

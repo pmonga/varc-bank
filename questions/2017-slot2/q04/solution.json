@@ -1,0 +1,50 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read the lines after it",
+      "steps": [
+        "Paragraph 3 gives the dates, then says the oldest finds come about seventy years before the raids on Britain began.",
+        "With the finds in market places, this puts trade before raiding: choice 4."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "1: the passage keeps 793 as the usual start and proposes no change.",
+        "2: the dates are of trade goods, not of raids.",
+        "3: the dates speak of when, not of where the antler came from. 4 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage reports the usual start of the Viking Age and asks for no change to it."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The 725 finds are trade goods; the raids are said to start decades later."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The dates bear on when trade began, not on where the material came from, and nothing was found in Britain."
+    }
+  ],
+  "check": "The very next line draws the gap of some seventy years to the raids, which is the use choice 4 names.",
+  "sure": "sure",
+  "doubt": null
+}

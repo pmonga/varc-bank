@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q29",
+  "year": 2017,
+  "slot": 2,
+  "number": 29,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following statements are true EXCEPT",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Snow depth and Snow density both influence the stability of the subnivium."
+    },
+    {
+      "id": "2",
+      "text": "Climate change has some positive effects on the subnivium."
+    },
+    {
+      "id": "3",
+      "text": "The subnivium maintains a steady temperature that can be 30 to 40 degrees warmer than the winter air temperature."
+    },
+    {
+      "id": "4",
+      "text": "Researchers have established the adverse effects of dwindling snow cover on the subnivium."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p5",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q029.json"
+}
