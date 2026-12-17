@@ -5,19 +5,20 @@
     "paragraphs": [
       2,
       3,
+      4,
       5
     ],
-    "in_our_words": "Paragraphs 3 and 5 each take a likely reason for north at the top, the compass and the navigators, and reject it; paragraph 2 sets up the question."
+    "in_our_words": "Paragraph 2 says north on top is recent, paragraph 3 explains away the Chinese exception, paragraph 4 shows each culture chose its own top, and paragraph 5 sets aside the navigators as the cause: together they put right a common belief."
   },
-  "entry_point": "The tempting answer named and then rejected in paragraph 5.",
+  "entry_point": "Paragraph 2's turn: given so long a history, the north-up habit is surprisingly new.",
   "ways": [
     "say what the passage does part by part",
     "strike out by fault"
   ],
   "traps": [
     {
-      "choice": "2",
-      "why_tempting": "Paragraph 2 does upset a common belief about map orientation."
+      "choice": "1",
+      "why_tempting": "The passage closes by setting aside the navigators' reason, which looks like questioning an explanation."
     },
     {
       "choice": "3",
@@ -29,10 +30,10 @@
     }
   ],
   "measures": {
-    "steps": 3,
+    "steps": 5,
     "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": "2",
+      "choice": "1",
       "closeness": "very near"
     }
   }

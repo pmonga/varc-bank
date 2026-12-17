@@ -5,18 +5,14 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "Sentences 4, 2, 1 and 3 run from the stripped air to its cause, to the lost water, to the water that remains; 5 frames two studies, one of which no sentence reports."
+    "in_our_words": "5 names two findings; 4 and 2 fill the first, how the air and so the water were lost; 3 fills the second, the water left. 1 says again what 5 has said."
   },
-  "entry_point": "The pair 4 and 2: solar storms, then the particles from the sun.",
+  "entry_point": "The two halves of 5, and which sentences answer each.",
   "ways": [
-    "build the chain the links allow",
+    "find the frame and what it holds",
     "try each one out"
   ],
   "traps": [
-    {
-      "choice": "1",
-      "why_tempting": "It restates the loss of water that 5 already states, so it can look spare."
-    },
     {
       "choice": "2",
       "why_tempting": "It is the most technical sentence and may seem a detour."
@@ -28,13 +24,17 @@
     {
       "choice": "4",
       "why_tempting": "It names a probe and data, which can look like a new topic."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "It reads like a news lead and names a second finding that no sentence reports in full."
     }
   ],
   "measures": {
     "steps": 4,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "1",
+      "choice": "5",
       "closeness": "very near"
     }
   }
