@@ -1,0 +1,52 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "frame and body",
+      "steps": [
+        "The passage opens on a comic's tiny robots and then reports real research on small soft robots.",
+        "3 names that move from fiction to the lab.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out the parts",
+      "steps": [
+        "1 is one example, from the fourth paragraph, and garbled.",
+        "2 is the gel drop of the third paragraph only.",
+        "4 is about comics, the frame only.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "One example, and wrong in its detail: the sticky gel, not tiny robots, goes on the feet."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "One example made the whole."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The comic is only the hook; the passage is about real robots."
+    }
+  ],
+  "check": "3 covers the frame and every paragraph of research; the others take one part.",
+  "sure": "sure",
+  "doubt": null
+}

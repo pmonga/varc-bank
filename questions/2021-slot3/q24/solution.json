@@ -1,0 +1,50 @@
+{
+  "answer": "3412",
+  "ways": [
+    {
+      "name": "two blocks, then the opener",
+      "steps": [
+        "Sentence 4 contrasts globalisation with automation; trade, offshoring and immigration in 3 are the globalisation it means, and its now answers the for years of 3: pair 3-4.",
+        "Sentence 2 opens with but and turns against the gains of automation that 1 gives: pair 1-2.",
+        "Sentence 4 names automation as the threat; 1 then takes automation up: pair 4-1.",
+        "Sentence 3, the long-standing promise, is the opener. The order is 3412."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "claim, then its working out",
+      "steps": [
+        "The paragraph's claim: the real threat to jobs is automation, not trade.",
+        "Set it up with the old belief (3), state the claim (4), then explain: firms like machines (1), but machines take jobs, even office work (2).",
+        "The order is 3412."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-order-sentences"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1234",
+      "why_wrong": "It puts the for-years background of 3 after the recent effects of 2, and ends on the claim instead of opening with it; the time words fit 3412 better."
+    },
+    {
+      "choice": "3124",
+      "why_wrong": "It splits the pair 1-2, so 2's but has nothing to turn against."
+    }
+  ],
+  "check": "Both pairs hold, the time words run from long ago to now, and automation is named before it is described.",
+  "sure": "not sure",
+  "doubt": "Rival order: 1234. The case for it: the 1-2 and 3-4 pairs hold there too, and 4 makes a strong closing claim after automation's gains and costs and the politicians' wrong remedy."
+}

@@ -1,0 +1,58 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "build the paragraph, find the spare",
+      "steps": [
+        "Sentence 2 opens: top Chinese business schools look Western but now differ in what they teach and the career lift they give.",
+        "Sentence 1 (they, their teaching) takes up what they teach; 5 (their courses) takes up who hires their students.",
+        "Sentence 4 adds the pull for students, meeting business leaders.",
+        "Sentence 3 is about Western schools and joint degrees, a different subject. Choose 3."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "whose subject is it",
+      "steps": [
+        "Four sentences are about Chinese schools growing apart from Western ones.",
+        "Sentence 3 has Western schools as its subject and praises their partnerships.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-odd-sentence"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It gives the teaching side of the difference the opener promises."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It opens and sets the topic the others develop."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It gives the career side, the draw for students."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It ties the courses to the demand of Chinese firms, part of the same line."
+    }
+  ],
+  "check": "Sentences 2, 1, 5, 4 make one line on distinct Chinese schools; 3 shifts to Western schools and is needed by none.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,37 @@
+{
+  "asks": "The choice that best gives the sense of the opening paragraph.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The first paragraph: heroes long fought giant robots; the robots then made tiny ones that invaded bodies and turned people into machines."
+  },
+  "entry_point": "Fix who is the hero and who is the threat.",
+  "ways": [
+    "strike out, then weigh the last two",
+    "say the paragraph first"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It uses the right names in a plausible chain."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Tiny, robots and overlords are all in the paragraph."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Choice 4 drops the core image of bodies turned to machines."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "very near"
+    }
+  }
+}

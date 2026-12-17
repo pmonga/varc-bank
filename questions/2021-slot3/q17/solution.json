@@ -1,0 +1,50 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "carry the stated hope forward",
+      "steps": [
+        "The passage hopes tiny robots will one day travel the bloodstream to heal.",
+        "3 extends this: robots finding and destroying disease deep in the body.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the comic and the unsupported",
+      "steps": [
+        "1 and 2 come from the comic and run against the passage's denial.",
+        "4 gives a messaging use the passage never hints at.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It is fiction-style warfare the passage sets aside."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It mixes comic heroes with gels; the passage says no such converting."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Sending messages is a use the passage never names or implies."
+    }
+  ],
+  "check": "3 is a small step from the healing hope of the second and fifth paragraphs; the others leave the passage's line.",
+  "sure": "sure",
+  "doubt": null
+}

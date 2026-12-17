@@ -1,0 +1,37 @@
+{
+  "asks": "The best summary of a short passage on work and idleness.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The first half faults the worship of work for making jobs empty; the second gives the gains claimed for hard work."
+  },
+  "entry_point": "See that the passage has two sides, then look for a choice with both.",
+  "ways": [
+    "two sides, both kept",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It reads like the last half closely."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It mentions prosperity and idleness, both in the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It holds both sides, with one quietly turned."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

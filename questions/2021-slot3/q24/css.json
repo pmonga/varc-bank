@@ -1,0 +1,33 @@
+{
+  "asks": "The order of four sentences on jobs, trade and automation.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Sentence 3 gives the old promise about trade; 4 says automation is now the bigger threat; 1 gives its appeal to firms; 2 turns to its cost in jobs."
+  },
+  "entry_point": "The pair 3-4, tied by globalisation and by for years against now.",
+  "ways": [
+    "two blocks, then the opener",
+    "claim, then its working out"
+  ],
+  "traps": [
+    {
+      "choice": "1234",
+      "why_tempting": "Both pairs stay together and 4 reads well as a close."
+    },
+    {
+      "choice": "3124",
+      "why_tempting": "Sentence 1 can seem to follow a talk of jobs."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1234",
+      "closeness": "very near"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "check each against the text",
+      "steps": [
+        "Restate: find the claim the passage does not make.",
+        "1 is in the fourth paragraph: many clocks are untested.",
+        "2 is in the first: heat is the price of accuracy.",
+        "4 is in the fourth: quantum devices need both accuracy and temperature in mind.",
+        "3 goes further than the third paragraph, which says only that the old clock is not more precise. Choose 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "spot the overstatement",
+      "steps": [
+        "Look for a choice stronger than the text.",
+        "3 says there is no difference in accuracy; the text only denies that the old clock is better.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The last paragraph says the link may not hold for every kind of clock."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The first paragraph gives heat as the cost of better accuracy."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The last paragraph names both accuracy and temperature for clocks in quantum machines."
+    }
+  ],
+  "check": "Only 3 asserts sameness; the passage's comparison runs one way and in fact implies the atomic clock is better.",
+  "sure": "sure",
+  "doubt": null
+}

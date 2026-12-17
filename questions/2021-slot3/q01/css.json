@@ -1,0 +1,33 @@
+{
+  "asks": "The order of four sentences on how relationships are studied.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Sentence 2 gives a view based on talk and shared history; 3 goes past it to truth regimes; 1 explains those; 4 draws the point on power."
+  },
+  "entry_point": "The phrase in 3 that points back to ideas of discourse and history.",
+  "ways": [
+    "pairs by pointing words",
+    "from the general view to the new approach"
+  ],
+  "traps": [
+    {
+      "choice": "2341",
+      "why_tempting": "Sentence 4 sounds like a direct follow-on to 3, both naming truth regimes."
+    },
+    {
+      "choice": "3124",
+      "why_tempting": "Sentence 3 names the approach of the paragraph and looks like a topic line."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2341",
+      "closeness": "near"
+    }
+  }
+}

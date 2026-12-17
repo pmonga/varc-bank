@@ -1,0 +1,37 @@
+{
+  "asks": "The best summary of a short passage on Brazil's economy.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Gains in income and falling inequality, then the tax burden and poor services for the poor."
+  },
+  "entry_point": "The turn word late in the passage that brings in the unfairness.",
+  "ways": [
+    "two halves, both kept",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It holds both the gains and inequality."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Unfair taxation of the poor is in the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Low growth with optimism can look like a delusion."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

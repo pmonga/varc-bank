@@ -1,0 +1,41 @@
+{
+  "asks": "The central point of the passage.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "The first paragraph is the comic hook; the second to fifth report real soft and tiny robots in research."
+  },
+  "entry_point": "Name the move from the comic to the lab.",
+  "ways": [
+    "frame and body",
+    "strike out the parts"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It retells a vivid example."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Water-loving molecules are a real detail."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The comic is what the reader recalls first."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "far"
+    }
+  }
+}

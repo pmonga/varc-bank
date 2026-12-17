@@ -1,0 +1,53 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "go to the close",
+      "steps": [
+        "The reviewer's own stance shows at the end, where a fear of racism is met.",
+        "The answer: all languages are at bottom one, so human differences are shallow.",
+        "4 says the universal instinct counters the charge of racism. Choose 4."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "1 is the view of the critics, not the reviewer.",
+        "2 runs against the point that apes have the voice but not the grammar.",
+        "3 is the fear the reviewer rejects.",
+        "Choose 4."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It is the liberal view the book is said to unsettle, not the reviewer's position."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The passage says the voice is not the barrier; grammar in the brain is."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It is the charge the reviewer raises only to answer it."
+    }
+  ],
+  "check": "The last paragraph raises the racism worry and closes with the unity of humankind as the book's theme; 4 matches.",
+  "sure": "sure",
+  "doubt": null
+}

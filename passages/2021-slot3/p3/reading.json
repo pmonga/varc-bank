@@ -1,0 +1,37 @@
+{
+  "subject": "New soft robots made from gels and stretchy materials, set against a comic book's tiny invading machines.",
+  "kind_of_writing": "Popular science column, personal and chatty, opening from a piece of pop culture.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Recalls a comic story in which tiny robots entered human bodies and turned people into machines."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Says new robots of soft materials make part of that story real: small, self-moving devices; they will not turn us into machines but may heal us, clean water or form vehicles."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Explains how they differ from ordinary robots: built of molecules, not gears, as in a gel drop that skates on water."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Gives a second use: a gel that turns sticky with a small current, fitted to ordinary robots so they can climb walls."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Returns to the writer's hopes: tiny soft robots built with magnetic particles, shaped and steered by magnets, that may one day travel inside the body."
+    }
+  ],
+  "tone": "Enthusiastic and playful, with a fan's asides."
+}

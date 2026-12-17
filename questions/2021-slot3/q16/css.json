@@ -1,0 +1,39 @@
+{
+  "asks": "Which claim, if false, backs the passage.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "The second paragraph says the new robots will not turn people into machines; the other choices repeat points of the third and fourth paragraphs and the close."
+  },
+  "entry_point": "Turn the stem into: which claim does the passage deny.",
+  "ways": [
+    "turn the stem, find the clash",
+    "go to the denial"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Likely in the future sounds like an overreach that could be false."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Positively and negatively are a loose wording of love and avoid water."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Very useful applications may seem more than the passage says."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "far"
+    }
+  }
+}

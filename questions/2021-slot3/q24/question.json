@@ -1,0 +1,30 @@
+{
+  "id": "2021-s3-q24",
+  "year": 2021,
+  "slot": 3,
+  "number": 24,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. Businesses find automation, such as robotic employees, a big asset in terms of productivity and efficiency.\n2. But in recent years, robotics has had increasing impacts on unemployment, not just of manual labour, as computers are rapidly handling some white-collar and service-sector work.\n3. For years politicians have promised workers that they would bring back their jobs by clamping down on trade, offshoring and immigration.\n4. Economists, based on their research, say that the bigger threat to jobs now is not globalisation but automation.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Businesses find automation, such as robotic employees, a big asset in terms of productivity and efficiency."
+    },
+    {
+      "number": 2,
+      "text": "But in recent years, robotics has had increasing impacts on unemployment, not just of manual labour, as computers are rapidly handling some white-collar and service-sector work."
+    },
+    {
+      "number": 3,
+      "text": "For years politicians have promised workers that they would bring back their jobs by clamping down on trade, offshoring and immigration."
+    },
+    {
+      "number": 4,
+      "text": "Economists, based on their research, say that the bigger threat to jobs now is not globalisation but automation."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2021/slot3/varc/q024.json"
+}

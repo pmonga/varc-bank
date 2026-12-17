@@ -1,0 +1,30 @@
+{
+  "id": "2021-s3-q20",
+  "year": 2021,
+  "slot": 3,
+  "number": 20,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "“The enrichments of literary and intellectual language led to an altered understanding of the meanings that underlie time-honored expressions and traditional catchwords.” Which one of the following interpretations of this sentence would be closest in meaning to the original?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "All of the options listed here."
+    },
+    {
+      "id": "2",
+      "text": "Time-honored expressions and traditional catchwords were enriched by literary and intellectual language."
+    },
+    {
+      "id": "3",
+      "text": "Literary and intellectual language was altered by time-honored expressions and traditional catchwords."
+    },
+    {
+      "id": "4",
+      "text": "The meanings of time-honored expressions were changed by innovations in literary and intellectual language."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s3-p4",
+  "from": "past_papers/read/cracku/2021/slot3/varc/q020.json"
+}

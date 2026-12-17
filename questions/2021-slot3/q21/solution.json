@@ -1,0 +1,51 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "name the three anchors",
+      "steps": [
+        "The passage is about language and terms, the unconscious, and how the idea ended fixed in medical psychology and psychoanalysis.",
+        "3 names those three.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out by details",
+      "steps": [
+        "1 has dreams, one item in a long list.",
+        "2 has insanity, also one item.",
+        "4 has three items of the list, without the unconscious.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Dreams is one item of a list, not an argument."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Insanity is one example; literary language is narrower than the passage's concern with terms."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It holds only listed fields and leaves out the unconscious."
+    }
+  ],
+  "check": "Language and naming run through the second and fourth paragraphs; the unconscious is the subject; psychoanalysis is where the idea came to rest.",
+  "sure": "sure",
+  "doubt": null
+}

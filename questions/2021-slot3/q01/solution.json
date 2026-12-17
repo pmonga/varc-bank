@@ -1,0 +1,52 @@
+{
+  "answer": "2314",
+  "ways": [
+    {
+      "name": "pairs by pointing words",
+      "steps": [
+        "Sentence 2 opens: it makes the plain claim that relationships come from communication and asks scholars to look at their histories; it points back to nothing.",
+        "Sentence 3 speaks of these ideas of discourse and history and goes past them, so it sits right after 2: pair 2-3.",
+        "Sentence 1 explains the new idea 3 brings, regimes of truth making relationships, so it sits right after 3: pair 3-1.",
+        "Sentence 4 draws the closing point, on small practices and power, from that idea; it closes. The order is 2314."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "from the general view to the new approach",
+      "steps": [
+        "Two views are in play: an older one about talk and shared history, and a Foucault-based one about truth and power.",
+        "The older view is set out first, since the other is said to go beyond it: 2 first.",
+        "Then the new approach is named (3), explained (1), and its result stated (4).",
+        "The order is 2314."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-order-sentences"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2341",
+      "why_wrong": "Sentence 4 builds on regimes of truth as already explained, which 1 does; 1 left last restates the idea after the close."
+    },
+    {
+      "choice": "3124",
+      "why_wrong": "Sentence 3 points back to ideas of discourse and history that nothing before it has given."
+    }
+  ],
+  "check": "Each link holds: 3's backward pointer finds 2, 1 unpacks what 3 named, and 4 reads as the result.",
+  "sure": "sure",
+  "doubt": null
+}

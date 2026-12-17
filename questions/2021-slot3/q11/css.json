@@ -1,0 +1,37 @@
+{
+  "asks": "Where the two thinkers may differ.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "The third paragraph sets Pinker apart from Chomsky by placing the language faculty in natural selection."
+  },
+  "entry_point": "The contrast word that opens the third paragraph.",
+  "ways": [
+    "find the word unlike",
+    "strike out the shared views"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is the book's title and seems Pinker's own."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The first paragraph says Pinker sometimes disagrees, without saying where."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is labelled as Chomsky's term."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "far"
+    }
+  }
+}

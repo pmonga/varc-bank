@@ -1,0 +1,40 @@
+{
+  "asks": "The set of words that best stands for the passage.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "Every paragraph, from the first finding to the last remarks, is about accuracy in keeping time and its entropy cost."
+  },
+  "entry_point": "State the passage's topic first, then match a set.",
+  "ways": [
+    "name the core in three words",
+    "strike out sets with details"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Heat is central in the finding."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Energy and the grandfather clock stand out in the text."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It holds entropy and the striking phrase on the arrow of time."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

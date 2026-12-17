@@ -1,0 +1,30 @@
+{
+  "id": "2021-s3-q09",
+  "year": 2021,
+  "slot": 3,
+  "number": 9,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements best summarises the author’s position about Pinker’s book?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Culture and environment play a key role in shaping our acquisition of language."
+    },
+    {
+      "id": "2",
+      "text": "Anatomical developments like the voice box play a key role in determining language acquisition skills."
+    },
+    {
+      "id": "3",
+      "text": "The evolutionary and deterministic framework of Pinker’s book makes it racist."
+    },
+    {
+      "id": "4",
+      "text": "The universality of the “language instinct” counters claims that Pinker’s book is racist."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s3-p2",
+  "from": "past_papers/read/cracku/2021/slot3/varc/q009.json"
+}

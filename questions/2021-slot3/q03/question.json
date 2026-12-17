@@ -1,0 +1,30 @@
+{
+  "id": "2021-s3-q03",
+  "year": 2021,
+  "slot": 3,
+  "number": 3,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author makes all of the following arguments in the passage, EXCEPT that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The relationship between accuracy and entropy may not apply to all clocks."
+    },
+    {
+      "id": "2",
+      "text": "Researchers found that the heat produced in a system is the price paid for increased accuracy of measurement."
+    },
+    {
+      "id": "3",
+      "text": "There is no difference in accuracy between an inefficient grandfather clock and an atomic clock."
+    },
+    {
+      "id": "4",
+      "text": "In designing clocks for quantum computers, both precision and heat have to be taken into account."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s3-p1",
+  "from": "past_papers/read/cracku/2021/slot3/varc/q003.json"
+}

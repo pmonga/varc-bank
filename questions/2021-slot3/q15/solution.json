@@ -1,0 +1,52 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "strike out, then weigh the last two",
+      "steps": [
+        "1 is wrong: infected people became machines, not mutants or heroes.",
+        "2 is wrong: the heroes are the mutants; the tiny robots are the threat.",
+        "4 holds: the heroes who fought big robots now met a new threat of tiny ones.",
+        "Since 4 holds, none-of-these is out. Choose 4."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "say the paragraph first",
+      "steps": [
+        "The paragraph: in a comic, heroes long fought giant robots, which then made tiny ones that entered bodies.",
+        "The one choice that keeps the roles right is 4.",
+        "Choose 4."
+      ],
+      "skills": [
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It makes the infected people into the heroes, mixing up who is who."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It makes the heroes the tiny invaders, the roles turned round."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Choice 4 states the paragraph's events correctly, so none-of-these fails."
+    }
+  ],
+  "check": "Choice 4 keeps heroes as heroes and the tiny robots as the new threat; it leaves out the turning of people into machines, but says nothing false.",
+  "sure": "not sure",
+  "doubt": "Rival: choice 3, none of these. The case for it: the heart of the paragraph is the tiny robots entering bodies and turning people into machines, which 4 leaves out; and the paragraph does not say outright that the heroes now fought the tiny robots, only that these were a new threat."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2021-s3-q05",
+  "year": 2021,
+  "slot": 3,
+  "number": 5,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following sets of words and phrases serves best as keywords of the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Electric current; Heat; Quantum effects."
+    },
+    {
+      "id": "2",
+      "text": "Silicon Nitride; Energy; Grandfather Clock."
+    },
+    {
+      "id": "3",
+      "text": "Measuring Time; Accuracy; Entropy."
+    },
+    {
+      "id": "4",
+      "text": "Membrane; Arrow of time; Entropy."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s3-p1",
+  "from": "past_papers/read/cracku/2021/slot3/varc/q005.json"
+}

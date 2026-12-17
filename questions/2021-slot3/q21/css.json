@@ -1,0 +1,39 @@
+{
+  "asks": "The set of words that best maps the main arguments.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      4
+    ],
+    "in_our_words": "The first paragraph ties the idea to language and its end in psychoanalysis; the second and fourth stress vocabulary and naming."
+  },
+  "entry_point": "Find the set whose every word is a theme, not an item in the list.",
+  "ways": [
+    "name the three anchors",
+    "strike out by details"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Latent conception comes from the last paragraph's key point."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Literary language is named in the second paragraph."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "All three appear in the passage."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

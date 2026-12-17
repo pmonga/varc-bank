@@ -1,0 +1,31 @@
+{
+  "subject": "A review of a popular book that carries the claim of an inborn faculty for language to a general audience.",
+  "kind_of_writing": "Book review, mostly favourable, that sets out the book's claims and meets an objection to them.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Gives the background, an older linguist's claim that grammar is inborn, told in hard prose; then praises the new book for bringing it to lay readers with evidence from several fields, and for marking where it differs."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Sets out the shared view of brain circuits with deep rules, and says brain science has now placed the faculty that was once called a black box."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Shows where the book parts from the older linguist: it puts the faculty inside natural selection, denies language to apes, and gives the faculty a reproductive edge."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Raises the fear that a genetic root invites determinism and racism, and answers it: all languages are at bottom one, so human differences are shallow and the unity of humankind is the book's theme."
+    }
+  ],
+  "tone": "Admiring and lively, with a measured defence against critics."
+}

@@ -1,0 +1,54 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "turn the stem, test each",
+      "steps": [
+        "Restate: find the claim the passage denies.",
+        "2 holds: brain surgeons have now placed the faculty.",
+        "3 holds: it gave early humans an edge.",
+        "4 holds: apes lack it.",
+        "1 says all clever primates have it, against the third paragraph. Choose 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "spot the clash of two choices",
+      "steps": [
+        "1 and 4 say opposite things; one must be true.",
+        "The passage says chimps cannot use grammar, so 4 is true and 1 false.",
+        "Choose 1."
+      ],
+      "skills": [
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The second paragraph says findings on the brain have answered the old doubt."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The third paragraph says the instinct gave a reproductive advantage."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The third paragraph denies language to chimps, so not every clever primate has it."
+    }
+  ],
+  "check": "Choices 1 and 4 are contraries; the third paragraph settles it for 4.",
+  "sure": "sure",
+  "doubt": null
+}

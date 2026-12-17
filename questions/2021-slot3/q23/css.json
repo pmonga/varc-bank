@@ -1,0 +1,37 @@
+{
+  "asks": "The best summary of a short passage on intuition.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Intuition draws on stored experience, works by spotting patterns, is felt as body signals, and so is based on data."
+  },
+  "entry_point": "The passage's in-other-words line that intuition is based on data.",
+  "ways": [
+    "the core, nothing added",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It keeps the comparison with big data in the last line."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Faster than rational thought is in the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Deep memory and qualitative experience are both in the passage."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

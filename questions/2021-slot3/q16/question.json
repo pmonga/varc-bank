@@ -1,0 +1,30 @@
+{
+  "id": "2021-s3-q16",
+  "year": 2021,
+  "slot": 3,
+  "number": 16,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following scenarios, if false, could be seen as supporting the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Robots made from smart materials are likely to become part of our everyday lives in the future."
+    },
+    {
+      "id": "2",
+      "text": "There are two kinds of molecules used to make some nano-robots: one that reacts positively to water and the other negatively."
+    },
+    {
+      "id": "3",
+      "text": "Some hydrogels turn sticky when an electric current is passed through them; this potentially has very useful applications."
+    },
+    {
+      "id": "4",
+      "text": "Nano-Sentinel-like robots are likely to be used to inject people to convert them into robots, cell by cell."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s3-p3",
+  "from": "past_papers/read/cracku/2021/slot3/varc/q016.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2021-s3-q10",
+  "year": 2021,
+  "slot": 3,
+  "number": 10,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the passage, all of the following are true about the language instinct EXCEPT that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "all intelligent primates are gifted with it."
+    },
+    {
+      "id": "2",
+      "text": "developments in neuroscience have increased its acceptance."
+    },
+    {
+      "id": "3",
+      "text": "it confers an evolutionary reproductive advantage."
+    },
+    {
+      "id": "4",
+      "text": "not all intelligent primates are gifted with it."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s3-p2",
+  "from": "past_papers/read/cracku/2021/slot3/varc/q010.json"
+}

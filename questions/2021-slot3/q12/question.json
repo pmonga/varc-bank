@@ -1,0 +1,30 @@
+{
+  "id": "2021-s3-q12",
+  "year": 2021,
+  "slot": 3,
+  "number": 12,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "From the passage, it can be inferred that all of the following are true about Pinker’s book, “The Language Instinct”, EXCEPT that Pinker:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "draws extensively from Chomsky’s propositions."
+    },
+    {
+      "id": "2",
+      "text": "disagrees with Chomsky on certain grounds."
+    },
+    {
+      "id": "3",
+      "text": "draws from behavioural psychology theories."
+    },
+    {
+      "id": "4",
+      "text": "writes in a different style from Chomsky."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s3-p2",
+  "from": "past_papers/read/cracku/2021/slot3/varc/q012.json"
+}

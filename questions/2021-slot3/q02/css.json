@@ -1,0 +1,38 @@
+{
+  "asks": "The one statement the passage allows us to infer.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      4
+    ],
+    "in_our_words": "The first paragraph ties more accuracy to more heat; the fourth names quantum computers as uses where accuracy and temperature both count."
+  },
+  "entry_point": "Turn the double negative into a search for the one supported choice.",
+  "ways": [
+    "turn the stem, then test each",
+    "carry the finding to a new case"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Atomic clocks and the arrow of time both appear, and the passage does say something is untested."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It sounds like the finding run in reverse, which feels symmetric."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It repeats the clock's real parts, with the cause turned round."
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

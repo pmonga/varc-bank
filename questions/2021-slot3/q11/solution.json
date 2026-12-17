@@ -1,0 +1,51 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find the word unlike",
+      "steps": [
+        "The third paragraph opens by setting Pinker apart from Chomsky.",
+        "The point of difference is placing language within Darwinian evolution.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the shared views",
+      "steps": [
+        "1, 2 and 4 are claims both men hold: an instinct, inborn skill, a universal grammar.",
+        "Only 3 is marked as Pinker's alone.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Both hold that there is an instinct for language."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Both hold that the skill is inborn."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Universal grammar is Chomsky's term and Pinker builds on it."
+    }
+  ],
+  "check": "The word marking contrast in the third paragraph pins the one difference named.",
+  "sure": "sure",
+  "doubt": null
+}

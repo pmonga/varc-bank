@@ -1,0 +1,30 @@
+{
+  "id": "2021-s3-q22",
+  "year": 2021,
+  "slot": 3,
+  "number": 22,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following statements may be considered valid inferences from the passage, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Without the linguistic developments of the nineteenth century, the growth of understanding of the soul and the mind may not have happened."
+    },
+    {
+      "id": "2",
+      "text": "Eighteenth century thinkers were the first to perceive a connection between creative genius and insanity."
+    },
+    {
+      "id": "3",
+      "text": "New conceptions in the nineteenth century could provide new knowledge because of the establishment of fields such as anaesthesiology."
+    },
+    {
+      "id": "4",
+      "text": "Unrelated practices began to be treated as related to each other, as knowledge of the mind grew in the nineteenth century."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s3-p4",
+  "from": "past_papers/read/cracku/2021/slot3/varc/q022.json"
+}
