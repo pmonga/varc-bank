@@ -614,3 +614,13 @@ One short entry for each round, newest last.
 - Found by a scratch build of the four papers left: 9 typed questions of 2017/2018 read wrong at the build (sentence labels the code does not know); the check misses 5 of them (no sentence at all). The owner asked for this mend first (entry 4).
 - Sent **0060** (the build reads every label form by a closed rule; the check fails a typed question with fewer than 4 sentences; nothing solved moves), **0061** (solve 2018-1, after 0060), **0062** (its 2iim page), **0063** (its key read and compared).
 - Queue: 0058 (running), 0059, 0060, 0061, 0062, 0063.
+
+## Round 51 — Thu 17 Dec 2026, 23:21–23:24 IST
+
+- New: report on 0058, merged as `274c49a`. Agent on 0059 (since 23:14). No new owner entry.
+- **Merge reviewed: `274c49a` (0058, the 2iim key of 2019-2). Sound.** Only the 2019-2 key file, 32 metadata files, the compare file, BANK_STATUS. No code, test, config, package, passages, study, raw or protected change; raw-keys tracked 0; no request.
+- Ran in my copy on `274c49a`: types pass; `npm test` 209 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 20 papers.
+- My count: 462 agree, 38 differ, 6 no key; validated 450 (394 sure, 56 not sure). Matches the report.
+- 2019-2 q17, q18 have no key: their page sets the typed direction line apart (0052's shape). It will come again in 2018/2017, where typed questions are many.
+- Sent **0064** (the key reader reads a direction line set apart, by a closed rule of place, test first; bar and margin unchanged; only unkeyed entries of 2019-2, and 2018-1 if 0063 is merged, may change; then key.ts and key-compare for those).
+- Queue: 0059 (running), 0060, 0061, 0062, 0063, 0064.

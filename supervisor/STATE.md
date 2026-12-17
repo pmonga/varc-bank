@@ -1,5 +1,27 @@
 # The supervisor's state
 
+**Written:** Thu 17 Dec 2026, 23:24 IST, round 51.
+
+- **Head of `main` last reviewed:** `274c49a` (0058, the 2iim key of 2019-2). **Sound.**
+  - Files: only `past_papers/keys/2019-slot2.json`, 32 `questions/2019-slot2/*/metadata.json`, `checks/2019-slot2/key-compare.json`, BANK_STATUS. No code, test, config, package, passages, study, raw or protected change. raw-keys tracked 0. No request (report).
+  - Ran in my copy on `274c49a`: types 0; 209 tests; check.ts 0; check-copy 0; check-records --solved 0 for all 20 papers (arg is `--paper 2019-2`, not the folder name).
+  - My count: validated 450 (394 sure, 56 not sure); agree 462; differ 38; no key 6 (2019-2 q17 q18; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21). Matches.
+  - 2019-2 differs: q30 (ours 2, key 1, sure), q33 (ours 3, key 1, not sure). Add to the 2019 differs re-read with 2019-1 q09 q20.
+- **Found:** 2019-2 q17/q18 unkeyed because their page sets the typed direction line apart as a passage (0052's shape). Will recur in 2018/2017 (many typed). 2020's 4 no-key have other reasons (3 against 4 sentences; mark with words beside an order; mark words differ from choice; weak sentence) — leave for a person / a later look.
+- **Sent round 51:** **0064** (key reader: a direction line set apart as a passage read as the line of the questions under it, closed rule, test first; bar/margin unchanged; only 2019-2 and, if 0063 merged, 2018-1 key files may change, only unkeyed entries; key.ts + key-compare for those papers).
+- **Queue (round 51):** 0059 (running since 23:14 IST), 0060, 0061, 0062, 0063, 0064.
+- **On 0059 merge look for:** as round 48 (below): each "persuaded" names a thing in the passage, not the key; read all 9 myself, answer first; none validated. Then send 2022 differs (11: 2022-1 q01 q06 q09 q11 q20 q24; 2022-2 q13; 2022-3 q01 q11 q20 q22), then 2021 (3), 2020 (5), 2019 (2019-1 q09 q20, 2019-2 q30 q33), each after my read of the one before.
+- **On 0060 merge look for:** records.ts and check-records.ts diffs whole (closed rule only; "l" only by its narrow case); tests added, fail-before named; no file under questions/passages/checks/past_papers/study; rule 5 differences 0; four scratch checks 0 and the typed counts (2018-1: 7, incl. q02 4 sent.; 2017-1 q15, 2017-2 q19 q27 5 sent.).
+- **On 0061 merge look for:** as 0056 (round 44); read 8 + every not sure + every order, answer first (`~/scratch-varc/r41/show.sh`); typed sentences 4/5 each.
+- **On 0062, 0063 merge look for:** as 0057/0058 (round 44): 0062 only BANK_STATUS, raw-keys tracked 0, ≤ 39 of 80 requests; 0063 only 2018-1 key file, metadata, compare, BANK_STATUS; my count after.
+- **On 0064 merge look for:** read-keys.ts diff whole (rule by position on the page, not by words; bar 0.8 / margin 0.2 untouched); test added, fail-before named; sha256 of every other key file same; only formerly unkeyed entries changed; metadata only of newly keyed; my count after.
+- **Next notes:** solve 2018-2 (+ page + key) after I read 0061; then 2017-1 (tell it: p2 para 5 ends without a stop, as read; decided round 49), 2017-2. 2022 differs after I read 0059. BANK_STATUS double 0039 line (low).
+- **For a person so far (from re-reads):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14.
+- **Open with the owner:** none of mine.
+
+## Earlier rounds
+
+- **Round 50 (23:16 IST):**
 **Written:** Thu 17 Dec 2026, 23:16 IST, round 50.
 
 - **Head of `main` last reviewed:** `7eebd02` (0057). **Sound.** Also `57d4a71` (0056, solve 2019-2). **Sound.**
@@ -19,7 +41,6 @@
 - **For a person so far (from re-reads):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14.
 - **Open with the owner:** none of mine.
 
-## Earlier rounds
 
 - **Round 49 (22:58 IST):**
 
