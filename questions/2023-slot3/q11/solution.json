@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "1",
+  "ways": [
+    {
+      "name": "fit each to the advice",
+      "steps": [
+        "The author wants poorer source countries to draw in foreign money and work, by narrowing their laws, so that finds are made.",
+        "Choice 1 has the poor country paying foreign institutes to dig, which turns the flow of money round and asks the poor to pay.",
+        "Choices 2, 3 and 4 each draw in foreign effort, which is what he urges; so choice 1 is the one he would not advise."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "tick the advised ones",
+      "steps": [
+        "Choice 2: letting foreigners study and show finds is the reward paragraph 5 says they need: advised.",
+        "Choice 3: finding ways to get others to fund digs is the point of narrowing the laws: advised.",
+        "Choice 4: China's switch is offered as a model for countries that want foreign investment: advised.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 5 says foreign bodies need the chance to hold, show and study finds; allowing that is advised."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Drawing others to pay for digs is the purpose of the narrower laws he wants."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 6 offers China's switch to joint foreign work as a model for nations seeking foreign investment."
+    }
+  ],
+  "check": "Choice 1 needs money a poor country lacks and reverses the author's plan of foreign investment coming in.",
+  "sure": "not sure",
+  "doubt": "Rival: choice 4. Paragraph 5 says the author does not want the restrictions on foreign digging and claims abolished, and China dropped its law outright, so a careful reader may hold that he would not advise copying China in full. We keep choice 1 because paragraph 6 offers China as a model for exactly these nations, while choice 1 has poor countries paying foreigners, against the whole plan."
 }

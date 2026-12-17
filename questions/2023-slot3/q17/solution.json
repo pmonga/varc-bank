@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "go to the grant",
+      "steps": [
+        "Paragraph 4 is where the reviewer grants the power of this reasoning.",
+        "It says skill in it maps onto real problems and improves decisions in medicine, law, money and more.",
+        "Choice 3, handling hard practical problems, says this."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike the faults",
+      "steps": [
+        "Choice 1 is about morality, which the reviewer says the book does not develop: out.",
+        "Choice 2 is the book's point on news coverage, which the reviewer calls fair but not new and incomplete; it is not why reasoning matters: out.",
+        "Choice 4 makes expertise in statistics the end, when the tools serve decisions: out.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The reviewer faults the book for leaving the moral side undeveloped, so this is not what he endorses."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "That is a point about the media, which the reviewer finds fair but thin; it is not the ground of reasoning's worth."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Statistics is a tool the book teaches; the value claimed is better decisions, not expertise in the subject."
+    }
+  ],
+  "check": "Paragraph 4: mastery of the tools improves decisions under uncertainty in many practical fields; choice 3 matches.",
+  "sure": "sure",
   "doubt": null
 }

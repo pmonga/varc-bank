@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read what the case is for",
+      "steps": [
+        "Paragraph 1 says the book opens with the massacre and the plantation, and draws two points from them that it follows round the world.",
+        "The points: the colonists destroyed native peoples and their view of the Earth, and they treated the Earth as a resource, as we still do.",
+        "That mindset, set up by colonialism and still with us, is what the book links to climate change: choice 4."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike the faults",
+      "steps": [
+        "Choice 1 narrows it to plantation crops: out.",
+        "Choice 2 calls it the first instance; the book takes the crisis back to colonialism's start, not to this one event: out.",
+        "Choice 3 keeps the violence but drops the Earth and the climate: out.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The plantation is one detail; the case is used for the mindset behind it, not for crops as a cause."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The book dates the crisis to colonialism in the fifteenth century; the case from the seventeenth is an example, not the first instance."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It keeps only the violence against people and loses the treatment of the Earth and the tie to climate."
+    }
+  ],
+  "check": "The two points drawn from the case both speak of a colonial way of seeing people and the Earth that lasts to now: choice 4.",
+  "sure": "sure",
   "doubt": null
 }

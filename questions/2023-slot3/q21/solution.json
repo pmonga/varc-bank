@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find who causes the failure",
+      "steps": [
+        "Paragraph 4 gives the reasons climate talks fail: vested interest in oil, power over oil, and other views drowned out.",
+        "The solar case: utilities hold back small-scale solar because it hurts their revenue and control.",
+        "The cause there is the utilities' interest, not the small scale of solar itself; so choice 4 is not a reason the text gives."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "tick the reasons given",
+      "steps": [
+        "Choice 1, greed of those who gain from fossil fuel: the vested interest in paragraph 4.",
+        "Choice 2, the world power of oil economies: the oil-exporting countries and the superpower in paragraph 4.",
+        "Choice 3, non-European views pushed aside: paragraphs 3 and 4.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 4 names the vested interest in oil and utilities guarding their revenue."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 4 names oil-exporting countries and a superpower that controls oil."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraphs 3 and 4 say non-European views are given lip service and drowned out."
+    }
+  ],
+  "check": "Being decentralised is why solar threatens the utilities, but the text blames their sabotage, not the solar power, for the failure.",
+  "sure": "sure",
   "doubt": null
 }

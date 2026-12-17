@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which statement, if true, would weaken the passage's central idea.",
+  "kind": "strengthen-weaken",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 5 ties fewer finds to lost foreign incentive and grants that countries able to pay for digs may still find sites; the advice is aimed at poorer ones."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The causal claim in paragraph 5: foreign bodies stop investing.",
+  "ways": [
+    "cut the link the claim needs",
+    "strike the ones that leave it standing"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is about funding one's own digs, which sounds like an answer to the author."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It sounds like a way poor countries could keep and show their finds."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It speaks to the theme of Western looting in paragraph 3."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

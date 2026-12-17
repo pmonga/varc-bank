@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which point cannot be inferred from the review.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      3,
+      4
+    ],
+    "in_our_words": "Paragraph 3 says the colonisers and their backers in many fields of learning dominated global thinking, and paragraph 4 says other views are drowned out."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The word EXCEPT and the strong word always in choice 4.",
+  "ways": [
+    "test each against the review",
+    "tick the inferable ones"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Deeply intertwined is stronger wording than the text uses."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The words put in place may seem more than the text claims."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The text never says in so many words that policy makers can learn."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

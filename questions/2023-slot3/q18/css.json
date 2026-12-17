@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What point the chemist's discovery and the composer's symphonies illustrate.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "Paragraph 5 says many great insights in science and art came in flashes, and gives the two examples to show much great work is not made by conscious steps."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The sentence just before the examples, on moments of epiphany.",
+  "ways": [
+    "read the claim the examples serve",
+    "strike the faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It uses the idea of bursts of genius and seems to take the reviewer's critical side."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The examples do pair a science with an art."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It mixes reasoning and epiphany, which sounds balanced."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

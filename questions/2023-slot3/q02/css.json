@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the passage gives as the main difficulty in studying romanticism.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Paragraph 1 says the chief trouble is that the label covers so many things that it marks out no single thing."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The words main difficulty, which point to the sceptic's claim in paragraph 1.",
+  "ways": [
+    "go to the line named",
+    "strike the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Its words come from paragraph 2, where a real difficulty is named."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It reuses the striking word scandal from the quotation."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It twists the point that their views are scattered in scraps and poems."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

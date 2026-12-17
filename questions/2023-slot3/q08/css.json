@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which statement best states the paradox of patrimony laws.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 3 says the laws were meant to protect future finds; paragraphs 4 and 5 say they go with far fewer finds, as foreign diggers lose their reason to dig."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The aim stated at the end of paragraph 3.",
+  "ways": [
+    "set aim against result",
+    "strike the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The auction house in paragraph 1 makes a trade result look possible."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Fewer discoveries can be misread as neglect."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Museums giving back pieces in paragraph 1 makes it look like a cost of the laws."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "far"
     }
   }
 }

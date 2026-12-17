@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Where a sentence about treating arguments in the abstract fits in a paragraph on what an argument is.",
+  "kind": "place-sentence",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The last sentence of the paragraph turns with but to arguments in real use, and so needs the abstract view stated just before it."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The word but at the start of the sentence after gap 3.",
+  "ways": [
+    "find the contrast",
+    "test each gap"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The closing gap seems a natural place for a general remark."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The sentence's theory talk sits near the definitions, so gap 2 looks close."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "A general statement about arguments can look like an opener."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

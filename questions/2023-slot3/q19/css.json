@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why the reviewer refers to the ancient Greek philosophers.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      5,
+      6
+    ],
+    "in_our_words": "Paragraph 6 says the Greek philosophers explored the moral side of reason, which the book names but leaves undeveloped; paragraph 5 has Socrates both anticipating the book and crediting dreams."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Paragraph 6, where the Greek philosophers are named.",
+  "ways": [
+    "read the part they serve",
+    "strike the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Socrates' dreams and visions are in paragraph 5."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Paragraph 5 says outright that Socrates anticipated many of the book's points."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Anticipation can be misread as influence."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "very near"
     }
   }
 }

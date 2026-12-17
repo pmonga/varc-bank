@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "go to the line named",
+      "steps": [
+        "The stem names the main difficulty; paragraph 1 gives it in the sceptic's words.",
+        "There the trouble is that the label points to no single real thing, so it means everything and nothing.",
+        "Choice 2, a field with no clear outline, says this."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike the faults",
+      "steps": [
+        "Choice 1 is a trouble of the aesthetics, from paragraph 2, not the main one of the study as a whole: out.",
+        "Choice 3 takes the word scandal as a history of scandal, a twist: out.",
+        "Choice 4 says there are no written accounts; the text says the accounts are scraps and poems: out.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "That is an added trouble of the romantics' aesthetics in paragraph 2, not the main difficulty named in paragraph 1."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Scandal is the sceptic's word for the state of criticism, not a claim that the literature had a scandalous past."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The text says their views are found in fragments and poems, so accounts do exist."
+    }
+  ],
+  "check": "Paragraph 1 calls the main difficulty the lack of any one entity the word names: that is a lack of clear outline.",
+  "sure": "sure",
   "doubt": null
 }

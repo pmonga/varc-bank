@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which summary keeps the point of a text on how the pressure to be perfect has changed.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The text contrasts the mid-century ideal of matching everyone, only better, with today's demand to be different in order to win notice."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The closing contrast between that era and today: it carries the point.",
+  "ways": [
+    "name the shift",
+    "strike the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The text does mention advertising images, so a media summary looks faithful."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It picks up the remark that expectations are many and at odds with each other."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It echoes the closing words on winning a place in a market for attention."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

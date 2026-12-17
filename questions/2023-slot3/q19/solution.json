@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the part they serve",
+      "steps": [
+        "The Greek philosophers are named in paragraph 6, the last of the reviewer's three faults.",
+        "There they explored the moral side of reason, which the book names but leaves undeveloped.",
+        "So they are brought in to show a gap in the book's treatment of ethics: choice 3."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike the faults",
+      "steps": [
+        "Choice 1 makes dreams and visions shape behaviour and inventions over centuries; the text says only that Socrates credited them: out.",
+        "Choice 2: paragraph 5 does show Socrates anticipating the book, but the philosophers' role is to show what the book lacks: out.",
+        "Choice 4 says they shaped the book's arguments, which the text never says: out.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The text says only that Socrates credited dreams for his insights; it claims nothing about centuries of influence on behaviour or invention."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The likeness in paragraph 5 is there to lead to a lack, and in paragraph 6 the Greeks show what the book did not develop."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Anticipating a point is not shaping it; the text never says the book drew on them."
+    }
+  ],
+  "check": "Paragraph 6: the book names the moral side of reason, the Greeks explored it, the book does not develop it, and this is a shame: a gap.",
+  "sure": "not sure",
+  "doubt": "Rival: choice 2. Paragraph 5 says Socrates anticipated many of the book's points, a plain statement of likeness, and the stem speaks of the Greek philosophers in general, so a careful reader may take the references as showing similarities. We keep choice 3 because the phrase Greek philosophers is used in paragraph 6, to show a gap, and even in paragraph 5 the likeness leads to a lack."
 }

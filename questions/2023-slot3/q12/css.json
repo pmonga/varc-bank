@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Where a sentence about armed conflict helping organised crime fits in a paragraph on arms, crime and conflict.",
+  "kind": "place-sentence",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The sentence before gap 2 states mutual reinforcement and eroded governance; the sentence after gap 2 gives the reverse direction, crime funding conflict."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The words beyond and also in the sentence, which need a point about the state just before.",
+  "ways": [
+    "follow the two-way link",
+    "test each gap"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The closing gap can look like a place for one more effect of conflict."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The words in this context after gap 3 can seem to need an environment named just before."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The sentence reads like a broad claim, so the opening looks possible."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

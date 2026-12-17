@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2431",
+  "ways": [
+    {
+      "name": "pairs by time and theme",
+      "steps": [
+        "Sentence 2 opens: the press changed how people learned, and before it learning meant listening and memory.",
+        "Sentence 4 follows: the press moved learning from listening to reading, done alone; it builds on the listening of 2.",
+        "Sentence 3 follows: this move from listeners to readers was slow and complex, with mass literacy only in the industrial age; it names the change 4 describes.",
+        "Sentence 1 closes: centuries later, learning still rests on reading, a time marker that needs the history before it."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "opener and close first",
+      "steps": [
+        "Sentence 2 is the only one that introduces the press's effect and the old state of learning: opener.",
+        "Sentence 1 opens on centuries later, so it is the close.",
+        "Between them, 4 states the shift and 3 comments on that shift's slow course, so 4 then 3.",
+        "The order is 2, 4, 3, 1."
+      ],
+      "skills": [
+        "S-order-sentences"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2413",
+      "why_wrong": "Sentence 3 after 1 would step back from the present to the industrial era, and 1's centuries later would come before the history is told."
+    },
+    {
+      "choice": "4231",
+      "why_wrong": "Sentence 4 states the shift before 2 has set out the old way of learning, and 2 then repeats the press's impact."
+    }
+  ],
+  "check": "Read 2, 4, 3, 1: the press's first effect on learning, the shift to reading, the slow course of that shift, and reading still central today.",
+  "sure": "sure",
   "doubt": null
 }

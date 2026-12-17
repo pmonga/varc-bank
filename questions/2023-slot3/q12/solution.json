@@ -1,8 +1,56 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "follow the two-way link",
+      "steps": [
+        "The sentence says armed conflict, besides weakening the state's hold on force, helps organised crime grow: conflict feeds crime.",
+        "The sentence after gap 2 says gains from crime prolong conflict: crime feeds conflict.",
+        "The sentence before gap 2 says the two reinforce each other and erode governance, which the new sentence picks up as weakening the state.",
+        "So it goes in gap 2, which is choice 4."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "test each gap",
+      "steps": [
+        "Gap 1: its words beyond and also need something said before; nothing is.",
+        "Gap 3: it would break the run from crime funding armed groups to what follows when fighting stops.",
+        "Gap 4: after the close on peace-time it would step back to conflict with no link.",
+        "Gap 2 is left."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Gap 4 follows the point about peace after fighting, and stepping back to conflict there has no link."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Gap 3 would split crime funding armed groups from the following words in this context, which sum up the cycle."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Gap 1 opens the paragraph, but beyond and also need an earlier point about the harm of conflict."
+    }
+  ],
+  "check": "In gap 2 the paragraph runs: the three things reinforce each other and erode the state; conflict breeds crime; crime funds conflict; and after fighting, spare arms keep crime alive.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why, by inference, some source countries value archaeological sites.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "Paragraph 5 says new finds tend to raise tourism and national pride, which is why the author wants poorer countries to reap them."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The benefits named near the end of paragraph 5.",
+  "ways": [
+    "go to the benefits named",
+    "strike the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Imperialism is a strong theme of paragraphs 2 and 3."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Strict laws are the subject of the whole passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The passage talks of funding digs, so money sounds near."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

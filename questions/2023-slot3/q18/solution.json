@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the claim the examples serve",
+      "steps": [
+        "The examples sit in paragraph 5 right after the claim that many deep insights come in sudden flashes.",
+        "They show that much great work is not a product of step-by-step reasoning.",
+        "Choice 1 says this, across fields."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike the faults",
+      "steps": [
+        "Choice 2 says the book's conclusions are belied and brings in Europe; the reviewer grants the power of reasoning and never speaks of Europe: out.",
+        "Choice 3 makes the point that science too benefits, a side fact, not the claim: out.",
+        "Choice 4 sets the sciences apart from other fields, which the text does not do: out.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The reviewer does not say the book is belied, and nothing in the text turns on these achievements being European."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "That science and art both appear is how the examples are chosen, not what they illustrate."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The text puts the sciences with the arts as fields of sudden insight, not apart from them."
+    }
+  ],
+  "check": "The sentence before the examples: many deep insights strike in a moment; the sentence with them: much great work is not reached by steps. Choice 1.",
+  "sure": "sure",
   "doubt": null
 }

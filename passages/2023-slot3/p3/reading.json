@@ -1,6 +1,38 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "A review of a recent book on rational thinking: its strengths, and three things the reviewer finds missing.",
+  "kind_of_writing": "A book review that praises and then criticises.",
+  "run": [
+    {
+      "paragraphs": [
+        1,
+        2
+      ],
+      "what_it_does": "Praises the book: it makes formal tools of reasoning lively, its part on statistics is timely, and its call for less coverage of rare shocking events is sound."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "First lack: the media point is fair but not new, and a look at how the news business is paid for and owned would have explained more."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Sets out the book's core, step-by-step conscious reasoning, and grants that it helps with many practical decisions under uncertainty."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Second lack: many great insights in science and art came in sudden flashes, not by steps, and even Socrates, who shared many of the book's lessons, credited dreams; the hidden sources of insight deserve a look."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Third lack: the book names reason as a moral virtue but does not develop it, though the Greek philosophers did, and good character may be what lets reason do good."
+    }
+  ],
+  "tone": "Appreciative but critical: warm praise first, then firm, polite objections."
 }
