@@ -1,8 +1,9 @@
 # The supervisor's state
 
-**Written:** Thu 17 Dec 2026, 18:10 IST, round 15.
+**Written:** Thu 17 Dec 2026, 18:18 IST, round 16.
 
-- **Head of `main` last reviewed:** `9541785` (merge of 0017, CAT 2024 slot 1). Sound (round 15).
+- **Head of `main` last reviewed:** `ad5e87c` (merge of 0018, CAT 2024 slot 2). Sound (round 16).
+- **2024 slot 2 (0018):** 20 sure, 4 not sure (q02, q14, q17, q18). Page key for q01 only; agrees. No typed order (pairs `{}`). My read: 13 questions, all agree (8 sure + 4 not sure + q01). Not sure ones listed, not settled. Loose fits (agent's): q08 as fact-stated, q11 as main-idea (one paragraph's point). Choice spread 2/8/1/11 of 22: a lean to 4 this paper; watch.
 - **2024 slot 1 (0017):** 21 sure, 3 not sure (q03, q13, q21). Page key for q01 only; agrees. No typed order (pairs file `{}`). My read: 8 sure agree; q03, q21 agree; q13 I lean to the rival 2. Listed, not settled.
 - **0016's report read (round 14):** matches my review. The 8th test is (h): bad entries (question not in paper, order not solved, empty pairs, wrong way name). (a) and (g) passed before by nature (they check nothing goes wrong). Fine.
 - **Lesson:** a note waits on another only where it truly needs it; and a gate check must not forbid what the note's own rules cause.
@@ -14,14 +15,14 @@
   - **Stop and say so** if more than a quarter of a paper is "not sure", or passages read wrongly.
   - When all are solved: `docs/For_the_reader.md` in the bank.
   - 2025 slot 1 q02: left as it is.
-- **The agent:** on 0018 (since 18:04).
-- **Queue:** 0018, 0019, 0020.
-  - **0018** — solve of 2024 slot 2 (copy of 0017); waits on 0016 only. Layout may be one question of 2025 or 2024 slot 1. **On merge look for:** as 0017.
+- **The agent:** on 0019 (since 18:11).
+- **Queue:** 0019, 0020, 0021.
   - **0019** — solve of 2024 slot 3 (copy of 0018); needs 0016 only, not 0017/0018; gate adds --solved for 2024-1/2 where on main. **On merge look for:** as 0017.
   - **0020** — solve of 2023 slot 1 (copy of 0019); needs 0016 only. **On merge look for:** as 0017; does build.ts fit a 2023 paper (any mend with a test).
+  - **0021** — solve of 2023 slot 2 (copy of 0020); needs 0016 only; layout from 2025/2024 only, not 2023. **On merge look for:** as 0020.
   - **How I review a solve merge:** files only that paper's questions/passages/checks, study/, BANK_STATUS; commits build→solve→key→status; run types, test, check.ts, check-records --solved for every solved paper; counts by script; `~/scratch-varc/runs.js <repo> <year-slotN>` for 8-word runs in study/; read 8 sure (q02,05,08,11,14,17,20,23) + every not sure, my answer first.
-- **Next notes (keep one paper queued ahead):** 2023 slot 2 (0021) when 0019 starts, then on, one solve a paper (copy 0020).
-- **Small gap:** 0018's gate does not run --solved for 2024-1; run it myself on its merge. Papers: 24 in all (2017–2025), 642 questions. Keep one paper queued ahead.
+- **Next notes (keep one paper queued ahead):** 2023 slot 3 (0022) when 0020 starts, then on, one solve a paper (copy 0021).
+- **Small gap:** none open (0018's agent ran --solved for 2024-1 too; so did I). Papers: 24 in all (2017–2025), 642 questions. Keep one paper queued ahead.
 - **Findings for later notes:**
   - For the lists (step 5): `K-ethics-terms` (added 0010) is named by no skill; 2025 slot 3 q10 (opposite of a defined theory) filed under meaning-in-context, a loose fit.
   - Choice spread so far: slot 1 nine of 20 are "1"; slot 2 4/4/6/6; slot 3 6/3/4/7; 2024 slot 1 6/8/5/3. No lean.

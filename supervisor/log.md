@@ -210,3 +210,17 @@ One short entry for each round, newest last.
 - Not stopped: 3 of 24 not sure.
 - Sent 0020 (solve of 2023 slot 1; needs 0016 only).
 - Queue: 0018 (running), 0019, 0020.
+
+## Round 16 — Thu 17 Dec 2026, 18:15–18:18 IST
+
+- New: report on 0018. Agent on 0019; 0020 queued.
+- Sent 0021 first (solve of 2023 slot 2; copy of 0020; needs 0016 only).
+- **Merge reviewed: `ad5e87c` (0018, CAT 2024 slot 2). Sound.**
+  - Files: only `questions/2024-slot2/`, `passages/2024-slot2/`, `checks/2024-slot2/order-pairs.json` (`{}`), `BANK_STATUS.md`. No protected file, no package file, no code, nothing in `past_papers/` or `study/`.
+  - Order: build `a0561d7`, solve `f8d5033`, key `6838808` (q01 metadata only), status `801e49e`.
+  - Ran in my copy on `ad5e87c`: types pass; `npm test` 116 pass; `check.ts` 0; `check-records --solved` 0 for 2024-1, 2024-2, 2025-1, 2025-2, 2025-3. Tree clean.
+  - Counts mine, by script: 24 solved, one review entry each, two ways each; 20 sure, 4 not sure (q02, q14, q17, q18), as the report.
+  - Eight-word runs of this paper in `study/`, `BANK_STATUS.md`, the pairs file: 0. Secrets: none.
+  - My read, rule: as round 15 (q02, q05, q08, q11, q14, q17, q20, q23); not-sure ones among them kept, and sure ones added from q24, q03, q06 to make 8 sure; plus q18 and q01. My answer first. 13 read: agree with all 13. Doubts honest, each names its rival. 0 to change. Passages p1–p4 read whole: tied right.
+- Not stopped: 4 of 24 not sure.
+- Queue: 0019 (running), 0020, 0021.
