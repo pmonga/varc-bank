@@ -1,0 +1,233 @@
+{
+  "paper": "2020-3",
+  "key_source": "2iim",
+  "key_official": false,
+  "settled": false,
+  "questions": [
+    {
+      "id": "2020-s3-q01",
+      "ours": "2",
+      "sure": "sure",
+      "key": "2",
+      "result": "agree",
+      "first_site": {
+        "key": "2",
+        "agrees_with_2iim": true
+      }
+    },
+    {
+      "id": "2020-s3-q02",
+      "ours": "2",
+      "sure": "sure",
+      "key": "2",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q03",
+      "ours": "4",
+      "sure": "sure",
+      "key": "4",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q04",
+      "ours": "4",
+      "sure": "sure",
+      "key": "4",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q05",
+      "ours": "2341",
+      "sure": "sure",
+      "key": null,
+      "result": "no key"
+    },
+    {
+      "id": "2020-s3-q06",
+      "ours": "3",
+      "sure": "not sure",
+      "key": "3",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q07",
+      "ours": "3142",
+      "sure": "sure",
+      "key": "3142",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q08",
+      "ours": "3",
+      "sure": "sure",
+      "key": "3",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q09",
+      "ours": "1",
+      "sure": "sure",
+      "key": "1",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q10",
+      "ours": "4",
+      "sure": "sure",
+      "key": "4",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q11",
+      "ours": "3",
+      "sure": "sure",
+      "key": "3",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q12",
+      "ours": "1",
+      "sure": "sure",
+      "key": "1",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q13",
+      "ours": "2",
+      "sure": "sure",
+      "key": "2",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q14",
+      "ours": "2",
+      "sure": "sure",
+      "key": "2",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q15",
+      "ours": "4",
+      "sure": "sure",
+      "key": "4",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q16",
+      "ours": "4",
+      "sure": "sure",
+      "key": "4",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q17",
+      "ours": "4",
+      "sure": "sure",
+      "key": "4",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q18",
+      "ours": "3",
+      "sure": "not sure",
+      "key": "3",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q19",
+      "ours": "1",
+      "sure": "sure",
+      "key": "1",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q20",
+      "ours": "1",
+      "sure": "sure",
+      "key": "1",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q21",
+      "ours": "4",
+      "sure": "sure",
+      "key": null,
+      "result": "no key"
+    },
+    {
+      "id": "2020-s3-q22",
+      "ours": "4",
+      "sure": "sure",
+      "key": "4",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q23",
+      "ours": "1",
+      "sure": "not sure",
+      "key": "3",
+      "result": "differ"
+    },
+    {
+      "id": "2020-s3-q24",
+      "ours": "2",
+      "sure": "not sure",
+      "key": "2",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q25",
+      "ours": "2",
+      "sure": "not sure",
+      "key": "2",
+      "result": "agree"
+    },
+    {
+      "id": "2020-s3-q26",
+      "ours": "4123",
+      "sure": "not sure",
+      "key": "4123",
+      "result": "agree"
+    }
+  ],
+  "totals": {
+    "questions": 26,
+    "agree": 23,
+    "differ": 1,
+    "no_key": 2,
+    "sure": {
+      "questions": 20,
+      "agree": 18,
+      "differ": 0,
+      "no_key": 2
+    },
+    "not_sure": {
+      "questions": 6,
+      "agree": 5,
+      "differ": 1,
+      "no_key": 0
+    },
+    "first_site": {
+      "marks": 1,
+      "agree_with_2iim": 1,
+      "differ_from_2iim": 0,
+      "no_2iim_key": 0
+    }
+  },
+  "spread": {
+    "questions": 21,
+    "ours": {
+      "1": 4,
+      "2": 6,
+      "3": 3,
+      "4": 8
+    },
+    "key": {
+      "1": 4,
+      "2": 6,
+      "3": 3,
+      "4": 7
+    }
+  }
+}
