@@ -1,0 +1,288 @@
+[
+  {
+    "id": "2025-s1-q01",
+    "answer": "2143",
+    "why": "Sentence 2 opens on the idea as a simple political invention; 1 widens it to every institution it can serve; 4 sums 1 up with its marker of a summary; 3 closes by restating, in the most abstract terms, that power works inside the function and not as a link added to it.",
+    "wrong": [
+      { "choice": "3214", "why_wrong": "Putting 3 first gives the pronoun of 2 a named subject, but 3 is a conclusion: its claim that the mechanism is more than a hinge rests on what 4 has just said about power not coming from outside, so it reads best last." }
+    ],
+    "sure": "not sure",
+    "doubt": "3214: of the four, only 3 names the mechanism, so a reader may want it first to give the opening pronoun of 2 its subject; the run 2-1-4 is fixed either way."
+  },
+  {
+    "id": "2025-s1-q02",
+    "answer": "1",
+    "why": "The last paragraph lists what bound these men (class, race, faith, schools, business), then says that, for all that, they were split by fights over where legal responsibility ends. That question is the thing that ties them together in the passage's frame: a shared ground they contested.",
+    "wrong": [
+      { "choice": "2", "why_wrong": "What family and neighbours thought was the older way of telling the sane from the mad, in paragraph 3; it is not what links these men." },
+      { "choice": "3", "why_wrong": "Odd behaviour and violence are what some doctors came to call signs of illness; they describe defendants, not the men." },
+      { "choice": "4", "why_wrong": "Feeling into and picturing another mind is how a judge reaches a verdict, in paragraph 2; it ties a judge to a defendant, not these men to each other." }
+    ],
+    "sure": "not sure",
+    "doubt": "4: a reader may join the last paragraph to the first, where likeness between judge and defendant makes the leap of empathy easy, and read the men's likeness to each other as that bond; the question asks for a quality, and choice 1 is not one."
+  },
+  {
+    "id": "2025-s1-q03",
+    "answer": "2",
+    "why": "Paragraph 3 says plainly that doctors who studied madness and cared for the insane in that century were often called by this name, the forerunners of today's psychiatrists.",
+    "wrong": [
+      { "choice": "1", "why_wrong": "Pushing out the edges of their field is something the alienists did later in the passage, not what the word means; and it stops at the edge, it does not make the field unrecognisable." },
+      { "choice": "3", "why_wrong": "Plays on the word: nothing in the passage ties the term to migrants, and lawyers are not among those so named." },
+      { "choice": "4", "why_wrong": "A pun on the word with no ground in the passage at all." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "id": "2025-s1-q04",
+    "answer": "4",
+    "why": "The passage is about how courts judge a mind, how madness came to be a medical claim, and how responsibility is a legal question tied to being punished. The set with judging, madness, punishment and responsibility covers each thread.",
+    "wrong": [
+      { "choice": "1", "why_wrong": "Business is only one item in a list of ties among the men; knowledge is too loose; madness and responsibility are missing." },
+      { "choice": "2", "why_wrong": "Belief and patronage come from side lists in the last paragraph; the core ideas of madness and punishment are missing." },
+      { "choice": "3", "why_wrong": "Patriotism is a passing item among the men's ties; the central pair of madness and responsibility is missing." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "id": "2025-s1-q05",
+    "answer": "1",
+    "why": "The word sits in a list of ways a defendant can differ from the officials (illness, sex, race); here it means a faith or church, as the later mention of the men's Protestant faith confirms. It names the defendant's religion.",
+    "wrong": [
+      { "choice": "2", "why_wrong": "Nothing says the defendant claimed a sex, race or illness as a defence; the list is of real differences, and the word is one of its items, not a verb over the others." },
+      { "choice": "3", "why_wrong": "The phrase with 'dint' means 'by force of'; it is not a contraction, and no false admission of guilt is in view." },
+      { "choice": "4", "why_wrong": "Reads 'struck' as a blow; in the sentence it means 'seemed to', and no admission of a deed is meant." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "id": "2025-s1-q06",
+    "answer": "4",
+    "why": "The first paragraph sets out three routes by which inequality may help growth (big fixed costs, effort and reward, control of firms) and cites findings of a gain in the short run but a loss in the long run. Of the four, only this choice says what the passage actually does without adding a claim it never makes.",
+    "wrong": [
+      { "choice": "1", "why_wrong": "The passage never argues that a study is wrong to look at one time span only; this is a lesson a reader might draw, not the passage's own claim." },
+      { "choice": "2", "why_wrong": "False on its face: the passage does discuss human capital, birth rates and redistribution under democracy, in the second paragraph." },
+      { "choice": "3", "why_wrong": "The passage does not argue that inequality speeds growth; it reports both sides, and says most studies find the opposite." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "id": "2025-s1-q07",
+    "answer": "1",
+    "why": "Democratisation in the passage is giving the vote to more people. Its opposite is a turn to one-man or one-party rule with fewer voters and banned rivals, which is what this choice describes.",
+    "wrong": [
+      { "choice": "2", "why_wrong": "Limiting private money and funding parties publicly widens fair access; calling it rule by a few is only a label put on it." },
+      { "choice": "3", "why_wrong": "Citizens deciding budgets and recalling officials is more democracy, whatever a press release calls it." },
+      { "choice": "4", "why_wrong": "Term limits and court review curb power; the stated aim of making rule autocratic clashes with the measures themselves, so the change is not a clear reverse of widening the vote." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "id": "2025-s1-q08",
+    "answer": "3",
+    "why": "The three arguments show how, where sums are large and sunk, where reward must track effort, and where ownership is held by few, inequality may help growth, and the evidence cited finds the help in the short run.",
+    "wrong": [
+      { "choice": "1", "why_wrong": "Too strong: 'every period' is denied by the finding of a negative link in the long run, and the first argument is tied to a lack of financial markets." },
+      { "choice": "2", "why_wrong": "The passage says concentrated wealth is needed where markets cannot raise the money; it does not say mature markets may harm investment." },
+      { "choice": "4", "why_wrong": "Reverses the third argument: spread-out ownership slows decisions and causes free riding." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "id": "2025-s1-q09",
+    "answer": "1",
+    "why": "The argument is that pay not tied to results fails to draw out full effort, so some gaps in pay that reward performance raise growth. Paying the productive by measured results is that design.",
+    "wrong": [
+      { "choice": "2", "why_wrong": "Income from market power, cut loose from results, is exactly the pay that does not motivate effort." },
+      { "choice": "3", "why_wrong": "Pay by years served, not output, is the flat scheme the argument says fails." },
+      { "choice": "4", "why_wrong": "That is the third argument, on control of firms, not the one on effort and reward." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "id": "2025-s1-q10",
+    "answer": "1",
+    "why": "The passage sets out the narrow gap between borrowing with respect and taking without it, and ends on its main stress: the harm of taking reaches past art into how society sees groups and keeps power uneven. This choice holds both the tension and that closing point.",
+    "wrong": [
+      { "choice": "2", "why_wrong": "Turns the matter into a choice between crediting inspired works and taking elements; it drops the harms and the reach into society." },
+      { "choice": "3", "why_wrong": "Says artists must borrow to please all, and that this produces both outcomes; the passage says neither." },
+      { "choice": "4", "why_wrong": "Close and accurate on the middle of the passage, but it stops at harms within art and leaves out the closing claim on wider society and power, which the passage marks as the thing to recognise." }
+    ],
+    "sure": "not sure",
+    "doubt": "4: it keeps more of the passage's detail (the thin line, the bridge of understanding, the harms of commodity and stereotype); a reader who weights coverage over the closing stress will pick it."
+  },
+  {
+    "id": "2025-s1-q11",
+    "answer": "1",
+    "why": "The paragraph says the sisters follow their great-grandfather's ways; the quote, stressing that all is done the old Mexican way, backs that claim at once, and the next lines give the examples (local wood, hand tools).",
+    "wrong": [
+      { "choice": "2", "why_wrong": "At blank 4 the text turns to how young the sisters began; the quote on technique has nothing to tie to there." },
+      { "choice": "3", "why_wrong": "At blank 2 the talk of method has just closed and the next line is about the waiting list; the quote would come after its point is already made." },
+      { "choice": "4", "why_wrong": "At blank 3 the text is on demand and famous buyers, not on how the work is done." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "id": "2025-s1-q12",
+    "answer": "4",
+    "why": "The passage opens on two objections people raise against this music (that it is not music, that it is inhuman) and answers each in turn: a modern view of music lets it in, and the composer controls every part of it.",
+    "wrong": [
+      { "choice": "1", "why_wrong": "The contrast of the two centuries' views serves the defence; it is a step, not the goal." },
+      { "choice": "2", "why_wrong": "The passage argues this music is music; it does not set it apart from the rest." },
+      { "choice": "3", "why_wrong": "Hiller and Stravinsky are cited in support; the serious composer is praised, not defended from them." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "id": "2025-s1-q13",
+    "answer": "1",
+    "why": "Once the first doubt is met by a modern view of music, a barrier is left: new forms and terms that stand in for melody and harmony. The author says it goes away once listeners learn the new ways of building a piece.",
+    "wrong": [
+      { "choice": "2", "why_wrong": "Turns a barrier that can be crossed into proof that this music is not music; the author says the reverse." },
+      { "choice": "3", "why_wrong": "The problem is tied to the first question: it is what remains after that doubt is answered." },
+      { "choice": "4", "why_wrong": "The author never says music must be hard to grasp, nor that the barrier is what makes it music." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "id": "2025-s1-q14",
+    "answer": "1",
+    "why": "The definition is cited as a modern, objective view that answers the older idea of music as the composer's feeling, and so makes room for the new medium. It gives no test for sorting sounds into musical and not musical.",
+    "wrong": [
+      { "choice": "2", "why_wrong": "It does this: it is set against the nineteenth-century view of music as direct feeling." },
+      { "choice": "3", "why_wrong": "It does this: it moves the idea of what music carries away from the composer's emotion." },
+      { "choice": "4", "why_wrong": "It does this: the author says taking up this view brings the listener nearer to accepting the new music." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "id": "2025-s1-q15",
+    "answer": "1",
+    "why": "The serious composer seeks languages and forms of the medium's own kind, not borrowed melody and rhythm. The Latin phrase means unique, of its own sort, which is nearest to particular.",
+    "wrong": [
+      { "choice": "2", "why_wrong": "The opposite sense: the forms are one of a kind, not common to a class." },
+      { "choice": "3", "why_wrong": "The same line says the medium's beauty lies in these forms." },
+      { "choice": "4", "why_wrong": "New forms may be hard to put into words, but the phrase is about being distinct, not about defying words; the next paragraph names them freely." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "id": "2025-s1-q16",
+    "answer": "3",
+    "why": "The chain in the passage: with age the body clears damaged cells less well, so they build up, and the chemicals they give off keep inflammation going, which harms healthy cells and leads to chronic illness. This choice carries the whole chain.",
+    "wrong": [
+      { "choice": "1", "why_wrong": "Only a definition; it leaves out ageing, the build-up and the harm." },
+      { "choice": "2", "why_wrong": "Says the cells resist clearing; the passage puts the fault in a clearing process that weakens with age. It also leaves out the inflammation and disease." },
+      { "choice": "4", "why_wrong": "The cells are not dead; they stop dividing but still use energy. And the order of cause is not the passage's." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "id": "2025-s1-q17",
+    "answer": "4",
+    "why": "Sentence 2 coins the term ('a freedom we can call'), so no sentence before it can use the term as known; 5 sets up the general notion and 2 turns from it. Then 1 says changes have given us this freedom and 3 calls legal help in dying one more step in it. Sentence 4, on how widely people back the freedom, is a side remark that fits nowhere in that line.",
+    "wrong": [
+      { "choice": "1", "why_wrong": "It belongs: it says where the freedom came from, and its series of changes is what makes 3's 'a further step' read right." },
+      { "choice": "2", "why_wrong": "It belongs: it brings in and defines the freedom the rest is about, after 5." },
+      { "choice": "3", "why_wrong": "It belongs: it closes the line by tying the freedom to the law on assisted dying." },
+      { "choice": "5", "why_wrong": "It belongs: it opens, and 2's 'But' turns from it to the narrow freedom the author wants to discuss." }
+    ],
+    "sure": "not sure",
+    "doubt": "1: the order 5-2-4-3 also reads, with 4's public backing of the right to help in dying leading to 3's law; either 1 or 4 can be dropped, and the case for dropping 4 rests on the series of changes in 1 matching 'further step' in 3."
+  },
+  {
+    "id": "2025-s1-q18",
+    "answer": "1",
+    "why": "The run is 3-5-2-4: a scholar's view that early viewers took in art with the body as well as the eye; hung at eye height to allow it; hung in a square with viewers in the middle; so it was an immersive space. Sentence 1, on the work as a tool to tell of one people's fall, is about its message, not how it was viewed.",
+    "wrong": [
+      { "choice": "2", "why_wrong": "It belongs: it gives the square hanging that 4's 'that would make it' points back to." },
+      { "choice": "3", "why_wrong": "It belongs: it opens with the claim about how art was taken in that 5's 'this' refers to." },
+      { "choice": "4", "why_wrong": "It belongs: it draws the conclusion of the immersive room from 2." },
+      { "choice": "5", "why_wrong": "It belongs: it ties the scholar's claim in 3 to the work's hanging." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "id": "2025-s1-q19",
+    "answer": "3421",
+    "why": "Sentence 3 makes the general claim that women are raised to hold anger in; 4 gives the coach's case of women holding back their punches; 2 says what happens once that bar is broken; 1 turns, with its 'But', from women to everyone and closes on the lesson.",
+    "wrong": [
+      { "choice": "3241", "why_wrong": "The breaking of 'the taboos' in 2 needs the holding back shown in 4 first; and 4's 'them' needs the women of 3 just before it." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "id": "2025-s1-q20",
+    "answer": "4",
+    "why": "The passage says only that some of the market's swings may be put down to former sports gamblers. To say it gives them as the only and main cause goes far past that hedged claim.",
+    "wrong": [
+      { "choice": "1", "why_wrong": "Supported: bank runs and panic buying are given as cases where contagion shapes outcomes, and the fish example shows local choices adding up to patterns no one aimed at." },
+      { "choice": "2", "why_wrong": "Supported: a first tail event changes the rules and costs, which raises the odds of later ones." },
+      { "choice": "3", "why_wrong": "Supported: heavy tails make extremes more frequent and larger than a bell curve predicts, which follows for planning and risk." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "id": "2025-s1-q21",
+    "answer": "2",
+    "why": "The passage runs: noise can bring order (the fish), systems driven by contagion have heavy tails, a first extreme event makes more likely by changing the rules, with the pandemic market as a case. This choice follows that run.",
+    "wrong": [
+      { "choice": "1", "why_wrong": "The passage says social outcomes are often heavy-tailed, not bell-shaped, and that extremes matter." },
+      { "choice": "3", "why_wrong": "'Always' and 'invariably' turn a hedged 'might' into a rule." },
+      { "choice": "4", "why_wrong": "Coevolution is one example of rule change; the passage applies the idea to markets too, and does not limit it." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "id": "2025-s1-q22",
+    "answer": "3",
+    "why": "The claim is that one extreme event makes more of them likely. A crash followed by weeks of clustered large moves, even in calm assets, is that pattern seen directly.",
+    "wrong": [
+      { "choice": "1", "why_wrong": "Later outbreaks show no rise after the first spike: this weakens the claim." },
+      { "choice": "2", "why_wrong": "Thin-tailed river data says nothing of whether one extreme raises the odds of the next, and goes against heavy tails." },
+      { "choice": "4", "why_wrong": "Activity going back to normal with no aftershocks shows events are independent: this weakens the claim." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "id": "2025-s1-q23",
+    "answer": "2",
+    "why": "For an app to raise risky contact by changing what each person does, people must steer by what they learn of infections and of others' moves, and those many small choices must add up to a pattern no one meant. Without that, the backfire cannot happen.",
+    "wrong": [
+      { "choice": "1", "why_wrong": "If use dies out and no change in contact follows, the backfire is ruled out; this undercuts the suggestion." },
+      { "choice": "3", "why_wrong": "Perfect data is not needed; the backfire comes from how people react, accurate or not." },
+      { "choice": "4", "why_wrong": "Movement fixed apart from personal choice removes the very chain of reactions the suggestion needs." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "id": "2025-s1-q24",
+    "answer": "3",
+    "why": "The second sentence of the paragraph speaks of something that light and kitchen meals wore away, 'this need', with nothing before it to name the need. Put first, the sentence on silver as display names it, and Schroder's point follows.",
+    "wrong": [
+      { "choice": "1", "why_wrong": "Blank 4 ends the paragraph after the museums; a general line on display would hang there with no tie." },
+      { "choice": "2", "why_wrong": "Blank 3 sits before 'another factor', which needs a factor before it, such as the collectors; a line on silver's role is not one." },
+      { "choice": "4", "why_wrong": "Blank 2 follows the quote on candlelight and comes before the change in the market; a line on silver's long role would break that turn, and 'this need' would still lack its subject." }
+    ],
+    "sure": "sure",
+    "doubt": null
+  }
+]

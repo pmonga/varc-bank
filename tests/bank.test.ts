@@ -2,13 +2,14 @@
  * The proofs of the records of a question and a passage (the bank's note 0002): the build, the check of the records, and the key.
  * Every paper here is made up. No text of a past paper is in this file.
  */
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync, existsSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { build } from "../scripts/bank/build.js";
 import { checkRecords } from "../scripts/bank/check-records.js";
 import { fillKey } from "../scripts/bank/key.js";
+import { compare } from "../scripts/bank/compare.js";
 
 const YEAR = 2099, SLOT = 1;
 const DIRECTION = "The passage below is accompanied by a set of questions. Choose the best answer to each question.";
@@ -258,5 +259,69 @@ describe("the key (d)", () => {
     const r = fillKey({ root, year: YEAR, slot: SLOT, today: "2099-05-01" });
     expect(r.code).toBe(1);
     expect(rd(Q(root, 1, "metadata.json")).key.value).toBeNull();
+  });
+});
+
+describe("the compare of two solves (note 0004)", () => {
+  const CHECKS = (root: string) => join(root, "checks", `${YEAR}-slot${SLOT}`);
+  const entry = (n: number, answer: string, sure = "sure") => ({ id: `${YEAR}-s${SLOT}-q${String(n).padStart(2, "0")}`, answer, why: "our own short reason", wrong: [], sure, doubt: sure === "sure" ? null : "another choice could be read in" });
+  /** The made-up first solve answers 2, 2, 2413, 3, 3; this second solve differs on q02 (a choice) and q03 (one swap of two digits). */
+  const second = (root: string, xs = [entry(1, "2"), entry(2, "1", "not sure"), entry(3, "2431"), entry(4, "3"), entry(5, "3")]) => {
+    mkdirSync(CHECKS(root), { recursive: true });
+    wr(join(CHECKS(root), "second-solve.json"), xs);
+  };
+  const cmp = (root: string) => compare({ root, year: YEAR, slot: SLOT });
+  /** Every file under the paper's records and read files, by its bytes. */
+  const snapshot = (root: string): Map<string, string> => {
+    const out = new Map<string, string>();
+    const visit = (d: string): void => { if (!existsSync(d)) return; for (const f of readdirSync(d)) { const p = join(d, f); if (statSync(p).isDirectory()) visit(p); else out.set(p, readFileSync(p).toString("base64")); } };
+    for (const d of ["questions", "passages", "past_papers", "study"]) visit(join(root, d));
+    return out;
+  };
+
+  it("(a) marks agree and disagree rightly, for a choice and for a typed order", () => {
+    const root = solved();
+    second(root);
+    const r = cmp(root);
+    expect(r.problems).toEqual([]);
+    expect(r.code).toBe(0);
+    const out = rd(join(CHECKS(root), "compare.json"));
+    const by = Object.fromEntries(out.questions.map((q: any) => [q.id, q]));
+    expect(by["2099-s1-q01"]).toEqual({ id: "2099-s1-q01", first: "2", second: "2", agree: true, first_sure: "sure", second_sure: "sure" });
+    expect(by["2099-s1-q02"]).toEqual({ id: "2099-s1-q02", first: "2", second: "1", agree: false, first_sure: "sure", second_sure: "not sure" });
+    expect(by["2099-s1-q03"].agree).toBe(false);
+    expect(by["2099-s1-q04"].agree).toBe(true);
+    expect(by["2099-s1-q05"].agree).toBe(true);
+    expect(out.totals).toEqual({ questions: 5, agree: 3, disagree: 2, disagree_rc: 1, disagree_va: 1, first_not_sure: 0, second_not_sure: 1, either_not_sure: 1 });
+    // the same digits in the same order agree
+    second(root, [entry(1, "2"), entry(2, "2"), entry(3, "2413"), entry(4, "3"), entry(5, "3")]);
+    expect(cmp(root).code).toBe(0);
+    expect(rd(join(CHECKS(root), "compare.json")).totals.agree).toBe(5);
+  });
+
+  it("(b) changes no record: every file's bytes are the same after a run", () => {
+    const root = solved();
+    second(root);
+    const before = snapshot(root);
+    expect(cmp(root).code).toBe(0);
+    expect(snapshot(root)).toEqual(before);
+  });
+
+  it("(c) ends with 1 when the second solve holds eight words in a row of the passage", () => {
+    const root = solved();
+    const xs = [entry(1, "2"), entry(2, "1"), entry(3, "2431"), entry(4, "3"), entry(5, "3")];
+    xs[0].why = "they wrote instead about gulls, lamp oil, broken clocks";
+    second(root, xs);
+    const r = cmp(root);
+    expect(r.code).toBe(1);
+    expect(r.problems.some((x) => /second-solve\.json.*eight words in a row/.test(x)), JSON.stringify(r.problems)).toBe(true);
+  });
+
+  it("(c) ends with 1 when a question of the paper is missing from the second solve", () => {
+    const root = solved();
+    second(root, [entry(1, "2"), entry(2, "1"), entry(3, "2431"), entry(4, "3")]);
+    const r = cmp(root);
+    expect(r.code).toBe(1);
+    expect(r.problems.some((x) => /2099-s1-q05 is not in the second solve/.test(x)), JSON.stringify(r.problems)).toBe(true);
   });
 });
