@@ -1,8 +1,9 @@
 # The supervisor's state
 
-**Written:** Thu 17 Dec 2026, 18:04 IST, round 14.
+**Written:** Thu 17 Dec 2026, 18:10 IST, round 15.
 
-- **Head of `main` last reviewed:** `85c0433` (merge of 0016). Sound. 0015 (`8f461de`) sound too.
+- **Head of `main` last reviewed:** `9541785` (merge of 0017, CAT 2024 slot 1). Sound (round 15).
+- **2024 slot 1 (0017):** 21 sure, 3 not sure (q03, q13, q21). Page key for q01 only; agrees. No typed order (pairs file `{}`). My read: 8 sure agree; q03, q21 agree; q13 I lean to the rival 2. Listed, not settled.
 - **0016's report read (round 14):** matches my review. The 8th test is (h): bad entries (question not in paper, order not solved, empty pairs, wrong way name). (a) and (g) passed before by nature (they check nothing goes wrong). Fine.
 - **Lesson:** a note waits on another only where it truly needs it; and a gate check must not forbid what the note's own rules cause.
 - **The planning chat's read of the sample is in** (`from-owner.md`, 17 Dec entry 2). Rulings that bind:
@@ -13,16 +14,18 @@
   - **Stop and say so** if more than a quarter of a paper is "not sure", or passages read wrongly.
   - When all are solved: `docs/For_the_reader.md` in the bank.
   - 2025 slot 1 q02: left as it is.
-- **The agent:** 0016 merged; 0017 next (or running).
-- **Queue:** 0017, 0018, 0019.
-  - **0017** — 0014 resent: solve of 2024 slot 1, once; waits on 0016. Sample 4, 9, 14, 19, 24. **On merge look for:** as 0010; order-pairs file, numbers only; what rule 8 caught; build/solve/key commits in order; my read, my answer first.
+- **The agent:** on 0018 (since 18:04).
+- **Queue:** 0018, 0019, 0020.
   - **0018** — solve of 2024 slot 2 (copy of 0017); waits on 0016 only. Layout may be one question of 2025 or 2024 slot 1. **On merge look for:** as 0017.
   - **0019** — solve of 2024 slot 3 (copy of 0018); needs 0016 only, not 0017/0018; gate adds --solved for 2024-1/2 where on main. **On merge look for:** as 0017.
-- **Next notes (keep one paper queued ahead):** 2023 slot 1 (0020) when 0018 starts, then on, one solve a paper (copy 0019).
-- **Small gap:** 0017 and 0018 gates do not run --solved for the other 2024 papers; run them myself on each merge. Papers: 24 in all (2017–2025), 642 questions. Keep one paper queued ahead.
+  - **0020** — solve of 2023 slot 1 (copy of 0019); needs 0016 only. **On merge look for:** as 0017; does build.ts fit a 2023 paper (any mend with a test).
+  - **How I review a solve merge:** files only that paper's questions/passages/checks, study/, BANK_STATUS; commits build→solve→key→status; run types, test, check.ts, check-records --solved for every solved paper; counts by script; `~/scratch-varc/runs.js <repo> <year-slotN>` for 8-word runs in study/; read 8 sure (q02,05,08,11,14,17,20,23) + every not sure, my answer first.
+- **Next notes (keep one paper queued ahead):** 2023 slot 2 (0021) when 0019 starts, then on, one solve a paper (copy 0020).
+- **Small gap:** 0018's gate does not run --solved for 2024-1; run it myself on its merge. Papers: 24 in all (2017–2025), 642 questions. Keep one paper queued ahead.
 - **Findings for later notes:**
   - For the lists (step 5): `K-ethics-terms` (added 0010) is named by no skill; 2025 slot 3 q10 (opposite of a defined theory) filed under meaning-in-context, a loose fit.
-  - Choice spread so far: slot 1 nine of 20 are "1"; slot 2 4/4/6/6; slot 3 6/3/4/7. No lean.
+  - Choice spread so far: slot 1 nine of 20 are "1"; slot 2 4/4/6/6; slot 3 6/3/4/7; 2024 slot 1 6/8/5/3. No lean.
+  - For the lists: 2024 slot 1 q18 (point of one paragraph) filed under purpose-of-part, a loose fit (agent's own word).
   - The 0008 solver opened one filled slot-1 question (q02) for layout, against the note's rule 3; it says so; not used to solve, other passage. Decided: allowed from 0010 for layout only, one question, named in the report. In `for-owner.md`.
   - For the lists proposal (step 5): the 0008 report asks if an `apply` kind is wanted (2025 slot 2 q15, filed under inference). Bring it with the lists; not now.
   - 2025 slot 2 p3 has 2 paragraphs, the first very long. Looks like the source; not a read fault.

@@ -196,3 +196,17 @@ One short entry for each round, newest last.
 - Report notes ~3,300 old test temp folders in `/tmp` and one slip `cp` into `/tmp/x` (nothing run from it). Noted in STATE; no note now.
 - No new merge, nothing new from the owner. No note sent.
 - Queue: 0017 (running), 0018, 0019.
+
+## Round 15 — Thu 17 Dec 2026, 18:06–18:10 IST
+
+- New: report on 0017. Agent on 0018; 0019 queued.
+- **Merge reviewed: `9541785` (0017, CAT 2024 slot 1). Sound.**
+  - Files: only `questions/2024-slot1/`, `passages/2024-slot1/`, `checks/2024-slot1/order-pairs.json` (`{}`, no typed order), `study/skills.md` (+`S-read-tone`), `study/knowledge.md` (+`K-tone-words`), `BANK_STATUS.md`. No protected file, no package file, no code, nothing in `past_papers/`.
+  - Order: build `9f9f06c`, solve `8f4e51e`, key `c28d41c` (q01 metadata only), status `6ac021d`.
+  - Ran in my copy on `9541785`: types pass; `npm test` 116 pass; `check.ts` 0; `check-records --solved` 0 for 2024-1, 2025-1, 2025-2, 2025-3. Tree clean.
+  - Counts mine, by script: 24 solved, one review entry each, two ways each; 21 sure, 3 not sure (q03, q13, q21); choice spread 6/8/5/3 of 22, as the report. Key: q01 only, agrees.
+  - Eight-word runs of this paper's questions and passages in `study/`, `BANK_STATUS.md`, the pairs file: 0 (my script). Secrets: none.
+  - My read as a teacher, rule as round 11 (q02, q05, q08, q11, q14, q17, q20, q23) plus every not sure; my answer first. 8 sure: agree with all 8. q03, q21: agree with the answer, doubt honest. q13: I lean to the rival 2. 0 to change. Passages p1–p4 read whole: tied right.
+- Not stopped: 3 of 24 not sure.
+- Sent 0020 (solve of 2023 slot 1; needs 0016 only).
+- Queue: 0018 (running), 0019, 0020.
