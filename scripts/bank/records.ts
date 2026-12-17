@@ -1,0 +1,105 @@
+/**
+ * The records of a question and a passage (the bank's note 0002): where they are, their shape, and what the build, the check and the
+ * key share. The shape is the supervisor's proposal from docs/What_the_design_says.md, section 4; a draft until the planning chat decides.
+ *
+ *   questions/<year>-slot<slot>/q<NN>/  question.json (code), solution.json (ours), css.json (ours), metadata.json (code; status by the solve)
+ *   passages/<year>-slot<slot>/p<n>/    passage.json (code), reading.json (ours)
+ */
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+
+export const SOURCE = "cracku";
+export const SECTION = "varc";
+
+/** The kinds of question, a first list (a proposal, to be corrected from the papers). A kind added is named in the note's report. */
+export const KINDS = {
+  RC: ["main-idea", "author-agrees", "inference", "purpose-of-part", "strengthen-weaken", "tone", "fact-stated", "meaning-in-context"],
+  VA: ["order-sentences", "odd-one-out", "summary", "place-sentence", "complete-paragraph"],
+} as const;
+export const ALL_KINDS: string[] = [...KINDS.RC, ...KINDS.VA];
+export const READING_NEEDED = ["one sentence", "one paragraph", "some paragraphs", "whole passage", "whole paragraph"];
+export const CLOSENESS = ["far", "near", "very near"];
+export const SURE = ["sure", "not sure"];
+export const STATUS = ["draft", "validated", "active"];
+export const KEY_FROM = "the kept page";
+
+export interface Paper { root: string; year: number; slot: number }
+
+/** "2025-1" → year 2025, slot 1. */
+export function parsePaper(s: string): { year: number; slot: number } {
+  const m = /^(\d{4})-(\d+)$/.exec(s.trim());
+  if (!m) throw new Error(`--paper must be <year>-<slot>, as 2025-1; got "${s}"`);
+  return { year: Number(m[1]), slot: Number(m[2]) };
+}
+
+export const two = (n: number): string => String(n).padStart(2, "0");
+export const qid = (year: number, slot: number, n: number): string => `${year}-s${slot}-q${two(n)}`;
+export const pid = (year: number, slot: number, n: number): string => `${year}-s${slot}-p${n}`;
+
+export const readDir = (p: Paper): string => join("past_papers", "read", SOURCE, String(p.year), `slot${p.slot}`);
+export const questionsDir = (p: Paper): string => join(p.root, "questions", `${p.year}-slot${p.slot}`);
+export const passagesDir = (p: Paper): string => join(p.root, "passages", `${p.year}-slot${p.slot}`);
+export const qDir = (p: Paper, n: number): string => join(questionsDir(p), `q${two(n)}`);
+export const pDir = (p: Paper, n: number): string => join(passagesDir(p), `p${n}`);
+
+export const readJson = (path: string): any => JSON.parse(readFileSync(path, "utf8"));
+export const toJson = (v: unknown): string => JSON.stringify(v, null, 2) + "\n";
+
+/** What the read files of a paper hold, as the records need it. */
+export interface ReadQuestion { number: number; kind: "choices" | "typed"; text: string; choices: { id: string; text: string }[]; passage: string | null; key: string | null; file: string }
+export interface ReadPassage { n: number; id: string; text: string; questions: number[]; file: string }
+export interface ReadPaper { questions: ReadQuestion[]; passages: ReadPassage[]; problems: string[] }
+
+/** The read files of one paper (by note 0001). The key is read here only for key.ts and the check of the key, never for a record's text. */
+export function readPaper(p: Paper): ReadPaper {
+  const rel = readDir(p), dir = join(p.root, rel);
+  const out: ReadPaper = { questions: [], passages: [], problems: [] };
+  const qd = join(dir, SECTION), pd = join(dir, "passages");
+  if (!existsSync(qd)) { out.problems.push(`no read files at ${rel}/${SECTION}`); return out; }
+  for (const f of readdirSync(qd).filter((x) => /^q\d+\.json$/.test(x)).sort()) {
+    const v = readJson(join(qd, f));
+    out.questions.push({ number: v.number, kind: v.kind, text: v.text, choices: (v.choices ?? []).map((c: any) => ({ id: c.id, text: c.text })),
+      passage: v.passage ?? null, key: v.key ?? null, file: `${rel}/${SECTION}/${f}`.split("\\").join("/") });
+  }
+  if (existsSync(pd)) for (const f of readdirSync(pd).filter((x) => /^p\d+\.json$/.test(x)).sort((a, b) => parseInt(a.slice(1)) - parseInt(b.slice(1)))) {
+    const v = readJson(join(pd, f));
+    out.passages.push({ n: parseInt(f.slice(1)), id: v.id, text: v.text, questions: v.questions ?? [], file: `${rel}/passages/${f}`.split("\\").join("/") });
+  }
+  return out;
+}
+
+/** The paragraphs of a passage as the page kept them: the read file's text, split at its line breaks, empty lines left out. */
+export const paragraphsOf = (text: string): string[] => text.split("\n").filter((x) => x.trim() !== "");
+/** Words, by code: each run of letters or digits between spaces that holds a letter or a digit. */
+export const wordCount = (text: string): number => text.split(/\s+/).filter((x) => /[\p{L}\p{N}]/u.test(x)).length;
+/** The sentences of a typed question (to put in order, or the one that does not belong), as the paper gave them: lines that begin "N. ". */
+export function sentencesOf(text: string): { number: number; text: string }[] {
+  const out: { number: number; text: string }[] = [];
+  for (const line of text.split("\n")) { const m = /^\s*(\d+)\.\s+(.*\S)\s*$/.exec(line); if (m) out.push({ number: Number(m[1]), text: m[2] }); }
+  return out;
+}
+
+/** The empty records of ours, as the build writes them. */
+export const emptySolution = () => ({ answer: null, ways: [], wrong: [], check: null, sure: null, doubt: null });
+export const emptyCss = () => ({ asks: null, kind: null, rests_on: { paragraphs: [], in_our_words: null }, entry_point: null, ways: [], traps: [],
+  measures: { steps: null, reading_needed: null, best_wrong: { choice: null, closeness: null } } });
+export const emptyReading = () => ({ subject: null, kind_of_writing: null, run: [], tone: null });
+export const emptyKey = () => ({ value: null, from: null, official: false, agrees_with_ours: null });
+
+/** A record of ours is empty when every value in it is null or an empty list (as the build wrote it). */
+export function isEmpty(v: unknown): boolean {
+  if (v === null) return true;
+  if (Array.isArray(v)) return v.length === 0;
+  if (typeof v === "object") return Object.values(v as object).every(isEmpty);
+  return false;
+}
+
+/** Whether our answer agrees with the page's key: the same choice id, or the same typed digits. */
+export const agrees = (ours: unknown, key: string): boolean => String(ours).replace(/\s+/g, "") === key.replace(/\s+/g, "");
+
+/** Every string in a JSON value, and every key, walked. */
+export function walk(v: unknown, onKey: (k: string, path: string) => void, onString: (s: string) => void, path = ""): void {
+  if (typeof v === "string") onString(v);
+  else if (Array.isArray(v)) v.forEach((x, i) => walk(x, onKey, onString, `${path}[${i}]`));
+  else if (v && typeof v === "object") for (const [k, x] of Object.entries(v)) { onKey(k, `${path}.${k}`); walk(x, onKey, onString, `${path}.${k}`); }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2025-s1-q23",
+  "year": 2025,
+  "slot": 1,
+  "number": 23,
+  "answer_form": "choice",
+  "text": "The passage suggests that contact tracing apps could inadvertently raise risky interactions by altering local behaviour. Which one of the assumptions below is most necessary for that suggestion to hold?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Most users uninstall apps within a week, which leaves only highly exposed individuals participating. This neutralises any systematic bias in routing decisions and prevents any predictable change in aggregate contact patterns."
+    },
+    {
+      "id": "2",
+      "text": "Individuals base movement choices partly on observed infections and on the behaviour of others. So, local responses interact, which turns many small adjustments into large scale patterns that can frustrate the intended aim of risk reduction."
+    },
+    {
+      "id": "3",
+      "text": "App alerts always include precise location to within one metre and deliver real time updates for all users, which ensures that the data feed is perfectly accurate regardless of privacy settings, power limits, or network conditions."
+    },
+    {
+      "id": "4",
+      "text": "Urban networks have uniform traffic conditions at all hours, which allows perfectly predictable routing independent of personal choices, social signals, or crowd reactions and, therefore, makes interdependence negligible in city movement decisions."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s1-p4",
+  "from": "past_papers/read/cracku/2025/slot1/varc/q023.json"
+}

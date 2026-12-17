@@ -1,0 +1,29 @@
+{
+  "id": "2025-s1-q09",
+  "year": 2025,
+  "slot": 1,
+  "number": 9,
+  "answer_form": "choice",
+  "text": "According to the incentive or moral hazard argument, which one of the designs below is most consistent with the claim that some inequality can raise growth?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Pay rewards on verifiable performance for highly productive workers."
+    },
+    {
+      "id": "2",
+      "text": "Rents protected by market power that enlarge top incomes without linking pay to results"
+    },
+    {
+      "id": "3",
+      "text": "Wages are determined by tenure rather than output to ensure equity."
+    },
+    {
+      "id": "4",
+      "text": "A regime that concentrates stock ownership in relation to corporate governance."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s1-p2",
+  "from": "past_papers/read/cracku/2025/slot1/varc/q009.json"
+}

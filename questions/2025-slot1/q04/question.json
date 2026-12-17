@@ -1,0 +1,29 @@
+{
+  "id": "2025-s1-q04",
+  "year": 2025,
+  "slot": 1,
+  "number": 4,
+  "answer_form": "choice",
+  "text": "Study the following sets of concepts and identify the set that is conceptually closest to the concerns and arguments of the passage.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Empathy, Prosecution, Knowledge, Business."
+    },
+    {
+      "id": "2",
+      "text": "Judgement, Belief, Accounts, Patronage."
+    },
+    {
+      "id": "3",
+      "text": "Assessment, Empathy, Prosecution, Patriotism."
+    },
+    {
+      "id": "4",
+      "text": "Judgement, Insanity, Punishment, Responsibility."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s1-p1",
+  "from": "past_papers/read/cracku/2025/slot1/varc/q004.json"
+}

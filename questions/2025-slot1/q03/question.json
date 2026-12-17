@@ -1,0 +1,29 @@
+{
+  "id": "2025-s1-q03",
+  "year": 2025,
+  "slot": 1,
+  "number": 3,
+  "answer_form": "choice",
+  "text": "According to the passage, who or what was an “alienist”?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Professionals who pushed the boundaries of their fields till they became unrecognisable in the nineteenth century."
+    },
+    {
+      "id": "2",
+      "text": "Physicians who specialised in the study of madness and the care of the insane in the nineteenth century."
+    },
+    {
+      "id": "3",
+      "text": "Physicians and lawyers who were responsible for the condition of immigrants or 'aliens' in the nineteenth century."
+    },
+    {
+      "id": "4",
+      "text": "Physicians and lawyers who were responsible for examining accounts of extraterrestrials or 'aliens' in the nineteenth century."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s1-p1",
+  "from": "past_papers/read/cracku/2025/slot1/varc/q003.json"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "2025-s1-q21",
+  "year": 2025,
+  "slot": 1,
+  "number": 21,
+  "answer_form": "choice",
+  "text": "Which one of the options below best summarises the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The passage explains how social outcomes generally follow normal distributions. So, extreme events are negligible, and policy should stabilise averages rather than learn from large shocks in fast-changing collective settings."
+    },
+    {
+      "id": "2",
+      "text": "The passage explains how noise can create order, then shows why complex systems with contagion are vulnerable to heavy-tailed cascades. It also explains why early shocks change rules through nonstationarity with a market illustration during the COVID-19 disruption."
+    },
+    {
+      "id": "3",
+      "text": "The passage explains how speculative entrants always produce inefficiency after health shocks. Therefore, long-term investors invariably profit when new participants push prices away from fundamentals under pandemic conditions and comparable crises."
+    },
+    {
+      "id": "4",
+      "text": "The passage explains how nonstationarity works in evolutionary biology and rejects applications in markets or public health because adaptation is exclusive to parasite-host systems and cannot arise in technology-mediated social dynamics."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s1-p4",
+  "from": "past_papers/read/cracku/2025/slot1/varc/q021.json"
+}

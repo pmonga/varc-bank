@@ -1,0 +1,29 @@
+{
+  "id": "2025-s1-q02",
+  "year": 2025,
+  "slot": 1,
+  "number": 2,
+  "answer_form": "choice",
+  "text": "The last paragraph of the passage refers to “middle-class, white, professional men”. Which one of the following qualities best describes the connection among them?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The borders of criminal responsibility."
+    },
+    {
+      "id": "2",
+      "text": "The opinions of family and neighbours."
+    },
+    {
+      "id": "3",
+      "text": "Eccentricity and aggression."
+    },
+    {
+      "id": "4",
+      "text": "Empathy and imagination."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s1-p1",
+  "from": "past_papers/read/cracku/2025/slot1/varc/q002.json"
+}
