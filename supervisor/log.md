@@ -95,3 +95,13 @@ One short entry for each round, newest last.
 - Put the sample under "Taken in" in `for-owner.md`, with four points for the planning chat.
 - Sent nothing: `from-owner.md` says stop after the sample until it is read. The agent is idle on purpose.
 - Queue: empty.
+
+## Round 7 — Thu 17 Dec 2026, 17:07 IST
+
+- New: `from-owner.md` entry 2 (17:02): the planning chat's read of the sample. Shape stands; go on with every paper. No new report; agent idle since 15:41, nothing queued.
+- No merge since `e8768e0`; nothing to review.
+- Took in the read: second blind solve for 2025 slots 2 and 3 only; nothing "validated" on our word; every "not sure" keeps its rival; "assumption" a kind; lists grow; stop if more than a quarter of a paper is not sure.
+- Decided, the owner's to overrule: the "validated" rule's form in code (sure + key agrees, or a review entry `by: "person"`; not sure only by a person). In `for-owner.md`.
+- Sent 0007 (assumption kind, q23; validated rule with tests; read of not-sure doubts, no change; q13/q15 brackets; `BANK_STATUS.md` counts-only), 0008 (build and solve 2025 slot 2; counts only in `BANK_STATUS.md`), 0009 (second blind solve of 2025 slot 2, compare).
+- Ran nothing: no merge to check.
+- Queue: 0007, 0008, 0009.

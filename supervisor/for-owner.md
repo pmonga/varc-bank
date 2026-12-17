@@ -12,6 +12,8 @@ Nothing yet.
 
 ## Decided for you (yours to overrule)
 
+- **17 Dec 2026, 17:10 IST. Who may mark a question "validated".** Note 0007 puts the planning chat's rule of 17 Dec into the check: "validated" only when the solve is sure and a key agrees, or when a person has settled it (a review entry marked "person"). A not-sure question only by a person. Today nothing is validated.
+
 - **17 Dec 2026, 15:44 IST. A passage's direction may be two lines.** In 5 of 102 passages (2022 slot 1 p1–p4, 2023 slot 3 p4) the page puts a second short heading line under the usual one. Both go into the passage's direction, each on its line, so the passage's text is its own. I let it stand.
 - **17 Dec 2026, 15:44 IST. The second blind solve is left as it was written.** It names paragraphs 3 times in the old numbering (the direction line counted as paragraph 1). It is the record of a blind solve, and only its answers are compared, so I did not have it rewritten.
 
@@ -23,6 +25,8 @@ Nothing yet.
 
 ## Taken in (no question)
 
+- **17 Dec 2026, 17:10 IST. The read of the sample is taken in; the bank goes on.** Notes sent: 0007 (the "assumption" kind, q23 moved to it; the "validated" rule; two leftover brackets out; no answer changed), 0008 (the solve of CAT 2025 slot 2), 0009 (its second blind solve). q02 left as it is, as you asked. Then 2025 slot 3 with its second solve, and from there one solve a paper, by my read.
+
 - **17 Dec 2026, 15:44 IST. The sample paper, CAT 2025 slot 1, is solved twice and checked (notes 0002 to 0006). The bank stops here until the planning chat has read it.**
   - **Done:** 24 questions in 4 passages and 8 that stand alone, each in the whole form (question, solution, structure record, metadata) and each passage with our reading of it. Every wrong choice says why it is wrong; every question has two ways. The page marks no key for this paper.
   - **Two blind solves:** 23 of 24 agree. 1 differs: q01, a sentence-order question; both solvers were not sure. I read it as the second solve did, also not sure. It is listed for a person, not settled. Not sure in either solve: 5 (q01, q02, q06, q10, q17).
@@ -33,7 +37,7 @@ Nothing yet.
     2. A kind of its own for the "assumption" question: q23 is filed under strengthen-weaken for now. [Yes, a kind of its own.]
     3. The draft lists: 13 skills and 10 knowledge entries in `study/`. [A first draft from one paper; let them grow with the next papers, then decide.]
     4. A question that stands alone points at "paragraph 1" of its own text. [Fine as it is.]
-  - **What waits on the read:** the solve of the next paper, CAT 2025 slot 2. I write its note in the first round after the read is in `from-owner.md`, with any change the read asks for. The agent is idle until then.
+  - **What waited on the read:** the next paper. The read came in at 17:02 IST (`from-owner.md`, entry 2); notes 0007–0009 went out at 17:10 IST.
 
 - **17 Dec 2026, 15:05 IST. The VARC section is read out (note 0001), with no request made.** 642 questions in 24 papers: 102 passages with 438 questions, 204 that stand alone, 111 typed. 15 carry a key from the page, marked not official. I checked it: my own counts match; every passage is tied to the right questions in the three papers I read; no protected file and no fetch manner touched; the tests pass.
 

@@ -1,24 +1,29 @@
 # The supervisor's state
 
-**Written:** Thu 17 Dec 2026, 15:46 IST, round 6.
+**Written:** Thu 17 Dec 2026, 17:07 IST, round 7.
 
-- **Head of `main` last reviewed:** `e8768e0` (merge of 0006). 0005 (`b6b117d`) and 0006 sound: see the log, round 6.
-- **The agent:** idle since 15:41 IST. Nothing queued. **This is on purpose:** `from-owner.md` (17 Dec, entry 1) says stop after the sample paper until the planning chat has read it.
-- **Queued:** nothing.
-- **The sample is in `for-owner.md` under "Taken in" (15:44),** with four points for the planning chat: the record shape; an "assumption" kind (q23); the draft lists (13 skills, 10 knowledge); standalone questions' `rests_on` `[1]`.
-- **Next, when the planning chat's read is in `from-owner.md`:**
-  1. One note for whatever the read changes in the shape or lists (if anything), on 2025 slot 1.
-  2. Then the solve of CAT 2025 slot 2 (newest first), a paper per note, and its second blind solve in a note of its own. Mind the leak below. Gate from then: my read (handbook 6.9 and 9).
-  3. Fold into the first of these the small mends below (do not send them alone).
-- **Small mends, not yet in a note:**
-  - q13 and q15: their `css.json` `rests_on.in_our_words` each end with a leftover bracket from 0003 ("the paper's nth paragraph is the record's nth"), now saying nothing. Take it out.
+- **Head of `main` last reviewed:** `e8768e0` (merge of 0006). No merge since.
+- **The planning chat's read of the sample is in** (`from-owner.md`, 17 Dec entry 2, 17:02). Taken in. The shape stands; "assumption" a kind; lists grow with the papers; standalone `rests_on` [1] fine; my Decided lines stand.
+- **Its rulings that bind from now:**
+  - Second blind solve for 2025 slots 2 and 3 only; then one solve a paper.
+  - Nothing "validated" on our word: "sure" + a key that agrees, or a person. "Not sure" only by a person. Until a key, all stay "solved".
+  - Every "not sure" keeps the rival choice and its case in `doubt` (as q02).
+  - Order: every paper, newest first, a paper to a note, by my gate (every "not sure", every disagreement, plus 8 more with my answer first). Do not wait for the planning chat between papers.
+  - **Stop and say so** if more than a quarter of a paper is "not sure", or a paper's passages were read wrongly.
+  - When all are solved: `docs/For_the_reader.md` in the bank (what each field means, which statuses may be shown). Owner's rule: I never change `docs/What_the_design_says.md`; this is a new page, so a note may ask for it then.
+  - q02: planning chat leans to 4; record left as it is. Not to be changed.
+- **The agent:** idle since 15:41 IST until these notes.
+- **Queued (sent this round):**
+  - **0007** — "assumption" kind + q23 moved; the "validated" rule in `check-records.ts` (7 tests a–g); read of the 5 not-sure doubts (no change); q13/q15 brackets out; `BANK_STATUS.md` counts-only rule. **On merge look for:** no `answer`/`sure`/`doubt` changed; `compare.json` same bytes; diff in questions/ only q23 kind (css + metadata) and q13/q15 `in_our_words`; the rule is stricter, tests a–g present; no status set to validated.
+  - **0008** — build + solve of 2025 slot 2, key after. **On merge look for:** build commit, solve commit, key commit in order; no answer change after the key; `BANK_STATUS.md` counts only (no not-sure ids); every not-sure doubt names a rival; new skills general, reused first; choice-1 share; >1/4 not sure → stop; read 8+ with my answer first (rule in log), plus all not-sure.
+  - **0009** — second blind solve of 2025 slot 2 + compare. **On merge look for:** second solve committed alone before compare; nothing opened; no record changed; every disagreement read by me with my answer first.
+- **Next notes, when 0008 and 0009 are reviewed sound:** 0010 solve 2025 slot 3 (copy 0008, numbers changed), 0011 its second solve (copy 0009). Then 2024 slot 1.. by one solve a paper (copy 0008, without the second-solve note). Papers: 24 in all (2017–2025), 642 questions.
 - **Findings for later notes:**
-  - **For the next second-solve note:** `BANK_STATUS.md` names the first solve's not-sure questions, and the agent reads it first; so the second solver knew those flags (0004's report). In the next solve note, ask its `BANK_STATUS.md` line to give counts, not ids; in the second-solve note, say so.
-  - Choice "1" is the answer of 9 of 20 choice questions in 2025 slot 1, in both solves; each I read is sound. Watch the next paper.
-  - The summary question of 2025 slot 1 holds its direction line in `text`, as the page gave it. Look again when the shape is settled.
-  - `tests/` hold 16 eight-word runs of the paper's sentence-order direction line (boilerplate, not a passage or question; 26 before 0005). Not a fault; noted.
-  - `checks/2025-slot1/second-solve.json` names paragraphs 3 times in the old numbering: left as written (decided, in `for-owner.md`).
-  - `CLAUDE.md` says the user agent's contact is the company's name; the code takes it from `ATP_PASTPAPERS_CONTACT`. No fetch is allowed for VARC; nothing waits on it.
+  - Choice "1" is the answer of 9 of 20 choice questions in 2025 slot 1, in both solves. Watch 2025 slot 2 (0008 report point 8).
+  - The summary question of 2025 slot 1 holds its direction line in `text`, as the page gave it. Look again when `For_the_reader.md` is written.
+  - `tests/` hold 16 eight-word runs of the sentence-order direction line (boilerplate). Not a fault.
+  - `checks/2025-slot1/second-solve.json` names paragraphs 3 times in the old numbering: left (decided).
+  - `CLAUDE.md` says the user agent's contact is the company's name; the code takes it from `ATP_PASTPAPERS_CONTACT`. No fetch allowed for VARC; nothing waits on it.
   - 2020 slot 3 p3 ends without a full stop: the page's own.
-- **The sample's result:** 24 questions, 23 agree, 1 differs: q01 (typed order), first 3142, second 2143, both not sure; my read 2143, not sure. Listed for a person. Not sure in either: 5 (q01, q02, q06, q10, q17). My blind reads: 18 questions, all 17 agreed answers I agree with.
-- **Open with the owner:** `decisions.md` section 5 (the VARC key's source; a lawyer's look; who the teacher is). Nothing new from me.
+- **The sample's result:** 24 questions, 23 agree, 1 differs (q01, both not sure). Not sure in either: 5.
+- **Open with the owner:** `decisions.md` section 5 (the VARC key's source — the planning chat is asking him today; a lawyer's look; who the teacher is). Nothing new from me.
