@@ -4,6 +4,7 @@
   "slot": 1,
   "number": 11,
   "answer_form": "choice",
+  "direction": null,
   "text": "The given sentence is missing in the paragraph below. Decide where it best fits among the options 1, 2, 3, or 4 indicated in the paragraph.\nSentence: \"Everything is old-world, traditional techniques from Mexico,\" Ava emphasizes.\nParagraph: The sisters embrace the ways their great-grandfather built and repaired instruments. ____(1) ____. When crafting a Mexican guitarron used in mariachi music, they use tacote wood for the top of the instrument. Once the wood is cut, they carve the neck and heel from a single block using tools like hand saws, chisels and sandpaper rather than modern power tools — and believe that this traditional method improves the tone of the instrument. ____(2) ____. Their store has a three-year waitlist for instruments that take months to create. ____(3) ____. The family's artisanship has attracted stars like Los Lobos, who own custom guitars made by all three generations of the Delgado family. ____(4) ____. For the sisters, involvement in the family business started at an early age. They each built their first instruments at age 9.",
   "choices": [
     {

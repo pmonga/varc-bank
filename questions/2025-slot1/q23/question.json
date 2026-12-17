@@ -4,6 +4,7 @@
   "slot": 1,
   "number": 23,
   "answer_form": "choice",
+  "direction": null,
   "text": "The passage suggests that contact tracing apps could inadvertently raise risky interactions by altering local behaviour. Which one of the assumptions below is most necessary for that suggestion to hold?",
   "choices": [
     {

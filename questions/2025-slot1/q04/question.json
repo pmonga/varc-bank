@@ -4,6 +4,7 @@
   "slot": 1,
   "number": 4,
   "answer_form": "choice",
+  "direction": null,
   "text": "Study the following sets of concepts and identify the set that is conceptually closest to the concerns and arguments of the passage.",
   "choices": [
     {

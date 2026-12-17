@@ -4,6 +4,7 @@
   "slot": 1,
   "number": 14,
   "answer_form": "choice",
+  "direction": null,
   "text": "The mention of Stravinsky's description of music in the first paragraph does all the following EXCEPT:",
   "choices": [
     {

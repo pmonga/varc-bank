@@ -4,6 +4,7 @@
   "slot": 1,
   "number": 21,
   "answer_form": "choice",
+  "direction": null,
   "text": "Which one of the options below best summarises the passage?",
   "choices": [
     {

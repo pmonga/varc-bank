@@ -3,10 +3,10 @@
   "kind": "main-idea",
   "rests_on": {
     "paragraphs": [
+      1,
       2,
       3,
-      4,
-      5
+      4
     ],
     "in_our_words": "The passage runs from judging a mind in court, to doctors of madness entering the courtroom, to blame as a legal idea tied to punishment, to the two professions' shared ground and disputes."
   },
@@ -18,7 +18,7 @@
   "traps": [
     {
       "choice": "1",
-      "why_tempting": "Empathy is a word the second paragraph uses about judging a mind."
+      "why_tempting": "Empathy is a word the first paragraph uses about judging a mind."
     },
     {
       "choice": "2",
@@ -26,7 +26,7 @@
     },
     {
       "choice": "3",
-      "why_tempting": "Assessment and empathy both come from the second paragraph, so the set starts well."
+      "why_tempting": "Assessment and empathy both come from the first paragraph, so the set starts well."
     }
   ],
   "measures": {

@@ -3,12 +3,12 @@
   "kind": "inference",
   "rests_on": {
     "paragraphs": [
-      5,
-      3,
       4,
-      2
+      2,
+      3,
+      1
     ],
-    "in_our_words": "The fifth paragraph says only part of the market's swing may owe to former sports bettors; the other paragraphs support the other three choices."
+    "in_our_words": "The fourth paragraph says only part of the market's swing may owe to former sports bettors; the other paragraphs support the other three choices."
   },
   "entry_point": "An EXCEPT question with an extreme word in one choice: test that choice against its paragraph first.",
   "ways": [

@@ -4,6 +4,7 @@
   "slot": 1,
   "number": 7,
   "answer_form": "choice",
+  "direction": null,
   "text": "The passage refers to \"democratization\". Choose the one option below that comes closest to the opposite of this process.",
   "choices": [
     {

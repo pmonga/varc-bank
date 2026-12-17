@@ -3,9 +3,9 @@
   "kind": "main-idea",
   "rests_on": {
     "paragraphs": [
+      1,
       2,
-      3,
-      5
+      4
     ],
     "in_our_words": "The opening poses two doubts about this music; the next parts answer the first, and the last answers the second."
   },
@@ -25,7 +25,7 @@
     },
     {
       "choice": "3",
-      "why_tempting": "The serious composer is praised in the fourth paragraph."
+      "why_tempting": "The serious composer is praised in the third paragraph."
     }
   ],
   "measures": {

@@ -4,6 +4,7 @@
   "slot": 1,
   "number": 9,
   "answer_form": "choice",
+  "direction": null,
   "text": "According to the incentive or moral hazard argument, which one of the designs below is most consistent with the claim that some inequality can raise growth?",
   "choices": [
     {
