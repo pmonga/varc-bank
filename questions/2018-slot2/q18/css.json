@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which summary best gives the author's position on sport and delinquency.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Flaws in data and design stop a link between sport and deviance from being shown."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The words premature and problematic, repeated across the text.",
+  "ways": [
+    "say what the text builds, then match",
+    "strike out the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It says more evidence is needed, which sounds cautious."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It echoes the last sentence on class."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It repeats the opening sentence's finding."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "say the author's stand, then match",
+      "steps": [
+        "The author asks whether the duty to rescue should be law, and lists what backers must first show: that it is legitimate, can be fairly enforced, and is worth its costs.",
+        "So such laws may be wanted but must pass tests first: choice 4."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out the faults",
+      "steps": [
+        "Choice 1 calls the European laws successful models, which is not said.",
+        "Choice 2 says everyone agrees on the duty, but the text says only a few feel it.",
+        "Choice 3 says the laws must be passed, which goes beyond the text and leaves out the test of costs.",
+        "Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The text names European countries as a lead, not as proven models."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The text says the duty is felt by a few, not by everyone."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The text sets hurdles, not a rule that passing two of them means the laws must be made."
+    }
+  ],
+  "check": "Choice 4 keeps the author's open stance and the tests the laws face; it adds nothing the text does not hold.",
+  "sure": "sure",
   "doubt": null
 }

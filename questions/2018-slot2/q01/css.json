@@ -1,19 +1,29 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of five sentences on bird song does not fit the other four.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences trace song from its start to the final species song; one is about what birds hear."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The set path of sentence 4 and the stages of sentence 5.",
+  "ways": [
+    "build the paragraph the links allow",
+    "name the topic and test each"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It is about the number of songs, which can seem off the topic of development."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "very near"
     }
   }
 }

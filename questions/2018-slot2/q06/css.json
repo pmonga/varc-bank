@@ -1,19 +1,40 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The main aim of the passage.",
+  "kind": "main-idea",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "The body of the passage gives reasons and a model for a young age of rings and moons."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The turn in paragraph 2 to the idea that rings and moons are new.",
+  "ways": [
+    "say what most paragraphs build",
+    "test each choice against the whole"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It echoes the opening paragraph's words on beauty and drama."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It names the right bodies and a time, but turns the claim round."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The orbit simulation is described at length at the end."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

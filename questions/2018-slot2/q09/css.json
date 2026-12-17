@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the evidence of snail eating supports.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      4,
+      5
+    ],
+    "in_our_words": "Since people ate such snails, the seafarers may have taken them along as food."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The second of the two boat accounts in paragraph 5.",
+  "ways": [
+    "follow the eating evidence to its use",
+    "strike out what eating does not show"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is the other half of paragraph 5's answer, sitting right beside the food account."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It mixes the dates and route given near the eating evidence."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Rivers and the sea as old trade routes are named in the last quote."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

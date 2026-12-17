@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which change would make the forest work worse.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "Forests gain from trees trained on different data and on the hardest cases."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The line on training trees on cases the forest gets wrong.",
+  "ways": [
+    "apply how the forest gains diversity",
+    "strike out what keeps or adds variety"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Doubling sounds like a change that could unsettle a forest."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Same as choice 1, with ensembles in place of trees."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It names easy cases too, so it looks close to choice 2."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

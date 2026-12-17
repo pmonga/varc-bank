@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "hit the premise",
+      "steps": [
+        "The argument rests on ranking by common tests making teams alike.",
+        "If top scorers each bring many views, a team of them would be diverse.",
+        "That removes the ground of the argument: choice 3."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "weigh each condition",
+      "steps": [
+        "Choice 1 costs diverse teams time but does not show ranked teams do better.",
+        "Choice 2 is about a better algorithm, which says nothing on teams.",
+        "Choice 4 makes tests harder, but the passage says no test can capture a field.",
+        "Choice 3 stands."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Slow and quarrelsome diverse teams may still solve better; it weakens a little, it does not invalidate."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The forest is a picture of the value of diversity; a better algorithm does not touch the claim."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage says no test can rank people in a deep field; harder tests do not answer that."
+    }
+  ],
+  "check": "With choice 3 true, hiring top scorers would give the variety the author wants, so the case against meritocracy fails.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "say what most paragraphs build",
+      "steps": [
+        "Paragraphs 2 to 5 each give grounds for thinking the rings and inner moons are young.",
+        "Paragraph 1 is a lead-in on beauty.",
+        "So the aim is to give evidence that they are recent: choice 3."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "test each choice against the whole",
+      "steps": [
+        "Choice 1 fits only the opening paragraph.",
+        "Choice 2 says the reverse of the passage.",
+        "Choice 4 uses the orbit method but the orbits are a means, not the aim.",
+        "Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Only the opening paragraph speaks of beauty; the rest argues for youth."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The passage argues the reverse: they are new."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Orbits are a tool used in the last paragraph to date the moons, not the passage's aim."
+    }
+  ],
+  "check": "Each paragraph after the first adds a reason or a test for a young age, which matches choice 3.",
+  "sure": "sure",
   "doubt": null
 }

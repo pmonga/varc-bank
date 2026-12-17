@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read the image",
+      "steps": [
+        "A plaster on a dead body treats a surface while the real trouble is past such help.",
+        "The title is given to a study of time clocks to make nurses attend.",
+        "So the monitoring was a shallow fix for a deep problem: choice 4."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-figurative-language",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out what the passage does not say",
+      "steps": [
+        "Choices 1, 2 and 3 bring in equipment, funding and training, which the passage does not discuss.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The study was about getting nurses to attend; equipment is not discussed."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Better funding is not mentioned."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Training is not the issue; the passage points to motivation."
+    }
+  ],
+  "check": "The line after the title says e-governance fails when the issue is people's motivation, which is what a surface fix misses.",
+  "sure": "sure",
   "doubt": null
 }

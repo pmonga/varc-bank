@@ -1,19 +1,40 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which claim cannot be drawn from the passage.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "One moon is called the best hope for life, so a claim that none ever suited life is against the passage."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The word EXCEPT, then the moon named as a site to seek life.",
+  "ways": [
+    "find the one the passage goes against",
+    "tick off the ones that follow"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The figure of a hundred million years makes a student check the date and doubt it."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It sounds backwards at first, since one may think more mass would darken more."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It rests on a theory, not a proof, so a strict student may think it cannot be concluded."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

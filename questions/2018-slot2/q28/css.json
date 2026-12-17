@@ -1,19 +1,29 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on work, automation and the social contract.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The industrial age had institutions that helped; the smart age's basic income cannot; the threat follows; new institutions answer it."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The however of sentence 1, set against the era of sentence 2.",
+  "ways": [
+    "find what each needs before it",
+    "try each order that moves one sentence"
+  ],
+  "traps": [
+    {
+      "choice": "2143",
+      "why_tempting": "Sentence 4 reads as the direct answer to sentence 1's failed income."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 5,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2143",
+      "closeness": "very near"
     }
   }
 }

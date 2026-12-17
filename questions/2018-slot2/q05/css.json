@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which belief the mission's data went against.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "Bodies were thought to date from the start; the data suggests rings and some moons are new."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The opening line of paragraph 2 on what big bodies are thought to be.",
+  "ways": [
+    "find the old view the data upsets",
+    "strike out what the data backs or never touches"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The forming of new bodies from old is a main theme, so it looks like the point in play."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The dinosaur dating mixes Earth's past with the rings' age."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The ice share is a figure from the mission, so it sounds like what the data was about."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "far"
     }
   }
 }

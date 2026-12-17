@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "deny the core claim",
+      "steps": [
+        "The main argument is that giving providers autonomy with accountability improves services.",
+        "If empowering them made them complacent and led to rigged results, that would cut against it.",
+        "Choice 3."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "weigh each",
+      "steps": [
+        "Choice 1 supports the argument.",
+        "Choice 2 is close to a finding the passage reports, with sectors switched, and does not touch the core.",
+        "Choice 4 is a kind of surveillance the author already doubts.",
+        "Choice 3 stands."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "More work ethic from autonomy backs the argument."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Skill levels by sector do not bear on autonomy and accountability."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Exercising more surveillance is not a result; it shows nothing against the argument."
+    }
+  ],
+  "check": "Choice 3 is the outcome the author's answer assumes will not happen, so it undermines it.",
+  "sure": "sure",
   "doubt": null
 }

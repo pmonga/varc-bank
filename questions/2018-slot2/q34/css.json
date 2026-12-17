@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What would undermine the main argument.",
+  "kind": "strengthen-weaken",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      4,
+      5
+    ],
+    "in_our_words": "The author's answer is autonomy for providers with accountability for results."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The answer named at the opening of paragraph 5.",
+  "ways": [
+    "deny the core claim",
+    "weigh each"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is about autonomy, the key word of the argument."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It reverses a finding of paragraph 3, so it looks like a challenge."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Surveillance is what the author argues against, so more of it seems to matter."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "far"
     }
   }
 }

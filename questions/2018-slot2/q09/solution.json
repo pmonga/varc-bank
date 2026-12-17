@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "follow the eating evidence to its use",
+      "steps": [
+        "Paragraph 4 says people ate such snails before farming.",
+        "Paragraph 5 says the snails may have been carried on purpose as food.",
+        "That is what the eating evidence supports: choice 4."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out what eating does not show",
+      "steps": [
+        "Choice 1 is about snails riding by accident, which eating does not show.",
+        "Choice 2 is about the date and route of travel, and choice 3 is about trade in snails; eating shows neither.",
+        "Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Riding by accident on boat floors needs no eating; that evidence points to deliberate carrying."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "When and where people travelled comes from other evidence, not from what they ate."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage speaks of trade routes, not of a trade in the snails themselves."
+    }
+  ],
+  "check": "Paragraph 5's second account, snails carried as a food source, rests on the eating evidence.",
+  "sure": "sure",
   "doubt": null
 }

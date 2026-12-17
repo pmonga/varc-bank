@@ -1,8 +1,58 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "build the paragraph the links allow",
+      "steps": [
+        "Sentence 3 gives sleep as easily broken by worries; 5 names a new threat to rest, new against those old ones.",
+        "Sentence 4's such apps points to 5's sleep-tracking apps and explains their market.",
+        "Sentence 2 goes further with even: tracking sleep has its own disorder now.",
+        "Sentence 1 widens to tracking of diet and digestion; nothing needs it: 1."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "name the topic and test each",
+      "steps": [
+        "The topic is how sleep apps harm sleep.",
+        "Sentences 2, 3, 4 and 5 each bear on sleep and its trackers.",
+        "Sentence 1 is about tracking in general, much of it not sleep: 1."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It names the disorder that the apps bring, the paragraph's point."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It sets up the old threats that 5's new threat stands against."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Its pointing phrase needs 5's apps, and it explains their market."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It names the new threat the paragraph is about."
+    }
+  ],
+  "check": "3-5-4-2 reads whole on sleep and its trackers; 1 adds diet and digestion, which none of the four needs.",
+  "sure": "sure",
   "doubt": null
 }

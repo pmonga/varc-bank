@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the study's title suggests in context.",
+  "kind": "meaning-in-context",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "High-tech clocks were a shallow fix; what was wrong lay in the nurses' will to work."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The title itself, read with the line that follows it.",
+  "ways": [
+    "read the image",
+    "strike out what the passage does not say"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Attendance and clinics are both in the study."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It has a correct half: the monitoring did not help."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Paragraph 3 talks about skills of providers."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

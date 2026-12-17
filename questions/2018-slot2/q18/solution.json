@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "say what the text builds, then match",
+      "steps": [
+        "The text says early hopes were premature: no steady link was found, the data were short-term and cross-sectional, and class could not be separated out.",
+        "So weaknesses in the studies stop any link from being drawn: choice 2."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out the faults",
+      "steps": [
+        "Choice 1 asserts a direct link, which the text does not.",
+        "Choice 3 is one detail, and names variables the text does not list.",
+        "Choice 4 says later work proved there is no link, but the text only says none was found.",
+        "Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The text never says a direct relation exists."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The tie to class is one point, and the list of variables is not in the text."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Failing to find a link is not proving there is none; the text's stress is on why it could not be tested."
+    }
+  ],
+  "check": "Choice 2 covers the failure to find a link and the reasons for it, and adds nothing.",
+  "sure": "sure",
   "doubt": null
 }

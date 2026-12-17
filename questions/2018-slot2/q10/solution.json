@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find the reason given beside the rejection",
+      "steps": [
+        "Paragraph 2 rejects convergent evolution and names its reason in the same line: the two groups are alike in their genes.",
+        "No genetic variation between the two groups is that likeness.",
+        "Choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the idea itself and the other test",
+      "steps": [
+        "Choice 1 is convergent evolution itself, not what rules it out.",
+        "Choice 3 is the reason given against the wide-spread idea, not against convergence.",
+        "Choices 2 and 4 remain; 2 matches the reason the passage gives, 4 the finding of paragraph 1."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "This describes convergent evolution itself; it cannot be what rules it out."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The lack of the same type in Britain and elsewhere is used against a natural spread, not against convergence."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The shared lineage is the opening finding; the reason the author gives at this point is the genetic likeness between the two groups."
+    }
+  ],
+  "check": "Read choice 2 into paragraph 2's rejection: genes that do not vary between the groups are what make a twice-made trait unlikely.",
+  "sure": "not sure",
+  "doubt": "Rival choice 4: the distinct lineage shared by the two places also shows the two groups are one stock, which rules out a trait arising twice by chance. Our answer holds to paragraph 2, which names the genetic likeness between the two groups as the reason; choice 2 says that likeness, while choice 4 restates the opening finding."
 }

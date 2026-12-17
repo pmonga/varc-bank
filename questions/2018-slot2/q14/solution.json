@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "match the three harms named",
+      "steps": [
+        "The passage names gaming, goal displacement and short-termism.",
+        "Choices 1, 3 and 4 are those three in other words.",
+        "Choice 2, better cooperation, is not a harm named: it is the answer."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "see the positive one",
+      "steps": [
+        "Every effect the passage names is negative.",
+        "Only choice 2 is a good outcome.",
+        "Choice 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "This is gaming, the effect paragraph 2 names."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "This is goal displacement, named in paragraph 3."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "This is short-termism, named in paragraph 4."
+    }
+  ],
+  "check": "Nothing in the passage says metrics improve cooperation or long-run results.",
+  "sure": "sure",
   "doubt": null
 }

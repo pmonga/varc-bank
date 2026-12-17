@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What makes the author reject convergent evolution.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "The two groups are too alike in their genes for the trait to have arisen twice by chance."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The clause after the dash in paragraph 2 that rules out convergence.",
+  "ways": [
+    "find the reason given beside the rejection",
+    "strike out the idea itself and the other test"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It repeats the words that define convergence."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is a genetic finding stated in the same paragraph, but for the other idea."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A distinct shared lineage does show one stock, so it can seem the reason."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "very near"
     }
   }
 }

@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the view the author rejects",
+      "steps": [
+        "Turn the stem: seek the one that is not a reason the author gives.",
+        "Picking the best person from each field is the believers' answer, which paragraph 2 rejects.",
+        "Choice 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "tick off the author's reasons",
+      "steps": [
+        "Choice 2: diversity and context drive breakthroughs: the author's.",
+        "Choice 3: complex problems need mixed skills: the author's.",
+        "Choice 4: no test can capture a field: the author's.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Paragraphs 2 and 4 say context sets the right hire and homogeneity stops breakthroughs."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 1 opens on complex problems needing many kinds of knowledge."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 2 says no test can rank people within a deep field."
+    }
+  ],
+  "check": "Choice 1 is the reply of meritocracy's believers, which the author calls flawed.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why the neuroscience example is given.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "Each field is so deep that no test can rank its experts; neuroscience shows it."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The general claim about each field just before the example.",
+  "ways": [
+    "read the claim the example serves",
+    "strike out the reversal and the exception"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Narrow fields sound easier to judge, which seems sensible."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The example is about neuroscience alone, so it can seem singled out."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Oncologists and biostatisticians are named nearby."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

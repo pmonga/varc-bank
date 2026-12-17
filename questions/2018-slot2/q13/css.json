@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the police and surgeon cases are meant to show.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "The two cases show professionals gaming the measures in ways that hurt those they serve."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The line on gaming that opens the two cases.",
+  "ways": [
+    "say what the two cases show",
+    "strike out the too vague and the too far"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is true of the cases and uses neutral words a cautious student likes."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Both cases are public roles, which seems to suggest a policy."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The surgeon case ends on who suffers."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

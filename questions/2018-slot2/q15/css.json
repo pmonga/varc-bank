@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which addition would deepen the argument least.",
+  "kind": "strengthen-weaken",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "The argument already has gaming examples; more of them repeat rather than deepen."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The word least, and the cases already in paragraph 2.",
+  "ways": [
+    "ask what the passage already has",
+    "weigh what each would add"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The passage argues against metrics, so weighing judgment can seem off its track."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The passage is about harms, so the causes of popularity can seem a side issue."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "A case study sounds like mere more data."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

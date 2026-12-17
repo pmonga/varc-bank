@@ -1,19 +1,29 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on business leaders who prefer showy good works to real change.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Sentence 3 names the group; 2 and 1 say how they avoid change; 4 sums up the sacrifice they dodge."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The only sentence that names the people the others point to.",
+  "ways": [
+    "find what each needs before it",
+    "try each order that moves one sentence"
+  ],
+  "traps": [
+    {
+      "choice": "3124",
+      "why_tempting": "Sentence 1 echoes the preference shape of 3's dieter, so it seems to belong right after it."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3124",
+      "closeness": "very near"
     }
   }
 }

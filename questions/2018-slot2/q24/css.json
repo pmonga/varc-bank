@@ -1,19 +1,29 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on self-management for people with long-term illness.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Control leads to self-management, which is defined, and then support for it is named."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The wish for control in sentence 2, which 3 takes up.",
+  "ways": [
+    "find what each needs before it",
+    "try each order that moves one sentence"
+  ],
+  "traps": [
+    {
+      "choice": "2341",
+      "why_tempting": "Support for self-management can look like the next step after 3, before any definition."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 5,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2341",
+      "closeness": "near"
     }
   }
 }

@@ -1,8 +1,58 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "3",
+  "ways": [
+    {
+      "name": "build the paragraph the links allow",
+      "steps": [
+        "Sentence 1 opens the topic: what is now known about how bird song develops.",
+        "Sentence 4 gives the general claim: every kind follows one set path to its final song; sentence 5 is its case, the stages of that path.",
+        "Sentence 2 follows 5: the species song that 5 ends on is then shown to vary, one song for some kinds, many for others.",
+        "Sentence 3 is on what a bird hears; nothing before or after it needs it, so it is the odd one: 3."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "name the topic and test each",
+      "steps": [
+        "The topic is the growth of song to its final form.",
+        "Sentences 1, 4 and 5 are about that path; 2 is about the final song it reaches.",
+        "Sentence 3 is about the sounds that matter most to birds, a matter of hearing, not of the path: 3."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It opens the topic that the others develop."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It tells what the species song reached at the end of the path looks like."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It is the general claim of a fixed path that 5 spells out."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It gives the stages of the path that 4 names."
+    }
+  ],
+  "check": "1-4-5-2 reads as one run from the topic to the path to the final song; 3 left out loses nothing.",
+  "sure": "not sure",
+  "doubt": "Rival sentence 2: it is about how many songs a kind of bird has, not how the song grows, so it too can look like a side topic; then 1-4-5-3 reads with the hearing of other birds as how the young bird learns. Our answer holds that 2 picks up the species song that 5 ends on, while 3 brings in a new topic, the sounds a bird hears, that no other sentence prepares or needs."
 }

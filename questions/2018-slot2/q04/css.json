@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the laundry image is used to explain.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "Rings left in a haze of dark dust get dirty, as washing does near a chimney."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The line on comet dust being dark, just before the image.",
+  "ways": [
+    "read the image where it stands",
+    "strike out what the image does not touch"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Mass is spoken of in the next line, so a student may tie the image to it."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Rings and moons are the passage's subject, so a gap sounds possible."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Absorbing dust is in the passage, and a planet's atmosphere sounds like a fit."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "far"
     }
   }
 }

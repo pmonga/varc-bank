@@ -1,19 +1,29 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of five sentences on preparing for disasters does not fit the other four.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences run from changing weather to a call to prepare; one turns to planning more cities."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The if-or-when line of sentence 5 and the even-if of sentence 2.",
+  "ways": [
+    "build the paragraph the links allow",
+    "name the topic and test each"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "It is a bare statistic among claims and calls to act."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "very near"
     }
   }
 }

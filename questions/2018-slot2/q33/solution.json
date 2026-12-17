@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "follow the passage to its answer",
+      "steps": [
+        "Paragraphs 1 to 4 show technology and control failing in services that rest on people.",
+        "Paragraphs 5 and 6 give the answer: autonomy with accountability.",
+        "So the aim is to argue that such services improve with independence and accountability: choice 1."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the parts and the twist",
+      "steps": [
+        "Choice 2 is one study only.",
+        "Choice 3 is a critique the passage does not make of the state as such.",
+        "Choice 4 narrows to education and to a survey of strategies.",
+        "Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The nurses are one study in paragraph 2, a part taken for the whole."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage criticises top-down tools, not the state's being involved at all."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage covers many services, and argues for one answer rather than surveying strategies."
+    }
+  ],
+  "check": "The passage turns on paragraph 5's answer, and paragraph 6 backs it; choice 1 names it.",
+  "sure": "sure",
   "doubt": null
 }

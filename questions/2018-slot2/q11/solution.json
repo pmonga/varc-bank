@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the one that is not evidence for boats",
+      "steps": [
+        "Turn the stem: seek the item that does not back the sea-travel account.",
+        "Convergent evolution was ruled out, and if true it would make human carrying needless.",
+        "Choice 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "tick off the three that support it",
+      "steps": [
+        "Choice 1: snails in Ireland appear when people arrive: support.",
+        "Choice 2: sea trade between the two lands: support.",
+        "Choice 3: no variety in the genes, so a quick mass move: support.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The matching dates of people and snails in Ireland back human carrying."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Old sea trade between the two lands is a route for carrying."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "No variation means the snails were moved in bulk quickly, which fits boats."
+    }
+  ],
+  "check": "Choices 1 to 3 each appear in paragraphs 3 and 4 as grounds for the boat account; choice 4 is an idea the passage threw out.",
+  "sure": "sure",
   "doubt": null
 }

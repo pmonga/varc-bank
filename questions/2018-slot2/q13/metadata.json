@@ -2,7 +2,7 @@
   "id": "2018-s2-q13",
   "section": "VARC",
   "area": "RC",
-  "kind": null,
+  "kind": "purpose-of-part",
   "source": {
     "exam": "CAT",
     "year": 2018,
@@ -17,8 +17,15 @@
     "official": false,
     "agrees_with_ours": null
   },
-  "status": "draft",
-  "review": [],
+  "status": "solved",
+  "review": [
+    {
+      "by": "agent",
+      "note": "0066",
+      "what": "first blind solve",
+      "on": "2026-12-17"
+    }
+  ],
   "made": "taken as it is",
   "created": "2026-12-17",
   "updated": "2026-12-17",

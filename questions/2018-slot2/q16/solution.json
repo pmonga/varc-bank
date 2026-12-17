@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "say what the parts add up to",
+      "steps": [
+        "Paragraph 1 names the trend; paragraphs 2 to 4 list how it turns people away from the real goals.",
+        "So the main idea is that judging by metrics can misguide an organisation: choice 2."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the part and the plain fact",
+      "steps": [
+        "Choice 3 is only the last harm; choice 4 is only the opening fact without the critique.",
+        "Choice 1 speaks of precision and cost, which the passage does not.",
+        "Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Precision and cost are not what the passage is about; it doubts metrics as such."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Short-termism is one harm among three, a part taken for the whole."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "That is the trend the passage starts from, not the point it makes about it."
+    }
+  ],
+  "check": "Each harm named works against the organisation's larger goals, which is choice 2.",
+  "sure": "sure",
   "doubt": null
 }
