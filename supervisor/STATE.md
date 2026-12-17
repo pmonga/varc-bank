@@ -1,5 +1,18 @@
 # The supervisor's state
 
+**Written:** Thu 17 Dec 2026, 22:41 IST, round 47.
+
+- **Head of `main` last reviewed:** `f5ba396` (0053). Unchanged since round 46. **0053 report read whole: matches my count** (420 of 472 validated: 366 sure, 54 not sure; 5 agrees left solved, the re-solved 2025 ones; 43 differ; 4 no key; tests 196→202, the 7 that failed before the code named). Its 54 ids agree with the not-sure agrees I counted. Nothing it asks.
+- **Sent round 47:** nothing (queue holds five).
+- **Queue (round 47):** 0054 (running since 22:32 IST), 0055, 0056, 0057, 0058.
+- **On 0054–0058 merge look for:** as round 44 below (unchanged). 0054 is the first differs re-read under the guard: check each "persuaded" names a thing in the passage, not the key; read all 10, my answer first.
+- **Next notes:** as round 44 below, plus 2019 differs (2019-1 q09 q20) after 2020's.
+- **Open with the owner:** none of mine.
+
+## Earlier rounds
+
+- **Round 46 (22:40 IST):**
+
 **Written:** Thu 17 Dec 2026, 22:40 IST, round 46.
 
 - **Head of `main` last reviewed:** `f5ba396` (0053 merged; its report not yet in). **0052 `06865c9`: sound. 0053 `f5ba396`: sound on its diff and counts; read its report next round.**
@@ -15,8 +28,6 @@
 - **On 0054–0058 merge look for:** as round 44 below (unchanged).
 - **Next notes:** as round 44 below, plus 2019 differs (2019-1 q09 q20) after 2020's.
 - **Open with the owner:** none of mine.
-
-## Earlier rounds
 
 - **Round 45 (22:28 IST):**
 
