@@ -164,10 +164,10 @@
     },
     {
       "id": "2020-s3-q23",
-      "ours": "1",
+      "ours": "3",
       "sure": "not sure",
       "key": "3",
-      "result": "differ"
+      "result": "agree"
     },
     {
       "id": "2020-s3-q24",
@@ -193,8 +193,8 @@
   ],
   "totals": {
     "questions": 26,
-    "agree": 23,
-    "differ": 1,
+    "agree": 24,
+    "differ": 0,
     "no_key": 2,
     "sure": {
       "questions": 20,
@@ -204,8 +204,8 @@
     },
     "not_sure": {
       "questions": 6,
-      "agree": 5,
-      "differ": 1,
+      "agree": 6,
+      "differ": 0,
       "no_key": 0
     },
     "first_site": {
