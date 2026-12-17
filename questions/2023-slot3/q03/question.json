@@ -1,0 +1,30 @@
+{
+  "id": "2023-s3-q03",
+  "year": 2023,
+  "slot": 3,
+  "number": 3,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the romantics, aesthetics:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "should be confined to a specific domain separate from the practical and theoretical aspects of life."
+    },
+    {
+      "id": "2",
+      "text": "is primarily the concern of philosophers and artists, rather than of ordinary people."
+    },
+    {
+      "id": "3",
+      "text": "is widely considered to be irrelevant to human existence."
+    },
+    {
+      "id": "4",
+      "text": "permeates all aspects of human life, philosophical and mundane."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s3-p1",
+  "from": "past_papers/read/cracku/2023/slot3/varc/q003.json"
+}

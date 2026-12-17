@@ -1,0 +1,39 @@
+{
+  "subject": "Laws by which countries keep their antiquities at home, and the claim that strict versions of them cut the number of new archaeological finds.",
+  "kind_of_writing": "An opinion piece by a researcher, built on a survey of his own, with a case to close.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Opens with recent returns of looted pieces by big museums and an auction house."
+    },
+    {
+      "paragraphs": [
+        2,
+        3
+      ],
+      "what_it_does": "Explains what such laws do and why most experts praise them: they answer a past in which Western museums took antiquities from poor countries by any means."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Gives the author's survey: in most countries far fewer sites are found once such a law is passed."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Gives the likely cause, that foreign bodies lose the reason to dig, and draws the advice: poorer countries should narrow, not scrap, their laws, to gain the tourism and pride new finds bring."
+    },
+    {
+      "paragraphs": [
+        6,
+        7
+      ],
+      "what_it_does": "Closes with China: under its strict law its great find came by luck; after it dropped the law and opened to joint work, it put forward many more sites for the heritage list."
+    }
+  ],
+  "tone": "Argumentative but measured: it goes against the common view, leans on numbers, and keeps its advice moderate."
+}

@@ -1,0 +1,54 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "cut the link the claim needs",
+      "steps": [
+        "The central idea: strict laws mean fewer finds in poor countries, because foreign bodies lose the reason to pay for digs.",
+        "It rests on poor countries needing that foreign money to dig at all.",
+        "If an outside body pays for digs there anyway, finds go on under strict laws, and the case for narrowing them weakens: choice 3."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "strike the ones that leave it standing",
+      "steps": [
+        "Choice 1 is about rich source countries, which the author already grants can dig for themselves: no harm to the claim.",
+        "Choice 2 is about museums at home showing finds; it says nothing of who pays to find them.",
+        "Choice 4 is about apologies for the past; it does not touch new finds.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The author already grants that countries able to fund their own digs may still find sites; his claim is about poorer ones."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Where finds are shown does not touch whether they are found, which is the claim."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Apologies for old looting bear on no part of the link between strict laws and fewer finds."
+    }
+  ],
+  "check": "With outside funding for poor countries that does not ask for a share of the finds, strict laws need not cut discoveries: the claim's need for foreign incentive falls.",
+  "sure": "sure",
+  "doubt": null
+}

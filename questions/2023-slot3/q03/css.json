@@ -1,0 +1,37 @@
+{
+  "asks": "What the romantics held about aesthetics.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "Paragraph 2 says most romantics refused to fence aesthetics off, and held that art and beauty should shape the whole of life, for everyone."
+  },
+  "entry_point": "The phrase about the romantics' most typical commitment in paragraph 2.",
+  "ways": [
+    "go to the line named",
+    "strike the reversals"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Its words are close to the text's, but it is the view the romantics rejected."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The text does mention philosophical and artistic lives."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It plays on the word existence from the text."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "far"
+    }
+  }
+}

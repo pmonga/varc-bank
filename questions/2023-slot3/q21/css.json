@@ -1,0 +1,38 @@
+{
+  "asks": "Which is not, on the passage's account, a reason why climate policy fails.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4
+    ],
+    "in_our_words": "Paragraph 4 blames vested interest in oil, control of oil by a great power, and utilities blocking small-scale solar, and says other views are drowned out."
+  },
+  "entry_point": "The word NOT and the list of interests in paragraph 4.",
+  "ways": [
+    "find who causes the failure",
+    "tick the reasons given"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Greed is a harsher word than the text's, so it may seem not stated."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "International politics is broader than the text's examples."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is said across two paragraphs and in other words."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "far"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "go to the shared points",
+      "steps": [
+        "Paragraph 5 lists what Socrates shared with the book: knowing what you do not know, testing every premise, not trusting a speaker's standing.",
+        "Paragraph 6 adds reason as a moral virtue, named by the book and explored by the Greeks.",
+        "Choice 3, that step-by-step reasoning is the root of the greatest work, is held by neither: the author says such work often came in flashes, and Socrates credited dreams."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "tick the shared ones",
+      "steps": [
+        "Choice 1 is knowing gaps in one's knowledge and testing premises: paragraph 5.",
+        "Choice 2 is the moral side of reason: paragraph 6.",
+        "Choice 4 is judging an argument whoever makes it: paragraph 5.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 5 gives knowing what one does not know and examining premises as shared points."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 6 says the book names reason a moral virtue and the Greeks explored it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 5 gives not trusting a speaker's authority or charm as a shared point."
+    }
+  ],
+  "check": "Paragraph 5 sets sudden insight against step-by-step reasoning and has Socrates crediting dreams; neither side claims the primacy choice 3 states.",
+  "sure": "sure",
+  "doubt": null
+}

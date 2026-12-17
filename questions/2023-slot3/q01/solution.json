@@ -1,0 +1,54 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "name the shift",
+      "steps": [
+        "The text sets the old pressure to be perfect against the new one: then it meant fitting in, now it means standing out.",
+        "A summary must keep that the pressure is old and that its form has turned from fitting in to being different.",
+        "Choice 2 says just this."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike the faults",
+      "steps": [
+        "Choice 1 rests on the media and on people obeying ideals, and loses the change over time: out.",
+        "Choice 3 makes the pressure a cause of conflict, which the text does not claim: out.",
+        "Choice 4 says people will do anything for attention, far stronger than the text: out.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It keeps the media angle of the old era but drops the contrast between then and now, which is the point."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The text speaks of strain, not of conflict, and does not say the idea is hard to define."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It goes to an extreme the text never reaches and drops the change from conformity to standing out."
+    }
+  ],
+  "check": "Read choice 2 against the text: an old pressure, once to blend in, now to be distinctive for notice; nothing added.",
+  "sure": "sure",
+  "doubt": null
+}

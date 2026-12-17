@@ -1,0 +1,38 @@
+{
+  "asks": "What the book's opening account of the spice islands is mainly for.",
+  "kind": "purpose-of-part",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "Paragraph 1 says the opening case gives two points the book returns to: the destruction of native peoples and their understanding of the Earth, and the invasion of the Earth as a resource, which goes on today."
+  },
+  "entry_point": "The sentence naming the two points to which the book returns.",
+  "ways": [
+    "read what the case is for",
+    "strike the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The plantation mode is named in the text."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The book does push the start of the crisis back to colonial times."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The massacre and genocide are named."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

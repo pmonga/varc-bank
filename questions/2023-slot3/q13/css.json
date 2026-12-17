@@ -1,0 +1,37 @@
+{
+  "asks": "Which summary keeps the point of a text on wildlife returning to an island.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The text says that since pests left, burrowing birds have grown in number, and a loop of droppings, plant growth and shelter has remade the island."
+  },
+  "entry_point": "The remark about the birds that held on while pests were there: it sets the cause.",
+  "ways": [
+    "keep cause and result",
+    "strike the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It keeps the positive tone and mentions both birds and plants."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It names flowering plants, herbs and birds, all in the text."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Its word transformation is the text's own idea, and the fencing looks like protection."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "very near"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2023-s3-q22",
+  "year": 2023,
+  "slot": 3,
+  "number": 22,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following, if true, would make the reviewer’s choice of the pronoun “who” for Gaia inappropriate?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Modern western science discovers new evidence for the Earth being an inanimate object."
+    },
+    {
+      "id": "2",
+      "text": "There is a direct cause-effect relationship between human activities and global climate change."
+    },
+    {
+      "id": "3",
+      "text": "Ghosh’s book has a different title: “The Nutmeg’s Revenge”."
+    },
+    {
+      "id": "4",
+      "text": "Non-European societies have perceived the Earth as a non-living source of all resources."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s3-p4",
+  "from": "past_papers/read/cracku/2023/slot3/varc/q022.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2023-s3-q08",
+  "year": 2023,
+  "slot": 3,
+  "number": 8,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements best expresses the paradox of patrimony laws?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "They were aimed at protecting cultural property, but instead reduced business for auctioneers like Sotheby’s."
+    },
+    {
+      "id": "2",
+      "text": "They were intended to protect cultural property, but instead resulted in the neglect of historical sites."
+    },
+    {
+      "id": "3",
+      "text": "They were intended to protect cultural property, but instead resulted in the withholding of national treasure from museums."
+    },
+    {
+      "id": "4",
+      "text": "They were aimed at protecting cultural property, but instead reduced new archaeological discoveries."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s3-p2",
+  "from": "past_papers/read/cracku/2023/slot3/varc/q008.json"
+}

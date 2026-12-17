@@ -1,0 +1,30 @@
+{
+  "id": "2023-s3-q18",
+  "year": 2023,
+  "slot": 3,
+  "number": 18,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author mentions Kekulé’s discovery of the structure of benzene and Mozart’s symphonies to illustrate the point that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "great innovations across various fields can stem from flashes of intuition and are not always propelled by logical thinking."
+    },
+    {
+      "id": "2",
+      "text": "Pinker’s conclusions on sequential reasoning are belied by European achievements which, in the past, were more rooted in unconscious bursts of genius."
+    },
+    {
+      "id": "3",
+      "text": "it is not just the creative arts, but also scientific fields that have benefitted from flashes of creativity."
+    },
+    {
+      "id": "4",
+      "text": "unlike the sciences, human achievements in other fields are a mix of logical reasoning and spontaneous epiphanies."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s3-p3",
+  "from": "past_papers/read/cracku/2023/slot3/varc/q018.json"
+}

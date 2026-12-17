@@ -1,0 +1,30 @@
+{
+  "id": "2023-s3-q16",
+  "year": 2023,
+  "slot": 3,
+  "number": 16,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the author, for Pinker as well as the ancient Greek philosophers, rational thinking involves all of the following EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "an awareness of underlying assumptions in an argument and gaps in one’s own knowledge"
+    },
+    {
+      "id": "2",
+      "text": "the belief that the ability to reason logically encompasses an ethical and moral dimension."
+    },
+    {
+      "id": "3",
+      "text": "the primacy of conscious sequential reasoning as the basis for seminal human achievements."
+    },
+    {
+      "id": "4",
+      "text": "arriving at independent conclusions irrespective of who is presenting the argument."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s3-p3",
+  "from": "past_papers/read/cracku/2023/slot3/varc/q016.json"
+}

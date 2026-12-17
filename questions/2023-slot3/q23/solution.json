@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "test each against the review",
+      "steps": [
+        "Turn the stem round: find the one the review does not support.",
+        "Paragraph 3 says the colonisers and their backers across the disciplines ruled the world's thinking, the same thinking that treats the Earth as inert.",
+        "So academic discourse has not always raised awareness of the environment; choice 4 cannot be inferred."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "tick the inferable ones",
+      "steps": [
+        "Choice 1: the book dates the crisis to colonial conquest: paragraph 1.",
+        "Choice 2: the view of nature as a resource came with colonists and lasts today: paragraph 1.",
+        "Choice 3: the review prizes non-European views of the Earth that the talks ignore: paragraphs 2 and 4.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 1 says the book takes the crisis back to the start of colonialism."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 1 says the colonists' view of nature as a resource to exploit continues to the present."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraphs 2 and 4 present non-European views of the Earth as worth hearing, and lament that the talks ignore them."
+    }
+  ],
+  "check": "The always in choice 4 clashes with paragraph 3, where the disciplines largely backed the coloniser's view.",
+  "sure": "sure",
+  "doubt": null
+}

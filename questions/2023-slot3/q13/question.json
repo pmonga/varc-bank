@@ -1,0 +1,30 @@
+{
+  "id": "2023-s3-q13",
+  "year": 2023,
+  "slot": 3,
+  "number": 13,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nGradually, life for the island’s birds is improving. Antarctic prions and white-headed petrels, which also nest in burrows, had managed to cling on in some sites while pests were on the island. Their numbers are now increasing. “It’s fantastic and so exciting,” Shaw says. As birds return to breed, they also poo. This adds nutrients to the soil, which in turn helps the plants to grow back stronger. Tall plants then help burrowing birds hide from predatory skuas. “It’s this wonderful feedback loop,” Shaw says. Today, the “pretty paddock” that Houghton first experienced has been transformed. “The tussock is over your head, and you’re dodging all these penguin tunnels,” she says. The orchids and tiny herb that had been protected by fencing have started turning up all over the place.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "There is an increasing number of predatory birds and plants on the island despite the presence of pests which is a positive development."
+    },
+    {
+      "id": "2",
+      "text": "In the absence of pests, life on the island is now protected, and there has been a revival of a variety of birds and plants."
+    },
+    {
+      "id": "3",
+      "text": "Flowering plants, herbs and birds are now being protected on this wonderful Antarctic island."
+    },
+    {
+      "id": "4",
+      "text": "There is a huge positive transformation of the ecosystem of the island when brought under environmental protection."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2023/slot3/varc/q013.json"
+}

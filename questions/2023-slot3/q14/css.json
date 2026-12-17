@@ -1,0 +1,41 @@
+{
+  "asks": "Which of five sentences on hiring does not belong with the other four.",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences track the move from hard to soft skills in hiring; one speaks instead of dropping the idea of a single perfect hire."
+  },
+  "entry_point": "The words soft skills and hard skills, shared by four of the five.",
+  "ways": [
+    "build the four",
+    "name the topic and test each"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It opens with although, so it can look like it needs something before it."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Its now can look loose without the right sentence before it."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It looks like a step back from the main claim."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "It brings in a named outside voice and a new cause."
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "5",
+      "closeness": "near"
+    }
+  }
+}

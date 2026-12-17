@@ -1,0 +1,59 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "build the four",
+      "steps": [
+        "Sentence 4 opens: the last speaker of an old language has died.",
+        "Sentence 3 names the language and gives its roots.",
+        "Sentence 1 names the speaker as the last one fluent in it.",
+        "Sentence 5 closes: she spent her last years with no one to speak it with.",
+        "Sentence 2 is about the falling population under colonial rule, not the language and its last speaker: odd."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "name the topic and test each",
+      "steps": [
+        "The topic is the death of the last speaker and so of a language.",
+        "Sentences 4, 3, 1 and 5 each speak of the language or its last speaker.",
+        "Sentence 2 turns to the island people's numbers and the colonial prison: odd."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It names the last fluent speaker, the centre of the paragraph."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It names the language that sentence 4 only calls ancient, and gives its age."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It opens the paragraph with the news itself."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It closes on her loneliness in her own tongue, which needs sentence 1 before it."
+    }
+  ],
+  "check": "Read 4, 3, 1, 5: the news, the language, its speaker, her last years. Sentence 2 adds population history that none of them needs.",
+  "sure": "sure",
+  "doubt": null
+}

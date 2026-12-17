@@ -1,0 +1,30 @@
+{
+  "id": "2023-s3-q11",
+  "year": 2023,
+  "slot": 3,
+  "number": 11,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "From the passage we can infer that the author is likely to advise poor, but archaeologically-rich source countries to do all of the following, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "fund institutes in other countries to undertake archaeological exploration in the source country reaping the benefits of cutting-edge techniques."
+    },
+    {
+      "id": "2",
+      "text": "allow foreign countries to analyse and exhibit the archaeological finds made in the source country."
+    },
+    {
+      "id": "3",
+      "text": "to find ways to motivate other countries to finance archaeological explorations in their country."
+    },
+    {
+      "id": "4",
+      "text": "adopt China’s strategy of dropping its cultural property laws and carrying out archaeological research through international collaboration."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s3-p2",
+  "from": "past_papers/read/cracku/2023/slot3/varc/q011.json"
+}

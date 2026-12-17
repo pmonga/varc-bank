@@ -1,0 +1,29 @@
+{
+  "asks": "The order of four sentences on recovering materials from discarded electronics.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Sentence 3 sets the problem; 1 points back to it; 4 and 2 both open on the scientist, the plan first, then its working."
+  },
+  "entry_point": "The phrase this problem in sentence 1, which needs sentence 3 before it.",
+  "ways": [
+    "pairs by pointing words",
+    "problem, person, plan, detail"
+  ],
+  "traps": [
+    {
+      "choice": "3124",
+      "why_tempting": "Sentences 2 and 4 both open on her, so either looks able to follow 1."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "3124",
+      "closeness": "near"
+    }
+  }
+}

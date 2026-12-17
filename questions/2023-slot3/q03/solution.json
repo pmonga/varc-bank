@@ -1,0 +1,52 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "go to the line named",
+      "steps": [
+        "Paragraph 2 gives the romantics' core commitment.",
+        "Art and beauty should shape every part of life, for ordinary people as well as for thinkers and artists.",
+        "Choice 4 says this."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike the reversals",
+      "steps": [
+        "Choice 1 is the view the romantics rejected: out.",
+        "Choice 2 leaves out ordinary people, whom the text puts in: out.",
+        "Choice 3 calls it irrelevant, the reverse of fundamental: out.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It states the narrow view that the romantics turned down."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The text says beauty and art belong in the lives of ordinary people too."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The text calls them fundamental to human existence, the opposite."
+    }
+  ],
+  "check": "Paragraph 2: the romantics wanted art and beauty to shape all of life, thinkers and ordinary people alike; choice 4 matches.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,38 @@
+{
+  "asks": "For what reason the reviewer agrees with the book on the worth of logical reasoning.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      4
+    ],
+    "in_our_words": "Paragraph 4 grants that skill in step-by-step reasoning carries over to many real problems and improves decisions in practical fields."
+  },
+  "entry_point": "The praise of real-world use in paragraph 4.",
+  "ways": [
+    "go to the grant",
+    "strike the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Paragraph 6 links reason and morality."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Paragraph 2 does say the media point would help, and the reviewer calls it reasonable."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Paragraph 2 praises the part on statistics."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

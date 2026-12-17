@@ -1,0 +1,45 @@
+{
+  "answer": "3142",
+  "ways": [
+    {
+      "name": "pairs by pointing words",
+      "steps": [
+        "Sentence 3 states the problem, that much waste of this kind is not recovered; it names no one and points back to nothing, so it opens.",
+        "Sentence 1 speaks of a way to solve this problem, so it follows 3, and it names the scientist.",
+        "Sentence 4 opens on she and gives her plan of small factories, so it follows 1.",
+        "Sentence 2 spells out how her plan would work, step by step, so it follows 4 and closes."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "problem, person, plan, detail",
+      "steps": [
+        "Find the frame: a problem, a person with an answer, her plan, then how it works.",
+        "The problem is 3; the person is 1; the plan is 4; the working of it is 2.",
+        "So the order is 3, 1, 4, 2."
+      ],
+      "skills": [
+        "S-order-sentences"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3124",
+      "why_wrong": "Sentence 2 opens on her vision of the process before 4 has named the factories it runs in; 4 then comes too late."
+    }
+  ],
+  "check": "Read in order: the problem, the scientist who has an answer, her plan of small factories, and how they would work. Every pointing word has its object before it.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the contrast",
+      "steps": [
+        "The sentence says that in theory an argument can be taken alone, cut off from its use.",
+        "The sentence after gap 3 opens with but and says much is gained by looking at arguments as they occur in real talk.",
+        "That but needs the abstract view just before it, so the sentence goes in gap 3, which is choice 4."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "test each gap",
+      "steps": [
+        "Gap 1: nothing comes before it to show why abstraction is needed, and the definitions after it do not pick it up.",
+        "Gap 2: it would break the run from the two definitions to the kinds of support.",
+        "Gap 4: after the turn to real use it would turn back without a link.",
+        "Gap 3 alone fits both sides."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Gap 4 comes after the turn to real use, and the sentence would undo that turn with no link."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Gap 2 sits between the definitions and the ways premises support a conclusion, and the sentence breaks that run."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Gap 1 would open on a theoretical aside before the paragraph has said what an argument is."
+    }
+  ],
+  "check": "Put it in gap 3: the abstract view, then but, then the real-use view. The contrast reads cleanly.",
+  "sure": "sure",
+  "doubt": null
+}

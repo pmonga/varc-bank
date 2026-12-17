@@ -1,0 +1,52 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the quoted line on",
+      "steps": [
+        "The quoted words are in paragraph 4.",
+        "The same sentence says what the studies do instead: describe the movement by the philosophical questions and concerns it had.",
+        "Choice 3 says this."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike the faults",
+      "steps": [
+        "Choice 1 says a general account is impossible; the studies do give one: out.",
+        "Choice 2 brings in the paradox of paragraph 2, which is not their reason: out.",
+        "Choice 4 says they want to discredit the sceptic; they answer him but keep his point on differences: out.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The studies still give a general account; paragraph 3 says the task is possible."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The paradox belongs to paragraph 2's point about aesthetics, not to the reason these studies give."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "They grant his point about national differences; their reason is a better basis, not an attack on him."
+    }
+  ],
+  "check": "Paragraph 4 sets the questions and concerns of the romantics against the single definition, date or place: choice 3.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,53 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "set aim against result",
+      "steps": [
+        "Paragraph 3 gives the aim: to guard future finds from foreign plunder.",
+        "Paragraph 4 gives the result: far fewer sites found after such a law.",
+        "The paradox is aim against result, which is choice 4."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike the faults",
+      "steps": [
+        "Choice 1 is about auction houses' trade, never a result the author claims: out.",
+        "Choice 2 speaks of neglect of sites, which the text does not say: out.",
+        "Choice 3 is about museums losing treasures, the laws' intent rather than a paradox: out.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The text names an auction house only for one return; it says nothing about lost trade."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The text says fewer sites are found, not that found sites are neglected."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Keeping treasures from foreign museums is what the laws mean to do, so there is no paradox in it."
+    }
+  ],
+  "check": "Aim: protect future finds; result by the survey: fewer finds. The laws defeat their own aim: choice 4.",
+  "sure": "sure",
+  "doubt": null
+}

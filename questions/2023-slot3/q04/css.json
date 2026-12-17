@@ -1,0 +1,39 @@
+{
+  "asks": "Which statement the passage does not support.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "Paragraph 4 says recent studies do not overlook the differences between national forms; they describe the movement by its questions instead."
+  },
+  "entry_point": "The word NOT, then each choice checked against its paragraph.",
+  "ways": [
+    "test each against the text",
+    "tick the supported ones"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The double negative in paragraph 3 can be misread as doubt."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The word primarily may look too strong at first glance, though the text says for the most part."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is near the text's words, so a reader hunting a twist may suspect it."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

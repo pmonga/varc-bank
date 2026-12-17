@@ -1,0 +1,31 @@
+{
+  "subject": "A review of a book that traces the climate crisis back to European colonialism and its way of treating the Earth as a resource.",
+  "kind_of_writing": "A book review that sets out the book's thesis and largely agrees with it.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "States the book's main challenge: the crisis began not with industry but with colonial conquest; the opening case of a spice-island massacre and plantation brings out two themes, the destruction of native peoples and their view of the Earth, and the treatment of nature as something to exploit, still with us."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Links today's disasters to human reshaping of the land, reads the title as a sign that the Earth is answering back, and explains why the reviewer speaks of the Earth as a living someone, drawing on the book's non-European sources."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Notes that such challenges are old; what is new is only that the colonisers and their allies across the disciplines ruled the world's thinking."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Says other views can still be heard, but in climate talks they are given only lip service, and the book's reason is the vested interest in oil; a parallel is drawn with utilities that hold back small-scale solar power."
+    }
+  ],
+  "tone": "Approving and urgent, with an edge of protest against the powers it names."
+}

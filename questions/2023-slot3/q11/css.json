@@ -1,0 +1,39 @@
+{
+  "asks": "Which step the author would not advise poor but site-rich countries to take.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      5,
+      6,
+      7
+    ],
+    "in_our_words": "Paragraph 5 asks poorer countries to narrow their laws so foreign bodies invest and finds follow; paragraphs 6 and 7 show China gaining after it opened to joint foreign work."
+  },
+  "entry_point": "The word EXCEPT and the advice at the end of paragraph 5.",
+  "ways": [
+    "fit each to the advice",
+    "tick the advised ones"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Letting foreigners exhibit finds may feel like the looting the laws were meant to stop."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Its wording is loose, and a reader may doubt the author means to court foreign money."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The author says the laws should be narrowed, not dropped, and China dropped its law."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "very near"
+    }
+  }
+}

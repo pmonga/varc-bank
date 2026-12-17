@@ -1,0 +1,52 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "go to the benefits named",
+      "steps": [
+        "Paragraph 5 names what new finds bring a source country.",
+        "They raise tourism and cultural pride.",
+        "Choice 4 is the tourism half of that."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike the faults",
+      "steps": [
+        "Choice 1: imperialism is what the laws push against, not why sites matter: out.",
+        "Choice 2: being under strict law is a status, not a reason they are valued: out.",
+        "Choice 3: the text never says sites pay for later digs: out.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Western imperialism is the past the laws answer, not a value of the sites."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "That the sites fall under such laws does not say why a country prizes them."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The text never says sites raise money for future digs."
+    }
+  ],
+  "check": "Paragraph 5: new finds usually bring more tourism and pride; choice 4 is in it.",
+  "sure": "sure",
+  "doubt": null
+}

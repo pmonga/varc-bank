@@ -1,0 +1,38 @@
+{
+  "asks": "Why recent studies describe romanticism without one definition, date or place.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4
+    ],
+    "in_our_words": "Paragraph 4 says recent studies, keeping national differences in view, describe the movement by the philosophical questions it cared about."
+  },
+  "entry_point": "The quoted words of the stem, found in paragraph 4.",
+  "ways": [
+    "read the quoted line on",
+    "strike the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It picks up the variety of romanticisms named in paragraph 4."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The word paradox is in the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Paragraph 3 does show thinkers answering the sceptic, so a polemic reason looks plausible."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "keep cause and result",
+      "steps": [
+        "The text: with the pests gone, birds come back, their droppings feed the plants, the taller plants shelter the birds, and the island is transformed.",
+        "A summary must keep the cause, the pests' absence, and the result, birds and plants reviving.",
+        "Choice 2 keeps both."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike the faults",
+      "steps": [
+        "Choice 1 says the gain came despite pests and speaks of more predatory birds, both wrong: out.",
+        "Choice 3 calls it an Antarctic island and drops the cause and the loop: out.",
+        "Choice 4 credits a general protection the text does not name, and drops the pests: out.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The revival follows the pests' removal, not their presence, and the predators are not what increases."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The text does not say the island is in the Antarctic, and it drops why life is returning."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The text names no scheme of environmental protection as the cause; the change follows the pests' going."
+    }
+  ],
+  "check": "Choice 2 against the text: pests gone, birds and plants back, with nothing the text does not say.",
+  "sure": "not sure",
+  "doubt": "Rival: choice 4. The removal of pests and the fencing of plants are themselves acts of protection, and the text does stress a large transformation, so a careful reader may take choice 4 as the fuller summary. We keep choice 2 because the text's own cause is the pests' absence, and choice 4 names a cause the text never states."
+}

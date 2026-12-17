@@ -1,0 +1,54 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "test each against the text",
+      "steps": [
+        "Turn the stem round: find the one choice the passage does not back.",
+        "Choice 2 says recent studies try to refute the national differences; paragraph 4 says they keep those differences in view and do not overlook them.",
+        "So choice 2 is not supported."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "tick the supported ones",
+      "steps": [
+        "Choice 1 matches paragraph 3: the task is possible and worth doing.",
+        "Choice 3 matches paragraph 2: their views are mostly in scraps, sayings and poems.",
+        "Choice 4 matches paragraph 2: many rejected a separate domain for aesthetics.",
+        "Choice 2 is the one left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 3 says the task is neither impossible nor undesirable, so this is supported."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 2 says their views are found for the most part in fragments, aphorisms and poems, so this is supported."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 2 says this almost as stated, so it is supported."
+    }
+  ],
+  "check": "Paragraph 4: recent studies grant the differences between nations and describe the movement by its questions; refuting the differences is the reverse.",
+  "sure": "sure",
+  "doubt": null
+}

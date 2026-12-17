@@ -1,0 +1,37 @@
+{
+  "asks": "Which fact, if true, would make the reviewer's use of who for the Earth inappropriate.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "Paragraph 2 says the reviewer uses who knowingly, because the book draws on non-European sources to question treating the Earth as an inert object."
+  },
+  "entry_point": "The reviewer's own because, given for the pronoun in paragraph 2.",
+  "ways": [
+    "attack the stated reason",
+    "strike the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "If the Earth is shown to be lifeless, calling it who sounds wrong on its face."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It speaks of cause and effect, which sounds like a test of the curse idea."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "A change of title touches the word curse that the reviewer leans on."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

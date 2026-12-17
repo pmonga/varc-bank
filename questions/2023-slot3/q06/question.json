@@ -1,0 +1,30 @@
+{
+  "id": "2023-s3-q06",
+  "year": 2023,
+  "slot": 3,
+  "number": 6,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.\n1. Veena Sahajwalla, a materials scientist at the University of New South Wales, believes there is a new way of solving this problem.\n2. Her vision is for automated drones and robots to pick out components, put them into a small furnace and smelt them at specific temperatures to extract the metals one by one before they are sent off to manufacturers for reuse.\n3. E-waste contains huge quantities of valuable metals, ceramics and plastics that could be salvaged and recycled, although currently not enough of it is.\n4. She plans to build microfactories that can tease apart the tangle of materials in mobile phones, computers and other e-waste.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Veena Sahajwalla, a materials scientist at the University of New South Wales, believes there is a new way of solving this problem."
+    },
+    {
+      "number": 2,
+      "text": "Her vision is for automated drones and robots to pick out components, put them into a small furnace and smelt them at specific temperatures to extract the metals one by one before they are sent off to manufacturers for reuse."
+    },
+    {
+      "number": 3,
+      "text": "E-waste contains huge quantities of valuable metals, ceramics and plastics that could be salvaged and recycled, although currently not enough of it is."
+    },
+    {
+      "number": 4,
+      "text": "She plans to build microfactories that can tease apart the tangle of materials in mobile phones, computers and other e-waste."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2023/slot3/varc/q006.json"
+}

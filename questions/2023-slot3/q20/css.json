@@ -1,0 +1,33 @@
+{
+  "asks": "The order of four sentences on how printing changed learning.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Sentence 2 introduces the effect and the oral past; 4 states the shift; 3 calls it a slow transformation; 1 brings it to the present."
+  },
+  "entry_point": "The time marker centuries later in sentence 1, which marks the close.",
+  "ways": [
+    "pairs by time and theme",
+    "opener and close first"
+  ],
+  "traps": [
+    {
+      "choice": "2413",
+      "why_tempting": "Sentence 1 picks up reading from 4 and can seem to follow it at once."
+    },
+    {
+      "choice": "4231",
+      "why_tempting": "Sentence 4 names the printing press in full and can look like the opener."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "4231",
+      "closeness": "near"
+    }
+  }
+}

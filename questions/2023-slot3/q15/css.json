@@ -1,0 +1,41 @@
+{
+  "asks": "Which of five sentences on a lost language does not belong with the other four.",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences follow the death of a language with its last speaker; one tells the decline of the native population under colonial rule."
+  },
+  "entry_point": "The language and its last speaker, shared by four sentences.",
+  "ways": [
+    "build the four",
+    "name the topic and test each"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It mentions disease and occupation, which can look like a side theme."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is about the tribe and prehistory, a step away from the speaker."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is a news-style opener and may seem to stand apart."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "Its though can seem to need a link that is not there."
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

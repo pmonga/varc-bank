@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "attack the stated reason",
+      "steps": [
+        "The reviewer says the word who is chosen knowingly, because the book draws on non-European sources to question the view of the Earth as inert.",
+        "So the choice rests on those sources seeing the Earth as alive.",
+        "If those societies saw the Earth as a lifeless store of resources, the reason for who is gone: choice 4."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "strike the faults",
+      "steps": [
+        "Choice 1 is new evidence from Western science, the very view the book questions; it does not touch the reviewer's reason: out.",
+        "Choice 2 is the cause link the review already accepts: out.",
+        "Choice 3, revenge in the title, still makes the Earth an agent: out.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The review sets the non-European view against Western science's view of an inert Earth, so more such evidence leaves the reviewer's ground standing."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The review already holds that human acts drive the disasters; this fits the angry-Earth reading."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Revenge, like curse, treats the Earth as one who acts, so who still fits."
+    }
+  ],
+  "check": "Remove the reason the reviewer gives for who, the living Earth of non-European sources, and the word loses its ground: choice 4 does that.",
+  "sure": "sure",
+  "doubt": null
+}
