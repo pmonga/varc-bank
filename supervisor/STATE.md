@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Thu 17 Dec 2026, 22:49 IST, round 48.
+
+- **Head of `main` last reviewed:** `aacdf3f` (0054, the 10 differs of 2024 read again). **Sound.**
+  - Files: only the 10 question folders, the three 2024 key-compare files, BANK_STATUS. No code, test, pairs, passages, study, raw or protected change. No request made (report).
+  - Ran in my copy on `aacdf3f`: types 0; 202 tests; check.ts 0; check-copy 0; `scripts/bank/check-records.ts --paper <y>-<s> --solved` 0 for all 19 papers (the path is scripts/bank/).
+  - My count (`node ~/scratch-varc/r33/count.js ~/dev/varc-bank`): validated 420; agree but re-solved 12 (none validated); differ 36; no key 4. Matches the report.
+  - **My read, all 10, my answer first** (`~/scratch-varc/r48/showp.sh <bank> <paper> <q>`): 7 persuaded: I reach the key on 6 (2024-1 q03 q13; 2024-2 q13 q14; 2024-3 q07 q17); 2024-2 q18 I lean the key but choice 2 has some ground (marked not sure: right). 3 not persuaded: 2024-2 q08 I hold ours (the stem's double turn); 2024-3 q03 I lean the key; 2024-3 q14 I lean ours. All three truly argue: rightly for a person. Each (a) names a passage thing in the report, never the key. 0 to change.
+- **Sent round 48:** **0059** (2023 differs re-read, copy of 0054; 9: 2023-1 q05 q07 q21 q24; 2023-2 q12 q19 q21 q22; 2023-3 q12; 4 sure; typed: 2023-1 q05 odd, 2023-1 q07, q24, 2023-2 q19 orders; stops if 0055 not on main).
+- **Queue (round 48):** 0055 (running since 22:42 IST), 0056, 0057, 0058, 0059.
+- **On 0055–0058 merge look for:** as round 44 below (unchanged).
+- **On 0059 merge look for:** as 0054: only the 9 folders + 2023 pairs (orders persuaded only) + compare + BANK_STATUS; none validated; my count after; read all 9, my answer first. Then send 2022 differs (11: 2022-1 q01 q06 q09 q11 q20 q24; 2022-2 q13; 2022-3 q01 q11 q20 q22), then 2021 (3: 2021-1 q14 q21; 2021-3 q03), 2020 (5), 2019 (2019-1 q09 q20 + 2019-2's), each after my read of the one before.
+- **For a person so far (from re-reads):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14.
+- **Next notes:** solve 2019-3 after I read 0056; 2017/2018 reader mend (gaps) before their builds; BANK_STATUS double 0039 line (low).
+- **Open with the owner:** none of mine.
+
+## Earlier rounds
+
+- **Round 47 (22:41 IST):**
+
 **Written:** Thu 17 Dec 2026, 22:41 IST, round 47.
 
 - **Head of `main` last reviewed:** `f5ba396` (0053). Unchanged since round 46. **0053 report read whole: matches my count** (420 of 472 validated: 366 sure, 54 not sure; 5 agrees left solved, the re-solved 2025 ones; 43 differ; 4 no key; tests 196→202, the 7 that failed before the code named). Its 54 ids agree with the not-sure agrees I counted. Nothing it asks.
@@ -9,7 +28,6 @@
 - **Next notes:** as round 44 below, plus 2019 differs (2019-1 q09 q20) after 2020's.
 - **Open with the owner:** none of mine.
 
-## Earlier rounds
 
 - **Round 46 (22:40 IST):**
 
