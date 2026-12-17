@@ -1,1 +1,1 @@
-2026-12-17T10:20:37Z  waiting
+2026-12-17T11:35:50Z  round started (new or changed: supervisor/from-owner.md)
