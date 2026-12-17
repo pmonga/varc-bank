@@ -1,0 +1,30 @@
+{
+  "id": "2019-s1-q26",
+  "year": 2019,
+  "slot": 1,
+  "number": 26,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which of the following, if true, would invalidate the inversion that the phrase “flips the script” refers to?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Diyab’s travelogue described the affluence of the French city of Bordeaux, instead of Versailles."
+    },
+    {
+      "id": "2",
+      "text": "The French fairy tales of the eighteenth century did not have rags-to-riches plot lines like that of the tale of Aladdin."
+    },
+    {
+      "id": "3",
+      "text": "The description of opulence in Hanna Diyab’s and Antoine Galland’s narratives bore no resemblance to each other."
+    },
+    {
+      "id": "4",
+      "text": "Galland acknowledged in the published translations of Arabian Nights that he heard the story of Aladdin from Diyab."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s1-p4",
+  "from": "past_papers/read/cracku/2019/slot1/varc/q026.json"
+}

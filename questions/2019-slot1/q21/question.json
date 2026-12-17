@@ -1,0 +1,30 @@
+{
+  "id": "2019-s1-q21",
+  "year": 2019,
+  "slot": 1,
+  "number": 21,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, 4) given below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequence of the order of the sentences and key in the sequence of the four numbers as your answer.\n1. People with dyslexia have difficulty with print-reading, and people with autism spectrum disorder have difficulty with mind-reading.\n2. An example of a lost cognitive instinct is mind-reading: our capacity to think of ourselves and others as having beliefs, desires, thoughts and feelings.\n3. Mind-reading looks increasingly like literacy, a skill we know for sure is not in our genes, since scripts have been around for only 5,000-6,000 years.\n4. Print-reading, like mind-reading varies across cultures, depends heavily on certain parts of the brain, and is subject to developmental disorders.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "People with dyslexia have difficulty with print-reading, and people with autism spectrum disorder have difficulty with mind-reading."
+    },
+    {
+      "number": 2,
+      "text": "An example of a lost cognitive instinct is mind-reading: our capacity to think of ourselves and others as having beliefs, desires, thoughts and feelings."
+    },
+    {
+      "number": 3,
+      "text": "Mind-reading looks increasingly like literacy, a skill we know for sure is not in our genes, since scripts have been around for only 5,000-6,000 years."
+    },
+    {
+      "number": 4,
+      "text": "Print-reading, like mind-reading varies across cultures, depends heavily on certain parts of the brain, and is subject to developmental disorders."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2019/slot1/varc/q021.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2019-s1-q07",
+  "year": 2019,
+  "slot": 1,
+  "number": 7,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "A new food brand plans to launch a series of products in the American market. Which of the following product plans is most likely to be supported by the author of the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "A range of 10 products priced between $5 and $10."
+    },
+    {
+      "id": "2",
+      "text": "A range of 25 products priced between $5 and $10."
+    },
+    {
+      "id": "3",
+      "text": "A range of 10 products priced between $10 and $25."
+    },
+    {
+      "id": "4",
+      "text": "A range of 25 products priced between $10 and $25."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s1-p1",
+  "from": "past_papers/read/cracku/2019/slot1/varc/q007.json"
+}

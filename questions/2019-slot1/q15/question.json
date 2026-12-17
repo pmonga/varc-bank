@@ -1,0 +1,30 @@
+{
+  "id": "2019-s1-q15",
+  "year": 2019,
+  "slot": 1,
+  "number": 15,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "At a conference on folk forms, the author of the passage is least likely to agree with which one of the following views?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Folk forms, in their ability to constantly adapt to the changing world, exhibit an unusual poise and homogeneity with each change."
+    },
+    {
+      "id": "2",
+      "text": "The plurality and democratising impulse of folk forms emanate from the improvisation that its practitioners bring to it."
+    },
+    {
+      "id": "3",
+      "text": "The power of folk resides in its contradictory ability to influence and be influenced by the present while remaining rooted in the past."
+    },
+    {
+      "id": "4",
+      "text": "Folk forms, despite their archaic origins, remain intellectually relevant in contemporary times."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s1-p3",
+  "from": "past_papers/read/cracku/2019/slot1/varc/q015.json"
+}

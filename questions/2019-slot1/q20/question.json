@@ -1,0 +1,34 @@
+{
+  "id": "2019-s1-q20",
+  "year": 2019,
+  "slot": 1,
+  "number": 20,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five sentences related to a topic are given below in a jumbled order. Four of them form a coherent and unified paragraph. Identify the odd sentence that does not go with the four. Key in the number of the option that you choose.\n1. ‘Stat’ signaled something measurable, while ‘matic’ advertised free labour; but ‘tron’, above all, indicated control.\n2. It was a totem of high modernism, the intellectual and cultural mode that decreed no process or phenomenon was too complex to be grasped, managed and optimized.\n3. Like the heraldic shields of ancient knights, these morphemes were painted onto the names of scientific technologies to proclaim one’s history and achievements to friends and enemies alike.\n4. The historian Robert Proctor at Stanford University calls the suffix ‘-tron’, along with ‘-matic’ and ‘-stat’, embodied symbols.\n5. To gain the suffix was to acquire a proud and optimistic emblem of the electronic and atomic age.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "‘Stat’ signaled something measurable, while ‘matic’ advertised free labour; but ‘tron’, above all, indicated control."
+    },
+    {
+      "number": 2,
+      "text": "It was a totem of high modernism, the intellectual and cultural mode that decreed no process or phenomenon was too complex to be grasped, managed and optimized."
+    },
+    {
+      "number": 3,
+      "text": "Like the heraldic shields of ancient knights, these morphemes were painted onto the names of scientific technologies to proclaim one’s history and achievements to friends and enemies alike."
+    },
+    {
+      "number": 4,
+      "text": "The historian Robert Proctor at Stanford University calls the suffix ‘-tron’, along with ‘-matic’ and ‘-stat’, embodied symbols."
+    },
+    {
+      "number": 5,
+      "text": "To gain the suffix was to acquire a proud and optimistic emblem of the electronic and atomic age."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2019/slot1/varc/q020.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2019-s1-q14",
+  "year": 2019,
+  "slot": 1,
+  "number": 14,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, 4) given below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequence of the order of the sentences and key in the sequence of the four numbers as your answer.\n1. If you’ve seen a little line of text on websites that says something like \"customers who bought this also enjoyed that” you have experienced this collaborative filtering firsthand.\n2. The problem with these algorithms is that they don’t take into account a host of nuances and circumstances that might interfere with their accuracy.\n3. If you just bought a gardening book for your cousin, you might get a flurry of links to books about gardening, recommended just for you! - the algorithm has no way of knowing you hate gardening and only bought the book as a gift.\n4. Collaborative filtering is a mathematical algorithm by which correlations and cooccurrences of behaviors are tracked and then used to make recommendations.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "If you’ve seen a little line of text on websites that says something like \"customers who bought this also enjoyed that” you have experienced this collaborative filtering firsthand."
+    },
+    {
+      "number": 2,
+      "text": "The problem with these algorithms is that they don’t take into account a host of nuances and circumstances that might interfere with their accuracy."
+    },
+    {
+      "number": 3,
+      "text": "If you just bought a gardening book for your cousin, you might get a flurry of links to books about gardening, recommended just for you! - the algorithm has no way of knowing you hate gardening and only bought the book as a gift."
+    },
+    {
+      "number": 4,
+      "text": "Collaborative filtering is a mathematical algorithm by which correlations and cooccurrences of behaviors are tracked and then used to make recommendations."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2019/slot1/varc/q014.json"
+}

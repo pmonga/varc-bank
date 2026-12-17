@@ -1,0 +1,30 @@
+{
+  "id": "2019-s1-q08",
+  "year": 2019,
+  "slot": 1,
+  "number": 8,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which of the following hypothetical statements would add the least depth to the author’s prediction of the fate of start-ups offering few product options?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "An exponential surge in their sales enables start-ups to meet their desired profit goals without expanding their product catalogue."
+    },
+    {
+      "id": "2",
+      "text": "Start-ups with few product options are no exception to the American consumer market that is deeply divided along class lines."
+    },
+    {
+      "id": "3",
+      "text": "With Casper and Glossier venturing into new product ranges, their regular customers start losing trust in the companies and their products."
+    },
+    {
+      "id": "4",
+      "text": "With the motive of promoting certain rival companies, the government decides to double the tax-rates for these start-ups."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s1-p1",
+  "from": "past_papers/read/cracku/2019/slot1/varc/q008.json"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2019-s1-q01",
+  "year": 2019,
+  "slot": 1,
+  "number": 1,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and coherent short paragraph. Identify the odd one out. Choose its number as your answer and key it in.\n1. One argument is that actors that do not fit within a single, well-defined category may suffer an “illegitimacy discount”.\n2. Others believe that complex identities confuse audiences about an organization’s role or purpose.\n3. Some organizations have complex and multidimensional identities that span or combine categories, while other organizations possess narrow identities.\n4. Identity is one of the most important features of organizations, but there exist opposing views among sociologists about how identity affects organizational performance.\n5. Those who think that complex identities are beneficial point to the strategic advantages of ambiguity, and organizations’ potential to differentiate themselves from competitors.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "One argument is that actors that do not fit within a single, well-defined category may suffer an “illegitimacy discount”."
+    },
+    {
+      "number": 2,
+      "text": "Others believe that complex identities confuse audiences about an organization’s role or purpose."
+    },
+    {
+      "number": 3,
+      "text": "Some organizations have complex and multidimensional identities that span or combine categories, while other organizations possess narrow identities."
+    },
+    {
+      "number": 4,
+      "text": "Identity is one of the most important features of organizations, but there exist opposing views among sociologists about how identity affects organizational performance."
+    },
+    {
+      "number": 5,
+      "text": "Those who think that complex identities are beneficial point to the strategic advantages of ambiguity, and organizations’ potential to differentiate themselves from competitors."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2019/slot1/varc/q001.json"
+}

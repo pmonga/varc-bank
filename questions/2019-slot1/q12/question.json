@@ -1,0 +1,30 @@
+{
+  "id": "2019-s1-q12",
+  "year": 2019,
+  "slot": 1,
+  "number": 12,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which of the following best explains the purpose of the word “paradoxically” as used by the author?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Keeping their body colder helps penguins keep their plumage warmer."
+    },
+    {
+      "id": "2",
+      "text": "Heat gain through radiation happens despite the heat loss through convection."
+    },
+    {
+      "id": "3",
+      "text": "Heat loss through radiation happens despite the heat gain through convection."
+    },
+    {
+      "id": "4",
+      "text": "Keeping a part of their body colder helps penguins keep their bodies warmer."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s1-p2",
+  "from": "past_papers/read/cracku/2019/slot1/varc/q012.json"
+}
