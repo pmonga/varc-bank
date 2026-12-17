@@ -1,0 +1,50 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the line",
+      "steps": [
+        "Paragraph 5 says the phone's maker said the bound book was likely bound for the attic of history.",
+        "That is, printed books would fall out of use: choice 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-figurative-language",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 1 is about screens against screens; choice 2 about classics; choice 4 is the reverse of a rise in e-books.",
+        "None is what the maker said: choice 3."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "He spoke of the bound book, not of moving from one screen to another."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Old books are named only to describe the medium, not interest in classics."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "A fall in e-books goes against his forecast; the text notes e-books rose first."
+    }
+  ],
+  "check": "History's attic means a thing put away as past use; the printed book would be such a thing: choice 3.",
+  "sure": "sure",
+  "doubt": null
+}

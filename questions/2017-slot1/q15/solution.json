@@ -1,0 +1,59 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "follow the pointing words",
+      "steps": [
+        "1 says researchers watch how babies react to speech; 2's they and its films of adults and babies follow it.",
+        "2 asks whether babies show signs of understanding; 4 says the signs are sometimes slight, and 5's them points to those signs.",
+        "1-2-4-5 is a chain about how researchers watch for signs; 3 states a belief about when babies start to react, which no other sentence needs: 3."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    },
+    {
+      "name": "try each one out",
+      "steps": [
+        "Leave out 1: 2's they has no one to point to.",
+        "Leave out 2: 4's the signs has nothing before it.",
+        "Leave out 4 or 5: 5's them, or the slightness that 5 explains, is lost.",
+        "Leave out 3: nothing is lost; the paragraph keeps to the method: 3."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It names the researchers whom 2's they points to."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It brings in the signs that 4 and 5 go on to describe."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It says the signs may be slight, which 5 then explains."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "Its them points to the slight signs of 4 and closes the account of the method."
+    }
+  ],
+  "check": "Read 1-2-4-5: researchers, how they film, what signs they seek, how they catch them; a claim about the moment of birth has no place in it.",
+  "sure": "sure",
+  "doubt": null
+}

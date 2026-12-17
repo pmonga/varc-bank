@@ -1,0 +1,37 @@
+{
+  "asks": "The order of five sentences on a gene edit to fix a heart condition in an embryo.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "1 gives the news; 5 the study and condition; 2 the disease's toll; 4 its cause in one gene; 3 what fixing that gene does for the child and later generations."
+  },
+  "entry_point": "The definite name of the disease that opens 2 and the it that opens 4.",
+  "ways": [
+    "fix the pairs by their links",
+    "test the one-move rivals"
+  ],
+  "traps": [
+    {
+      "choice": "15423",
+      "why_tempting": "4's it fits the condition named at the end of 5, so cause can seem to follow name at once."
+    },
+    {
+      "choice": "15432",
+      "why_tempting": "Ending on the toll gives a strong close."
+    },
+    {
+      "choice": "51243",
+      "why_tempting": "5 reads like a news lead, with its journal and its week."
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "15423",
+      "closeness": "very near"
+    }
+  }
+}

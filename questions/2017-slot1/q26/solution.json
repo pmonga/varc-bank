@@ -1,0 +1,61 @@
+{
+  "answer": "15243",
+  "ways": [
+    {
+      "name": "fix the pairs by their links",
+      "steps": [
+        "Opener 1: it states the general news, the first gene edit of a human embryo; 5 gives the case, the study and the condition fixed (a general claim and its case): 1-5.",
+        "2 opens on the cardiac disease, a definite name that points to the heart condition named at the end of 5: 5-2.",
+        "4 opens on it, a pointing word for the disease in 2, and gives its cause: 2-4.",
+        "3 speaks of the mutation in the gene and the child, which point to 4's mutation in a particular gene and its child; and 3's passing on to later generations answers 4's inheriting one copy: 4-3.",
+        "The order is 1-5-2-4-3."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "test the one-move rivals",
+      "steps": [
+        "51243, 52143, 52413, 52431: 5 opens before 1, so the case comes before the general news it belongs to, and 1 would then only repeat it; fail.",
+        "21543, 31524, 41523: a sentence with a definite or pointing word (the disease, the child, it) opens with nothing to point to; fail.",
+        "12435, 12453, 12543: 2's the cardiac disease follows 1, where no heart disease is named; fail.",
+        "13524: 3's the gene and the child follow 1, where neither is named; fail.",
+        "14523: 4's it follows 1 and would point to the gene edit; fail.",
+        "15234 and 15324: 3 comes before 4, so its the gene and the child point to nothing yet; fail.",
+        "15432: 2's definite name reaches back past 4 and 3, and the toll comes after the cure; no word fails, but it is weaker.",
+        "15423: 4's it points to the condition in 5, 2 renames it, and 3's child and gene reach back past 2 to 4; no pointing word fails: it survives as the rival."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "15423",
+      "why_wrong": "3's child and gene and its passing on answer 4 most tightly right after it; here 2 comes between, though no pointing word fails, so it stands as the rival."
+    },
+    {
+      "choice": "15432",
+      "why_wrong": "It ends on how deadly and common the disease is after the paragraph has reached its point, the cure, and 2's name reaches back past two sentences."
+    },
+    {
+      "choice": "51243",
+      "why_wrong": "5's study is the case of 1's general news, and 1 after it would only repeat it."
+    }
+  ],
+  "check": "Read 1-5-2-4-3: the news, the study and the condition, what the disease does, its cause, what fixing it gains.",
+  "sure": "not sure",
+  "doubt": "Rival order 15423: 4's it can point to the heart condition named at the end of 5, 2 can then give the disease's toll, and 3's the child and the mutation in the gene can still reach back past 2 to 4. No pointing word is left without its target. Against it: 3's child and gene, and its passing on to later generations, answer 4's point about inheriting one copy most tightly when 3 follows 4 at once; and 2 renames the disease after 4 has already called it it. A second rival, 15432, ends on the toll and also breaks no pointing word, but closing on a fact about the disease after the point of curing it is weaker still."
+}

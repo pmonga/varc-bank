@@ -1,0 +1,51 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the paragraph on the venues",
+      "steps": [
+        "Paragraph 2: venues for single sports stand nearly empty; huge stadiums need a plan for later use; one sits empty, another costs millions a year to run.",
+        "So the venues sit idle because they are too big and too costly to run: choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 2 names a far location, which the passage never mentions.",
+        "Choice 3 blames authorities for not adapting them; the text speaks of the need for a plan, not of a failure to adapt to local ways.",
+        "Choice 4 says they grow outdated; rushed planning is in paragraph 3, but being outdated is never said.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The passage says nothing of where the venues stand."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The text says huge stadiums need a plan for later use; it does not say authorities fail to fit them to local needs."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Rushed planning is named, but not that the venues go out of date."
+    }
+  ],
+  "check": "Paragraph 2's empty stadium and yearly running cost show size and cost behind the idle venues: choice 1.",
+  "sure": "sure",
+  "doubt": null
+}

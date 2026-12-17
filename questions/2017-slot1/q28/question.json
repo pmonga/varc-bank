@@ -1,0 +1,30 @@
+{
+  "id": "2017-s1-q28",
+  "year": 2017,
+  "slot": 1,
+  "number": 28,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four summaries. Choose the option that best captures the author' s position.\nA translator of literary works needs a secure hold upon the two languages involved, supported by a good measure of familiarity with the two cultures. For an Indian translating works in an Indian language into English, finding satisfactory equivalents in a generalized western culture of practices and symbols in the original would be less difficult than gaining fluent control of contemporary English. When a westerner works on texts in Indian languages the interpretation of cultural elements will be the major challenge, rather than control over the grammar and essential vocabulary of the language concerned. It is much easier to remedy lapses in language in a text translated into English, than flaws of content. Since it is easier for an Indian to learn the English language than it is for a Briton or American to comprehend Indian culture, translations of Indian texts is better left to Indians.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "While translating, the Indian and the westerner face the same challenges but they have different skill profiles and the former has the advantage."
+    },
+    {
+      "id": "2",
+      "text": "As preserving cultural meanings is the essence of literary translation Indians' knowledge of the local culture outweighs the initial disadvantage of lower fluency in English."
+    },
+    {
+      "id": "3",
+      "text": "Indian translators should translate Indian texts into English as their work is less likely to pose cultural problems which are harder to address than the quality of language."
+    },
+    {
+      "id": "4",
+      "text": "Westerners might be good at gaining reasonable fluency in new languages, but as understanding the culture reflected in literature is crucial, Indians remain better placed."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2017/slot1/varc/q028.json"
+}

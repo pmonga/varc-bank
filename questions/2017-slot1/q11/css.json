@@ -1,0 +1,37 @@
+{
+  "asks": "What the phone's maker foretold.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "Paragraph 5 gives his forecast that the printed book was headed for the past."
+  },
+  "entry_point": "The image of history's attic in paragraph 5.",
+  "ways": [
+    "read the line",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is about reading and phones."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The medieval poet's books are mentioned in the same paragraph."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The paragraph does speak of e-books and a change in their growth."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "far"
+    }
+  }
+}

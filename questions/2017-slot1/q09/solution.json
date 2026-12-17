@@ -1,0 +1,52 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read what the likeness rests on",
+      "steps": [
+        "Paragraph 1 calls the press the internet of its day.",
+        "Paragraph 2 says what it did: knowledge spread fast and freely, and ideas could not be put down.",
+        "What the two share is quick access to news and the sharing of ideas: choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 2 is true of any new tool and says nothing the two share in particular.",
+        "Choice 3 speaks of making people read, and choice 4 of many languages; the passage says neither.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Being new and great is true of many inventions; the likeness rests on how both spread knowledge and ideas."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage does not say the press got people reading thousands of books."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Languages are never mentioned."
+    }
+  ],
+  "check": "Paragraph 2's list, faster books, freer facts, ideas that could not be killed, is what the internet is known for too: choice 1.",
+  "sure": "sure",
+  "doubt": null
+}

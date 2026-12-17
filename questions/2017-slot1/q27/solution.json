@@ -1,0 +1,64 @@
+{
+  "answer": "54132",
+  "ways": [
+    {
+      "name": "fix the pairs by their links",
+      "steps": [
+        "Opener 5: it states the default view, that tradition is the opposite of the new; 4's now, it is a truism, sets the present view against that older one, which only 5 supplies: 5-4. This pair is fixed only by that contrast, not by a pointing word.",
+        "1 opens on the process of handing down, a definite phrase that restates 4's handed down, and its not this but that mirrors 4's not this but that: a restating sentence after what it restates: 4-1.",
+        "3 gives the case of 1's contest over what is passed on: every generation picks what it needs (a general claim and its case): 1-3.",
+        "2 speaks of the selection being even more plain, a definite noun pointing to 3's picking, and even more needs a weaker case before it: 3-2.",
+        "The order is 5-4-1-3-2."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "test the one-move rivals",
+      "steps": [
+        "15432, 51324, 51342, 51432: 1 comes before 4, so its process of handing down restates what is not yet said; fail.",
+        "25413, 52413, 54213: 2's the selection and its even more come before any picking is named; fail.",
+        "35412 and 53412: 3 comes before 1, and 2 is cut off from 3's picking; the case comes before the claim of contest it backs; fail.",
+        "45132: 5 comes between 4 and 1, cutting 1 off from the phrase it restates; fail.",
+        "41532 and 41352: 5's default view is dropped into the middle of the run that denies it, cutting 1 from 3 or 3 from 2; fail.",
+        "41325: the paragraph would end on the view all the others deny, with no word of contrast; fail.",
+        "54123: 2's selection follows 1's contest and comes before 3's picking, so even more has no plain case before it; fail.",
+        "54312: 3 moves between 4 and 1, so 1's restating phrase reaches back past 3, and 2's the selection reaches back past 1; both of the tightest pairs break; fail.",
+        "54321: 3 before 2, then 1 last, breaks the restating pair 4-1 and leaves 2 before 1; fail. None of the 16 survives."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "41325",
+      "why_wrong": "It closes on the view that tradition is the opposite of the new, which every other sentence has just denied, and nothing marks a contrast."
+    },
+    {
+      "choice": "54312",
+      "why_wrong": "It breaks both tight pairs: 1's phrase restating 4's handing down, and 2's selection pointing to 3's picking."
+    },
+    {
+      "choice": "54123",
+      "why_wrong": "2's even more plain selection needs 3's general picking before it, and 3 here comes last."
+    }
+  ],
+  "check": "Read 5-4-1-3-2: the old view, the present truism against it, what handing down really is, each generation's picking, and the plainer case of scholars of India's past.",
+  "sure": "sure",
+  "doubt": null
+}

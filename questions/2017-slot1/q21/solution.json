@@ -1,0 +1,53 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "check each against the text",
+      "steps": [
+        "The stem asks for the one choice that is not a reason early maps kept north off the top.",
+        "Darkness from the north (1), and east or south chosen for faith or sunrise (3, 4), are all given in paragraphs 2 and 4.",
+        "The ruler who faced south is from the Chinese maps, which did put north on top: not a reason for keeping north off, choice 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "spot the turned fact",
+      "steps": [
+        "Paragraph 3 says the Chinese ruler looked south, so his subjects drew him at the top, in the north.",
+        "So the southward-facing ruler led to north on top, the reverse of what the stem needs: choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 2 gives darkness as why north was rarely put on top."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 4: early Muslims put south up toward their holy city and Christian maps put east up toward paradise."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 4: the Egyptians put east up, where the sun rises."
+    }
+  ],
+  "check": "Read paragraph 3: the ruler faced south, and the maps put him and the north at the top; it is no reason against north.",
+  "sure": "sure",
+  "doubt": null
+}

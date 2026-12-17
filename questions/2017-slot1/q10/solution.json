@@ -1,0 +1,53 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "check each against the text",
+      "steps": [
+        "The stem asks for the one thing the press is not said to have done.",
+        "Faster books (3), medical facts and scripture freed (2), and printed voices behind revolutions in two countries (1) are all in paragraphs 2 and 4.",
+        "Doing many tasks at once is said of nothing: choice 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "spot the stranger",
+      "steps": [
+        "Doing many tasks at once sounds like a claim about the phone, not the press.",
+        "The other three each match a line of paragraph 2 or 4: choice 4."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 4 credits printed enlightened voices with the revolutions in France and America."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 2 says medical facts spread and weakened quacks, and that priests lost their hold on scripture."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 2 sets the monks' year for one book against thousands of pages a day."
+    }
+  ],
+  "check": "Search paragraphs 2 and 4 for doing several tasks at once: it is not there.",
+  "sure": "sure",
+  "doubt": null
+}

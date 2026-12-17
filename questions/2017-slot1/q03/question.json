@@ -1,0 +1,30 @@
+{
+  "id": "2017-s1-q03",
+  "year": 2017,
+  "slot": 1,
+  "number": 3,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In the first paragraph, the phrase \"real estate developers once stumbled over themselves to court...\" suggests that they",
+  "choices": [
+    {
+      "id": "1",
+      "text": "took brand-name anchor outlets to court."
+    },
+    {
+      "id": "2",
+      "text": "no longer pursue brand-name anchor outlets."
+    },
+    {
+      "id": "3",
+      "text": "collaborated with one another to get brand-name anchor outlets."
+    },
+    {
+      "id": "4",
+      "text": "were eager to get brand-name anchor outlets to set up shop in their mall."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s1-p1",
+  "from": "past_papers/read/cracku/2017/slot1/varc/q003.json"
+}

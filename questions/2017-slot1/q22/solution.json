@@ -1,0 +1,51 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read the reason given",
+      "steps": [
+        "Paragraph 3 says the compass was not the reason; the ruler lived in the north and was put on top, with his subjects looking up to him.",
+        "So north was on top out of regard for the ruler: choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 1 is the reason the paragraph sets aside.",
+        "Choice 3 takes the winds, which explain why the ruler faced south, not why north was on top.",
+        "Choice 4 reverses the text: north was not thought good.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The paragraph says outright that the compass was not the reason."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The winds explain the ruler's facing south, not the map's north at the top."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The paragraph says north was not a good direction."
+    }
+  ],
+  "check": "The paragraph's last quote: north is not good, but you are below the ruler and look up to him: respect.",
+  "sure": "sure",
+  "doubt": null
+}

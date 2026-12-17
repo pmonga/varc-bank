@@ -1,0 +1,53 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read the link the author draws",
+      "steps": [
+        "Paragraph 4 says the revolutions are hard to picture without enlightened voices in print; paragraph 2 says pamphlets stirred the colonies.",
+        "So the press spread new ideas of freedom and self-rule quickly: choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 1 ties maps to settling a continent, which the passage never says.",
+        "Choice 3 is about scripture and priests, a separate effect, not tied to the revolutions.",
+        "Choice 4 brings in strategies; the passage speaks of voices and ideas.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Maps helped people travel, but the passage does not link them to settling America or to the revolutions."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The end of the priests' hold on scripture is given as a separate effect, not the cause of the revolutions."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage speaks of enlightened voices, ideas, not of plans for revolt."
+    }
+  ],
+  "check": "Enlightened voices in print and pamphlets that stirred colonists are new ideas spread fast: choice 2.",
+  "sure": "sure",
+  "doubt": null
+}

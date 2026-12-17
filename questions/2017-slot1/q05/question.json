@@ -1,0 +1,30 @@
+{
+  "id": "2017-s1-q05",
+  "year": 2017,
+  "slot": 1,
+  "number": 5,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Why does the author say that the mall has been America's public square?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Malls did not bar anybody from entering the space."
+    },
+    {
+      "id": "2",
+      "text": "Malls were a great place to shop for a huge section of the middle class."
+    },
+    {
+      "id": "3",
+      "text": "Malls were a hangout place where families grew close to each other."
+    },
+    {
+      "id": "4",
+      "text": "Malls were a great place for everyone to gather and interact."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s1-p1",
+  "from": "past_papers/read/cracku/2017/slot1/varc/q005.json"
+}

@@ -1,0 +1,64 @@
+{
+  "answer": "23145",
+  "ways": [
+    {
+      "name": "fix the pairs by their links",
+      "steps": [
+        "Opener 2: it makes the general claim that framing ourselves online is nothing new; 3's verb of confirming again needs that claim before it, so 2 comes first and 3 after it (a general claim and its case): 2-3.",
+        "1 speaks of this instinct of announcing ourselves, a pointing word with the noun instinct; the instinct is named just before in 3, the urge to record our presence in photos: 3-1.",
+        "4 says we are given the power to show our faces with a few clicks; it restates 1's last clause, that the new tools enable us with easy apps: 1-4.",
+        "5 sums up the whole with a not-this-but-that: the wish is old (2, 3, 1), the ease is new (1, 4); a summing sentence comes after what it sums: 4-5.",
+        "The order is 2-3-1-4-5."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "test the one-move rivals",
+      "steps": [
+        "12345, 21345, 21435, 21453: 1 comes before 3, so its this instinct points to an instinct not yet named; fail.",
+        "31245, 31425, 31452, 32145: 3 opens, but its confirming again needs a claim before it; fail.",
+        "42315: 4 opens, its power given with no enabling before; fail.",
+        "52314: 5 opens with a contrast of old wish and new ease before either is set out; fail.",
+        "24315: 4 follows 2 directly, its power given before 1's enabling tools; fail.",
+        "25314: 5 comes before 3's case of the old instinct, so the case is cut off from the claim it backs; fail.",
+        "23415 and 23451: 4 follows the old albums, its clicks with no tools named; fail.",
+        "23514: 1's word merely sides with the nothing-new claim, so it cannot come after 5 has turned to what is new; and its this instinct is cut off from 3; fail.",
+        "23154: no pointing word fails; only the rule that a summing sentence sits after all it sums sets it below 23145. It survives as the rival."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "23154",
+      "why_wrong": "It puts the summing sentence before 4, which is part of the new ease the summing sentence sums; no pointing word breaks, so it stands as the rival."
+    },
+    {
+      "choice": "23514",
+      "why_wrong": "1 says the new tools merely heighten an old urge, which belongs before 5's turn to what is new, not after it."
+    },
+    {
+      "choice": "25314",
+      "why_wrong": "3 is the case for 2's claim that the wish is old, and 5's turn to what is new comes between them."
+    }
+  ],
+  "check": "Read 2-3-1-4-5: old claim, old albums as proof, the new tools only heighten that urge, what they let us do, and the summing contrast of old wish and new ease.",
+  "sure": "not sure",
+  "doubt": "Rival order 23154: 5 can come right after 1, since its sharp contrast, the old wish against the new ease, picks up 1's list of easy tools, and 4 can then close by showing that ease in use. It breaks no pointing word: 4's sense of being given power reaches back past 5 to 1's enabling, and 5's broadcast can point to 1's announcing. Against it: 5 sums up both halves of the paragraph, the old wish of 2, 3 and 1 and the new ease of 1 and 4, and a summing sentence sits after what it sums."
+}

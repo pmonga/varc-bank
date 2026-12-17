@@ -1,0 +1,30 @@
+{
+  "id": "2017-s1-q11",
+  "year": 2017,
+  "slot": 1,
+  "number": 11,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Steve Jobs predicted which one of the following with the introduction of the iPhone?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "People would switch from reading on the Internet to reading on their iPhones."
+    },
+    {
+      "id": "2",
+      "text": "People would lose interest in historical and traditional classics."
+    },
+    {
+      "id": "3",
+      "text": "Reading printed books would become a thing of the past."
+    },
+    {
+      "id": "4",
+      "text": "The production of e-books would eventually fall."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s1-p2",
+  "from": "past_papers/read/cracku/2017/slot1/varc/q011.json"
+}

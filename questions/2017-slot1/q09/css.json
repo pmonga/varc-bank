@@ -1,0 +1,38 @@
+{
+  "asks": "Why the printing press is likened to the internet.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "Paragraph 1 makes the likeness; paragraph 2 shows the press spreading knowledge quickly and keeping ideas from being put down."
+  },
+  "entry_point": "The museum director's words in paragraph 1, then the list in paragraph 2.",
+  "ways": [
+    "read what the likeness rests on",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Both were new and changed the world, which is true and broad."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Books are named, so wider reading seems to follow."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Pamphlets are named in paragraph 2."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

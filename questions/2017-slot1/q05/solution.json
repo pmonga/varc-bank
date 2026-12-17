@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read the paragraph the phrase closes",
+      "steps": [
+        "Paragraph 3 sets the mall against workplaces: it was a place of work and a place of gathering.",
+        "It lists first jobs, dates, family photos, and very different people all finding something there.",
+        "So it was where everyone met and mixed, a public square: choice 4."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 1 says no one was barred, which the passage never says.",
+        "Choice 2 is about shopping only, while the paragraph says people came for far more than that.",
+        "Choice 3 narrows the square to families growing close, one detail and not the point.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage says nothing about anyone being let in or kept out."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The paragraph says the mall was for far more than shopping, so shopping is not why it was the square."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Family photos are one item on a list; the square is about all kinds of people meeting, not families growing close."
+    }
+  ],
+  "check": "Paragraph 3 opens by calling the mall a gathering place and ends by calling it the square; everyone gathering fits both ends.",
+  "sure": "sure",
+  "doubt": null
+}

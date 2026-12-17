@@ -1,0 +1,30 @@
+{
+  "id": "2017-s1-q31",
+  "year": 2017,
+  "slot": 1,
+  "number": 31,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The central point in the first paragraph is that the economic benefits of the Olympic Games",
+  "choices": [
+    {
+      "id": "1",
+      "text": "are shared equally among the three organising committees."
+    },
+    {
+      "id": "2",
+      "text": "accrue mostly through revenue from advertisements and ticket sales."
+    },
+    {
+      "id": "3",
+      "text": "accrue to host cities, if at all, only in the long term."
+    },
+    {
+      "id": "4",
+      "text": "are usually eroded by expenditure incurred by the host city."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s1-p5",
+  "from": "past_papers/read/cracku/2017/slot1/varc/q031.json"
+}

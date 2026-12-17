@@ -1,0 +1,38 @@
+{
+  "asks": "Why the author ties two revolutions to the printing press.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      4
+    ],
+    "in_our_words": "Paragraph 4 credits printed enlightened voices; paragraph 2 says pamphlets moved the colonies to rise."
+  },
+  "entry_point": "The phrase about enlightened voices in print in paragraph 4.",
+  "ways": [
+    "read the link the author draws",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Maps and travel are in paragraph 2."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Religion and freedom are both in the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Revolutionary sounds right for revolutions, and opinions fits pamphlets."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

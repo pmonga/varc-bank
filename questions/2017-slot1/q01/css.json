@@ -1,0 +1,40 @@
+{
+  "asks": "The central idea of the whole passage on the closing of malls.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4,
+      5,
+      7
+    ],
+    "in_our_words": "Paragraph 3 turns from jobs to the mall as a meeting place for a broad class, the public square; paragraph 7 says the ways of meeting it was built for are fading."
+  },
+  "entry_point": "The but that opens paragraph 3, where the passage turns from work to gathering.",
+  "ways": [
+    "say the point, then match",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It covers both the figures of the opening and the social theme after, so it looks the most complete."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Paragraph 3 grants the mall's faults and then praises it, which can look like a weighing of pros and cons."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The last paragraph says people no longer need to go, which a reader may take as the passage's conclusion."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "very near"
+    }
+  }
+}

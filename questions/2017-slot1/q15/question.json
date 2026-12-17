@@ -1,0 +1,34 @@
+{
+  "id": "2017-s1-q15",
+  "year": 2017,
+  "slot": 1,
+  "number": 15,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and coherent short paragraph. Identify the odd one out.\nl. People who study children's language spend a lot of time watching how babies react to the speech they hear around them.\n2. They make films of adults and babies interacting, and examine them very carefully to see whether the babies show any signs of understanding what the adults say.\n3. They believe that babies begin to react to language from the very moment they are born.\n4. Sometimes the signs are very subtle — slight movements of the baby's eyes or the head or the hands.\n5. You'd never notice them if you were just sitting with the child, but by watching a recording over and over, you can spot them.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "People who study children's language spend a lot of time watching how babies react to the speech they hear around them."
+    },
+    {
+      "number": 2,
+      "text": "They make films of adults and babies interacting, and examine them very carefully to see whether the babies show any signs of understanding what the adults say."
+    },
+    {
+      "number": 3,
+      "text": "They believe that babies begin to react to language from the very moment they are born."
+    },
+    {
+      "number": 4,
+      "text": "Sometimes the signs are very subtle — slight movements of the baby's eyes or the head or the hands."
+    },
+    {
+      "number": 5,
+      "text": "You'd never notice them if you were just sitting with the child, but by watching a recording over and over, you can spot them."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2017/slot1/varc/q015.json"
+}

@@ -1,0 +1,38 @@
+{
+  "asks": "Which of four statements is not true by the passage.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "Paragraph 2 names the biologist's book only as a label; the challenge to the older view came from the study and the later paper."
+  },
+  "entry_point": "The dash after the biologist's name in paragraph 2.",
+  "ways": [
+    "check each against the text",
+    "ask what each name is doing"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "In the older view mixing prevents splits, so adding to them sounds false."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It was the old view, so it may seem to be denied."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Speciation may seem stronger than the three groups the study found."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

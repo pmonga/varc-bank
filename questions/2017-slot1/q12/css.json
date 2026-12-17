@@ -1,0 +1,38 @@
+{
+  "asks": "What the author uses to show doubt that the phone will match the press for faith and freedom.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      4,
+      6
+    ],
+    "in_our_words": "Paragraph 4 states the doubt; paragraph 6 backs it with the failed hope that phones would free closed societies."
+  },
+  "entry_point": "The word hope at the start of paragraph 6.",
+  "ways": [
+    "find the evidence on freedom",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Religion is named in the quoted line."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "These harms are in the passage and are bad news about the phone."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The return of printed books can suggest phones hurt reading."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

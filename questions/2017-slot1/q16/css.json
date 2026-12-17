@@ -1,0 +1,39 @@
+{
+  "asks": "Which choice best sums up the two biologists' argument in their 1969 paper.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "Paragraph 3 gives the paper's claims, the key one that isolation and gene mixing matter less than selection, set against paragraph 1's barrier view."
+  },
+  "entry_point": "The word also in paragraph 3, which adds the claim about selection, and the example that follows it.",
+  "ways": [
+    "set the paper against the view it challenged",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The pair did challenge the older biologist, so calling him wrong seems fair."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It is a true detail of the passage, the three groups."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is the first claim the paper is said to make, in near words."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "very near"
+    }
+  }
+}

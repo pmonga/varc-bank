@@ -1,0 +1,55 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "say the point, then match",
+      "steps": [
+        "Paragraphs 1 and 2 give the closings and the lost jobs; paragraph 3 turns, with a but, to what the mall was beyond a shop: a place to meet, the public square.",
+        "Paragraphs 4 to 7 ask what follows when it goes, recall it as a market square of a long line, and end on why: the ways of meeting it served are fading.",
+        "So the point is that malls once did a social job and that job is gone: choice 3."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 2 is not even a full claim, and the passage weighs no gains against losses: out.",
+        "Choice 4 gives only the cause in paragraph 7, a part taken for the whole: out.",
+        "Choice 1 joins the job figures to social life and pins both on the middle class, and it reads the social loss as an effect of the closings, while paragraph 7 makes it a cause: weaker than 3.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It sets the job losses beside the social loss as equal halves and makes the social change a result of the closings, while the passage spends its weight on the social role and gives the fading way of life as a cause."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The passage weighs no advantages against disadvantages; it grants the mall's flaws in passing only."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The rise of other ways to buy is the cause given at the close, one part, not what the whole passage is about."
+    }
+  ],
+  "check": "Read paragraph 3 and the last paragraph together: one says what the mall was beyond selling, the other says the habits it served are fading; choice 3 states just that.",
+  "sure": "not sure",
+  "doubt": "Rival choice 1: it names both halves of the passage, the lost jobs of paragraphs 1 and 2 and the lost meeting place of paragraphs 3 to 7, so a reader who weighs the opening figures as much as the rest may take it as the whole. Against it: the passage gives the jobs as a lead-in and spends its weight on the social role, and it makes the fading of that social pattern a cause of the closings (paragraph 7), not an effect on middle-class life."
+}

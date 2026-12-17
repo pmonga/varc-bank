@@ -1,0 +1,38 @@
+{
+  "asks": "Which choice is not a reason the author gives for the Games' burden on the city.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4
+    ],
+    "in_our_words": "Paragraphs 3 and 4 give scarce land, homes cleared, a busier life and money with other uses; no line speaks of visitors."
+  },
+  "entry_point": "The word EXCEPT, then the list of costs in paragraph 4.",
+  "ways": [
+    "check each against the text",
+    "spot the stranger"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "More productive uses may seem stronger than the text's question about best use."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Demolition and facilities may seem more than the text says."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The last line of paragraph 4 is brief and easy to miss."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "far"
+    }
+  }
+}

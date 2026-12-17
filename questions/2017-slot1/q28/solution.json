@@ -1,0 +1,55 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "state the position, then match",
+      "steps": [
+        "The author holds that Indian texts are better translated by Indians.",
+        "The reason: an Indian can learn English more easily than a westerner can grasp Indian culture, and faults of language are easier to mend than faults of content.",
+        "Choice 3 gives both the conclusion and that reason: choice 3."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 1 says both face the same challenges, while the text says each faces a different one.",
+        "Choice 4 says westerners are good at learning new languages, which the text does not say.",
+        "Choice 2 calls culture the essence of translation and speaks of an early lack, adding to what is said, and drops the point that language slips are easy to mend.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The text says the Indian's hard part is the language and the westerner's is the culture: different challenges, not the same."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It adds that culture is the essence of translation and that the lack of English is only early on, neither of which the text says, and it drops why: content faults are harder to mend."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The text says nothing about westerners being good at new languages; it says grammar is not their main trouble."
+    }
+  ],
+  "check": "The text's last sentence and the one before it, Indians should translate since culture is harder to grasp and content faults harder to mend, are what choice 3 says.",
+  "sure": "sure",
+  "doubt": null
+}

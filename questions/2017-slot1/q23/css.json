@@ -1,0 +1,38 @@
+{
+  "asks": "What can be inferred about the great explorers.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 5 says the explorer thought with east on top, heading for paradise, like a church world map; paragraph 4 says those maps put east up toward Eden."
+  },
+  "entry_point": "The explorer's words about paradise in paragraph 5.",
+  "ways": [
+    "read the historian's account of the navigators",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is the tempting view the paragraph names first."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Navigation brings the compass to mind, and compasses appear in paragraph 3."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Explorers and maps go together in a passage about maps."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

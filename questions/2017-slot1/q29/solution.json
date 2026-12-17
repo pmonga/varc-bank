@@ -1,0 +1,60 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "follow the pointing words",
+      "steps": [
+        "1 says brain scientists have just begun to study exercise inside brain cells, at the genes; 2's even there points to those genes: 1-2.",
+        "3 says moving muscles makes proteins that reach the brain and work in thought; 5's these factors points to those proteins: 3-5.",
+        "1-2-3-5 is one account of how the body acts on the mind at the level of cells.",
+        "4 is about how modern life has driven movement out of our days, a frame with no link to the cells: 4."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    },
+    {
+      "name": "try each one out",
+      "steps": [
+        "Leave out 1: 2's even there has nothing to point to.",
+        "Leave out 3: 5's these factors has nothing to point to.",
+        "Leave out 2 or 5: the run loses a step but the others still need each other.",
+        "Leave out 4: nothing is lost: 4."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It names the genes that 2's even there points to."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It draws from 1's study of genes the body's sway on the mind, which 3 then shows."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It names the proteins that 5's these factors points to."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "Its these factors points back to 3's proteins and closes the account."
+    }
+  ],
+  "check": "Read 1-2-3-5: the study at the genes, the body's sway even there, the proteins that do it, the new work describing them; 4's modern screens have no place in it.",
+  "sure": "sure",
+  "doubt": null
+}

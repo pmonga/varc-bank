@@ -1,0 +1,54 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read the close",
+      "steps": [
+        "The passage measures the phone against the press, which opened minds.",
+        "Paragraph 4 waits to see the phone do the same; paragraph 6 doubts that its change is for the better as the press's was.",
+        "So far it has not matched the press in opening minds: choice 2."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 1 weighs gains against harms, a sum the author never does.",
+        "Choice 3 blames speed of change, which is not said.",
+        "Choice 4 compares waste and makes daydreaming a waste, while the passage says daydreaming was lost.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The author does not say the harms outweigh the gains; the doubt is whether it has done what the press did."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The pace of change is not what disappoints the author."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage says phones ended daydreaming, the opposite of people spending more time on it."
+    }
+  ],
+  "check": "The last sentence asks whether the phone changed the world for the better, as the press did, or only changed it: not yet the press's equal, choice 2.",
+  "sure": "sure",
+  "doubt": null
+}

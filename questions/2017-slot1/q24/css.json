@@ -1,0 +1,37 @@
+{
+  "asks": "What the passage asserts about the main cause of north-up maps today.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "Paragraph 5 raises the question and rejects the likely answer without giving another."
+  },
+  "entry_point": "The question that opens paragraph 5.",
+  "ways": [
+    "look for the answer to the passage's own question",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Magnetic north sounds like the obvious cause."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The navigators are named as the tempting answer."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Church maps are the European maps of the passage."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

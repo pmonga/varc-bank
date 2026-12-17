@@ -1,0 +1,53 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "check each against the text",
+      "steps": [
+        "The stem asks for the one burden the author does not give.",
+        "Scarce land held by venues (1) is in paragraph 3; homes cleared (2) and money with better uses (3) are in paragraph 4.",
+        "A flood of visitors straining the city is not said: choice 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "spot the stranger",
+      "steps": [
+        "Paragraph 4 says life grows busier and more crowded, but it names no visitors and no strain on services.",
+        "The other three each match a line: choice 4."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 3 asks whether venues are the best use of scarce city land."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 4 says homes are cleared and people moved."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 4 closes by saying the shrinking public money has other good uses."
+    }
+  ],
+  "check": "Search paragraphs 3 and 4 for visitors: none; the only near line is about a busier life, not a strain from visitors.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,56 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "state the position, then match",
+      "steps": [
+        "The author's core claim: warming does not cause storms such as this one, but it makes them wetter and stronger.",
+        "The rest gives the how: warmer seas and air hold and give more water and energy, and higher seas add to the surge.",
+        "Choice 2 keeps the core claim in its first half; its second half adds a limit but does not twist the claim.",
+        "Choices 1, 3 and 4 each deny, garble or hedge the core claim: choice 2."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 1 says warming and the storm are unrelated: a reversal.",
+        "Choice 3 makes melting ice the cause of more vapour in the air, which garbles the text: the air holds more vapour because it is warmer; melt and expansion raise the sea.",
+        "Choice 4 adds that the effect may not hold for every storm, against the author's general claim, and adds a jab at the naive.",
+        "Choice 2 keeps the core claim and adds only a small limit: the least wrong."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It reverses the passage, which ties the storm's force to warming."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It makes melted ice the source of more vapour in the air, while the text gives warmer air and seas for the vapour and melt for the higher sea."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It hedges the author's general claim to some storms only and adds a charge of naivety the author does not make."
+    }
+  ],
+  "check": "Set the author's line that warming makes storms wetter and stronger without causing them beside choice 2's first half: they say the same.",
+  "sure": "not sure",
+  "doubt": "Rival choice 4: it keeps the link between warming and the force of storms and the moisture point. Against it: it adds a sneer at those who think otherwise and closes by saying the effect may not hold for all storms, while the author gives the effect as general. Choice 2 keeps the core claim exactly but adds a limit on what the equation can predict that the text never states; a reader who weighs that addition more heavily than 4's hedge may pick 4."
+}

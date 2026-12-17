@@ -1,0 +1,52 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "look for the answer to the passage's own question",
+      "steps": [
+        "Paragraph 5 asks when north became the top and rejects the navigators.",
+        "No other cause is given; the passage ends without one: choice 4."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 1: the compass is set aside, and for China only.",
+        "Choice 2: the navigators are named and rejected.",
+        "Choice 3: church maps put east, not north, on top.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The compass is named only to be set aside as the reason for Chinese maps."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The historian rejects the navigators as the cause."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Church world maps put east on top, so they cannot be the cause of north on top."
+    }
+  ],
+  "check": "Read paragraph 5 to the end: the question of when north became the top is left without an answer.",
+  "sure": "sure",
+  "doubt": null
+}

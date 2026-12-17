@@ -1,0 +1,53 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the historian's account of the navigators",
+      "steps": [
+        "Paragraph 5: the explorer described the world with east at the top and said he sailed toward paradise, with the mind of a church world map.",
+        "Paragraph 4 says those church maps put east up, toward Eden: a religious reason.",
+        "So they used an east-up view for reasons of faith: choice 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 1 is the tempting answer the historian rejects.",
+        "Choice 2: the text says they steered by a star, not a compass.",
+        "Choice 4: the text says no one then knew where they were going; it does not say they used early maps.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The historian says they did not think of the world with north on top, so they did not set that habit."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "They are said to have steered by the pole star, not by the compass."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Nothing says they steered by early maps; the text stresses that they did not know where they were heading."
+    }
+  ],
+  "check": "Paradise and the church world map in paragraph 5 join with paragraph 4's east toward Eden: an east-up view rooted in faith.",
+  "sure": "sure",
+  "doubt": null
+}

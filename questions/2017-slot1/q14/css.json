@@ -1,0 +1,38 @@
+{
+  "asks": "The main conclusion about the new device.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      4,
+      6
+    ],
+    "in_our_words": "Paragraphs 4 and 6 say the writer still waits for the phone to match the press in opening minds and doubts it has changed the world for the better."
+  },
+  "entry_point": "The last sentence of paragraph 6.",
+  "ways": [
+    "read the close",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Paragraph 3 lists many harms after granting gains."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The phone is young and changed much, which may suggest too fast."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Daydreaming is named in the passage."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

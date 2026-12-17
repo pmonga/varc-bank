@@ -1,0 +1,54 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "check each against the text",
+      "steps": [
+        "The stem asks for the one statement the passage does not support.",
+        "The book of 1968 is named only to say who the biologist was; nothing says the book questioned views on species: choice 2 is unsupported.",
+        "The other three each have a line behind them: gene mixing is a factor in divergence (paragraph 3), slow change over ages (paragraph 1), groups apart though close (paragraph 2): choice 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "ask what each name is doing",
+      "steps": [
+        "The book's title sits in a dash after the biologist's name, a label, not a claim.",
+        "The challenge to the older view came from the study and the 1969 paper, not the book.",
+        "So the statement about the book is the one not true by the passage: choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 3 names gene mixing among the factors in divergence, if less weighty than selection."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 1 says changes unfolded slowly and unseen over ages; the passage does not deny it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 2 shows three groups that seldom mixed on a small reserve, the kind of split the pair took as evidence."
+    }
+  ],
+  "check": "Read the dash after the biologist's name in paragraph 2: it names his book and says nothing of what the book argued.",
+  "sure": "not sure",
+  "doubt": "Rival choice 1: gene mixing works against a split in the older view, so a reader may judge that it does not add to divergence and call 1 the false one. Against it: paragraph 3 counts gene mixing among the things that bear on divergence, if less than selection, so 1 has some ground; choice 2 has none, since the book is named only to say who the biologist is."
+}

@@ -1,0 +1,37 @@
+{
+  "asks": "The central point of the first paragraph about the Games' gains to a host city.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Paragraph 1 says the Games' own income goes to the sporting bodies and any gain to the city must come later from lasting things."
+  },
+  "entry_point": "The sentence about turning the costs of the short event into long-run returns.",
+  "ways": [
+    "read the paragraph's turn",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Three bodies are named as taking the income."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Publicity is named as a source of gain."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Several billions of costs are named, and the outlook is called poor."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}
