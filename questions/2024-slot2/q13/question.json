@@ -1,0 +1,30 @@
+{
+  "id": "2024-s2-q13",
+  "year": 2024,
+  "slot": 2,
+  "number": 13,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "We can assume that the author would support all of the following views EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "While technological advances in the past have had innocuous or beneficial outcomes, more recent advances have the potential to be more threatening globally."
+    },
+    {
+      "id": "2",
+      "text": "The by-products of leaded fuel, rather than the fuel itself, were responsible for the build-up of carbon-related gases in the atmosphere."
+    },
+    {
+      "id": "3",
+      "text": "It has become far easier for people today to bring out innovations with dire worldwide consequences than it was earlier."
+    },
+    {
+      "id": "4",
+      "text": "The emissions caused by the large-scale use of leaded fuel ought to have been addressed earlier than they were."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s2-p3",
+  "from": "past_papers/read/cracku/2024/slot2/varc/q013.json"
+}

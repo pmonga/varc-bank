@@ -1,0 +1,39 @@
+{
+  "asks": "Which example the author does not give as an unplanned side effect.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3,
+      5
+    ],
+    "in_our_words": "The second paragraph makes factory cooling the intended use; the side effects are the migration, the music, the computing lineage and the waste gases."
+  },
+  "entry_point": "The word intended in the second paragraph.",
+  "ways": [
+    "tell the intended use from the side effect",
+    "strike out the listed side effects"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Its technical name may make it seem outside the list of examples."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The loom's role is told through toys, so a reader may doubt it was a side effect."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A reader may count the new use as the inventor's own aim."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

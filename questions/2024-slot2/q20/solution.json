@@ -1,0 +1,54 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find the unsupported claim",
+      "steps": [
+        "Turn the stem round: find the claim the passage gives no ground for.",
+        "Paragraphs 1 and 2 tie the wish for spices to empire and the voyages (choices 1 and 4); paragraph 6 ranks tobacco above spices in commercial reach (choice 3).",
+        "Nothing says India was taken for spices and gold: choice 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out the supported",
+      "steps": [
+        "Choice 1: paragraph 1 says desire for spices fed empires.",
+        "Choice 4: paragraph 2 says demand inspired the voyages that began colonialism.",
+        "Choice 3: paragraph 6 gives tobacco more commercial promise.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 1 says the wish for spices helped drive colonial empires."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 6 says spices lacked the commercial promise of tobacco."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 2 says demand for spices set off the voyages that opened European colonialism."
+    }
+  ],
+  "check": "No paragraph speaks of India being colonised, or of gold as a reason; gold appears only as a measure of allure.",
+  "sure": "sure",
+  "doubt": null
+}

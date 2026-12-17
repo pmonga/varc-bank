@@ -1,0 +1,53 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "match each choice to the opponents' paragraph",
+      "steps": [
+        "Turn the stem round: three choices are objections of paragraph 4; find the one that is not.",
+        "Paragraph 4 gives: referees grow less critical, may refuse to review, or take longer.",
+        "Choice 2 says openness leaves referees safe from unfair criticism, the reverse of any objection: choice 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "spot the reversal",
+      "steps": [
+        "An objection to openness must name a harm of openness.",
+        "Choice 2 names a shield, not a harm, and openness would expose referees, not shelter them.",
+        "So it cannot be an objection: choice 2."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 4 fears that referees may decline to judge papers at all."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 4 fears referees will soften their criticism if reports are public."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 4 fears referees will take longer out of fear of scrutiny."
+    }
+  ],
+  "check": "Read choice 2 back into paragraph 4: it turns the fear of exposure on its head, while the other three each match one clause.",
+  "sure": "sure",
+  "doubt": null
+}

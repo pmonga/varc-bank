@@ -1,0 +1,51 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "go to the last paragraph",
+      "steps": [
+        "Paragraph 7: conflict is likelier in poor rural areas, where farms and wild habitat are mixed, which makes encounters likelier by chance.",
+        "Choice 4 says just that."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out the reversals",
+      "steps": [
+        "Choices 1 and 2 say mixed or wild lands lower conflict, the reverse of the paragraph.",
+        "Choice 3 speaks of uniform farmland, which the passage never discusses.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage does not discuss unbroken wilderness, and its point is that mixing raises conflict."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It turns the paragraph round: mixing raises the chance of conflict."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Uniform farmland is never discussed; the passage blames mixed, not uniform, lands."
+    }
+  ],
+  "check": "Choice 4 restates the last paragraph's two findings, the place and the chance of meeting.",
+  "sure": "sure",
+  "doubt": null
+}

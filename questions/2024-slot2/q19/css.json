@@ -1,0 +1,37 @@
+{
+  "asks": "Which conclusion hearers of the legend of guarded pepper trees would be least likely to reach.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "The fifth paragraph ties the legend to scarcity, price and the look of black pepper."
+  },
+  "entry_point": "The fifth paragraph's first sentence on scarcity and price.",
+  "ways": [
+    "ask what the legend explains",
+    "strike out the likely conclusions"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "A reader may think hearers would see danger, not price."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is so obvious that it may seem too simple."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A reader may think the burning, not the snakes, decides the supply."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "far"
+    }
+  }
+}

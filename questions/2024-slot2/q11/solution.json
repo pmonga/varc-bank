@@ -1,0 +1,51 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "restate the paragraph",
+      "steps": [
+        "Paragraph 1: every big advance is trailed by effects no one foresaw, sometimes harmless or good; the press leads, step by step, to the telescope.",
+        "So the full reach of an advance runs far past its aim and cannot be seen at first: choice 2."
+      ],
+      "skills": [
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the overreach",
+      "steps": [
+        "Choice 1 says most effects were good; the paragraph says only sometimes.",
+        "Choices 3 and 4 tell us how to judge inventions; the paragraph prescribes nothing.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The paragraph says only that some side effects are harmless or good, not most."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The paragraph gives no rule for judging inventions."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The chain to new instruments is one example, not a measure of worth the author proposes."
+    }
+  ],
+  "check": "Choice 2 keeps both parts of the paragraph: the unforeseen effects and their long reach past the aim.",
+  "sure": "sure",
+  "doubt": null
+}

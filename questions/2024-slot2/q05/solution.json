@@ -1,0 +1,52 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "test each summary for its faults",
+      "steps": [
+        "The passage: states fight with four tools; information is struck first; governments watch telecom and networks; now they use online troops to sway opinion, in many countries.",
+        "Choice 4 keeps information war under that model, the monitoring and the troops shaping opinion: nothing added, nothing bent.",
+        "The others each add or twist a point, so choice 4."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "find the core and match it",
+      "steps": [
+        "The core is that governments wage information war, by watching networks and by troops that sway opinion online.",
+        "Only choice 4 holds both halves without a claim the text does not make."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It says governments exploit open data rules and aim at their own people; the text says neither."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It makes the troops the main use of the four-tool model, which the text does not say."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It has information war run alongside armed force, while the text says it comes before the army is sent."
+    }
+  ],
+  "check": "Choice 4 adds no claim and leaves out no main point: the model, the watching of networks and the troops.",
+  "sure": "sure",
+  "doubt": null
+}

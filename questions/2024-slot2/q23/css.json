@@ -1,0 +1,37 @@
+{
+  "asks": "Where a sentence on science crowning late risers fits in a playful paragraph on a sleep study.",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The line after gap 2 hedges a claim, and only the given sentence is the bold claim it hedges."
+  },
+  "entry_point": "The hedge, that it may be more complex, right after gap 2.",
+  "ways": [
+    "find the line that needs it",
+    "strike out the gaps"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "Gap 1 follows the promise of great news, which the crowning could seem to be."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Gap 3 follows the study, which the crowning could seem to sum up."
+    },
+    {
+      "choice": "1",
+      "why_tempting": "Gap 4 follows the claim that the study is real, which could seem to lead to a verdict."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

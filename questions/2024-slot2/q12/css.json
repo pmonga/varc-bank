@@ -1,0 +1,38 @@
+{
+  "asks": "Why the author brings in three inventors.",
+  "kind": "purpose-of-part",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "The second and third paragraphs use the three to show effects far from, or other than, what each invention was for."
+  },
+  "entry_point": "What the three examples share.",
+  "ways": [
+    "find the common thread",
+    "strike out the narrow and the strong"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The loom and the computer are a chain of invention."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The three outcomes do look good."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The phonograph's use did change, and the passage speaks of surprising uses."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

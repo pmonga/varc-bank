@@ -1,0 +1,51 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "test each summary for its faults",
+      "steps": [
+        "The passage: limits have always existed, but now are worse; creation needs freedom to build without checking each step; comics now hold back for fear of trouble, which kills creativity.",
+        "Choice 4 keeps freedom as needed and fear as what stifles fresh work, and adds nothing: choice 4."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "find the core and match it",
+      "steps": [
+        "The core: fear makes comedians censor themselves, and that ends creative work, which needs freedom.",
+        "Only choice 4 holds both the need for freedom and the harm of fear."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It turns the speaker's account into orders and drops the fear that drives the problem."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It makes a general claim about critical thought that the speaker does not make."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It says comedians are stopped from outside, while the speaker blames their own fearful checking, and it speaks of the art dying, not creativity."
+    }
+  ],
+  "check": "Choice 4 holds the need for freedom and the self-censoring fear without adding a claim.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2024-s2-q16",
+  "year": 2024,
+  "slot": 2,
+  "number": 16,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit.\nSentence: [T]he Europeans did not invent globalization.\nParagraph: The first phase of globalization occurred long before the introduction of either steam or electric power…Chinese consumers at all social levels consumed vast quantities of spices, fragrant woods and unusual plants. The peoples of Southeast Asia who lived in forests gave up their traditional livelihoods and completely reoriented their economies to supply Chinese consumers….___(1)___. These exchanges of the year 1000 opened some of the routes through which goods and peoples continued to travel after Columbus traversed the mid- Atlantic. ___(2)___. Yet the world of 1000 differed from that of 1492 in important ways….the travellers who encountered one another in the year 1000 were much closer technologically. ___(3)___. They changed and augmented what was already there since 1000. ___(4)___. If globalization hadn’t yet begun, Europeans wouldn’t have been able to penetrate the markets in so many places as quickly as they did after 1492.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Option 1"
+    },
+    {
+      "id": "2",
+      "text": "Option 4"
+    },
+    {
+      "id": "3",
+      "text": "Option 2"
+    },
+    {
+      "id": "4",
+      "text": "Option 3"
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2024/slot2/varc/q016.json"
+}

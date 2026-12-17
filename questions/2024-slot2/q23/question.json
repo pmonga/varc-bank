@@ -1,0 +1,30 @@
+{
+  "id": "2024-s2-q23",
+  "year": 2024,
+  "slot": 2,
+  "number": 23,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit.\nSentence: Science has officially crowned us superior to our early-rising brethren.\nParagraph: My fellow night owls, grab a strong cup of coffee and gather around: I have great news. ___(1)___. For a long time, our kind has been unfairly maligned. Stereotyped as lazy and undisciplined. Told we ought to be morning larks. Advised to go to bed early so we can wake before 5am and run a marathon before breakfast like all high-flyers seem to do. Now, however, we are having the last laugh. ___(2)___. It may be a tad more complicated than that. A study published last week, which you may have already seen while scrolling at 1am, suggests that staying up late could be good for brain power. ___(3)___. Is this study a thinly veiled PR exercise conducted by a caffeine-pill company? Nope, it’s legit. ___(4)___. Research led by academics at Imperial College London studied data on more than 26,000 people and found that “self-declared ‘night owls’ generally tend to have higher cognitive scores”.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Option 4"
+    },
+    {
+      "id": "2",
+      "text": "Option 3"
+    },
+    {
+      "id": "3",
+      "text": "Option 1"
+    },
+    {
+      "id": "4",
+      "text": "Option 2"
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2024/slot2/varc/q023.json"
+}

@@ -1,0 +1,54 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "follow the legend's gap",
+      "steps": [
+        "Turn the stem round: three outcomes are unlikely; find the likely one.",
+        "Paragraph 5 says the burning story explains black, shrivelled corns but not white ones.",
+        "White corns would show the story's gap, so Europeans would come to doubt it: choice 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the unlikely",
+      "steps": [
+        "Maps that were vague would not become guides for travel (1).",
+        "One trader's goods would not lower prices (3).",
+        "Pepper would not stop being exotic from one new colour (4).",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 4 shows the maps were vague and fanciful; one cargo would not make them guides."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "A single trader's cargo would not change the sense of scarcity that held prices high."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Distant origin and lore keep pepper exotic whatever its colour."
+    }
+  ],
+  "check": "The passage itself notes that the burning story fails for white pepper, so a white cargo would bring that failure into view.",
+  "sure": "sure",
+  "doubt": null
+}

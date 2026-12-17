@@ -1,0 +1,51 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find the common thread",
+      "steps": [
+        "Each of the three made something whose largest effect lay outside what he meant: a mass migration, a music trade, a line to computing.",
+        "The point is that inventors could not foresee where their work would lead: choice 2."
+      ],
+      "skills": [
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the narrow and the strong",
+      "steps": [
+        "Choice 1 fits only the toys and the loom, not the migration or the music.",
+        "Choice 3 brings in good or bad, which the examples do not weigh.",
+        "Choice 4 says inventions usually serve other ends; air-conditioning kept its purpose.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Only one of the three examples ends in further invention."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The examples are about the unforeseen, not about benefit."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It overstates: cooling still did what it was meant to do; the side effect was elsewhere."
+    }
+  ],
+  "check": "Each example is framed as a result its maker did not plan or expect, which is the point of choice 2.",
+  "sure": "sure",
+  "doubt": null
+}

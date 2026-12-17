@@ -1,0 +1,38 @@
+{
+  "asks": "Which motive for refereeing the passage does not list.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "The first paragraph gives two motives for refereeing; the second speaks of posting reviews to win credit; no line speaks of gaining sway."
+  },
+  "entry_point": "The opening paragraph's account of why scholars referee.",
+  "ways": [
+    "find the reasons in the opening paragraph",
+    "strike out by the text"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "A reader who misses the EXCEPT picks the first motive found."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The credit sought in paragraph 2 is for posting, not for refereeing, so a strict reader may call it not listed."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "A reader who misses the EXCEPT picks the second motive found."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "very near"
+    }
+  }
+}

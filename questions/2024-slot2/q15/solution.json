@@ -1,0 +1,51 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "test each summary for its faults",
+      "steps": [
+        "The passage: big findings come from physicists working with other fields; their habits clash; yet the wish and the gains are real.",
+        "Choice 1 keeps the clash and the findings, and adds nothing: choice 1."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "find the core and match it",
+      "steps": [
+        "The core: across a gap of method, the joint work pays off.",
+        "Only choice 1 holds both the gap and the payoff."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It credits big data to physics, while the text says physicists throw much information away; it also drops the clash."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It calls all partners social scientists and leaves out the clash of habits."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It says the differences were buried, which the text never says."
+    }
+  ],
+  "check": "Choice 1 holds the two halves of the passage, the clash of styles and the findings, with no added claim.",
+  "sure": "sure",
+  "doubt": null
+}

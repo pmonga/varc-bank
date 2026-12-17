@@ -1,0 +1,56 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find a ground for each cause",
+      "steps": [
+        "Turn the stem round: three choices have a ground in the passage as causes of the decline; find the one without.",
+        "Paragraph 3: hot spices fought bacteria when there was no cold storage, so cold storage would lessen their need (choice 1).",
+        "Paragraph 3: spices were medicine under the theory of humours, so a change in medicine would lessen their pull (choice 3).",
+        "Paragraphs 4 and 5: high prices rested on believed scarcity, so more supply would lessen their pull (choice 2).",
+        "Nothing in the passage points to a change in cooking as a cause: choice 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the grounded ones",
+      "steps": [
+        "Choices 1, 2 and 3 each undo one reason for prizing spices that the passage gives.",
+        "Choice 4 undoes none; it restates the decline more than it explains it.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 3 ties hot spices to keeping meat in an age with no cold storage, so cold storage would weaken their need."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 5 ties high price to believed scarcity, so greater supply would weaken their allure."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 3 makes spices part of medicine by humours, so a change in medicine would weaken their use."
+    }
+  ],
+  "check": "Each of the three struck choices removes a reason the passage gives for prizing spices; a change of cuisine removes none and is not raised.",
+  "sure": "not sure",
+  "doubt": "Rival: choice 1. Paragraph 3 sets aside the claim that spices hid spoiled meat and stresses that meat was fresh, so a reader may say cold storage was never a reason and so cannot be inferred. Choice 4 is kept because paragraph 3 still grants spices a part in keeping meat, while nothing at all speaks of cooking changing."
+}

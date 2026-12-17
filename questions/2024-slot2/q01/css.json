@@ -1,0 +1,38 @@
+{
+  "asks": "Which benefit of opening review data the passage never puts forward.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "The second and third paragraphs list what open data could do: catch fraud, cut waste, show bias in who reviews; the skill of the referee is not among them."
+  },
+  "entry_point": "The turned stem, then the list of uses in paragraphs 2 and 3.",
+  "ways": [
+    "tick off the reasons given",
+    "strike out the stated ones"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is a stated benefit, so a reader who loses the turn of the stem may take it."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It says race where the passage speaks of region, so a reader may think it is not stated."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is so general that a reader may doubt the passage says it in those terms."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "untangle the stem",
+      "steps": [
+        "A statement whose falsity clashes with the passage is one the passage holds true.",
+        "Paragraph 2 holds that fed animals lose their fear of people: that is choice 3.",
+        "If choice 3 were false, the passage's account of habituation would fail: choice 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "test each choice's denial",
+      "steps": [
+        "Deny 1: climate has a real effect; the passage agrees, so no clash.",
+        "Deny 2: hunting attacks are not common; the passage agrees, so no clash.",
+        "Deny 4: avoidance has not been proven to work; the passage never says it was proven, so no clash.",
+        "Deny 3: fed animals keep their fear; this clashes with paragraph 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage says climate plays a part, so the statement's denial agrees with it."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The passage calls hunting attacks rare, so the statement is already at odds with it and its denial fits."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage says half the attacks could have been avoided, not that efforts were made and worked; its denial does not clash."
+    }
+  ],
+  "check": "Choice 3 is the only statement the passage asserts outright, so only its denial contradicts the text.",
+  "sure": "sure",
+  "doubt": null
+}

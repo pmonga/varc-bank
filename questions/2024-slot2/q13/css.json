@@ -1,0 +1,39 @@
+{
+  "asks": "Which of four views the author would not hold.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      4,
+      5,
+      6
+    ],
+    "in_our_words": "Paragraph 4 gives carbon to the whole industrial age; paragraph 5 puts leaded fuel's harm in its waste and says it was seen early; paragraph 6 looks to global harms from small groups."
+  },
+  "entry_point": "The turned stem, then the fifth paragraph's grouping of two harmful products.",
+  "ways": [
+    "check each view against the passage",
+    "find support for the other three"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The passage's gravest case, carbon, is old, which seems to clash with past effects being harmless."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It sounds extreme in saying far easier."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is a judgment, ought, that the author never states."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

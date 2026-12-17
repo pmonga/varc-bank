@@ -1,0 +1,37 @@
+{
+  "asks": "Which of four objections to open review the opponents do not raise.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "The fourth paragraph gives three fears of the opponents: softer reviews, referees who decline, and slower work."
+  },
+  "entry_point": "The opponents' paragraph, read clause by clause.",
+  "ways": [
+    "match each choice to the opponents' paragraph",
+    "spot the reversal"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Its odd wording about critical manuscripts may make a reader think it is not the passage's point."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Its talk of honest reviews being vital may seem to go beyond the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A reader may forget the delay, which comes last in the paragraph."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "far"
+    }
+  }
+}

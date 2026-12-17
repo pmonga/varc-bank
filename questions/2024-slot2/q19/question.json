@@ -1,0 +1,30 @@
+{
+  "id": "2024-s2-q19",
+  "year": 2024,
+  "slot": 2,
+  "number": 19,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In the context of the passage, the people who heard the story of pepper trees being guarded by snakes would be least likely to arrive at the conclusion that",
+  "choices": [
+    {
+      "id": "1",
+      "text": "this is why pepper is so hot."
+    },
+    {
+      "id": "2",
+      "text": "pepper is costly for good reason."
+    },
+    {
+      "id": "3",
+      "text": "it is not advisable to go to India to harvest the pepper themselves."
+    },
+    {
+      "id": "4",
+      "text": "it is no surprise that the pepper supply is so limited."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s2-p4",
+  "from": "past_papers/read/cracku/2024/slot2/varc/q019.json"
+}

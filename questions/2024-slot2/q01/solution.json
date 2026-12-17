@@ -1,0 +1,55 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "tick off the reasons given",
+      "steps": [
+        "Turn the stem round: three choices are benefits the passage claims for open data; find the one it never claims.",
+        "Paragraph 2 names fraud, waste and bias; paragraph 3 gives the bias in who reviews and the fake self-reviews.",
+        "Nothing anywhere speaks of picking referees who know the subject: choice 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the stated ones",
+      "steps": [
+        "Choice 1 is the fake self-review of paragraph 3: struck.",
+        "Choice 3 is the list of paragraph 2: struck.",
+        "Choice 2 is the skew in reviewers shown in paragraph 3: struck.",
+        "Choice 4 alone is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 3 gives authors posing as outside referees of their own work as a fraud open data could catch."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 3 reports few women and few reviewers from poorer countries, a bias open data could bring to light."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 2 says shared data could help stamp out fraud, waste and bias."
+    }
+  ],
+  "check": "Search all six paragraphs for any word on matching referees to a subject: there is none, while each of the other three has its line.",
+  "sure": "sure",
+  "doubt": null
+}

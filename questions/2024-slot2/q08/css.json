@@ -1,0 +1,39 @@
+{
+  "asks": "Which statement, if false, would clash with the passage's account of why attacks happen.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      4,
+      6
+    ],
+    "in_our_words": "Paragraph 2 asserts that animals reliant on our food lose their fear; paragraphs 4 and 6 only say attacks could be avoided and climate plays an unproven part."
+  },
+  "entry_point": "The double turn in the stem: if false, inconsistent.",
+  "ways": [
+    "untangle the stem",
+    "test each choice's denial"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Climate is a concern of the passage, so a reader may pick it without working out the denial."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "A reader may lose the turn and pick the one the passage plainly rejects."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The passage's claim that half could be avoided seems to stand behind it."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

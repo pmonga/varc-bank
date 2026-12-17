@@ -1,0 +1,30 @@
+{
+  "id": "2024-s2-q20",
+  "year": 2024,
+  "slot": 2,
+  "number": 20,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In the context of the passage, which one of the following conclusions CANNOT be reached?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The spice trade was a driver of colonial expansion."
+    },
+    {
+      "id": "2",
+      "text": "India was colonised for its spices and gold."
+    },
+    {
+      "id": "3",
+      "text": "Tobacco was more marketable than spices."
+    },
+    {
+      "id": "4",
+      "text": "Colonialism was motivated by the demand for spices."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s2-p4",
+  "from": "past_papers/read/cracku/2024/slot2/varc/q020.json"
+}

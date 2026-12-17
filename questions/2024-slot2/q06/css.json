@@ -1,0 +1,38 @@
+{
+  "asks": "What the passage gives as a cause of wild carnivores growing used to people.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "The second paragraph says that animals fed by people lose their fear; the third adds that feeding leads to habituation."
+  },
+  "entry_point": "The second paragraph's account of animals that link people with food.",
+  "ways": [
+    "go to the paragraph on food",
+    "strike out the other causes"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is one of the drivers named and speaks of human interference."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Climate change is named as a growing driver."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is a cause of attacks named in the same paragraph."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "far"
+    }
+  }
+}

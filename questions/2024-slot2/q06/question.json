@@ -1,0 +1,30 @@
+{
+  "id": "2024-s2-q06",
+  "year": 2024,
+  "slot": 2,
+  "number": 6,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the passage, what is a significant factor that contributes to the habituation of carnivores to human presence?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The natural aggression exhibited by carnivores, exacerbated by human interference, particularly when they are safeguarding their offspring or food sources."
+    },
+    {
+      "id": "2",
+      "text": "The increased scarcity of resources due to climate change, forcing carnivores to venture outside their natural habitats in search of sustenance."
+    },
+    {
+      "id": "3",
+      "text": "The predatory perception of humans as potential prey within the carnivores’ food chain."
+    },
+    {
+      "id": "4",
+      "text": "The reduction in carnivores’ instinctive fear response, resulting from their reliance upon human-provided food."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s2-p2",
+  "from": "past_papers/read/cracku/2024/slot2/varc/q006.json"
+}

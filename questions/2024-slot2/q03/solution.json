@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "go to the close",
+      "steps": [
+        "The last paragraph gives the author's own stance: secrecy should stop being the rule and be kept only where it is needed.",
+        "That is a call for more openness across the review process: choice 4."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "test each choice against the stance",
+      "steps": [
+        "The author argues throughout for opening review data; choice 2 runs against that.",
+        "Choice 1 is about picking referees, a topic the passage does not raise.",
+        "Choice 3 is the fallback of paragraph 5, offered only where reviews cannot be shared; it is not a general preference.",
+        "Choice 4 matches the drift of the whole and the close."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Screening referees for subject knowledge is never discussed."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Keeping reviewers hidden is the opponents' view; the author wants secrecy only when needed."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Sharing data instead of reviews is a fallback for cases where reviews cannot be shared, not what the author prefers."
+    }
+  ],
+  "check": "The final sentence's shift from secrecy by default to secrecy by need is a plain call for more openness, as choice 4 says.",
+  "sure": "sure",
+  "doubt": null
+}

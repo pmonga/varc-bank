@@ -1,0 +1,51 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "go to the paragraph on food",
+      "steps": [
+        "Paragraph 2: animals that come to rely on people's food grow less wary of people and lose their natural fear.",
+        "That loss of fear through reliance on our food is choice 4."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the other causes",
+      "steps": [
+        "Choice 1 is defensive aggression, a separate cause in paragraph 1.",
+        "Choice 2 is climate, a separate driver in paragraph 6.",
+        "Choice 3 is hunting, a separate cause at the end of paragraph 2.",
+        "Only choice 4 speaks of growing used to people."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Defence of young or food is its own kind of conflict and is not tied to growing used to people."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Scarcity from climate brings contact, but the passage does not link it to habituation."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Seeing people as prey is the rare hunting attack, not habituation."
+    }
+  ],
+  "check": "Paragraph 2 ties the reliance on our food to the loss of fear, the core of habituation.",
+  "sure": "sure",
+  "doubt": null
+}

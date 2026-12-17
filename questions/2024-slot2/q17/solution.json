@@ -1,0 +1,55 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "follow the puzzle to its answer",
+      "steps": [
+        "The paragraph builds a puzzle: hens eat mica, the mica vanishes, and years later the answer is that one element became another.",
+        "That answer needs the strange output named before it: shells rich in calcium with no calcium taken in.",
+        "The sentence opens on yet, against the vanishing mica, and leads straight to the transmutation: gap 3, which is choice 2."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-paragraph-unity"
+      ]
+    },
+    {
+      "name": "strike out the gaps",
+      "steps": [
+        "Gap 1 comes before any mica; the yet would have nothing to turn against.",
+        "Gap 4 is after the answer; the puzzle would come after its solution.",
+        "Gaps 2 and 3 both follow the mica; gap 3 also follows the vanishing, and sits just before the answer.",
+        "Gap 3: choice 2."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Gap 1 comes before the mica is named, so the yet has nothing to turn on."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Gap 2 parts the mica pecking from the next line's question about why the hens chose the mica, and the sentence would come before the vanishing it pairs with."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Gap 4 follows the answer, so the puzzle would be raised after it was solved."
+    }
+  ],
+  "check": "With the sentence in gap 3, mica goes in and disappears, calcium comes out with no source, and then the long work shows one became the other.",
+  "sure": "not sure",
+  "doubt": "Rival: choice 3 (gap 2). The sentence's yet and its though-clause read well right after the hens peck at mica, setting what they take in against what they give out; the next line's question about the mica then still makes sense. Gap 3 is kept because there the calcium sits next to the vanished mica and just before the transmutation."
+}

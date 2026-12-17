@@ -1,0 +1,37 @@
+{
+  "asks": "Where a sentence about eggshells fits in a paragraph on a boy's puzzle over hens.",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph moves from the hens eating mica, to the mica vanishing, to the finding that one element became another; the eggshell sentence supplies the output that the finding needs."
+  },
+  "entry_point": "The yet that opens the sentence, and the claim of transmutation at the end.",
+  "ways": [
+    "follow the puzzle to its answer",
+    "strike out the gaps"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "Gap 2 sits right after the hens peck at mica, a fine foil for the yet."
+    },
+    {
+      "choice": "1",
+      "why_tempting": "Gap 1 follows the strange fact, which the sentence might seem to state."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Gap 4 could seem to give the proof of the transmutation."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "very near"
+    }
+  }
+}

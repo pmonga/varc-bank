@@ -1,0 +1,43 @@
+{
+  "subject": "The unplanned side effects of inventions, from happy accidents to global harm",
+  "kind_of_writing": "Reflective essay on the history of technology, argued from examples",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "States the thesis: every big advance brings side effects no one planned, some harmless or good, shown by a chain from printing to the telescope."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Shows a side effect in a far field: cooling meant for factories reshaped where a nation lived."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Shows side effects from unexpected use, and from toys that led on to programmable machines and computing."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Turns to the gravest case: the warming of the planet, which none of the early industrial inventors meant."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Groups leaded fuel and a cooling gas as harms from waste they give off, and notes that the fuel's danger was seen early."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Looks ahead: the cooling gas foreshadows a future where small groups can set off worldwide side effects."
+    }
+  ],
+  "tone": "Thoughtful and expository, turning grave and warning toward the end"
+}
