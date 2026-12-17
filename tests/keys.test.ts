@@ -10,7 +10,7 @@ import { afterEach, describe, expect, it } from "vitest";
 import { BAR, MARGIN, matchPaper, readKeyPage, readKeys, type Ours } from "../scripts/pastpapers/read-keys.js";
 import { copyCheck } from "../scripts/pastpapers/check-copy.js";
 import { DIRECTION, PARAS, SLOT, YEAR, fresh, solved } from "./bank_made_up.js";
-import { EXPLANATION, EXPLANATION_WORDS, HEADING, SOUND_PAGE, THEIR_Q1, THEIR_Q2, THEIR_Q3, THEIR_Q4, THEIR_Q5, page } from "./keys_made_up.js";
+import { EXPLANATION, EXPLANATION_WORDS, HEADING, SOUND_PAGE, THEIR_Q1, THEIR_Q2, THEIR_Q3, THEIR_Q4, THEIR_Q5, page, type MadeUpQuestion } from "./keys_made_up.js";
 
 const made: string[] = [];
 afterEach(() => { for (const root of made.splice(0)) rmSync(root, { recursive: true, force: true }); });
@@ -187,6 +187,90 @@ describe("the key's reader and matcher (note 0028)", () => {
     const r = readKeys({ root, year: YEAR, slot: SLOT });
     expect(r.code).toBe(1);
     expect(r.lines.join("\n")).toMatch(/no kept page/);
+  });
+});
+
+describe("two more shapes of their typed questions (note 0031)", () => {
+  /** Their q3 with each sentence run over two lines, one number alone on its line, one with no space after its full stop, and the
+   *  direction run over lines, one of them opening with a number that is not a sentence's. */
+  const WRAPPED_Q3: MadeUpQuestion = {
+    stem: [
+      "The four sentences (labelled 1, 2, 3, and",
+      "4) below, when put in order, make a paragraph. Key in the order of the four numbers.",
+      "1. Finally the loaves cool",
+      "on wooden racks near the open window.",
+      "2.",
+      "Then the baker shapes the risen dough into round loaves for the oven.",
+      "3.The mixture is left under a cloth",
+      "until it has doubled in size.",
+      "4. First the flour and water are mixed",
+      "with a little salt",
+      "and yeast.",
+    ], choices: [], mark: "4321",
+  };
+  /** Their q4 run over lines the same way. */
+  const WRAPPED_Q4: MadeUpQuestion = {
+    stem: [
+      THEIR_Q4.stem[0],
+      "1. Fishermen in the town prefer",
+      "blue boats painted every spring.",
+      "2. Mangrove roots trap mud that the tide carries in from the bay.",
+      "3. Over years the trapped mud builds",
+      "new land along the shore.",
+      "4.",
+      "So the forest both makes the coast and feeds the life within it.",
+      "5. Crabs and small fish shelter among",
+      "the tangled roots at high water.",
+    ], choices: [], mark: "1",
+  };
+  /** Their q4 set as a question with choices: the five sentences, unnumbered and in another order, the one that does not belong marked. */
+  const CHOICE_Q4: MadeUpQuestion = {
+    stem: [THEIR_Q4.stem[0]],
+    choices: [
+      "Over years the trapped mud builds new land along the shore.",
+      "Crabs and small fish shelter among the tangled roots at high water.",
+      "Fishermen in the town prefer blue boats painted every spring.",
+      "Mangrove roots trap mud that the tide carries in from the bay.",
+      "So the forest both makes the coast and feeds the life within it.",
+    ], mark: "C",
+  };
+
+  it("reads a numbered sentence that runs over several lines, whose number stands alone or has no space after it; the lines before the first sentence are not a sentence", () => {
+    const p = readKeyPage(page([{ passage: null, questions: [WRAPPED_Q3] }]));
+    const s = p.questions[0].sentences;
+    expect(s.map((x) => x.number)).toEqual([1, 2, 3, 4]);
+    expect(s[0].text).toBe("Finally the loaves cool on wooden racks near the open window.");
+    expect(s[1].text).toBe("Then the baker shapes the risen dough into round loaves for the oven.");
+    expect(s[2].text).toBe("The mixture is left under a cloth until it has doubled in size.");
+    expect(s[3].text).toBe("First the flour and water are mixed with a little salt and yeast.");
+  });
+
+  it("keys a typed order and a sentence that does not belong whose sentences run over lines, into our numbering", () => {
+    const root = ready(page([{ passage: PARAS, questions: [THEIR_Q2, THEIR_Q1, THEIR_Q5, WRAPPED_Q4, WRAPPED_Q3] }]));
+    expect(readKeys({ root, year: YEAR, slot: SLOT }).code).toBe(0);
+    const k = keyFile(root);
+    expect(k.questions[id(3)].key).toBe("2413");
+    expect(k.questions[id(4)].key).toBe("3");
+    expect(k.questions[id(3)].matched.sentences.lowest_score).toBeGreaterThanOrEqual(BAR);
+  });
+
+  it("keys our typed question when their page sets it with choices that are our sentences, one to one: the marked choice's sentence, in our numbering", () => {
+    const root = ready(page([{ passage: PARAS, questions: [THEIR_Q2, THEIR_Q1, THEIR_Q5, CHOICE_Q4, THEIR_Q3] }]));
+    expect(readKeys({ root, year: YEAR, slot: SLOT }).code).toBe(0);
+    const q = keyFile(root).questions[id(4)];
+    expect(q.key).toBe("3");
+    expect(q.matched.sentences.count).toBe(5);
+    expect(q.matched.sentences.lowest_score).toBeGreaterThanOrEqual(BAR);
+    expect(q.matched.choice.score).toBeGreaterThanOrEqual(BAR);
+  });
+
+  it("gives no key when their choices are not our sentences one to one", () => {
+    const off = { ...CHOICE_Q4, choices: CHOICE_Q4.choices.map((c, i) => (i === 1 ? "Walruses hum quietly near frozen harbour lamps at noon." : c)) };
+    const root = ready(page([{ passage: PARAS, questions: [THEIR_Q2, THEIR_Q1, THEIR_Q5, off, THEIR_Q3] }]));
+    expect(readKeys({ root, year: YEAR, slot: SLOT }).code).toBe(0);
+    const q = keyFile(root).questions[id(4)];
+    expect(q.key).toBeNull();
+    expect(q.why_none).toMatch(/choice/);
   });
 });
 
