@@ -24,6 +24,12 @@
       "note": "0008",
       "what": "first blind solve",
       "on": "2026-12-17"
+    },
+    {
+      "by": "agent",
+      "note": "0012",
+      "what": "answer and its own steps disagree; marked not sure; for a person",
+      "on": "2026-12-17"
     }
   ],
   "made": "taken as it is",

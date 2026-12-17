@@ -95,7 +95,7 @@
       "first": "1432",
       "second": "1423",
       "agree": false,
-      "first_sure": "sure",
+      "first_sure": "not sure",
       "second_sure": "sure"
     },
     {
@@ -201,8 +201,8 @@
     "disagree": 3,
     "disagree_rc": 1,
     "disagree_va": 2,
-    "first_not_sure": 6,
+    "first_not_sure": 7,
     "second_not_sure": 8,
-    "either_not_sure": 9
+    "either_not_sure": 10
   }
 }

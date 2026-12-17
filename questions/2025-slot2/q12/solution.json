@@ -46,6 +46,6 @@
     }
   ],
   "check": "Read 1432: the phrase, the deeper assumption beneath it, the evidence of that assumption, the motive read into it; each link holds.",
-  "sure": "sure",
-  "doubt": null
+  "sure": "not sure",
+  "doubt": "1423: the record's own steps put 4 after 1 and 2 after 4, and leave 3 to close, which spells 1423, not the 1432 given as the answer. Its answer and its steps disagree, so it is marked not sure and left for a person to settle; the answer is not changed here."
 }
