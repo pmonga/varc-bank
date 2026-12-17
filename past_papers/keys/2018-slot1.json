@@ -20,9 +20,22 @@
       "why_none": null
     },
     "2018-s1-q02": {
-      "key": null,
-      "matched": null,
-      "why_none": "their nearest question's match was weak (score 0.731, margin 0.556)"
+      "key": "4213",
+      "matched": {
+        "how": "alone, their block before it joined as its direction line",
+        "passage": null,
+        "question": {
+          "score": 0.914,
+          "margin": 0.432
+        },
+        "choice": null,
+        "sentences": {
+          "count": 4,
+          "lowest_score": 1,
+          "smallest_margin": 0.833
+        }
+      },
+      "why_none": null
     },
     "2018-s1-q03": {
       "key": "1",
@@ -42,9 +55,22 @@
       "why_none": null
     },
     "2018-s1-q04": {
-      "key": null,
-      "matched": null,
-      "why_none": "their nearest question's match was weak (score 0.796, margin 0.512)"
+      "key": "2",
+      "matched": {
+        "how": "alone, their block before it joined as its direction line",
+        "passage": null,
+        "question": {
+          "score": 1,
+          "margin": 0.523
+        },
+        "choice": null,
+        "sentences": {
+          "count": 5,
+          "lowest_score": 1,
+          "smallest_margin": 0.838
+        }
+      },
+      "why_none": null
     },
     "2018-s1-q05": {
       "key": "2",
@@ -365,9 +391,22 @@
       "why_none": null
     },
     "2018-s1-q21": {
-      "key": null,
-      "matched": null,
-      "why_none": "their nearest question's match was weak (score 0.771, margin 0.512)"
+      "key": "2413",
+      "matched": {
+        "how": "alone, their block before it joined as its direction line",
+        "passage": null,
+        "question": {
+          "score": 0.927,
+          "margin": 0.423
+        },
+        "choice": null,
+        "sentences": {
+          "count": 4,
+          "lowest_score": 1,
+          "smallest_margin": 0.862
+        }
+      },
+      "why_none": null
     },
     "2018-s1-q22": {
       "key": "5",
