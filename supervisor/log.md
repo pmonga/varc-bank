@@ -269,3 +269,18 @@ One short entry for each round, newest last.
   - Slip: for layout the agent opened more of 2025 slot 3 than rule 3 allows (two questions' files, a reading, a pairs file). Self-reported; another paper; not used to solve. Tightened rule 3 of queued 0024 (not started). Decided; small.
 - Not stopped: 5 of 24 not sure.
 - Queue: 0022 (running), 0023, 0024.
+
+## Round 20 — Thu 17 Dec 2026, 18:50–18:54 IST
+
+- New: report on 0022. Agent on 0023 (coding; no fetch running); 0024 queued. No new owner entry.
+- Sent **0025** (solve of 2022 slot 2; copy of 0024 without the two-line directions). The key fetch note takes 0026, after 0023's report.
+- **Merge reviewed: `c2c0027` (0022, CAT 2023 slot 3). Sound.**
+  - Files: only `questions/2023-slot3/`, `passages/2023-slot3/`, `checks/2023-slot3/order-pairs.json`, `BANK_STATUS.md`. No protected file, no package file, no code, nothing in `past_papers/` or `study/`.
+  - Order: build `c8722ff`, solve `8792119`, key `cfc1c7d` (q01 only, agrees), status `fa321a1`.
+  - Ran in my copy on `c2c0027`: types pass; `npm test` 118 pass; `check.ts` 0; `check-records --solved` 0 for 2025-1/2/3, 2024-1/2/3, 2023-1/2/3.
+  - Counts mine, by script: 24 solved, two ways each; 20 sure, 4 not sure (q11, q13, q14, q19); kinds and skills as the report; 20 choice 2/4/5/9. Eight-word runs in `study/`, `BANK_STATUS.md`, the pairs file: 0. Secrets: none.
+  - My read, rule as round 15 (q02, q05, q08, q11, q14, q17, q20, q23) plus the other not-sure ones q13, q19; my answer first. Agree with all 10. 0 to change.
+  - p1 paragraphs 5 and 6 are one sentence split: the kept page has a line break there (read in the raw page). No question mis-tied. Left (decided, the owner's to overrule).
+  - Layout: the agent opened one question of 2024 slot 3 (q01), within rule 3. No slip.
+- Not stopped: 4 of 24 not sure.
+- Queue: 0023 (running), 0024, 0025.

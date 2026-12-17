@@ -12,6 +12,8 @@ Nothing yet.
 
 ## Decided for you (yours to overrule)
 
+- **17 Dec 2026, 18:54 IST. A paragraph of CAT 2023 slot 3, passage 1, split in mid-sentence, is left as it is.** The page itself puts a line break inside that sentence, so the reading made two paragraphs of one. No question is tied wrongly and no answer depends on it. A person reading the passage will see the break; the reader page for the product (`For_the_reader.md`) will say such breaks are the page's.
+
 - **17 Dec 2026, 18:36 IST. How the key is fetched, held to your rule by code.** Note 0023 sets up the second site for VARC and proves its manners by tests first. Then a dry run only: its robots.txt and its list of papers, at most 4 requests, no paper's page. My additions inside your rule: the program itself refuses to fetch a paper's page unless that paper's solve passes its check and is committed; at most 2 pages a paper; at most 80 requests to that site in all runs together. The pages of the papers already solved come in the next note, after I read the dry run.
 
 - **17 Dec 2026, 18:36 IST. An empty paragraph in CAT 2023 slot 1, passage 4, is left as it is.** It holds only the dots of a mark of omitted text, split over two lines when the page was read. No question is tied wrongly and no answer depends on it.
@@ -36,6 +38,8 @@ Nothing yet.
 - **17 Dec 2026, 15:05 IST. The shape of a question's records, for the sample.** Note 0002 builds it as I proposed from the design copy, section 4: one folder for each question (question, solution, structure, metadata) and one for each passage (its text as it was, by code; and our reading of it, in our words). The page's key is kept out of every record until our solve is committed, then filled by code and compared. It is a proposal: the planning chat reads it with the sample paper (CAT 2025 slot 1) and may change it.
 
 ## Taken in (no question)
+
+- **17 Dec 2026, 18:54 IST. CAT 2023 slot 3 is solved (note 0022) and checked by my read.** 24 questions: 20 sure, 4 not sure; each not sure names its rival and its case. The page marks a key for 1 question; it agrees. I read 10 questions with my own answer first and agree with all 10. All three 2023 papers are now solved: 9 papers of 24.
 
 - **17 Dec 2026, 18:36 IST. CAT 2023 slot 1 is solved (note 0020) and checked by my read.** 24 questions: 19 sure, 5 not sure; each not sure names its rival and its case. The page marks a key for 1 question; it agrees.
   - I read 11 of the 24 myself, my answer first: I agree with all 11. 0 to change.
