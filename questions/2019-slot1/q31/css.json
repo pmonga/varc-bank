@@ -4,11 +4,11 @@
   "rests_on": {
     "paragraphs": [
       1,
-      5
+      3
     ],
     "in_our_words": "The bond differs from person to person and fades, so it cannot be planned for or counted."
   },
-  "entry_point": "The sentence's place in paragraph 5, after the doubt about design.",
+  "entry_point": "The sentence's place in paragraph 3, after the doubt about design.",
   "ways": [
     "read the sentence with its reason",
     "strike out the faults"
@@ -16,7 +16,7 @@
   "traps": [
     {
       "choice": "1",
-      "why_tempting": "It names new urbanism and a sense of place, both in paragraph 5."
+      "why_tempting": "It names new urbanism and a sense of place, both in paragraph 3."
     },
     {
       "choice": "2",
