@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q03",
+  "year": 2021,
+  "slot": 2,
+  "number": 3,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "“. . . we cannot catch a glimpse of things-in-themselves around the corner of our own eyes; we cannot form an idea of reality that floats above the processes of our conceiving it . . .” Which one of the following statements best reflects the argument being made in this sentence?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Our knowledge of reality floats above our subjective perception of it."
+    },
+    {
+      "id": "2",
+      "text": "If the reality of things is independent of our eyesight, logically we cannot perceive our perception."
+    },
+    {
+      "id": "3",
+      "text": "Our knowledge of reality cannot be merged with our process of conceiving it."
+    },
+    {
+      "id": "4",
+      "text": "If the reality of things is independent of our perception, logically we cannot perceive that reality."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s2-p1",
+  "from": "past_papers/read/cracku/2021/slot2/varc/q003.json"
+}

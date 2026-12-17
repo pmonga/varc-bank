@@ -1,0 +1,39 @@
+{
+  "asks": "Which quoted line could be charged with giving fiction too much importance.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      4
+    ],
+    "in_our_words": "The opening rejects a belief that truth brings power; the second paragraph grants truth one kind of power; the close poses a choice between a uniting fiction and a dividing truth."
+  },
+  "entry_point": "The line where fiction is the only way to unite.",
+  "ways": [
+    "find the overstatement",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It is a definition, which may look like a sweeping claim."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Calling a belief about truth a myth seems to tilt toward fiction."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "In fact and far more sound like emphasis."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "very near"
+    }
+  }
+}

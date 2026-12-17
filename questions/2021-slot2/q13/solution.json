@@ -1,0 +1,52 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read the close",
+      "steps": [
+        "The passage ends on the choice thinkers face: serve the truth, or serve harmony with a shared fiction.",
+        "Paragraphs 2 and 3 build to that: fiction unites, truth often divides.",
+        "So the choice is between social cohesion and objective truth: 2."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "1 sets two kinds of story against each other; 3 sets kinds of leaders; neither is in the passage.",
+        "4 names the passage's topic, but truth and power are not offered as a choice; one kind of power even needs truth.",
+        "2 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Fiction both unites and marks off a group; the passage does not set these against each other."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Whether leaders spread fiction knowingly is never discussed."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Truth and power are the topic, but the passage shows how they relate, not a choice between them."
+    }
+  ],
+  "check": "The last paragraph frames the passage's dilemma as truth against harmony; 2 restates it.",
+  "sure": "sure",
+  "doubt": null
+}

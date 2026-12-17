@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q10",
+  "year": 2021,
+  "slot": 2,
+  "number": 10,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author mentions the Welsh language to show that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "efforts to integrate Welsh speakers in the English-speaking fold have been fruitless."
+    },
+    {
+      "id": "2",
+      "text": "languages can revive even after their speakers have gone through a “language shift”."
+    },
+    {
+      "id": "3",
+      "text": "vulnerable languages can rebound with state effort."
+    },
+    {
+      "id": "4",
+      "text": "while often pilloried, globalisation can, in fact, support linguistic revival."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s2-p2",
+  "from": "past_papers/read/cracku/2021/slot2/varc/q010.json"
+}

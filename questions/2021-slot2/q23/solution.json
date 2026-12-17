@@ -1,0 +1,53 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find the contrast",
+      "steps": [
+        "The paragraph sets physicists, who post preprints as routine, against biologists, whose conservative field frowns on it.",
+        "It notes that preprints spread findings faster.",
+        "2 keeps both the contrast and the benefit: 2."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike the overstatements",
+      "steps": [
+        "1 says most communities reject preprints, and 3 says almost all journals do; the paragraph says some.",
+        "4 says biologists accept them, the reverse of the paragraph.",
+        "2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Most communities is too strong; physicists use preprints freely."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Almost all is too strong; the paragraph says some journals."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It has biologists accept preprints, while the paragraph says their field resists them."
+    }
+  ],
+  "check": "The paragraph's frame is the gap between two fields and its cause in the biologists' conservatism; only 2 holds it.",
+  "sure": "sure",
+  "doubt": null
+}

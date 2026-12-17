@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q11",
+  "year": 2021,
+  "slot": 2,
+  "number": 11,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nThe unlikely alliance of the incumbent industrialist and the distressed unemployed worker is especially powerful amid the debris of corporate bankruptcies and layoffs. In an economic downturn, the capitalist is more likely to focus on costs of the competition emanating from free markets than on the opportunities they create. And the unemployed worker will find many others in a similar condition and with anxieties similar to his, which will make it easier for them to organize together. Using the cover and the political organization provided by the distressed, the capitalist captures the political agenda.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "In an economic downturn, the capitalists use the anxieties of the unemployed and their political organisation to set the political agenda to suit their economic interests."
+    },
+    {
+      "id": "2",
+      "text": "The purpose of an unlikely alliance between the industrialist and the unemployed during an economic downturn is to stifle competition in free markets."
+    },
+    {
+      "id": "3",
+      "text": "An economic downturn creates competition because of which the capitalists capture the political agenda created by the political organisation provided by the unemployed."
+    },
+    {
+      "id": "4",
+      "text": "An unlikely alliance of the industrialist and the unemployed happens during an economic downturn in which they come together to unite politically and capture the political agenda."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2021/slot2/varc/q011.json"
+}

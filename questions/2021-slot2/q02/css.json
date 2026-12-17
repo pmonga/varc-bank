@@ -1,0 +1,39 @@
+{
+  "asks": "Which claim the passage does not discuss.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "The first paragraph gives the philosophers' warning about action; the second the sceptic's case; the third says most people ignore the problem, as a fact about them, not as advice."
+  },
+  "entry_point": "The choice that ranks a way of handling the problem.",
+  "ways": [
+    "check each against the passage",
+    "spot the changed word"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Its wording on knowing anything at all is strong and may seem beyond the passage."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It restates a long sentence in short and can look added."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It sounds like the author's own view, though the passage reports it as the philosophers'."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "far"
+    }
+  }
+}

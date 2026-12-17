@@ -1,0 +1,47 @@
+{
+  "answer": "3214",
+  "ways": [
+    {
+      "name": "claim, method, example",
+      "steps": [
+        "Find the opener: 3 makes the large claim that the greatest invention is the method that gives the insight others depend on.",
+        "2 follows 3: it says what that method is, logic joined to tests, observation and analysis.",
+        "1 brings a future example, a source of power from fusion.",
+        "4 follows 1: this invention points to the fusion of 1 and closes by tying it back to the method: 3214."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "fix the pairs, test the two orders",
+      "steps": [
+        "Fix 1 then 4, since this invention in 4 needs the invention named in 1.",
+        "Try 1432: the example comes first and the claim after; it reads, but 3 then restates what 4 already said.",
+        "Try 3214: the claim opens, is explained, then shown in an example that returns to it; keep 3214."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1432",
+      "why_wrong": "It opens on an example and gives the general claim only after the example has already said fusion depends on the method, so 3 repeats 4."
+    }
+  ],
+  "check": "Read 3214: the claim, what the method is, an invention to come, and why it rests on the method; the close returns to the opener.",
+  "sure": "not sure",
+  "doubt": "The rival is 1432. A paragraph may open with the striking example of fusion power, say it needs the method, then step up to the claim that the method is the greatest invention, and end by saying what the method is. Our order rests on 3 reading as a thesis that opens, with 2 explaining it at once and 4 closing the loop; both orders keep 1 then 4."
+}

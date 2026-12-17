@@ -1,0 +1,25 @@
+{
+  "subject": "The old problem of whether we can know anything at all, and how ordinary people live with it.",
+  "kind_of_writing": "Expository essay in philosophy, with a light and ironic touch.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Names the problem of knowledge as philosophy's embarrassment, cites a philosopher who calls doubt a hidden skeleton, and gives the philosophers' reason why everyone should care: without a ground for knowledge, everyday acts would lack a rational basis."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Lays out the doubter's case: if knowing means a correct inner picture of a world as it is apart from us, we can never set the picture beside that world to compare, so we cannot be sure; the doubt holds only for that view of knowing."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Turns to how people handle it: most simply ignore it, and hold beliefs with more or less confidence by where they got them and how widely others share them, and test and defend them by what is at stake and what support is at hand."
+    }
+  ],
+  "tone": "Wry and detached; it takes the problem seriously but gently mocks its grandeur."
+}

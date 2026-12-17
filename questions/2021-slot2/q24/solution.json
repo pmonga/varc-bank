@@ -1,0 +1,59 @@
+{
+  "answer": "5",
+  "ways": [
+    {
+      "name": "build the paragraph, find the spare",
+      "steps": [
+        "Find the opener: 3 introduces the new field of neuromarketing.",
+        "4 says some see it as turning advertising into a science; 1 then, with its pronoun, says the advertising world adores it.",
+        "2 follows 1: scientists, by contrast, show little interest.",
+        "5 speaks of marketing's older borrowings from psychology and social science, not of neuromarketing; no other sentence needs it: 5 is out."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "follow the pointing words",
+      "steps": [
+        "1 opens with it and 2 with this, so both need the field named before them; 3 or 4 does that.",
+        "The chain 3, 4, 1, 2 holds one topic, the new field and how two worlds see it.",
+        "5 names no new field and links to none: 5."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Its pronoun refers to the new field, and 2 answers it with the scientists' view."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It sets the scientists' coolness against the admen's warmth in 1."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It names the field the others speak of and opens the paragraph."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It gives one view of what the field is for, tied to the art and science contrast of 2."
+    }
+  ],
+  "check": "Read 3, 4, 1, 2: the field, one view of it, the advertisers' warmth, the scientists' coolness; 5 is a broader remark about marketing.",
+  "sure": "sure",
+  "doubt": null
+}

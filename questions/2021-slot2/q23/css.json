@@ -1,0 +1,37 @@
+{
+  "asks": "The best summary of a paragraph on posting research before review.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Physicists post papers before review as a matter of course; biologists who do so are seen as rebels; preprints speed science; some journals refuse them; the main barrier is the biologists' conservative peers."
+  },
+  "entry_point": "The two fields set side by side in the first sentence.",
+  "ways": [
+    "find the contrast",
+    "strike the overstatements"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Its first half is right."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Journals' reluctance is in the paragraph."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Quick spread is in the paragraph."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

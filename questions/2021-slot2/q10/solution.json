@@ -1,0 +1,52 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read the example in its place",
+      "steps": [
+        "The example ends paragraph 2, which is about speakers giving up their language, often under state pressure.",
+        "The language named was long put down by the state, yet came back strongly.",
+        "So it shows a language can recover even after such a shift: 2."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "3 credits the state with the recovery, but the state is named as the one that held it down.",
+        "1 says integration failed, a claim the passage does not make; 4 brings in globalisation, which is the topic of paragraph 4.",
+        "2 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage speaks of the language's recovery, not of a failed effort to fold its speakers into English."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The state is said to have stigmatised the language, not helped it back."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Globalisation is not part of paragraph 2, where the example sits."
+    }
+  ],
+  "check": "The example follows the account of shift and of state coercion, and its point is the rebound: 2.",
+  "sure": "sure",
+  "doubt": null
+}

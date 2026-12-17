@@ -1,0 +1,38 @@
+{
+  "asks": "What successful leaders share with scholars, by the author's implication.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      4
+    ],
+    "in_our_words": "Scholars have had to choose truth or harmony; power has two kinds, over things by truth and over people by story."
+  },
+  "entry_point": "The word scholars, which points to the last paragraph.",
+  "ways": [
+    "find what scholars do",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Today and the past suggest the long history in the last paragraph."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It names myths and a kind of power, both central."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Paragraph 2's atom bomb needs both kinds of power."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

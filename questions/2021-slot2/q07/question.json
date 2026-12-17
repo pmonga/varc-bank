@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q07",
+  "year": 2021,
+  "slot": 2,
+  "number": 7,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author lists all of the following as reasons for the decline or disappearance of a language EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "a catastrophic event that entirely eliminates a people and their culture."
+    },
+    {
+      "id": "2",
+      "text": "governments promoting certain languages over others."
+    },
+    {
+      "id": "3",
+      "text": "the focus on only a few languages as a result of widespread internet use."
+    },
+    {
+      "id": "4",
+      "text": "people shifting away from their own language to study or work in another language."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s2-p2",
+  "from": "past_papers/read/cracku/2021/slot2/varc/q007.json"
+}

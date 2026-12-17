@@ -1,0 +1,37 @@
+{
+  "asks": "What argument the quoted lines about seeing and conceiving make.",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "The sceptic's reason: a world taken as wholly apart from us lies outside what we can see or think, so we cannot check our ideas against it."
+  },
+  "entry_point": "The condition in the same sentence: reality as independent of perception.",
+  "ways": [
+    "restate the sentence",
+    "strike the twisted ones"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It reuses the image of floating."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It keeps the if-clause and the logic word, but changes what cannot be perceived."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It names knowledge and conceiving, the two words of the line."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

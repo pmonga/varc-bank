@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q20",
+  "year": 2021,
+  "slot": 2,
+  "number": 20,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "On the basis of the information in the passage, all of the following are true about the spiritual/material dichotomy of Indian nationalism EXCEPT that it:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "represented a continuation of age-old oppositions in Indian culture."
+    },
+    {
+      "id": "2",
+      "text": "constituted the premise of the ghar/bāhir dichotomy."
+    },
+    {
+      "id": "3",
+      "text": "was not as ideologically powerful as the inner/outer dichotomy."
+    },
+    {
+      "id": "4",
+      "text": "helped in safeguarding the identity of Indian nationalism."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s2-p4",
+  "from": "past_papers/read/cracku/2021/slot2/varc/q020.json"
+}

@@ -1,0 +1,37 @@
+{
+  "asks": "Why the author names a language of Britain that came back.",
+  "kind": "purpose-of-part",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "The second paragraph on causes of decline, chiefly shift under pressure, ends with a language long put down by the state that has since revived."
+  },
+  "entry_point": "The last line of paragraph 2 and the topic of that paragraph.",
+  "ways": [
+    "read the example in its place",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The state did try to put the language down, so failure of that effort can seem the point."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The state is in the line, and rebound is its verb."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Revival in the face of a large force sounds like the defence of globalisation."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q17",
+  "year": 2021,
+  "slot": 2,
+  "number": 17,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nCreativity is now viewed as the engine of economic progress. Various organizations are devoted to its study and promotion; there are encyclopedias and handbooks surveying creativity research. But this proliferating success has tended to erode creativity’s stable identity: it has become so invested with value that it has become impossible to police its meaning and the practices that supposedly identify and encourage it. Many people and organizations committed to producing original thoughts now feel that undue obsession with the idea of creativity gets in the way of real creativity.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The obsession with original thought, how it can be promoted and researched, has made it impossible for people and organizations to define the concept anymore."
+    },
+    {
+      "id": "2",
+      "text": "The industry that has built up around researching what comprises and encourages creativity has destroyed the creative process itself."
+    },
+    {
+      "id": "3",
+      "text": "Creativity has proliferated to the extent that is no longer a stable process, and its mutating identity has stifled the creative process."
+    },
+    {
+      "id": "4",
+      "text": "The value assigned to creativity today has assumed such proportions that the concept itself has lost its real meaning and this is hampering the engendering of real creativity."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2021/slot2/varc/q017.json"
+}

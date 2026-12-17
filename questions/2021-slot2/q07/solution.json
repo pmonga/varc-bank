@@ -1,0 +1,53 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "check against paragraph 2",
+      "steps": [
+        "Turn the stem: find the cause the author does not give.",
+        "Paragraph 2 gives disaster that wipes out a people (1), state pressure or neglect (2), and a shift for work or schooling (4).",
+        "The web appears in paragraphs 3 and 6 only as a help to small languages: 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "find the reversal",
+      "steps": [
+        "Look for a choice that turns the author's view around.",
+        "The author treats the internet as a way for languages to live on, so 3 reverses him.",
+        "3."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 2 names war, famine and disaster that destroy whole communities."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 2 names state coercion and neglect, and a state that long put down a language."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 2 says speakers trade up for economic and educational reasons."
+    }
+  ],
+  "check": "The author's claim in paragraphs 3 and 6 that digital tools help languages survive rules 3 out as his cause.",
+  "sure": "sure",
+  "doubt": null
+}

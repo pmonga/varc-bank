@@ -1,0 +1,39 @@
+{
+  "asks": "Which supposed fact would undercut the argument of the passage.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "The author holds that nationalism took in the West's outer ways while keeping the spiritual inner domain, the home, free of it."
+  },
+  "entry_point": "The words in all realms, against the protected inner sphere.",
+  "ways": [
+    "find the core claim and deny it",
+    "test each for fit"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Rejecting a Western thing may seem to clash with the selection the author describes."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Colonial shaping of nationalism may seem to deny its independence."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Material strength of the West is part of the passage."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

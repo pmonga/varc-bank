@@ -1,0 +1,52 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "restate the sentence",
+      "steps": [
+        "Read the lines around it: the sceptic says reality, taken as things apart from us, is beyond our reach.",
+        "The quoted part says we cannot see past our own seeing or think above our own thinking.",
+        "So if reality is independent of our perceiving, we cannot perceive it: 4."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-figurative-language"
+      ]
+    },
+    {
+      "name": "strike the twisted ones",
+      "steps": [
+        "1 says our knowledge floats above perception, the reverse of the line.",
+        "2 makes the point about seeing our own seeing, and 3 about merging knowledge with conceiving; neither is the claim.",
+        "4 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It reverses the line, which says no idea of reality can float above our conceiving."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The line is about reaching reality, not about perceiving our own perception."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Merging knowledge with the act of conceiving is not what the line argues."
+    }
+  ],
+  "check": "Paragraph 2 then draws from this that we cannot compare our pictures with the world as it is, which needs exactly 4.",
+  "sure": "sure",
+  "doubt": null
+}

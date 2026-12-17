@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q12",
+  "year": 2021,
+  "slot": 2,
+  "number": 12,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. Look forward a few decades to an invention which can end the energy crisis, change the global economy and curb climate change at a stroke: commercial fusion power.\n2. To gain meaningful insights, logic has to be accompanied by asking probing questions of nature through controlled tests, precise observations and clever analysis.\n3. The greatest of all inventions is the über-invention that has provided the insights on which others depend: the modern scientific method.\n4. This invention is inconceivable without the scientific method; it will rest on the application of a diverse range of scientific insights, such as the process transforming hydrogen into helium to release huge amounts of energy.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Look forward a few decades to an invention which can end the energy crisis, change the global economy and curb climate change at a stroke: commercial fusion power."
+    },
+    {
+      "number": 2,
+      "text": "To gain meaningful insights, logic has to be accompanied by asking probing questions of nature through controlled tests, precise observations and clever analysis."
+    },
+    {
+      "number": 3,
+      "text": "The greatest of all inventions is the über-invention that has provided the insights on which others depend: the modern scientific method."
+    },
+    {
+      "number": 4,
+      "text": "This invention is inconceivable without the scientific method; it will rest on the application of a diverse range of scientific insights, such as the process transforming hydrogen into helium to release huge amounts of energy."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2021/slot2/varc/q012.json"
+}

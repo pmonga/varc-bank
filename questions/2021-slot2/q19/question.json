@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q19",
+  "year": 2021,
+  "slot": 2,
+  "number": 19,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following explains the “contradictory pulls” on Indian nationalism?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Despite its spiritual superiority, Indian nationalism had to fight against colonial domination."
+    },
+    {
+      "id": "2",
+      "text": "Despite its fight against colonial domination, Indian nationalism had to borrow from the coloniser in the spiritual sphere."
+    },
+    {
+      "id": "3",
+      "text": "Despite its scientific and technological inferiority, Indian nationalism had to fight against colonial domination."
+    },
+    {
+      "id": "4",
+      "text": "Despite its fight against colonial domination, Indian nationalism had to borrow from the coloniser in the material sphere."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s2-p4",
+  "from": "past_papers/read/cracku/2021/slot2/varc/q019.json"
+}

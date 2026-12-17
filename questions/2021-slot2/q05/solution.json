@@ -1,0 +1,52 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "match to the argument",
+      "steps": [
+        "The scandal is that philosophy cannot show we know anything; the sceptic's case shows why, on one view of reality.",
+        "2 joins the two: if reality is apart from all our perceiving, we might know nothing of it.",
+        "That is what paragraphs 1 and 2 say together: 2."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "1 says confidence is independent of the source; paragraph 3 says it depends on it.",
+        "3 makes wide agreement a warrant for rational action, which the passage never grants; 4 has the sceptic urge an independent knowing, which he says is impossible.",
+        "2 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 3 says confidence usually depends on where a belief came from."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage says how people grow confident, not that shared belief makes action rational or justified."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The sceptic says such knowing is beyond us; he does not urge us to aim at it."
+    }
+  ],
+  "check": "The condition in 2 is the very condition under which paragraph 2 says the sceptic's doubt holds.",
+  "sure": "sure",
+  "doubt": null
+}

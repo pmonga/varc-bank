@@ -1,0 +1,53 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "check against paragraph 1",
+      "steps": [
+        "Turn the stem: find the one claim the passage does not support.",
+        "Paragraph 1 supports 1 (carriers of culture and knowledge of nature), 2 (mostly oral and so fragile) and 3 (communities work to protect them).",
+        "It calls their words and grammar unusual and intriguing, not hard to record: 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "look for the added claim",
+      "steps": [
+        "Read each choice for a claim that goes beyond what is said.",
+        "4 adds a difficulty in documenting that is nowhere in the text.",
+        "4."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 1 calls them vehicles for traditions and for knowledge of the environment."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 1 says most have no written form and that orality makes them vulnerable."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 1 says communities are more and more involved in projects to protect them, and paragraph 6 speaks of documenting."
+    }
+  ],
+  "check": "Nowhere is the difficulty of documenting words or grammar raised; the passage mentions them only to say languages matter for more.",
+  "sure": "sure",
+  "doubt": null
+}

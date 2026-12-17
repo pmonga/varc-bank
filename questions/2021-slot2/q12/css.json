@@ -1,0 +1,29 @@
+{
+  "asks": "The order of four sentences on the scientific method as the greatest invention.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "One sentence names the method as the greatest invention, one says what it is, one gives a future invention, and one says that invention needs the method."
+  },
+  "entry_point": "The pointing phrase this invention, which ties one sentence to the one that names fusion.",
+  "ways": [
+    "claim, method, example",
+    "fix the pairs, test the two orders"
+  ],
+  "traps": [
+    {
+      "choice": "1432",
+      "why_tempting": "Opening on a vivid look ahead is a common way to begin, and 4 leads naturally to the method."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "1432",
+      "closeness": "very near"
+    }
+  }
+}

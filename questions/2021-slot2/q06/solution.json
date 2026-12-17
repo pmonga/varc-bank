@@ -1,0 +1,47 @@
+{
+  "answer": "2143",
+  "ways": [
+    {
+      "name": "opener, claim and counter-claim",
+      "steps": [
+        "Find the opener: 2 names the passage, says what it is and gives one country's claim.",
+        "1 follows 2: the other country's view, that ships need not ask permission, only makes sense once the first country's claim is on the table.",
+        "4 follows 1: with both claims set out, it says the matter was never settled and how they get along meanwhile, by asking consent.",
+        "3 closes after 4: the dispute may fade as ice melts, so no one will need to ask leave: 2143."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "fix the close and test the start",
+      "steps": [
+        "3 refers to the dispute and ends with a forward look; it must come last, after the consent rule of 4.",
+        "Test 1 first: it speaks of a permission no one has yet claimed, so it cannot open.",
+        "Keep 2 first, then 1 and 4: 2143."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1243",
+      "why_wrong": "Opening with 1 makes a reply to a claim before the claim, and the passage is named before it is explained."
+    }
+  ],
+  "check": "Read 2143: one claim, the rival claim, the unsettled state with its working rule, and why it may not matter; each step leans on the one before.",
+  "sure": "sure",
+  "doubt": null
+}

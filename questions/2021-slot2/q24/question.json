@@ -1,0 +1,34 @@
+{
+  "id": "2021-s2-q24",
+  "year": 2021,
+  "slot": 2,
+  "number": 24,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five jumbled up sentences, related to a topic, are given below. Four of them can be put together to form a coherent paragraph. Identify the odd one out and key in the number of the sentence as your answer:\n1. It has taken on a warm, fuzzy glow in the advertising world, where its potential is being widely discussed, and it is being claimed as the undeniable wave of the future.\n2. There is little enthusiasm for this in the scientific arena; for them marketing is not a science, and only a handful of studies have been published in scientific journals.\n3. The new, growing field of neuromarketing attempts to reveal the inner workings of consumer behaviour and is an extension of the study of how choices and decisions are made.\n4. Some see neuromarketing as an attempt to make the \"art\" of advertising into a science, being used by marketing experts to back up their proposals with some form of real data.\n5. The marketing gurus have already started drawing on psychology in developing tests and theories, and advertising people have borrowed the idea of the focus group from social scientists.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "It has taken on a warm, fuzzy glow in the advertising world, where its potential is being widely discussed, and it is being claimed as the undeniable wave of the future."
+    },
+    {
+      "number": 2,
+      "text": "There is little enthusiasm for this in the scientific arena; for them marketing is not a science, and only a handful of studies have been published in scientific journals."
+    },
+    {
+      "number": 3,
+      "text": "The new, growing field of neuromarketing attempts to reveal the inner workings of consumer behaviour and is an extension of the study of how choices and decisions are made."
+    },
+    {
+      "number": 4,
+      "text": "Some see neuromarketing as an attempt to make the \"art\" of advertising into a science, being used by marketing experts to back up their proposals with some form of real data."
+    },
+    {
+      "number": 5,
+      "text": "The marketing gurus have already started drawing on psychology in developing tests and theories, and advertising people have borrowed the idea of the focus group from social scientists."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2021/slot2/varc/q024.json"
+}

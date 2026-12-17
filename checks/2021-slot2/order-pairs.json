@@ -1,0 +1,48 @@
+{
+  "q06": {
+    "pairs": [
+      [
+        "2",
+        "1"
+      ],
+      [
+        "1",
+        "4"
+      ],
+      [
+        "4",
+        "3"
+      ]
+    ],
+    "first": "2",
+    "way": "opener, claim and counter-claim"
+  },
+  "q12": {
+    "pairs": [
+      [
+        "3",
+        "2"
+      ],
+      [
+        "1",
+        "4"
+      ]
+    ],
+    "first": "3",
+    "way": "claim, method, example"
+  },
+  "q18": {
+    "pairs": [
+      [
+        "4",
+        "1"
+      ],
+      [
+        "1",
+        "3"
+      ]
+    ],
+    "first": "2",
+    "way": "opener, past, but now, so"
+  }
+}

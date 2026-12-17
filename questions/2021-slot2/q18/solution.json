@@ -1,0 +1,47 @@
+{
+  "answer": "2413",
+  "ways": [
+    {
+      "name": "opener, past, but now, so",
+      "steps": [
+        "Find the opener: 2 says we stand at a crossroads in development, a statement that needs nothing before it.",
+        "4 follows: fifty years ago development began in hope, and the hope was lost.",
+        "1 follows 4: its but today sets the present task against that past.",
+        "3 follows 1: this calls for points to the task of shared responsibility and draws the ethical need from it: 2413."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "fix the pairs",
+      "steps": [
+        "Fix 1 then 3: this in 3 needs the shared task of 1.",
+        "Fix 4 then 1: but today needs a past to turn from, which 4 gives.",
+        "2 needs nothing and is set before the history: 2413."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4132",
+      "why_wrong": "It ends on the crossroads, which states the theme and cannot follow the call for an ethical way of life."
+    }
+  ],
+  "check": "Read 2413: a crossroads, the lost hope of the past, the challenge of today, and what that challenge calls for.",
+  "sure": "sure",
+  "doubt": null
+}

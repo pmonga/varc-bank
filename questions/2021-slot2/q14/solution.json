@@ -1,0 +1,52 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "untangle, then match",
+      "steps": [
+        "None of these EXCEPT means: find the one the author would support.",
+        "Paragraph 3 says the truth often hurts, so few follow it, and a candidate who told the whole truth would surely lose.",
+        "4 says people cannot bear the plain truth and leaders keep power by leaving it: 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the added limits",
+      "steps": [
+        "1, 2 and 3 each add a limit on fiction or a pull back toward truth.",
+        "The author sets no limit; he says fiction routinely wins.",
+        "4 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The author grants the advantages of fiction but never asks for a limit to belief in myths."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Nothing says leaders should keep as close to the truth as they can."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The author never says that a leader who spreads only myths will lose power."
+    }
+  ],
+  "check": "The only choice with no hedge the author does not make is 4, and it repeats his third advantage of fiction.",
+  "sure": "sure",
+  "doubt": null
+}

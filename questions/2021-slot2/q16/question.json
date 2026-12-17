@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q16",
+  "year": 2021,
+  "slot": 2,
+  "number": 16,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Regarding which one of the following quotes could we argue that the author overemphasises the importance of fiction?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "“. . . scholars often had to decide whether they served the truth or social harmony. Should they aim to unite people by making sure everyone believes in the same fiction, or should they let people know the truth . . .?”"
+    },
+    {
+      "id": "2",
+      "text": "“On the one hand, power means having the ability to manipulate objective realities: to hunt animals, to construct bridges, to cure diseases, to build atom bombs.”"
+    },
+    {
+      "id": "3",
+      "text": "“Hence sticking with the truth is the best strategy for gaining power. Unfortunately, this is just a comforting myth.”"
+    },
+    {
+      "id": "4",
+      "text": "\"In fact, truth and power have a far more complicated relationship, because in human society, power means two very different things.\""
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s2-p3",
+  "from": "past_papers/read/cracku/2021/slot2/varc/q016.json"
+}

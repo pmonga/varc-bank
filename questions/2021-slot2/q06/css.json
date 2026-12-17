@@ -1,0 +1,29 @@
+{
+  "asks": "The order of four sentences on a dispute over an Arctic sea route.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Two sentences give the two countries' positions, one the interim arrangement between them, and one why the quarrel may fade with the ice."
+  },
+  "entry_point": "The sentence that introduces and explains the sea route, and the closing sentence with however.",
+  "ways": [
+    "opener, claim and counter-claim",
+    "fix the close and test the start"
+  ],
+  "traps": [
+    {
+      "choice": "1243",
+      "why_tempting": "The first-named country's view is phrased as long held, which can read like an opener."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "1243",
+      "closeness": "near"
+    }
+  }
+}

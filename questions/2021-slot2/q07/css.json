@@ -1,0 +1,39 @@
+{
+  "asks": "Which cause of language decline the author does not list.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3,
+      6
+    ],
+    "in_our_words": "The second paragraph lists the causes of decline; the third and the last treat the web as an aid, not a threat."
+  },
+  "entry_point": "The choice that names the internet.",
+  "ways": [
+    "check against paragraph 2",
+    "find the reversal"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Its wording on eliminating a culture is stronger than the passage."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Promoting is not the passage's word; it speaks of coercion and neglect."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Shift to study or work may look too narrow a reading of complex reasons."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "far"
+    }
+  }
+}

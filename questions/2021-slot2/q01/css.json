@@ -1,0 +1,41 @@
+{
+  "asks": "The sentence that does not fit a paragraph on the ethics of genetic enhancement.",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences raise and argue the moral problem of improving human genes; one sentence judges a book as a teaching aid."
+  },
+  "entry_point": "The sentence about a book, with a pointing word that has nothing to point to.",
+  "ways": [
+    "build the paragraph, find the spare",
+    "test each for its link"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Its question form can look like a stray aside."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is about cure as well as improvement, so it can seem broader than the rest."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It says thinkers shrink from these questions, which seems to clash with 1's praise of their care."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "It opens with one argument, which can look like the start of a different text."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

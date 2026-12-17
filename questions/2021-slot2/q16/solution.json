@@ -1,0 +1,53 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the overstatement",
+      "steps": [
+        "Ask which quoted line gives fiction more weight than it has earned.",
+        "Line 1 frames the scholars' choice as unity only by a shared fiction or truth at the price of disunity, as if no shared truth could unite.",
+        "That false choice overstates fiction's role: 1."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "2 and 4 are about power and truth, and say nothing of fiction.",
+        "3 rejects a belief about truth, but the author goes on to grant truth its own kind of power, so the line does not weigh fiction too much.",
+        "1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It is about power over the physical world, which the author ties to truth; fiction does not appear."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It doubts a myth about truth, but the author then shows truth does bring one kind of power, so it is not an overstatement of fiction."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It only says power has two senses; it gives fiction no weight."
+    }
+  ],
+  "check": "Only 1 makes fiction the sole road to social unity, a claim one could fairly charge as excessive.",
+  "sure": "not sure",
+  "doubt": "The rival is 3. Calling the link between truth and power just a comforting myth dismisses truth as a path to power outright, which could also be charged as giving fiction too much weight. Our answer rests on 1 being the line that sets up a false either-or, with fiction as the only way to unite, while 3 is soon qualified by the author's own account of the power that needs truth."
+}

@@ -1,0 +1,38 @@
+{
+  "asks": "Which statement about political power the author would support.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4
+    ],
+    "in_our_words": "The third advantage of fiction: truth hurts, so a leader who tells all of it loses; the close says fiction routinely wins."
+  },
+  "entry_point": "The double turn in the stem, then the third advantage.",
+  "ways": [
+    "untangle, then match",
+    "strike out the added limits"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It begins with what the author does say."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Its first half agrees with the author."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Its first half is the author's view of the second kind of power."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

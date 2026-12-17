@@ -1,0 +1,37 @@
+{
+  "asks": "The best summary of a paragraph on bosses and the jobless in a slump.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "In a slump the incumbent boss fears free-market rivals and the jobless find it easy to organise; the boss hides behind them and uses their organisation to set the political agenda."
+  },
+  "entry_point": "The last sentence, which says who gains.",
+  "ways": [
+    "find the point it builds to",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The fear of competition is in the paragraph, so stifling it looks like the aim."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It uses competition and capture, the paragraph's words."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It keeps the alliance and the capture, the two largest ideas."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}
