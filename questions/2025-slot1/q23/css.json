@@ -1,6 +1,6 @@
 {
   "asks": "What the warning about tracing apps must take for granted.",
-  "kind": "strengthen-weaken",
+  "kind": "assumption",
   "rests_on": {
     "paragraphs": [
       1

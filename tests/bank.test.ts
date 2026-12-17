@@ -458,3 +458,67 @@ describe("the key's guard: the solve must be committed (note 0006)", () => {
     expect(c.why).toMatch(/not built/);
   });
 });
+
+describe("the assumption kind and the rule for validated (note 0007)", () => {
+  it("(a) takes \"assumption\" as a kind of RC", () => {
+    const root = solved();
+    edit(Q(root, 1, "css.json"), (c) => { c.kind = "assumption"; });
+    build({ root, year: YEAR, slot: SLOT, today: "2099-02-03" });
+    expect(rd(Q(root, 1, "metadata.json")).kind).toBe("assumption");
+    const r = run(root, true);
+    expect(r.problems).toEqual([]);
+    expect(r.code).toBe(0);
+    rmSync(root, { recursive: true, force: true });
+  });
+
+  /** A solved made-up paper with its key filled: q01's key agrees with ours, q05's does not, q02 has none. Every record marked solved. */
+  const keyed = (): string => {
+    const root = solved();
+    edit(Q(root, 5, "solution.json"), (s) => { s.answer = "4"; s.wrong = [1, 2, 3].map((c) => ({ choice: String(c), why_wrong: "it misses the hills" })); });
+    edit(Q(root, 5, "css.json"), (c) => { c.traps = [1, 2, 3].map((x) => ({ choice: String(x), why_tempting: "it sounds close" })); });
+    expect(fillKey({ root, year: YEAR, slot: SLOT, today: "2099-05-01" }).code).toBe(0);
+    for (let n = 1; n <= 5; n++) edit(Q(root, n, "metadata.json"), (m) => { m.status = "solved"; m.review.push({ by: "agent", note: "0003", what: "first blind solve", on: "2099-02-02" }); });
+    expect(run(root, true).problems).toEqual([]);
+    return root;
+  };
+  const mark = (root: string, n: number, status: string, entry?: Record<string, string>) =>
+    edit(Q(root, n, "metadata.json"), (m) => { m.status = status; if (entry) m.review.push(entry); });
+  const notSure = (root: string, n: number) => edit(Q(root, n, "solution.json"), (s) => { s.sure = "not sure"; s.doubt = "choice 1 could also be held, since the turn is soft"; });
+  const PERSON = { by: "person", note: "a made-up settling", what: "read and settled", on: "2099-06-01" };
+
+  for (const status of ["validated", "active"]) {
+    const fails = (root: string, n: number) => {
+      const r = run(root, true);
+      expect(r.code).toBe(1);
+      expect(r.problems).toEqual([expect.stringMatching(new RegExp(`q0${n}/metadata\\.json: status ${status}, but`))]);
+    };
+    it(`(b${status === "active" ? ", g" : ""}) ${status}: sure, with a key that agrees, passes`, () => {
+      const root = keyed();
+      mark(root, 1, status);
+      const r = run(root, true);
+      expect(r.problems).toEqual([]);
+      expect(r.code).toBe(0);
+    });
+    it(`(c${status === "active" ? ", g" : ""}) ${status}: sure with no key fails, and sure with a key that disagrees fails`, () => {
+      const a = keyed(); mark(a, 2, status); fails(a, 2);
+      const b = keyed(); mark(b, 5, status); fails(b, 5);
+    });
+    it(`(d${status === "active" ? ", g" : ""}) ${status}: not sure, with a key that agrees, fails`, () => {
+      const root = keyed(); notSure(root, 1); mark(root, 1, status); fails(root, 1);
+    });
+    it(`(e${status === "active" ? ", g" : ""}) ${status}: not sure, settled by a person, passes (with or without a key)`, () => {
+      const root = keyed();
+      for (const n of [1, 2]) { notSure(root, n); mark(root, n, status, PERSON); }
+      const r = run(root, true);
+      expect(r.problems).toEqual([]);
+      expect(r.code).toBe(0);
+    });
+    it(`(f${status === "active" ? ", g" : ""}) ${status}: not sure, with the entry by the agent, fails; a person's entry missing what or on fails`, () => {
+      const a = keyed(); notSure(a, 2); mark(a, 2, status, { ...PERSON, by: "agent" }); fails(a, 2);
+      const { what: _w, ...noWhat } = PERSON;
+      const b = keyed(); notSure(b, 2); mark(b, 2, status, noWhat); fails(b, 2);
+      const { on: _o, ...noOn } = PERSON;
+      const c = keyed(); notSure(c, 2); mark(c, 2, status, noOn); fails(c, 2);
+    });
+  }
+});
