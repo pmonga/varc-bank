@@ -19,7 +19,9 @@
  * ours that stand alone. A match is sure only when its score is at least BAR and clear of the next best by at least MARGIN. The marked
  * choice is taken by its letter on their page, and that choice's words matched to ours (their position is never our id); a typed value
  * is rewritten into our numbering by matching their numbered sentences to ours. One of theirs to two of ours, or two to one, or anything
- * not sure: no key, and a reason.
+ * not sure: no key, and a reason. Note 0031: a numbered sentence may run over several lines of their page; and where their page sets
+ * our typed question with choices, it is keyed only if their choices are our sentences one to one, each sure (the marked choice's
+ * sentence, in our numbering).
  *
  * It refuses a paper that is not built, does not pass `check-records.ts --solved`, or is not committed (`paperReady`, as fetch.ts).
  * It never opens our solution or metadata: no answer of ours is compared with the key here.
@@ -67,11 +69,17 @@ function lines(el: HTMLElement, skip: (e: HTMLElement) => boolean = () => false)
   return parts.join("").split("\n").map((x) => x.replace(/\s+/g, " ").trim()).filter(Boolean).join("\n");
 }
 
-/** The numbered sentences of a typed question, "1. ..." or "(1) ...", one on each line. */
+/** The numbered sentences of a typed question, "1. ..." or "(1) ...". A sentence opens on a line that begins with the next number in
+ *  turn (1, then 2, ...), with or without a space after its mark, and may stand alone on that line; it runs on over the lines after it
+ *  until the next number in turn (note 0031: the site's page breaks a sentence over lines). Lines before sentence 1 are not a sentence. */
 export function theirSentences(stem: string): { number: number; text: string }[] {
   const out: { number: number; text: string }[] = [];
-  for (const line of stem.split("\n")) { const m = /^\(?\s*(\d+)\s*[.)]\s+(.*\S)\s*$/.exec(line); if (m) out.push({ number: Number(m[1]), text: m[2] }); }
-  return out;
+  for (const line of stem.split("\n")) {
+    const m = /^\(?\s*(\d+)\s*[.)]\s*(.*)$/.exec(line);
+    if (m && Number(m[1]) === out.length + 1) { out.push({ number: Number(m[1]), text: m[2].trim() }); continue; }
+    if (out.length) { const last = out[out.length - 1]; last.text = [last.text, line.trim()].filter(Boolean).join(" "); }
+  }
+  return out.filter((s) => s.text !== "");
 }
 
 /** The answer mark of a question block: the one tooltip whose button reads "Correct Answer". Null if there is none, or more than one. */
@@ -226,7 +234,27 @@ function keyOf(t: TheirQuestion, q: OurQuestion, matched: Matched): KeyEntry {
     matched.choice = sm(c);
     return c.ok ? { key: c.id, matched, why_none: null } : none(`their marked choice matched none of ours surely (${c.why})`);
   }
-  if (!t.mark.typed) return none("their mark is a choice, and ours is typed");
+  if (!t.mark.typed) {
+    // note 0031: their page may set our typed question with choices; it is keyed only when their choices are our sentences, one to one
+    if (!t.mark.letter || !t.choices.length) return none("their mark is a choice, and ours is typed");
+    if (t.choices.length !== q.sentences.length) return none(`their mark is a choice, and ours is typed; their choices are not our sentences (${t.choices.length} against ${q.sentences.length})`);
+    const map = new Map<number, number>(), picks: Pick[] = [];
+    let low = Infinity, small = Infinity;
+    for (const [i, c] of t.choices.entries()) {
+      const p = pick(q.sentences.map((x) => ({ id: String(x.number), score: score(c, x.text) })));
+      if (!p.ok) return none(`their mark is a choice, and ours is typed; a choice of theirs matched none of our sentences surely (${p.why})`);
+      low = Math.min(low, p.score); small = Math.min(small, p.margin);
+      map.set(i, Number(p.id)); picks.push(p);
+    }
+    if (new Set(map.values()).size !== map.size) return none("their mark is a choice, and ours is typed; two of their choices matched one sentence of ours");
+    const i = t.mark.letter.charCodeAt(0) - 65;
+    const theirs = t.choices[i];
+    if (theirs === undefined) return none("their mark names a choice their question does not have");
+    if (score(t.mark.words, theirs) < BAR) return none("the words of their mark differ from the choice its letter names");
+    matched.sentences = { count: map.size, lowest_score: r3(low), smallest_margin: r3(small) };
+    matched.choice = sm(picks[i]);
+    return { key: String(map.get(i)), matched, why_none: null };
+  }
   if (!t.sentences.length || t.sentences.length !== q.sentences.length) return none(`their numbered sentences could not be read as ours (${t.sentences.length} against ${q.sentences.length})`);
   const map = new Map<string, number>();
   let low = Infinity, small = Infinity;
