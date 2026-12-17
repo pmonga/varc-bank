@@ -1,0 +1,38 @@
+{
+  "asks": "What else the rings might hold besides ice, by inference.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4
+    ],
+    "in_our_words": "The rings soak up dark comet dust, and they were made from the remains of older moons."
+  },
+  "entry_point": "The share of ice given for the ring system, and what is said to land on it.",
+  "ways": [
+    "match each pair to the passage",
+    "strike out gases never named"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Methane is a common outer-planet gas a student may bring from outside."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Both gases sound right for a gas giant, from outside knowledge."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Half right: comet dust is in the passage, helium is outside knowledge."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

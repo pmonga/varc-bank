@@ -1,0 +1,31 @@
+{
+  "subject": "Why diverse teams beat teams chosen by ranking individuals as the best.",
+  "kind_of_writing": "Argument against a principle, with examples and evidence",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Claims that complex problems defeat the idea of hiring the single best person; a research firm would build a team of mixed skills instead."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Meets the reply that one should pick the best within each field: no test can rank people in a field that deep; the best hire depends on the task and team."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Gives evidence: mixed-idea papers score high, and a learning method built of many trees works by keeping its trees different."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Closes on how the error persists: ranking on common criteria makes teams alike, which does not lead to breakthroughs."
+    }
+  ],
+  "tone": "Argumentative and confident, critical of meritocracy"
+}

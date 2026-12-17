@@ -1,0 +1,39 @@
+{
+  "asks": "The main purpose of the passage.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      5,
+      6
+    ],
+    "in_our_words": "Services that rest on people improve when providers have autonomy and are held to account."
+  },
+  "entry_point": "The opening of paragraph 5, which names the answer.",
+  "ways": [
+    "follow the passage to its answer",
+    "strike out the parts and the twist"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The nurse study is the most vivid case."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The passage is hard on public services."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Education is the main example in paragraphs 5 and 6."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

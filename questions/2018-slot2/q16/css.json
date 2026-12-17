@@ -1,0 +1,40 @@
+{
+  "asks": "The main idea of the passage.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "Measures used as targets push people away from what the organisation is for."
+  },
+  "entry_point": "The phrase on goals at odds with the larger purpose, in paragraph 2.",
+  "ways": [
+    "say what the parts add up to",
+    "strike out the part and the plain fact"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is about performance measures and sounds balanced."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The last paragraph ends on this point."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It restates the first sentence of the passage."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q28",
+  "year": 2018,
+  "slot": 2,
+  "number": 28,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1,2,3,4) given in this question, when properly sequenced, form a coherent paragraph. Each sentence is labelled with a number. Decide on the proper sequence of order of the sentences and key in this sequence of four numbers as your answer:\n1. In the era of smart world, however, ‘Universal Basic Income’ is an ineffective instrument which cannot address the potential breakdown of the social contract when large swathes of the population would effectively be unemployed.\n2. In the era of industrial revolution, the abolition of child labour, poor laws and the growth of trade unions helped families cope with the pressures of mechanised work.\n3. Growing inequality could be matched by a creeping authoritarianism that is bolstered by technology that is increasingly able to peer into the deepest vestiges of our lives.\n4. New institutions emerge which recognise ways in which workers could contribute to and benefit by economic growth when, rather than if, their jobs are automated.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "In the era of smart world, however, ‘Universal Basic Income’ is an ineffective instrument which cannot address the potential breakdown of the social contract when large swathes of the population would effectively be unemployed."
+    },
+    {
+      "number": 2,
+      "text": "In the era of industrial revolution, the abolition of child labour, poor laws and the growth of trade unions helped families cope with the pressures of mechanised work."
+    },
+    {
+      "number": 3,
+      "text": "Growing inequality could be matched by a creeping authoritarianism that is bolstered by technology that is increasingly able to peer into the deepest vestiges of our lives."
+    },
+    {
+      "number": 4,
+      "text": "New institutions emerge which recognise ways in which workers could contribute to and benefit by economic growth when, rather than if, their jobs are automated."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2018/slot2/varc/q028.json"
+}

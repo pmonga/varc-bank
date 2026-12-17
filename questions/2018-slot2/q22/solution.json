@@ -1,0 +1,52 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "apply how the forest gains diversity",
+      "steps": [
+        "Paragraph 3 says forests gain by training trees on the hardest cases, the ones the forest gets wrong.",
+        "Training many trees on easy cases would make them alike and weaker on hard cases.",
+        "Choice 2."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out what keeps or adds variety",
+      "steps": [
+        "Choices 1 and 3 add types, which adds variety.",
+        "Choice 4 includes hard cases, which the method wants.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Doubling the kinds of trees adds variety, which helps a forest."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "More kinds of ensembles also add variety."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Hard cases are in the mix, which is what the boosting step wants."
+    }
+  ],
+  "check": "Easy cases are the reverse of the boosting step the passage praises, so choice 2 weakens the forest.",
+  "sure": "sure",
+  "doubt": null
+}

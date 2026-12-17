@@ -1,0 +1,62 @@
+{
+  "answer": "3214",
+  "ways": [
+    {
+      "name": "find what each needs before it",
+      "steps": [
+        "Sentences 1 and 2 open on a pointing word for people not named in them, and 4 speaks of their mindset and of a right thing they avoid; only 3 needs nothing before it, and it names the people: 3 opens.",
+        "Pair 3-2: 2's many fashionable programs restate 3's schemes of social-impact investing and giving with profit; a restating sentence comes right after what it restates.",
+        "Pair 1-4: 4 sums up with instead, after 1: its real sacrifice answers 1's condition that profits not be cut, and its pet projects restate 1's side projects.",
+        "With 3 first and the pair 1-4 last, 2 sits second: the order is 3214. The step from 2 to 1 is fixed by no link of its own; it follows from the two pairs."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "try each order that moves one sentence",
+      "steps": [
+        "2134, 2143, 2314, 1324 and 4321 open on a sentence that points back to people not yet named: each fails.",
+        "3421 puts 4 straight after 3, but the right thing and the instead of 4 need a shirked duty named first, which only 1 or 2 gives: it fails.",
+        "3241 puts 1 after 4, so the summing-up comes before the side projects and profit condition it sums up: it fails.",
+        "3142 puts 2 after 4's summing-up, adding a new point after the close: it fails.",
+        "3124 breaks no link: 1 can follow 3 on the shared preference, and 4 can follow 2 on changing conduct. It survives, so the question is not sure."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3124",
+      "why_wrong": "It loses 2's restating of 3's schemes right after them, and 4's taking up of 1's profit condition; it breaks no pointing link, so it is our near rival."
+    },
+    {
+      "choice": "3241",
+      "why_wrong": "It puts 4's summing-up before 1, whose side projects and profit condition it sums."
+    },
+    {
+      "choice": "3421",
+      "why_wrong": "It puts 4 right after 3, before any shirked duty is named for the right thing to refer to."
+    },
+    {
+      "choice": "2314",
+      "why_wrong": "It opens on 2, whose pronoun has no one to point to."
+    }
+  ],
+  "check": "Read 3214: the business elite, their fashionable programs, their side projects with a condition, then the sacrifice they avoid; each step holds.",
+  "sure": "not sure",
+  "doubt": "Rival order 3124: sentence 1 can follow 3 straight, since both are built on a preference (doing anything rather than the hard thing), then 2 can restate the programs, and 4's doing the right thing can answer 2's changing their own conduct. No link breaks in that order; ours rests on 2's buzzword programs restating 3's investing schemes, and on 4's pet projects and sacrifice taking up 1's side projects and profit margins."
+}

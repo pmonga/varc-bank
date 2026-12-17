@@ -1,0 +1,31 @@
+{
+  "subject": "The harm done when organisations judge and reward people by numbers alone.",
+  "kind_of_writing": "Critical argument with examples",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Names the trend of fixing on metrics and its two beliefs: numbers can replace judgment, and rewards tied to numbers drive people best."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Shows its worst effect, gaming, through police who hide crimes and surgeons who refuse hard cases."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Adds subtler harms, first goal displacement, with test-driven schooling as the known case."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Adds short-termism, with a sociologist's term and firms that cut long research for the next quarter."
+    }
+  ],
+  "tone": "Critical and concerned"
+}

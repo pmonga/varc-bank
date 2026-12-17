@@ -1,0 +1,58 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "build the paragraph the links allow",
+      "steps": [
+        "Sentence 4 claims the normal weather is changing; 3 is its evidence, extremes doubled.",
+        "Sentence 5 draws the result: disaster is not if but when.",
+        "Sentence 2 answers that when: prepare even where no disaster has come yet.",
+        "Sentence 1 brings in a new topic, more cities and their planning; nothing needs it: 1."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "name the topic and test each",
+      "steps": [
+        "The topic is that changing weather makes disaster certain, so all must prepare.",
+        "Sentences 2, 3, 4 and 5 each serve that run.",
+        "Sentence 1 narrows to planning new cities in one country: 1."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It draws the call to act from 5's when."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It gives the evidence for 4's claim of changing weather."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It makes the claim the evidence and the call rest on."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It turns the change into the certainty that the call answers."
+    }
+  ],
+  "check": "4-3-5-2 reads as claim, evidence, result and call; 1 adds a growing number of cities, which none needs.",
+  "sure": "not sure",
+  "doubt": "Rival sentence 3: it is the one bare figure among calls to act, and 4-5-1-2 reads whole without it: change is here, disaster is a matter of when, city planning must allow for it, and authorities must prepare. Our answer holds that 3 is the evidence for 4's claim of changing weather, while 1 turns to the growth of a country's cities, a topic the others do not raise."
+}

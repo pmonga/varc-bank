@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q12",
+  "year": 2018,
+  "slot": 2,
+  "number": 12,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following can be a possible feature of the No Child Left Behind Act of 2001, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "school funding and sanctions are tied to yearly improvement shown on tests."
+    },
+    {
+      "id": "2",
+      "text": "standardised test scores can be critical in determining a student’s educational future."
+    },
+    {
+      "id": "3",
+      "text": "assessment is dependent on the teacher's subjective evaluation of students' class participation."
+    },
+    {
+      "id": "4",
+      "text": "the focus is more on test-taking skills than on higher order thinking and problem-solving."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p3",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q012.json"
+}

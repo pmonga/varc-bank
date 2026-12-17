@@ -1,0 +1,52 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find the old view the data upsets",
+      "steps": [
+        "Paragraph 2 sets out the usual view that planets and moons have been there since the start.",
+        "The mission's data on bright rings and young moons says some of them are new.",
+        "That is the view challenged: choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out what the data backs or never touches",
+      "steps": [
+        "Choice 1 is what the data supports, through the theory of broken moons.",
+        "Choice 4 is what the mission found, not what it upset; choice 3 is not discussed.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The data supports this, through the theory that old moons broke up into new ones."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage dates the rings to the age of dinosaurs but never questions whether there was life then."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The mission showed the rings are mostly ice; it did not challenge it."
+    }
+  ],
+  "check": "Paragraph 2's opening view and the young ages that follow are set against each other, as choice 2 says.",
+  "sure": "sure",
+  "doubt": null
+}

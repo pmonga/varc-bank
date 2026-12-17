@@ -1,0 +1,54 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "match to teaching to the test",
+      "steps": [
+        "The law is the example of teaching to the test: scores on standard tests drive what schools do.",
+        "A teacher's own view of class participation is judgment, the thing metrics replace.",
+        "So choice 3 cannot be a feature of it."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "tick off the test-led features",
+      "steps": [
+        "Choices 1, 2 and 4 each tie stakes or teaching to tests.",
+        "Each fits a law that brought teaching to the test.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Tying money and sanctions to test gains is the high-stakes measure the passage describes."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Scores deciding a student's future is the kind of stake that drives teaching to the test."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Stress on test skills over deeper thinking is goal displacement, as the passage names it."
+    }
+  ],
+  "check": "Only choice 3 puts judgment in place of numbers, the reverse of what the law stands for here.",
+  "sure": "sure",
+  "doubt": null
+}

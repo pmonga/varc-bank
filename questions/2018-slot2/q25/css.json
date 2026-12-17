@@ -1,0 +1,29 @@
+{
+  "asks": "Which of five sentences on sleep and phones does not fit the other four.",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences are about sleep and its tracking apps; one is on tracking the body in general."
+  },
+  "entry_point": "The word new in sentence 5, which needs older threats before it.",
+  "ways": [
+    "build the paragraph the links allow",
+    "name the topic and test each"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "Its literary tone stands apart from the others."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

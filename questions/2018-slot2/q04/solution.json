@@ -1,0 +1,53 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read the image where it stands",
+      "steps": [
+        "The image comes right after the claim that dark comet dust fills the solar system.",
+        "Washing hung near a smoking chimney gets dirty; the rings, out in dust, get dark.",
+        "So it explains how the rings dim over time: choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-figurative-language",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out what the image does not touch",
+      "steps": [
+        "The image is about getting dirty, not about losing mass, gaps or an atmosphere.",
+        "Choices 1, 3 and 4 fall.",
+        "Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-figurative-language"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The image is about dirt landing, not mass lost; mass comes in only as how much dust can be taken up."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "No gap between rings is spoken of in the passage."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage speaks of the rings taking up dust, not an atmosphere."
+    }
+  ],
+  "check": "The next lines say the rings get dirty and dim faster the lighter they are, which is what choice 2 says.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,55 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the one the passage goes against",
+      "steps": [
+        "Turn the stem: seek the one claim the passage does not let us draw.",
+        "Paragraph 2 calls one of the moons the most hopeful place to look for life, so it cannot be said that no moon ever had fit conditions.",
+        "Choice 1 runs against the passage: it is the answer."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "tick off the ones that follow",
+      "steps": [
+        "Choice 2: the orbit study finds the two moons were absent a hundred million years ago, so they are younger: it follows.",
+        "Choice 3: paragraph 3 says lighter rings take up less dust before they dim, so they dim sooner: it follows.",
+        "Choice 4: paragraph 4 gives the theory that the rings came from broken moons, and the dating fits it: it follows as the passage tells it.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The orbit study says the two moons came into being later than a hundred million years ago."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 3 says lighter rings discolour faster, as they have less mass to absorb dust."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 4 reports the theory that the rings came from the remains of older moons, and the dating fits it."
+    }
+  ],
+  "check": "Choice 1 clashes with paragraph 2's claim about the moon most likely to bear life; the other three each have a line behind them.",
+  "sure": "sure",
+  "doubt": null
+}

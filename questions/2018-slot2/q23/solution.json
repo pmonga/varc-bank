@@ -1,0 +1,53 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "apply the two lessons",
+      "steps": [
+        "Paragraph 1 lists many causes of obesity, so the team needs many fields.",
+        "The passage says picking top scorers on tests is the error.",
+        "Choice 4 has many fields and people who did well, not chosen by top rank: choice 4."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the narrow teams, then the ranked one",
+      "steps": [
+        "Choices 1 and 3 are teams of one field, which the passage rejects for such problems.",
+        "Choice 2 picks people by top test result, the meritocracy the passage argues against.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "A team of nutritionists alone lacks the many fields the problem needs; knowing the algorithm does not change that."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Choosing by a distinction in each test is ranking by score, which the author says does not make the best team."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Top nutritionists with a little psychology are still one field, chosen by rank."
+    }
+  ],
+  "check": "Choice 4 meets both lessons, many fields and no picking by top score; choice 2 meets only the first.",
+  "sure": "not sure",
+  "doubt": "Rival choice 2: it names the same mix of fields as choice 4; the case for it is that the passage never says a team of strong people is worse than one of good people. Our answer holds that a distinction in a test is the top-scorer ranking the author rejects, while choice 4 keeps the variety without picking by rank."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q14",
+  "year": 2018,
+  "slot": 2,
+  "number": 14,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which of the following is NOT a consequence of the 'metric fixation' phenomenon mentioned in the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Finding a way to show better results without actually improving performance."
+    },
+    {
+      "id": "2",
+      "text": "Improving cooperation among employees leading to increased organisational effectiveness in the long run."
+    },
+    {
+      "id": "3",
+      "text": "Deviating from organisationally important objectives to measurable yet less important objectives."
+    },
+    {
+      "id": "4",
+      "text": "Short-term orientation induced by frequent measurement of performance."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p3",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q014.json"
+}

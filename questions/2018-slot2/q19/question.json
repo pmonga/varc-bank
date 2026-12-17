@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q19",
+  "year": 2018,
+  "slot": 2,
+  "number": 19,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which of the following conditions, if true, would invalidate the passage’s main argument?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "If it were proven that teams characterised by diversity end up being conflicted about problems and take a long time to arrive at a solution."
+    },
+    {
+      "id": "2",
+      "text": "If a new machine-learning algorithm were developed that proved to be more effective than the random decision forest."
+    },
+    {
+      "id": "3",
+      "text": "If top-scorers possessed multidisciplinary knowledge that enabled them to look at a problem from several perspectives."
+    },
+    {
+      "id": "4",
+      "text": "If assessment tests were made more extensive and rigorous."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p4",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q019.json"
+}

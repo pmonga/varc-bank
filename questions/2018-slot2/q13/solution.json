@@ -1,0 +1,51 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "say what the two cases show",
+      "steps": [
+        "Both cases follow the claim that metric fixation invites gaming.",
+        "Police hide crimes and surgeons turn away hard patients to look good: wrong conduct for a reward.",
+        "So they show that metric rewards can lead some to unethical acts: choice 2."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the too vague and the too far",
+      "steps": [
+        "Choice 1 is true but empty: it does not say how they are influenced.",
+        "Choice 3 is a policy the author does not put forward; choice 4 is beside the point.",
+        "Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Being influenced by the design is too vague; the cases show gaming that harms the purpose."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The author does not say which roles should be free of metrics."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Their impact on society is not the point the cases are there to make."
+    }
+  ],
+  "check": "The line before the cases names gaming, and the cases are acts of gaming, as choice 2 says.",
+  "sure": "sure",
+  "doubt": null
+}

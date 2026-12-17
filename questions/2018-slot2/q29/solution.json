@@ -1,0 +1,53 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "say what the text builds, then match",
+      "steps": [
+        "The text gives a panel's plan to free gene editing of foreign-gene rules, then an editorial against blanket permission, on unknown risks, for one process for all.",
+        "The essence: exempting edited genes is unwise as risks are unknown: choice 3."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out the faults",
+      "steps": [
+        "Choice 1 fixes on the exception for microbes, a detail.",
+        "Choice 2 says it defies laws, which is not said.",
+        "Choice 4 gives only the panel's view, leaving out the objection the text ends on.",
+        "Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The microbe exception is a detail; the objection is to the exemption for edited genes."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Nothing is said about breaking laws or about advancing science."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It gives only the panel's view and drops the objection the text builds to."
+    }
+  ],
+  "check": "Choice 3 holds the plan and the objection with its reason, the risk, and adds nothing.",
+  "sure": "sure",
+  "doubt": null
+}

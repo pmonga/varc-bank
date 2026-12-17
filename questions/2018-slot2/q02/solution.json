@@ -1,0 +1,52 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "match each pair to the passage",
+      "steps": [
+        "The rings are said to be mostly water ice, so a small rest is something else.",
+        "Paragraph 3 says dark dust from comets settles on the rings; paragraph 4 says the rings came from broken moons, which are made of rock.",
+        "Only choice 4 names two things the passage gives grounds for: rock and comet dust."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out gases never named",
+      "steps": [
+        "Neither methane nor helium is spoken of anywhere in the passage.",
+        "That removes choices 1, 2 and 3, each of which holds one of them.",
+        "Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Methane is never named; only the rock half has support."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Neither gas is named anywhere in the passage."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Helium has no ground in the passage, though comet dust does."
+    }
+  ],
+  "check": "Both parts of choice 4 trace to the passage: dust from the pollution image, rock from the moons the rings came from.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,43 @@
+{
+  "subject": "Why technology alone cannot fix India's public services, and what can.",
+  "kind_of_writing": "Policy argument with studies and anecdotes",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Asks whether services could be as easy as a cash machine, and answers that services needing human judgment cannot; technology helps only within a wider plan."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Calls it an illusion that technology can force top-down accountability, with a study of time clocks for nurses that failed."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Says providers must want to do better, with a study where better-skilled public doctors gave worse care."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Says these services turn on face-to-face power between provider and citizen, with an anecdote of a teacher who abused it."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Gives the answer: autonomy matched with accountability, as in hiring keen teachers and judging them broadly."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Backs it with a study of contract teachers and names the first step: open performance data to those outside government."
+    }
+  ],
+  "tone": "Critical of top-down fixes, earnest and practical"
+}

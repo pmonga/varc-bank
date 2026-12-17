@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q34",
+  "year": 2018,
+  "slot": 2,
+  "number": 34,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which of the following, IF TRUE, would undermine the passage’s main argument?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "If it were proven that increase in autonomy of service providers leads to an exponential increase in their work ethic and sense of responsibility."
+    },
+    {
+      "id": "2",
+      "text": "If it were proven that service providers in the private sector have better skills than those in the public sector."
+    },
+    {
+      "id": "3",
+      "text": "Empowerment of service providers leads to increased complacency and rigged performance results."
+    },
+    {
+      "id": "4",
+      "text": "If absolute instead of moderate technological surveillance is exercised over the performance of service providers."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p5",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q034.json"
+}

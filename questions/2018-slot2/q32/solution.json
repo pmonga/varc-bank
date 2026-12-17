@@ -1,0 +1,53 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the reason the author gives",
+      "steps": [
+        "Paragraph 2 says electronic control does no better than any other kind when what is wrong lies in the will of the staff.",
+        "Paragraph 3 says providers must want to do better.",
+        "So monitoring does not help where committed providers are needed: choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the twists",
+      "steps": [
+        "Choice 2 blames government running, which the author does not say.",
+        "Choice 3 says monitoring improves skill, which is never claimed.",
+        "Choice 4 sets public against private for monitoring, which is not compared.",
+        "Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The author's point is motivation and power, not who manages the system."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage never says monitoring improves skills."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Public and private are compared on care given, not on monitoring."
+    }
+  ],
+  "check": "Paragraphs 2 to 4 tie success to providers' will and their power over citizens, which monitoring does not reach, as choice 1 says.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "ask what the passage already has",
+      "steps": [
+        "The passage already gives cases of gaming: police and surgeons.",
+        "More such cases would repeat a point already made.",
+        "Choices 1 to 3 would add something new; choice 4 adds least."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "weigh what each would add",
+      "steps": [
+        "Choice 1 would weigh the judgment the trend replaces.",
+        "Choice 2 would explain why the trend grows.",
+        "Choice 3 would test the claim of harm head on.",
+        "Choice 4 only adds instances: least depth."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Weighing judgment-based review would deepen the case against replacing it."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Why the trend spreads despite harm would add a new layer to the critique."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "A comparison of the two ways of judging would test the main claim directly."
+    }
+  ],
+  "check": "Choice 4 is the one already present in the passage, so it adds breadth, not depth.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,37 @@
+{
+  "subject": "Why one kind of snail lives only in two far-apart places, and how people may have carried it.",
+  "kind_of_writing": "Science journalism weighing explanations against evidence",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "States the puzzle and the study: a gene survey across many sites finds one distinct line of the snail only in the two places."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Rules out two earlier explanations: same trait by chance (the shared genes forbid it) and a wide spread later wiped out (no trace elsewhere)."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Adds that a slow spread would have left variety in the genes, which is absent, so many snails must have been moved at once."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Brings in people: settlement dates that match, signs of early sea trade, and signs that people ate such snails."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Gives the simplest answer, boats, by chance or as food, and closes on the lead author's picture of old trade routes."
+    }
+  ],
+  "tone": "Explanatory and measured, building to a confident conclusion"
+}

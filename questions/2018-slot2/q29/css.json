@@ -1,0 +1,37 @@
+{
+  "asks": "Which option gives the essence of a paragraph on rules for gene editing.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "A panel would free gene editing from rules for foreign genes; an editorial objects on unknown risks."
+  },
+  "entry_point": "The editorial's objection to blanket permission at the end.",
+  "ways": [
+    "say what the text builds, then match",
+    "strike out the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Microbes in contained settings are named as an exception."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It names the two kinds of modification."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is a fair statement of the panel's view."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

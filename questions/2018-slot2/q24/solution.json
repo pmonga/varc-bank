@@ -1,0 +1,59 @@
+{
+  "answer": "2314",
+  "ways": [
+    {
+      "name": "find what each needs before it",
+      "steps": [
+        "Sentence 3 takes up having control as if already said; 1 defines a term with thus; 4 names support for self-management; only 2 needs nothing before it: 2 opens.",
+        "Pair 2-3: 3 restates 2's control and says what it means, so 3 comes right after 2.",
+        "Pair 3-1: 1's thus defined needs self-management just named, which 3 does; the definition follows.",
+        "Pair 1-4: 4 builds a new term, support for self-management, on the one 1 has just defined.",
+        "The order is 2314."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "try each order that moves one sentence",
+      "steps": [
+        "1234, 3124, 3142 and 3214 open on 1 or 3, which take up a term or a claim not yet given: each fails.",
+        "4231 opens on the support term, built on self-management before it is defined: it fails.",
+        "2134 and 2143 put 1 straight after 2, but thus defined needs 3's self-management; 2 speaks only of control: each fails.",
+        "2341 and 2431 set the support term before the definition it rests on: each fails.",
+        "None of the nine survives."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2134",
+      "why_wrong": "Sentence 1's thus needs self-management named first, and 2 speaks only of control."
+    },
+    {
+      "choice": "2341",
+      "why_wrong": "The support term comes before the term it is built on is defined."
+    },
+    {
+      "choice": "3214",
+      "why_wrong": "Sentence 3 picks up control as already said, so it cannot open."
+    }
+  ],
+  "check": "Read 2314: a wish for control, what control means, the term defined, then support for it; each link holds.",
+  "sure": "sure",
+  "doubt": null
+}

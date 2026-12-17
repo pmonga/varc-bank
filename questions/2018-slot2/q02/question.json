@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q02",
+  "year": 2018,
+  "slot": 2,
+  "number": 2,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Based on information provided in the passage, we can infer that, in addition to water ice, Saturn’s rings might also have small amounts of:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "methane and rock particles."
+    },
+    {
+      "id": "2",
+      "text": "helium and methane."
+    },
+    {
+      "id": "3",
+      "text": "helium and comet dust."
+    },
+    {
+      "id": "4",
+      "text": "rock particles and comet dust."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p1",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q002.json"
+}

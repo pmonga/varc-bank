@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q10",
+  "year": 2018,
+  "slot": 2,
+  "number": 10,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following makes the author eliminate convergent evolution as a probable explanation for why white-lipped grove snails are found in Ireland and the Pyrenees?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The coincidental evolution of similar traits (white-lipped shell) in the grove snails of Ireland and the Pyrenees."
+    },
+    {
+      "id": "2",
+      "text": "The absence of genetic variation between white-lipped grove snails of Ireland and the Pyrenees."
+    },
+    {
+      "id": "3",
+      "text": "The absence of genetic similarities between white-lipped grove snails of Ireland and snails from other parts of Europe, especially Britain."
+    },
+    {
+      "id": "4",
+      "text": "The distinct lineage of white-lipped grove snails found specifically in Ireland and the Pyrenees."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p2",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q010.json"
+}

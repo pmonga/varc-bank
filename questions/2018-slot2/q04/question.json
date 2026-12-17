@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q04",
+  "year": 2018,
+  "slot": 2,
+  "number": 4,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The phrase “leaving laundry hanging on a line downwind from a smokestack” is used to explain how the ringed planet's:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "rings lose mass over time."
+    },
+    {
+      "id": "2",
+      "text": "rings discolour and darken over time."
+    },
+    {
+      "id": "3",
+      "text": "moons create a gap between the rings."
+    },
+    {
+      "id": "4",
+      "text": "atmosphere absorbs comet dust."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p1",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q004.json"
+}

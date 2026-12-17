@@ -1,0 +1,39 @@
+{
+  "asks": "Why the author doubts monitoring in face-to-face services.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "What is wrong lies in the providers' will to work, which watching them does not change."
+  },
+  "entry_point": "The line after the study's title in paragraph 2.",
+  "ways": [
+    "find the reason the author gives",
+    "strike out the twists"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The passage is about public services run by the state."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Skills and motivation are both in paragraph 3."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Public and private providers are compared in paragraph 3."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

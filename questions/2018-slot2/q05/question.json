@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q05",
+  "year": 2018,
+  "slot": 2,
+  "number": 5,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Data provided by Cassini challenged the assumption that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "new celestial bodies can form from the destruction of old celestial bodies."
+    },
+    {
+      "id": "2",
+      "text": "all big things in the solar system have been around since the beginning."
+    },
+    {
+      "id": "3",
+      "text": "there was life on earth when Saturn’s rings were being formed."
+    },
+    {
+      "id": "4",
+      "text": "Saturn’s ring system is composed mostly of water ice."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p1",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q005.json"
+}

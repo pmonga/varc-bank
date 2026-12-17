@@ -1,0 +1,51 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "name the puzzle the passage answers",
+      "steps": [
+        "Paragraph 1 sets the puzzle: one line of snail lives only in two far-apart places.",
+        "Paragraphs 2 to 5 weigh explanations of that puzzle and settle on boats.",
+        "The explanation is for why they are found only there: choice 1."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the rejected and the too narrow",
+      "steps": [
+        "Choices 2 and 4 name explanations the passage rules out.",
+        "Choice 3 is about the route, a part of the answer, not the question asked.",
+        "Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The wipe-out idea is one the passage rejects; it is not what is explained."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "How they moved is the answer the passage gives, not the puzzle it set out to explain."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Independent evolution is ruled out by the shared genes."
+    }
+  ],
+  "check": "The passage opens on the odd spread and closes on boats as the simplest account of it, as choice 1 says.",
+  "sure": "sure",
+  "doubt": null
+}

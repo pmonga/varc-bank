@@ -1,0 +1,39 @@
+{
+  "asks": "Which way of improving schooling the author does not support.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      5,
+      6
+    ],
+    "in_our_words": "The author grants technology a part, wants keen teachers and open data, but never calls for the state to leave."
+  },
+  "entry_point": "The word EXCEPT, then the extreme choice on the government.",
+  "ways": [
+    "find the one the author never proposes",
+    "tick off the ways the author grants"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Information is said to be needed outside government, which may seem a side point."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It sounds like a plain truism rather than the author's claim."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The author warns against technology many times."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

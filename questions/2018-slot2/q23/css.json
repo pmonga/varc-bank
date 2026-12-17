@@ -1,0 +1,39 @@
+{
+  "asks": "Which team the passage would expect to do best on obesity.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      4
+    ],
+    "in_our_words": "Obesity has many causes, so the team must be mixed, and the author doubts that top test scorers make the best team."
+  },
+  "entry_point": "The list of causes of obesity in paragraph 1, then the word distinction in the choices.",
+  "ways": [
+    "apply the two lessons",
+    "strike out the narrow teams, then the ranked one"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It brings in the forest algorithm, which the passage praises."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It has the right mix of fields, and a distinction sounds better than doing well."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Many countries sounds like diversity."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "very near"
+    }
+  }
+}

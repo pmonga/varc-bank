@@ -1,0 +1,58 @@
+{
+  "answer": "3241",
+  "ways": [
+    {
+      "name": "find what each needs before it",
+      "steps": [
+        "Sentence 2 points back with such activities; 1 has his for a person not named in it; 4 uses the term phoenixing as known; only 3 needs nothing, and it defines the term: 3 opens.",
+        "Pair 3-2: 2's such activities points to the liquidating and restarting 3 defines.",
+        "Pair 2-4: 2 is the general claim about many countries; 4 is its case, one country's audit.",
+        "Pair 4-1: 1's his points to the minister named in 4.",
+        "The order is 3241."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "try each order that moves one sentence",
+      "steps": [
+        "1324 opens on his with no one named; 2341, 2413 and 2431 open on such activities with nothing to point to: each fails.",
+        "3124 and 3214 put 1 where no person has been named for his to point to: each fails.",
+        "3412 puts 2 last, so its unpaid entitlements come after 1's payouts that depend on them, and the general claim follows its case: it fails.",
+        "3421 puts 2 between 4 and 1, so his loses the minister: it fails.",
+        "4321 uses the term before 3 defines it and leaves his far from the minister: it fails. None of the nine survives."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3412",
+      "why_wrong": "Sentence 2's general claim and its unpaid entitlements come after the case and the payouts that rest on them."
+    },
+    {
+      "choice": "3421",
+      "why_wrong": "Sentence 2 sits between the minister and the his that points to him."
+    },
+    {
+      "choice": "4321",
+      "why_wrong": "The term is used before it is defined."
+    }
+  ],
+  "check": "Read 3241: the term, how often it happens and who it hurts, one country's audit, then that minister's taxpayers paying; each link holds.",
+  "sure": "sure",
+  "doubt": null
+}

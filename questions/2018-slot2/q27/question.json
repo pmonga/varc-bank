@@ -1,0 +1,34 @@
+{
+  "id": "2018-s2-q27",
+  "year": 2018,
+  "slot": 2,
+  "number": 27,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and coherent short paragraph. Identify the odd one out.\n1. As India looks to increase the number of cities, our urban planning must factor in potential natural disasters and work out contingencies in advance.\n2. Authorities must revise data and upgrade infrastructure and mitigation plans even if their local area hasn’t been visited by a natural calamity yet.\n3. Extreme temperatures, droughts, and forest fires have more than doubled since 1980.\n4. There is no denying the fact that our baseline normal weather is changing.\n5. It is no longer a question of whether we will be hit by nature's fury but rather when.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "As India looks to increase the number of cities, our urban planning must factor in potential natural disasters and work out contingencies in advance."
+    },
+    {
+      "number": 2,
+      "text": "Authorities must revise data and upgrade infrastructure and mitigation plans even if their local area hasn’t been visited by a natural calamity yet."
+    },
+    {
+      "number": 3,
+      "text": "Extreme temperatures, droughts, and forest fires have more than doubled since 1980."
+    },
+    {
+      "number": 4,
+      "text": "There is no denying the fact that our baseline normal weather is changing."
+    },
+    {
+      "number": 5,
+      "text": "It is no longer a question of whether we will be hit by nature's fury but rather when."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2018/slot2/varc/q027.json"
+}

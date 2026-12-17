@@ -1,0 +1,39 @@
+{
+  "asks": "Which item does not support the sea-travel account.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "Convergence is rejected in paragraph 2 and would remove the need for people to carry the snails."
+  },
+  "entry_point": "The word EXCEPT, then the rejected idea named in choice 4.",
+  "ways": [
+    "find the one that is not evidence for boats",
+    "tick off the three that support it"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Its wording on fossil dates is close to the text, which may make a student doubt it adds anything."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It is about Spain and the sea, not snails directly."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Genetic sameness was also used to reject convergence, so it can seem off topic."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "far"
+    }
+  }
+}

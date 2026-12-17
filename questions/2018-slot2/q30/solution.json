@@ -1,0 +1,55 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find the one the author never proposes",
+      "steps": [
+        "Turn the stem: seek the way the author does not give.",
+        "The author wants autonomy, accountability and open data within the system; nowhere is the state's role removed.",
+        "Choice 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "tick off the ways the author grants",
+      "steps": [
+        "Choice 1: open data on performance is the first step named at the end.",
+        "Choice 3: hiring teachers who want to teach is in paragraph 5.",
+        "Choice 4: paragraph 1 grants technology can help as one part of a plan.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The last paragraph names open performance data as the first step."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 5 says to hire teachers who want to teach."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 1 says technology can help if it is one part of an overall approach."
+    }
+  ],
+  "check": "Each of choices 1, 3 and 4 has a line of support; doing away with the government has none, and is far stronger than any claim made.",
+  "sure": "not sure",
+  "doubt": "Rival choice 4: the author says technology is irrelevant while providers hold power, and that adding computers alone does not help schooling. Our answer holds that the author still grants technology a part within a wider plan, while doing away with the government is never proposed; contract teachers are still the state's."
+}

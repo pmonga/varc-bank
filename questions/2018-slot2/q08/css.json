@@ -1,0 +1,39 @@
+{
+  "asks": "What the passage's hypotheses and evidence set out to explain.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      5
+    ],
+    "in_our_words": "The puzzle is the snail's presence in only the two places, and the passage tests accounts of it."
+  },
+  "entry_point": "The opening claim that the white-lipped kind lives only in two places.",
+  "ways": [
+    "name the puzzle the passage answers",
+    "strike out the rejected and the too narrow"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The wipe-out idea is discussed at length in paragraph 2."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The final answer is about travel from one place to the other."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Evolution in two places is named as an idea in paragraph 2."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

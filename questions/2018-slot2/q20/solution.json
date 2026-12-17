@@ -1,0 +1,52 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the claim the example serves",
+      "steps": [
+        "Paragraph 2 holds that every field is so wide and deep that no test could rank those who work in it.",
+        "Neuroscience is the case: too vast to rank its people best to worst.",
+        "So the example shows that fields are too vast for a meaningful ranking of merit: choice 3."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the reversal and the exception",
+      "steps": [
+        "Choice 1 says the reverse.",
+        "Choice 2 makes neuroscience an exception, but it stands for every field.",
+        "Choice 4 brings in links the passage does not make.",
+        "Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The example shows the reverse: within a field no meaningful test exists."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Neuroscience is a case of every field, not an exception to the others."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage does not tie neuroscience to oncology or statistics."
+    }
+  ],
+  "check": "The line before the example speaks of each field, so the example stands for all, as choice 3 does.",
+  "sure": "sure",
+  "doubt": null
+}

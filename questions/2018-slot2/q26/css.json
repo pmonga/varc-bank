@@ -1,0 +1,29 @@
+{
+  "asks": "The order of four sentences on firms that close to dodge debts and open again.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "A term is defined, shown as common, given a national case, and its cost to taxpayers shown."
+  },
+  "entry_point": "The definition in sentence 3, which the others need.",
+  "ways": [
+    "find what each needs before it",
+    "try each order that moves one sentence"
+  ],
+  "traps": [
+    {
+      "choice": "3412",
+      "why_tempting": "The minister's audit can seem to follow the definition straight."
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "3412",
+      "closeness": "near"
+    }
+  }
+}

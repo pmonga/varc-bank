@@ -1,0 +1,37 @@
+{
+  "asks": "Which summary best gives the author's position on laws requiring rescue.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Backers of such laws must clear three hurdles before the laws can be justified."
+  },
+  "entry_point": "The list of three things the backers must show.",
+  "ways": [
+    "say the author's stand, then match",
+    "strike out the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "European countries are named in the text."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The text speaks of a moral duty to aid."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It names legal soundness and enforcement, two of the hurdles."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

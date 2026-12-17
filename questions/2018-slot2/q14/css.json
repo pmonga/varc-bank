@@ -1,0 +1,39 @@
+{
+  "asks": "Which effect is not one of metric fixation.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "The passage lists only harms: gaming, goal displacement and short-termism."
+  },
+  "entry_point": "The NOT in the stem, then the one positive choice.",
+  "ways": [
+    "match the three harms named",
+    "see the positive one"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Its wording is abstract and does not use the word gaming."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is phrased in different words from goal displacement."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It adds frequent measurement, a detail the passage does not state."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "far"
+    }
+  }
+}

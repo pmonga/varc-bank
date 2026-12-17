@@ -1,0 +1,38 @@
+{
+  "asks": "Which condition would make the main argument fail.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      4
+    ],
+    "in_our_words": "Ranking by common tests yields people who are alike; that is why the best team is not the top scorers."
+  },
+  "entry_point": "The closing claim that ranking on common criteria makes teams alike.",
+  "ways": [
+    "hit the premise",
+    "weigh each condition"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It attacks diverse teams, which looks like it attacks the argument."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The forest is a key piece of evidence, so a better rival seems to hurt it."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Better tests sound like an answer to the flaw the author points to."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

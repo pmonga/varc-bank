@@ -1,0 +1,39 @@
+{
+  "asks": "Which is not one of the author's reasons against meritocracy.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      4
+    ],
+    "in_our_words": "The best-in-each-field team is the believers' position; the author argues against it."
+  },
+  "entry_point": "The opening of paragraph 2, where believers grant diversity but keep ranking within fields.",
+  "ways": [
+    "find the view the author rejects",
+    "tick off the author's reasons"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Context is named only once, in passing."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It sounds like a fact about problems, not a reason against meritocracy."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The word insufficient may seem milder than what the author says."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "far"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "asks": "Which feature the test-driven law could not have.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      3
+    ],
+    "in_our_words": "The law is the known case of teaching to the test, a metric-led system, not one of personal judgment."
+  },
+  "entry_point": "The law named as the example of teaching to the test in paragraph 3.",
+  "ways": [
+    "match to teaching to the test",
+    "tick off the test-led features"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Funding is not mentioned, so a student may think it unsupported."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The passage speaks of schools, not a single student's future."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It reads as a criticism, not a feature, so it may look out of place."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "far"
+    }
+  }
+}

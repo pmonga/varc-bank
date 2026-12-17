@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q16",
+  "year": 2018,
+  "slot": 2,
+  "number": 16,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "What is the main idea that the author is trying to highlight in the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Performance measurement needs to be precise and cost-effective to be useful for evaluating organisational performance."
+    },
+    {
+      "id": "2",
+      "text": "Evaluating performance by using measurable performance metrics may misguide organisational goal achievement."
+    },
+    {
+      "id": "3",
+      "text": "Long-term organisational goals should not be ignored for short-term measures of organisational success."
+    },
+    {
+      "id": "4",
+      "text": "All kinds of organisations are now relying on metrics to measure performance and to give rewards and punishments."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p3",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q016.json"
+}

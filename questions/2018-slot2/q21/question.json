@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q21",
+  "year": 2018,
+  "slot": 2,
+  "number": 21,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author critiques meritocracy for all the following reasons EXCEPT that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "an ideal team comprises of best individuals from diverse fields of knowledge."
+    },
+    {
+      "id": "2",
+      "text": "diversity and context-specificity are important for making major advances in any field."
+    },
+    {
+      "id": "3",
+      "text": "modern problems are multifaceted and require varied skill-sets to be solved."
+    },
+    {
+      "id": "4",
+      "text": "criteria designed to assess merit are insufficient to test expertise in any field of knowledge."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p4",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q021.json"
+}
