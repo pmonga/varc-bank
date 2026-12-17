@@ -1,19 +1,40 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which statement is not true in the context of the passage.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "The fifth paragraph says the image of a spiritual India eased the colonised Indian thinkers; the fourth says Indians took it up; the first ties the readings to colonial interest."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Turned stem: find the false one; check whose comfort the spiritual image was.",
+  "ways": [
+    "check who the comfort was for",
+    "tick off the three true"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The scholars learnt from texts with chosen Indian teachers, so influence can seem to run the other way."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The influence on Indians is said late and briefly."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Linked may seem stronger than influenced."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "far"
     }
   }
 }

@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "untangle, then find the one supported",
+      "steps": [
+        "None is implied except one: so find the single choice the passage supports.",
+        "Choice 2: the fifth paragraph says gene work is the breeder's craft done with sharper control, and calls it directed, artificial evolution.",
+        "So those who engineer genes and those who shape life alike steer evolution by design: choice 2 is supported."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out the three not implied",
+      "steps": [
+        "Choice 1: thinkers only suspected it; it was shown much later, so they did not know it.",
+        "Choice 3: the passage says complex systems need life's logic, not that the two realms are equally complex.",
+        "Choice 4: a pinnacle serving human progress is praise the passage never gives.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The third paragraph says past thinkers only suspected this; it was proved later, so known is too strong."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage gives a different reason: complex systems need life's logic; it does not say the two realms are equally complex."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage calls design faster, not the summit of science or a tool of progress; that is outside the text."
+    }
+  ],
+  "check": "Read choice 2 against the fifth paragraph: breeding and gene work both drive evolution on purpose, one loosely and one precisely.",
+  "sure": "sure",
   "doubt": null
 }

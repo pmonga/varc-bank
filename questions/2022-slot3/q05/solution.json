@@ -1,8 +1,56 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "test each against the claim",
+      "steps": [
+        "The claim: early in the century most people lived in the country, by its middle most lived in towns.",
+        "A choice contradicts it if it puts most people in the country at mid-century, or says so by plain implication.",
+        "Choice 4, a steady flow of people out of the country, fits the claim and even supports it.",
+        "So choice 4 does not contradict it."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-negative-stems"
+      ]
+    },
+    {
+      "name": "strike out the ones that clash",
+      "steps": [
+        "Choice 2 says a count just after mid-century found more people in the country: a clear clash.",
+        "Choice 1 puts most workers in the country all century long, which is hard to square with a town majority.",
+        "Choice 3 says the country's figures were the main ones needed for income per head, which hints the country still held most people.",
+        "Choice 4 is the only one that sits easily with the claim."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "If most workers were in the country right through the century, most people likely were too, against the claim."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "A count after mid-century finding more country than town people plainly goes against the claim."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Needing mainly country data for income per head implies the country still held most of the people, which clashes with the claim."
+    }
+  ],
+  "check": "Put choice 4 beside the claim: people leaving the country is just how a country majority turns into a town majority.",
+  "sure": "sure",
   "doubt": null
 }

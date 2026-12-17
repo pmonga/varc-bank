@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3214",
+  "ways": [
+    {
+      "name": "claim, turn, chain",
+      "steps": [
+        "Find the opener: 3 states the general claim that a free society runs on merit and we see our wins as earned.",
+        "2 turns against it with But, and calls for a return to luck in our thinking.",
+        "1 builds on luck: if our wins are beyond our control, so are failures.",
+        "4 opens with And that in turn and draws the result, humility and a kinder society: 3214."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "fix the pairs",
+      "steps": [
+        "4's that in turn must follow a claim about understanding: it follows 1, so 1 then 4.",
+        "2's But must follow a claim it pushes back on: 3.",
+        "1 needs the idea of luck before it, which 2 gives.",
+        "So 3, 2, 1, 4."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2314",
+      "why_wrong": "It opens on But, which needs a claim before it."
+    },
+    {
+      "choice": "3142",
+      "why_wrong": "It ends on the turn of 2 after the result of 4, so the point about luck arrives too late for 1 to build on."
+    }
+  ],
+  "check": "Read 3214 through: merit as the rule, a turn to luck, what accepting luck changes, what follows for society.",
+  "sure": "sure",
   "doubt": null
 }

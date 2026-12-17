@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which summary best captures a comedian's remarks on cancel culture.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The speaker says comedy must keep its power to offend, every joke has a target, the rule of only mocking those above is doubtful, and in a free society any subject is open."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Keep the speaker's two claims together: jokes need targets, and any target is open.",
+  "ways": [
+    "state the core and match",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It repeats the line that every joke has a victim."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It takes up the speaker's point about the smug lower down."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It names cancel culture and comedy's role, which are the frame."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

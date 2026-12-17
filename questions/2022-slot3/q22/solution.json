@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3214",
+  "ways": [
+    {
+      "name": "background, then the pair",
+      "steps": [
+        "Find the opener: 3 sets the scene, the mother's country childhood told like folklore.",
+        "2 says what she wanted for her own children: to be outside in the sun.",
+        "1 gives the narrator's side: staying in brought guilt and a warning to enjoy the sun while it lasts.",
+        "4's that points to the warning in 1, and ends on the feeling staying: 3214."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "fix the pairs",
+      "steps": [
+        "4's that refers to the warning in 1: 1 then 4, and 4 closes.",
+        "1 is the cost of 2's wish: 2 then 1.",
+        "3 is background and must come before 2.",
+        "So 3214."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2314",
+      "why_wrong": "It puts the mother's stories between her wish and the guilt it caused, and so breaks the 2 to 1 link."
+    },
+    {
+      "choice": "3241",
+      "why_wrong": "It puts the feeling of threat before the warning it refers to."
+    }
+  ],
+  "check": "Read 3214: the mother's past, her wish, the child's guilt at staying in, how that felt and lasted.",
+  "sure": "sure",
   "doubt": null
 }

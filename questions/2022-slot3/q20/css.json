@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why one group in the Dutch study clicked about without aim.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "The second paragraph contrasts the two groups: bare software built strategy and aptitude; helpful software left users lost on hard problems and cut short their learning."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Read the study's last sentence: it gives the cause.",
+  "ways": [
+    "read the study's conclusion",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Clicking around in software looks like seeking its help."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The study compares the two groups."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The other group made fewer mistakes, so mistakes are in the picture."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "very near"
     }
   }
 }

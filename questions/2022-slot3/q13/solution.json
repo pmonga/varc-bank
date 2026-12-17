@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "turn the faults into advice",
+      "steps": [
+        "The passage faults the scholars for bias, for narrow reading of chosen texts, for ignoring how people lived, and for a split of values into opposites.",
+        "So the good scholar checks their own bias, reads widely, and looks at the real society: choices 2, 3 and 4.",
+        "Choice 1, a frame of opposites, is just the fault of the spiritual East against the material West: it is the EXCEPT."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the three advised",
+      "steps": [
+        "Choice 2 answers the colonial and European bias of the first paragraph.",
+        "Choice 3 answers the narrow choice of Sanskrit texts in the third.",
+        "Choice 4 answers the failure to check against real society in the fourth.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The first paragraph faults readings shaped by the scholars' own interests and ideas; checking them is advised."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The third paragraph faults reliance on a chosen set of texts; reading widely is advised."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The fourth paragraph faults the failure to set values against the reality of society; examining it is advised."
+    }
+  ],
+  "check": "Choice 1 matches the very fault the fourth paragraph names, the split into spiritual and material, so it is not advice the passage would give.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,19 +1,40 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which reason is not among the author's worries about sophisticated automation.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2,
+      5,
+      6
+    ],
+    "in_our_words": "The first two paragraphs say helpful software stunts skill and thinking; the fifth says templates narrowed the clinicians' view; the sixth closes on software as partner, not substitute."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "List the author's worries, then find the choice that is not one of them.",
+  "ways": [
+    "find the worry not raised",
+    "tick off the three"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Stunts may seem too strong a word."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Mislead may seem a stronger word than the passage uses."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It may look too close to choice 1 to be separate."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "far"
     }
   }
 }

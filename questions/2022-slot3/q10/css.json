@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which summary best captures the passage on borrowing from other cultures in fashion.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The speaker says the habit of borrowing any culture's designs as inspiration has grown with social media, with images lifted without care and motifs taken without credit or payment."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Name the speaker's complaint in a line, then look for the choice that keeps all its parts.",
+  "ways": [
+    "state the core and match",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It uses the speaker's idea of stealing and of payment."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It names the media and mass production, both in the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The speaker leads an initiative that showcases designers."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

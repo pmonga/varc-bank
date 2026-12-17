@@ -1,6 +1,43 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "The meeting of the living and the made: machines taking on the logic of life, and life being shaped by the logic of engineering.",
+  "kind_of_writing": "A speculative essay on technology, written as bold claims backed by examples.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Lays out three stages of what people have drawn from nature: its stuff, then new materials made from its stuff, and now its way of working."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Claims that simple machine logic cannot build truly complex systems, and that only the logic of living things can."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Calls it striking that life's logic can be lifted out and used; once guessed at by thinkers, it was shown only when machines grew as complex as living things, and lists the traits moved so far."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Turns to the reverse flow, engineering logic put into life: bred crops and farm animals are human inventions too, and point to a future of things grown, not built."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Says gene work is the breeder's old craft with sharper control, design in place of slow drift, and so much faster."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Draws the whole together: the two realms are converging, partly in how the words are used and partly in two real trends, and they were never truly apart."
+    }
+  ],
+  "tone": "Confident and admiring, at times close to awed; it states large claims with little hedging."
 }

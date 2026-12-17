@@ -1,8 +1,56 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "what This points to, and what Yet turns from",
+      "steps": [
+        "The sentence's This needs a cause of uncertainty before it.",
+        "Before gap 2: the return to offices has been a trickle. That slow, uneven return gives the uncertainty.",
+        "After gap 2: Yet, some workers are back, turns from the uncertainty to the start of clarity.",
+        "Gap 2 holds on both sides."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "test each gap",
+      "steps": [
+        "Gap 1: possible after the failed plans, but the next sentence on the trickle would then follow the uncertainty, a step back.",
+        "Gap 3: between the workers back and That means clarity; it would cut that link.",
+        "Gap 4: after clarity, uncertainty would clash.",
+        "Gap 2 is left."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "After it comes the detail of the trickle, which is the cause the sentence sums up, so the sentence would come too early."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It would split the return of some workers from the clarity that That means draws from it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Ending on uncertainty would clash with the closing line of growing clarity."
+    }
+  ],
+  "check": "Read with the sentence at gap 2: plans fail, return is a trickle, this means uncertainty, yet some are back, so clarity begins.",
+  "sure": "sure",
   "doubt": null
 }

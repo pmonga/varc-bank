@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "state the core and match",
+      "steps": [
+        "The core: designers now lift motifs and crafts from other cultures carelessly, without credit or payment to the source, and social media has sped this up.",
+        "Choice 3 holds the taking, and the missing credit, payment and respect.",
+        "The others narrow it, twist it or turn it into a call the speaker does not make."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 1 keeps only payment and only two crafts.",
+        "Choice 2 makes media the cause of mass production and loses the theft of designs.",
+        "Choice 4 calls for sharing, which reverses the warning.",
+        "Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It keeps only one craft and only the payment, and drops the lack of credit and care that the speaker stresses."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The speaker says media sped up careless copying, not that it caused mass production; the core is lost."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "A call to share and showcase designs is not the point; the speaker warns against taking them."
+    }
+  ],
+  "check": "Choice 3 holds the act (taking from a culture), its fault (no credit, payment or respect) and fits the speaker's whole complaint; the media point is a side detail.",
+  "sure": "sure",
   "doubt": null
 }

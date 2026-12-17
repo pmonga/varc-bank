@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Where a sentence on copying without understanding fits in a paragraph on culture as a second inheritance.",
+  "kind": "place-sentence",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph names a theory that culture is inherited like genes, says people pick whom to copy, and says repeated copying gives local cultural packages."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Look for the gap after which a sentence speaks of repeating a process.",
+  "ways": [
+    "the sentence after the gap",
+    "test each gap"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "A general statement about social learning can look like an opener."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It sits right after social learning is first named."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It sits after the outcome, as a closing comment."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "very near"
     }
   }
 }

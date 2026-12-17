@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the author's main conclusion is.",
+  "kind": "main-idea",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      4
+    ],
+    "in_our_words": "The opening links disorder with high crime; the close names fast growth and a mixed inflow as what made the disorder."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Look to the opening claim and the summing up at the end.",
+  "ways": [
+    "the closing line",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The city and the European thinkers are both named in the first paragraph."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The third paragraph stresses segregation and rising crime in segregated areas."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It uses the passage's own terms of order and segregation."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "far"
     }
   }
 }

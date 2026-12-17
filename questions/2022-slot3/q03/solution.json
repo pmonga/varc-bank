@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "the closing line",
+      "steps": [
+        "A conclusion is often at the end; the last paragraph sums up the theory.",
+        "It says fast growth with a mixed inflow makes disorder; the first paragraph says disorder brings more crime.",
+        "Choice 4 joins both."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 1 twists a remark about the city as a place of study into a claim about where crime is.",
+        "Choice 2 is too strong: race is one factor among several, not the best condition.",
+        "Choice 3 turns the passage round: segregation helped raise crime.",
+        "Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage never says crime in the country is mostly in one city; the city was where the school studied."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Racial division is one cause the passage names among others; calling it the best condition overstates it."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The reverse of the passage: keeping people apart is named as a cause of rising crime."
+    }
+  ],
+  "check": "Read choice 4 against the first and last paragraphs: growth and diversity give disorder, and disorder gives crime; the middle paragraphs are the cases.",
+  "sure": "sure",
   "doubt": null
 }

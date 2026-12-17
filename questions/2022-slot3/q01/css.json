@@ -1,19 +1,33 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on small radio devices used to reach nearby phones.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The four sentences: one defines the device, one says how a phone reads its signal and distance, one gives a shop's use of it, one lists the many trades now using it."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The sentence that defines the device must open; the one that names it as already known can only come late.",
+  "ways": [
+    "definition first, then the chain",
+    "test the two closes"
+  ],
+  "traps": [
+    {
+      "choice": "4312",
+      "why_tempting": "The list of trades also points back to the devices and could follow the account of how they work."
+    },
+    {
+      "choice": "4231",
+      "why_tempting": "The shop case is vivid and seems to follow straight from the definition."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4312",
+      "closeness": "near"
     }
   }
 }

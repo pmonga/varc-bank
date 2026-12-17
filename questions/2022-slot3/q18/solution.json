@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "test each against the model",
+      "steps": [
+        "In the human-centred model, software handles routine the user has mastered, warns, adds information and checks bias; the person leads.",
+        "Choices 1 and 4 give help only on demand or as optional feedback: the person leads.",
+        "Choice 2 does what the resident tells it: the person leads.",
+        "Choice 3 writes the user's words ahead of them, taking over the act itself: it is the EXCEPT."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "ask who leads",
+      "steps": [
+        "In each choice, ask whether the person leads and the software follows.",
+        "In 1, 2 and 4 the person asks, instructs or may ignore.",
+        "In 3 the software proposes the user's own words unasked, like the prompting tools the passage faults.",
+        "So 3."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Optional feedback on the doctor's own analysis keeps the doctor in charge and checks bias, as the model wants."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The system acts on the resident's instruction on a routine task: the person leads."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It gives fresh views only when the operator asks, widening the operator's view."
+    }
+  ],
+  "check": "Of the four, only choice 3 has the software step in unasked on the user's own task, like the solicitous programs the opening faults.",
+  "sure": "sure",
   "doubt": null
 }

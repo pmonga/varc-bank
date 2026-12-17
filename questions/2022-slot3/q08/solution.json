@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "put the line in plain words",
+      "steps": [
+        "The line says the seeming wall between the living and the made has fallen, and the two are one.",
+        "The paragraph before it gives the reason: made things act more like living ones, and life is more engineered.",
+        "So it grows harder to tell the living from the made: choice 3."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-figurative-language",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out the garbled ones",
+      "steps": [
+        "Choices 1 and 2 reuse the line's words but join them wrongly: the veil is between the living and the made, not a veil of either.",
+        "Choice 4 sets the seeming against the living, which the line does not do.",
+        "Choice 3 is the one sound plain reading."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-figurative-language"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It scrambles the image: the living did not collapse under a veil of the made; the veil between them fell."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It makes the veil part of the living and sets it between the seeming and the made, which garbles the line."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The line contrasts the living and the made, not what seems and what is living."
+    }
+  ],
+  "check": "Choice 3 restates both trends of the sixth paragraph as one result: the line between the two is getting hard to draw.",
+  "sure": "sure",
   "doubt": null
 }

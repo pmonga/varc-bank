@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4321",
+  "ways": [
+    {
+      "name": "definition first, then the chain",
+      "steps": [
+        "Find the opener: 4 says what these devices are; every other sentence takes them as known.",
+        "3 follows the definition with how the signal is picked up and how far away the phone is judged.",
+        "2 puts that distance reading to use in one shop: the seller knows who is near a shelf and sends offers.",
+        "1 widens from the one shop to many trades now using the same thing, and closes: 4321."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test the two closes",
+      "steps": [
+        "Fix 4 first and 3 second: what the device is, then how it works.",
+        "Try 4312: the list of trades comes before the shop case, so the shop case hangs at the end after the wider claim.",
+        "Try 4321: the shop case uses the distance reading of 3 at once, and the list of trades sums up as a close.",
+        "Keep the order that runs from one case out to many: 4321."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4312",
+      "why_wrong": "It puts the wide list of trades before the shop case that leads to it, and so breaks the tie between the distance reading of 3 and its use in 2."
+    },
+    {
+      "choice": "4231",
+      "why_wrong": "It shows the shop using distance before saying how distance is measured."
+    }
+  ],
+  "check": "Read 4321 through: what the device is, how its signal gives distance, one shop that uses distance, then many trades; 1's pointing word has the devices before it.",
+  "sure": "sure",
   "doubt": null
 }

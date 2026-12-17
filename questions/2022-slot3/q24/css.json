@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Where a sentence on uncertainty about the return to offices fits.",
+  "kind": "place-sentence",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph says the return to offices has gone badly and slowly, then turns to some workers being back and clarity beginning."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Find the turn word after a gap: the uncertainty must come just before the turn.",
+  "ways": [
+    "what This points to, and what Yet turns from",
+    "test each gap"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The failed plans just before gap 1 could also cause uncertainty."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Companies still working on policies sounds like uncertainty."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A closing remark can seem to fit at the end."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

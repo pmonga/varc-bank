@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the author means by the image of a fallen veil between the living and the made.",
+  "kind": "meaning-in-context",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      6
+    ],
+    "in_our_words": "The sixth paragraph names two trends, made things growing lifelike and life growing engineered, and ends that the two were always one."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Turn the image into plain words before reading the choices.",
+  "ways": [
+    "put the line in plain words",
+    "strike out the garbled ones"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It echoes the words of the image itself."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It too echoes the words of the image and keeps the idea of one being."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It sounds learned and uses the passage's terms."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "far"
     }
   }
 }
