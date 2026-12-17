@@ -5,24 +5,24 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "The industrial age had institutions that helped; the smart age's basic income cannot; the threat follows; new institutions answer it."
+    "in_our_words": "New bodies arise as work changes; the industrial age had its own; the smart age has only a basic income, which falls short; inequality and control may follow."
   },
-  "entry_point": "The however of sentence 1, set against the era of sentence 2.",
+  "entry_point": "The plain present of 4, a pattern that 2 gives a case of.",
   "ways": [
-    "find what each needs before it",
+    "from the pattern to its cases",
     "try each order that moves one sentence"
   ],
   "traps": [
     {
-      "choice": "2143",
-      "why_tempting": "Sentence 4 reads as the direct answer to sentence 1's failed income."
+      "choice": "2134",
+      "why_tempting": "2 looks like the start, and 4 reads as the answer to the threat of 3."
     }
   ],
   "measures": {
-    "steps": 5,
+    "steps": 4,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "2143",
+      "choice": "2134",
       "closeness": "very near"
     }
   }

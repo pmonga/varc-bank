@@ -1,28 +1,29 @@
 {
-  "answer": "1",
+  "answer": "2",
   "ways": [
     {
-      "name": "build by links, find the loose one",
+      "name": "find the frame, then the aside",
       "steps": [
-        "Build the links: 5 gives an expert's claim that the bee cannot fly; 2's this claim points to 5; 3's similar claims about translation take up 5; 4's these debates gathers both and lands the likeness.",
-        "So 5, 2, 3, 4 form a paragraph, each sentence tied to the last.",
-        "Sentence 1 states the likeness flatly; no sentence points to it and it points to none, and 4 already makes the point: 1 is the odd one."
+        "Sentence 1 sets up a likeness between translators and bees; it is the opening claim, and a claim of that kind needs no pointer to the others.",
+        "5 gives the bee half: an expert once ruled the bee's flight impossible. 3 gives the translator half: like rulings have long been made against translation, and its similar takes up 5.",
+        "4 closes the frame 1 opened, setting bees and translators side by side, each going on with its work whatever was ruled.",
+        "2 turns to the later fate of the bee ruling, disproved yet still repeated; neither 3 nor 4 takes that up, so 2 is the odd one."
       ],
       "skills": [
         "S-odd-sentence",
-        "S-sentence-links"
+        "S-main-point"
       ],
       "knowledge": [
         "K-paragraph-unity",
-        "K-reference-words"
+        "K-paragraph-roles"
       ]
     },
     {
       "name": "test each as the odd one",
       "steps": [
-        "Drop 5 and 2 and 3 lose what they point to; drop 3 and 4's link to translators has no ground; drop 4 and the paragraph has no close.",
-        "Drop 2 and the rest still reads, but 2 is tied to 5 by its pointing word.",
-        "Drop 1 and nothing is lost or broken: 1 is the odd one."
+        "Drop 5 and 3's similar rulings have nothing to be like; drop 3 and the translator half of 4 has no ground; drop 4 and the likeness is never brought home.",
+        "Drop 1 and the paragraph still runs from 5, but the likeness that 4 pays off is left for the reader to find.",
+        "Drop 2 and nothing is lost: its point, that the ruling was wrong, is what 4 shows with a smile. 2 is the odd one."
       ],
       "skills": [
         "S-odd-sentence",
@@ -36,23 +37,23 @@
   ],
   "wrong": [
     {
-      "choice": "2",
-      "why_wrong": "Its pointing word ties it to the claim of 5."
+      "choice": "1",
+      "why_wrong": "Our first pick. It has no pointing word, but it is the opening claim: it sets up the likeness that 3's similar and 4's pairing of bees with translators carry out."
     },
     {
       "choice": "3",
-      "why_wrong": "Its similar claims need 5 and lead into 4."
+      "why_wrong": "It carries the likeness from bees to translators, and 4 needs it."
     },
     {
       "choice": "4",
-      "why_wrong": "It gathers the bee and the translator strands and closes the paragraph."
+      "why_wrong": "It closes the frame that 1 opens, with bees and translators together."
     },
     {
       "choice": "5",
-      "why_wrong": "It is the claim that 2 and 3 point to."
+      "why_wrong": "It is the bee ruling that 3's similar points back to."
     }
   ],
-  "check": "The four kept sentences form an unbroken chain of pointers ending in the joke of 4; 1 adds only what 4 shows.",
+  "check": "Read 1-5-3-4: the likeness, the bee ruling, the like rulings on translation, and both going on regardless; it is whole, and 2's afterlife of the ruling is a side road.",
   "sure": "not sure",
-  "doubt": "Rival sentence 2: it adds that the bee claim was disproved yet still repeated, a side note that the joke of 4 does not need either. Against 2 as the odd one: it is tied in by its pointing word to the claim of 5. Sentence 1 has no link to any other sentence; it states outright the likeness that 3 and 4 leave the reader to draw, so the paragraph runs from 5 without it."
+  "doubt": "Our old answer was 1. Its case: 2 is tied to 5 by its pointing word, and 5-2-3-4 reads whole, the likeness coming out through 3's similar, so 1 only says outright what 4 shows. It is weaker because the lack of a pointing word does not loosen an opening claim, and 2's subject, the ruling's disproof and its long life, is taken up by no other sentence. Each four reads whole, so it is not sure."
 }

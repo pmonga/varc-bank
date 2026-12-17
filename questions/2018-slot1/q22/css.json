@@ -5,17 +5,17 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "3 frames, 2 gives the cause, 4 the hidden nature, 5 the contrast; 1 draws a conclusion none of them supports."
+    "in_our_words": "3 frames, 2 gives the cause, 4 says the slow loss goes unseen, and 1 draws from 4 that it counts for little; 5 turns to a might-have-been about the public."
   },
-  "entry_point": "The thus in 1, which claims a conclusion the others do not give.",
+  "entry_point": "The thus in 1, whose premise is 4.",
   "ways": [
-    "build by links, find the clash",
+    "follow the thus to its premise",
     "test each as the odd one"
   ],
   "traps": [
     {
-      "choice": "5",
-      "why_tempting": "It speaks of what would have happened, not what did."
+      "choice": "1",
+      "why_tempting": "It seems to call the loss small, against the rest, until its thus is read against 4."
     },
     {
       "choice": "3",
@@ -23,11 +23,11 @@
     }
   ],
   "measures": {
-    "steps": 3,
+    "steps": 4,
     "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": "5",
-      "closeness": "far"
+      "choice": "1",
+      "closeness": "very near"
     }
   }
 }
