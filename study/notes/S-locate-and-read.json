@@ -1,0 +1,346 @@
+{
+  "status": "a proposal, until the planning chat decides it",
+  "skill": "S-locate-and-read",
+  "note": "0089",
+  "shape": "One file, its pieces in the order of rule 2, so a message can show one at a time. The same five steps in every example and in the try, so she meets one routine three times over. Each wrong line names its fault by one of the six names of K-choice-faults (too strong; outside the text; part for the whole; twist or reversal; half right; true but not what is asked), which the check holds to. The try keeps its answer, steps and wrong lines in kept_apart. Proposed beyond rule 2: each usual mistake points (shown_in) to the choices of the examples that show it, so a tutor can turn from a mistake to a case; and each example and the try say their subject, so a tutor can tell the passages apart.",
+  "pieces": [
+    {
+      "kind": "idea",
+      "lines": [
+        "Many questions point to one spot in the passage: a name, a step, a reason, a paragraph.",
+        "Do not answer from your memory of the whole. Find the spot.",
+        "Read the lines there, and a sentence on each side: the reason often sits just before or just after.",
+        "Say the answer in your own words before you look at the choices.",
+        "Then take the choice that says what those lines mean, not the one that only borrows their words."
+      ]
+    },
+    {
+      "kind": "know",
+      "entries": [
+        {
+          "id": "K-question-stems",
+          "for_this": "The stem tells you two things: what to look for (a reason, a fact the passage states, the job of a part) and where (a word, a person, a step, a paragraph). Find both before you read a single choice."
+        },
+        {
+          "id": "K-choice-faults",
+          "for_this": "Wrong choices here go wrong in set ways: they borrow the lines' words but turn their sense, bring a true line from somewhere else, add what is never said, or say more than the lines allow. Naming the fault lets you strike a choice with confidence, not by feel."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 1,
+      "subject": "bicycle couriers in a hill town",
+      "passage": "In the hill town of Varden, most parcels still travel by bicycle. The streets are too steep and narrow for vans, and the old stone steps that join the upper and lower quarters cannot be climbed by any engine. For twenty years a small team of couriers has carried letters, medicines and spare parts up and down these slopes on heavy bikes with wide baskets.\nThe work is harder in winter. Ice forms on the steps overnight and lingers through the early morning, so in the cold months the couriers start their rounds at noon, once the sun has reached the lanes and melted it. To make up for the shorter day, they sort every parcel the evening before and plan each route on a paper map pinned to the wall of their shed.\nVisitors often ask why the town does not build a lift. The couriers laugh at the idea. A lift, they say, would carry boxes, but it would not knock on doors, notice a neighbour who is unwell, or remember who likes their post left by the gate.",
+      "question": "According to the passage, why do the couriers begin their winter rounds at noon?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "They spend the morning sorting the parcels and planning their routes."
+        },
+        {
+          "id": "2",
+          "text": "Ice lies on the steps through the early morning, and by noon the sun has reached the lanes and melted it."
+        },
+        {
+          "id": "3",
+          "text": "Fewer parcels are sent in winter, so a shorter day is enough."
+        },
+        {
+          "id": "4",
+          "text": "Vans cannot climb the town's steep, narrow streets."
+        }
+      ],
+      "answer": "2",
+      "steps": [
+        "Read the stem. It asks for a reason (why), and points to the winter rounds and the hour, noon.",
+        "Go to the lines. The second paragraph, where winter and noon are named.",
+        "Read around them. The sentence before says the work is harder in winter; the sentence after says how they make up for the shorter day.",
+        "Say the answer in your own words, before the choices. The steps are icy in the morning; by noon the sun has melted the ice.",
+        "Test each choice against the lines, and strike each wrong one by its fault. Choice 2 says just that. Choice 1 turns the order round; choice 3 is never said; choice 4 is true but answers another question."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "The sorting and planning are done the evening before, not in the morning; the choice turns the order of the day round.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "3",
+          "why": "The passage never says how many parcels are sent in winter.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "4",
+          "why": "This is true, from the first paragraph, but it explains why they ride bicycles, not why they start at noon.",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 2,
+      "subject": "making salt in sea pans",
+      "passage": "Along a flat stretch of coast, salt is still made the slow way. At high tide, seawater is let into a chain of shallow pans through a wooden gate. The gate is then closed, and over several weeks the water is moved from one pan to the next.\nEach pan is shallower than the one before it, and this is the point of the whole chain. As the water stands in the sun and wind, some of it rises into the air, and what is left grows saltier. By moving it into ever shallower pans, the workers give the sun a thinner layer to work on, so each stage goes faster than the last. In the final pans the water is so heavy with salt that crystals form on the surface and sink.\nThe workers rake the crystals into small heaps at the edge of the pan and leave them to drain. A week of rain can undo a month's work, since fresh water thins the brine again. For this reason the season runs only through the driest months, and the gate stays shut whenever clouds gather out at sea.",
+      "question": "According to the passage, why is each pan made shallower than the one before it?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "So that less of the water rises into the air."
+        },
+        {
+          "id": "2",
+          "text": "So that the workers can rake the crystals into heaps more easily."
+        },
+        {
+          "id": "3",
+          "text": "So that the water, spread thinner at each step, grows salty more quickly."
+        },
+        {
+          "id": "4",
+          "text": "So that the whole chain can make its salt within a single day."
+        }
+      ],
+      "answer": "3",
+      "steps": [
+        "Read the stem. It asks for a reason (why), and points to the pans growing shallower.",
+        "Go to the lines. The start of the second paragraph, which names the shallower pans and calls them the point of the chain.",
+        "Read around them. The next sentences give the reason: water rises into the air and what is left grows saltier; a thinner layer lets each stage go faster.",
+        "Say the answer in your own words, before the choices. A shallower pan holds a thinner layer, so the sun turns it salty faster.",
+        "Test each choice against the lines, and strike each wrong one by its fault. Choice 3 says this in other words. Choice 1 turns the process round; choice 2 adds a reason never given; choice 4 goes much further than the lines."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "The passage wants the water to rise into the air: that is what leaves the rest saltier. The choice says the opposite.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "2",
+          "why": "Raking is described, but nothing ties it to the depth of the pans; the reason is made up.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "4",
+          "why": "The water moves over several weeks; the lines say each stage goes faster, not that the whole is done in a day.",
+          "fault": "too strong"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 3,
+      "subject": "libraries ending late fines",
+      "passage": "For most of the last century, public libraries charged a small fine for every day a book came back late. The sums were tiny, but librarians defended them as a lesson in keeping promises. Lately a number of city libraries have dropped the fines altogether, and their records make an odd case against the old lesson.\nWhen the fines ended, the share of books returned late barely moved. What changed was who came through the doors. Families who had stayed away for years, often because a child owed a few coins and was ashamed to come back, began borrowing again. One library found that most of the cards it had blocked for unpaid fines belonged to readers under twelve.\nSupporters of the fines have a fair point: a library that asks for nothing may find its shelves thinning. Yet the records do not show this happening. Books still come back, if not always on time, and the staff hours once spent collecting coins now go to reading groups. The fine, it seems, taught less about promises than about who was welcome.",
+      "question": "In the second paragraph, what does the author present as the main change that followed the end of the fines?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Readers who had long stayed away, many of them children, began to borrow again."
+        },
+        {
+          "id": "2",
+          "text": "Books came back on time far more often than before."
+        },
+        {
+          "id": "3",
+          "text": "Most of the blocked cards turned out to belong to readers under twelve."
+        },
+        {
+          "id": "4",
+          "text": "Readers learned at last to keep their promises to the library."
+        }
+      ],
+      "answer": "1",
+      "steps": [
+        "Read the stem. It asks for what the author presents as the main change, and points to the second paragraph.",
+        "Go to the lines. The second paragraph, whole: it is short.",
+        "Read around them. Its second sentence names the change outright (who came through the doors); the sentences after it say who these people were and why they had stayed away.",
+        "Say the answer in your own words, before the choices. People who had kept away, often for a child's small debt, came back.",
+        "Test each choice against the lines, and strike each wrong one by its fault. Choice 1 says this. Choice 2 reverses the first sentence; choice 3 is a detail of the paragraph, not the change; choice 4 borrows the word promises from the first paragraph, where the author sets that lesson aside."
+      ],
+      "wrong": [
+        {
+          "choice": "2",
+          "why": "The paragraph opens by saying the share of late books barely moved; the choice says the reverse.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "3",
+          "why": "This is stated, but it is a finding about the cards blocked under the fines, given to explain who had stayed away; it is not the change itself.",
+          "fault": "true but not what is asked"
+        },
+        {
+          "choice": "4",
+          "why": "Promises come from the first paragraph, as the old defence of fines; nothing says readers learned this, and the last line says the fine taught less about promises than about who was welcome.",
+          "fault": "outside the text"
+        }
+      ]
+    },
+    {
+      "kind": "mistakes",
+      "read": {
+        "rule": "Every question whose first way uses S-locate-and-read (241), sorted by id; every twentieth read, from the first: their css.json traps and solution.json wrong-choice lines only.",
+        "ids": [
+          "2017-s1-q02",
+          "2017-s2-q13",
+          "2018-s1-q17",
+          "2019-s1-q10",
+          "2019-s2-q11",
+          "2020-s2-q18",
+          "2021-s1-q10",
+          "2022-s1-q04",
+          "2022-s3-q20",
+          "2023-s3-q02",
+          "2024-s1-q18",
+          "2025-s1-q03",
+          "2025-s3-q22"
+        ]
+      },
+      "items": [
+        {
+          "mistake": "Taking the choice that sounds likely, or fits what one already believes about the subject, when the passage never says it.",
+          "fault": "outside the text",
+          "seen_in": 7,
+          "ids": [
+            "2017-s1-q02",
+            "2018-s1-q17",
+            "2019-s1-q10",
+            "2019-s2-q11",
+            "2020-s2-q18",
+            "2022-s3-q20",
+            "2024-s1-q18"
+          ],
+          "shown_in": [
+            "example 1, choice 3",
+            "example 2, choice 2",
+            "the try"
+          ]
+        },
+        {
+          "mistake": "Taking the choice that borrows a word or a name from the lines, but says something they do not: a word read in its everyday sense, or a quality moved from one thing to its neighbour.",
+          "fault": "twist or reversal",
+          "seen_in": 5,
+          "ids": [
+            "2018-s1-q17",
+            "2019-s1-q10",
+            "2023-s3-q02",
+            "2025-s1-q03",
+            "2025-s3-q22"
+          ],
+          "shown_in": [
+            "example 3, choice 4"
+          ]
+        },
+        {
+          "mistake": "Taking a choice that is true somewhere in the passage, but not at the lines the question points to, or not an answer to what it asks.",
+          "fault": "true but not what is asked",
+          "seen_in": 5,
+          "ids": [
+            "2017-s1-q02",
+            "2020-s2-q18",
+            "2021-s1-q10",
+            "2023-s3-q02",
+            "2025-s1-q03"
+          ],
+          "shown_in": [
+            "example 1, choice 4",
+            "example 3, choice 3",
+            "the try"
+          ]
+        },
+        {
+          "mistake": "Taking a choice with the right pieces turned round: cause and effect swapped, the order reversed, or the author's view flipped.",
+          "fault": "twist or reversal",
+          "seen_in": 5,
+          "ids": [
+            "2018-s1-q17",
+            "2019-s1-q10",
+            "2022-s3-q20",
+            "2023-s3-q02",
+            "2024-s1-q18"
+          ],
+          "shown_in": [
+            "example 1, choice 1",
+            "example 2, choice 1",
+            "example 3, choice 2",
+            "the try"
+          ]
+        },
+        {
+          "mistake": "Taking a choice a shade stronger than the lines: a mild word made harsh, or a passing remark made into a rule.",
+          "fault": "too strong",
+          "seen_in": 2,
+          "ids": [
+            "2017-s2-q13",
+            "2025-s1-q03"
+          ],
+          "shown_in": [
+            "example 2, choice 4"
+          ]
+        },
+        {
+          "mistake": "Under a turned stem (all EXCEPT, or which cannot be said), striking a choice because it sounds odd, not because the lines fail to support it. Turn the stem first (S-untangle-stem, K-negative-stems), then go to the lines for each choice.",
+          "fault": null,
+          "seen_in": 2,
+          "ids": [
+            "2017-s2-q13",
+            "2022-s1-q04"
+          ],
+          "shown_in": []
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "subject": "lichens and city air",
+      "passage": "Walk through an old city park and look closely at the bark of the trees. The pale crusts and small leafy tufts growing there are lichens, each a partnership between a fungus and a tiny green partner that makes food from light. Lichens have no roots. They take in water, and everything dissolved in it, straight from rain and mist across their whole surface.\nThis habit makes them useful to people who study the air. A lichen cannot shut out what falls on it, so when the air carries much sulphur from burning coal, the most sensitive kinds sicken and vanish first. Hardier crusts may survive where the leafy and bushy kinds are gone. By noting which kinds grow on the trees of a street, a careful observer can draw a rough map of how clean its air has been over several years.\nSuch a map is slow and cheap. It will not tell you what the air held yesterday, as a machine can, but it records the long average that a single day's reading may miss.",
+      "question": "According to the passage, why can the lichens on a street's trees show how clean its air has been?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "They grow fastest where the air holds the most sulphur."
+        },
+        {
+          "id": "2",
+          "text": "Each lichen is a partnership between a fungus and a green partner."
+        },
+        {
+          "id": "3",
+          "text": "A machine costs too much for most streets to use."
+        },
+        {
+          "id": "4",
+          "text": "They cannot keep out what falls on them, so the more sensitive kinds die off where the air is dirty."
+        }
+      ],
+      "kept_apart": {
+        "answer": "4",
+        "steps": [
+          "Read the stem. It asks for a reason (why), and points to what the lichens show about the air.",
+          "Go to the lines. The second paragraph, which opens on their use to people who study the air.",
+          "Read around them. The sentence before it says they take in what rain and mist bring across their whole surface; the paragraph then says the sensitive kinds vanish first where there is much sulphur.",
+          "Say the answer in your own words, before the choices. They cannot shut out what is in the air, so which kinds survive tells how dirty it has been.",
+          "Test each choice against the lines, and strike each wrong one by its fault. Choice 4 says this. Choice 1 reverses it; choice 2 is true but answers another question; choice 3 is never said."
+        ],
+        "wrong": [
+          {
+            "choice": "1",
+            "why": "Where there is much sulphur the sensitive kinds sicken and vanish; the choice says the reverse.",
+            "fault": "twist or reversal"
+          },
+          {
+            "choice": "2",
+            "why": "This is stated in the first paragraph, but it says what a lichen is, not why it can show the state of the air.",
+            "fault": "true but not what is asked"
+          },
+          {
+            "choice": "3",
+            "why": "The passage calls the lichen map cheap, but says nothing about what a machine costs.",
+            "fault": "outside the text"
+          }
+        ]
+      }
+    }
+  ]
+}
