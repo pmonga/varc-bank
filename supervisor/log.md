@@ -488,3 +488,13 @@ One short entry for each round, newest last.
 - Decided, the owner's to overrule: a re-solved record whose key changes moves `updated` and `version` (the agent's reading of the note). No note needed.
 - No note sent: the queue holds five.
 - Queue: 0044 (running), 0045, 0046, 0047, 0048, 0049.
+
+## Round 38 — Thu 17 Dec 2026, 21:33–21:36 IST
+
+- New: report on 0044. Agent on 0045 (since 21:32). No new owner entry.
+- **Merge reviewed: `1e84f9a` (0044, a tied choice keyed only by the same words in the same order). Sound.** Files: read-keys.ts, fetch.ts (only `export` on `final`: no manner changed), tests/keys.test.ts (+9), 4 key files (only the 7 tied entries), 7 metadata.json, 4 compare files, BANK_STATUS. Read the reader diff whole: no request; a fallback page must be a final 200 by the fetch program's own rule. No protected, config, package, .gitignore, passages, study or raw change; no skip/only/todo; no secret.
+- Ran in my copy on `1e84f9a`: types pass; `npm test` 190 pass (181→190); `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 17 papers; raw-keys tracked 0.
+- My count: 347 agree, 38 differ, 1 no key; validated 302. Matches the report.
+- 2020-1 q24 (margin 0, the agent's flag): two choices hold the same 25 words, only one in their order; the match is exact. Decided, the owner's to overrule: stands validated. In `for-owner.md` under "Decided for you".
+- No note sent: the queue holds five.
+- Queue: 0045 (running), 0046, 0047, 0048, 0049.

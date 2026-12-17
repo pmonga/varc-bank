@@ -1,12 +1,13 @@
 # The supervisor's state
 
-**Written:** Thu 17 Dec 2026, 21:28 IST, round 37.
+**Written:** Thu 17 Dec 2026, 21:36 IST, round 38.
 
-- **Head of `main` last reviewed:** `372c8b9` (0043, key.ts follows a re-solve). **Sound.** Files: check-records.ts (guard lets a stale agrees_with_ours by only under keyBeforeFill and on rule 4's value and from), key.ts (re-solved record: key by rule 4, status never changed, updated + version moved only when the key's bytes change), tests/key-into-records.test.ts (+5), BANK_STATUS. No record, compare, past_papers, study, protected, package or config change; no skip/only/todo.
-  - Ran in my copy on `372c8b9`: types; 181 tests (176→181); check.ts 0; check-copy 0; `check-records --paper <y>-<s> --solved` 0 for all 17 papers. `git diff 3dd0da0..372c8b9` over questions, checks, past_papers, passages, study: empty.
-  - **Decided (the owner's to overrule):** the agent's reading of "only if" as "exactly when" (a re-solved record's changed key moves `updated` to the day and `version` up by one) stands. A record that changes says so in its version.
-- **Queue (round 37):** 0044 (running since 21:20; amended in round 35), 0045, 0046, 0047, 0048, 0049.
-- **On 0044 merge look for (round 35):** read-keys + tests only in code; fetch.ts diff at most `export`; every non-tied key entry same bytes; report item 8.
+- **Head of `main` last reviewed:** `1e84f9a` (0044, tied choice keyed by same words in order; reader finds earlier runs' pages). **Sound.** Files: read-keys.ts (tied pick only, exactly one of ours same words in order; findKeptPages from index.jsonl via fetch's own `final` + `chooseLinks`, final 200 only, no request), fetch.ts (only `export` on `final`), tests/keys.test.ts (+9), 4 key files (only the 7 tied entries), 7 metadata.json, 4 compare files, BANK_STATUS. No config, .gitignore, package, protected, passages, study, past_papers/raw change; no skip/only/todo; no secret.
+  - Ran in my copy on `1e84f9a`: types; 190 tests (181→190); check.ts 0; check-copy 0; `check-records --paper <y>-<s> --solved` 0 for all 17 papers. raw-keys tracked 0.
+  - My count: validated 302; agree 347 (302 + 43 not sure + 2 re-solved sure); differ 38 (17 sure, 21 not sure); no 2iim key 1 (2020-1 q21, typed) + 2020-2's 26 (not yet keyed). Matches the report.
+  - 2020-1 q24 (margin 0): choices 2 and 4 are the same 25 words in another order; only one is in their order, so exact. **Decided (owner's to overrule):** stands validated.
+  - Not mended, accepted: the fallback does not repeat the sign-in check on a kept page; every page it finds was a final 200 of a run that applied it. Watch if a future fetch keeps a refused page.
+- **Queue (round 38):** 0045 (running since 21:32 IST), 0046, 0047, 0048, 0049.
 - **On 0045 merge look for:** only BANK_STATUS; raw-keys tracked 0; ≤ 27 of 80.
 - **On 0046 merge look for:** as 0041; only 2020-2's metadata; my count after (`~/scratch-varc/r33/count.js`).
 - **On 0047 merge look for:** as 0042; read 8 (q02,05,08,11,14,17,20,23) + every not sure + the orders, answer first.
@@ -16,6 +17,8 @@
 - **Open with the owner (unchanged):** 0040 vs design section 1 (21:03); the 33 differs re-read (20:58); explanations fetch (recommend no). from-owner.md unchanged since 19:33 IST.
 
 ## Earlier rounds
+
+- **Round 37 (21:28 IST):** reviewed `372c8b9` (0043), sound; 181 tests; no note sent.
 
 - **Round 36 (21:21 IST):**
 

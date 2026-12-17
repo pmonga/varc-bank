@@ -121,6 +121,8 @@ Nothing.
 
 ## Decided for you (yours to overrule)
 
+- **17 Dec 2026, 21:36 IST. Seven more questions now have a key, all agreeing with our sure answer (note 0044, merged and checked).** Five in 2021 and two in 2020 slot 1, where two of our choices were near-alike and their marked choice is word for word one of ours. Now 347 agree with the key, 38 differ, 1 has no key; 302 validated. The agent asked a person to look at 2020 slot 1 q24, where two choices have the same words in a different order. I looked at the counts: only one of ours has their words in their order, so the match is exact. I let it stand as validated. Nothing waits on this.
+
 - **17 Dec 2026, 21:28 IST. A rewritten question whose key line changes gets a new version number and date.** The program now does this itself (note 0043, merged and checked: 181 tests pass, no record changed). A record that changes says so. Nothing waits on it.
 - **17 Dec 2026, 20:58 IST. Solves start again, with one more rule for sentence orders.** The 2025 re-read (note 0037) shows a repeated slip: three of five were orders where a link between sentences was missed. From CAT 2020 slot 2 (note 0042), the solver names, for each pair of sentences it puts together, the word or idea that ties them; and it tries every order that moves one sentence, saying why each fails. If one does not fail, the question is "not sure" with that order as the rival.
 - **17 Dec 2026, 20:58 IST. The program sets, by itself, whether our answer agrees with the key after a question is rewritten.** In 0037 that was set by hand to get past the program; a field "set by code" should never be set by hand. Note 0043. A rewritten question still stays unvalidated until a person looks.
