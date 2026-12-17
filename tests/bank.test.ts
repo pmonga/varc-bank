@@ -11,7 +11,7 @@ import { build } from "../scripts/bank/build.js";
 import { checkRecords } from "../scripts/bank/check-records.js";
 import { committed, fillKey } from "../scripts/bank/key.js";
 import { compare } from "../scripts/bank/compare.js";
-import { lowerParagraphs, mentions, renumber } from "../scripts/bank/renumber.js";
+import { joinNumbers, lowerParagraphs, mentions, renumber } from "../scripts/bank/renumber.js";
 
 import { DIRECTION, ODD_TEXT, ORDER_TEXT, P, PARAS, PASSAGE, Q, Q_DIRECTION, SLOT, YEAR, choices, edit, fresh, madeUp, rd, readQ, run, solve, solved, wr } from "./bank_made_up.js";
 
@@ -301,6 +301,62 @@ describe("the direction line out of the passage (note 0005)", () => {
     expect(mentions("See paragraph 3, then para 2 and P4; the third paragraph and the record's fourth; paragraphs 2 and 3.")).toEqual(
       ["paragraph 3", "para 2", "P4", "third paragraph", "record's fourth", "paragraphs 2 and 3"]);
     expect(mentions("The last paragraph says so; p1 is an id, and so is 2099-s1-p1.")).toEqual([]);
+  });
+});
+
+describe("paragraphs cut by the page, joined: our numbers follow (note 0055)", () => {
+  // the records as they were before the reader joined the cuts: the passage's first and third paragraphs each cut in two
+  const CUT = [
+    "Lighthouse keepers on the windy northern cape kept careful logs of every passing ship and",
+    "every change in the colour of the sea at dusk.",
+    PARAS[1],
+    "Yet the museum found that the keepers rarely wrote about loneliness at all;",
+    "they wrote instead about gulls, lamp oil, broken clocks and the slow arrival of supply boats.",
+  ];
+  it("(d) where k and k+1 became one, k+1 becomes k, every number above is lowered, and a list that holds both halves holds k once", () => {
+    expect(CUT.slice(0, 2).join(" ")).toBe(PARAS[0]);
+    expect(CUT.slice(3).join(" ")).toBe(PARAS[2]);
+    const root = solved();
+    edit(P(root, 1, "passage.json"), (x) => { x.paragraphs = CUT; x.paragraph_count = CUT.length; });
+    edit(Q(root, 1, "css.json"), (c) => { c.rests_on.paragraphs = [1, 2]; });
+    edit(Q(root, 2, "css.json"), (c) => { c.rests_on.paragraphs = [5, 2, 3]; });
+    edit(P(root, 1, "reading.json"), (g) => { g.run = [{ paragraphs: [1, 2], what_it_does: "sets up" }, { paragraphs: [3], what_it_does: "turns" }, { paragraphs: [4, 5], what_it_does: "ends" }]; });
+    const typedBefore = readFileSync(Q(root, 3, "css.json"), "utf8");
+    const dry = renumber({ root, year: YEAR, slot: SLOT });
+    expect(dry).toMatchObject({ joined: [`cracku-${YEAR}-s${SLOT}-p1`], moved: 6, merged: 3, unjoined: [], lowered: 0, shifted: [] });
+    expect(rd(Q(root, 1, "css.json")).rests_on.paragraphs).toEqual([1, 2]); // nothing written without --write
+    const r = renumber({ root, year: YEAR, slot: SLOT, write: true });
+    expect(r).toMatchObject({ joined: [`cracku-${YEAR}-s${SLOT}-p1`], moved: 6, merged: 3 });
+    expect(rd(Q(root, 1, "css.json")).rests_on.paragraphs).toEqual([1]);
+    expect(rd(Q(root, 2, "css.json")).rests_on.paragraphs).toEqual([3, 1, 2]);
+    expect(rd(P(root, 1, "reading.json")).run.map((x: any) => x.paragraphs)).toEqual([[1], [2], [3]]);
+    expect(rd(P(root, 1, "reading.json")).run.map((x: any) => x.what_it_does)).toEqual(["sets up", "turns", "ends"]);
+    expect(readFileSync(Q(root, 3, "css.json"), "utf8")).toBe(typedBefore); // a question with no passage is not touched
+    // the build then writes the joined paragraphs; a second run moves nothing, and the records pass
+    build({ root, year: YEAR, slot: SLOT, today: "2099-02-03" });
+    expect(rd(P(root, 1, "passage.json")).paragraphs).toEqual(PARAS);
+    expect(renumber({ root, year: YEAR, slot: SLOT, write: true })).toMatchObject({ joined: [], moved: 0, merged: 0, unjoined: [] });
+    expect(run(root, true).problems).toEqual([]);
+    rmSync(root, { recursive: true, force: true });
+  });
+
+  it("(d) a passage with fewer paragraphs that the join does not explain is named, and nothing of it is moved", () => {
+    const root = solved();
+    edit(P(root, 1, "passage.json"), (x) => { x.paragraphs = [...PARAS, "Made-up paragraph the read file does not have."]; });
+    const before = readFileSync(Q(root, 1, "css.json"), "utf8");
+    const r = renumber({ root, year: YEAR, slot: SLOT, write: true });
+    expect(r).toMatchObject({ joined: [], moved: 0, unjoined: [`cracku-${YEAR}-s${SLOT}-p1`] });
+    expect(readFileSync(Q(root, 1, "css.json"), "utf8")).toBe(before);
+    rmSync(root, { recursive: true, force: true });
+  });
+
+  it("(d) joinNumbers: each number to its joined paragraph, a list keeps the first of a repeat, in its order", () => {
+    // old 1+2 -> 1, 3 -> 2, 4+5+6 -> 3, 7 -> 4
+    const map = [1, 1, 2, 3, 3, 3, 4];
+    expect(joinNumbers([2], map)).toEqual({ numbers: [1], moved: 1, merged: 0 });
+    expect(joinNumbers([1, 2], map)).toEqual({ numbers: [1], moved: 1, merged: 1 });
+    expect(joinNumbers([7, 5, 4, 1], map)).toEqual({ numbers: [4, 3, 1], moved: 3, merged: 1 });
+    expect(joinNumbers([1], [1, 2, 3])).toEqual({ numbers: [1], moved: 0, merged: 0 });
   });
 });
 
