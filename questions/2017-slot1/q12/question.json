@@ -1,0 +1,30 @@
+{
+  "id": "2017-s1-q12",
+  "year": 2017,
+  "slot": 1,
+  "number": 12,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "\"I'm still waiting to see if the iPhone can do what the printing press did for religion and democracy.\" The author uses which one of the following to indicate his uncertainty?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The rise of religious groups in many parts of the world."
+    },
+    {
+      "id": "2",
+      "text": "The expansion in trolling and narcissism among users of the Internet."
+    },
+    {
+      "id": "3",
+      "text": "The continued suppression of free speech in closed societies."
+    },
+    {
+      "id": "4",
+      "text": "The decline in reading habits among those who use the device."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s1-p2",
+  "from": "past_papers/read/cracku/2017/slot1/varc/q012.json"
+}

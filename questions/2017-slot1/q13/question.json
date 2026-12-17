@@ -1,0 +1,30 @@
+{
+  "id": "2017-s1-q13",
+  "year": 2017,
+  "slot": 1,
+  "number": 13,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author attributes the French and American revolutions to the invention of the printing press because",
+  "choices": [
+    {
+      "id": "1",
+      "text": "maps enabled large numbers of Europeans to travel and settle in the American continent."
+    },
+    {
+      "id": "2",
+      "text": "the rapid spread of information exposed people to new ideas on freedom and democracy."
+    },
+    {
+      "id": "3",
+      "text": "it encouraged religious freedom among the people by destroying the monopoly of religious leaders on the scriptures."
+    },
+    {
+      "id": "4",
+      "text": "it made available revolutionary strategies and opinions to the people."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s1-p2",
+  "from": "past_papers/read/cracku/2017/slot1/varc/q013.json"
+}

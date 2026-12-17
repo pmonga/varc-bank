@@ -1,0 +1,30 @@
+{
+  "id": "2017-s1-q02",
+  "year": 2017,
+  "slot": 1,
+  "number": 2,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Why does the author say in paragraph 2, 'the massive distribution centers Amazon has opened across the country, often not too far from malls the company helped shutter'?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "To highlight the irony of the situation."
+    },
+    {
+      "id": "2",
+      "text": "To indicate that malls and distribution centres are located in the same area."
+    },
+    {
+      "id": "3",
+      "text": "To show that Amazon is helping certain brands go online."
+    },
+    {
+      "id": "4",
+      "text": "To indicate that the shopping habits of the American middle class have changed."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s1-p1",
+  "from": "past_papers/read/cracku/2017/slot1/varc/q002.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2017-s1-q24",
+  "year": 2017,
+  "slot": 1,
+  "number": 24,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following about the northern orientation of modern maps is asserted in the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The biggest contributory factor was the understanding of magnetic north."
+    },
+    {
+      "id": "2",
+      "text": "The biggest contributory factor was the role of European explorers."
+    },
+    {
+      "id": "3",
+      "text": "The biggest contributory factor was the influence of Christian maps."
+    },
+    {
+      "id": "4",
+      "text": "The biggest contributory factor is not stated in the passage."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s1-p4",
+  "from": "past_papers/read/cracku/2017/slot1/varc/q024.json"
+}

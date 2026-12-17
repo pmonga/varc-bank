@@ -1,0 +1,30 @@
+{
+  "id": "2017-s1-q22",
+  "year": 2017,
+  "slot": 1,
+  "number": 22,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the passage, early Chinese maps placed north at the top because",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the Chinese invented the compass and were aware of magnetic north."
+    },
+    {
+      "id": "2",
+      "text": "they wanted to show respect to the emperor."
+    },
+    {
+      "id": "3",
+      "text": "the Chinese emperor appreciated the winds from the south."
+    },
+    {
+      "id": "4",
+      "text": "north was considered the most desirable direction."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s1-p4",
+  "from": "past_papers/read/cracku/2017/slot1/varc/q022.json"
+}

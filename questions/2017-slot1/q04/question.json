@@ -1,0 +1,30 @@
+{
+  "id": "2017-s1-q04",
+  "year": 2017,
+  "slot": 1,
+  "number": 4,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author calls the mall an ecosystem unto itself because",
+  "choices": [
+    {
+      "id": "1",
+      "text": "people of all ages and from all walks of life went there."
+    },
+    {
+      "id": "2",
+      "text": "people could shop as well as eat in one place."
+    },
+    {
+      "id": "3",
+      "text": "it was a commercial space as well as a gathering place."
+    },
+    {
+      "id": "4",
+      "text": "it sold things that were needed as well as those that were not."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s1-p1",
+  "from": "past_papers/read/cracku/2017/slot1/varc/q004.json"
+}

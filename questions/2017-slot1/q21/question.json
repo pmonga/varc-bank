@@ -1,0 +1,30 @@
+{
+  "id": "2017-s1-q21",
+  "year": 2017,
+  "slot": 1,
+  "number": 21,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Early maps did NOT put north at the top for all the following reasons EXCEPT",
+  "choices": [
+    {
+      "id": "1",
+      "text": "North was the source of darkness."
+    },
+    {
+      "id": "2",
+      "text": "South was favoured by some emperors."
+    },
+    {
+      "id": "3",
+      "text": "East and south were more important for religious reasons for some civilisations."
+    },
+    {
+      "id": "4",
+      "text": "East was considered by some civilisations to be a more positive direction."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s1-p4",
+  "from": "past_papers/read/cracku/2017/slot1/varc/q021.json"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2017-s1-q08",
+  "year": 2017,
+  "slot": 1,
+  "number": 8,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and coherent short paragraph. Identify the odd one out.\n1. The water that made up ancient lakes and perhaps an ocean was lost.\n2. Particles from the Sun collided with molecules in the atmosphere, knocking them into space or giving them an electric charge that caused them to be swept away by the solar wind.\n3. Most of the planet's remaining water is now frozen or buried, but clues over the past decade suggested that some liquid water, a presumed necessity for life, might survive in underground aquifers.\n4. Data from NASA's MAVEN orbiter show that solar storms stripped away most of Mars's once-thick atmosphere.\n5. A recent study reveals how Mars lost much of its early water, while another indicates that some liquid water remains.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "The water that made up ancient lakes and perhaps an ocean was lost."
+    },
+    {
+      "number": 2,
+      "text": "Particles from the Sun collided with molecules in the atmosphere, knocking them into space or giving them an electric charge that caused them to be swept away by the solar wind."
+    },
+    {
+      "number": 3,
+      "text": "Most of the planet's remaining water is now frozen or buried, but clues over the past decade suggested that some liquid water, a presumed necessity for life, might survive in underground aquifers."
+    },
+    {
+      "number": 4,
+      "text": "Data from NASA's MAVEN orbiter show that solar storms stripped away most of Mars's once-thick atmosphere."
+    },
+    {
+      "number": 5,
+      "text": "A recent study reveals how Mars lost much of its early water, while another indicates that some liquid water remains."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2017/slot1/varc/q008.json"
+}

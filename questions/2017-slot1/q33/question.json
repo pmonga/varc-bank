@@ -1,0 +1,30 @@
+{
+  "id": "2017-s1-q33",
+  "year": 2017,
+  "slot": 1,
+  "number": 33,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author feels that the Games place a burden on the host city for all of the following reasons EXCEPT that",
+  "choices": [
+    {
+      "id": "1",
+      "text": "they divert scarce urban land from more productive uses."
+    },
+    {
+      "id": "2",
+      "text": "they involve the demolition of residential structures to accommodate sports facilities and infrastructure."
+    },
+    {
+      "id": "3",
+      "text": "the finances used to fund the Games could be better used for other purposes."
+    },
+    {
+      "id": "4",
+      "text": "the influx of visitors during the Games places a huge strain on the urban infrastructure."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s1-p5",
+  "from": "past_papers/read/cracku/2017/slot1/varc/q033.json"
+}

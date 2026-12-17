@@ -1,0 +1,30 @@
+{
+  "id": "2017-s1-q20",
+  "year": 2017,
+  "slot": 1,
+  "number": 20,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following best describes what the passage is trying to do?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "It questions an explanation about how maps are designed."
+    },
+    {
+      "id": "2",
+      "text": "It corrects the misconception about the way maps are designed."
+    },
+    {
+      "id": "3",
+      "text": "It critiques a methodology used to create maps."
+    },
+    {
+      "id": "4",
+      "text": "It explores some myths about maps."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s1-p4",
+  "from": "past_papers/read/cracku/2017/slot1/varc/q020.json"
+}

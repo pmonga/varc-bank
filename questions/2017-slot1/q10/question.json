@@ -1,0 +1,30 @@
+{
+  "id": "2017-s1-q10",
+  "year": 2017,
+  "slot": 1,
+  "number": 10,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the passage, the invention of the printing press did all of the following EXCEPT",
+  "choices": [
+    {
+      "id": "1",
+      "text": "promoted the spread of enlightened political views across countries."
+    },
+    {
+      "id": "2",
+      "text": "gave people direct access to authentic medical information and religious texts."
+    },
+    {
+      "id": "3",
+      "text": "shortened the time taken to produce books and pamphlets."
+    },
+    {
+      "id": "4",
+      "text": "enabled people to perform various tasks simultaneously."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s1-p2",
+  "from": "past_papers/read/cracku/2017/slot1/varc/q010.json"
+}

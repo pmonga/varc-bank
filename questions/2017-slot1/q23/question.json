@@ -1,0 +1,30 @@
+{
+  "id": "2017-s1-q23",
+  "year": 2017,
+  "slot": 1,
+  "number": 23,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "It can be inferred from the passage that European explorers like Columbus and Megellan",
+  "choices": [
+    {
+      "id": "1",
+      "text": "set the precedent for north-up maps"
+    },
+    {
+      "id": "2",
+      "text": "navigated by the compass"
+    },
+    {
+      "id": "3",
+      "text": "used an eastward orientation for religious reasons"
+    },
+    {
+      "id": "4",
+      "text": "navigated with the help of early maps"
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s1-p4",
+  "from": "past_papers/read/cracku/2017/slot1/varc/q023.json"
+}
