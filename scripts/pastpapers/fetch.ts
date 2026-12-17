@@ -26,13 +26,17 @@
  *
  * The second source, for the key (note 0015), by the same client and the same manners:
  *
- *   ATP_PASTPAPERS_CONTACT='<a contact>' npx tsx scripts/pastpapers/fetch.ts --keys <name> --out past_papers/raw-keys [--dry]
+ *   ATP_PASTPAPERS_CONTACT='<a contact>' npx tsx scripts/pastpapers/fetch.ts --keys <name> --out past_papers/raw-keys \
+ *     (--dry | --papers 2025-1,2025-2)
  *
- * robots.txt, its index, and the one Quant page of each paper that the index links by the rule `choose`: nothing else, ever, and at
- * most `most_requests` in all runs together. An index without exactly one such link a paper, or a robots.txt that disallows the index
- * or any of the pages, stops the run with nothing more fetched. A redirect is followed only to an address on that list. Everything
- * is kept in the source's `folder` (past_papers/raw-keys/), which git ignores: its answers as they came (no set-cookie), index.jsonl,
- * dry-run.json, inventory.json. Nothing is read from those pages here; no key file is written.
+ * robots.txt, its index, and the section's page or pages of each paper that the index links by the rule `choose` (the section is the
+ * rule's: the bank's note 0023): nothing else, ever, nothing on another host, and at most `most_requests` in all runs together. An
+ * index with no such link for a paper, or more than `pages_a_paper_most`, or a robots.txt that disallows the index or any of the pages,
+ * stops the run with nothing more fetched. A page is fetched only for a paper named in --papers, and a named paper is refused, before
+ * any request, unless its records are built, pass check-records --solved and are committed: so a solve stays blind. Without --papers
+ * only --dry runs (robots.txt and the index). A redirect is followed only to an address on that list. Everything is kept in the
+ * source's `folder` (past_papers/raw-keys/), which git ignores: its answers as they came (no set-cookie), index.jsonl, dry-run.json,
+ * inventory.json. Nothing is read from those pages here; no key file is written.
  */
 import { createHash } from "node:crypto";
 import { appendFileSync, existsSync, mkdirSync, readFileSync, realpathSync, writeFileSync } from "node:fs";
@@ -42,6 +46,9 @@ import { parseArgs } from "node:util";
 import { parse as parseHtml } from "node-html-parser";
 import { readPage, type ReadPaths } from "./read.js";
 import { allowed, OPEN, parseRobots, type Robots } from "./robots.js";
+import { checkRecords } from "../bank/check-records.js";
+import { committed } from "../bank/key.js";
+import { parsePaper } from "../bank/records.js";
 
 export const SECTIONS = ["qa", "varc", "dilr"] as const;
 export type Section = (typeof SECTIONS)[number];
@@ -57,12 +64,16 @@ export interface Source {
    * looks at them only to prove that none of their words is in it. */
   site_solution?: string[];
 }
-/** A second source (note 0015): an index of papers, and one page per paper that prints its key. Only robots.txt, the index and the
- * pages chosen from it by `choose` are ever fetched, at most `most_requests` in all (every run counted, from its index.jsonl). */
+/** A second source (note 0015): an index of papers, and the page or pages of a paper's section that print its key. Only robots.txt, the
+ * index and the pages chosen from it by `choose` for the papers named are ever fetched, at most `most_requests` in all (every run
+ * counted, from its index.jsonl). */
 export interface KeySource {
   base: string; index: string; years: [number, number]; slots: Record<string, number>;
   choose: { year: string; slot: string; section: string; not: string };
   folder: string; key_official: boolean; most_requests: number;
+  /** The most pages a paper's section may be on (the owner allows more than one: say, the passages on one, the questions that stand
+   * alone on another). A paper with no link, or more than this, stops the run before any page is fetched (note 0023). */
+  pages_a_paper_most: number;
   not_open: { status: number[]; paths: string[]; marks: string[] };
 }
 export interface Config { wait_seconds: number; user_agent: string; forbidden_in_a_row: number; redirects_most: number; sources: Record<string, Source>; key_sources: Record<string, KeySource> }
@@ -383,16 +394,17 @@ async function readAll(o: Options, w: World, config: Config, s: Source, c: Clien
   return { code: 0, message: `done: ${c.requests} requests${keptOnly ? " (kept-only)" : ""}; the inventory is in ${join(out, "inventory.json")}` };
 }
 
-// ---- the second source: the pages that print the key (note 0015) ----
+// ---- the second source: the pages that print the key (note 0015; made fit for a section's pages in the bank's note 0023) ----
 
-export interface KeyOptions { source: string; out: string; dry: boolean; contact: string }
+export interface KeyOptions { source: string; out: string; dry: boolean; contact: string; papers?: string[] | null }
 export interface KeyPaper { year: number; slot: number; links: string[]; allowed: boolean }
 
 /** The words of a link: its text, and its path with - _ / . as spaces. */
 const linkWords = (text: string, u: URL): string => `${text} ${decodeURIComponent(u.pathname).replace(/[-_/.]+/g, " ")}`.replace(/\s+/g, " ").trim();
 
-/** The index's links on the same host whose words name one year of the source's, one slot of that year, and the Quant section, and
- * nothing `not` names (another section, a single question, a solution): for each paper, the distinct addresses found. */
+/** The index's links on the same host whose words name one year of the source's, one slot of that year, and the section the rule
+ * `choose` names, and nothing `not` names (another section, a single question, a solution, a PDF, a video): for each paper, the
+ * distinct addresses found. */
 export function chooseLinks(html: string, indexAddress: string, s: KeySource): KeyPaper[] {
   const host = new URL(s.base).host;
   const rx = (p: string, g = ""): RegExp => new RegExp(p, "i" + g);
@@ -417,7 +429,33 @@ export function chooseLinks(html: string, indexAddress: string, s: KeySource): K
   return out;
 }
 
-interface KeyRow { year: number; slot: number; got: "got" | "not got"; why: string | null; status: number | null; bytes: number | null; file: string | null }
+/** May a paper's key pages be fetched (the bank's note 0023)? Only once its solve is committed: its records are built, nothing under its
+ * questions/ and passages/ folders is changed or left out of git, and `check-records.ts --paper <p> --solved` passes. Null if so, else
+ * why not. Nothing is fetched to find out. */
+export function paperReady(root: string, year: number, slot: number): string | null {
+  const p = { root: resolve(root), year, slot };
+  const c = committed(p);
+  if (!c.ok) return c.why;
+  const r = checkRecords({ ...p, solved: true });
+  return r.code === 0 ? null : `is not solved (check-records --solved fails: ${r.problems.length} problems)`;
+}
+
+/** The papers named by --papers ("2025-1,2025-2"), each one the source's and each ready; or why the run is refused. */
+export function namedPapers(spec: string[], s: KeySource, root: string): { ok: { year: number; slot: number }[] } | { refused: string } {
+  const ok: { year: number; slot: number }[] = [], refused: string[] = [];
+  for (const one of spec.map((x) => x.trim()).filter(Boolean)) {
+    let year: number, slot: number;
+    try { ({ year, slot } = parsePaper(one)); } catch { refused.push(`${one}: not <year>-<slot>`); continue; }
+    if (year < s.years[0] || year > s.years[1] || slot < 1 || slot > pick(s.slots, year)) { refused.push(`${year} slot ${slot}: not a paper of this source`); continue; }
+    const why = paperReady(root, year, slot);
+    if (why) { refused.push(`${year} slot ${slot} ${why}`); continue; }
+    if (!ok.some((p) => p.year === year && p.slot === slot)) ok.push({ year, slot });
+  }
+  if (!ok.length && !refused.length) refused.push("no paper named");
+  return refused.length ? { refused: refused.join("; ") } : { ok };
+}
+
+interface KeyRow { year: number; slot: number; page: number; got: "got" | "not got"; why: string | null; status: number | null; bytes: number | null; file: string | null }
 
 export async function runKeys(o: KeyOptions, w: World, config: Config = loadConfig(), root = ROOT): Promise<Outcome> {
   const s = config.key_sources?.[o.source];
@@ -425,24 +463,35 @@ export async function runKeys(o: KeyOptions, w: World, config: Config = loadConf
   if (!o.contact.trim() || /[\r\n]/.test(o.contact)) return { code: 2, message: "the user agent needs a contact: set ATP_PASTPAPERS_CONTACT on the box" };
   const out = resolve(o.out);
   if (!mayWrite(out, root, s.folder)) return { code: 2, message: `refused: ${out} is inside a git work tree; give this repo's ${s.folder}/ or a folder outside any` };
+  if (!(Number.isInteger(s.pages_a_paper_most) && s.pages_a_paper_most >= 1)) return { code: 2, message: "the key source needs pages_a_paper_most, 1 or more" };
+  // the papers whose pages may be fetched: only those named, each solved and committed; checked before any request
+  let named: { year: number; slot: number }[] = [];
+  if (o.papers && o.papers.length) {
+    const n = namedPapers(o.papers, s, root);
+    if ("refused" in n) return { code: 2, message: `refused, nothing fetched: ${n.refused}. A paper's key pages are fetched only after its solve is committed` };
+    named = n.ok;
+  } else if (!o.dry) return { code: 2, message: "give --papers (each solved and committed), or --dry: without --papers no paper's page is fetched; nothing fetched" };
   const agent = config.user_agent.replace("{contact}", o.contact.trim());
   const token = agent.split(/[\s/]/)[0];
-  mkdirSync(out, { recursive: true });
-  const c = new Client(w, agent, config.wait_seconds * 1000, out, config.forbidden_in_a_row, s.most_requests);
   const host = new URL(s.base).host;
   const robotsAddress = new URL("/robots.txt", s.base).toString(), indexAddress = new URL(s.index, s.base).toString();
-  /** All that may be fetched: robots.txt, the index, and (once chosen) the papers' pages. Nothing else, ever. */
+  if (new URL(indexAddress).host !== host) return { code: 2, message: "the index is on another host than the source's base: nothing fetched" };
+  mkdirSync(out, { recursive: true });
+  const c = new Client(w, agent, config.wait_seconds * 1000, out, config.forbidden_in_a_row, s.most_requests);
+  /** All that may be fetched: robots.txt, the index, and (once chosen) the named papers' pages. Nothing else, ever, and nothing on another host. */
   const list = new Set([robotsAddress, indexAddress]);
   const fetchListed = (address: string): Promise<{ k: Kept; body: Buffer }> => {
-    if (!list.has(address)) throw new Error(`not on the list, not fetched: ${address}`);
+    if (!list.has(address) || new URL(address).host !== host) throw new Error(`not on the list, not fetched: ${address}`);
     return c.get(address, "manual");
   };
+  // a sign-in asked for: by the status, or by a mark on the page, whatever type the page says it is (as the first source's reader does)
   const gated = (k: Kept, body: Buffer): boolean => s.not_open.status.includes(k.status)
-    || ((k.type ?? "").includes("html") && s.not_open.marks.some((m) => parseHtml(body.toString("utf8")).querySelector(m) !== null));
+    || (body.length > 0 && s.not_open.marks.some((m) => parseHtml(body.toString("utf8")).querySelector(m) !== null));
   const at = (): string => new Date(w.now()).toISOString();
   const dryFile = (papers: KeyPaper[], extra: object): void => writeFileSync(join(out, "dry-run.json"), JSON.stringify({
     source: o.source, at: at(), user_agent: agent, wait_seconds: c.waitMs / 1000, key_official: s.key_official,
-    most_requests: s.most_requests, requests_so_far: c.before + c.requests, papers, ...extra,
+    most_requests: s.most_requests, pages_a_paper_most: s.pages_a_paper_most, requests_so_far: c.before + c.requests,
+    named: named.map((p) => `${p.year}-${p.slot}`), papers: papers.map((p) => ({ ...p, found: p.links.length })), ...extra,
   }, null, 1));
   const rows: KeyRow[] = [];
   let current: KeyRow | null = null;
@@ -462,44 +511,46 @@ export async function runKeys(o: KeyOptions, w: World, config: Config = loadConf
     const iu = new URL(indexAddress);
     if (!allowed(robots, iu.pathname + iu.search)) return { code: 3, message: "robots.txt disallows the index: nothing more fetched" };
 
-    // the index: kept already (a dry run), or fetched once
+    // the index: kept already (by an earlier run), or fetched once
     const had = c.kept.get(indexAddress);
     const idx = had ? { k: had, body: c.body(had) } : await fetchListed(indexAddress);
     if (idx.k.error) return { code: 3, message: `the index could not be reached (${idx.k.error}): nothing more fetched` };
-    if (idx.k.status !== 200) return { code: 3, message: `the index answered ${idx.k.status}${idx.k.status >= 300 && idx.k.status < 400 ? " (a redirect, not followed)" : ""}: nothing more fetched` };
     if (gated(idx.k, idx.body)) return { code: 3, message: "the index asks for a sign-in: nothing more fetched" };
+    if (idx.k.status !== 200) return { code: 3, message: `the index answered ${idx.k.status}${idx.k.status >= 300 && idx.k.status < 400 ? " (a redirect, not followed)" : ""}: nothing more fetched` };
 
-    // the 24 links, by the rule; exactly one a paper, each allowed, or nothing more is fetched
+    // the section's links, by the rule: 1 to pages_a_paper_most for every paper, each allowed, or nothing more is fetched
     const papers = chooseLinks(idx.body.toString("utf8"), indexAddress, s);
     for (const p of papers) p.allowed = p.links.every((l) => { const u = new URL(l); return allowed(robots, u.pathname + u.search); });
-    const notOne = papers.filter((p) => p.links.length !== 1);
-    if (notOne.length) {
-      dryFile(papers, { to_fetch: 0, stopped: "not exactly one Quant link a paper" });
-      return { code: 3, message: `the index gives not exactly one Quant link a paper (${notOne.map((p) => `${p.year} slot ${p.slot}: ${p.links.length}`).join(", ")}): nothing more fetched` };
+    const badCount = papers.filter((p) => p.links.length < 1 || p.links.length > s.pages_a_paper_most);
+    if (badCount.length) {
+      dryFile(papers, { to_fetch: 0, stopped: `not 1 to ${s.pages_a_paper_most} links of the section a paper` });
+      return { code: 3, message: `the index gives not 1 to ${s.pages_a_paper_most} links of the section a paper (${badCount.map((p) => `${p.year} slot ${p.slot}: ${p.links.length}`).join(", ")}): nothing more fetched` };
     }
     const barred = papers.filter((p) => !p.allowed);
     if (barred.length) {
       dryFile(papers, { to_fetch: 0, stopped: "robots.txt disallows a paper's page" });
-      return { code: 3, message: `robots.txt disallows ${barred.length} of the ${papers.length} pages (${barred.map((p) => `${p.year} slot ${p.slot}`).join(", ")}): nothing more fetched` };
+      return { code: 3, message: `robots.txt disallows the pages of ${barred.length} of the ${papers.length} papers (${barred.map((p) => `${p.year} slot ${p.slot}`).join(", ")}): nothing more fetched` };
     }
-    for (const p of papers) list.add(p.links[0]);
+    const mine = papers.filter((p) => named.some((n) => n.year === p.year && n.slot === p.slot));
+    for (const p of mine) for (const l of p.links) list.add(l);
     if (o.dry) {
-      const toFetch = papers.filter((p) => !c.kept.has(p.links[0])).length;
-      dryFile(papers, { to_fetch: toFetch, seconds_at_least: (toFetch + 1) * c.waitMs / 1000 });
-      w.log(`dry run: ${papers.length} papers, one Quant link each, all allowed; ${toFetch} pages to fetch; ${c.requests} requests made`);
+      const toFetch = mine.flatMap((p) => p.links).filter((l) => !c.kept.has(l)).length;
+      dryFile(papers, { to_fetch: toFetch, seconds_at_least: toFetch * c.waitMs / 1000 });
+      w.log(`dry run: ${papers.length} papers, ${papers.reduce((t, p) => t + p.links.length, 0)} links of the section (${papers.filter((p) => p.links.length > 1).length} papers with more than one), all allowed; ${toFetch} pages to fetch for the papers named; ${c.requests} requests made`);
       return { code: 0, message: `dry run: the list is in ${join(out, "dry-run.json")}` };
     }
 
-    // the pages, one at a time; a redirect followed only to an address on the list
-    for (const p of papers) rows.push({ year: p.year, slot: p.slot, got: "not got", why: "not reached", status: null, bytes: null, file: null });
-    for (const [i, p] of papers.entries()) {
+    // the named papers' pages, one at a time; a redirect followed only to an address on the list
+    for (const p of mine) p.links.forEach((_, i) => rows.push({ year: p.year, slot: p.slot, page: i + 1, got: "not got", why: "not reached", status: null, bytes: null, file: null }));
+    const pages = mine.flatMap((p) => p.links);
+    for (const [i, first] of pages.entries()) {
       const row = rows[i];
       current = row;
-      let address = p.links[0];
+      let address = first;
       for (let hop = 0; ; hop++) {
         const u = new URL(address);
+        if (u.host === host && s.not_open.paths.some((x) => u.pathname.startsWith(x))) { row.why = "not open"; break; }
         if (u.host !== host || !list.has(address)) { row.why = "off the list"; break; }
-        if (s.not_open.paths.some((x) => u.pathname.startsWith(x))) { row.why = "not open"; break; }
         if (!allowed(robots, u.pathname + u.search)) { row.why = "disallowed"; break; }
         if (hop > config.redirects_most) { row.why = "too many redirects"; break; }
         const kept = c.kept.get(address);
@@ -512,7 +563,7 @@ export async function runKeys(o: KeyOptions, w: World, config: Config = loadConf
         Object.assign(row, { got: "got", why: null, bytes: k.bytes, file: k.file });
         break;
       }
-      w.log(`${p.year} slot ${p.slot}: ${row.got}${row.why ? ` (${row.why})` : ""}`);
+      w.log(`${row.year} slot ${row.slot} page ${row.page}: ${row.got}${row.why ? ` (${row.why})` : ""}`);
     }
   } catch (e) {
     if (!(e instanceof Stop)) throw e;
@@ -529,21 +580,21 @@ export async function runKeys(o: KeyOptions, w: World, config: Config = loadConf
 
 async function main(): Promise<void> {
   const { values } = parseArgs({ options: {
-    source: { type: "string" }, keys: { type: "string" }, section: { type: "string" }, years: { type: "string" }, slots: { type: "string" }, out: { type: "string" }, dry: { type: "boolean", default: false }, "kept-only": { type: "boolean", default: false },
+    source: { type: "string" }, keys: { type: "string" }, papers: { type: "string" }, section: { type: "string" }, years: { type: "string" }, slots: { type: "string" }, out: { type: "string" }, dry: { type: "boolean", default: false }, "kept-only": { type: "boolean", default: false },
   } });
   if (values.keys) {
     if (values.source || values.section || values.years || values.slots || values["kept-only"] || !values.out) {
-      console.error("usage: ATP_PASTPAPERS_CONTACT=... npx tsx scripts/pastpapers/fetch.ts --keys <name> --out past_papers/raw-keys [--dry]");
+      console.error("usage: ATP_PASTPAPERS_CONTACT=... npx tsx scripts/pastpapers/fetch.ts --keys <name> --out past_papers/raw-keys (--dry | --papers 2025-1,2025-2)");
       process.exitCode = 2; return;
     }
-    const r = await runKeys({ source: values.keys, out: values.out, dry: values.dry ?? false, contact: process.env.ATP_PASTPAPERS_CONTACT ?? "" },
+    const r = await runKeys({ source: values.keys, out: values.out, dry: values.dry ?? false, contact: process.env.ATP_PASTPAPERS_CONTACT ?? "", papers: values.papers ? values.papers.split(",") : null },
       { fetch, now: () => Date.now(), sleep: (ms) => new Promise((ok) => setTimeout(ok, ms)), log: (l) => console.log(l) });
     console.log(r.message);
     process.exitCode = r.code; return;
   }
   const sections = (values.section ?? "").split(",").map((x) => x.trim()).filter(Boolean);
   const bad = sections.filter((x) => !(SECTIONS as readonly string[]).includes(x));
-  if (!values.source || !sections.length || bad.length || !values.years || !values.out) {
+  if (!values.source || !sections.length || bad.length || !values.years || !values.out || values.papers) {
     console.error(`usage: ATP_PASTPAPERS_CONTACT=... npx tsx scripts/pastpapers/fetch.ts --source <name> --section ${SECTIONS.join(",")} --years 2017-2025 [--slots 1-3] --out past_papers [--dry | --kept-only]${bad.length ? `\nnot a section: ${bad.join(", ")}` : ""}`);
     process.exitCode = 2; return;
   }
