@@ -7,7 +7,7 @@
  *   1. every question the read files have for the paper has its folder and four files, and every passage its two; no folder beyond them;
  *      each file has its fields, no others, with the right types;
  *   2. question.json and passage.json are what the build makes from the read files (text, direction, choices, sentences, passage tie, counts):
- *      so no key is in them;
+ *      so no key is in them; a typed question's numbered sentences, as read, are 1 to n in a row (note 0020);
  *   3. no field named level or time, in any record;
  *   4. metadata: its fields by code; a status past "draft" (solved, validated, active) only with solution.json and css.json filled and
  *      an entry in review; its kind is the css's kind once that is filled; its key is empty, or is the read file's key, from
@@ -204,6 +204,8 @@ export function checkRecords(o: CheckOptions): CheckResult {
     if (q.kind === "typed") counts.typed++;
     if (!existsSync(d)) { problems.push(`${at}: no folder`); continue; }
     const want = questionRecord(p, r, q.number);
+    // 2. a typed question: the numbered sentences read are 1 to n, in a row (note 0020: a sentence the reader missed shows as a gap)
+    if (q.kind === "typed" && want.sentences.length && want.sentences.some((x, i) => x.number !== i + 1)) problems.push(`${at}/question.json: its numbered sentences read are not 1 to ${want.sentences.length} in a row (a sentence was missed by the reader)`);
     const qs = load(join(d, "question.json"));
     if (qs.ok) {
       allRecords.push({ at: `${at}/question.json`, v: qs.v });

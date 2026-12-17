@@ -592,3 +592,31 @@ describe("each typed order against the pairs its own first way fixes (note 0016)
     expect(r.problems).toContainEqual(expect.stringMatching(/order-pairs\.json q03: not solved/));
   });
 });
+
+describe("the numbered sentences of a typed question (note 0020)", () => {
+  /** The made-up papers of a test; each is removed after that test, passed or failed. */
+  const made: string[] = [];
+  afterEach(() => { for (const root of made.splice(0)) rmSync(root, { recursive: true, force: true }); });
+  const readFile = (root: string, n: number) => join(root, "past_papers", "read", "cracku", String(YEAR), `slot${SLOT}`, "varc", `q${String(n).padStart(3, "0")}.json`);
+  const setText = (root: string, from: string, to: string) => { const f = readFile(root, 3); const v = rd(f); v.text = v.text.replace(from, to); writeFileSync(f, JSON.stringify(v)); };
+  it("(a) reads a sentence written with a space before its full stop, as N . text", () => {
+    const root = madeUp(); made.push(root);
+    setText(root, "2. First", "2 . First");
+    build({ root, year: YEAR, slot: SLOT, today: "2099-02-01" });
+    const q3 = rd(Q(root, 3, "question.json"));
+    expect(q3.sentences.map((s: any) => s.number)).toEqual([1, 2, 3, 4]);
+    expect(q3.sentences[1].text).toBe("First the flour and water are mixed with a little salt and yeast.");
+    const r = run(root);
+    expect(r.problems).toEqual([]);
+    expect(r.code).toBe(0);
+  });
+  it("(b) a typed question whose sentences, as read, leave a gap fails the check, even unsolved, and names the question", () => {
+    const root = madeUp(); made.push(root);
+    setText(root, "2. First", "2) First");
+    build({ root, year: YEAR, slot: SLOT, today: "2099-02-01" });
+    expect(rd(Q(root, 3, "question.json")).sentences.map((s: any) => s.number)).toEqual([1, 3, 4]);
+    const r = run(root);
+    expect(r.code).toBe(1);
+    expect(r.problems).toContainEqual(expect.stringMatching(/q03\/question\.json: its numbered sentences read are not 1 to 3 in a row/));
+  });
+});

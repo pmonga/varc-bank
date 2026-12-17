@@ -73,10 +73,11 @@ export function readPaper(p: Paper): ReadPaper {
 export const paragraphsOf = (text: string): string[] => text.split("\n").filter((x) => x.trim() !== "");
 /** Words, by code: each run of letters or digits between spaces that holds a letter or a digit. */
 export const wordCount = (text: string): number => text.split(/\s+/).filter((x) => /[\p{L}\p{N}]/u.test(x)).length;
-/** The sentences of a typed question (to put in order, or the one that does not belong), as the paper gave them: lines that begin "N. ". */
+/** The sentences of a typed question (to put in order, or the one that does not belong), as the paper gave them: lines that begin "N. ",
+ *  or "N . " with a space before the full stop, as one page has it (note 0020). */
 export function sentencesOf(text: string): { number: number; text: string }[] {
   const out: { number: number; text: string }[] = [];
-  for (const line of text.split("\n")) { const m = /^\s*(\d+)\.\s+(.*\S)\s*$/.exec(line); if (m) out.push({ number: Number(m[1]), text: m[2] }); }
+  for (const line of text.split("\n")) { const m = /^\s*(\d+)\s*\.\s+(.*\S)\s*$/.exec(line); if (m) out.push({ number: Number(m[1]), text: m[2] }); }
   return out;
 }
 
