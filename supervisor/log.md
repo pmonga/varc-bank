@@ -390,3 +390,19 @@ One short entry for each round, newest last.
 - Built 2021 slot 3 in a throwaway clone under `~/scratch-varc/r28` (deleted): check fits unchanged; 5 typed.
 - Sent **0033**: the solve of 2021 slot 3 (copy of 0030; the pairs-file form written into the note so no other paper's file is needed; pairs from the first way's steps, may be written after; no key-compare opened).
 - Queue: 0030 (running), 0031, 0032, 0033.
+
+
+## Round 29 — Thu 17 Dec 2026, 20:00–20:04 IST
+
+- New: report on 0030. Agent on 0031 (since 19:56); 0032, 0033 queued. No new owner entry.
+- **Merge reviewed: `c9d7ba9` (0030, CAT 2021 slot 2). Sound.**
+  - Files: only `questions/2021-slot2/`, `passages/2021-slot2/`, `checks/2021-slot2/order-pairs.json`, `BANK_STATUS.md` (1 line, counts only). No protected file, package file, code, `past_papers/` or `study/` change. No email, address or secret in the diff; no skip/only/todo.
+  - Order: build `a071d05`, solve `86564d4`, no key commit (page marks none), status `16b2be1`.
+  - Ran in my copy on `c9d7ba9`: types pass; `npm test` 148 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 14 solved papers.
+  - Counts mine, by script: 24 solved, 48 ways; 22 sure, 2 not sure (q12, q16); kinds and skills as the report. Eight-word runs in `study/`, BANK_STATUS, pairs file: 0.
+  - My read, rule as round 15 (q02, q05, q08, q11, q14, q17, q20, q23) + q12, q16 (not sure); my answer first. Agree with all 10. q16's rival (3) fair; q12's rival order fair. 0 to change.
+- Not stopped: 2 of 24 not sure.
+- Built in a throwaway clone under `~/scratch-varc/r29` (deleted): 2020-1, 2020-2, 2020-3 (26 q, 4 passages, 5 typed each) and 2019-1, 2019-2 (34 q, 5 passages, 7 typed): each check passes unchanged.
+- Sent **0034**: key pages fetched for 2022-3, 2021-1, 2021-2 (+2021-3 if merged); copy of 0026; ≤ 2+N requests; nothing opened, no key file.
+- Sent **0035**: the solve of 2020 slot 1 (copy of 0033; 26 questions).
+- Queue: 0031 (running), 0032, 0033, 0034, 0035.
