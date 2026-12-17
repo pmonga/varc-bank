@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q19",
+  "year": 2018,
+  "slot": 1,
+  "number": 19,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the author, Dubai:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "collaborates with Facebook to selectively influence its inhabitants’ moods."
+    },
+    {
+      "id": "2",
+      "text": "develops sophisticated technologies to monitor its inhabitants’ states of mind."
+    },
+    {
+      "id": "3",
+      "text": "is on its way to becoming one of the world’s happiest cities."
+    },
+    {
+      "id": "4",
+      "text": "incentivises companies that prioritise worker welfare."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s1-p3",
+  "from": "past_papers/read/cracku/2018/slot1/varc/q019.json"
+}

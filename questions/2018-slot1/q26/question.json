@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q26",
+  "year": 2018,
+  "slot": 1,
+  "number": 26,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The Emory University experiment with mice points to the inheritance of:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "acquired parental fears"
+    },
+    {
+      "id": "2",
+      "text": "acquired characteristics"
+    },
+    {
+      "id": "3",
+      "text": "psychological markers"
+    },
+    {
+      "id": "4",
+      "text": "personality traits"
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s1-p4",
+  "from": "past_papers/read/cracku/2018/slot1/varc/q026.json"
+}

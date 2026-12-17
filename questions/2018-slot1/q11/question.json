@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q11",
+  "year": 2018,
+  "slot": 1,
+  "number": 11,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The phrase “mood music” is used in the second paragraph to indicate that the Second World War is viewed as:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "setting the stage for the emergence of the India-Pakistan rivalry in the subcontinent."
+    },
+    {
+      "id": "2",
+      "text": "a part of the narrative on the ill-effects of colonial rule on India."
+    },
+    {
+      "id": "3",
+      "text": "a tragic period in terms of loss of lives and national wealth."
+    },
+    {
+      "id": "4",
+      "text": "a backdrop to the subsequent independence and partition of the region."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s1-p2",
+  "from": "past_papers/read/cracku/2018/slot1/varc/q011.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q28",
+  "year": 2018,
+  "slot": 1,
+  "number": 28,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1,2,3,4) given in this question, when properly sequenced, form a coherent paragraph. Each sentence is labelled with a number. Decide on the proper sequence of order of the sentences and key in this sequence of four numbers as your answer.\n1. Impartiality and objectivity are fiendishly difficult concepts that can cause all sorts of injustices even if transparently implemented.\n2. It encourages us into bubbles of people we know and like, while blinding us to different perspectives, but the deeper problem of ‘transparency’ lies in the words “…and much more”.\n3. Twitter’s website says that “tweets you are likely to care about most will show up first in your timeline…based on accounts you interact with most, tweets you engage with, and much more.”\n4. We are only told some of the basic principles, and we can’t see the algorithm itself, making it hard for citizens to analyse the system sensibly or fairly or be convinced of its impartiality and objectivity.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Impartiality and objectivity are fiendishly difficult concepts that can cause all sorts of injustices even if transparently implemented."
+    },
+    {
+      "number": 2,
+      "text": "It encourages us into bubbles of people we know and like, while blinding us to different perspectives, but the deeper problem of ‘transparency’ lies in the words “…and much more”."
+    },
+    {
+      "number": 3,
+      "text": "Twitter’s website says that “tweets you are likely to care about most will show up first in your timeline…based on accounts you interact with most, tweets you engage with, and much more.”"
+    },
+    {
+      "number": 4,
+      "text": "We are only told some of the basic principles, and we can’t see the algorithm itself, making it hard for citizens to analyse the system sensibly or fairly or be convinced of its impartiality and objectivity."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2018/slot1/varc/q028.json"
+}

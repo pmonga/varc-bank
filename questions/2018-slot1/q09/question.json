@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q09",
+  "year": 2018,
+  "slot": 1,
+  "number": 9,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which of the following measures is Bradshaw most likely to support to address the problem of elephant aggression?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The development of treatment programmes for elephants drawing on insights gained from treating post-traumatic stress disorder in humans."
+    },
+    {
+      "id": "2",
+      "text": "Increased funding for research into the similarity of humans and other animals drawing on insights gained from human-elephant similarities."
+    },
+    {
+      "id": "3",
+      "text": "Studying the impact of isolating elephant calves on their early brain development, behaviour and aggression."
+    },
+    {
+      "id": "4",
+      "text": "Funding of more studies to better understand the impact of testosterone on male elephant aggression."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s1-p1",
+  "from": "past_papers/read/cracku/2018/slot1/varc/q009.json"
+}

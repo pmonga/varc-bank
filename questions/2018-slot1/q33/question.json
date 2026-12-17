@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q33",
+  "year": 2018,
+  "slot": 1,
+  "number": 33,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In the second paragraph, the phrase “what hammering a nail is to halting a falling skyscraper” means:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "focusing on single-use plastic bags to reduce the plastics footprint."
+    },
+    {
+      "id": "2",
+      "text": "encouraging the responsible production of plastics by firms."
+    },
+    {
+      "id": "3",
+      "text": "relying on emerging technologies to mitigate the ill-effects of plastic pollution."
+    },
+    {
+      "id": "4",
+      "text": "focusing on consumer behaviour to tackle the problem of plastics pollution."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s1-p5",
+  "from": "past_papers/read/cracku/2018/slot1/varc/q033.json"
+}

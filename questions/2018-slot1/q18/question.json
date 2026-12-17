@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q18",
+  "year": 2018,
+  "slot": 1,
+  "number": 18,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author’s view would be undermined by which of the following research findings?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Stakeholders globally are moving away from collecting data on the well-being of individuals."
+    },
+    {
+      "id": "2",
+      "text": "There is a definitive move towards the adoption of wearable technology that taps into emotions."
+    },
+    {
+      "id": "3",
+      "text": "A proliferation of gyms that are collecting data on customer well-being."
+    },
+    {
+      "id": "4",
+      "text": "Individuals worldwide are utilising technologies to monitor and increase their well-being."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s1-p3",
+  "from": "past_papers/read/cracku/2018/slot1/varc/q018.json"
+}

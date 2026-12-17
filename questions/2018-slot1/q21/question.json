@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q21",
+  "year": 2018,
+  "slot": 1,
+  "number": 21,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1,2,3,4) given in this question, when properly sequenced, form a coherent paragraph. Each sentence is labelled with a number. Decide on the proper sequence of order of the sentences and key in this sequence of four numbers as your Answer:\n1) But now we have another group: the unwitting enablers.\n2) Democracy and high levels of inequality of the kind that have come to characterize the United States are simply incompatible.\n3) Believing these people are working for a better world, they are, actually, at most, chipping away at the margins, making slight course corrections, ensuring the system goes on as it is, uninterrupted.\n4) Very rich people will always use money to maintain their political and economic power.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "But now we have another group: the unwitting enablers."
+    },
+    {
+      "number": 2,
+      "text": "Democracy and high levels of inequality of the kind that have come to characterize the United States are simply incompatible."
+    },
+    {
+      "number": 3,
+      "text": "Believing these people are working for a better world, they are, actually, at most, chipping away at the margins, making slight course corrections, ensuring the system goes on as it is, uninterrupted."
+    },
+    {
+      "number": 4,
+      "text": "Very rich people will always use money to maintain their political and economic power."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2018/slot1/varc/q021.json"
+}

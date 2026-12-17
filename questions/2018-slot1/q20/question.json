@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q20",
+  "year": 2018,
+  "slot": 1,
+  "number": 20,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, and 4) given in this question, when properly sequenced, form a coherent paragraph. Decide on the proper order for the sentences and key in this sequence of four numbers as your answer.\n1) The woodland’s canopy receives most of the sunlight that falls on the trees.\n2) Swifts do not confine themselves to woodlands, but hunt wherever there are insects in the air.\n3) With their streamlined bodies, swifts are agile flyers, ideally adapted to twisting and turning through the air as they chase flying insects - the creatures that form their staple diet.\n4) Hundreds of thousands of insects fly in the sunshine up above the canopy, some falling prey to swifts and swallows",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "The woodland’s canopy receives most of the sunlight that falls on the trees."
+    },
+    {
+      "number": 2,
+      "text": "Swifts do not confine themselves to woodlands, but hunt wherever there are insects in the air."
+    },
+    {
+      "number": 3,
+      "text": "With their streamlined bodies, swifts are agile flyers, ideally adapted to twisting and turning through the air as they chase flying insects - the creatures that form their staple diet."
+    },
+    {
+      "number": 4,
+      "text": "Hundreds of thousands of insects fly in the sunshine up above the canopy, some falling prey to swifts and swallows"
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2018/slot1/varc/q020.json"
+}

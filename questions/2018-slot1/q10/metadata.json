@@ -1,0 +1,26 @@
+{
+  "id": "2018-s1-q10",
+  "section": "VARC",
+  "area": "RC",
+  "kind": null,
+  "source": {
+    "exam": "CAT",
+    "year": 2018,
+    "slot": 1,
+    "number": 10,
+    "site": "cracku",
+    "read_file": "past_papers/read/cracku/2018/slot1/varc/q010.json"
+  },
+  "key": {
+    "value": null,
+    "from": null,
+    "official": false,
+    "agrees_with_ours": null
+  },
+  "status": "draft",
+  "review": [],
+  "made": "taken as it is",
+  "created": "2026-12-17",
+  "updated": "2026-12-17",
+  "version": 1
+}

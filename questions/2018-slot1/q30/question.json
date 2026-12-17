@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q30",
+  "year": 2018,
+  "slot": 1,
+  "number": 30,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "It can be inferred that the author considers the Keep America Beautiful organisation:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "an innovative example of a collaborative corporate social responsibility initiative."
+    },
+    {
+      "id": "2",
+      "text": "a sham as it diverted attention away from the role of corporates in plastics pollution."
+    },
+    {
+      "id": "3",
+      "text": "an important step in sensitising producers to the need to tackle plastics pollution."
+    },
+    {
+      "id": "4",
+      "text": "a \"greenwash\" because it was a benevolent attempt to improve public recycling habits."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s1-p5",
+  "from": "past_papers/read/cracku/2018/slot1/varc/q030.json"
+}

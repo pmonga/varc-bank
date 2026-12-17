@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q32",
+  "year": 2018,
+  "slot": 1,
+  "number": 32,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author lists all of the following as negative effects of the use of plastics EXCEPT the:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "air pollution caused during the process of recycling plastics."
+    },
+    {
+      "id": "2",
+      "text": "poisonous chemicals released into the water and food we consume."
+    },
+    {
+      "id": "3",
+      "text": "adverse impacts on the digestive systems of animals exposed to plastic."
+    },
+    {
+      "id": "4",
+      "text": "slow pace of degradation or non-degradation of plastics in the environment."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s1-p5",
+  "from": "past_papers/read/cracku/2018/slot1/varc/q032.json"
+}

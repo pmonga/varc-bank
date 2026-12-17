@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q25",
+  "year": 2018,
+  "slot": 1,
+  "number": 25,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which of the following, if found to be true, would negate the main message of the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "A study affirming the sole influence of natural selection and inheritance on evolution."
+    },
+    {
+      "id": "2",
+      "text": "A study highlighting the criticality of epigenetic inheritance to evolution."
+    },
+    {
+      "id": "3",
+      "text": "A study indicating the primacy of ecological impact on human adaptation."
+    },
+    {
+      "id": "4",
+      "text": "A study affirming the influence of socio-cultural markers on evolutionary processes."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s1-p4",
+  "from": "past_papers/read/cracku/2018/slot1/varc/q025.json"
+}
