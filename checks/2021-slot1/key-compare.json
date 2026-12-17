@@ -1,0 +1,219 @@
+{
+  "paper": "2021-1",
+  "key_source": "2iim",
+  "key_official": false,
+  "settled": false,
+  "questions": [
+    {
+      "id": "2021-s1-q01",
+      "ours": "4",
+      "sure": "sure",
+      "key": "4",
+      "result": "agree",
+      "first_site": {
+        "key": "4",
+        "agrees_with_2iim": true
+      }
+    },
+    {
+      "id": "2021-s1-q02",
+      "ours": "1",
+      "sure": "sure",
+      "key": null,
+      "result": "no key"
+    },
+    {
+      "id": "2021-s1-q03",
+      "ours": "2",
+      "sure": "sure",
+      "key": "2",
+      "result": "agree"
+    },
+    {
+      "id": "2021-s1-q04",
+      "ours": "4",
+      "sure": "sure",
+      "key": "4",
+      "result": "agree"
+    },
+    {
+      "id": "2021-s1-q05",
+      "ours": "4312",
+      "sure": "sure",
+      "key": "4312",
+      "result": "agree"
+    },
+    {
+      "id": "2021-s1-q06",
+      "ours": "2143",
+      "sure": "sure",
+      "key": "2143",
+      "result": "agree"
+    },
+    {
+      "id": "2021-s1-q07",
+      "ours": "1",
+      "sure": "sure",
+      "key": "1",
+      "result": "agree"
+    },
+    {
+      "id": "2021-s1-q08",
+      "ours": "3",
+      "sure": "sure",
+      "key": "3",
+      "result": "agree"
+    },
+    {
+      "id": "2021-s1-q09",
+      "ours": "2",
+      "sure": "sure",
+      "key": "2",
+      "result": "agree"
+    },
+    {
+      "id": "2021-s1-q10",
+      "ours": "1",
+      "sure": "sure",
+      "key": "1",
+      "result": "agree"
+    },
+    {
+      "id": "2021-s1-q11",
+      "ours": "3",
+      "sure": "sure",
+      "key": "3",
+      "result": "agree"
+    },
+    {
+      "id": "2021-s1-q12",
+      "ours": "1",
+      "sure": "sure",
+      "key": "1",
+      "result": "agree"
+    },
+    {
+      "id": "2021-s1-q13",
+      "ours": "1",
+      "sure": "sure",
+      "key": "1",
+      "result": "agree"
+    },
+    {
+      "id": "2021-s1-q14",
+      "ours": "4",
+      "sure": "not sure",
+      "key": "1",
+      "result": "differ"
+    },
+    {
+      "id": "2021-s1-q15",
+      "ours": "2341",
+      "sure": "sure",
+      "key": "2341",
+      "result": "agree"
+    },
+    {
+      "id": "2021-s1-q16",
+      "ours": "5",
+      "sure": "sure",
+      "key": "5",
+      "result": "agree"
+    },
+    {
+      "id": "2021-s1-q17",
+      "ours": "1",
+      "sure": "not sure",
+      "key": "1",
+      "result": "agree"
+    },
+    {
+      "id": "2021-s1-q18",
+      "ours": "1",
+      "sure": "sure",
+      "key": "1",
+      "result": "agree"
+    },
+    {
+      "id": "2021-s1-q19",
+      "ours": "4",
+      "sure": "not sure",
+      "key": "4",
+      "result": "agree"
+    },
+    {
+      "id": "2021-s1-q20",
+      "ours": "2",
+      "sure": "sure",
+      "key": "2",
+      "result": "agree"
+    },
+    {
+      "id": "2021-s1-q21",
+      "ours": "3",
+      "sure": "sure",
+      "key": "2",
+      "result": "differ"
+    },
+    {
+      "id": "2021-s1-q22",
+      "ours": "2",
+      "sure": "sure",
+      "key": "2",
+      "result": "agree"
+    },
+    {
+      "id": "2021-s1-q23",
+      "ours": "1",
+      "sure": "sure",
+      "key": null,
+      "result": "no key"
+    },
+    {
+      "id": "2021-s1-q24",
+      "ours": "4",
+      "sure": "sure",
+      "key": "4",
+      "result": "agree"
+    }
+  ],
+  "totals": {
+    "questions": 24,
+    "agree": 20,
+    "differ": 2,
+    "no_key": 2,
+    "sure": {
+      "questions": 21,
+      "agree": 18,
+      "differ": 1,
+      "no_key": 2
+    },
+    "not_sure": {
+      "questions": 3,
+      "agree": 2,
+      "differ": 1,
+      "no_key": 0
+    },
+    "first_site": {
+      "marks": 1,
+      "agree_with_2iim": 1,
+      "differ_from_2iim": 0,
+      "no_2iim_key": 0
+    }
+  },
+  "spread": {
+    "questions": 19,
+    "ours": {
+      "1": 8,
+      "2": 4,
+      "3": 3,
+      "4": 4
+    },
+    "key": {
+      "1": 7,
+      "2": 5,
+      "3": 2,
+      "4": 3
+    }
+  }
+}
