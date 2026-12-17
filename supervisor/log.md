@@ -354,3 +354,10 @@ One short entry for each round, newest last.
   - Layout: opened 2025-3 q01 only, within rule 3.
 - Not stopped: 3 of 24 not sure.
 - Queue: 0028 (running), 0029, 0030.
+
+## Round 26 — Thu 17 Dec 2026, 19:38–19:40 IST
+
+- New: `from-owner.md` entry 4 (the planning chat's 7:30 pm look: rounds 9–24 sound, go on). No new report; agent on 0028 (since 19:26); 0029, 0030 queued. `main` still `bc406aa`: nothing to review.
+- Took entry 4 into `STATE.md`: the spread of the keys beside ours, by code, goes in the compare note; the 2017/2018 reader mend before those builds (already planned); the counts after three papers' keys go high in `for-owner.md`.
+- No note sent: two queued ahead.
+- Queue: 0028 (running), 0029, 0030.
