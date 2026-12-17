@@ -1,0 +1,239 @@
+{
+  "paper": "2025-1",
+  "key_source": "2iim",
+  "key_official": false,
+  "settled": false,
+  "questions": [
+    {
+      "id": "2025-s1-q01",
+      "ours": "3142",
+      "sure": "not sure",
+      "key": "2143",
+      "result": "differ",
+      "second": "2143"
+    },
+    {
+      "id": "2025-s1-q02",
+      "ours": "1",
+      "sure": "not sure",
+      "key": "1",
+      "result": "agree",
+      "second": "1"
+    },
+    {
+      "id": "2025-s1-q03",
+      "ours": "2",
+      "sure": "sure",
+      "key": "2",
+      "result": "agree",
+      "second": "2"
+    },
+    {
+      "id": "2025-s1-q04",
+      "ours": "4",
+      "sure": "sure",
+      "key": "4",
+      "result": "agree",
+      "second": "4"
+    },
+    {
+      "id": "2025-s1-q05",
+      "ours": "1",
+      "sure": "sure",
+      "key": "1",
+      "result": "agree",
+      "second": "1"
+    },
+    {
+      "id": "2025-s1-q06",
+      "ours": "4",
+      "sure": "not sure",
+      "key": "4",
+      "result": "agree",
+      "second": "4"
+    },
+    {
+      "id": "2025-s1-q07",
+      "ours": "1",
+      "sure": "sure",
+      "key": "1",
+      "result": "agree",
+      "second": "1"
+    },
+    {
+      "id": "2025-s1-q08",
+      "ours": "3",
+      "sure": "sure",
+      "key": "3",
+      "result": "agree",
+      "second": "3"
+    },
+    {
+      "id": "2025-s1-q09",
+      "ours": "1",
+      "sure": "sure",
+      "key": "1",
+      "result": "agree",
+      "second": "1"
+    },
+    {
+      "id": "2025-s1-q10",
+      "ours": "1",
+      "sure": "not sure",
+      "key": "1",
+      "result": "agree",
+      "second": "1"
+    },
+    {
+      "id": "2025-s1-q11",
+      "ours": "1",
+      "sure": "sure",
+      "key": "1",
+      "result": "agree",
+      "second": "1"
+    },
+    {
+      "id": "2025-s1-q12",
+      "ours": "4",
+      "sure": "sure",
+      "key": "4",
+      "result": "agree",
+      "second": "4"
+    },
+    {
+      "id": "2025-s1-q13",
+      "ours": "1",
+      "sure": "sure",
+      "key": "1",
+      "result": "agree",
+      "second": "1"
+    },
+    {
+      "id": "2025-s1-q14",
+      "ours": "1",
+      "sure": "sure",
+      "key": "1",
+      "result": "agree",
+      "second": "1"
+    },
+    {
+      "id": "2025-s1-q15",
+      "ours": "1",
+      "sure": "sure",
+      "key": "1",
+      "result": "agree",
+      "second": "1"
+    },
+    {
+      "id": "2025-s1-q16",
+      "ours": "3",
+      "sure": "sure",
+      "key": "3",
+      "result": "agree",
+      "second": "3"
+    },
+    {
+      "id": "2025-s1-q17",
+      "ours": "4",
+      "sure": "not sure",
+      "key": "4",
+      "result": "agree",
+      "second": "4"
+    },
+    {
+      "id": "2025-s1-q18",
+      "ours": "1",
+      "sure": "sure",
+      "key": "1",
+      "result": "agree",
+      "second": "1"
+    },
+    {
+      "id": "2025-s1-q19",
+      "ours": "3421",
+      "sure": "sure",
+      "key": "3421",
+      "result": "agree",
+      "second": "3421"
+    },
+    {
+      "id": "2025-s1-q20",
+      "ours": "4",
+      "sure": "sure",
+      "key": "4",
+      "result": "agree",
+      "second": "4"
+    },
+    {
+      "id": "2025-s1-q21",
+      "ours": "2",
+      "sure": "sure",
+      "key": "2",
+      "result": "agree",
+      "second": "2"
+    },
+    {
+      "id": "2025-s1-q22",
+      "ours": "3",
+      "sure": "sure",
+      "key": "3",
+      "result": "agree",
+      "second": "3"
+    },
+    {
+      "id": "2025-s1-q23",
+      "ours": "2",
+      "sure": "sure",
+      "key": "2",
+      "result": "agree",
+      "second": "2"
+    },
+    {
+      "id": "2025-s1-q24",
+      "ours": "3",
+      "sure": "sure",
+      "key": "2",
+      "result": "differ",
+      "second": "3"
+    }
+  ],
+  "totals": {
+    "questions": 24,
+    "agree": 22,
+    "differ": 2,
+    "no_key": 0,
+    "sure": {
+      "questions": 19,
+      "agree": 18,
+      "differ": 1,
+      "no_key": 0
+    },
+    "not_sure": {
+      "questions": 5,
+      "agree": 4,
+      "differ": 1,
+      "no_key": 0
+    },
+    "first_site": {
+      "marks": 0,
+      "agree_with_2iim": 0,
+      "differ_from_2iim": 0,
+      "no_2iim_key": 0
+    }
+  },
+  "spread": {
+    "questions": 20,
+    "ours": {
+      "1": 9,
+      "2": 3,
+      "3": 4,
+      "4": 4
+    },
+    "key": {
+      "1": 9,
+      "2": 4,
+      "3": 3,
+      "4": 4
+    }
+  }
+}
