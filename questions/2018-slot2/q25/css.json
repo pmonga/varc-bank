@@ -5,24 +5,24 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "Four sentences are about sleep and its tracking apps; one is on tracking the body in general."
+    "in_our_words": "Phones track sleep, the market for them comes from lost rest, the apps become a new threat, and the harm gets a name; one sentence is on sleep and inner worry."
   },
-  "entry_point": "The word new in sentence 5, which needs older threats before it.",
+  "entry_point": "The such apps of 4, which needs 1, and the old threats in 4 that the new one of 5 joins.",
   "ways": [
     "build the paragraph the links allow",
     "name the topic and test each"
   ],
   "traps": [
     {
-      "choice": "3",
-      "why_tempting": "Its literary tone stands apart from the others."
+      "choice": "1",
+      "why_tempting": "It names diet and digestion too, so it looks wider than the topic."
     }
   ],
   "measures": {
     "steps": 4,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "3",
+      "choice": "1",
       "closeness": "near"
     }
   }

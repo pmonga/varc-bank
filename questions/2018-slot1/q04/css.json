@@ -5,17 +5,17 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "5, 2, 3 and 4 are joined by pointing words; 1 stands with no link."
+    "in_our_words": "1 sets up the likeness, 5 and 3 give its two halves, 4 closes it; 2 turns to the later fate of the bee ruling, which none takes up."
   },
-  "entry_point": "The pointing words in 2, 3 and 4.",
+  "entry_point": "The likeness in 1 and its pay-off in 4, with bees and translators side by side.",
   "ways": [
-    "build by links, find the loose one",
+    "find the frame, then the aside",
     "test each as the odd one"
   ],
   "traps": [
     {
-      "choice": "2",
-      "why_tempting": "It reads like an aside that could be cut."
+      "choice": "1",
+      "why_tempting": "No sentence points to it, so it looks loose; but it is the opening claim."
     },
     {
       "choice": "5",
@@ -23,10 +23,10 @@
     }
   ],
   "measures": {
-    "steps": 3,
+    "steps": 4,
     "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": "2",
+      "choice": "1",
       "closeness": "very near"
     }
   }

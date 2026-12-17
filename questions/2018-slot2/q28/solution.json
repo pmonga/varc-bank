@@ -1,14 +1,13 @@
 {
-  "answer": "2134",
+  "answer": "4213",
   "ways": [
     {
-      "name": "find what each needs before it",
+      "name": "from the pattern to its cases",
       "steps": [
-        "Sentence 1 turns with however against an earlier era; 4's new institutions are set against old ones; 2 and 3 need nothing. Of these 2 gives what 1's however needs: 2 opens.",
-        "Pair 2-1: 1's however and its echo of 2's era opening set the smart age against the industrial one; 1 comes right after 2.",
-        "Pair 1-3: 3's growing inequality and creeping control are the result of 1's mass unemployment and broken social contract; a result after its cause.",
-        "Pair 3-4: 4 answers the threat of 3 with new institutions that share the gains when jobs are automated.",
-        "The order is 2134."
+        "4 is in the plain present: new bodies arise that let workers share in growth as their jobs are automated. It states a pattern, and needs nothing before it: 4 opens.",
+        "4 then 2: the end of child labour, the poor laws and the unions are the industrial age's case of that pattern, bodies that helped families cope.",
+        "2 then 1: the however and the echo of 2's era opening set the smart age against the industrial one; now a basic income cannot meet mass unemployment.",
+        "1 then 3: growing inequality and creeping control are what follows the broken social contract of 1. Order 4213."
       ],
       "skills": [
         "S-order-sentences",
@@ -22,11 +21,9 @@
     {
       "name": "try each order that moves one sentence",
       "steps": [
-        "1234, 1324 and 1342 open on 1, whose however has nothing to turn from: each fails.",
-        "2314, 2341 and 2413 part 2 from 1, so 1's however and its era contrast lose their partner: each fails.",
-        "4213 opens on new institutions with no old ones before them: it fails.",
-        "3214 puts the inequality before the unemployment that causes it: it fails.",
-        "2143 breaks no link: 4 can follow 1 as what is needed in place of the basic income, and 3 can close as a warning. It survives, so the question is not sure."
+        "Orders that part 2 from 1 lose the era contrast that 1's however needs; orders that open on 1 leave the however with nothing to turn from.",
+        "2134 sets 4 last as a remedy; it is the near rival, but 4's plain present reads as a pattern, not a call, and 2's cases then open with nothing they are cases of.",
+        "4231 and 4123 break the 2-1 or 1-3 link. 4213 stands."
       ],
       "skills": [
         "S-order-sentences",
@@ -40,19 +37,19 @@
   ],
   "wrong": [
     {
+      "choice": "2134",
+      "why_wrong": "Our first pick. It keeps 2-1-3 but sets 4 last as the answer to the threat; 4 says new bodies arise, not that they must, and it is the pattern 2's laws and unions are cases of."
+    },
+    {
       "choice": "2143",
-      "why_wrong": "It moves the remedy before the threat it answers; it breaks no link, so it is our near rival."
+      "why_wrong": "It makes 4 the replacement for the basic income and cuts 3 from the unemployment that drives it."
     },
     {
       "choice": "3214",
       "why_wrong": "It puts inequality and control before the unemployment that drives them."
-    },
-    {
-      "choice": "2314",
-      "why_wrong": "It parts 2 from 1, so the however of 1 loses the industrial era it turns from."
     }
   ],
-  "check": "Read 2134: old institutions helped then; now a basic income fails; inequality and control threaten; new institutions are the answer; each step holds.",
+  "check": "Read 4213: new bodies arise as work changes; the industrial age had its own; now a basic income falls short; inequality and control may follow. Each step holds.",
   "sure": "not sure",
-  "doubt": "Rival order 2143: after 1 says a basic income cannot meet mass unemployment, 4 can follow at once as the new institutions needed in its place, and 3 can close as the warning of what comes if they do not. No link breaks in that order. Ours puts 3 right after 1, as the result of the broken social contract 1 names, and closes on 4's remedy."
+  "doubt": "Our old answer was 2134. Its case: 2 opens on the old age, 1 turns to the new, 3 warns, and 4 closes on the answer, new bodies that share the gains. It is weaker because 4 is put as a plain fact, not a need, and 2's laws and unions read best as cases of what 4 states. Both keep 2-1-3 and part only on where 4 sits, so it is not sure."
 }

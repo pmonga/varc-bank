@@ -5,20 +5,20 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "2 points back to the quote of 3; 4 spells out 2's problem; 1 picks up 4's last words."
+    "in_our_words": "1 states the hard ideals and puts openness on the table; 3 is the case; 2 points back to the quote and to openness; 4 spells out the problem and ends on the ideals of 1."
   },
-  "entry_point": "The quote in 3, which 2's it and its quoted words point to.",
+  "entry_point": "The word openness in quote marks in 2, which only 1 puts in play before it.",
   "ways": [
-    "from the site's words to the hard concepts",
+    "from the hard concepts to the hidden method",
     "test the one-move rivals"
   ],
   "traps": [
     {
-      "choice": "1324",
-      "why_tempting": "1 reads like a general opening claim."
+      "choice": "3241",
+      "why_tempting": "The quote looks like the start, and 1 picks up the last words of 4."
     },
     {
-      "choice": "3421",
+      "choice": "1342",
       "why_tempting": "4 seems to answer 3 at once."
     }
   ],
@@ -26,8 +26,8 @@
     "steps": 4,
     "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": "1324",
-      "closeness": "near"
+      "choice": "3241",
+      "closeness": "very near"
     }
   }
 }

@@ -1,12 +1,13 @@
 {
-  "answer": "1",
+  "answer": "5",
   "ways": [
     {
-      "name": "build by links, find the clash",
+      "name": "follow the thus to its premise",
       "steps": [
-        "3 opens: displacement in this region is worth study for its nature.",
-        "2 names the cause, rivers shifting and eating banks; 4 says such slow displacement goes unseen; 5 says a fast one would have made people see its human cost.",
-        "1 draws a conclusion that it is not significant, which clashes with the paragraph's point that it is unseen, not small: 1 is the odd one."
+        "3 opens: the kind of displacement in this region makes it worth study.",
+        "2 names a cause, the river changing course and eating its banks; 4 says that loss by erosion is spread over a long time, so it is not seen.",
+        "1's thus draws on 4: spread thin over the years, the loss at any one time is small for its size, so it does not count for much; 3-2-4-1 is a chain with a hard link at its end.",
+        "5 turns to what a fast loss would have done to the public; nothing takes it up and 1 cannot follow it: 5 is the odd one."
       ],
       "skills": [
         "S-odd-sentence",
@@ -14,15 +15,15 @@
       ],
       "knowledge": [
         "K-paragraph-unity",
-        "K-reference-words"
+        "K-signal-words"
       ]
     },
     {
       "name": "test each as the odd one",
       "steps": [
-        "Drop 3 and there is no frame; drop 2 and 4's erosion has no source; drop 4 and 5's contrast with slow loss has no ground.",
-        "Drop 5 and 4's point loses its sharpest case, but nothing breaks so badly as 1's clash.",
-        "1 has a thus with no premise that it is small: it goes."
+        "Drop 3 and there is no frame; drop 2 and 4's erosion has no source; drop 4 and 1's thus has no premise.",
+        "Drop 1 and 3-2-4-5 still reads, but then the paragraph ends on a might-have-been, not on the point the frame promised.",
+        "Drop 5 and the chain 3-2-4-1 is unbroken, each sentence leaning on the one before: 5 is the odd one."
       ],
       "skills": [
         "S-odd-sentence",
@@ -30,29 +31,29 @@
       ],
       "knowledge": [
         "K-paragraph-unity",
-        "K-signal-words"
+        "K-reference-words"
       ]
     }
   ],
   "wrong": [
     {
+      "choice": "1",
+      "why_wrong": "Our first pick. We read it as saying the loss is minor, against the rest; but its thus takes 4 as premise: loss spread over years is small at any one time, which is why it goes unseen."
+    },
+    {
       "choice": "2",
-      "why_wrong": "It gives the cause that 4 builds on."
+      "why_wrong": "It gives the erosion that 4 builds on."
     },
     {
       "choice": "3",
-      "why_wrong": "It frames the paragraph as a case worth study."
+      "why_wrong": "It frames the region as a case worth study."
     },
     {
       "choice": "4",
-      "why_wrong": "It makes the central point: slow loss stays unseen."
-    },
-    {
-      "choice": "5",
-      "why_wrong": "It sets fast against slow loss to show what the slowness hides."
+      "why_wrong": "It is the premise that 1's thus needs."
     }
   ],
-  "check": "The kept four say this loss is real but hidden; 1 says it is minor, which none of them claims.",
-  "sure": "sure",
-  "doubt": null
+  "check": "Read 3-2-4-1: a case worth study, its cause, why it is unseen, and so why it counts for little; each step follows from the last.",
+  "sure": "not sure",
+  "doubt": "Our old answer was 1. Its case: 5 sets fast loss against the slow loss of 4 and says what the slowness hides, so 3-2-4-5 reads whole too, and 1 seems to call the loss small where the others call it hidden. It is weaker because 1 does not clash once its thus is read against 4, and 1's thus is a harder link than 5's contrast; but both fours read, so it is not sure."
 }

@@ -1,13 +1,13 @@
 {
-  "answer": "3241",
+  "answer": "1324",
   "ways": [
     {
-      "name": "from the site's words to the hard concepts",
+      "name": "from the hard concepts to the hidden method",
       "steps": [
-        "Opener: sentence 3 gives what the network's site says about how posts are ranked; 2 and 4 react to it, and 1 needs the talk of openness first.",
-        "3 then 2: the it of 2 is the ranking 3 describes, and 2 picks out the vague closing words of the quote in 3.",
-        "2 then 4: 4 spells out the deeper problem 2 announced: only some rules are shown, the method stays hidden.",
-        "4 then 1: 1 takes up the two ideals 4 ends on and goes further: even done openly, they are hard. Order 3241."
+        "Opener: 1 is a general claim, that the two ideals are hard and can do harm even when applied in the open; it needs nothing before it, and it puts openness on the table.",
+        "1 then 3: the network's own words on how posts are ranked are the case the claim is tried on.",
+        "3 then 2: the it of 2 is the ranking 3 describes, and 2 picks out the vague last words of the quote; its openness in quote marks takes up the openness that 1 raised.",
+        "2 then 4: 4 spells out that deeper problem, only some rules shown, the method hidden, and ends on the two ideals 1 began with. Order 1324."
       ],
       "skills": [
         "S-order-sentences",
@@ -15,15 +15,15 @@
       ],
       "knowledge": [
         "K-reference-words",
-        "K-signal-words"
+        "K-paragraph-roles"
       ]
     },
     {
       "name": "test the one-move rivals",
       "steps": [
-        "Opening on 1 (1324) leaves its even if done openly with no talk of openness before it; opening on 2 or 4 (2341, 2413, 2431, 4321) leaves it, or we are only told, with nothing named.",
-        "Keeping 3 first: 3124 and 3214 put 1 before the complaint it answers; 3412 puts the explanation before the problem is raised and cuts 2's it from 3.",
-        "3421 puts 2's deeper problem after 4 has already given it. All nine fail; 3241 stands."
+        "Opening on 2 or 4 leaves its it, or its we are only told, with nothing named; 3 can open, but then 2's openness in quote marks comes before anyone has spoken of openness.",
+        "3241 sets 1 last, where it can take up the ideals 4 ends on; it is the near rival, but it leaves 2's quoted word with nothing to echo.",
+        "1342 puts the hidden method before the problem it explains; 1234 cuts 2's it from 3. 1324 stands."
       ],
       "skills": [
         "S-order-sentences",
@@ -37,15 +37,15 @@
   ],
   "wrong": [
     {
-      "choice": "1324",
-      "why_wrong": "1's concession about openness has nothing before it to concede to."
+      "choice": "3241",
+      "why_wrong": "Our first pick. It links 4's last words to 1's first, but nothing before 2 has spoken of openness, so 2's word in quote marks has no echo, and 1's even if needed no earlier talk of openness after all."
     },
     {
-      "choice": "3421",
-      "why_wrong": "The deeper problem is announced after it has been spelled out."
+      "choice": "1342",
+      "why_wrong": "The hidden method is spelled out before the problem it spells out is raised."
     }
   ],
-  "check": "Quote, its fault, the fault spelled out, then the harder point beyond it: each sentence answers the last.",
-  "sure": "sure",
-  "doubt": null
+  "check": "Read 1324: the hard ideals, the network's words, the deeper problem of its openness, and the hidden method that leaves us unsure of the ideals; it opens and closes on the same pair.",
+  "sure": "not sure",
+  "doubt": "Our old answer was 3241. Its case: the quote is a natural start, and 1 can follow 4 by taking up the two ideals 4 ends on, then go further: even done in the open, they are hard. It is weaker because 2 treats openness as a word already in play, which only 1 puts there, and an opening claim's even if needs nothing before it. Both orders keep 3-2-4; they part on where 1 goes, and each place has a link, so it is not sure."
 }

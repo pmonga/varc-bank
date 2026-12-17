@@ -174,10 +174,10 @@
     },
     {
       "id": "2018-s2-q25",
-      "ours": "1",
+      "ours": "3",
       "sure": "sure",
       "key": "3",
-      "result": "differ"
+      "result": "agree"
     },
     {
       "id": "2018-s2-q26",
@@ -195,10 +195,10 @@
     },
     {
       "id": "2018-s2-q28",
-      "ours": "2134",
+      "ours": "4213",
       "sure": "not sure",
       "key": "4213",
-      "result": "differ"
+      "result": "agree"
     },
     {
       "id": "2018-s2-q29",
@@ -245,19 +245,19 @@
   ],
   "totals": {
     "questions": 34,
-    "agree": 30,
-    "differ": 4,
+    "agree": 32,
+    "differ": 2,
     "no_key": 0,
     "sure": {
       "questions": 27,
-      "agree": 26,
-      "differ": 1,
+      "agree": 27,
+      "differ": 0,
       "no_key": 0
     },
     "not_sure": {
       "questions": 7,
-      "agree": 4,
-      "differ": 3,
+      "agree": 5,
+      "differ": 2,
       "no_key": 0
     },
     "first_site": {
