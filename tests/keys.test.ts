@@ -12,7 +12,7 @@ import { BAR, MARGIN, findKeptPages, matchPaper, readKeyPage, readKeys, type Our
 import type { KeySource } from "../scripts/pastpapers/fetch.js";
 import { copyCheck } from "../scripts/pastpapers/check-copy.js";
 import { DIRECTION, PARAS, SLOT, YEAR, fresh, solved } from "./bank_made_up.js";
-import { EXPLANATION, EXPLANATION_WORDS, HEADING, LETTERED_Q3, LETTERED_Q4, SOUND_PAGE, THEIR_Q1, THEIR_Q2, THEIR_Q3, THEIR_Q4, THEIR_Q5, page, type MadeUpQuestion } from "./keys_made_up.js";
+import { DIGITS_Q3, DIGITS_Q4, EXPLANATION, EXPLANATION_WORDS, HEADING, LETTERED_Q3, LETTERED_Q4, MADE_UP_DIRECTIONS, SOUND_PAGE, pageOutside, THEIR_Q1, THEIR_Q2, THEIR_Q3, THEIR_Q4, THEIR_Q5, page, type MadeUpQuestion } from "./keys_made_up.js";
 
 const made: string[] = [];
 afterEach(() => { for (const root of made.splice(0)) rmSync(root, { recursive: true, force: true }); });
@@ -483,5 +483,66 @@ describe("the kept pages of a paper fetched in an earlier run (note 0044)", () =
     expect(r.code).toBe(0);
     expect(createHash("sha256").update(readFileSync(join(root, "past_papers", "keys", `${YEAR}-slot${SLOT}.json`))).digest("hex"))
       .toBe("eb781767e7ae7e641d61382f8ac9aa7cbc06c8d15b66b26228179133fe7d1bd2");
+  });
+});
+
+describe("the passage set before its list, and a typed mark in digits in a b (note 0052)", () => {
+  const OUTSIDE = pageOutside([
+    { before: PARAS, heading: true, questions: [THEIR_Q2, THEIR_Q1] },
+    { before: MADE_UP_DIRECTIONS, brs: 2, questions: [THEIR_Q5] },
+    { before: MADE_UP_DIRECTIONS, questions: [DIGITS_Q4, DIGITS_Q3] },
+  ]);
+
+  it("takes the p just before a list that holds no p of its own as that list's passage; nothing else outside the lists is read", () => {
+    const p = readKeyPage(OUTSIDE);
+    expect(p.questions.length).toBe(5);
+    expect(p.passages.length).toBe(3);
+    expect(p.passages[0].text.split("\n")).toEqual(PARAS);
+    expect(p.questions.map((q) => q.group)).toEqual([1, 1, 2, 3, 3]);
+    const all = JSON.stringify(p);
+    expect(all).not.toMatch(/Kettle|Spoon|Saffron/);
+    expect(all.toLowerCase()).not.toMatch(new RegExp(EXPLANATION_WORDS.join("|")));
+  });
+
+  it("reads a typed mark in digits in one b: an order alone, or one sentence's number with that sentence's words", () => {
+    const p = readKeyPage(OUTSIDE);
+    expect(p.questions[3].mark).toEqual({ letter: null, typed: "1", words: "Fishermen in the town prefer blue boats painted every spring." });
+    expect(p.questions[4].mark).toEqual({ letter: null, typed: "4321", words: "" });
+  });
+
+  it("keys the whole made-up paper of that shape: the passage's questions by their passage, the others alone, typed values in our numbering", () => {
+    const root = ready(OUTSIDE);
+    expect(readKeys({ root, year: YEAR, slot: SLOT }).code).toBe(0);
+    const k = keyFile(root);
+    expect([1, 2, 3, 4, 5].map((n) => k.questions[id(n)].key)).toEqual(["2", "2", "2413", "3", "3"]);
+    expect(k.questions[id(1)].matched.how).toBe("passage then question");
+    expect(k.questions[id(2)].matched.how).toBe("passage then question");
+    for (const n of [3, 4, 5]) expect(k.questions[id(n)].matched.how).toBe("alone");
+  });
+
+  it("the same page with the passage inside the list gives the same keys as that page set outside it", () => {
+    const inside = ready(page([{ passage: PARAS, questions: [THEIR_Q2, THEIR_Q1, THEIR_Q5, DIGITS_Q4, DIGITS_Q3] }]));
+    expect(readKeys({ root: inside, year: YEAR, slot: SLOT }).code).toBe(0);
+    const outside = ready(OUTSIDE);
+    expect(readKeys({ root: outside, year: YEAR, slot: SLOT }).code).toBe(0);
+    const keys = (r: string) => Object.fromEntries(Object.entries(keyFile(r).questions).map(([q, e]: [string, any]) => [q, e.key]));
+    expect(keys(outside)).toEqual(keys(inside));
+  });
+
+  it("gives no key when the words after a digit mark are not the sentence it names, or stand beside an order", () => {
+    const q4 = { ...DIGITS_Q4, tip: "<b>2</b><br>Fishermen in the town prefer blue boats painted every spring." };
+    const q3 = { ...DIGITS_Q3, tip: "<b>4321</b><br>Finally the loaves cool on wooden racks near the open window." };
+    const root = ready(pageOutside([{ before: PARAS, questions: [THEIR_Q2, THEIR_Q1] }, { before: null, questions: [THEIR_Q5, q4, q3] }]));
+    expect(readKeys({ root, year: YEAR, slot: SLOT }).code).toBe(0);
+    const k = keyFile(root);
+    expect(k.questions[id(4)].key).toBeNull();
+    expect(k.questions[id(4)].why_none).toMatch(/words/);
+    expect(k.questions[id(3)].key).toBeNull();
+    expect(k.questions[id(3)].why_none).toMatch(/words/);
+  });
+
+  it("digits in a b are no mark on a question with choices", () => {
+    const p = readKeyPage(page([{ passage: null, questions: [{ ...THEIR_Q1, tip: "<b>4</b>" }] }]));
+    expect(p.questions[0].mark).toBeNull();
   });
 });

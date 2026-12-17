@@ -83,3 +83,24 @@ export const LETTERED_Q4: MadeUpQuestion = {
   stem: [THEIR_Q4.stem[0], "", ...THEIR_Q4.stem.slice(1).map((l, i) => l.replace(/^\d\./, `${"ABCDE"[i]}.`))],
   choices: [], mark: "A", tip: "<b>A</b><br>Fishermen in the town prefer blue boats painted every spring.",
 };
+
+/** Note 0052: a made-up page in the shape the second site's page of CAT 2019 was found in: each group in its own `ol.ques`, and the
+ *  group's passage (or its made-up direction lines) the `p` just before that list, outside it; a passage after an anchor and a heading,
+ *  a direction `p` with or without `br` between it and its list. Every word is made up. */
+export function pageOutside(groups: { before: string[] | null; heading?: boolean; brs?: number; questions: MadeUpQuestion[] }[]): string {
+  let i = 0;
+  const body = groups.map((g) => (g.heading ? `<a name="made-up"></a><h3>${esc(HEADING.split(" ").slice(0, 2).join(" "))}</h3>\n` : "")
+    + (g.before ? `<p align="justify">${g.before.map(esc).join("<br><br>")}</p>\n` : "") + "<br>".repeat(g.brs ?? 0)
+    + `<ol class="ques ques1">\n${g.questions.map((q) => block(q, ++i)).join("\n")}\n</ol>`).join("\n");
+  return `<!DOCTYPE html><html dir="ltr" lang="en"><head><meta charset="utf-8"><title>${esc(HEADING)}</title></head><body>
+<header class="container bg-light-orange"><div class="group section"><div class="col span_3_of_4"><h1 class="black nomargin">${esc(HEADING)}</h1></div></div></header>
+<section class="container"><div class="group section"><div class="col span_4_of_5"><p><span>${esc(HEADING)}</span><b>Kettle</b><b>Spoon</b></p><h2>${esc(HEADING)}</h2>
+${body}
+</div></div></section></body></html>`;
+}
+/** Made-up direction lines set before a list of questions that stand alone (in no read file). */
+export const MADE_UP_DIRECTIONS = ["Gooseberry lanterns hum quietly over marzipan rooftops.", "Turquoise walruses alphabetise pebbles at dusk."];
+/** Note 0052: the made-up bank's q3 and q4 with the typed mark as digits in one `b` (an order alone; one sentence's number with that
+ *  sentence's words after it), as the second site set a paper of 2019. */
+export const DIGITS_Q3: MadeUpQuestion = { ...THEIR_Q3, tip: "<b>4321</b>" };
+export const DIGITS_Q4: MadeUpQuestion = { ...THEIR_Q4, tip: "<b>1</b><br>Fishermen in the town prefer blue boats painted every spring." };
