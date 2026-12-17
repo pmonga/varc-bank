@@ -174,9 +174,9 @@
       "why_none": null
     },
     "2021-s3-q10": {
-      "key": null,
+      "key": "1",
       "matched": {
-        "how": "passage then question",
+        "how": "passage then question then choice by the same words in order",
         "passage": {
           "score": 0.984,
           "margin": 0.616
@@ -191,7 +191,7 @@
         },
         "sentences": null
       },
-      "why_none": "their marked choice matched none of ours surely (tied)"
+      "why_none": null
     },
     "2021-s3-q11": {
       "key": "3",

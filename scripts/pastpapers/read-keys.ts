@@ -23,6 +23,10 @@
  * our typed question with choices, it is keyed only if their choices are our sentences one to one, each sure (the marked choice's
  * sentence, in our numbering).
  *
+ * Note 0044: a marked choice whose pick is tied (never weak) is keyed only where exactly one of ours is the very same words in the same
+ * order (`matched.how` says so); and a paper with no row in the latest run's inventory has its kept page found from what the fetch
+ * program kept in earlier runs (`findKeptPages`), with no request.
+ *
  * It refuses a paper that is not built, does not pass `check-records.ts --solved`, or is not committed (`paperReady`, as fetch.ts).
  * It never opens our solution or metadata: no answer of ours is compared with the key here.
  */
@@ -31,7 +35,7 @@ import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { parse, HTMLElement, TextNode, type Node } from "node-html-parser";
-import { paperReady } from "./fetch.js";
+import { chooseLinks, final, loadConfig, paperReady, type KeySource } from "./fetch.js";
 import { parsePaper, passagesDir, questionsDir, readJson, toJson, type Paper } from "../bank/records.js";
 
 /** The bar a score must reach, and the margin it must clear the next best by, for a match to be sure (passage, question, choice and
@@ -174,8 +178,10 @@ const sm = (p: Pick) => ({ score: p.score, margin: p.margin });
 
 // ---- the match ----------------------------------------------------------------------------------------------------------------------
 
+/** Note 0044: where the marked choice's pick was tied and exactly one of ours is their marked choice's very words in the same order. */
+export const SAME_WORDS = " then choice by the same words in order";
 export interface Matched {
-  how: "passage then question" | "alone";
+  how: "passage then question" | "alone" | `${"passage then question" | "alone"}${typeof SAME_WORDS}`;
   passage: { score: number; margin: number } | null;
   question: { score: number; margin: number };
   choice: { score: number; margin: number } | null;
@@ -244,7 +250,15 @@ function keyOf(t: TheirQuestion, q: OurQuestion, matched: Matched): KeyEntry {
     if (score(t.mark.words, theirs) < BAR) return none("the words of their mark differ from the choice its letter names");
     const c = pick(q.choices.map((x) => ({ id: x.id, score: score(theirs, x.text) })));
     matched.choice = sm(c);
-    return c.ok ? { key: c.id, matched, why_none: null } : none(`their marked choice matched none of ours surely (${c.why})`);
+    if (c.ok) return { key: c.id, matched, why_none: null };
+    // note 0044: a tied pick only, and only where exactly one of ours is their marked choice's very words, in the same order (the words
+    // as the score reads them: case and marks left out). Its score and margin stay as found. A weak pick is never helped by this.
+    if (c.why === "tied") {
+      const tw = words(theirs).join(" ");
+      const same = q.choices.filter((x) => words(x.text).join(" ") === tw);
+      if (same.length === 1) { matched.how = `${matched.how as "passage then question" | "alone"}${SAME_WORDS}`; return { key: same[0].id, matched, why_none: null }; }
+    }
+    return none(`their marked choice matched none of ours surely (${c.why})`);
   }
   if (!t.mark.typed) {
     // note 0031: their page may set our typed question with choices; it is keyed only when their choices are our sentences, one to one
@@ -292,12 +306,44 @@ function keyOf(t: TheirQuestion, q: OurQuestion, matched: Matched): KeyEntry {
 // ---- the run ------------------------------------------------------------------------------------------------------------------------
 
 /** The kept pages of a paper, in page order, from the inventory the fetch program wrote. */
-export function keptPages(root: string, year: number, slot: number): string[] {
-  const inv = join(root, RAW_KEYS, "inventory.json");
-  if (!existsSync(inv)) return [];
-  const rows: any[] = readJson(inv).rows ?? [];
-  return rows.filter((r) => r.year === year && r.slot === slot && r.got === "got" && typeof r.file === "string")
-    .sort((a, b) => a.page - b.page).map((r) => join(root, RAW_KEYS, r.file)).filter(existsSync);
+export function keptPages(root: string, year: number, slot: number, source?: KeySource): string[] {
+  return findKeptPages(root, year, slot, source).files;
+}
+
+type Kept = Parameters<typeof final>[0];
+export interface FoundPages { files: string[]; from: "inventory" | "an earlier run" | null; why: string | null }
+
+/** A paper's kept pages, in page order. Where the latest run's inventory has a row for the paper, from it, as before. Else (note 0044:
+ *  the fetch program writes the inventory whole each run, so a paper fetched in an earlier run has no row there) from what the fetch
+ *  program kept in raw-keys/: its record of every answer (index.jsonl), the last final answer for each address as the program itself
+ *  takes it (`final`); the kept index page; the paper's links on it, chosen by the program's own rule (`chooseLinks`); and each link's
+ *  kept answer, which must be a final 200 with its body kept. No request of any kind is made. `source` is the key source's settings
+ *  (config/pastpapers.json, `2iim`), read only when the inventory has no row for the paper. */
+export function findKeptPages(root: string, year: number, slot: number, source?: KeySource): FoundPages {
+  const dir = join(root, RAW_KEYS);
+  const nowhere: FoundPages = { files: [], from: null, why: `no kept page for ${year} slot ${slot} in ${RAW_KEYS}; nothing is fetched here` };
+  const inv = join(dir, "inventory.json");
+  const rows: any[] = existsSync(inv) ? readJson(inv).rows ?? [] : [];
+  const mine = rows.filter((r) => r.year === year && r.slot === slot);
+  if (mine.length) {
+    const files = mine.filter((r) => r.got === "got" && typeof r.file === "string").sort((a, b) => a.page - b.page).map((r) => join(dir, r.file)).filter(existsSync);
+    return files.length ? { files, from: "inventory", why: null } : nowhere;
+  }
+  const record = join(dir, "index.jsonl");
+  if (!existsSync(record)) return nowhere;
+  const kept = new Map<string, Kept>();
+  for (const line of readFileSync(record, "utf8").split("\n").filter(Boolean)) { const k = JSON.parse(line) as Kept; if (final(k)) kept.set(k.address, k); }
+  const s = source ?? loadConfig().key_sources[SOURCE_NAME];
+  const indexAddress = new URL(s.index, s.base).toString();
+  const idx = kept.get(indexAddress);
+  if (!idx || idx.status !== 200 || !idx.file || !existsSync(join(dir, idx.file))) return nowhere;
+  const links = chooseLinks(readFileSync(join(dir, idx.file), "utf8"), indexAddress, s).find((p) => p.year === year && p.slot === slot)?.links ?? [];
+  if (links.length > s.pages_a_paper_most) return { files: [], from: null, why: `the kept list gives ${links.length} links for ${year} slot ${slot}, more than ${s.pages_a_paper_most}; no key is read` };
+  const answers = links.map((l) => kept.get(l));
+  if (!links.length || answers.every((k) => k === undefined)) return nowhere;
+  const bad = answers.filter((k) => k === undefined || k.status !== 200 || !k.file || !existsSync(join(dir, k.file)));
+  if (bad.length) return { files: [], from: null, why: `a page of ${year} slot ${slot} was kept, but not as a final 200 (${bad.map((k) => (k ? String(k.status) : "not kept")).join(", ")}); no key is read` };
+  return { files: answers.map((k) => join(dir, k!.file!)), from: "an earlier run", why: null };
 }
 
 export const keyPath = (root: string, year: number, slot: number): string => join(root, KEYS_FOLDER, `${year}-slot${slot}.json`);
@@ -305,12 +351,13 @@ export const keyPath = (root: string, year: number, slot: number): string => joi
 export interface ReadKeysResult { code: 0 | 1; lines: string[] }
 
 /** Reads, matches and writes the key file of one paper. `lines` is what the command prints: counts, our numbers, scores; no word of theirs. */
-export function readKeys(o: Paper): ReadKeysResult {
+export function readKeys(o: Paper & { source?: KeySource }): ReadKeysResult {
   const root = resolve(o.root), { year, slot } = o;
   const why = paperReady(root, year, slot);
   if (why) return { code: 1, lines: [`refused: ${year} slot ${slot} ${why}; no key is read`] };
-  const files = keptPages(root, year, slot);
-  if (!files.length) return { code: 1, lines: [`refused: no kept page for ${year} slot ${slot} in ${RAW_KEYS}; nothing is fetched here`] };
+  const found = findKeptPages(root, year, slot, o.source);
+  if (!found.files.length) return { code: 1, lines: [`refused: ${found.why}`] };
+  const files = found.files;
   const page: TheirPage = { passages: [], questions: [] };
   for (const f of files) {
     const one = readKeyPage(readFileSync(f, "utf8"));
@@ -328,7 +375,7 @@ export function readKeys(o: Paper): ReadKeysResult {
   const scores = ms.flatMap((m) => [m.passage, m.question, m.choice].filter((x) => x !== null).map((x) => x!.score)).concat(ms.flatMap((m) => (m.sentences ? [m.sentences.lowest_score] : [])));
   const margins = ms.flatMap((m) => [m.passage, m.question, m.choice].filter((x) => x !== null).map((x) => x!.margin)).concat(ms.flatMap((m) => (m.sentences ? [m.sentences.smallest_margin] : [])));
   const lines = [
-    `${year} slot ${slot}: ${files.length} kept page(s); theirs: ${page.passages.length} passages, ${page.questions.length} questions (${page.questions.filter((q) => q.mark?.typed).length} typed, ${page.questions.filter((q) => !q.mark).length} with no mark)`,
+    `${year} slot ${slot}: ${files.length} kept page(s), found by ${found.from === "inventory" ? "the inventory" : "an earlier run's kept answers"}; theirs: ${page.passages.length} passages, ${page.questions.length} questions (${page.questions.filter((q) => q.mark?.typed).length} typed, ${page.questions.filter((q) => !q.mark).length} with no mark)`,
     `ours: ${ids.length} questions; with a key ${keyed.length}, without ${ids.length - keyed.length}`,
     `among those keyed: lowest score ${scores.length ? Math.min(...scores) : "-"}, smallest margin ${margins.length ? Math.min(...margins) : "-"} (bar ${BAR}, margin ${MARGIN})`,
     ...ids.map((x) => { const e = entries[x], n = x.slice(-3);

@@ -7,7 +7,9 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
-import { BAR, MARGIN, matchPaper, readKeyPage, readKeys, type Ours } from "../scripts/pastpapers/read-keys.js";
+import { createHash } from "node:crypto";
+import { BAR, MARGIN, findKeptPages, matchPaper, readKeyPage, readKeys, type Ours } from "../scripts/pastpapers/read-keys.js";
+import type { KeySource } from "../scripts/pastpapers/fetch.js";
 import { copyCheck } from "../scripts/pastpapers/check-copy.js";
 import { DIRECTION, PARAS, SLOT, YEAR, fresh, solved } from "./bank_made_up.js";
 import { EXPLANATION, EXPLANATION_WORDS, HEADING, LETTERED_Q3, LETTERED_Q4, SOUND_PAGE, THEIR_Q1, THEIR_Q2, THEIR_Q3, THEIR_Q4, THEIR_Q5, page, type MadeUpQuestion } from "./keys_made_up.js";
@@ -351,5 +353,135 @@ describe("lettered typed questions on the key page (note 0041)", () => {
   it("a bare letter in a b is no mark on a question with choices (note 0041)", () => {
     const p = readKeyPage(page([{ passage: null, questions: [{ ...THEIR_Q1, tip: "<b>D</b>" }] }]));
     expect(p.questions[0].mark).toBeNull();
+  });
+});
+
+describe("a tied choice keyed only where one of ours has the very same words in the same order (note 0044)", () => {
+  /** One question of ours that stands alone, with these choices; their page sets it with `theirs` and marks their choice A. */
+  const one = (ourChoices: string[], theirs: string[], stem = "In the made-up tale of the quiet harbour town, where the fishing boats rest each night beside the long grey wall and the keepers walk the pier with their dogs, which lantern does the tale say glows over the harbour wall when the fog rolls in from the cold northern sea"): { m: ReturnType<typeof matchPaper>; q: string } => {
+    const ours: Ours = { passages: [], questions: [
+      { id: "x-q01", passage: null, form: "choice", words: stem, choices: ourChoices.map((t, i) => ({ id: String(i + 1), text: t })), sentences: [] },
+    ] };
+    return { m: matchPaper(readKeyPage(page([{ passage: null, questions: [{ stem: [stem], choices: theirs, mark: "A" }] }])), ours), q: "x-q01" };
+  };
+
+  it("(a) a tied choice where one of ours is the very same words in the same order: keyed, and its how says so; its score and margin as found", () => {
+    // ours 2 holds their words and one more: scores 0.947 against ours 1's 1.0, a margin under 0.2
+    const { m, q } = one(["the copper lantern by the old stone steps", "the copper lantern by the old stone steps glows", "a paper kite"],
+      ["The copper lantern, by the old stone steps!", "a paper kite", "the copper lantern by the old stone steps glows"]);
+    expect(m[q].key).toBe("1");
+    expect(m[q].why_none).toBeNull();
+    expect(m[q].matched!.how).toBe("alone then choice by the same words in order");
+    expect(m[q].matched!.choice).toEqual({ score: 1, margin: 0.059 });
+  });
+
+  it("(b) a tied choice where one of ours only contains their words, or has them in another order: no key, as before", () => {
+    const contains = one(["the copper lantern by the old stone steps glows", "the copper lantern by the old stone steps shines"], ["the copper lantern by the old stone steps", "a paper kite"]);
+    expect(contains.m[contains.q].key).toBeNull();
+    expect(contains.m[contains.q].why_none).toMatch(/tied/);
+    const order = one(["the old stone steps by the copper lantern", "the copper lantern by the old stone steps glows"], ["the copper lantern by the old stone steps", "a paper kite"]);
+    expect(order.m[order.q].key).toBeNull();
+    expect(order.m[order.q].why_none).toMatch(/tied/);
+    expect(order.m[order.q].matched!.how).toBe("alone");
+  });
+
+  it("(c) two of ours the very same words as theirs: no key", () => {
+    const { m, q } = one(["the copper lantern by the old stone steps", "The copper lantern by the old stone steps."], ["the copper lantern by the old stone steps", "a paper kite"]);
+    expect(m[q].key).toBeNull();
+    expect(m[q].why_none).toMatch(/tied/);
+  });
+
+  it("(d) a weak choice (under the bar) stays without a key, and a tied question is never helped by its choice's words", () => {
+    // a choice whose words are the same as one of ours scores 1, so it is never weak; a weak choice is one whose words are not ours
+    const weak = one(["a paper kite", "a brass bell"], ["the copper lantern by the old stone steps", "a paper kite"]);
+    expect(weak.m[weak.q].key).toBeNull();
+    expect(weak.m[weak.q].why_none).toMatch(/weak/);
+    // a question tied between two of ours, its marked choice the very same words as one of each: no key
+    const ours: Ours = { passages: [], questions: ["dawn", "dusk"].map((w, i) => ({ id: `x-q0${i + 1}`, passage: null, form: "choice" as const,
+      words: `Which of these birds sings at ${w} near the river bank`, choices: [{ id: "1", text: "the wren" }, { id: "2", text: "the owl" }], sentences: [] })) };
+    const m = matchPaper(readKeyPage(page([{ passage: null, questions: [{ stem: ["Which of these birds sings at noon near the river bank"], choices: ["the owl", "the wren"], mark: "A" }] }])), ours);
+    for (const q of ["x-q01", "x-q02"]) { expect(m[q].key).toBeNull(); expect(m[q].why_none).toMatch(/tied/); }
+  });
+
+  it("(e) a choice that was sure before: the same bytes as the reader wrote before note 0044", () => {
+    const root = ready(SOUND_PAGE);
+    expect(readKeys({ root, year: YEAR, slot: SLOT }).code).toBe(0);
+    // the sha256 of this key file as the reader wrote it on main before note 0044
+    expect(createHash("sha256").update(readFileSync(join(root, "past_papers", "keys", `${YEAR}-slot${SLOT}.json`))).digest("hex"))
+      .toBe("eb781767e7ae7e641d61382f8ac9aa7cbc06c8d15b66b26228179133fe7d1bd2");
+  });
+});
+
+describe("the kept pages of a paper fetched in an earlier run (note 0044)", () => {
+  /** A made-up key source: every word and address made up. */
+  const BASE = "https://made-up.invalid", LIST = "/made-up-list/";
+  const SRC: KeySource = { base: BASE, index: LIST, years: [2098, 2099], slots: { default: 3 },
+    choose: { year: "\\b(20\\d\\d)\\b", slot: "\\bslot\\s*([1-3])\\b", section: "\\bverbal\\b", not: "\\bsums\\b" },
+    folder: "past_papers/raw-keys", key_official: false, most_requests: 9, pages_a_paper_most: 2, not_open: { status: [], paths: [], marks: [] } };
+  const link = (y: number, s: number) => `${BASE}/papers/made-up-${y}-slot-${s}-verbal/`;
+  const LIST_HTML = `<html><body><ul>${[[2098, 1], [2099, 1], [2099, 2], [2099, 3]].map(([y, s]) =>
+    `<li><a href="${link(y, s)}">Made-up ${y} slot ${s} verbal</a></li><li><a href="/papers/made-up-${y}-slot-${s}-sums/">Made-up ${y} slot ${s} sums</a></li>`).join("")}</ul></body></html>`;
+  /** A made-up raw-keys folder, as the fetch program keeps it: its index.jsonl of every answer, the bodies, and the latest run's inventory. */
+  function rawKeys(root: string, opts: { inventory: boolean }): string {
+    const d = join(root, "past_papers", "raw-keys");
+    mkdirSync(d, { recursive: true });
+    const rows: object[] = [];
+    const answer = (address: string, status: number, file: string | null, body = "", error: string | null = null) => {
+      if (file) writeFileSync(join(d, file), body);
+      rows.push({ address, at: "2099-01-01T00:00:00.000Z", status, location: null, type: "text/html", file, bytes: body.length, sha256: null, error });
+    };
+    answer(`${BASE}/robots.txt`, 200, "made-up-robots.body", "");
+    answer(BASE + LIST, 200, "made-up-list.body", LIST_HTML);
+    answer(link(2099, 2), 200, "made-up-2099-2.body", SOUND_PAGE);
+    answer(link(2099, 2), 429, null);                      // a later refusal is not final: the 200 above stands
+    answer(link(2098, 1), 404, "made-up-2098-1.body", "made-up missing");
+    answer(link(2099, 1), 200, "made-up-2099-1-old.body", "made-up old");
+    writeFileSync(join(d, "index.jsonl"), rows.map((r) => JSON.stringify(r)).join("\n") + "\n");
+    if (opts.inventory) {
+      writeFileSync(join(d, "made-up-2099-1.body"), "made-up new");
+      writeFileSync(join(d, "inventory.json"), JSON.stringify({ source: "made-up", rows: [{ year: 2099, slot: 1, page: 1, got: "got", why: null, status: 200, bytes: 11, file: "made-up-2099-1.body" }] }));
+    }
+    return d;
+  }
+  const temp = (): string => { const r = mkdtempSync(join(tmpdir(), "varc-0044-test-")); made.push(r); return r; };
+
+  it("a paper in the latest run's inventory: its row is used, as before", () => {
+    const root = temp(); const d = rawKeys(root, { inventory: true });
+    const f = findKeptPages(root, 2099, 1, SRC);
+    expect(f.files).toEqual([join(d, "made-up-2099-1.body")]);
+    expect(f.from).toBe("inventory");
+  });
+
+  it("a paper only in an earlier run's kept answers: its page found from the kept list, by the fetch program's rule, as a final 200", () => {
+    const root = temp(); const d = rawKeys(root, { inventory: true });
+    const f = findKeptPages(root, 2099, 2, SRC);
+    expect(f.files).toEqual([join(d, "made-up-2099-2.body")]);
+    expect(f.from).toBe("an earlier run");
+    expect(f.why).toBeNull();
+  });
+
+  it("a paper kept nowhere is refused; a paper whose page was kept but not as a final 200 is refused, and said", () => {
+    const root = temp(); rawKeys(root, { inventory: true });
+    const none = findKeptPages(root, 2099, 3, SRC);
+    expect(none.files).toEqual([]);
+    expect(none.why).toMatch(/no kept page/);
+    const bad = findKeptPages(root, 2098, 1, SRC);
+    expect(bad.files).toEqual([]);
+    expect(bad.why).toMatch(/not as a final 200 \(404\)/);
+    const nothing = findKeptPages(temp(), 2099, 1, SRC);
+    expect(nothing.files).toEqual([]);
+    expect(nothing.why).toMatch(/no kept page/);
+  });
+
+  it("the reader keys a paper found in an earlier run's kept answers, the same bytes as through the inventory", () => {
+    const root = repo(solved());
+    const d = rawKeys(root, { inventory: false });
+    // the made-up paper is 2099 slot 1: its page kept by an earlier run, under the made-up list's link
+    writeFileSync(join(d, "made-up-2099-1-old.body"), SOUND_PAGE);
+    commitAll(root);
+    const r = readKeys({ root, year: YEAR, slot: SLOT, source: SRC });
+    expect(r.code).toBe(0);
+    expect(createHash("sha256").update(readFileSync(join(root, "past_papers", "keys", `${YEAR}-slot${SLOT}.json`))).digest("hex"))
+      .toBe("eb781767e7ae7e641d61382f8ac9aa7cbc06c8d15b66b26228179133fe7d1bd2");
   });
 });

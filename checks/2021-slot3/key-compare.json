@@ -71,8 +71,8 @@
       "id": "2021-s3-q10",
       "ours": "1",
       "sure": "sure",
-      "key": null,
-      "result": "no key"
+      "key": "1",
+      "result": "agree"
     },
     {
       "id": "2021-s3-q11",
@@ -175,14 +175,14 @@
   ],
   "totals": {
     "questions": 24,
-    "agree": 22,
+    "agree": 23,
     "differ": 1,
-    "no_key": 1,
+    "no_key": 0,
     "sure": {
       "questions": 21,
-      "agree": 19,
+      "agree": 20,
       "differ": 1,
-      "no_key": 1
+      "no_key": 0
     },
     "not_sure": {
       "questions": 3,
@@ -206,7 +206,7 @@
       "4": 6
     },
     "key": {
-      "1": 1,
+      "1": 2,
       "2": 2,
       "3": 9,
       "4": 6
