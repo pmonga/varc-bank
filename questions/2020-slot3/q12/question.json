@@ -1,0 +1,30 @@
+{
+  "id": "2020-s3-q12",
+  "year": 2020,
+  "slot": 3,
+  "number": 12,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following, if true, could be seen as supporting the arguments in the passage, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The failure of economic systems does not necessarily mean the failure of their ideologies."
+    },
+    {
+      "id": "2",
+      "text": "The difficulty with understanding financial matters is that they have become so arcane."
+    },
+    {
+      "id": "3",
+      "text": "The story of the economic crisis is also one about international relations, global financial security, and mass psychology."
+    },
+    {
+      "id": "4",
+      "text": "Economic crises could be averted by changing prevailing ideologies and beliefs."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s3-p2",
+  "from": "past_papers/read/cracku/2020/slot3/varc/q012.json"
+}

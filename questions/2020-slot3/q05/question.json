@@ -1,0 +1,30 @@
+{
+  "id": "2020-s3-q05",
+  "year": 2020,
+  "slot": 3,
+  "number": 5,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. Complex computational elements of the CNS are organized according to a “nested” hierarchic criterion; the organization is not permanent and can change dynamically from moment to moment as they carry out a computational task.\n2. Echolocation in bats exemplifies adaptation produced by natural selection; a function not produced by natural selection for its current use is exaptation -- feathers might have originally arisen in the context of selection for insulation.\n3. From a structural standpoint, consistent with exaptation, the living organism is organized as a complex of “Russian Matryoshka Dolls” -- smaller structures are contained within larger ones in multiple layers.\n4. The exaptation concept, and the Russian-doll organization concept of living beings deduced from studies on evolution of the various apparatuses in mammals, can be applied for the most complex human organ: the central nervous system (CNS).",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Complex computational elements of the CNS are organized according to a “nested” hierarchic criterion; the organization is not permanent and can change dynamically from moment to moment as they carry out a computational task."
+    },
+    {
+      "number": 2,
+      "text": "Echolocation in bats exemplifies adaptation produced by natural selection; a function not produced by natural selection for its current use is exaptation -- feathers might have originally arisen in the context of selection for insulation."
+    },
+    {
+      "number": 3,
+      "text": "From a structural standpoint, consistent with exaptation, the living organism is organized as a complex of “Russian Matryoshka Dolls” -- smaller structures are contained within larger ones in multiple layers."
+    },
+    {
+      "number": 4,
+      "text": "The exaptation concept, and the Russian-doll organization concept of living beings deduced from studies on evolution of the various apparatuses in mammals, can be applied for the most complex human organ: the central nervous system (CNS)."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2020/slot3/varc/q005.json"
+}

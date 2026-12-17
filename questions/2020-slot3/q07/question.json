@@ -1,0 +1,30 @@
+{
+  "id": "2020-s3-q07",
+  "year": 2020,
+  "slot": 3,
+  "number": 7,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. Each one personified a different aspect of good fortune.\n2. The others were versions of popular Buddhist gods, Hindu gods and Daoist gods.\n3. Seven popular Japanese deities, the Shichi Fukujin, were considered to bring good luck and happiness.\n4. Although they were included in the Shinto pantheon, only two of them, Daikoku and Ebisu, were indigenous Japanese gods.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Each one personified a different aspect of good fortune."
+    },
+    {
+      "number": 2,
+      "text": "The others were versions of popular Buddhist gods, Hindu gods and Daoist gods."
+    },
+    {
+      "number": 3,
+      "text": "Seven popular Japanese deities, the Shichi Fukujin, were considered to bring good luck and happiness."
+    },
+    {
+      "number": 4,
+      "text": "Although they were included in the Shinto pantheon, only two of them, Daikoku and Ebisu, were indigenous Japanese gods."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2020/slot3/varc/q007.json"
+}

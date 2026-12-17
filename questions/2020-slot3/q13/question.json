@@ -1,0 +1,30 @@
+{
+  "id": "2020-s3-q13",
+  "year": 2020,
+  "slot": 3,
+  "number": 13,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following, if false, could be seen as supporting the author’s claims?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The huge gap between science and the arts has steadily narrowed over time."
+    },
+    {
+      "id": "2",
+      "text": "The economic crisis was not a failure of collective action to rectify economic problems."
+    },
+    {
+      "id": "3",
+      "text": "Most people are yet to gain any real understanding of the workings of the financial world."
+    },
+    {
+      "id": "4",
+      "text": "The global economic crisis lasted for more than two years."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s3-p2",
+  "from": "past_papers/read/cracku/2020/slot3/varc/q013.json"
+}

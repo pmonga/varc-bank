@@ -1,0 +1,30 @@
+{
+  "id": "2020-s3-q09",
+  "year": 2020,
+  "slot": 3,
+  "number": 9,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following, if true, would be an accurate inference from the first\nsentence of the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The author’s preoccupation with the economic crisis is not less than two years old."
+    },
+    {
+      "id": "2",
+      "text": "The author is preoccupied with the economic crisis because he is being followed."
+    },
+    {
+      "id": "3",
+      "text": "The economic crisis outlasted the author’s preoccupation with it."
+    },
+    {
+      "id": "4",
+      "text": "The author has witnessed many economic crises by travelling a lot for two years"
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s3-p2",
+  "from": "past_papers/read/cracku/2020/slot3/varc/q009.json"
+}
