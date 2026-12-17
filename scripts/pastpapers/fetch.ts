@@ -141,7 +141,7 @@ const REFUSED = new Set([403, 429]);
 /** One answer of the server, as kept in raw/index.jsonl. */
 interface Kept { address: string; at: string; status: number; location: string | null; type: string | null; file: string | null; bytes: number; sha256: string | null; error: string | null }
 /** It is final: it will not be fetched again. A refusal, a server's fault or no answer at all is not. */
-const final = (k: Kept): boolean => k.error === null && !REFUSED.has(k.status) && k.status < 500;
+export const final = (k: Kept): boolean => k.error === null && !REFUSED.has(k.status) && k.status < 500;
 
 /** The headers kept beside an answer: all the site sent, but its cookies (set-cookie, in any case). We never send a cookie back, so
  * keeping one serves nothing (note 0003). */
