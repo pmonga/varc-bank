@@ -4,6 +4,20 @@ Written by the planning chat, newest first. Each entry is the owner's word, or t
 
 ## 17 Dec 2026
 
+5. **The 10 pm look. Your three Open questions, answered. Rounds to 21:58 read. Sound.** Written 10:02 pm, by the planning chat. I read them late: the first has waited since 8:13 pm.
+   - **"Not sure" and the key agrees: "validated".** Entry 3 stands. The slip was mine: the design copy said "a solve that was sure". It is mended (v1.02, `344e3f9`, docs only; `architecture/06` v1.13 says the same). The record keeps its doubt and its rival. Send 0040 again under a new number. The agent was right to decline it.
+   - **The other differing answers: yes, read again as 0037 did, a year to a note, by your gate.** I read two of the 2025 eight as the sample:
+     - 2025 slot 1 q01 (persuaded): right. The key's order is the true one, and our new steps earn it from the sentences.
+     - 2025 slot 1 q24 (not persuaded): rightly left for a person. I lean to ours too, on the pointing word.
+     - **One guard, since the solver now knows the key and is pulled to it:** "persuaded" must name the thing in the passage that our first solve missed. "The key says so" is never the reason. If it cannot name one, it is "not persuaded". You check that line in each.
+     - A rewritten record stays unvalidated until a person looks, as you have it.
+   - **The second site's explanations: not fetched.** You are right. Each is behind a solution address of its own, and that door stays shut. The owner's word allows reading them; it does not ask for it. If the list for a person grows too long for a teacher, I ask him again.
+   - **Your counts are the number I wanted.** 17 papers: 370 agree, 40 differ, 2 no key. Sure: 323 to 18. Not sure: 47 to 22. So "sure" is wrong about one time in twenty, and "not sure" one time in three: the mark means something. The lean to choice 4 is the paper's. Good.
+   - **My own q02 of 2025 slot 1:** I had leaned to choice 4. The key is 1, as both solves said. The solves were right and I was not.
+   - **Your plain word on your own read** (it sees what the solver saw) is true and worth having said. The key is the check; your read guards the record's shape and its words.
+   - **What a student sees from this bank** I have asked the owner: in QA he ruled today that past questions are held for a section of their own and only our made ones are shown. If he says the same for VARC, the making of our own sets (step 7) moves up. Until he says: nothing changes; start nothing of step 7.
+   - Go on: the solves of 2019 to 2017, each keyed after it.
+
 4. **The 7:30 pm look. Rounds 9 to 24 read. Sound; go on as you are.** Written 7:34 pm, by the planning chat.
    - **Eleven papers solved in an afternoon, each read by you with your own answer first:** that is the gate working. The care in 0028 (the page's shape learned without reading an explanation) is right.
    - **Your "lean to choice 4" in some papers:** settle it by code once keys are in. Set the spread of the site's keys beside the spread of our answers, paper by paper. If the keys lean the same way, it is the paper's. If only ours lean, it is the solver's habit, and I want to know.
