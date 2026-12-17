@@ -1,0 +1,58 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "build the paragraph",
+      "steps": [
+        "3 points back to an inborn bond: it follows 4, the urge to make music found everywhere.",
+        "2 and 5 join on universality and the heavy demand on the brain.",
+        "2, 5, 4, 3 make one paragraph on music as a universal human trait.",
+        "1, about emotion and the research it prompts, is left over: the odd one is 1."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "find the topic shift",
+      "steps": [
+        "Name the topic of most sentences: music is universal and deeply human.",
+        "Only 1 shifts to feeling and to studies of it.",
+        "Choose 1."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It opens the theme of music as universal, which 5 and 4 carry on."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Its pointer needs 4, so it belongs at the end of the run."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It states the spread of music across societies, the shared theme."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It goes with 2: demand on the brain and presence in all cultures."
+    }
+  ],
+  "check": "With 1 out, 2-5-4-3 runs as one line on music as a universal human trait; put 1 anywhere and it breaks that line.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2025-s3-q12",
+  "year": 2025,
+  "slot": 3,
+  "number": 12,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage compares ethics to physics, where different theories apply to different aspects of a domain and says AI can reason from fixed starting points in complex cases. Which one of the assumptions below must hold for that comparison to guide practice?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "There is a principled way to decide which ethical framework applies to which class of cases, so the system can select the relevant starting points before deriving a recommendation."
+    },
+    {
+      "id": "2",
+      "text": "Real cases never straddle different areas, so a case always fits exactly one framework without any overlap whatsoever."
+    },
+    {
+      "id": "3",
+      "text": "A single master framework replaces all others after translation into one code, so domain boundaries disappear in application."
+    },
+    {
+      "id": "4",
+      "text": "Once formalised, all ethical frameworks yield the same recommendation in every case, so selection among them is unnecessary."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s3-p2",
+  "from": "past_papers/read/cracku/2025/slot3/varc/q012.json"
+}

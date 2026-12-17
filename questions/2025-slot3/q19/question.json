@@ -1,0 +1,30 @@
+{
+  "id": "2025-s3-q19",
+  "year": 2025,
+  "slot": 3,
+  "number": 19,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the passage, which one of the following is not common to the 1878 Forest Act and the 1982 draft forest act?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Both sparked controversy and debate among the various stakeholders."
+    },
+    {
+      "id": "2",
+      "text": "Both reflect a colonial mindset."
+    },
+    {
+      "id": "3",
+      "text": "Both resulted in large scale deforestation."
+    },
+    {
+      "id": "4",
+      "text": "Both sought to establish the state’s monopoly over forest resources."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s3-p3",
+  "from": "past_papers/read/cracku/2025/slot3/varc/q019.json"
+}

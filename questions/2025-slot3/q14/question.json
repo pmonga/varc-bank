@@ -1,0 +1,34 @@
+{
+  "id": "2025-s3-q14",
+  "year": 2025,
+  "slot": 3,
+  "number": 14,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five jumbled sentences (labelled 1, 2, 3, 4, and 5), related to a topic, are given below. Four of them can be put together to form a coherent paragraph. Identify the odd sentence out and key in the number of that sentence as your answer.\n1. About half of all the oxygen we breathe is made near the surface of the ocean by phytoplankton that photosynthesize just like land-dwelling plants.\n2. A team of scientists that includes Boston University experts has discovered they also produce oxygen on the seafloor.\n3. The research team used deep-sea chambers that land on the seafloor and enclose the seawater, sediment, polymetallic nodules, and living organisms.\n4. The discovery is a surprise considering oxygen is typically created by plants and organisms with help from the sun—not by rocks on the ocean floor.\n5. The deep-sea rocks, called polymetallic nodules, don’t only host a surprising number of sea critters.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "About half of all the oxygen we breathe is made near the surface of the ocean by phytoplankton that photosynthesize just like land-dwelling plants."
+    },
+    {
+      "number": 2,
+      "text": "A team of scientists that includes Boston University experts has discovered they also produce oxygen on the seafloor."
+    },
+    {
+      "number": 3,
+      "text": "The research team used deep-sea chambers that land on the seafloor and enclose the seawater, sediment, polymetallic nodules, and living organisms."
+    },
+    {
+      "number": 4,
+      "text": "The discovery is a surprise considering oxygen is typically created by plants and organisms with help from the sun—not by rocks on the ocean floor."
+    },
+    {
+      "number": 5,
+      "text": "The deep-sea rocks, called polymetallic nodules, don’t only host a surprising number of sea critters."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2025/slot3/varc/q014.json"
+}

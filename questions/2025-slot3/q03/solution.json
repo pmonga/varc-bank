@@ -1,0 +1,52 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "go to the lines",
+      "steps": [
+        "Go to the second paragraph, which says it will explain the distinction.",
+        "Imagination is tied to space, memory to time.",
+        "Choose 4."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "1 sets a true half beside a claim about memory the passage does not make.",
+        "2 is about tribal makers, not the difference itself.",
+        "3 twists the 'racial and sensory' memory of tribal makers into a general rule.",
+        "4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Only the first half is said; memory's place in consciousness is not given as the contrast."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It says what tribal makers lean on, not how the two faculties differ."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Cultivation and race describe tribal practice, not the nature of the two faculties."
+    }
+  ],
+  "check": "Space with images and imagination, time with memory: the paragraph pairs them plainly, and only choice 4 keeps both pairs.",
+  "sure": "sure",
+  "doubt": null
+}

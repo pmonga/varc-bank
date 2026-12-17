@@ -1,0 +1,48 @@
+{
+  "answer": "4312",
+  "ways": [
+    {
+      "name": "fix the pair, then place the rest",
+      "steps": [
+        "3 opens on a pointer to an act just told: it follows 4, where activists made the new name.",
+        "1 asks a writer about the new name and records her refusal: it follows the pair.",
+        "2 gives how few use each name, the new one least: a close that backs the refusal.",
+        "Order: 4312."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "test where the survey goes",
+      "steps": [
+        "4-3 is fixed, and 1 must come after the new name is known.",
+        "Put 2 first: it uses the new name before 4 presents it as newly made.",
+        "Put 2 last: the figures sum up how little the name is used.",
+        "Keep 4312."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2431",
+      "why_wrong": "The survey would name the new term before sentence 4 brings it in as something activists have just devised."
+    }
+  ],
+  "check": "Read 4312: the new name, the objection to its reasoning, a writer's refusal, the numbers showing few use it. Each pointer has its target before it.",
+  "sure": "not sure",
+  "doubt": "The rival is 2431. The survey sentence could open, giving the shares of the older names, so that sentence 4's 'yet another name' has names before it. Our order puts the survey last because it already counts the new name, which sentence 4 introduces as new, and its tiny share caps the refusal in sentence 1."
+}

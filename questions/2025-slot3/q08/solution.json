@@ -1,0 +1,55 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "list the parts, then match",
+      "steps": [
+        "Note the parts: away from sameness, away from waste, toward custom fit, without a high price.",
+        "2 keeps all four.",
+        "1 drops sameness and waste; 3 and 4 distort.",
+        "Choose 2."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out faults",
+      "steps": [
+        "3 says all shoppers, and calls the fast-fashion chains expensive.",
+        "4 says branded clothes are wasteful because dear, a reversed cause.",
+        "1 keeps only price, fit and style.",
+        "2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It leaves out the two main pushes, sameness and waste, and makes cheapness the goal."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It speaks of every shopper and treats the cheap chains as the dear option."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It makes cost the source of waste and drops the wish for fit and individuality."
+    }
+  ],
+  "check": "Choice 2 holds the move away from sameness and waste and the move toward custom fit at a fair price; its one extra word on convenience does not change the point.",
+  "sure": "sure",
+  "doubt": null
+}

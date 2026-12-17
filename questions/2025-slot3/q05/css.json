@@ -1,0 +1,39 @@
+{
+  "asks": "Which choice would not weaken the claim that tribal imagination is dreamlike.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      3,
+      4
+    ],
+    "in_our_words": "The first and fourth paragraphs give the marks of the dreamlike mode: no fixed order of time and space, merged planes, daily life drawn into art; the third gives the ritual of talking with the dead."
+  },
+  "entry_point": "Turn the stem: three choices clash with the dreamlike claim; find the one that fits it or is neutral.",
+  "ways": [
+    "turn the stem, then test each",
+    "find the one that agrees"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Leaving out daily life sounds dreamlike, far from the ordinary."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It is a neutral-sounding fact about structure."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is the most plainly opposed, yet a reader turned around by EXCEPT may keep it."
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

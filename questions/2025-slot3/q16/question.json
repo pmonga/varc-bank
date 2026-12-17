@@ -1,0 +1,30 @@
+{
+  "id": "2025-s3-q16",
+  "year": 2025,
+  "slot": 3,
+  "number": 16,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The given sentence is missing in the paragraph below. Decide where it best fits among the options 1, 2, 3, or 4 indicated in the paragraph.\nSentence: Productivity gains, once expected to feed through to broader living standards, now primarily serve to enhance returns to wealth.\nParagraph: Economists now argue that inequality is no longer a by-product of growth but a condition of it. ____ (1) ____. Unlike wages, wealth reflects not just income but also access to assets, favourable institutional conditions - such as low interest rates - and public policies like low taxes and housing shortages. ____ (2) ____. In other words, wealth depends on political choices in ways that income currently does not. It’s not just the inequality itself that is the issue but the erosion of mechanisms that once constrained it. ____ (3) ____. Wealth and income inequality are linked, but where wages have stagnated and collective bargaining has weakened, capital income - derived from profits, rents and interest - has been boosted by design. ____ (4) ____.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Option 1"
+    },
+    {
+      "id": "2",
+      "text": "Option 4"
+    },
+    {
+      "id": "3",
+      "text": "Option 3"
+    },
+    {
+      "id": "4",
+      "text": "Option 2"
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2025/slot3/varc/q016.json"
+}

@@ -1,0 +1,39 @@
+{
+  "asks": "Which fact would not weaken the passage's account of forest law.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      4
+    ],
+    "in_our_words": "The account: forest dwellers had long claims, the colonial seizure of ownership had little earlier precedent, the forest service rose from railway demand that stripped Indian forests, and German experts were brought in."
+  },
+  "entry_point": "Turn the stem: find the fact that leaves the account standing or even backs it.",
+  "ways": [
+    "turn the stem, then test each",
+    "find the one that agrees"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Climate change is outside the passage, so it may look irrelevant rather than weakening."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It concerns a time the passage only touches on."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Trade with another country seems far from forest law."
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

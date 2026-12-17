@@ -1,0 +1,30 @@
+{
+  "id": "2025-s3-q22",
+  "year": 2025,
+  "slot": 3,
+  "number": 22,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "What does the author wish to communicate by referring to the Hoover and Aswan dams in the first paragraph?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The Colorado and Nile rivers may be seen as thin blue lines on a map."
+    },
+    {
+      "id": "2",
+      "text": "By building dams like the Hoover and Aswan dams, large-scale employers became messianic figures."
+    },
+    {
+      "id": "3",
+      "text": "The designers and builders of these mega-structures were highly charismatic individuals."
+    },
+    {
+      "id": "4",
+      "text": "The drive to control nature is evident not only in mega-infrastructures like the Hoover and Aswan dams, but in smaller dams as well."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s3-p4",
+  "from": "past_papers/read/cracku/2025/slot3/varc/q022.json"
+}

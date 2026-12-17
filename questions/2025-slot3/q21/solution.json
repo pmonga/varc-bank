@@ -1,0 +1,53 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "map, then match",
+      "steps": [
+        "Name each paragraph's key: mega-structures and mastery; sacrifice zone; modernity as a faith; impoundment still winning.",
+        "3 names those four in order.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out details",
+      "steps": [
+        "1 lists side details: algae, a span of years.",
+        "2 holds one key term among minor ones.",
+        "4 holds two keys but ends on a side point.",
+        "3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Toxic algae and a quarter century are details, not arguments."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Contracts and expected life spans are passing points; only sacrifice zone is a key idea."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Alternative energy is a passing cause of slower building, not the last paragraph's point."
+    }
+  ],
+  "check": "Read each term of 3 against its paragraph: each is that paragraph's chief claim, in order.",
+  "sure": "sure",
+  "doubt": null
+}

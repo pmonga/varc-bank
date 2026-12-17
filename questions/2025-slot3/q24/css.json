@@ -1,0 +1,40 @@
+{
+  "asks": "Which statement is not a sound inference from the passage on dams.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "The passage says small dams are not trivial, describes colonial use of dams, questions the return on a vast investment, and notes that building goes on despite opposition and alternatives."
+  },
+  "entry_point": "Turn the stem: three follow; find the one with no support.",
+  "ways": [
+    "find the unsupported",
+    "check each against its paragraph"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Evidence of opposition 'increasing' is a little stronger than the passage's 'some evidence'."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Vacating territory is a stronger phrase than dispossession."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Extremely costly and not justifiable sound strong."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

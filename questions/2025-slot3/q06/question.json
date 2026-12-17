@@ -1,0 +1,30 @@
+{
+  "id": "2025-s3-q06",
+  "year": 2025,
+  "slot": 3,
+  "number": 6,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, and 4) given below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.\n1. When I ask the distinguished LGBTQ activist and writer Cherie Moraga whether she uses Latinx to refer to herself, she tells me, ‘I worked too hard for the “a” in Latina to give it up! I refer to myself as Xicana.’\n2. Of our accumulated ethnic population, only a third use Hispanic to identify themselves, a mere 14 percent use Latino, and less than 2 percent recognize Latinx.\n3. They have done this, although gender in languages is grammatical, not sociological or sexual, and found in linguistic families throughout the world, from French to Russian to Japanese.\n4. More recently, activists seeking to render our name gender neutral, out of respect for our LGBTQ members, have devised yet another name for us: Latinx.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "When I ask the distinguished LGBTQ activist and writer Cherie Moraga whether she uses Latinx to refer to herself, she tells me, ‘I worked too hard for the “a” in Latina to give it up! I refer to myself as Xicana.’"
+    },
+    {
+      "number": 2,
+      "text": "Of our accumulated ethnic population, only a third use Hispanic to identify themselves, a mere 14 percent use Latino, and less than 2 percent recognize Latinx."
+    },
+    {
+      "number": 3,
+      "text": "They have done this, although gender in languages is grammatical, not sociological or sexual, and found in linguistic families throughout the world, from French to Russian to Japanese."
+    },
+    {
+      "number": 4,
+      "text": "More recently, activists seeking to render our name gender neutral, out of respect for our LGBTQ members, have devised yet another name for us: Latinx."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2025/slot3/varc/q006.json"
+}

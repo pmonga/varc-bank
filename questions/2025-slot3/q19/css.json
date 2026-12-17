@@ -1,0 +1,40 @@
+{
+  "asks": "What the colonial forest act and the later draft do not share, by the passage.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "Both met fierce debate; the draft was modelled on the colonial act; both rest on state control of forests; the great loss of forest came from railway building before the colonial act, and the draft never became law."
+  },
+  "entry_point": "Turn the stem: three are common to both; find the one that is not.",
+  "ways": [
+    "test each against both",
+    "spot what neither did"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The colonial act's debate is in the last paragraph and easy to miss."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "A mindset is not stated in so many words."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Monopoly is named only in the third paragraph, about present policy."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "far"
+    }
+  }
+}

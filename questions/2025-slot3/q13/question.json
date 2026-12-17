@@ -1,0 +1,30 @@
+{
+  "id": "2025-s3-q13",
+  "year": 2025,
+  "slot": 3,
+  "number": 13,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following can reasonably be inferred from the passage EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "by analogy with physics, compact postulates can yield broad predictions across incompatible theories and ethics can likewise share structure while continuing to diverge rather than close on a single comprehensive framework."
+    },
+    {
+      "id": "2",
+      "text": "encoding ethics into fixed structures risks stripping away intuition, history, and context and, if that occurs, the depth that enables reflective judgement disappears. So, machines would mirror our limits rather than exceed them."
+    },
+    {
+      "id": "3",
+      "text": "the appeal of an AI judge rests on immunity to bribery, partiality, and fatigue; yet the text questions whether procedural cleanliness amounts to moral understanding without lived context and interpretive depth."
+    },
+    {
+      "id": "4",
+      "text": "with fixed moral starting points and expanding computational resources, the argument forecasts convergence on one ethical system and treats contextual judgement as unnecessary once formal reasoning scales across domains and cultures."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s3-p2",
+  "from": "past_papers/read/cracku/2025/slot3/varc/q013.json"
+}

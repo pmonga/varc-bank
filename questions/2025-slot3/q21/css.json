@@ -1,0 +1,40 @@
+{
+  "asks": "Which set of terms best maps the passage's key arguments.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "One key idea for each paragraph: the urge for mega-structures to master nature, each dam as a sacrifice zone, losses justified by the cult of the modern, and building still tilted toward holding back water."
+  },
+  "entry_point": "Name the key idea of each paragraph, then find the set that names each in order.",
+  "ways": [
+    "map, then match",
+    "strike out details"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Partisan act is a key claim, so the set starts well."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It has one term from each paragraph, like the right set."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Partisan act and democratic choice are real key points."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

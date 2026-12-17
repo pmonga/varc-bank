@@ -1,0 +1,30 @@
+{
+  "id": "2025-s3-q03",
+  "year": 2025,
+  "slot": 3,
+  "number": 3,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "On the basis of the passage, which one of the following explains the main difference between imagination and memory?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Imagination is a genetic gift to humans whereas memory is central to human consciousness."
+    },
+    {
+      "id": "2",
+      "text": "Tribal groups value memory over imagination when it comes to creating art and literature."
+    },
+    {
+      "id": "3",
+      "text": "Imagination needs to be cultivated whereas memory is more intuitive because it is racial and sensory."
+    },
+    {
+      "id": "4",
+      "text": "Imagination helps humans make sense of space while memory helps them understand time."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s3-p1",
+  "from": "past_papers/read/cracku/2025/slot3/varc/q003.json"
+}

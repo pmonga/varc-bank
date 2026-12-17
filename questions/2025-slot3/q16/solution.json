@@ -1,0 +1,56 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the gap that needs it",
+      "steps": [
+        "The first sentence says inequality is a condition of growth; it needs a how.",
+        "The sentence gives it: the fruits of growth go to wealth.",
+        "The next sentence then contrasts wealth with wages, now introduced.",
+        "That is gap 1, choice 1."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "rule out the gaps",
+      "steps": [
+        "Gap 2 would split a sentence from the 'in other words' that restates it.",
+        "Gap 3 would come between the erosion of checks and the sentence that shows how wages and capital split.",
+        "Gap 4 is possible as a close, but the paragraph already closes on design.",
+        "Gap 1 is the best fit: choice 1."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "At gap 4 it repeats what the last sentence has just said about capital income."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "At gap 3 it breaks the step from eroded checks to the split between wages and capital."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "At gap 2 it comes between a sentence and the 'in other words' that restates it."
+    }
+  ],
+  "check": "At gap 1: growth needs inequality, because its gains go to wealth; then wealth set against wages; each step follows.",
+  "sure": "not sure",
+  "doubt": "The rival is 2, which is gap 4. After the closing point that capital income was boosted by design while wages stalled, the sentence reads well as the summing up: gains go to wealth, not living standards. Gap 3 is also arguable, as an example of an eroded check. Our answer rests on gap 1 linking growth in the first sentence to wealth in the second."
+}

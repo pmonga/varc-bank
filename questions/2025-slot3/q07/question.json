@@ -1,0 +1,34 @@
+{
+  "id": "2025-s3-q07",
+  "year": 2025,
+  "slot": 3,
+  "number": 7,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five jumbled sentences (labelled 1, 2, 3, 4, and 5), related to a topic, are given below. Four of them can be put together to form a coherent paragraph. Identify the odd sentence out and key in the number of that sentence as your answer.\n1. The profound emotional impact of music has inspired ongoing research into its relationship with emotions.\n2. Music is a universal phenomenon that utilizes a myriad brain resources.\n3. This inherent connection to musical expression is deeply intertwined with human identity and experience.\n4. The proclivity to create and appreciate music is ubiquitous among humans, permeating daily life across diverse societies.\n5. Engaging with music is among the most cognitively demanding tasks a human can undergo, and it is identified across cultures.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "The profound emotional impact of music has inspired ongoing research into its relationship with emotions."
+    },
+    {
+      "number": 2,
+      "text": "Music is a universal phenomenon that utilizes a myriad brain resources."
+    },
+    {
+      "number": 3,
+      "text": "This inherent connection to musical expression is deeply intertwined with human identity and experience."
+    },
+    {
+      "number": 4,
+      "text": "The proclivity to create and appreciate music is ubiquitous among humans, permeating daily life across diverse societies."
+    },
+    {
+      "number": 5,
+      "text": "Engaging with music is among the most cognitively demanding tasks a human can undergo, and it is identified across cultures."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2025/slot3/varc/q007.json"
+}

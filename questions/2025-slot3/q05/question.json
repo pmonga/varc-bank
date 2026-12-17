@@ -1,0 +1,30 @@
+{
+  "id": "2025-s3-q05",
+  "year": 2025,
+  "slot": 3,
+  "number": 5,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following, if true, would weaken the passage’s claims about the hallucinatory tribal imagination EXCEPT that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "tribal art excludes the depiction of the mundane reality of everyday life and objects."
+    },
+    {
+      "id": "2",
+      "text": "tribal narratives exhibit a chronological beginning, middle, and end."
+    },
+    {
+      "id": "3",
+      "text": "tribal stories depict the natural world in accordance with rational scientific knowledge."
+    },
+    {
+      "id": "4",
+      "text": "shamanic rituals involving conversing with the dead often feature in tribal stories."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s3-p1",
+  "from": "past_papers/read/cracku/2025/slot3/varc/q005.json"
+}

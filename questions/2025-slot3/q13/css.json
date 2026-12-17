@@ -1,0 +1,40 @@
+{
+  "asks": "Which statement cannot be inferred from the passage.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "in_our_words": "The opening gives the appeal of an impartial judge; the second paragraph warns of lost depth; the fourth and fifth show many theories sharing a structure while diverging."
+  },
+  "entry_point": "Turn the stem: three follow; find the one that goes against the passage.",
+  "ways": [
+    "find the reversal",
+    "check each against its paragraph"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Its long wording about predictions across incompatible theories looks like overreach."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Its last clause about limits comes from an earlier part of the paragraph, so it looks stitched."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Bribery and fatigue are not named in the passage."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

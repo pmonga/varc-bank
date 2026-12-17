@@ -1,0 +1,30 @@
+{
+  "id": "2025-s3-q17",
+  "year": 2025,
+  "slot": 3,
+  "number": 17,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following best encapsulates the reason for the “raging controversy” developing into a “larger controversy”?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The 1982 draft forest act replicated colonial measures of control and regulation of forest resources."
+    },
+    {
+      "id": "2",
+      "text": "The 1982 draft forest act was unjustifiably defended by forest officials in the face of bitter opposition by grassroots organisations."
+    },
+    {
+      "id": "3",
+      "text": "The 1982 draft forest act violated the rights of tribals and peasants who lived in and around forest areas."
+    },
+    {
+      "id": "4",
+      "text": "The 1982 draft forest act further enabled the commercial exploitation of forest resources by the forest bureaucracy."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s3-p3",
+  "from": "past_papers/read/cracku/2025/slot3/varc/q017.json"
+}

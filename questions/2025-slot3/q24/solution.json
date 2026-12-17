@@ -1,0 +1,54 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find the unsupported",
+      "steps": [
+        "Restate: find the one the passage does not back.",
+        "2 says small dams are safer; the passage only says they draw less notice and are not trivial.",
+        "Choose 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "check each against its paragraph",
+      "steps": [
+        "1: the last paragraph.",
+        "3: the second paragraph on colonial dispossession.",
+        "4: the third paragraph on the vast sum and doubtful return.",
+        "2 has no home. Choose 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The last paragraph says opposition and alternatives slowed building, yet much continues."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The second paragraph says dams were used to dispossess Indigenous people."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The third paragraph questions whether a two-trillion-dollar outlay has paid back fairly."
+    }
+  ],
+  "check": "Nothing in the passage compares the safety of small and large dams; the phrase on small dams only says they matter.",
+  "sure": "sure",
+  "doubt": null
+}

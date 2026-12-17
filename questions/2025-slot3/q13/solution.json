@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the reversal",
+      "steps": [
+        "Restate: find the one the passage does not support.",
+        "4 says the argument predicts one ethical system and drops context.",
+        "The passage keeps many theories and warns that context matters. Choose 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "check each against its paragraph",
+      "steps": [
+        "1 matches the fourth and fifth paragraphs.",
+        "2 matches the second paragraph.",
+        "3 matches the opening appeal and the second paragraph's doubt.",
+        "4 has no home. Choose 4."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It follows: shared structure from postulates, with theories that still diverge."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It follows from the second paragraph's warning about encoding ethics."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It follows in substance from the opening appeal and the doubt that comes after."
+    }
+  ],
+  "check": "The passage never forecasts a single ethics; it stresses divergence and the worth of context. Choice 4 says the reverse.",
+  "sure": "sure",
+  "doubt": null
+}

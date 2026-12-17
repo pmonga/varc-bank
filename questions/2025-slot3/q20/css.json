@@ -1,0 +1,37 @@
+{
+  "asks": "Which reform of forest policy has not yet happened.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "The third paragraph says the state has stopped treating forests as revenue and stopped clear-felling, but will not hand degraded forest to people and communities to replant."
+  },
+  "entry_point": "The third paragraph, where reforms made and refused are listed.",
+  "ways": [
+    "go to the lines",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The state's monopoly is in the same sentence as the reform not made."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Stopping deforestation is the officials' aim in the first paragraph."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Ecology is named in the paragraph."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

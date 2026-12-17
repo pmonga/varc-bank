@@ -1,0 +1,30 @@
+{
+  "id": "2025-s3-q01",
+  "year": 2025,
+  "slot": 3,
+  "number": 1,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, and 4) given below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.\n1. The effigy of a candidate establishes a personal link between him and the voters; the candidate does not only offer a programme for judgement, he suggests a physical climate, a set of daily choices expressed in a morphology, a way of dressing, a posture.\n2. Some candidates for Parliament adorn their electoral prospectus with a portrait; this presupposes that photography has a power to convert which must be analysed.\n3. Inasmuch as photography is an ellipse of language and a condensation of an ‘ineffable’ social whole, it constitutes an anti-intellectual weapon and tends to spirit away ‘politics’ (that is to say a body of problems and solutions) to the advantage of a 'manner of being', a socio-moral status.\n4. Photography tends to restore the paternalistic nature of elections, whose elitist essence has been disrupted by proportional representation and the rule of parties (the Right seems to use it more than the Left).",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "The effigy of a candidate establishes a personal link between him and the voters; the candidate does not only offer a programme for judgement, he suggests a physical climate, a set of daily choices expressed in a morphology, a way of dressing, a posture."
+    },
+    {
+      "number": 2,
+      "text": "Some candidates for Parliament adorn their electoral prospectus with a portrait; this presupposes that photography has a power to convert which must be analysed."
+    },
+    {
+      "number": 3,
+      "text": "Inasmuch as photography is an ellipse of language and a condensation of an ‘ineffable’ social whole, it constitutes an anti-intellectual weapon and tends to spirit away ‘politics’ (that is to say a body of problems and solutions) to the advantage of a 'manner of being', a socio-moral status."
+    },
+    {
+      "number": 4,
+      "text": "Photography tends to restore the paternalistic nature of elections, whose elitist essence has been disrupted by proportional representation and the rule of parties (the Right seems to use it more than the Left)."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2025/slot3/varc/q001.json"
+}

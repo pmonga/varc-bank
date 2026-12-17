@@ -1,0 +1,54 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "map, then match",
+      "steps": [
+        "Map the run: appeal, doubt and loss of depth, axioms that machines can follow, many theories as in physics.",
+        "3 follows every step, and keeps the plural theories.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out twists",
+      "steps": [
+        "1 makes the passage reject formal methods and ban machines: too strong.",
+        "2 says codes keep nuance and that ethics will unite: both reversed.",
+        "4 says copying human judgement is progress: the passage doubts that.",
+        "3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage raises doubts; it does not reject formal methods or rule machines out in every case."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It reverses the warning about lost nuance and invents a forecast of one unified theory."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It makes copying human judgement a gain, which the passage treats as a risk."
+    }
+  ],
+  "check": "Each clause of 3 has a home: opening appeal, second paragraph's warning, third paragraph's axioms, fourth and fifth paragraphs' plural theories.",
+  "sure": "sure",
+  "doubt": null
+}

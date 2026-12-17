@@ -1,0 +1,37 @@
+{
+  "asks": "Which described policy comes closest to the opposite of the passage's utilitarian view.",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "The third paragraph gives utilitarianism as acting to maximise total wellbeing, judging acts by their effect on total happiness."
+  },
+  "entry_point": "Take the passage's sense: maximise the total good, judged by outcomes. Then read each choice for what it does, not the label it wears.",
+  "ways": [
+    "read the content, not the label",
+    "find the one consistent opposite"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The word non-egoist sounds like a contrast with self-interest views."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Exceptionless rules whatever the outcome is the textbook opposite of consequences."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Deontological ethics is the usual named rival of utilitarianism."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "very near"
+    }
+  }
+}

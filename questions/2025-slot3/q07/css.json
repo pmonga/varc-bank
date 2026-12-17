@@ -1,0 +1,41 @@
+{
+  "asks": "Which of five sentences on music does not belong with the other four.",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences speak of music as found in every culture and as using much of the brain, and one on the inborn bond with music; one alone turns to research on music and feeling."
+  },
+  "entry_point": "Find the pair that must sit together: the pointer in 3 needs the inborn urge of 4.",
+  "ways": [
+    "build the paragraph",
+    "find the topic shift"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It reads like a separate science point about the brain."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It opens on a pointer and could seem to dangle."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It repeats the universality of 2, and might look redundant."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "It is about thinking effort, a new note beside the others."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "far"
+    }
+  }
+}

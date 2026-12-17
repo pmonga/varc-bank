@@ -1,0 +1,37 @@
+{
+  "asks": "Where a sentence on productivity gains serving wealth fits in a paragraph on inequality.",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph says inequality now drives growth; wealth, unlike wages, rests on assets and policy; in other words on politics; the checks on it have eroded; capital income rose by design as wages stalled."
+  },
+  "entry_point": "The sentence brings in wealth; the second sentence of the paragraph speaks of wealth against wages as if already introduced.",
+  "ways": [
+    "find the gap that needs it",
+    "rule out the gaps"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "A broad claim about who gains reads like a conclusion."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Its 'once expected' echoes the 'once constrained' just before the gap."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It follows the talk of wealth and policy."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "very near"
+    }
+  }
+}

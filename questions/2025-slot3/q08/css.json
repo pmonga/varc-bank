@@ -1,0 +1,37 @@
+{
+  "asks": "The best summary of a short passage on why shoppers go back to the tailor.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph gives three reasons a careful Indian shopper returns to the tailor: escape from sameness, unease at the waste of fast fashion, and wish for fit and making to order at a fair price."
+  },
+  "entry_point": "Hold the three reasons and the price point; test each summary for all of them.",
+  "ways": [
+    "list the parts, then match",
+    "strike out faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Price, fit and style are all in the passage, so it reads as faithful."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It names the chains the passage names."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Waste and a return to the tailor are both there."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

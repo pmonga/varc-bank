@@ -1,0 +1,37 @@
+{
+  "asks": "Why, by the passage, tribal people worship their forebears.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "The third paragraph says tribal people, having given up on mastering land, sought mastery over time, and that the ritual of speaking with forebears shows this urge."
+  },
+  "entry_point": "The third paragraph, where the ritual is named.",
+  "ways": [
+    "go to the lines",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The objects are named in the very sentence on worship."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It sits beside the ritual in the same paragraph and also concerns memory."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The paragraph speaks of domination, so the word looks right."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

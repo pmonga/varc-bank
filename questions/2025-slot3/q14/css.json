@@ -1,0 +1,41 @@
+{
+  "asks": "Which of five sentences on oxygen in the ocean does not belong with the other four.",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The five sentences: oxygen from plankton at the surface, a team finding oxygen made on the seafloor, the team's method, the surprise of rocks making oxygen, and the rocks named as hosts of sea life."
+  },
+  "entry_point": "Find the fixed pair: the rocks that do not only host life (5) must be followed by what else they do (2).",
+  "ways": [
+    "build the core, then the frame",
+    "ask what each adds"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is about plankton, not rocks, and 4 repeats its point about sunlight."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Its 'they' seems unclear at first sight."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It could be read as a comment outside the report."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "It mentions sea creatures, a side matter."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "very near"
+    }
+  }
+}
