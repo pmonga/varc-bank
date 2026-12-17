@@ -10,10 +10,13 @@
  * chooses nothing: the paper is refused, each such question listed, and nothing of the paper is written.
  *
  * Then "validated", by code, only where rule 9 (a) of check-records.ts holds and the key is the 2iim key: the record is "solved", its
- * solve is "sure", its key agrees, and its review holds no entry "re-solved after the key was read". Such a record takes status
- * "validated", one review entry { by: "code", note, what: "the 2iim key agrees with a sure solve", on }, updated = the day, and its
- * version raised by one. A not sure solve that agrees, and a solve that differs, stay "solved", with only their key changed. A key taken
- * from the read file, with no key file, is filled as before 0036 (key and updated) and validates nothing.
+ * key agrees, and its review holds no entry "re-solved after the key was read". Such a record takes status "validated", one review
+ * entry { by: "code", note, what, on }, updated = the day, and its version raised by one. what is "the 2iim key agrees with a sure
+ * solve" for a sure solve and, from note 0053 (from-owner.md entry 3; the design copy v1.02, section 1), "the 2iim key agrees with a
+ * not-sure solve; its doubt is kept" for a not sure one: its solution, with its doubt and its rival, is not touched. From note 0053 on,
+ * every key run (--paper or --all) validates a not sure solve that agrees in the same way. A solve that differs stays "solved", with
+ * only its key changed. A record already "validated" is not touched again. A key taken from the read file, with no key file, is filled
+ * as before 0036 (key and updated) and validates nothing.
  *
  * A record whose review holds "re-solved after the key was read" (note 0043): its answer may have changed since its key was filled, so
  * its key is written again by rule 4, agrees_with_ours by code from the new answer. Its status is never changed (it stays "solved"; only
@@ -34,6 +37,7 @@ import { keyedPapers } from "./key-compare.js";
 import { KEY_FROM_2IIM, RESOLVED_AFTER_KEY, keyOf, parsePaper, passagesDir, qDir, qid, questionsDir, readJson, readKeyFile, readPaper, toJson, type Paper } from "./records.js";
 
 export const VALIDATED_WHAT = "the 2iim key agrees with a sure solve";
+export const VALIDATED_NOT_SURE_WHAT = "the 2iim key agrees with a not-sure solve; its doubt is kept";
 export interface KeyOptions extends Paper { today?: string; note?: string }
 export interface KeyCounts { questions: number; with_key: number; from_2iim: number; agrees: number; differs: number; validated: number; validated_now: number; not_sure_agrees: number; re_solved: number }
 export interface KeyResult { code: 0 | 1; problems: string[]; clashes: string[]; counts: KeyCounts }
@@ -78,9 +82,9 @@ export function fillKey(o: KeyOptions): KeyResult {
       if (resolved) { m.updated = day; m.version = m.version + 1; } // note 0043: the key follows a re-solved answer
       else if (key.from !== KEY_FROM_2IIM) m.updated = day; // as before note 0036
     }
-    if (key.from === KEY_FROM_2IIM && key.agrees_with_ours === true && sol.sure === "sure" && m.status === "solved" && !resolved) {
+    if (key.from === KEY_FROM_2IIM && key.agrees_with_ours === true && (sol.sure === "sure" || sol.sure === "not sure") && m.status === "solved" && !resolved) {
       m.status = "validated";
-      m.review.push({ by: "code", note, what: VALIDATED_WHAT, on: day });
+      m.review.push({ by: "code", note, what: sol.sure === "sure" ? VALIDATED_WHAT : VALIDATED_NOT_SURE_WHAT, on: day });
       m.updated = day;
       m.version = m.version + 1;
       counts.validated_now++;
