@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:31.247Z",
+ "year": 2023,
+ "slot": 2,
+ "section": "varc",
+ "number": 12,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nHeatwaves are becoming longer, frequent and intense due to climate change. The impacts of extreme heat are unevenly experienced; with older people and young children, those with pre-existing medical conditions and on low incomes significantly more vulnerable. Adaptation to heatwaves is a significant public policy concern. Research conducted among at-risk people in the UK reveals that even vulnerable people do not perceive themselves as at risk of extreme heat; therefore, early warnings of extreme heat events do not perform as intended. This suggests that understanding how extreme heat is narrated is very important. The news media play a central role in this process and can help warn people about the potential danger, as well as about impacts on infrastructure and society.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</strong></p>\n<p>Heatwaves are becoming longer, frequent and intense due to climate change. The impacts of extreme heat are unevenly experienced; with older people and young children, those with pre-existing medical conditions and on low incomes significantly more vulnerable. Adaptation to heatwaves is a significant public policy concern. Research conducted among at-risk people in the UK reveals that even vulnerable people do not perceive themselves as at risk of extreme heat; therefore, early warnings of extreme heat events do not perform as intended. This suggests that understanding how extreme heat is narrated is very important. The news media play a central role in this process and can help warn people about the potential danger, as well as about impacts on infrastructure and society.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Protection from heat waves is important but current reports and public policies seem ineffective.",
+   "html": "<p>Protection from heat waves is important but current reports and public policies seem ineffective.</p>"
+  },
+  {
+   "id": "2",
+   "text": "People are vulnerable to heatwaves caused due to climate change, measures taken are ineffective.",
+   "html": "<p>People are vulnerable to heatwaves caused due to climate change, measures taken are ineffective.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Heatwaves pose an enormous risk; the media plays a pivotal role in alerting people to this danger.",
+   "html": "<p>Heatwaves pose an enormous risk; the media plays a pivotal role in alerting people to this danger.</p>"
+  },
+  {
+   "id": "4",
+   "text": "News stories help in warning about heatwaves, but they have to become more effective.",
+   "html": "<p>News stories help in warning about heatwaves, but they have to become more effective.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

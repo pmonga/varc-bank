@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:23.368Z",
+ "year": 2020,
+ "slot": 2,
+ "section": "varc",
+ "number": 13,
+ "kind": "choices",
+ "text": "Which one of the following statements, if true, could be an accurate inference from the first paragraph of the passage?",
+ "html": "\n            \n                <div><p>Which one of the following statements, if true, could be an accurate inference from the first paragraph of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The author has reservations about the consequences of renewable energy systems",
+   "html": "<p>The author has reservations about the consequences of renewable energy systems</p>"
+  },
+  {
+   "id": "2",
+   "text": "The author has reservations about the consequences of non-renewable energy systems.",
+   "html": "<p>The author has reservations about the consequences of non-renewable energy systems.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The author does not think renewable energy systems can be as efficient as non-renewable energy systems.",
+   "html": "<p>The author does not think renewable energy systems can be as efficient as non-renewable energy systems.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The author’s only reservation is about the profitability of renewable energy systems.",
+   "html": "<p>The author’s only reservation is about the profitability of renewable energy systems.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s2-p2",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:07.944Z",
+ "year": 2025,
+ "slot": 1,
+ "section": "varc",
+ "number": 9,
+ "kind": "choices",
+ "text": "According to the incentive or moral hazard argument, which one of the designs below is most consistent with the claim that some inequality can raise growth?",
+ "html": "\n            \n                <div><p>According to the incentive or moral hazard argument, which one of the designs below is most consistent with the claim that some inequality can raise growth?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Pay rewards on verifiable performance for highly productive workers.",
+   "html": "<p>Pay rewards on verifiable performance for highly productive workers.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Rents protected by market power that enlarge top incomes without linking pay to results",
+   "html": "<p>Rents protected by market power that enlarge top incomes without linking pay to results</p>"
+  },
+  {
+   "id": "3",
+   "text": "Wages are determined by tenure rather than output to ensure equity.",
+   "html": "<p>Wages are determined by tenure rather than output to ensure equity.</p>"
+  },
+  {
+   "id": "4",
+   "text": "A regime that concentrates stock ownership in relation to corporate governance.",
+   "html": "<p>A regime that concentrates stock ownership in relation to corporate governance.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s1-p2",
+ "direction": null,
+ "pictures": []
+}

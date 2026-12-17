@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:23.368Z",
+ "year": 2020,
+ "slot": 2,
+ "section": "varc",
+ "number": 20,
+ "kind": "choices",
+ "text": "The author ascribes the rise in piracy today to all of the following factors EXCEPT:",
+ "html": "\n            \n                <div><p>The author ascribes the rise in piracy today to all of the following factors EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "decreased surveillance of the high seas.",
+   "html": "<p>decreased surveillance of the high seas.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the high rewards via ransoms for successful piracy attempts.",
+   "html": "<p>the high rewards via ransoms for successful piracy attempts.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the growth in international shipping with globalisation.",
+   "html": "<p>the growth in international shipping with globalisation.</p>"
+  },
+  {
+   "id": "4",
+   "text": "colonialism’s disruption of historic ties among countries.",
+   "html": "<p>colonialism’s disruption of historic ties among countries.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s2-p3",
+ "direction": null,
+ "pictures": []
+}

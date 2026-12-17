@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 14,
+ "kind": "choices",
+ "text": "The main conclusion of the passage is that the new technology has",
+ "html": "\n            \n                <div><p>The main conclusion of the passage is that the new technology has</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "some advantages, but these are outweighed by its disadvantages.",
+   "html": "<p>some advantages, but these are outweighed by its disadvantages.</p>"
+  },
+  {
+   "id": "2",
+   "text": "so far not proved as successful as the printing press in opening people's minds.",
+   "html": "<p>so far not proved as successful as the printing press in opening people's minds.</p>"
+  },
+  {
+   "id": "3",
+   "text": "been disappointing because it has changed society too rapidly.",
+   "html": "<p>been disappointing because it has changed society too rapidly.</p>"
+  },
+  {
+   "id": "4",
+   "text": "been more wasteful than the printing press because people spend more time daydreaming or surfing.",
+   "html": "<p>been more wasteful than the printing press because people spend more time daydreaming or surfing.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p2",
+ "direction": null,
+ "pictures": []
+}

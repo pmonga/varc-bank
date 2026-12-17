@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:31.284Z",
+ "year": 2020,
+ "slot": 3,
+ "section": "varc",
+ "number": 3,
+ "kind": "choices",
+ "text": "The author claims that Silicon Valley tech companies have tried to “confuse the public” by:",
+ "html": "\n            \n                <div><p>The author claims that Silicon Valley tech companies have tried to “confuse the public” by:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "pushing for greater privacy while working with advertisement-support platforms to mine data.",
+   "html": "<p>pushing for greater privacy while working with advertisement-support platforms to mine data.</p>"
+  },
+  {
+   "id": "2",
+   "text": "concealing the findings of psychologists and neuroscientists on screen-time use from the public.",
+   "html": "<p>concealing the findings of psychologists and neuroscientists on screen-time use from the public.</p>"
+  },
+  {
+   "id": "3",
+   "text": "developing new work-efficiency programmes while lobbying for the “right to disconnect” bill.",
+   "html": "<p>developing new work-efficiency programmes while lobbying for the “right to disconnect” bill.</p>"
+  },
+  {
+   "id": "4",
+   "text": "promoting screen time in public schools while opting for a screen-free education for their own children.",
+   "html": "<p>promoting screen time in public schools while opting for a screen-free education for their own children.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s3-p1",
+ "direction": null,
+ "pictures": []
+}

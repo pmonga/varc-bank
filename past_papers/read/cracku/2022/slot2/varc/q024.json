@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:11.044Z",
+ "year": 2022,
+ "slot": 2,
+ "section": "varc",
+ "number": 24,
+ "kind": "choices",
+ "text": "Which one of the following statements, if true, would weaken the author’s claim that humans are musicking creatures?",
+ "html": "\n            \n                <div><p>Which one of the following statements, if true, would weaken the author’s claim that humans are musicking creatures?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Nonmusical capacities are of far greater consequence to human survival than the capacity for music.",
+   "html": "<p>Nonmusical capacities are of far greater consequence to human survival than the capacity for music.</p>"
+  },
+  {
+   "id": "2",
+   "text": "From a cognitive and psychological vantage, musicking arises from unconscious dispositions, not conscious ones.",
+   "html": "<p>From a cognitive and psychological vantage, musicking arises from unconscious dispositions, not conscious ones.</p>"
+  },
+  {
+   "id": "3",
+   "text": "As musicking is neither language-like nor symbol-like, it is a much older form of expression.",
+   "html": "<p>As musicking is neither language-like nor symbol-like, it is a much older form of expression.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Musical capacities are primarily socio-cultural, which explains the wide diversity of musical forms.",
+   "html": "<p>Musical capacities are primarily socio-cultural, which explains the wide diversity of musical forms.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s2-p4",
+ "direction": null,
+ "pictures": []
+}

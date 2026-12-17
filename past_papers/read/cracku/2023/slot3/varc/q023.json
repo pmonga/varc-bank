@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:38.147Z",
+ "year": 2023,
+ "slot": 3,
+ "section": "varc",
+ "number": 23,
+ "kind": "choices",
+ "text": "All of the following can be inferred from the reviewer’s discussion of “The Nutmeg’s Curse”, EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following can be inferred from the reviewer’s discussion of “The Nutmeg’s Curse”, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the history of climate change is deeply intertwined with the history of colonialism.",
+   "html": "<p>the history of climate change is deeply intertwined with the history of colonialism.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the contemporary dominant perception of nature and the environment was put in place by processes of colonialism.",
+   "html": "<p>the contemporary dominant perception of nature and the environment was put in place by processes of colonialism.</p>"
+  },
+  {
+   "id": "3",
+   "text": "environmental preservation policy makers can learn a lot from non-European and/or pre-colonial societies.",
+   "html": "<p>environmental preservation policy makers can learn a lot from non-European and/or pre-colonial societies.</p>"
+  },
+  {
+   "id": "4",
+   "text": "academic discourses have always served the function of raising awareness about environmental preservation.",
+   "html": "<p>academic discourses have always served the function of raising awareness about environmental preservation.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s3-p4",
+ "direction": null,
+ "pictures": []
+}

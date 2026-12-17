@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 10,
+ "kind": "choices",
+ "text": "Which of the following can be responsible for Emperor Penguins losing body heat?",
+ "html": "\n            \n                <div><p>Which of the following can be responsible for Emperor Penguins losing body heat?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Food metabolism.",
+   "html": "<p>Food metabolism.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Plumage.",
+   "html": "<p>Plumage.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Reproduction process.",
+   "html": "<p>Reproduction process.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Thermal convection.",
+   "html": "<p>Thermal convection.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p2",
+ "direction": null,
+ "pictures": []
+}

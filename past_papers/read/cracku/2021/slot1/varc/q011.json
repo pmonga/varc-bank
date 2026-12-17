@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:40.895Z",
+ "year": 2021,
+ "slot": 1,
+ "section": "varc",
+ "number": 11,
+ "kind": "choices",
+ "text": "Following from the passage, which one of the following may be seen as a characteristic of a utopian society?",
+ "html": "\n            \n                <div><p>Following from the passage, which one of the following may be seen as a characteristic of a utopian society?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "A society without any laws to restrain one’s individuality.",
+   "html": "<p>A society without any laws to restrain one’s individuality.</p>"
+  },
+  {
+   "id": "2",
+   "text": "A society where public power is earned through merit rather than through privilege.",
+   "html": "<p>A society where public power is earned through merit rather than through privilege.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Institutional surveillance of every individual to ensure his/her security and welfare.",
+   "html": "<p>Institutional surveillance of every individual to ensure his/her security and welfare.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The regulation of homogeneity through promoting competitive heterogeneity.",
+   "html": "<p>The regulation of homogeneity through promoting competitive heterogeneity.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s1-p3",
+ "direction": null,
+ "pictures": []
+}

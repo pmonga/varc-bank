@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:16.602Z",
+ "year": 2020,
+ "slot": 1,
+ "section": "varc",
+ "number": 25,
+ "kind": "choices",
+ "text": "From the passage it can be inferred that the call pulse rate of male northern elephant seals in the southern rookeries was faster because:",
+ "html": "\n            \n                <div><p>From the passage it can be inferred that the call pulse rate of male northern elephant seals in the southern rookeries was faster because:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the male northern elephant seals of Isla Guadalupe with faster call pulse rates might have been the original settlers of the southern rookeries.",
+   "html": "<p>the male northern elephant seals of Isla Guadalupe with faster call pulse rates might have been the original settlers of the southern rookeries.</p>"
+  },
+  {
+   "id": "2",
+   "text": "a large number of male northern elephant seals migrated from the southern rookeries to Año Nuevo Island in the early 1970s.",
+   "html": "<p>a large number of male northern elephant seals migrated from the southern rookeries to Año Nuevo Island in the early 1970s.</p>"
+  },
+  {
+   "id": "3",
+   "text": "a large number of male northern elephant seals from Año Nuevo Island might have migrated to the southern rookeries to recolonise them.",
+   "html": "<p>a large number of male northern elephant seals from Año Nuevo Island might have migrated to the southern rookeries to recolonise them.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the calls of male northern elephant seals in the southern rookeries have more sophisticated structures, containing doublets and triplets.",
+   "html": "<p>the calls of male northern elephant seals in the southern rookeries have more sophisticated structures, containing doublets and triplets.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s1-p4",
+ "direction": null,
+ "pictures": []
+}

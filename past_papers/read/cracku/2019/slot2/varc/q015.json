@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:09.531Z",
+ "year": 2019,
+ "slot": 2,
+ "section": "varc",
+ "number": 15,
+ "kind": "choices",
+ "text": "The “dilemma” mentioned in the passage refers to:",
+ "html": "\n            \n                <div><p>The “dilemma” mentioned in the passage refers to:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "keeping government agencies in the largest city with good infrastructure or moving them to a remote area with few amenities.",
+   "html": "<p>keeping government agencies in the largest city with good infrastructure or moving them to a remote area with few amenities.</p>"
+  },
+  {
+   "id": "2",
+   "text": "relocating government agencies to boost growth in remote areas with poor amenities or to relatively larger cities with good amenities.",
+   "html": "<p>relocating government agencies to boost growth in remote areas with poor amenities or to relatively larger cities with good amenities.</p>"
+  },
+  {
+   "id": "3",
+   "text": "encouraging private enterprises to relocate to smaller towns or not incentivising them in order to keep government costs in those towns low.",
+   "html": "<p>encouraging private enterprises to relocate to smaller towns or not incentivising them in order to keep government costs in those towns low.</p>"
+  },
+  {
+   "id": "4",
+   "text": "concentrating on decongesting large cities or focusing on boosting employment in relatively larger cities.",
+   "html": "<p>concentrating on decongesting large cities or focusing on boosting employment in relatively larger cities.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s2-p3",
+ "direction": null,
+ "pictures": []
+}

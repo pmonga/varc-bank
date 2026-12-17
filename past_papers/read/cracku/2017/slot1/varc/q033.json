@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 33,
+ "kind": "choices",
+ "text": "The author feels that the Games place a burden on the host city for all of the following reasons EXCEPT that",
+ "html": "\n            \n                <div><p>The author feels that the Games place a burden on the host city for all of the following reasons EXCEPT that</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "they divert scarce urban land from more productive uses.",
+   "html": "<p>they divert scarce urban land from more productive uses.</p>"
+  },
+  {
+   "id": "2",
+   "text": "they involve the demolition of residential structures to accommodate sports facilities and infrastructure.",
+   "html": "<p>they involve the demolition of residential structures to accommodate sports facilities and infrastructure.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the finances used to fund the Games could be better used for other purposes.",
+   "html": "<p>the finances used to fund the Games could be better used for other purposes.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the influx of visitors during the Games places a huge strain on the urban infrastructure.",
+   "html": "<p>the influx of visitors during the Games places a huge strain on the urban infrastructure.<br></p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p5",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:14.514Z",
+ "year": 2025,
+ "slot": 2,
+ "section": "varc",
+ "number": 2,
+ "kind": "choices",
+ "text": "Which one of the following best explains why the “apparent inefficiency” is “unavoidable”?",
+ "html": "\n            \n                <div><p>Which one of the following best explains why the “apparent inefficiency” is “unavoidable”?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The caves have poor and inconsistent availability of food and nutrition for Mexican tetra cavefish.",
+   "html": "<p>The caves have poor and inconsistent availability of food and nutrition for Mexican tetra cavefish.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The lack of light in the caves kills the eye cells in the developing Mexican tetra cavefish embryo.",
+   "html": "<p>The lack of light in the caves kills the eye cells in the developing Mexican tetra cavefish embryo.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The inefficiency resulting from eyelessness is compensated by enhancements like more tastebuds in Mexican tetra cavefish.",
+   "html": "<p>The inefficiency resulting from eyelessness is compensated by enhancements like more tastebuds in Mexican tetra cavefish.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Mexican tetra cavefish are similar to non-cave-dwelling variants in their early stages of development.",
+   "html": "<p>Mexican tetra cavefish are similar to non-cave-dwelling variants in their early stages of development.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s2-p1",
+ "direction": null,
+ "pictures": []
+}

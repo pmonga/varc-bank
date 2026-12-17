@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:04.644Z",
+ "year": 2022,
+ "slot": 1,
+ "section": "varc",
+ "number": 4,
+ "kind": "choices",
+ "text": "Which one of the following scenarios is unlikely to follow from the arguments in the passage?",
+ "html": "\n            \n                <div><p>Which one of the following scenarios is unlikely to follow from the arguments in the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "A 17th-century British painter would have no problem adding personal touches when restoring an ancient Roman painting.",
+   "html": "<p>A 17th-century British painter would have no problem adding personal touches when restoring an ancient Roman painting.</p>"
+  },
+  {
+   "id": "2",
+   "text": "A 20th-century Japanese Buddhist monk would value a reconstructed shrine as the original.",
+   "html": "<p>A 20th-century Japanese Buddhist monk would value a reconstructed shrine as the original.</p>"
+  },
+  {
+   "id": "3",
+   "text": "A 17th-century French artist who adhered to a Christian worldview would need to be completely true to the original intent of a painting when restoring it.",
+   "html": "<p>A 17th-century French artist who adhered to a Christian worldview would need to be completely true to the original intent of a painting when restoring it.</p>"
+  },
+  {
+   "id": "4",
+   "text": "A 21st-century Christian scientist is likely to oppose cloning because of his philosophical orientation.",
+   "html": "<p>A 21st-century Christian scientist is likely to oppose cloning because of his philosophical orientation.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s1-p1",
+ "direction": null,
+ "pictures": []
+}

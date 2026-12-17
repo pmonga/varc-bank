@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:31.247Z",
+ "year": 2023,
+ "slot": 2,
+ "section": "varc",
+ "number": 4,
+ "kind": "choices",
+ "text": "All of the following describe the “common-sense view” of history, EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following describe the “common-sense view” of history, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "real history can be found in ancient engravings and archival documents.",
+   "html": "<p>real history can be found in ancient engravings and archival documents.</p>"
+  },
+  {
+   "id": "2",
+   "text": "only the positivist methods can lead to credible historical knowledge.",
+   "html": "<p>only the positivist methods can lead to credible historical knowledge.</p>"
+  },
+  {
+   "id": "3",
+   "text": "history is like science: a selective system of cognitive orientations to reality.",
+   "html": "<p>history is like science: a selective system of cognitive orientations to reality.</p>"
+  },
+  {
+   "id": "4",
+   "text": "history can be objective like the sciences if it is derived from historical facts.",
+   "html": "<p>history can be objective like the sciences if it is derived from historical facts.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s2-p1",
+ "direction": null,
+ "pictures": []
+}

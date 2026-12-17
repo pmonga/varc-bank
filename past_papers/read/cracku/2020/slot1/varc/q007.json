@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:16.602Z",
+ "year": 2020,
+ "slot": 1,
+ "section": "varc",
+ "number": 7,
+ "kind": "choices",
+ "text": "All of the following statements can be inferred from the passage EXCEPT that:",
+ "html": "\n            \n                <div><p>All of the following statements can be inferred from the passage EXCEPT that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "sentences do not always have to be complete.",
+   "html": "<p>sentences do not always have to be complete.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the subject-predicate relation is the same as the noun-verb relation.",
+   "html": "<p>the subject-predicate relation is the same as the noun-verb relation.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the primary purpose of grammar is to ensure that sentences remain simple.",
+   "html": "<p>the primary purpose of grammar is to ensure that sentences remain simple.</p>"
+  },
+  {
+   "id": "4",
+   "text": "“Grammar Police” is a metaphor for critics who focus on linguistic rules.",
+   "html": "<p>“Grammar Police” is a metaphor for critics who focus on linguistic rules.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s1-p1",
+ "direction": null,
+ "pictures": []
+}

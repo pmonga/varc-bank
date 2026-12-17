@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:01.077Z",
+ "year": 2024,
+ "slot": 3,
+ "section": "varc",
+ "number": 1,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nHumans have managed to tweak the underlying biology of various plants and animals to produce high-tech crops and microbes. But regulating these entities is complicated, as the framework of policies and procedures are outdated and not flexible enough to adapt to emerging technology. The question is whether regulation will ever be able to keep up with human innovation, to regulate living things, which are apt to be unpredictable and unique; to capture all the potential risks when new biological entities are introduced, or when they pass on variations of their genes?",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</strong></p>\n<p>Humans have managed to tweak the underlying biology of various plants and animals to produce high-tech crops and microbes. But regulating these entities is complicated, as the framework of policies and procedures are outdated and not flexible enough to adapt to emerging technology. The question is whether regulation will ever be able to keep up with human innovation, to regulate living things, which are apt to be unpredictable and unique; to capture all the potential risks when new biological entities are introduced, or when they pass on variations of their genes?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The mercurial nature of biological entities calls for scientists to shape the regulations governing emerging technology, with regular calibration to handle variations in the field.",
+   "html": "<p>The mercurial nature of biological entities calls for scientists to shape the regulations governing emerging technology, with regular calibration to handle variations in the field.</p>"
+  },
+  {
+   "id": "2",
+   "text": "A new framework of rules and procedures for regulating the most recent research emerging from biotechnology is urgently needed, to keep up with this rapidly changing discipline.",
+   "html": "<p>A new framework of rules and procedures for regulating the most recent research emerging from biotechnology is urgently needed, to keep up with this rapidly changing discipline.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Current regulation of biotechnology is outdated, but it is debatable if we can create a framework, imaginative and flexible, to cover all contingencies in this fast-changing area.",
+   "html": "<p>Current regulation of biotechnology is outdated, but it is debatable if we can create a framework, imaginative and flexible, to cover all contingencies in this fast-changing area.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The problem with formulating regulation for innovation in the scientific arena it that it is impossible to imagine the outcomes or risks related to the outcomes of all the research.",
+   "html": "<p>The problem with formulating regulation for innovation in the scientific arena it that it is impossible to imagine the outcomes or risks related to the outcomes of all the research.</p>"
+  }
+ ],
+ "key": "3",
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

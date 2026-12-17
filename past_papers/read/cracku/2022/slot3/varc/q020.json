@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:18.088Z",
+ "year": 2022,
+ "slot": 3,
+ "section": "varc",
+ "number": 20,
+ "kind": "choices",
+ "text": "It can be inferred that in the Utrecht University experiment, one group of people was“aimlessly clicking around” because:",
+ "html": "\n            \n                <div><p>It can be inferred that in the Utrecht University experiment, one group of people was“aimlessly clicking around” because:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "they did not have the skill-set to address complicated tasks.",
+   "html": "<p>they did not have the skill-set to address complicated tasks.</p>"
+  },
+  {
+   "id": "2",
+   "text": "they were hoping that the software would help carry out the tasks.",
+   "html": "<p>they were hoping that the software would help carry out the tasks.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the other group was carrying out the tasks more efficiently.",
+   "html": "<p>the other group was carrying out the tasks more efficiently.</p>"
+  },
+  {
+   "id": "4",
+   "text": "they wanted to avoid making mistakes.",
+   "html": "<p>they wanted to avoid making mistakes.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s3-p4",
+ "direction": null,
+ "pictures": []
+}

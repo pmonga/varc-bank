@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 29,
+ "kind": "choices",
+ "text": "In the last paragraph, the author uses the example of “Residents of upscale residential developments” to illustrate the:",
+ "html": "\n            \n                <div><p>In the last paragraph, the author uses the example of “Residents of upscale residential developments” to illustrate the:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "manner in which environments are designed to minimise the social exclusion of their clientele.",
+   "html": "<p>manner in which environments are designed to minimise the social exclusion of their clientele.</p>"
+  },
+  {
+   "id": "2",
+   "text": "introduction of nationalist projects by such elites to produce a sense of dread or topophobia.",
+   "html": "<p>introduction of nationalist projects by such elites to produce a sense of dread or topophobia.</p>"
+  },
+  {
+   "id": "3",
+   "text": "social exclusivism practised by such residents in order to enforce a sense of racial or class superiority.",
+   "html": "<p>social exclusivism practised by such residents in order to enforce a sense of racial or class superiority.</p>"
+  },
+  {
+   "id": "4",
+   "text": "sensitive response to race and class problems in upscale residential developments.",
+   "html": "<p>sensitive response to race and class problems in upscale residential developments.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p5",
+ "direction": null,
+ "pictures": []
+}

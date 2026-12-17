@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:16.602Z",
+ "year": 2020,
+ "slot": 1,
+ "section": "varc",
+ "number": 6,
+ "kind": "choices",
+ "text": "Which one of the following quotes best captures the main concern of the passage?",
+ "html": "\n            \n                <div><p>Which one of the following quotes best captures the main concern of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "“The telling clause here is Unless he is certain of doing well.”",
+   "html": "<p>“The telling clause here is Unless he is certain of doing well.”</p>"
+  },
+  {
+   "id": "2",
+   "text": "“Bad grammar produces bad sentences.”",
+   "html": "<p>“Bad grammar produces bad sentences.”</p>"
+  },
+  {
+   "id": "3",
+   "text": "“Strunk and White caution against too many simple sentences in a row, but simple sentences provide a path you can follow when you fear getting lost in the tangles of rhetoric . . .”",
+   "html": "<p>“Strunk and White caution against too many simple sentences in a row, but simple sentences provide a path you can follow when you fear getting lost in the tangles of rhetoric . . .”</p>"
+  },
+  {
+   "id": "4",
+   "text": "“Nouns and verbs are the two indispensable parts of writing. Without one of each, no group of words can be a sentence . . .”",
+   "html": "<p>“Nouns and verbs are the two indispensable parts of writing. Without one of each, no group of words can be a sentence . . .”</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s1-p1",
+ "direction": null,
+ "pictures": []
+}

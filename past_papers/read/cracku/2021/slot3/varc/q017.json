@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:57.843Z",
+ "year": 2021,
+ "slot": 3,
+ "section": "varc",
+ "number": 17,
+ "kind": "choices",
+ "text": "Which one of the following statements, if true, would be the most direct extension of the arguments in the passage?",
+ "html": "\n            \n                <div><p>Which one of the following statements, if true, would be the most direct extension of the arguments in the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Sentinel robots will be used in warfare to cause large-scale destructive mutations amongst civilians.",
+   "html": "<p>Sentinel robots will be used in warfare to cause large-scale destructive mutations amongst civilians.</p>"
+  },
+  {
+   "id": "2",
+   "text": "X-Men may be created by injecting people with mutant nano-gels that will respond to the brain’s magnetic field.",
+   "html": "<p>X-Men may be created by injecting people with mutant nano-gels that will respond to the brain’s magnetic field.</p>"
+  },
+  {
+   "id": "3",
+   "text": "In the future, robots will be used to search and destroy diseases even in the deepest recesses of the human body.",
+   "html": "<p>In the future, robots will be used to search and destroy diseases even in the deepest recesses of the human body.</p>"
+  },
+  {
+   "id": "4",
+   "text": "1-centimetre blobs of gel that have nano-robots in them will be used to send messages.",
+   "html": "<p>1-centimetre blobs of gel that have nano-robots in them will be used to send messages.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s3-p3",
+ "direction": null,
+ "pictures": []
+}

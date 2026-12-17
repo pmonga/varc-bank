@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:21.614Z",
+ "year": 2025,
+ "slot": 3,
+ "section": "varc",
+ "number": 19,
+ "kind": "choices",
+ "text": "According to the passage, which one of the following is not common to the 1878 Forest Act and the 1982 draft forest act?",
+ "html": "\n            \n                <div><p>According to the passage, which one of the following is not common to the 1878 Forest Act and the 1982 draft forest act?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Both sparked controversy and debate among the various stakeholders.",
+   "html": "<p>Both sparked controversy and debate among the various stakeholders.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Both reflect a colonial mindset.",
+   "html": "<p>Both reflect a colonial mindset.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Both resulted in large scale deforestation.",
+   "html": "<p>Both resulted in large scale deforestation.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Both sought to establish the state’s monopoly over forest resources.",
+   "html": "<p>Both sought to establish the state’s monopoly over forest resources.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s3-p3",
+ "direction": null,
+ "pictures": []
+}

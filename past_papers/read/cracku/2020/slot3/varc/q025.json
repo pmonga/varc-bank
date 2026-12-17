@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:31.284Z",
+ "year": 2020,
+ "slot": 3,
+ "section": "varc",
+ "number": 25,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nBrown et al. (2001) suggest that ‘metabolic theory may provide a conceptual foundation for much of ecology just as genetic theory provides a foundation for much of evolutionary biology’. One of the successes of genetic theory is the diversity of theoretical approaches and models that have been developed and applied. A Web of Science (v. 5.9. Thomson Reuters) search on genetic* + theor* + evol* identifies more than 12000 publications between 2005 and 2012. Considering only the 10 most-cited papers within this 12000 publication set, genetic theory can be seen to focus on genome dynamics, phylogenetic inference, game theory and the regulation of gene expression. There is no one fundamental genetic equation, but rather a wide array of genetic models, ranging from simple to complex, with differing inputs and outputs, and divergent areas of application, loosely connected to each other through the shared conceptual foundation of heritable variation.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</strong></p>\n<p>Brown et al. (2001) suggest that ‘metabolic theory may provide a conceptual foundation for much of ecology just as genetic theory provides a foundation for much of evolutionary biology’. One of the successes of genetic theory is the diversity of theoretical approaches and models that have been developed and applied. A Web of Science (v. 5.9. Thomson Reuters) search on genetic* + theor* + evol* identifies more than 12000 publications between 2005 and 2012. Considering only the 10 most-cited papers within this 12000 publication set, genetic theory can be seen to focus on genome dynamics, phylogenetic inference, game theory and the regulation of gene expression. There is no one fundamental genetic equation, but rather a wide array of genetic models, ranging from simple to complex, with differing inputs and outputs, and divergent areas of application, loosely connected to each other through the shared conceptual foundation of heritable variation.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Genetic theory has evolved to spawn a wide range of theoretical models and applications but Metabolic theory need not evolve in a similar manner in the field of ecology",
+   "html": "<p>Genetic theory has evolved to spawn a wide range of theoretical models and applications but Metabolic theory need not evolve in a similar manner in the field of ecology</p>"
+  },
+  {
+   "id": "2",
+   "text": "Genetic theory has a wide range of theoretical approaches and application and is foundational to evolutionary biology and Metabolic theory has the potential to do the same for ecology",
+   "html": "<p>Genetic theory has a wide range of theoretical approaches and application and is foundational to evolutionary biology and Metabolic theory has the potential to do the same for ecology</p>"
+  },
+  {
+   "id": "3",
+   "text": "Genetic theory has a wide range of theoretical approaches and applications and Metabolic theory must have the same in the field of ecology",
+   "html": "<p>Genetic theory has a wide range of theoretical approaches and applications and Metabolic theory must have the same in the field of ecology</p>"
+  },
+  {
+   "id": "4",
+   "text": "Genetic theory provides an example of how a range of theoretical approaches and applications can make a theory successful.",
+   "html": "<p>Genetic theory provides an example of how a range of theoretical approaches and applications can make a theory successful.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

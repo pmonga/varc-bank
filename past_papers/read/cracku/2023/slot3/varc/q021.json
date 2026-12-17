@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:38.147Z",
+ "year": 2023,
+ "slot": 3,
+ "section": "varc",
+ "number": 21,
+ "kind": "choices",
+ "text": "On the basis of information in the passage, which one of the following is NOT a reason for the failure of policies seeking to address climate change?",
+ "html": "\n            \n                <div><p>On the basis of information in the passage, which one of the following is NOT a reason for the failure of policies seeking to address climate change?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The greed of organisations benefiting from non-renewable energy resources.",
+   "html": "<p>The greed of organisations benefiting from non-renewable energy resources.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The global dominance of oil economies and international politics built around it.",
+   "html": "<p>The global dominance of oil economies and international politics built around it.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The marginalised status of non-European ways of looking at nature and the environment.",
+   "html": "<p>The marginalised status of non-European ways of looking at nature and the environment.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The decentralised characteristic of renewable energy resources like solar power.",
+   "html": "<p>The decentralised characteristic of renewable energy resources like solar power.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s3-p4",
+ "direction": null,
+ "pictures": []
+}

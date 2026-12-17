@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:44.800Z",
+ "year": 2024,
+ "slot": 1,
+ "section": "varc",
+ "number": 21,
+ "kind": "choices",
+ "text": "Which one of the following options does NOT represent the characteristics of the western barred bandicoot?",
+ "html": "\n            \n                <div><p>Which one of the following options does NOT represent the characteristics of the western barred bandicoot?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Shallow diggers having an elongated muzzle",
+   "html": "<p>Shallow diggers having an elongated muzzle</p>"
+  },
+  {
+   "id": "2",
+   "text": "Smallest black striped marsupial that uses camouflage and dig",
+   "html": "<p>Smallest black striped marsupial that uses camouflage and dig</p>"
+  },
+  {
+   "id": "3",
+   "text": "Look of a rat but with a baby pouch and a slender snout",
+   "html": "<p>Look of a rat but with a baby pouch and a slender snout</p>"
+  },
+  {
+   "id": "4",
+   "text": "Long thin nose, black striped back, pouch for joeys",
+   "html": "<p>Long thin nose, black striped back, pouch for joeys</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s1-p4",
+ "direction": null,
+ "pictures": []
+}

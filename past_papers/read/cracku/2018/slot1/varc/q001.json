@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 1,
+ "kind": "choices",
+ "text": "The passage given below is followed by four summaries. Choose the option that best captures the author’s position.\nThe conceptualization of landscape as a geometric object first occurred in Europe and is historically related to the European conceptualization of the organism, particularly the human body, as a geometric object with parts having a rational, three-dimensional organization and integration. The European idea of landscape appeared before the science of landscape emerged, and it is no coincidence that Renaissance artists such as Leonardo da Vinci, who studied the structure of the human body, also facilitated an understanding of the structure of landscape. Landscape which had been a subordinate background to religious or historical narratives, became an independent genre or subject of art by the end of sixteenth century or the beginning of the seventeenth century.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four summaries. Choose the option that best captures the author’s position.</strong></p>\n<p>The conceptualization of landscape as a geometric object first occurred in Europe and is historically related to the European conceptualization of the organism, particularly the human body, as a geometric object with parts having a rational, three-dimensional organization and integration. The European idea of landscape appeared before the science of landscape emerged, and it is no coincidence that Renaissance artists such as Leonardo da Vinci, who studied the structure of the human body, also facilitated an understanding of the structure of landscape. Landscape which had been a subordinate background to religious or historical narratives, became an independent genre or subject of art by the end of sixteenth century or the beginning of the seventeenth century.<br></p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The three-dimensional understanding of the organism in Europe led to a similar approach towards the understanding of landscape.",
+   "html": "<p>The three-dimensional understanding of the organism in Europe led to a similar approach towards the understanding of landscape.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Landscape became a major subject of art at the turn of the sixteenth century.",
+   "html": "<p>Landscape became a major subject of art at the turn of the sixteenth century.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The study of landscape as an independent genre was aided by the Renaissance artists.",
+   "html": "<p>The study of landscape as an independent genre was aided by the Renaissance artists.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The Renaissance artists were responsible for the study of landscape as a subject of art.",
+   "html": "<p>The Renaissance artists were responsible for the study of landscape as a subject of art.</p>"
+  }
+ ],
+ "key": "3",
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

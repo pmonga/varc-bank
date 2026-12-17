@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:24.468Z",
+ "year": 2023,
+ "slot": 1,
+ "section": "varc",
+ "number": 19,
+ "kind": "choices",
+ "text": "Which one of the following has NOT contributed to the growing wolf population in Lozère?",
+ "html": "\n            \n                <div><p>Which one of the following has NOT contributed to the growing wolf population in Lozère?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "A decline in the rural population of Lozère.",
+   "html": "<p>A decline in the rural population of Lozère.</p>"
+  },
+  {
+   "id": "2",
+   "text": "An increase in woodlands and forest cover in Lozère.",
+   "html": "<p>An increase in woodlands and forest cover in Lozère.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The shutting down of the royal office of the Luparii.",
+   "html": "<p>The shutting down of the royal office of the Luparii.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The granting of a protected status to wolves in Europe.",
+   "html": "<p>The granting of a protected status to wolves in Europe.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s1-p4",
+ "direction": null,
+ "pictures": []
+}

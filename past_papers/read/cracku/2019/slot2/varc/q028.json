@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:09.531Z",
+ "year": 2019,
+ "slot": 2,
+ "section": "varc",
+ "number": 28,
+ "kind": "choices",
+ "text": "Which of the following observations is a valid conclusion to draw from the author’s statement that “the logical structure of endogenous change does not apply here. Here transformation agendas attack as an external force”?",
+ "html": "\n            \n                <div><p>Which of the following observations is a valid conclusion to draw from the author’s statement that “the logical structure of endogenous change does not apply here. Here transformation agendas attack as an external force”?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Colonised societies cannot be changed through logic; they need to be transformed with external force.",
+   "html": "<p>Colonised societies cannot be changed through logic; they need to be transformed with external force.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The transformation of Indian society did not happen organically, but was forced by colonial agendas.",
+   "html": "<p>The transformation of Indian society did not happen organically, but was forced by colonial agendas.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The endogenous logic of colonialism can only bring change if it attacks and transforms external forces.",
+   "html": "<p>The endogenous logic of colonialism can only bring change if it attacks and transforms external forces.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Indian society is not endogamous; it is more accurately characterised as aggressively exogamous.",
+   "html": "<p>Indian society is not endogamous; it is more accurately characterised as aggressively exogamous.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s2-p5",
+ "direction": null,
+ "pictures": []
+}

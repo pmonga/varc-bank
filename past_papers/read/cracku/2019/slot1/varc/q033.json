@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 33,
+ "kind": "choices",
+ "text": "Which of the following statements, if true, could be seen as not contradicting the arguments in the passage?",
+ "html": "\n            \n                <div><p>Which of the following statements, if true, could be seen as not contradicting the arguments in the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "New Urbanism succeeded in those designs where architects collaborated with their clients.",
+   "html": "<p>New Urbanism succeeded in those designs where architects collaborated with their clients.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Generally speaking, in a given culture, the ties of the people to their environment vary little in significance or intensity.",
+   "html": "<p>Generally speaking, in a given culture, the ties of the people to their environment vary little in significance or intensity.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The most important, even fundamental, response to our environment is our tactile and olfactory response.",
+   "html": "<p>The most important, even fundamental, response to our environment is our tactile and olfactory response.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Patriotism, usually seen as a positive feeling, is presented by the author as a darker form of topophilia.",
+   "html": "<p>Patriotism, usually seen as a positive feeling, is presented by the author as a darker form of topophilia.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p5",
+ "direction": null,
+ "pictures": []
+}

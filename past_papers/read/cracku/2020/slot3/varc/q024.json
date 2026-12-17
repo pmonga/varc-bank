@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:31.284Z",
+ "year": 2020,
+ "slot": 3,
+ "section": "varc",
+ "number": 24,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nAesthetic political representation urges us to realize that ‘the representative has autonomy with regard to the people represented’ but autonomy then is not an excuse to abandon one’s responsibility. Aesthetic autonomy requires cultivation of ‘disinterestedness’ on the part of actors which is not indifference. To have disinterestedness, that is, to have comportment towards the beautiful that is devoid of all ulterior references to use - requires a kind of aesthetic commitment; it is the liberation of ourselves for the release of what has proper worth only in itself.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</strong></p>\n<p>Aesthetic political representation urges us to realize that ‘the representative has autonomy with regard to the people represented’ but autonomy then is not an excuse to abandon one’s responsibility. Aesthetic autonomy requires cultivation of ‘disinterestedness’ on the part of actors which is not indifference. To have disinterestedness, that is, to have comportment towards the beautiful that is devoid of all ulterior references to use - requires a kind of aesthetic commitment; it is the liberation of ourselves for the release of what has proper worth only in itself.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Aesthetic political representation advocates autonomy for the representatives manifested through disinterestedness which itself is different from indifference.",
+   "html": "<p>Aesthetic political representation advocates autonomy for the representatives manifested through disinterestedness which itself is different from indifference.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Aesthetic political representation advocates autonomy for the representatives drawing from disinterestedness, which itself is different from indifference.",
+   "html": "<p>Aesthetic political representation advocates autonomy for the representatives drawing from disinterestedness, which itself is different from indifference.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Disinterestedness is different from indifference as the former means a non-subjective evaluation of things which is what constitutes aesthetic political representation",
+   "html": "<p>Disinterestedness is different from indifference as the former means a non-subjective evaluation of things which is what constitutes aesthetic political representation</p>"
+  },
+  {
+   "id": "4",
+   "text": "Disinterestedness, as distinct from indifference, is the basis of political representation.",
+   "html": "<p>Disinterestedness, as distinct from indifference, is the basis of political representation.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

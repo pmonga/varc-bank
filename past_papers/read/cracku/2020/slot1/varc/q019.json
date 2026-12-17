@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:16.602Z",
+ "year": 2020,
+ "slot": 1,
+ "section": "varc",
+ "number": 19,
+ "kind": "choices",
+ "text": "Of the following sets of concepts, identify the set that is conceptually closest to the concerns of the passage.",
+ "html": "\n            \n                <div><p>Of the following sets of concepts, identify the set that is conceptually closest to the concerns of the passage.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Anarchism, State, Individual, Freedom.",
+   "html": "<p>Anarchism, State, Individual, Freedom.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Revolution, State, Strike, Egoism.",
+   "html": "<p>Revolution, State, Strike, Egoism.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Revolution, State, Protection, Liberals.",
+   "html": "<p>Revolution, State, Protection, Liberals.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Anarchism, Betrayal, Power, State.",
+   "html": "<p>Anarchism, Betrayal, Power, State.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s1-p3",
+ "direction": null,
+ "pictures": []
+}

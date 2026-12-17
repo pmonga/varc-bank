@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 19,
+ "kind": "choices",
+ "text": "All of the following are causes for plurality and diversity within the British folk tradition EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following are causes for plurality and diversity within the British folk tradition EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "that British folk continues to have traces of pagan influence from the dark ages.",
+   "html": "<p>that British folk continues to have traces of pagan influence from the dark ages.</p>"
+  },
+  {
+   "id": "2",
+   "text": "paradoxically, folk forms are both popular and unpopular.",
+   "html": "<p>paradoxically, folk forms are both popular and unpopular.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the fluidity of folk forms owing to their history of oral mode of transmission.",
+   "html": "<p>the fluidity of folk forms owing to their history of oral mode of transmission.</p>"
+  },
+  {
+   "id": "4",
+   "text": "that British folk forms can be traced to the remote past of the country.",
+   "html": "<p>that British folk forms can be traced to the remote past of the country.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p3",
+ "direction": null,
+ "pictures": []
+}

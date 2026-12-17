@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:49.120Z",
+ "year": 2021,
+ "slot": 2,
+ "section": "varc",
+ "number": 7,
+ "kind": "choices",
+ "text": "The author lists all of the following as reasons for the decline or disappearance of a language EXCEPT:",
+ "html": "\n            \n                <div><p>The author lists all of the following as reasons for the decline or disappearance of a language EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "a catastrophic event that entirely eliminates a people and their culture.",
+   "html": "<p>a catastrophic event that entirely eliminates a people and their culture.</p>"
+  },
+  {
+   "id": "2",
+   "text": "governments promoting certain languages over others.",
+   "html": "<p>governments promoting certain languages over others.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the focus on only a few languages as a result of widespread internet use.",
+   "html": "<p>the focus on only a few languages as a result of widespread internet use.</p>"
+  },
+  {
+   "id": "4",
+   "text": "people shifting away from their own language to study or work in another language.",
+   "html": "<p>people shifting away from their own language to study or work in another language.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s2-p2",
+ "direction": null,
+ "pictures": []
+}

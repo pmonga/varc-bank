@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:14.514Z",
+ "year": 2025,
+ "slot": 2,
+ "section": "varc",
+ "number": 13,
+ "kind": "choices",
+ "text": "None of the following statements, if true, contradicts the arguments in the passage EXCEPT:",
+ "html": "\n            \n                <div><p>None of the following statements, if true, contradicts the arguments in the passage EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "some scientific instruments may be classified as both receptive and interventional in their functions.",
+   "html": "<p>some scientific instruments may be classified as both receptive and interventional in their functions.</p>"
+  },
+  {
+   "id": "2",
+   "text": "because of the relatively recent entry of computational machinery in mathematics, the field is only now beginning to develop a scientific culture.",
+   "html": "<p>because of the relatively recent entry of computational machinery in mathematics, the field is only now beginning to develop a scientific culture.</p>"
+  },
+  {
+   "id": "3",
+   "text": "like telescopy, microscopy has also sought to move beyond the visible spectrum to be able to detect objects that are invisible in that spectrum.",
+   "html": "<p>like telescopy, microscopy has also sought to move beyond the visible spectrum to be able to detect objects that are invisible in that spectrum.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Isaac Newton’s discovery of gravity was accomplished without the help of instruments.",
+   "html": "<p>Isaac Newton’s discovery of gravity was accomplished without the help of instruments.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s2-p3",
+ "direction": null,
+ "pictures": []
+}

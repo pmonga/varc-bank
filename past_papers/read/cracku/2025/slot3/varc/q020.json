@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:21.614Z",
+ "year": 2025,
+ "slot": 3,
+ "section": "varc",
+ "number": 20,
+ "kind": "choices",
+ "text": "According to the passage, which one of the following reforms is yet to happen in India’s forest policies?",
+ "html": "\n            \n                <div><p>According to the passage, which one of the following reforms is yet to happen in India’s forest policies?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Recognising the state’s claim to forest land use.",
+   "html": "<p>Recognising the state’s claim to forest land use.</p>"
+  },
+  {
+   "id": "2",
+   "text": "A ban on deforestation.",
+   "html": "<p>A ban on deforestation.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Recognising the significance of forests to ecology.",
+   "html": "<p>Recognising the significance of forests to ecology.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Involving local people in cultivating forests.",
+   "html": "<p>Involving local people in cultivating forests.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s3-p3",
+ "direction": null,
+ "pictures": []
+}

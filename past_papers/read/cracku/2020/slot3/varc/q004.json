@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:31.284Z",
+ "year": 2020,
+ "slot": 3,
+ "section": "varc",
+ "number": 4,
+ "kind": "choices",
+ "text": "The author is least likely to agree with the view that the increase in screen-time is fuelled by the fact that:",
+ "html": "\n            \n                <div><p>The author is least likely to agree with the view that the increase in screen-time is fuelled by the fact that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "screens provide social contact in an increasingly isolating world",
+   "html": "<p>screens provide social contact in an increasingly isolating world</p>"
+  },
+  {
+   "id": "2",
+   "text": "there is a growth in computer-based teaching in public schools",
+   "html": "<p>there is a growth in computer-based teaching in public schools</p>"
+  },
+  {
+   "id": "3",
+   "text": "some workers face punitive action if they are not online",
+   "html": "<p>some workers face punitive action if they are not online</p>"
+  },
+  {
+   "id": "4",
+   "text": "with falling costs, people are streaming more content on their devices",
+   "html": "<p>with falling costs, people are streaming more content on their devices</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s3-p1",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 4,
+ "kind": "choices",
+ "text": "The author calls the mall an ecosystem unto itself because",
+ "html": "\n            \n                <div><p>The author calls the mall an ecosystem unto itself because</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "people of all ages and from all walks of life went there.",
+   "html": "<p>people of all ages and from all walks of life went there.</p>"
+  },
+  {
+   "id": "2",
+   "text": "people could shop as well as eat in one place.",
+   "html": "<p>people could shop as well as eat in one place.</p>"
+  },
+  {
+   "id": "3",
+   "text": "it was a commercial space as well as a gathering place.",
+   "html": "<p>it was a commercial space as well as a gathering place.</p>"
+  },
+  {
+   "id": "4",
+   "text": "it sold things that were needed as well as those that were not.",
+   "html": "<p>it sold things that were needed as well as those that were not.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p1",
+ "direction": null,
+ "pictures": []
+}

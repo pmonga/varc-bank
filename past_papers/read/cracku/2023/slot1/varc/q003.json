@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:24.468Z",
+ "year": 2023,
+ "slot": 1,
+ "section": "varc",
+ "number": 3,
+ "kind": "choices",
+ "text": "All of the following statements, if true, would weaken the passage’s claim about the relationship between mainstream English-language fiction and Indian Ocean novels EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following statements, if true, would weaken the passage’s claim about the relationship between mainstream English-language fiction and Indian Ocean novels EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the depiction of Africa in most Indian Ocean novels is driven by a postcolonial nostalgia for an idyllic past",
+   "html": "<p>the depiction of Africa in most Indian Ocean novels is driven by a postcolonial nostalgia for an idyllic past</p>"
+  },
+  {
+   "id": "2",
+   "text": "the depiction of Africa in most Indian Ocean novels is driven by an Orientalist imagination of its cultural crudeness.",
+   "html": "<p>the depiction of Africa in most Indian Ocean novels is driven by an Orientalist imagination of its cultural crudeness.</p>"
+  },
+  {
+   "id": "3",
+   "text": "very few mainstream English-language novels have historically been set in American and European metropolitan centres.",
+   "html": "<p>very few mainstream English-language novels have historically been set in American and European metropolitan centres.</p>"
+  },
+  {
+   "id": "4",
+   "text": "most mainstream English-language novels have historically privileged the Christian, white, male experience of travel and adventure.",
+   "html": "<p>most mainstream English-language novels have historically privileged the Christian, white, male experience of travel and adventure.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s1-p1",
+ "direction": null,
+ "pictures": []
+}

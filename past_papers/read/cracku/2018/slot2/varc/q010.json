@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:55.634Z",
+ "year": 2018,
+ "slot": 2,
+ "section": "varc",
+ "number": 10,
+ "kind": "choices",
+ "text": "Which one of the following makes the author eliminate convergent evolution as a probable explanation for why white-lipped grove snails are found in Ireland and the Pyrenees?",
+ "html": "\n            \n                <div><p>Which one of the following makes the author eliminate convergent evolution as a probable explanation for why white-lipped grove snails are found in Ireland and the Pyrenees?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The coincidental evolution of similar traits (white-lipped shell) in the grove snails of Ireland and the Pyrenees.",
+   "html": "<p>The coincidental evolution of similar traits (white-lipped shell) in the grove snails of Ireland and the Pyrenees.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The absence of genetic variation between white-lipped grove snails of Ireland and the Pyrenees.",
+   "html": "<p>The absence of genetic variation between white-lipped grove snails of Ireland and the Pyrenees.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The absence of genetic similarities between white-lipped grove snails of Ireland and snails from other parts of Europe, especially Britain.",
+   "html": "<p>The absence of genetic similarities between white-lipped grove snails of Ireland and snails from other parts of Europe, especially Britain.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The distinct lineage of white-lipped grove snails found specifically in Ireland and the Pyrenees.",
+   "html": "<p>The distinct lineage of white-lipped grove snails found specifically in Ireland and the Pyrenees.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s2-p2",
+ "direction": null,
+ "pictures": []
+}

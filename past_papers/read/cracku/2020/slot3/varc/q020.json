@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:31.284Z",
+ "year": 2020,
+ "slot": 3,
+ "section": "varc",
+ "number": 20,
+ "kind": "choices",
+ "text": "According to the passage, the “collapse of civilisations” is viewed by Bregman as:",
+ "html": "\n            \n                <div><p>According to the passage, the “collapse of civilisations” is viewed by Bregman as:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "a time that enables changes in societies and cultures.",
+   "html": "<p>a time that enables changes in societies and cultures.</p>"
+  },
+  {
+   "id": "2",
+   "text": "a sign of regression in society’s trajectory.",
+   "html": "<p>a sign of regression in society’s trajectory.</p>"
+  },
+  {
+   "id": "3",
+   "text": "resulting from a breakdown in the veneer of human nature.",
+   "html": "<p>resulting from a breakdown in the veneer of human nature.</p>"
+  },
+  {
+   "id": "4",
+   "text": "a temporary phase which can be rectified by social action.",
+   "html": "<p>a temporary phase which can be rectified by social action.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s3-p4",
+ "direction": null,
+ "pictures": []
+}

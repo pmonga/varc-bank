@@ -20,6 +20,10 @@
  * explanation, video, hints or own words: read.ts reads only the question's fields. `--dry`: robots.txt only, and the list of what
  * would be fetched, in dry-run.json; nothing else is fetched or written.
  *
+ * `--kept-only` (the bank's note 0001): read only what is already kept in raw/, and make no request of any kind, not even robots.txt
+ * (the kept robots.txt, the latest, is still obeyed). A page or a picture that is not kept stops the run, which names it. No contact is
+ * needed, since nothing is sent. Without the flag, every manner above holds as it was.
+ *
  * The second source, for the key (note 0015), by the same client and the same manners:
  *
  *   ATP_PASTPAPERS_CONTACT='<a contact>' npx tsx scripts/pastpapers/fetch.ts --keys <name> --out past_papers/raw-keys [--dry]
@@ -49,6 +53,9 @@ export interface Source {
   base: string; paper: string; slot_word: Record<string, string>; slots: Record<string, number>;
   sections: Record<Section, string[]>; key_official: boolean; read: ReadPaths;
   not_open: { status: number[]; paths: string[]; marks: string[] };
+  /** The site's solution fields on a page (its solution, explanation, video, hints). Never read into the form; scripts/pastpapers/check.ts
+   * looks at them only to prove that none of their words is in it. */
+  site_solution?: string[];
 }
 /** A second source (note 0015): an index of papers, and one page per paper that prints its key. Only robots.txt, the index and the
  * pages chosen from it by `choose` are ever fetched, at most `most_requests` in all (every run counted, from its index.jsonl). */
@@ -59,7 +66,7 @@ export interface KeySource {
   not_open: { status: number[]; paths: string[]; marks: string[] };
 }
 export interface Config { wait_seconds: number; user_agent: string; forbidden_in_a_row: number; redirects_most: number; sources: Record<string, Source>; key_sources: Record<string, KeySource> }
-export interface Options { source: string; sections: Section[]; years: number[]; slots: number[] | null; out: string; dry: boolean; contact: string }
+export interface Options { source: string; sections: Section[]; years: number[]; slots: number[] | null; out: string; dry: boolean; contact: string; keptOnly?: boolean }
 /** What the program needs of the world; a test gives its own clock. */
 export interface World { fetch: typeof fetch; now: () => number; sleep: (ms: number) => Promise<void>; log: (line: string) => void }
 export interface Outcome { code: 0 | 2 | 3 | 4; message: string }
@@ -140,7 +147,7 @@ class Client {
   requests = 0;
   /** Requests made by earlier runs into the same folder (its index.jsonl): they count against `most`. */
   before = 0;
-  constructor(private readonly w: World, private readonly agent: string, public waitMs: number, private readonly raw: string | null, private readonly forbiddenMost: number, private readonly most: number | null = null) {
+  constructor(private readonly w: World, private readonly agent: string, public waitMs: number, private readonly raw: string | null, private readonly forbiddenMost: number, private readonly most: number | null = null, private readonly keptOnly = false) {
     if (raw && existsSync(join(raw, "index.jsonl")))
       for (const line of readFileSync(join(raw, "index.jsonl"), "utf8").split("\n").filter(Boolean)) {
         const k = JSON.parse(line) as Kept;
@@ -149,6 +156,7 @@ class Client {
       }
   }
   async get(address: string, redirect: RequestRedirect = "manual"): Promise<{ k: Kept; body: Buffer }> {
+    if (this.keptOnly) throw new Stop(`not kept: ${address}. A kept-only run makes no request`);
     if (this.most !== null && this.before + this.requests >= this.most) throw new Stop(`the most requests allowed (${this.most}, every run counted) are made: the run stops here`);
     if (this.#last !== null) {
       const due = this.#last + this.waitMs - this.w.now();
@@ -211,16 +219,30 @@ const EXT: Record<string, string> = { "image/png": ".png", "image/jpeg": ".jpg",
 export async function run(o: Options, w: World, config: Config = loadConfig(), root = ROOT): Promise<Outcome> {
   const s = config.sources[o.source];
   if (!s) return { code: 2, message: `no source named ${o.source} in config/pastpapers.json` };
-  if (!o.contact.trim() || /[\r\n]/.test(o.contact)) return { code: 2, message: "the user agent needs a contact: set ATP_PASTPAPERS_CONTACT on the box" };
+  const keptOnly = o.keptOnly === true;
+  if (keptOnly && o.dry) return { code: 2, message: "--kept-only and --dry do not go together: a kept-only run makes no request to list" };
+  if (!keptOnly && (!o.contact.trim() || /[\r\n]/.test(o.contact))) return { code: 2, message: "the user agent needs a contact: set ATP_PASTPAPERS_CONTACT on the box" };
   const out = resolve(o.out);
   if (!mayWrite(out, root)) return { code: 2, message: `refused: ${out} is inside a git work tree; give this repo's ${BANK_FOLDER}/ or a folder outside any` };
   const agent = config.user_agent.replace("{contact}", o.contact.trim());
   const token = agent.split(/[\s/]/)[0];
+  const list = papers(s, o);
+  if (keptOnly) {
+    // nothing is sent: every page asked for must be kept already, as a final answer, or the run stops here with nothing written
+    const raw = join(out, "raw");
+    const c = new Client(w, agent, 0, existsSync(raw) ? raw : null, config.forbidden_in_a_row, null, true);
+    const missing = list.filter((p) => !c.kept.has(p.address));
+    if (missing.length) return { code: 3, message: `kept-only: ${missing.length} of the ${list.length} papers' pages are not kept in ${raw} (${missing.map((p) => `${p.year} slot ${p.slot}`).join(", ")}): nothing read, no request made` };
+    const kr = c.kept.get(new URL("/robots.txt", s.base).toString());
+    const robots = kr && kr.status === 200 ? parseRobots(c.body(kr).toString("utf8"), token) : OPEN;
+    const barred = list.filter((p) => { const u = new URL(p.address); return !allowed(robots, u.pathname + u.search); });
+    if (barred.length) return { code: 3, message: `the kept robots.txt disallows ${barred.length} of the papers' pages (${barred.map((p) => `${p.year} slot ${p.slot}`).join(", ")}): nothing read` };
+    return readAll(o, w, config, s, c, robots, list.map((p) => ({ ...p, allowed: true, kept_already: true })), out, true);
+  }
   mkdirSync(out, { recursive: true });
   const raw = o.dry ? null : join(out, "raw");
   if (raw) mkdirSync(raw, { recursive: true });
   const c = new Client(w, agent, config.wait_seconds * 1000, raw, config.forbidden_in_a_row);
-  const list = papers(s, o);
 
   // robots.txt first, every run
   let robots: Robots;
@@ -252,7 +274,11 @@ export async function run(o: Options, w: World, config: Config = loadConfig(), r
     return { code: 0, message: `dry run: the list is in ${join(out, "dry-run.json")}` };
   }
   if (barred.length) return { code: 3, message: `robots.txt disallows ${barred.length} of the papers' pages (${barred.map((p) => `${p.year} slot ${p.slot}`).join(", ")}): nothing fetched` };
+  return readAll(o, w, config, s, c, robots, marked, out, false);
+}
 
+/** Each paper's page got (kept, or fetched by the manners above), read, and written; then the inventory. */
+async function readAll(o: Options, w: World, config: Config, s: Source, c: Client, robots: Robots, marked: { year: number; slot: number; address: string }[], out: string, keptOnly: boolean): Promise<Outcome> {
   const rows: Row[] = [];
   const pictureFiles = new Map<string, string | null>();
   const labelOf = (label: string | null): Section | null => label === null ? null : SECTIONS.find((x) => s.sections[x]?.includes(label)) ?? null;
@@ -295,6 +321,13 @@ export async function run(o: Options, w: World, config: Config = loadConfig(), r
       const dir = join(out, "read", o.source, String(p.year), `slot${p.slot}`);
       const passagesWritten = new Set<number>();
       const passageId = (i: number): string => `${o.source}-${p.year}-s${p.slot}-p${i}`;
+      /** Each passage's questions, by their numbers on the paper: those of the sections asked for that will be written. */
+      const passageQuestions = new Map<number, number[]>();
+      for (const q of page.questions) {
+        const section = labelOf(q.sectionLabel);
+        if (q.passage === null || section === null || !o.sections.includes(section) || !Number.isInteger(q.number) || !q.text || !q.kind) continue;
+        passageQuestions.set(q.passage, [...(passageQuestions.get(q.passage) ?? []), q.number]);
+      }
       for (const q of page.questions) {
         const section = labelOf(q.sectionLabel);
         if (section !== null && !o.sections.includes(section)) continue;
@@ -314,7 +347,7 @@ export async function run(o: Options, w: World, config: Config = loadConfig(), r
           mkdirSync(join(dir, "passages"), { recursive: true });
           writeFileSync(join(dir, "passages", `p${passage.index}.json`), JSON.stringify({
             use: USE, id: passageId(passage.index), source: o.source, address: g.k.address, fetched_at: g.k.at,
-            year: p.year, slot: p.slot, text: passage.text, html: passage.html, pictures: pp,
+            year: p.year, slot: p.slot, section, questions: passageQuestions.get(passage.index) ?? [], text: passage.text, html: passage.html, pictures: pp,
           }, null, 1));
           passagesWritten.add(passage.index);
         }
@@ -325,7 +358,7 @@ export async function run(o: Options, w: World, config: Config = loadConfig(), r
           year: p.year, slot: p.slot, section, number: q.number, kind: q.kind,
           text: q.text, html: q.html, choices: q.choices.map(({ id, text, html }) => ({ id, text, html })),
           key, key_official: key !== null && s.key_official,
-          passage: passage ? passageId(passage.index) : null, pictures: keptPics,
+          passage: passage ? passageId(passage.index) : null, direction: q.direction, pictures: keptPics,
         }, null, 1));
         row.questions++;
         if (keptPics.length || (passage?.pictures.length ?? 0) > 0) row.with_picture++;
@@ -341,13 +374,13 @@ export async function run(o: Options, w: World, config: Config = loadConfig(), r
   }
 
   writeFileSync(join(out, "inventory.json"), JSON.stringify({
-    source: o.source, at: new Date(w.now()).toISOString(), use: USE, requests: c.requests, stopped, rows,
+    source: o.source, at: new Date(w.now()).toISOString(), use: USE, ...(keptOnly ? { kept_only: true } : {}), requests: c.requests, stopped, rows,
     totals: rows.reduce((t, r) => ({ questions: t.questions + r.questions, with_picture: t.with_picture + r.with_picture, with_key: t.with_key + r.with_key, with_official_key: t.with_official_key + r.with_official_key, not_open: t.not_open + r.not_open, unread: t.unread + r.unread }),
       { questions: 0, with_picture: 0, with_key: 0, with_official_key: 0, not_open: 0, unread: 0 }),
   }, null, 1));
   for (const r of rows) w.log(`${r.year} slot ${r.slot} ${r.section.padEnd(7)} ${r.page.padEnd(11)} questions ${r.questions}, picture ${r.with_picture}, key ${r.with_key} (official ${r.with_official_key}), not open ${r.not_open}, unread ${r.unread}`);
-  if (stopped) return { code: 4, message: `stopped: ${stopped}. What was kept stays; run the same command later to take it up` };
-  return { code: 0, message: `done: ${c.requests} requests; the inventory is in ${join(out, "inventory.json")}` };
+  if (stopped) return { code: 4, message: keptOnly ? `stopped: ${stopped}. No request was made` : `stopped: ${stopped}. What was kept stays; run the same command later to take it up` };
+  return { code: 0, message: `done: ${c.requests} requests${keptOnly ? " (kept-only)" : ""}; the inventory is in ${join(out, "inventory.json")}` };
 }
 
 // ---- the second source: the pages that print the key (note 0015) ----
@@ -496,10 +529,10 @@ export async function runKeys(o: KeyOptions, w: World, config: Config = loadConf
 
 async function main(): Promise<void> {
   const { values } = parseArgs({ options: {
-    source: { type: "string" }, keys: { type: "string" }, section: { type: "string" }, years: { type: "string" }, slots: { type: "string" }, out: { type: "string" }, dry: { type: "boolean", default: false },
+    source: { type: "string" }, keys: { type: "string" }, section: { type: "string" }, years: { type: "string" }, slots: { type: "string" }, out: { type: "string" }, dry: { type: "boolean", default: false }, "kept-only": { type: "boolean", default: false },
   } });
   if (values.keys) {
-    if (values.source || values.section || values.years || values.slots || !values.out) {
+    if (values.source || values.section || values.years || values.slots || values["kept-only"] || !values.out) {
       console.error("usage: ATP_PASTPAPERS_CONTACT=... npx tsx scripts/pastpapers/fetch.ts --keys <name> --out past_papers/raw-keys [--dry]");
       process.exitCode = 2; return;
     }
@@ -511,10 +544,10 @@ async function main(): Promise<void> {
   const sections = (values.section ?? "").split(",").map((x) => x.trim()).filter(Boolean);
   const bad = sections.filter((x) => !(SECTIONS as readonly string[]).includes(x));
   if (!values.source || !sections.length || bad.length || !values.years || !values.out) {
-    console.error(`usage: ATP_PASTPAPERS_CONTACT=... npx tsx scripts/pastpapers/fetch.ts --source <name> --section ${SECTIONS.join(",")} --years 2017-2025 [--slots 1-3] --out past_papers [--dry]${bad.length ? `\nnot a section: ${bad.join(", ")}` : ""}`);
+    console.error(`usage: ATP_PASTPAPERS_CONTACT=... npx tsx scripts/pastpapers/fetch.ts --source <name> --section ${SECTIONS.join(",")} --years 2017-2025 [--slots 1-3] --out past_papers [--dry | --kept-only]${bad.length ? `\nnot a section: ${bad.join(", ")}` : ""}`);
     process.exitCode = 2; return;
   }
-  const r = await run({ source: values.source, sections: sections as Section[], years: numbers(values.years), slots: values.slots ? numbers(values.slots) : null, out: values.out, dry: values.dry ?? false, contact: process.env.ATP_PASTPAPERS_CONTACT ?? "" },
+  const r = await run({ source: values.source, sections: sections as Section[], years: numbers(values.years), slots: values.slots ? numbers(values.slots) : null, out: values.out, dry: values.dry ?? false, contact: process.env.ATP_PASTPAPERS_CONTACT ?? "", keptOnly: values["kept-only"] ?? false },
     { fetch, now: () => Date.now(), sleep: (ms) => new Promise((ok) => setTimeout(ok, ms)), log: (l) => console.log(l) });
   console.log(r.message);
   process.exitCode = r.code;

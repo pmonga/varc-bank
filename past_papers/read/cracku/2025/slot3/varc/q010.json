@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:21.614Z",
+ "year": 2025,
+ "slot": 3,
+ "section": "varc",
+ "number": 10,
+ "kind": "choices",
+ "text": "Choose the one option below that comes closest to being the opposite of “utilitarianism”.",
+ "html": "\n            \n                <div><p>Choose the one option below that comes closest to being the opposite of “utilitarianism”.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The committee adopted a non-egoist framework, ranking policies by their contribution to overall social welfare and treating self-interest as a derivative concern within institutional evaluation.",
+   "html": "<p>The committee adopted a non-egoist framework, ranking policies by their contribution to overall social welfare and treating self-interest as a derivative concern within institutional evaluation.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The authors advocated an absolutist stance, following exceptionless rules regardless of outcomes and evaluating choices by broadest societal benefit.",
+   "html": "<p>The authors advocated an absolutist stance, following exceptionless rules regardless of outcomes and evaluating choices by broadest societal benefit.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The council followed a prioritarian approach, assigning greater moral weight to improvements for the worst-off rather than to maximising total welfare across the affected population.",
+   "html": "<p>The council followed a prioritarian approach, assigning greater moral weight to improvements for the worst-off rather than to maximising total welfare across the affected population.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The policy was cast as deontological ethics, selecting the option that delivered the highest total benefit to citizens while presenting duty as a secondary consideration in public decision-making.",
+   "html": "<p>The policy was cast as deontological ethics, selecting the option that delivered the highest total benefit to citizens while presenting duty as a secondary consideration in public decision-making.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s3-p2",
+ "direction": null,
+ "pictures": []
+}

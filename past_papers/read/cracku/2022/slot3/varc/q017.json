@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:18.088Z",
+ "year": 2022,
+ "slot": 3,
+ "section": "varc",
+ "number": 17,
+ "kind": "choices",
+ "text": "In the Ebola misdiagnosis case, we can infer that doctors probably missed the forest for the trees because:",
+ "html": "\n            \n                <div><p>In the Ebola misdiagnosis case, we can infer that doctors probably missed the forest for the trees because:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "they were led by the data processed by digital templates",
+   "html": "<p>they were led by the data processed by digital templates</p>"
+  },
+  {
+   "id": "2",
+   "text": "the data collected were not sufficient for appropriate triage.",
+   "html": "<p>the data collected were not sufficient for appropriate triage.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the digital templates forced them to acquire tunnel vision.",
+   "html": "<p>the digital templates forced them to acquire tunnel vision.</p>"
+  },
+  {
+   "id": "4",
+   "text": "they used the wrong type of digital templates for the case.",
+   "html": "<p>they used the wrong type of digital templates for the case.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s3-p4",
+ "direction": null,
+ "pictures": []
+}

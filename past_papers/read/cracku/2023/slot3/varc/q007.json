@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:38.147Z",
+ "year": 2023,
+ "slot": 3,
+ "section": "varc",
+ "number": 7,
+ "kind": "choices",
+ "text": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit.\nSentence: For theoretical purposes, arguments may be considered as freestanding entities, abstracted from their contexts of use in actual human activities.\nParagraph : ___(1)___. An argument can be defined as a complex symbolic structure where some parts, known as the premises, offer support to another part, the conclusion. Alternatively, an argument can be viewed as a complex speech act consisting of one or more acts of premising (which assert propositions in favor of the conclusion), an act of concluding, and a stated or implicit marker (“hence”, “therefore”) that indicates that the conclusion follows from the premises.___(2)___. The relation of support between premises and conclusion can be cashed out in different ways: the premises may guarantee the truth of the conclusion, or make its truth more probable; the premises may imply the conclusion; the premises may make the conclusion more acceptable (or assertible).___(3)___. But depending on one’s explanatory goals, there is also much to be gained from considering arguments as they in fact occur in human communicative practices.___(4)___.",
+ "html": "\n            \n                <div><p><strong>There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit.</strong><strong><br></strong></p>\n<p><strong>Sentence:</strong> For theoretical purposes, arguments may be considered as freestanding entities, abstracted from their contexts of use in actual human activities.</p>\n<p><strong>Paragraph </strong>: ___(1)___. An argument can be defined as a complex symbolic structure where some parts, known as the premises, offer support to another part, the conclusion. Alternatively, an argument can be viewed as a complex speech act consisting of one or more acts of premising (which assert propositions in favor of the conclusion), an act of concluding, and a stated or implicit marker (“hence”, “therefore”) that indicates that the conclusion follows from the premises.___(2)___. The relation of support between premises and conclusion can be cashed out in different ways: the premises may guarantee the truth of the conclusion, or make its truth more probable; the premises may imply the conclusion; the premises may make the conclusion more acceptable (or assertible).___(3)___. But depending on one’s explanatory goals, there is also much to be gained from considering arguments as they in fact occur in human communicative practices.___(4)___.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Option 4",
+   "html": "<p>Option 4</p>"
+  },
+  {
+   "id": "2",
+   "text": "Option 2",
+   "html": "<p>Option 2</p>"
+  },
+  {
+   "id": "3",
+   "text": "Option 1",
+   "html": "<p>Option 1</p>"
+  },
+  {
+   "id": "4",
+   "text": "Option 3",
+   "html": "<p>Option 3</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

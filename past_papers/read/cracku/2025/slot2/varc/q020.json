@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:14.514Z",
+ "year": 2025,
+ "slot": 2,
+ "section": "varc",
+ "number": 20,
+ "kind": "choices",
+ "text": "The author uses the example of the literary description of place to illustrate that:",
+ "html": "\n            \n                <div><p>The author uses the example of the literary description of place to illustrate that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "scientific approaches to place are more accurate than literary ones.",
+   "html": "<p>scientific approaches to place are more accurate than literary ones.</p>"
+  },
+  {
+   "id": "2",
+   "text": "literature can convey how different people experience the same place differently.",
+   "html": "<p>literature can convey how different people experience the same place differently.</p>"
+  },
+  {
+   "id": "3",
+   "text": "architects use diverse methods to calibrate the noises and lights of a given place.",
+   "html": "<p>architects use diverse methods to calibrate the noises and lights of a given place.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the absence of other people, animals, and so on in a place can profoundly affect its inhabitants.",
+   "html": "<p>the absence of other people, animals, and so on in a place can profoundly affect its inhabitants.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s2-p4",
+ "direction": null,
+ "pictures": []
+}

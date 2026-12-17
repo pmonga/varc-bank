@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:31.247Z",
+ "year": 2023,
+ "slot": 2,
+ "section": "varc",
+ "number": 22,
+ "kind": "choices",
+ "text": "The author of the passage is likely to disagree with all of the following statements, EXCEPT:",
+ "html": "\n            \n                <div><p>The author of the passage is likely to disagree with all of the following statements, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "claims about liberalism’s disintegration are exaggerated and misunderstand its core features.",
+   "html": "<p>claims about liberalism’s disintegration are exaggerated and misunderstand its core features.</p>"
+  },
+  {
+   "id": "2",
+   "text": "if we accept that liberalism is a dying ideal, we must work to find a viable substitute.",
+   "html": "<p>if we accept that liberalism is a dying ideal, we must work to find a viable substitute.</p>"
+  },
+  {
+   "id": "3",
+   "text": "liberalism was the dominant ideal in the past century, but it had to reform itself to remain so.",
+   "html": "<p>liberalism was the dominant ideal in the past century, but it had to reform itself to remain so.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the essence of liberalism lies in greater individual self-expression and freedoms.",
+   "html": "<p>the essence of liberalism lies in greater individual self-expression and freedoms.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s2-p4",
+ "direction": null,
+ "pictures": []
+}

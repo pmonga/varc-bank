@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 26,
+ "kind": "choices",
+ "text": "The author's conclusions about the most 'creative cities' in the US (paragraph 6) are based on his assumption that",
+ "html": "\n            \n                <div><p>The author's conclusions about the most 'creative cities' in the US (paragraph 6) are based on his assumption that</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "people who work with their hands are not doing creative work.",
+   "html": "<p>people who work with their hands are not doing creative work.</p>"
+  },
+  {
+   "id": "2",
+   "text": "more than half the population works in non-creative jobs.",
+   "html": "<p>more than half the population works in non-creative jobs.</p>"
+  },
+  {
+   "id": "3",
+   "text": "only artists, musicians, writers, and so on should be valued in a society.",
+   "html": "<p>only artists, musicians, writers, and so on should be valued in a society.</p>"
+  },
+  {
+   "id": "4",
+   "text": "most cities ignore or waste the creativity of low-wage workers.",
+   "html": "<p>most cities ignore or waste the creativity of low-wage workers.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p4",
+ "direction": null,
+ "pictures": []
+}

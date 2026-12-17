@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 12,
+ "kind": "choices",
+ "text": "\"I'm still waiting to see if the iPhone can do what the printing press did for religion and democracy.\" The author uses which one of the following to indicate his uncertainty?",
+ "html": "\n            \n                <div><p>\"I'm still waiting to see if the iPhone can do what the printing press did for religion and democracy.\" The author uses which one of the following to indicate his uncertainty?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The rise of religious groups in many parts of the world.",
+   "html": "<p>The rise of religious groups in many parts of the world.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The expansion in trolling and narcissism among users of the Internet.",
+   "html": "<p>The expansion in trolling and narcissism among users of the Internet.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The continued suppression of free speech in closed societies.",
+   "html": "<p>The continued suppression of free speech in closed societies.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The decline in reading habits among those who use the device.",
+   "html": "<p>The decline in reading habits among those who use the device.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p2",
+ "direction": null,
+ "pictures": []
+}

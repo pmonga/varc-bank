@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:31.247Z",
+ "year": 2023,
+ "slot": 2,
+ "section": "varc",
+ "number": 10,
+ "kind": "choices",
+ "text": "Based on the passage, we can infer that the opposite of fast fashion, ‘slow fashion’, would most likely refer to clothes that:",
+ "html": "\n            \n                <div><p>Based on the passage, we can infer that the opposite of fast fashion, ‘slow fashion’, would most likely refer to clothes that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "are of high quality and long lasting.",
+   "html": "<p>are of high quality and long lasting.</p>"
+  },
+  {
+   "id": "2",
+   "text": "do not bleed toxins and dyes.",
+   "html": "<p>do not bleed toxins and dyes.</p>"
+  },
+  {
+   "id": "3",
+   "text": "are sold by genuine vintage stores.",
+   "html": "<p>are sold by genuine vintage stores.</p>"
+  },
+  {
+   "id": "4",
+   "text": "do not shed microfibres.",
+   "html": "<p>do not shed microfibres.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s2-p2",
+ "direction": null,
+ "pictures": []
+}

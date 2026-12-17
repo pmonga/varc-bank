@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 6,
+ "kind": "choices",
+ "text": "Based on the passage, all of the following can be inferred about consumer behaviour EXCEPT that:",
+ "html": "\n            \n                <div><p>Based on the passage, all of the following can be inferred about consumer behaviour EXCEPT that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "having too many product options can be overwhelming for consumers.",
+   "html": "<p>having too many product options can be overwhelming for consumers.</p>"
+  },
+  {
+   "id": "2",
+   "text": "too many options have made it difficult for consumers to trust products.",
+   "html": "<p>too many options have made it difficult for consumers to trust products.</p>"
+  },
+  {
+   "id": "3",
+   "text": "consumers tend to prefer products by start-ups over those by established companies.",
+   "html": "<p>consumers tend to prefer products by start-ups over those by established companies.</p>"
+  },
+  {
+   "id": "4",
+   "text": "consumers are susceptible to marketing images that they see on social media.",
+   "html": "<p>consumers are susceptible to marketing images that they see on social media.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p1",
+ "direction": null,
+ "pictures": []
+}

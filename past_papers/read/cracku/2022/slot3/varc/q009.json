@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:18.088Z",
+ "year": 2022,
+ "slot": 3,
+ "section": "varc",
+ "number": 9,
+ "kind": "choices",
+ "text": "None of the following statements is implied by the arguments of the passage, EXCEPT:",
+ "html": "\n            \n                <div><p>None of the following statements is implied by the arguments of the passage, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "historically, philosophers have known that the laws of life can be abstracted and applied elsewhere.",
+   "html": "<p>historically, philosophers have known that the laws of life can be abstracted and applied elsewhere.</p>"
+  },
+  {
+   "id": "2",
+   "text": "genetic engineers and bioengineers are the same insofar as they both seek to force evolution in an artificial way.",
+   "html": "<p>genetic engineers and bioengineers are the same insofar as they both seek to force evolution in an artificial way.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the biological realm is as complex as the mechanical one; which is why the logic of Bios is being imported into machines.",
+   "html": "<p>the biological realm is as complex as the mechanical one; which is why the logic of Bios is being imported into machines.</p>"
+  },
+  {
+   "id": "4",
+   "text": "purposeful design represents the pinnacle of scientific expertise in the service of human betterment and civilisational progress.",
+   "html": "<p>purposeful design represents the pinnacle of scientific expertise in the service of human betterment and civilisational progress.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s3-p2",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:55.634Z",
+ "year": 2018,
+ "slot": 2,
+ "section": "varc",
+ "number": 22,
+ "kind": "choices",
+ "text": "Which of the following conditions would weaken the efficacy of a random decision forest?",
+ "html": "\n            \n                <div><p>Which of the following conditions would weaken the efficacy of a random decision forest?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "If the types of decision trees in each ensemble of the forest were doubled.",
+   "html": "<p>If the types of decision trees in each ensemble of the forest were doubled.</p>"
+  },
+  {
+   "id": "2",
+   "text": "If a large number of decision trees in the ensemble were trained on data derived from easy cases.",
+   "html": "<p>If a large number of decision trees in the ensemble were trained on data derived from easy cases.</p>"
+  },
+  {
+   "id": "3",
+   "text": "If the types of ensembles of decision trees in the forest were doubled.",
+   "html": "<p>If the types of ensembles of decision trees in the forest were doubled.</p>"
+  },
+  {
+   "id": "4",
+   "text": "If a large number of decision trees in the ensemble were trained on data derived from easy and hard cases.",
+   "html": "<p>If a large number of decision trees in the ensemble were trained on data derived from easy and hard cases.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s2-p4",
+ "direction": null,
+ "pictures": []
+}

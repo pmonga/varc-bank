@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:51.562Z",
+ "year": 2024,
+ "slot": 2,
+ "section": "varc",
+ "number": 9,
+ "kind": "choices",
+ "text": "According to the passage, which of the following scenarios would MOST likely exacerbate the frequency of carnivore-human conflicts?",
+ "html": "\n            \n                <div><p>According to the passage, which of the following scenarios would MOST likely exacerbate the frequency of carnivore-human conflicts?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Implementing 'food waste' management strategies to prevent wild animals being attracted to human food sources.",
+   "html": "<p>Implementing 'food waste' management strategies to prevent wild animals being attracted to human food sources.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Addressing the impact of climate change on the availability of resources for wildlife.",
+   "html": "<p>Addressing the impact of climate change on the availability of resources for wildlife.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Attempting to photograph wild animals from within secured viewing areas in national parks and protected zones.",
+   "html": "<p>Attempting to photograph wild animals from within secured viewing areas in national parks and protected zones.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Unleashing dogs by pet owners in areas with known high concentrations of large carnivores.",
+   "html": "<p>Unleashing dogs by pet owners in areas with known high concentrations of large carnivores.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s2-p2",
+ "direction": null,
+ "pictures": []
+}

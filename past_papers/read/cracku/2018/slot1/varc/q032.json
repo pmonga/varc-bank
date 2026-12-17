@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 32,
+ "kind": "choices",
+ "text": "The author lists all of the following as negative effects of the use of plastics EXCEPT the:",
+ "html": "\n            \n                <div><p>The author lists all of the following as negative effects of the use of plastics EXCEPT the:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "air pollution caused during the process of recycling plastics.",
+   "html": "<p>air pollution caused during the process of recycling plastics.</p>"
+  },
+  {
+   "id": "2",
+   "text": "poisonous chemicals released into the water and food we consume.",
+   "html": "<p>poisonous chemicals released into the water and food we consume.</p>"
+  },
+  {
+   "id": "3",
+   "text": "adverse impacts on the digestive systems of animals exposed to plastic.",
+   "html": "<p>adverse impacts on the digestive systems of animals exposed to plastic.</p>"
+  },
+  {
+   "id": "4",
+   "text": "slow pace of degradation or non-degradation of plastics in the environment.",
+   "html": "<p>slow pace of degradation or non-degradation of plastics in the environment.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s1-p5",
+ "direction": null,
+ "pictures": []
+}

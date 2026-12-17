@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:09.531Z",
+ "year": 2019,
+ "slot": 2,
+ "section": "varc",
+ "number": 22,
+ "kind": "choices",
+ "text": "Which of the following can be inferred from the author’s claim, “Which way is Oriental?”",
+ "html": "\n            \n                <div><p>Which of the following can be inferred from the author’s claim, “Which way is Oriental?”</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Globalisation has mitigated cultural hierarchies and barriers.",
+   "html": "<p>Globalisation has mitigated cultural hierarchies and barriers.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Orientalism is a discourse of the past, from colonial times, rarely visible today.",
+   "html": "<p>Orientalism is a discourse of the past, from colonial times, rarely visible today.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Goodwill alone mitigates cultural hierarchies and barriers.",
+   "html": "<p>Goodwill alone mitigates cultural hierarchies and barriers.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Learning another language can mitigate cultural hierarchies and barriers.",
+   "html": "<p>Learning another language can mitigate cultural hierarchies and barriers.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s2-p4",
+ "direction": null,
+ "pictures": []
+}

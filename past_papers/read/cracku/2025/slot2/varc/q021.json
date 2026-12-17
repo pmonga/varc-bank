@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:14.514Z",
+ "year": 2025,
+ "slot": 2,
+ "section": "varc",
+ "number": 21,
+ "kind": "choices",
+ "text": "All of the following statements, if false, would contradict the arguments in the passage, EXCEPT that:",
+ "html": "\n            \n                <div><p>All of the following statements, if false, would contradict the arguments in the passage, EXCEPT that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "descriptions of places do not need satellite imagery or other visual aids to give a “real” sense of the place.",
+   "html": "<p>descriptions of places do not need satellite imagery or other visual aids to give a “real” sense of the place.</p>"
+  },
+  {
+   "id": "2",
+   "text": "literature provides us with deep insights into the ways in which movement and migration affect physical geography.",
+   "html": "<p>literature provides us with deep insights into the ways in which movement and migration affect physical geography.</p>"
+  },
+  {
+   "id": "3",
+   "text": "highly vivid writing, employing the language of the senses, can capture the multi-modal manner in which humans experience places.",
+   "html": "<p>highly vivid writing, employing the language of the senses, can capture the multi-modal manner in which humans experience places.</p>"
+  },
+  {
+   "id": "4",
+   "text": "humans do not interact with places in subjective, emotional ways because places are only physical topography.",
+   "html": "<p>humans do not interact with places in subjective, emotional ways because places are only physical topography.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s2-p4",
+ "direction": null,
+ "pictures": []
+}

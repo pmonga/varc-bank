@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 22,
+ "kind": "choices",
+ "text": "According to the passage, early Chinese maps placed north at the top because",
+ "html": "\n            \n                <div><p>According to the passage, early Chinese maps placed north at the top because</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the Chinese invented the compass and were aware of magnetic north.",
+   "html": "<p>the Chinese invented the compass and were aware of magnetic north.</p>"
+  },
+  {
+   "id": "2",
+   "text": "they wanted to show respect to the emperor.",
+   "html": "<p>they wanted to show respect to the emperor.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the Chinese emperor appreciated the winds from the south.",
+   "html": "<p>the Chinese emperor appreciated the winds from the south.</p>"
+  },
+  {
+   "id": "4",
+   "text": "north was considered the most desirable direction.",
+   "html": "<p>north was considered the most desirable direction.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p4",
+ "direction": null,
+ "pictures": []
+}

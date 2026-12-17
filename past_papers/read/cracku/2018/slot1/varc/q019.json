@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 19,
+ "kind": "choices",
+ "text": "According to the author, Dubai:",
+ "html": "\n            \n                <div><p>According to the author, Dubai:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "collaborates with Facebook to selectively influence its inhabitants’ moods.",
+   "html": "<p>collaborates with Facebook to selectively influence its inhabitants’ moods.</p>"
+  },
+  {
+   "id": "2",
+   "text": "develops sophisticated technologies to monitor its inhabitants’ states of mind.",
+   "html": "<p>develops sophisticated technologies to monitor its inhabitants’ states of mind.</p>"
+  },
+  {
+   "id": "3",
+   "text": "is on its way to becoming one of the world’s happiest cities.",
+   "html": "<p>is on its way to becoming one of the world’s happiest cities.</p>"
+  },
+  {
+   "id": "4",
+   "text": "incentivises companies that prioritise worker welfare.",
+   "html": "<p>incentivises companies that prioritise worker welfare.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s1-p3",
+ "direction": null,
+ "pictures": []
+}

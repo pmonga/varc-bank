@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 21,
+ "kind": "choices",
+ "text": "Early maps did NOT put north at the top for all the following reasons EXCEPT",
+ "html": "\n            \n                <div><p>Early maps did NOT put north at the top for all the following reasons EXCEPT</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "North was the source of darkness.",
+   "html": "<p>North was the source of darkness.</p>"
+  },
+  {
+   "id": "2",
+   "text": "South was favoured by some emperors.",
+   "html": "<p>South was favoured by some emperors.</p>"
+  },
+  {
+   "id": "3",
+   "text": "East and south were more important for religious reasons for some civilisations.",
+   "html": "<p>East and south were more important for religious reasons for some civilisations.</p>"
+  },
+  {
+   "id": "4",
+   "text": "East was considered by some civilisations to be a more positive direction.",
+   "html": "<p>East was considered by some civilisations to be a more positive direction.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p4",
+ "direction": null,
+ "pictures": []
+}

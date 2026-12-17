@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:16.602Z",
+ "year": 2020,
+ "slot": 1,
+ "section": "varc",
+ "number": 4,
+ "kind": "choices",
+ "text": "Which one of the following statements, if false, could be seen as supporting the arguments in the passage?",
+ "html": "\n            \n                <div><p>Which one of the following statements, if false, could be seen as supporting the arguments in the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "An understanding of grammar helps a writer decide if she/he is writing well or not.",
+   "html": "<p>An understanding of grammar helps a writer decide if she/he is writing well or not.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Regarding grammar, women writers tend to be more attentive to method and accuracy.",
+   "html": "<p>Regarding grammar, women writers tend to be more attentive to method and accuracy.</p>"
+  },
+  {
+   "id": "3",
+   "text": "It has been observed that writers sometimes disregard the rules of rhetoric.",
+   "html": "<p>It has been observed that writers sometimes disregard the rules of rhetoric.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Perish the thought that complete sentences necessarily need nouns and verbs!",
+   "html": "<p>Perish the thought that complete sentences necessarily need nouns and verbs!</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s1-p1",
+ "direction": null,
+ "pictures": []
+}

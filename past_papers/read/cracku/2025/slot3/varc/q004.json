@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:21.614Z",
+ "year": 2025,
+ "slot": 3,
+ "section": "varc",
+ "number": 4,
+ "kind": "choices",
+ "text": "Which one of the following best explains why tribals in India worship their dead ancestors?",
+ "html": "\n            \n                <div><p>Which one of the following best explains why tribals in India worship their dead ancestors?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "For tribals, conversing with the dead becomes a way of seeking control over time.",
+   "html": "<p>For tribals, conversing with the dead becomes a way of seeking control over time.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Tribals show respect to their ancestors through terracotta and carved-wood objects.",
+   "html": "<p>Tribals show respect to their ancestors through terracotta and carved-wood objects.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Tribals possess a sophisticated knowledge system that is based on memory.",
+   "html": "<p>Tribals possess a sophisticated knowledge system that is based on memory.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Tribals seek territorial domination over the spaces that they inhabit.",
+   "html": "<p>Tribals seek territorial domination over the spaces that they inhabit.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s3-p1",
+ "direction": null,
+ "pictures": []
+}

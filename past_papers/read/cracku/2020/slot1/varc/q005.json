@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:16.602Z",
+ "year": 2020,
+ "slot": 1,
+ "section": "varc",
+ "number": 5,
+ "kind": "choices",
+ "text": "“Take any noun, put it with any verb, and you have a sentence. It never fails. Rocks explode. Jane transmits. Mountains float.” None of the following statements can be seen as similar EXCEPT:",
+ "html": "\n            \n                <div><p>“Take any noun, put it with any verb, and you have a sentence. It never fails. Rocks explode. Jane transmits. Mountains float.” None of the following statements can be seen as similar EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Take any vegetable, put some spices in it, and you have a dish",
+   "html": "<p>Take any vegetable, put some spices in it, and you have a dish</p>"
+  },
+  {
+   "id": "2",
+   "text": "Take an apple tree, plant it in a field, and you have an orchard.",
+   "html": "<p>Take an apple tree, plant it in a field, and you have an orchard.</p>"
+  },
+  {
+   "id": "3",
+   "text": "A group of nouns arranged in a row becomes a sentence.",
+   "html": "<p>A group of nouns arranged in a row becomes a sentence.</p>"
+  },
+  {
+   "id": "4",
+   "text": "A collection of people with the same sports equipment is a sports team.",
+   "html": "<p>A collection of people with the same sports equipment is a sports team.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s1-p1",
+ "direction": null,
+ "pictures": []
+}

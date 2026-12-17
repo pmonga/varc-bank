@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:55.634Z",
+ "year": 2018,
+ "slot": 2,
+ "section": "varc",
+ "number": 32,
+ "kind": "choices",
+ "text": "The author questions the use of monitoring systems in services that involve face-to-face interaction between service providers and clients because such systems:",
+ "html": "\n            \n                <div><p>The author questions the use of monitoring systems in services that involve face-to-face interaction between service providers and clients because such systems:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "do not improve services that need committed service providers.",
+   "html": "<p>do not improve services that need committed service providers.</p>"
+  },
+  {
+   "id": "2",
+   "text": "are ineffective because they are managed by the government.",
+   "html": "<p>are ineffective because they are managed by the government.</p>"
+  },
+  {
+   "id": "3",
+   "text": "improve the skills but do not increase the motivation of service providers.",
+   "html": "<p>improve the skills but do not increase the motivation of service providers.</p>"
+  },
+  {
+   "id": "4",
+   "text": "are not as effective in the public sector as they are in the private sector.",
+   "html": "<p>are not as effective in the public sector as they are in the private sector.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s2-p5",
+ "direction": null,
+ "pictures": []
+}

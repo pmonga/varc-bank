@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 25,
+ "kind": "choices",
+ "text": "The author of the passage is most likely to agree with which of the following explanations for the origins of the story of Aladdin?",
+ "html": "\n            \n                <div><p>The author of the passage is most likely to agree with which of the following explanations for the origins of the story of Aladdin?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Basing it on his own life experiences, Diyab transmitted the story of Aladdin to Galland who included it in Arabian Nights.",
+   "html": "<p>Basing it on his own life experiences, Diyab transmitted the story of Aladdin to Galland who included it in Arabian Nights.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Galland derived the story of Aladdin from Diyab’s travelogue in which he recounts his fascination with the wealth of Versailles.",
+   "html": "<p>Galland derived the story of Aladdin from Diyab’s travelogue in which he recounts his fascination with the wealth of Versailles.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The story of Aladdin has its origins in an undiscovered, incomplete manuscript of a medieval Arabic collection of stories.",
+   "html": "<p>The story of Aladdin has its origins in an undiscovered, incomplete manuscript of a medieval Arabic collection of stories.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Galland received the story of Aladdin from Diyab who, in turn, found it in an incomplete medieval manuscript.",
+   "html": "<p>Galland received the story of Aladdin from Diyab who, in turn, found it in an incomplete medieval manuscript.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p4",
+ "direction": null,
+ "pictures": []
+}

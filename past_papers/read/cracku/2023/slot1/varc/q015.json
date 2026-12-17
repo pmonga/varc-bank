@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:24.468Z",
+ "year": 2023,
+ "slot": 1,
+ "section": "varc",
+ "number": 15,
+ "kind": "choices",
+ "text": "All of the following can be inferred from the passage EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following can be inferred from the passage EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "individual dictat and contingency were not the causal factors for the use of fur clothing in some very cold climates.",
+   "html": "<p>individual dictat and contingency were not the causal factors for the use of fur clothing in some very cold climates.</p>"
+  },
+  {
+   "id": "2",
+   "text": "agricultural practices changed drastically in the Australian continent after it was colonised.",
+   "html": "<p>agricultural practices changed drastically in the Australian continent after it was colonised.</p>"
+  },
+  {
+   "id": "3",
+   "text": "while most human phenomena result from culture and individual choice, some have bio-geographic origins.",
+   "html": "<p>while most human phenomena result from culture and individual choice, some have bio-geographic origins.</p>"
+  },
+  {
+   "id": "4",
+   "text": "several academic studies of human phenomena in the past involved racist interpretations.",
+   "html": "<p>several academic studies of human phenomena in the past involved racist interpretations.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s1-p3",
+ "direction": null,
+ "pictures": []
+}

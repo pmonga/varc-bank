@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:16.602Z",
+ "year": 2020,
+ "slot": 1,
+ "section": "varc",
+ "number": 9,
+ "kind": "choices",
+ "text": "During the Tang period, which one of the following would not be an economically sound decision for a small purchase in the local market that is worth one-eighth of a bolt of cloth?",
+ "html": "\n            \n                <div><p>During the Tang period, which one of the following would not be an economically sound decision for a small purchase in the local market that is worth one-eighth of a bolt of cloth?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Making the payment with the appropriate weight of grain.",
+   "html": "<p>Making the payment with the appropriate weight of grain.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Paying with a faded bolt of cloth that has approximately the same value.",
+   "html": "<p>Paying with a faded bolt of cloth that has approximately the same value.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Using coins issued by the government to make the payment.",
+   "html": "<p>Using coins issued by the government to make the payment.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Cutting one-eighth of the fabric from a new bolt to pay the amount.",
+   "html": "<p>Cutting one-eighth of the fabric from a new bolt to pay the amount.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s1-p2",
+ "direction": null,
+ "pictures": []
+}

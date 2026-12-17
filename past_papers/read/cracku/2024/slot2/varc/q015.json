@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:51.562Z",
+ "year": 2024,
+ "slot": 2,
+ "section": "varc",
+ "number": 15,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nRecent important scientific findings have emerged from crossing the boundaries of scientific fields. They stem from physicists collaborating with biologists, sociologists and others, to answer questions about our world. But physicists and their potential collaborators often find their cultures out of sync. For one, physicists often discard a lot of information while extracting broad patterns; for other scientists, information is not readily disposed. Further, many non-physicists are uncomfortable with mathematical models. Still, the desire to work on something new and different is real, and there are clear benefits from the collision of views.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</strong></p>\n<p>Recent important scientific findings have emerged from crossing the boundaries of scientific fields. They stem from physicists collaborating with biologists, sociologists and others, to answer questions about our world. But physicists and their potential collaborators often find their cultures out of sync. For one, physicists often discard a lot of information while extracting broad patterns; for other scientists, information is not readily disposed. Further, many non-physicists are uncomfortable with mathematical models. Still, the desire to work on something new and different is real, and there are clear benefits from the collision of views.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Despite differences in their research styles, physicists’ research collaborations with scholars from other disciplines have yielded important research findings.",
+   "html": "<p>Despite differences in their research styles, physicists’ research collaborations with scholars from other disciplines have yielded important research findings.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Large data sets and mathematical models in physics research combined with the research methods of non-physicist collaborators have yielded important scientific findings.",
+   "html": "<p>Large data sets and mathematical models in physics research combined with the research methods of non-physicist collaborators have yielded important scientific findings.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The desire to diversify their research and answer important questions has led to several collaborations between physicists and other social scientists.",
+   "html": "<p>The desire to diversify their research and answer important questions has led to several collaborations between physicists and other social scientists.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Physicists have successfully buried their differences on research methods applied in other fields in their desire to find answers to baffling scientific questions.",
+   "html": "<p>Physicists have successfully buried their differences on research methods applied in other fields in their desire to find answers to baffling scientific questions.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

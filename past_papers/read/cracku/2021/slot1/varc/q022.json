@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:40.895Z",
+ "year": 2021,
+ "slot": 1,
+ "section": "varc",
+ "number": 22,
+ "kind": "choices",
+ "text": "Which one of the following cannot be inferred from Alexandra Schnell’s experiment?",
+ "html": "\n            \n                <div><p>Which one of the following cannot be inferred from Alexandra Schnell’s experiment?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Like human children, cuttlefish are capable of self-control.",
+   "html": "<p>Like human children, cuttlefish are capable of self-control.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Intelligence in a species is impossible without sociability.",
+   "html": "<p>Intelligence in a species is impossible without sociability.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Cuttlefish exercise choice when it comes to food.",
+   "html": "<p>Cuttlefish exercise choice when it comes to food.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Cuttlefish exert self-control with the help of diversions.",
+   "html": "<p>Cuttlefish exert self-control with the help of diversions.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s1-p4",
+ "direction": null,
+ "pictures": []
+}

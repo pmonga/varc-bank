@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:31.247Z",
+ "year": 2023,
+ "slot": 2,
+ "section": "varc",
+ "number": 9,
+ "kind": "choices",
+ "text": "According to the author, companies like ThredUP have not caught on in the UK for all of the following reasons EXCEPT that:",
+ "html": "\n            \n                <div><p>According to the author, companies like ThredUP have not caught on in the UK for all of the following reasons EXCEPT that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "recycling is currently not financially attractive for luxury brands.",
+   "html": "<p>recycling is currently not financially attractive for luxury brands.</p>"
+  },
+  {
+   "id": "2",
+   "text": "luxury brands want to maintain their brand image.",
+   "html": "<p>luxury brands want to maintain their brand image.</p>"
+  },
+  {
+   "id": "3",
+   "text": "luxury brands do not like their product to be devalued.",
+   "html": "<p>luxury brands do not like their product to be devalued.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the British don’t buy second-hand clothing.",
+   "html": "<p>the British don’t buy second-hand clothing.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s2-p2",
+ "direction": null,
+ "pictures": []
+}

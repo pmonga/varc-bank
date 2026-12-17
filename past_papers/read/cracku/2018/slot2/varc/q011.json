@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:55.634Z",
+ "year": 2018,
+ "slot": 2,
+ "section": "varc",
+ "number": 11,
+ "kind": "choices",
+ "text": "All of the following evidence supports the passage’s explanation of sea travel/trade EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following evidence supports the passage’s explanation of sea travel/trade EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the oldest fossil evidence of white-lipped grove snails in Ireland dates back to roughly 9,000 years ago, the time when humans colonised Ireland.",
+   "html": "<p>the oldest fossil evidence of white-lipped grove snails in Ireland dates back to roughly 9,000 years ago, the time when humans colonised Ireland.</p>"
+  },
+  {
+   "id": "2",
+   "text": "archaeological evidence of early sea trade between the ancient peoples of Spain and Ireland via the Atlantic Ocean.",
+   "html": "<p>archaeological evidence of early sea trade between the ancient peoples of Spain and Ireland via the Atlantic Ocean.</p>"
+  },
+  {
+   "id": "3",
+   "text": "absence of genetic variation within the white-lipped grove snails of Ireland and the Pyrenees, whose genes were sampled.",
+   "html": "<p>absence of genetic variation within the white-lipped grove snails of Ireland and the Pyrenees, whose genes were sampled.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the coincidental existence of similar traits in the white-lipped grove snails of Ireland and the Pyrenees because of convergent evolution.",
+   "html": "<p>the coincidental existence of similar traits in the white-lipped grove snails of Ireland and the Pyrenees because of convergent evolution.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s2-p2",
+ "direction": null,
+ "pictures": []
+}

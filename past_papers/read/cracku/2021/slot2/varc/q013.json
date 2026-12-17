@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:49.120Z",
+ "year": 2021,
+ "slot": 2,
+ "section": "varc",
+ "number": 13,
+ "kind": "choices",
+ "text": "The central theme of the passage is about the choice between:",
+ "html": "\n            \n                <div><p>The central theme of the passage is about the choice between:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "stories that unite people and those that distinguish groups from each other.",
+   "html": "<p>stories that unite people and those that distinguish groups from each other.</p>"
+  },
+  {
+   "id": "2",
+   "text": "attaining social cohesion and propagating objective truth.",
+   "html": "<p>attaining social cohesion and propagating objective truth.</p>"
+  },
+  {
+   "id": "3",
+   "text": "leaders who unknowingly spread fictions and those who intentionally do so.",
+   "html": "<p>leaders who unknowingly spread fictions and those who intentionally do so.</p>"
+  },
+  {
+   "id": "4",
+   "text": "truth and power.",
+   "html": "<p>truth and power.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s2-p3",
+ "direction": null,
+ "pictures": []
+}

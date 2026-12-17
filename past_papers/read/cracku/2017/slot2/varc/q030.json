@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 30,
+ "kind": "choices",
+ "text": "Based on this extract, the author would support which one of the following actions?",
+ "html": "\n            \n                <div><p>Based on this extract, the author would support which one of the following actions?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The use of snow machines in winter to ensure snow cover of at least eight inches.",
+   "html": "<p>The use of snow machines in winter to ensure snow cover of at least eight inches.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Government action to curb climate change.",
+   "html": "<p>Government action to curb climate change.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Adding nutrients to the soil in winter.",
+   "html": "<p>Adding nutrients to the soil in winter.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Planting more shrubs in areas of short snow season.",
+   "html": "<p>Planting more shrubs in areas of short snow season.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p5",
+ "direction": null,
+ "pictures": []
+}

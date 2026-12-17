@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:18.088Z",
+ "year": 2022,
+ "slot": 3,
+ "section": "varc",
+ "number": 19,
+ "kind": "choices",
+ "text": "From the passage, we can infer that the author is apprehensive about the use of sophisticated automation for all of the following reasons EXCEPT that:",
+ "html": "\n            \n                <div><p>From the passage, we can infer that the author is apprehensive about the use of sophisticated automation for all of the following reasons EXCEPT that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "it stunts the development of its users.",
+   "html": "<p>it stunts the development of its users.</p>"
+  },
+  {
+   "id": "2",
+   "text": "it could mislead people.",
+   "html": "<p>it could mislead people.</p>"
+  },
+  {
+   "id": "3",
+   "text": "computers could replace humans.",
+   "html": "<p>computers could replace humans.</p>"
+  },
+  {
+   "id": "4",
+   "text": "it stops users from exercising their minds.",
+   "html": "<p>it stops users from exercising their minds.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s3-p4",
+ "direction": null,
+ "pictures": []
+}

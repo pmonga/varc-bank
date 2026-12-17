@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:09.531Z",
+ "year": 2019,
+ "slot": 2,
+ "section": "varc",
+ "number": 21,
+ "kind": "choices",
+ "text": "A French ethnographer decides to study the culture of a Nigerian tribe. Which of the following is most likely to be the view of the author of the passage?",
+ "html": "\n            \n                <div><p>A French ethnographer decides to study the culture of a Nigerian tribe. Which of the following is most likely to be the view of the author of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The author would discourage the ethnographer from conducting the study as Nigerian ethnographers can better understand the tribe.",
+   "html": "<p>The author would discourage the ethnographer from conducting the study as Nigerian ethnographers can better understand the tribe.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The author would encourage the ethnographer, but ask him/her to first learn the language of the Nigerian tribe s/he wishes to study.",
+   "html": "<p>The author would encourage the ethnographer, but ask him/her to first learn the language of the Nigerian tribe s/he wishes to study.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The author would encourage the ethnographer, but ask him/her to be mindful of his/her racial and gender identity in the process.",
+   "html": "<p>The author would encourage the ethnographer, but ask him/her to be mindful of his/her racial and gender identity in the process.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The author would encourage the ethnographer and recommend him/her to hire a good translator for the purpose of holding interviews.",
+   "html": "<p>The author would encourage the ethnographer and recommend him/her to hire a good translator for the purpose of holding interviews.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s2-p4",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:55.634Z",
+ "year": 2018,
+ "slot": 2,
+ "section": "varc",
+ "number": 29,
+ "kind": "choices",
+ "text": "Read the following paragraph and select the option that best captures its essence:\nA Japanese government panel announced that it recommends regulating only genetically modified organisms that have had foreign genes permanently introduced into their genomes and not those whose endogenous genes have been edited. The only stipulation is that researchers and businesses will have to register their modifications to plants or animals with the government, with the exception of microbes cultured in contained environments. Reactions to the decision are mixed. While lauding the potential benefits of genome editing, an editorial opposes across-the-board permission. Unforeseen risks in gene editing cannot be ruled out. All genetically modified products must go through the same safety and labeling processes regardless of method.",
+ "html": "\n            \n                <div><p><strong>Read the following paragraph and select the option that best captures its essence:</strong></p><p>A Japanese government panel announced that it recommends regulating only genetically modified organisms that have had foreign genes permanently introduced into their genomes and not those whose endogenous genes have been edited. The only stipulation is that researchers and businesses will have to register their modifications to plants or animals with the government, with the exception of microbes cultured in contained environments. Reactions to the decision are mixed. While lauding the potential benefits of genome editing, an editorial opposes across-the-board permission. Unforeseen risks in gene editing cannot be ruled out. All genetically modified products must go through the same safety and labeling processes regardless of method.<br></p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Excepting microbes cultured in contained environments from the regulations of genome editing is premature.",
+   "html": "<p>Excepting microbes cultured in contained environments from the regulations of genome editing is premature.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Creating categories within genetically modified products in terms of transgenic modification and genome editing advances science but defies laws.",
+   "html": "<p>Creating categories within genetically modified products in terms of transgenic modification and genome editing advances science but defies laws.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Exempting from regulations the editing of endogenous genes is not desirable as this procedure might be risk-prone.",
+   "html": "<p>Exempting from regulations the editing of endogenous genes is not desirable as this procedure might be risk-prone.</p>"
+  },
+  {
+   "id": "4",
+   "text": "A government panel in Japan says transgenic modification and genome editing are not the same.",
+   "html": "<p>A government panel in Japan says transgenic modification and genome editing are not the same.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

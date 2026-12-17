@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:38.147Z",
+ "year": 2023,
+ "slot": 3,
+ "section": "varc",
+ "number": 12,
+ "kind": "choices",
+ "text": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit.\nSentence: Beyond undermining the monopoly of the State on the use of force, armed conflict also creates an environment that can enable organized crime to prosper.\nParagraph: ___(1)___. Linkages between illicit arms, organized crime, and armed conflict can reinforce one another while also escalating and prolonging violence and eroding governance.___(2)___. Financial gains from crime can lengthen or intensify armed conflicts by creating revenue streams for non-State armed groups (NSAGs).___(3)___. In this context, when hostilities cease and parties to a conflict move towards a peaceful resolution, the widespread availability of surplus arms and ammunition can contribute to a situation of ‘criminalized peace’ that obstructs sustainable peacebuilding efforts.___(4)___.",
+ "html": "\n            \n                <div><p>There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit.<br>Sentence: Beyond undermining the monopoly of the State on the use of force, armed conflict also creates an environment that can enable organized crime to prosper.</p>\n<p>Paragraph: ___(1)___. Linkages between illicit arms, organized crime, and armed conflict can reinforce one another while also escalating and prolonging violence and eroding governance.___(2)___. Financial gains from crime can lengthen or intensify armed conflicts by creating revenue streams for non-State armed groups (NSAGs).___(3)___. In this context, when hostilities cease and parties to a conflict move towards a peaceful resolution, the widespread availability of surplus arms and ammunition can contribute to a situation of ‘criminalized peace’ that obstructs sustainable peacebuilding efforts.___(4)___.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Option 4",
+   "html": "<p>Option 4</p>"
+  },
+  {
+   "id": "2",
+   "text": "Option 3",
+   "html": "<p>Option 3</p>"
+  },
+  {
+   "id": "3",
+   "text": "Option 1",
+   "html": "<p>Option 1</p>"
+  },
+  {
+   "id": "4",
+   "text": "Option 2",
+   "html": "<p>Option 2</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

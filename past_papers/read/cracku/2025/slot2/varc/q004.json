@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:14.514Z",
+ "year": 2025,
+ "slot": 2,
+ "section": "varc",
+ "number": 4,
+ "kind": "choices",
+ "text": "On the basis of the information in the passage, what is the most likely function of carotenoids in Mexican tetra cavefish?",
+ "html": "\n            \n                <div><p>On the basis of the information in the passage, what is the most likely function of carotenoids in Mexican tetra cavefish?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "To act as a substitute for eyes.",
+   "html": "<p>To act as a substitute for eyes.</p>"
+  },
+  {
+   "id": "2",
+   "text": "To help the fat cells store nutrients.",
+   "html": "<p>To help the fat cells store nutrients.</p>"
+  },
+  {
+   "id": "3",
+   "text": "To render bright yellow colour to the cavefish.",
+   "html": "<p>To render bright yellow colour to the cavefish.</p>"
+  },
+  {
+   "id": "4",
+   "text": "To control inflammation from the bursting of fat cells.",
+   "html": "<p>To control inflammation from the bursting of fat cells.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s2-p1",
+ "direction": null,
+ "pictures": []
+}

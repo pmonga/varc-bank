@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 6,
+ "kind": "choices",
+ "text": "In paragraph 4, the phrase, “The fabric of elephant society . . . has[s] effectively been frayed by . . .” is:",
+ "html": "\n            \n                <div><p>In paragraph 4, the phrase, “The fabric of elephant society . . . has[s] effectively been frayed by . . .” is:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "an accurate description of the condition of elephant herds today.",
+   "html": "<p>an accurate description of the condition of elephant herds today.</p>"
+  },
+  {
+   "id": "2",
+   "text": "a metaphor for the effect of human activity on elephant communities.",
+   "html": "<p>a metaphor for the effect of human activity on elephant communities.</p>"
+  },
+  {
+   "id": "3",
+   "text": "an exaggeration aimed at bolstering Bradshaw’s claims.",
+   "html": "<p>an exaggeration aimed at bolstering Bradshaw’s claims.</p>"
+  },
+  {
+   "id": "4",
+   "text": "an ode to the fragility of elephant society today.",
+   "html": "<p>an ode to the fragility of elephant society today.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s1-p1",
+ "direction": null,
+ "pictures": []
+}

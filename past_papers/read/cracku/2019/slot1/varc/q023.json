@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 23,
+ "kind": "choices",
+ "text": "Which of the following is the primary reason for why storytellers are still fascinated by the story of Aladdin?",
+ "html": "\n            \n                <div><p>Which of the following is the primary reason for why storytellers are still fascinated by the story of Aladdin?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The traveller's experience that inspired the tale of Aladdin resonates even today.",
+   "html": "<p>The traveller's experience that inspired the tale of Aladdin resonates even today.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The archetype of the rags-to-riches story of Aladdin makes it popular even today.",
+   "html": "<p>The archetype of the rags-to-riches story of Aladdin makes it popular even today.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The tale of Aladdin documents the history of Europe and Middle East.",
+   "html": "<p>The tale of Aladdin documents the history of Europe and Middle East.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The story of Aladdin is evidence of the eighteenth century French Orientalist attitude.",
+   "html": "<p>The story of Aladdin is evidence of the eighteenth century French Orientalist attitude.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p4",
+ "direction": null,
+ "pictures": []
+}

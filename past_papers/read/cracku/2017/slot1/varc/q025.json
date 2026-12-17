@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 25,
+ "kind": "choices",
+ "text": "The role of natural phenomena in influencing map-making conventions is seen most clearly in",
+ "html": "\n            \n                <div><p>The role of natural phenomena in influencing map-making conventions is seen most clearly in</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "early Egyptian maps",
+   "html": "<p>early Egyptian maps</p>"
+  },
+  {
+   "id": "2",
+   "text": "early Islamic maps",
+   "html": "<p>early Islamic maps</p>"
+  },
+  {
+   "id": "3",
+   "text": "early Chinese maps",
+   "html": "<p>early Chinese maps</p>"
+  },
+  {
+   "id": "4",
+   "text": "early Christian maps",
+   "html": "<p>early Christian maps</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p4",
+ "direction": null,
+ "pictures": []
+}

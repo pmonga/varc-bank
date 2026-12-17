@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:55.634Z",
+ "year": 2018,
+ "slot": 2,
+ "section": "varc",
+ "number": 12,
+ "kind": "choices",
+ "text": "All of the following can be a possible feature of the No Child Left Behind Act of 2001, EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following can be a possible feature of the No Child Left Behind Act of 2001, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "school funding and sanctions are tied to yearly improvement shown on tests.",
+   "html": "<p>school funding and sanctions are tied to yearly improvement shown on tests.</p>"
+  },
+  {
+   "id": "2",
+   "text": "standardised test scores can be critical in determining a student’s educational future.",
+   "html": "<p>standardised test scores can be critical in determining a student’s educational future.</p>"
+  },
+  {
+   "id": "3",
+   "text": "assessment is dependent on the teacher's subjective evaluation of students' class participation.",
+   "html": "<p>assessment is dependent on the teacher's subjective evaluation of students' class participation.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the focus is more on test-taking skills than on higher order thinking and problem-solving.",
+   "html": "<p>the focus is more on test-taking skills than on higher order thinking and problem-solving.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s2-p3",
+ "direction": null,
+ "pictures": []
+}

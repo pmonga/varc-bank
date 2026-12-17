@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:55.634Z",
+ "year": 2018,
+ "slot": 2,
+ "section": "varc",
+ "number": 8,
+ "kind": "choices",
+ "text": "The passage outlines several hypotheses and evidence related to white-lipped grove snails to arrive at the most convincing explanation for:",
+ "html": "\n            \n                <div><p>The passage outlines several hypotheses and evidence related to white-lipped grove snails to arrive at the most convincing explanation for:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "why the white-lipped variety of grove snails are found only in Ireland and the Pyrenees.",
+   "html": "<p>why the white-lipped variety of grove snails are found only in Ireland and the Pyrenees.</p>"
+  },
+  {
+   "id": "2",
+   "text": "why the white-lipped variety of grove snails were wiped out everywhere except in Ireland and the Pyrenees.",
+   "html": "<p>why the white-lipped variety of grove snails were wiped out everywhere except in Ireland and the Pyrenees.</p>"
+  },
+  {
+   "id": "3",
+   "text": "how the white-lipped variety of grove snails might have migrated from the Pyrenees to Ireland.",
+   "html": "<p>how the white-lipped variety of grove snails might have migrated from the Pyrenees to Ireland.</p>"
+  },
+  {
+   "id": "4",
+   "text": "how the white-lipped variety of grove snails independently evolved in Ireland and the Pyrenees.",
+   "html": "<p>how the white-lipped variety of grove snails independently evolved in Ireland and the Pyrenees.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s2-p2",
+ "direction": null,
+ "pictures": []
+}

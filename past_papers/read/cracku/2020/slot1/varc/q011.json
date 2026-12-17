@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:16.602Z",
+ "year": 2020,
+ "slot": 1,
+ "section": "varc",
+ "number": 11,
+ "kind": "choices",
+ "text": "In the context of the passage, which one of the following can be inferred with regard to the use of currency during the Tang era?",
+ "html": "\n            \n                <div><p>In the context of the passage, which one of the following can be inferred with regard to the use of currency during the Tang era?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Currency that deteriorated easily was not used for official work.",
+   "html": "<p>Currency that deteriorated easily was not used for official work.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Copper coins were more valuable and durable than textiles.",
+   "html": "<p>Copper coins were more valuable and durable than textiles.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Grains were the most used currency because of government requirements.",
+   "html": "<p>Grains were the most used currency because of government requirements.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Currency usage was similar to that of modern times.",
+   "html": "<p>Currency usage was similar to that of modern times.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s1-p2",
+ "direction": null,
+ "pictures": []
+}

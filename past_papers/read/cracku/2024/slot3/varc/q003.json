@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:01.077Z",
+ "year": 2024,
+ "slot": 3,
+ "section": "varc",
+ "number": 3,
+ "kind": "choices",
+ "text": "Which one of the following hypothetical scenarios, if true, would most strongly undermine the central ideas of the passage?",
+ "html": "\n            \n                <div><p>Which one of the following hypothetical scenarios, if true, would most strongly undermine the central ideas of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Most liberal arts students will pursue jobs in publishing and human resource management rather than doctorates in linguistics.",
+   "html": "<p>Most liberal arts students will pursue jobs in publishing and human resource management rather than doctorates in linguistics.</p>"
+  },
+  {
+   "id": "2",
+   "text": "A liberal arts education requires that, in addition to being fluent in English, students gain fluency in two of the top five most spoken languages globally.",
+   "html": "<p>A liberal arts education requires that, in addition to being fluent in English, students gain fluency in two of the top five most spoken languages globally.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Schools that teach endangered languages can preserve the language only for a generation.",
+   "html": "<p>Schools that teach endangered languages can preserve the language only for a generation.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Recording a dying language that has only a few remaining speakers freezes it in time: it stops evolving further.",
+   "html": "<p>Recording a dying language that has only a few remaining speakers freezes it in time: it stops evolving further.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s3-p1",
+ "direction": null,
+ "pictures": []
+}

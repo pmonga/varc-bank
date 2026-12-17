@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:31.284Z",
+ "year": 2020,
+ "slot": 3,
+ "section": "varc",
+ "number": 17,
+ "kind": "choices",
+ "text": "According to the passage, Said’s book, “Orientalism”:",
+ "html": "\n            \n                <div><p>According to the passage, Said’s book, “Orientalism”:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "argued that cultural imperialism was more significant than colonial domination.",
+   "html": "<p>argued that cultural imperialism was more significant than colonial domination.</p>"
+  },
+  {
+   "id": "2",
+   "text": "explained the difference between the representation of people and the actual fact",
+   "html": "<p>explained the difference between the representation of people and the actual fact</p>"
+  },
+  {
+   "id": "3",
+   "text": "illustrated how narrow minded and racist westerners were",
+   "html": "<p>illustrated how narrow minded and racist westerners were</p>"
+  },
+  {
+   "id": "4",
+   "text": "demonstrated how cultural imperialism was used to justify colonial domination.",
+   "html": "<p>demonstrated how cultural imperialism was used to justify colonial domination.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s3-p3",
+ "direction": null,
+ "pictures": []
+}

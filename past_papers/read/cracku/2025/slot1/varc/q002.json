@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:07.944Z",
+ "year": 2025,
+ "slot": 1,
+ "section": "varc",
+ "number": 2,
+ "kind": "choices",
+ "text": "The last paragraph of the passage refers to “middle-class, white, professional men”. Which one of the following qualities best describes the connection among them?",
+ "html": "\n            \n                <div><p>The last paragraph of the passage refers to “middle-class, white, professional men”. Which one of the following qualities best describes the connection among them?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The borders of criminal responsibility.",
+   "html": "<p>The borders of criminal responsibility.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The opinions of family and neighbours.",
+   "html": "<p>The opinions of family and neighbours.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Eccentricity and aggression.",
+   "html": "<p>Eccentricity and aggression.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Empathy and imagination.",
+   "html": "<p>Empathy and imagination.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s1-p1",
+ "direction": null,
+ "pictures": []
+}

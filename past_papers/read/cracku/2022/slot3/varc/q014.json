@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:18.088Z",
+ "year": 2022,
+ "slot": 3,
+ "section": "varc",
+ "number": 14,
+ "kind": "choices",
+ "text": "It can be inferred from the passage that the author is not likely to support the view that:",
+ "html": "\n            \n                <div><p>It can be inferred from the passage that the author is not likely to support the view that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "India’s culture has evolved over the centuries.",
+   "html": "<p>India’s culture has evolved over the centuries.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the Orientalist view of Asia fired the imagination of some Western poets.",
+   "html": "<p>the Orientalist view of Asia fired the imagination of some Western poets.</p>"
+  },
+  {
+   "id": "3",
+   "text": "India became a colony although it matched the technical knowledge of the West.",
+   "html": "<p>India became a colony although it matched the technical knowledge of the West.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Indian culture acknowledges the material aspects of life.",
+   "html": "<p>Indian culture acknowledges the material aspects of life.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s3-p3",
+ "direction": null,
+ "pictures": []
+}

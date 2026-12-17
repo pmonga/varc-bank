@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:31.284Z",
+ "year": 2020,
+ "slot": 3,
+ "section": "varc",
+ "number": 15,
+ "kind": "choices",
+ "text": "American travel literature of the 1920s:",
+ "html": "\n            \n                <div><p>American travel literature of the 1920s:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "showed participation in local traditions.",
+   "html": "<p>showed participation in local traditions.</p>"
+  },
+  {
+   "id": "2",
+   "text": "developed the male protagonists’ desire for independence",
+   "html": "<p>developed the male protagonists’ desire for independence</p>"
+  },
+  {
+   "id": "3",
+   "text": "presented travellers’ discovery of their identity as different from others.",
+   "html": "<p>presented travellers’ discovery of their identity as different from others.</p>"
+  },
+  {
+   "id": "4",
+   "text": "celebrated the freedom that travel gives.",
+   "html": "<p>celebrated the freedom that travel gives.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s3-p3",
+ "direction": null,
+ "pictures": []
+}

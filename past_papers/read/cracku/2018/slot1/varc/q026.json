@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 26,
+ "kind": "choices",
+ "text": "The Emory University experiment with mice points to the inheritance of:",
+ "html": "\n            \n                <div><p>The Emory University experiment with mice points to the inheritance of:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "acquired parental fears",
+   "html": "<p>acquired parental fears</p>"
+  },
+  {
+   "id": "2",
+   "text": "acquired characteristics",
+   "html": "<p>acquired characteristics</p>"
+  },
+  {
+   "id": "3",
+   "text": "psychological markers",
+   "html": "<p>psychological markers</p>"
+  },
+  {
+   "id": "4",
+   "text": "personality traits",
+   "html": "<p>personality traits</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s1-p4",
+ "direction": null,
+ "pictures": []
+}

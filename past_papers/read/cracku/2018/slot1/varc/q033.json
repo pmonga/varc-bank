@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 33,
+ "kind": "choices",
+ "text": "In the second paragraph, the phrase “what hammering a nail is to halting a falling skyscraper” means:",
+ "html": "\n            \n                <div><p>In the second paragraph, the phrase “what hammering a nail is to halting a falling skyscraper” means:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "focusing on single-use plastic bags to reduce the plastics footprint.",
+   "html": "<p>focusing on single-use plastic bags to reduce the plastics footprint.</p>"
+  },
+  {
+   "id": "2",
+   "text": "encouraging the responsible production of plastics by firms.",
+   "html": "<p>encouraging the responsible production of plastics by firms.</p>"
+  },
+  {
+   "id": "3",
+   "text": "relying on emerging technologies to mitigate the ill-effects of plastic pollution.",
+   "html": "<p>relying on emerging technologies to mitigate the ill-effects of plastic pollution.</p>"
+  },
+  {
+   "id": "4",
+   "text": "focusing on consumer behaviour to tackle the problem of plastics pollution.",
+   "html": "<p>focusing on consumer behaviour to tackle the problem of plastics pollution.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s1-p5",
+ "direction": null,
+ "pictures": []
+}

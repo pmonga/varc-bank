@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:07.944Z",
+ "year": 2025,
+ "slot": 1,
+ "section": "varc",
+ "number": 22,
+ "kind": "choices",
+ "text": "Which one of the following observations would most strengthen the passage's claim that a first-order tail event raises the probability of further tail events in complex systems?",
+ "html": "\n            \n                <div><p>Which one of the following observations would most strengthen the passage's claim that a first-order tail event raises the probability of further tail events in complex systems?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "In epidemic networks, initial super-spreading episodes are isolated spikes after which outbreak sizes match the baseline distribution from independent contact models across comparable cities with no rise in the frequency or size of later extreme clusters.",
+   "html": "<p>In epidemic networks, initial super-spreading episodes are isolated spikes after which outbreak sizes match the baseline distribution from independent contact models across comparable cities with no rise in the frequency or size of later extreme clusters.</p>"
+  },
+  {
+   "id": "2",
+   "text": "River discharge records show water levels fit a normal distribution with thin tails that match laboratory data, regardless of storms or floods.",
+   "html": "<p>River discharge records show water levels fit a normal distribution with thin tails that match laboratory data, regardless of storms or floods.</p>"
+  },
+  {
+   "id": "3",
+   "text": "After a major equity crash, researchers find dense clusters of large daily moves for several weeks, with extreme days occurring far more often than in normal circumstances for assets with customarily low volatility profiles.",
+   "html": "<p>After a major equity crash, researchers find dense clusters of large daily moves for several weeks, with extreme days occurring far more often than in normal circumstances for assets with customarily low volatility profiles.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Following large earthquakes, regional seismic activity returns to baseline within hours with no aftershock sequence once data are adjusted for reporting effects, which suggests independence across events rather than any elevation in subsequent tail probabilities.",
+   "html": "<p>Following large earthquakes, regional seismic activity returns to baseline within hours with no aftershock sequence once data are adjusted for reporting effects, which suggests independence across events rather than any elevation in subsequent tail probabilities.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s1-p4",
+ "direction": null,
+ "pictures": []
+}

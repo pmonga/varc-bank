@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:07.944Z",
+ "year": 2025,
+ "slot": 1,
+ "section": "varc",
+ "number": 13,
+ "kind": "choices",
+ "text": "What relation does the “communication problem” mentioned in paragraph 2 have to the questions that the author recounts at the beginning of the passage?",
+ "html": "\n            \n                <div><p>What relation does the “communication problem” mentioned in paragraph 2 have to the questions that the author recounts at the beginning of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Unfamiliar forms and terms might get in the way of our seeing electronic music as music, but this can be overcome.",
+   "html": "<p>Unfamiliar forms and terms might get in the way of our seeing electronic music as music, but this can be overcome.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Its unfamiliar “language of forms” and novel terms mean that we cannot see electronic music as music since it does not employ traditional musical concepts.",
+   "html": "<p>Its unfamiliar “language of forms” and novel terms mean that we cannot see electronic music as music since it does not employ traditional musical concepts.</p>"
+  },
+  {
+   "id": "3",
+   "text": "None; they are unrelated to one another and form parts of different discussions.",
+   "html": "<p>None; they are unrelated to one another and form parts of different discussions.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The communication problem is what allows us to see electronic music as music because music must be difficult to understand.",
+   "html": "<p>The communication problem is what allows us to see electronic music as music because music must be difficult to understand.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s1-p3",
+ "direction": null,
+ "pictures": []
+}

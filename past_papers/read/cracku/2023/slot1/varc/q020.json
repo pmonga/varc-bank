@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:24.468Z",
+ "year": 2023,
+ "slot": 1,
+ "section": "varc",
+ "number": 20,
+ "kind": "choices",
+ "text": "The inhabitants of Lozère have to grapple with all of the following problems, EXCEPT:",
+ "html": "\n            \n                <div><p>The inhabitants of Lozère have to grapple with all of the following problems, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "lack of educational facilities.",
+   "html": "<p>lack of educational facilities.</p>"
+  },
+  {
+   "id": "2",
+   "text": "poor rural communication infrastructure.",
+   "html": "<p>poor rural communication infrastructure.</p>"
+  },
+  {
+   "id": "3",
+   "text": "livestock losses.",
+   "html": "<p>livestock losses.</p>"
+  },
+  {
+   "id": "4",
+   "text": "decline in the number of hunting licences.",
+   "html": "<p>decline in the number of hunting licences.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s1-p4",
+ "direction": null,
+ "pictures": []
+}

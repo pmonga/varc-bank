@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:07.944Z",
+ "year": 2025,
+ "slot": 1,
+ "section": "varc",
+ "number": 6,
+ "kind": "choices",
+ "text": "Which one of the options below best summarises the passage?",
+ "html": "\n            \n                <div><p>Which one of the options below best summarises the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The passage claims that evaluating the effect of income inequality on economic growth without considering both short- and long-term consequences is misguided",
+   "html": "<p>The passage claims that evaluating the effect of income inequality on economic growth without considering both short- and long-term consequences is misguided</p>"
+  },
+  {
+   "id": "2",
+   "text": "The passage confines its discussion to financing gaps and corporate control while undercutting cross country evidence and overlooking the significance of concerns regarding human capital accumulation, fertility rates, and income redistribution under democratisation.",
+   "html": "<p>The passage confines its discussion to financing gaps and corporate control while undercutting cross country evidence and overlooking the significance of concerns regarding human capital accumulation, fertility rates, and income redistribution under democratisation.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The passage argues that income inequality accelerates economic growth while also emphasising the significance of concerns regarding human capital accumulation, fertility rates, and political instability.",
+   "html": "<p>The passage argues that income inequality accelerates economic growth while also emphasising the significance of concerns regarding human capital accumulation, fertility rates, and political instability.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The passage outlines investment, incentive, and governance channels through which income inequality may support economic growth and reports short-term gains while noting longterm drawbacks",
+   "html": "<p>The passage outlines investment, incentive, and governance channels through which income inequality may support economic growth and reports short-term gains while noting longterm drawbacks</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s1-p2",
+ "direction": null,
+ "pictures": []
+}

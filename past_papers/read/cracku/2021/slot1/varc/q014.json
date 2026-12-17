@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:40.895Z",
+ "year": 2021,
+ "slot": 1,
+ "section": "varc",
+ "number": 14,
+ "kind": "choices",
+ "text": "All of the following statements can be inferred from the passage EXCEPT that:",
+ "html": "\n            \n                <div><p>All of the following statements can be inferred from the passage EXCEPT that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "utopian and dystopian societies are twins, the progeny of the same parents.",
+   "html": "<p>utopian and dystopian societies are twins, the progeny of the same parents.</p>"
+  },
+  {
+   "id": "2",
+   "text": "it is possible to see utopias as dystopias, with a change in perspective, because one person’s utopia could be seen as another’s dystopia.",
+   "html": "<p>it is possible to see utopias as dystopias, with a change in perspective, because one person’s utopia could be seen as another’s dystopia.</p>"
+  },
+  {
+   "id": "3",
+   "text": "many conceptions of utopian societies emphasise the importance of social uniformity and cultural homogeneity.",
+   "html": "<p>many conceptions of utopian societies emphasise the importance of social uniformity and cultural homogeneity.</p>"
+  },
+  {
+   "id": "4",
+   "text": "utopian societies exist in a long tradition of literature dealing with imaginary people practicing imaginary customs, in imaginary worlds.",
+   "html": "<p>utopian societies exist in a long tradition of literature dealing with imaginary people practicing imaginary customs, in imaginary worlds.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s1-p3",
+ "direction": null,
+ "pictures": []
+}

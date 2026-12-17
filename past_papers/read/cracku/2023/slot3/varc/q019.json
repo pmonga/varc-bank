@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:38.147Z",
+ "year": 2023,
+ "slot": 3,
+ "section": "varc",
+ "number": 19,
+ "kind": "choices",
+ "text": "The author refers to the ancient Greek philosophers to:",
+ "html": "\n            \n                <div><p>The author refers to the ancient Greek philosophers to:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "show how dreams and visions have for centuries influenced subconscious behaviour and pathbreaking inventions.",
+   "html": "<p>show how dreams and visions have for centuries influenced subconscious behaviour and pathbreaking inventions.</p>"
+  },
+  {
+   "id": "2",
+   "text": "indicate the various similarities between their thinking and Pinker’s conclusions.",
+   "html": "<p>indicate the various similarities between their thinking and Pinker’s conclusions.</p>"
+  },
+  {
+   "id": "3",
+   "text": "reveal gaps in Pinker’s discussion of the importance of ethical considerations in rational behaviour.",
+   "html": "<p>reveal gaps in Pinker’s discussion of the importance of ethical considerations in rational behaviour.</p>"
+  },
+  {
+   "id": "4",
+   "text": "highlight the influence of their thinking on the development of Pinker’s arguments.",
+   "html": "<p>highlight the influence of their thinking on the development of Pinker’s arguments.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s3-p3",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:09.531Z",
+ "year": 2019,
+ "slot": 2,
+ "section": "varc",
+ "number": 32,
+ "kind": "choices",
+ "text": "Social movement organizations often struggle to mobilize supporters from allied movements in their efforts to achieve critical mass. Organizations with hybrid identities—those whose organizational identities span the boundaries of two or more social movements, issues, or identities—are vital to mobilizing these constituencies. Studies of the post-9/11 U.S. antiwar movement show that individuals with past involvement in non-anti-war movements are more likely to join hybrid organizations than are individuals without involvement in non-anti-war movements. In addition, they show that organizations with hybrid identities occupy relatively more central positions in inter-organizational contact networks within the antiwar movement and thus recruit significantly more participants in demonstrations than do non hybrid organizations.",
+ "html": "\n            \n                <div><p>Social movement organizations often struggle to mobilize supporters from allied movements in their efforts to achieve critical mass. Organizations with hybrid identities—those whose organizational identities span the boundaries of two or more social movements, issues, or identities—are vital to mobilizing these constituencies. Studies of the post-9/11 U.S. antiwar movement show that individuals with past involvement in non-anti-war movements are more likely to join hybrid organizations than are individuals without involvement in non-anti-war movements. In addition, they show that organizations with hybrid identities occupy relatively more central positions in inter-organizational contact networks within the antiwar movement and thus recruit significantly more participants in demonstrations than do non hybrid organizations.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Movements that work towards social change often find it difficult to mobilize a critical mass of supporters.",
+   "html": "<p>Movements that work towards social change often find it difficult to mobilize a critical mass of supporters.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Organizations with hybrid identities are able to mobilize individuals with different points of view.",
+   "html": "<p>Organizations with hybrid identities are able to mobilize individuals with different points of view.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Post 9/11 studies show that people who are involved in non anti-war movements are likely to join hybrid organizations.",
+   "html": "<p>Post 9/11 studies show that people who are involved in non anti-war movements are likely to join hybrid organizations.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Hybrid organizations attract individuals that are deeply involved in anti-war movements.",
+   "html": "<p>Hybrid organizations attract individuals that are deeply involved in anti-war movements.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.",
+ "pictures": []
+}

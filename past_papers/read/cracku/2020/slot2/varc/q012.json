@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:23.368Z",
+ "year": 2020,
+ "slot": 2,
+ "section": "varc",
+ "number": 12,
+ "kind": "choices",
+ "text": "Which one of the following statements best captures the main argument of the last paragraph of the passage?",
+ "html": "\n            \n                <div><p>Which one of the following statements best captures the main argument of the last paragraph of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The development of the renewable energy sector is a double-edged sword.",
+   "html": "<p>The development of the renewable energy sector is a double-edged sword.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Renewable energy systems are not democratic unless they are corporate-controlled.",
+   "html": "<p>Renewable energy systems are not democratic unless they are corporate-controlled.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Renewable energy produced at the household or neighbourhood level is more efficient than mass-produced forms of energy.",
+   "html": "<p>Renewable energy produced at the household or neighbourhood level is more efficient than mass-produced forms of energy.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Most forms of renewable energy are not profitable investments for institutional investors.",
+   "html": "<p>Most forms of renewable energy are not profitable investments for institutional investors.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s2-p2",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:09.531Z",
+ "year": 2019,
+ "slot": 2,
+ "section": "varc",
+ "number": 7,
+ "kind": "choices",
+ "text": "By “digital colonialism”, critics of the CyArk-Google project are referring to the fact that:",
+ "html": "\n            \n                <div><p>By “digital colonialism”, critics of the CyArk-Google project are referring to the fact that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the scanning process can damage delicate frescos and statues at the sites.",
+   "html": "<p>the scanning process can damage delicate frescos and statues at the sites.</p>"
+  },
+  {
+   "id": "2",
+   "text": "CyArk and Google have not shared the details of digitisation with the host countries.",
+   "html": "<p>CyArk and Google have not shared the details of digitisation with the host countries.</p>"
+  },
+  {
+   "id": "3",
+   "text": "countries where the scanned sites are located do not own the scan copyrights.",
+   "html": "<p>countries where the scanned sites are located do not own the scan copyrights.</p>"
+  },
+  {
+   "id": "4",
+   "text": "CyArk and Google have been scanning images without copyright permission from host countries.",
+   "html": "<p>CyArk and Google have been scanning images without copyright permission from host countries.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s2-p2",
+ "direction": null,
+ "pictures": []
+}

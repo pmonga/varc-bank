@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:24.468Z",
+ "year": 2023,
+ "slot": 1,
+ "section": "varc",
+ "number": 16,
+ "kind": "choices",
+ "text": "The examples of the Inuit and Aboriginal Australians are offered in the passage to show:",
+ "html": "\n            \n                <div><p>The examples of the Inuit and Aboriginal Australians are offered in the passage to show:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "human resourcefulness across cultures in adapting to their surroundings.",
+   "html": "<p>human resourcefulness across cultures in adapting to their surroundings.</p>"
+  },
+  {
+   "id": "2",
+   "text": "how physical circumstances can dictate human behaviour and cultures.",
+   "html": "<p>how physical circumstances can dictate human behaviour and cultures.</p>"
+  },
+  {
+   "id": "3",
+   "text": "that despite geographical isolation, traditional societies were self-sufficient and adaptive.",
+   "html": "<p>that despite geographical isolation, traditional societies were self-sufficient and adaptive.</p>"
+  },
+  {
+   "id": "4",
+   "text": "how environmental factors lead to comparatively divergent paths in livelihoods and development.",
+   "html": "<p>how environmental factors lead to comparatively divergent paths in livelihoods and development.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s1-p3",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:16.602Z",
+ "year": 2020,
+ "slot": 1,
+ "section": "varc",
+ "number": 8,
+ "kind": "choices",
+ "text": "Inferring from the passage, the author could be most supportive of which one of the following practices?",
+ "html": "\n            \n                <div><p>Inferring from the passage, the author could be most supportive of which one of the following practices?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The availability of language software that will standardise the rules of grammar as an aid to writers.",
+   "html": "<p>The availability of language software that will standardise the rules of grammar as an aid to writers.</p>"
+  },
+  {
+   "id": "2",
+   "text": "A campaign demanding that a writer’s creative license should allow the breaking of grammatical rules.",
+   "html": "<p>A campaign demanding that a writer’s creative license should allow the breaking of grammatical rules.</p>"
+  },
+  {
+   "id": "3",
+   "text": "A Creative Writing course that focuses on how to avoid the use of rhetoric.",
+   "html": "<p>A Creative Writing course that focuses on how to avoid the use of rhetoric.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The critique of standardised rules of punctuation and capitalisation.",
+   "html": "<p>The critique of standardised rules of punctuation and capitalisation.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s1-p1",
+ "direction": null,
+ "pictures": []
+}

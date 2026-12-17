@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:55.634Z",
+ "year": 2018,
+ "slot": 2,
+ "section": "varc",
+ "number": 20,
+ "kind": "choices",
+ "text": "Which of the following best describes the purpose of the example of neuroscience?",
+ "html": "\n            \n                <div><p>Which of the following best describes the purpose of the example of neuroscience?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "In narrow fields of knowledge, a meaningful assessment of expertise has always been possible.",
+   "html": "<p>In narrow fields of knowledge, a meaningful assessment of expertise has always been possible.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Unlike other fields of knowledge, neuroscience is an exceptionally complex field, making a meaningful assessment of neuroscientists impossible.",
+   "html": "<p>Unlike other fields of knowledge, neuroscience is an exceptionally complex field, making a meaningful assessment of neuroscientists impossible.</p>"
+  },
+  {
+   "id": "3",
+   "text": "In the modern age, every field of knowledge is so vast that a meaningful assessment of merit is impossible.",
+   "html": "<p>In the modern age, every field of knowledge is so vast that a meaningful assessment of merit is impossible.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Neuroscience is an advanced field of science because of its connections with other branches of science like oncology and biostatistics.",
+   "html": "<p>Neuroscience is an advanced field of science because of its connections with other branches of science like oncology and biostatistics.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s2-p4",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:31.247Z",
+ "year": 2023,
+ "slot": 2,
+ "section": "varc",
+ "number": 16,
+ "kind": "choices",
+ "text": "Which one of the following research findings would weaken the author’s conclusion in the final paragraph?",
+ "html": "\n            \n                <div><p>Which one of the following research findings would weaken the author’s conclusion in the final paragraph?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Research shows there is a wide variance in the popularity and viewing of Netflix shows across different EU countries.",
+   "html": "<p>Research shows there is a wide variance in the popularity and viewing of Netflix shows across different EU countries.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Research shows that Netflix has been gradually losing market share to other streaming television service providers.",
+   "html": "<p>Research shows that Netflix has been gradually losing market share to other streaming television service providers.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Research shows that Netflix hits produced in France are very popular with North American audiences.",
+   "html": "<p>Research shows that Netflix hits produced in France are very popular with North American audiences.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Research shows that older women across the EU enjoy watching romantic comedies on Netflix, whereas younger women prefer historical fiction dramas.",
+   "html": "<p>Research shows that older women across the EU enjoy watching romantic comedies on Netflix, whereas younger women prefer historical fiction dramas.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s2-p3",
+ "direction": null,
+ "pictures": []
+}

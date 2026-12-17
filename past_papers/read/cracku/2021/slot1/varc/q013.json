@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:40.895Z",
+ "year": 2021,
+ "slot": 1,
+ "section": "varc",
+ "number": 13,
+ "kind": "choices",
+ "text": "Which sequence of words below best captures the narrative of the passage?",
+ "html": "\n            \n                <div><p>Which sequence of words below best captures the narrative of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Utopia - Security - Homogeneity - Intentional community.",
+   "html": "<p>Utopia - Security - Homogeneity - Intentional community.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Relentless transparency - Homogeneity - Utopia - Dystopia.",
+   "html": "<p>Relentless transparency - Homogeneity - Utopia - Dystopia.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Utopia - Security - Dystopia - Coercion.",
+   "html": "<p>Utopia - Security - Dystopia - Coercion.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Curtailment of privacy - Dystopia - Utopia - Intentional community.",
+   "html": "<p>Curtailment of privacy - Dystopia - Utopia - Intentional community.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s1-p3",
+ "direction": null,
+ "pictures": []
+}

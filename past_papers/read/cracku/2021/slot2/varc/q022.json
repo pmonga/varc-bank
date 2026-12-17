@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:49.120Z",
+ "year": 2021,
+ "slot": 2,
+ "section": "varc",
+ "number": 22,
+ "kind": "choices",
+ "text": "Which one of the following best describes the liberal perception of Indian nationalism?",
+ "html": "\n            \n                <div><p>Which one of the following best describes the liberal perception of Indian nationalism?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Indian nationalism’s sophistication resided in its distinction of the material from the spiritual spheres.",
+   "html": "<p>Indian nationalism’s sophistication resided in its distinction of the material from the spiritual spheres.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Indian nationalist discourses reaffirmed traditional gender roles for Indian women.",
+   "html": "<p>Indian nationalist discourses reaffirmed traditional gender roles for Indian women.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Indian nationalism embraced the changes brought about by colonialism in Indian women’s traditional gender roles.",
+   "html": "<p>Indian nationalism embraced the changes brought about by colonialism in Indian women’s traditional gender roles.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Indian nationalist discourses provided an ideological principle of selection.",
+   "html": "<p>Indian nationalist discourses provided an ideological principle of selection.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s2-p4",
+ "direction": null,
+ "pictures": []
+}

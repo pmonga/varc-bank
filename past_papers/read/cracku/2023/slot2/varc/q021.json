@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:31.247Z",
+ "year": 2023,
+ "slot": 2,
+ "section": "varc",
+ "number": 21,
+ "kind": "choices",
+ "text": "All of the following statements are evidence of the decline of liberalism today, EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following statements are evidence of the decline of liberalism today, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "“And technological advances are reducing ever more areas of work into meaningless drudgery.”",
+   "html": "<p>“And technological advances are reducing ever more areas of work into meaningless drudgery.”</p>"
+  },
+  {
+   "id": "2",
+   "text": "“. . . the creation of a business aristocracy, the rise of vast companies . . .”",
+   "html": "<p>“. . . the creation of a business aristocracy, the rise of vast companies . . .”</p>"
+  },
+  {
+   "id": "3",
+   "text": "“Democracy has degenerated into a theatre of the absurd.”",
+   "html": "<p>“Democracy has degenerated into a theatre of the absurd.”</p>"
+  },
+  {
+   "id": "4",
+   "text": "“‘The gap between liberalism’s claims about itself and the lived reality of the citizenry’ is now so wide that ‘the lie can no longer be accepted,’. . .”",
+   "html": "<p>“‘The gap between liberalism’s claims about itself and the lived reality of the citizenry’ is now so wide that ‘the lie can no longer be accepted,’. . .”</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s2-p4",
+ "direction": null,
+ "pictures": []
+}

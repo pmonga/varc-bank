@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:11.044Z",
+ "year": 2022,
+ "slot": 2,
+ "section": "varc",
+ "number": 15,
+ "kind": "choices",
+ "text": "Based on the passage, it can be inferred that camouflaging techniques in an octopus are most dissimilar to those in:",
+ "html": "\n            \n                <div><p>Based on the passage, it can be inferred that camouflaging techniques in an octopus are most dissimilar to those in:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "sea snails",
+   "html": "<p>sea snails</p>"
+  },
+  {
+   "id": "2",
+   "text": "cuttlefish",
+   "html": "<p>cuttlefish</p>"
+  },
+  {
+   "id": "3",
+   "text": "polar bears",
+   "html": "<p>polar bears</p>"
+  },
+  {
+   "id": "4",
+   "text": "squids",
+   "html": "<p>squids</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s2-p3",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 15,
+ "kind": "choices",
+ "text": "From the passage we can infer that the author would like economists to:",
+ "html": "\n            \n                <div><p>From the passage we can infer that the author would like economists to:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "work closely with neuroscientists to understand human behaviour.",
+   "html": "<p>work closely with neuroscientists to understand human behaviour.</p>"
+  },
+  {
+   "id": "2",
+   "text": "incorporate psychological findings into their research cautiously.",
+   "html": "<p>incorporate psychological findings into their research cautiously.</p>"
+  },
+  {
+   "id": "3",
+   "text": "correlate measurements of happiness with economic indicators.",
+   "html": "<p>correlate measurements of happiness with economic indicators.</p>"
+  },
+  {
+   "id": "4",
+   "text": "measure the effectiveness of Facebook and social media advertising.",
+   "html": "<p>measure the effectiveness of Facebook and social media advertising.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s1-p3",
+ "direction": null,
+ "pictures": []
+}

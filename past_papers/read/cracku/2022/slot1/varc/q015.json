@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:04.644Z",
+ "year": 2022,
+ "slot": 1,
+ "section": "varc",
+ "number": 15,
+ "kind": "choices",
+ "text": "All of the following statements, if false, could be seen as being in accordance with the passage, EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following statements, if false, could be seen as being in accordance with the passage, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the Undead remained vague and ill-defined, even as Mankind strove to understand the horror they inspired.",
+   "html": "<p>the Undead remained vague and ill-defined, even as Mankind strove to understand the horror they inspired.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the transition from the Middle Ages to the Age of Enlightenment saw new theories of the Undead.",
+   "html": "<p>the transition from the Middle Ages to the Age of Enlightenment saw new theories of the Undead.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the growing sophistication of Mankind meant that humans stopped believing in the Undead.",
+   "html": "<p>the growing sophistication of Mankind meant that humans stopped believing in the Undead.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the relationship between Shamans and the Undead was believed to be a strong and stable one.",
+   "html": "<p>the relationship between Shamans and the Undead was believed to be a strong and stable one.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s1-p2",
+ "direction": null,
+ "pictures": []
+}

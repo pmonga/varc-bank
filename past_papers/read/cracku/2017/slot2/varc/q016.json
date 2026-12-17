@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 16,
+ "kind": "choices",
+ "text": "In paragraphs 5 and 6, the author provides the example of Uber to argue that",
+ "html": "\n            \n                <div><p>In paragraphs 5 and 6, the author provides the example of Uber to argue that</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "in the future, electric cars will be equipped with mechanisms that prevent collisions.",
+   "html": "<p>in the future, electric cars will be equipped with mechanisms that prevent collisions.</p>"
+  },
+  {
+   "id": "2",
+   "text": "in the future, traffic jams will not exist.",
+   "html": "<p>in the future, traffic jams will not exist.</p>"
+  },
+  {
+   "id": "3",
+   "text": "in the future, the private car will be transformed into a form of public transport.",
+   "html": "<p>in the future, the private car will be transformed into a form of public transport.</p>"
+  },
+  {
+   "id": "4",
+   "text": "in the future, Uber rides will outstrip Tesla sales.",
+   "html": "<p>in the future, Uber rides will outstrip Tesla sales.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p3",
+ "direction": null,
+ "pictures": []
+}

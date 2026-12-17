@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:49.120Z",
+ "year": 2021,
+ "slot": 2,
+ "section": "varc",
+ "number": 23,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nBiologists who publish their research directly to the Web have been labelled as “rogue”, but physicists have been routinely publishing research digitally (“preprints”), prior to submitting in a peer-reviewed journal. Advocates of preprints argue that quick and open dissemination of research speeds up scientific progress and allows for wider access to knowledge. But some journals still don’t accept research previously published as a preprint. Even if the idea of preprints is gaining ground, one of the biggest barriers for biologists is how they would be viewed by members of their conservative research community.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</strong></p>\n<p>Biologists who publish their research directly to the Web have been labelled as “rogue”, but physicists have been routinely publishing research digitally (“preprints”), prior to submitting in a peer-reviewed journal. Advocates of preprints argue that quick and open dissemination of research speeds up scientific progress and allows for wider access to knowledge. But some journals still don’t accept research previously published as a preprint. Even if the idea of preprints is gaining ground, one of the biggest barriers for biologists is how they would be viewed by members of their conservative research community.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "One of the advantages of digital preprints of research is they hasten the dissemination process, but these are not accepted by most scientific communities.",
+   "html": "<p>One of the advantages of digital preprints of research is they hasten the dissemination process, but these are not accepted by most scientific communities.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Compared to biologists, physicists are less conservative in their acceptance of digital pre-publication of research papers, which allows for faster dissemination of knowledge.",
+   "html": "<p>Compared to biologists, physicists are less conservative in their acceptance of digital pre-publication of research papers, which allows for faster dissemination of knowledge.</p>"
+  },
+  {
+   "id": "3",
+   "text": "While digital publication of research is gaining popularity in many scientific disciplines, almost all peer-reviewed journals are reluctant to accept papers that have been published before.",
+   "html": "<p>While digital publication of research is gaining popularity in many scientific disciplines, almost all peer-reviewed journals are reluctant to accept papers that have been published before.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Preprints of research are frowned on by some scientific fields as they do not undergo a rigourous reviewing process but are accepted among biologists as a quick way to disseminate information.",
+   "html": "<p>Preprints of research are frowned on by some scientific fields as they do not undergo a rigourous reviewing process but are accepted among biologists as a quick way to disseminate information.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

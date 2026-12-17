@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:51.562Z",
+ "year": 2024,
+ "slot": 2,
+ "section": "varc",
+ "number": 11,
+ "kind": "choices",
+ "text": "Which of the following best conveys the main point of the first paragraph?",
+ "html": "\n            \n                <div><p>Which of the following best conveys the main point of the first paragraph?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The secondary effects of most major technological advances in the past, especially if they were unintended, have turned out to be beneficial.",
+   "html": "<p>The secondary effects of most major technological advances in the past, especially if they were unintended, have turned out to be beneficial.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The full impact of technological advances cannot be estimated in the short run as the ripple effects often extend far beyond the original intent.",
+   "html": "<p>The full impact of technological advances cannot be estimated in the short run as the ripple effects often extend far beyond the original intent.</p>"
+  },
+  {
+   "id": "3",
+   "text": "It is important to judge an invention not by its immediate outcomes, but by the holistic impact of its secondary effects.",
+   "html": "<p>It is important to judge an invention not by its immediate outcomes, but by the holistic impact of its secondary effects.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The entire impact of a technological advance should be evaluated by the boost its secondary effects gives to generating further technological advances.",
+   "html": "<p>The entire impact of a technological advance should be evaluated by the boost its secondary effects gives to generating further technological advances.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s2-p3",
+ "direction": null,
+ "pictures": []
+}

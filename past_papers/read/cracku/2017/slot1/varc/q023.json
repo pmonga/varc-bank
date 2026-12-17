@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 23,
+ "kind": "choices",
+ "text": "It can be inferred from the passage that European explorers like Columbus and Megellan",
+ "html": "\n            \n                <div><p>It can be inferred from the passage that European explorers like Columbus and Megellan</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "set the precedent for north-up maps",
+   "html": "<p>set the precedent for north-up maps</p>"
+  },
+  {
+   "id": "2",
+   "text": "navigated by the compass",
+   "html": "<p>navigated by the compass</p>"
+  },
+  {
+   "id": "3",
+   "text": "used an eastward orientation for religious reasons",
+   "html": "<p>used an eastward orientation for religious reasons</p>"
+  },
+  {
+   "id": "4",
+   "text": "navigated with the help of early maps",
+   "html": "<p>navigated with the help of early maps</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p4",
+ "direction": null,
+ "pictures": []
+}

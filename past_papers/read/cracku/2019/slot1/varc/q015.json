@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 15,
+ "kind": "choices",
+ "text": "At a conference on folk forms, the author of the passage is least likely to agree with which one of the following views?",
+ "html": "\n            \n                <div><p>At a conference on folk forms, the author of the passage is least likely to agree with which one of the following views?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Folk forms, in their ability to constantly adapt to the changing world, exhibit an unusual poise and homogeneity with each change.",
+   "html": "<p>Folk forms, in their ability to constantly adapt to the changing world, exhibit an unusual poise and homogeneity with each change.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The plurality and democratising impulse of folk forms emanate from the improvisation that its practitioners bring to it.",
+   "html": "<p>The plurality and democratising impulse of folk forms emanate from the improvisation that its practitioners bring to it.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The power of folk resides in its contradictory ability to influence and be influenced by the present while remaining rooted in the past.",
+   "html": "<p>The power of folk resides in its contradictory ability to influence and be influenced by the present while remaining rooted in the past.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Folk forms, despite their archaic origins, remain intellectually relevant in contemporary times.",
+   "html": "<p>Folk forms, despite their archaic origins, remain intellectually relevant in contemporary times.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p3",
+ "direction": null,
+ "pictures": []
+}

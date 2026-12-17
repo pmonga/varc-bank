@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:24.468Z",
+ "year": 2023,
+ "slot": 1,
+ "section": "varc",
+ "number": 1,
+ "kind": "choices",
+ "text": "Which one of the following statements is not true about migration in the Indian Ocean world?",
+ "html": "\n            \n                <div><p>Which one of the following statements is not true about migration in the Indian Ocean world?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The Indian Ocean world’s migration networks connected the global north with the global south.",
+   "html": "<p>The Indian Ocean world’s migration networks connected the global north with the global south.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Geographical location rather than geographical proximity determined the choice of destination for migrants.",
+   "html": "<p>Geographical location rather than geographical proximity determined the choice of destination for migrants.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The Indian Ocean world’s migration networks were shaped by religious and commercial histories of the region.",
+   "html": "<p>The Indian Ocean world’s migration networks were shaped by religious and commercial histories of the region.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Migration in the Indian Ocean world was an ambivalent experience.",
+   "html": "<p>Migration in the Indian Ocean world was an ambivalent experience.</p>"
+  }
+ ],
+ "key": "1",
+ "key_official": false,
+ "passage": "cracku-2023-s1-p1",
+ "direction": null,
+ "pictures": []
+}

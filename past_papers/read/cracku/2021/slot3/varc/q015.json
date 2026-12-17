@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:57.843Z",
+ "year": 2021,
+ "slot": 3,
+ "section": "varc",
+ "number": 15,
+ "kind": "choices",
+ "text": "Which one of the following statements best captures the sense of the first paragraph?",
+ "html": "\n            \n                <div><p>Which one of the following statements best captures the sense of the first paragraph?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "People who were infected by Nano-Sentinel robots became mutants who were called X-Men.",
+   "html": "<p>People who were infected by Nano-Sentinel robots became mutants who were called X-Men.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Tiny sentinels called X-Men infected people, turning them into mutant robot overlords.",
+   "html": "<p>Tiny sentinels called X-Men infected people, turning them into mutant robot overlords.</p>"
+  },
+  {
+   "id": "3",
+   "text": "None of the options listed here.",
+   "html": "<p>None of the options listed here.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The X-Men were mutant heroes who now had to battle tiny robots called Nano-Sentinels",
+   "html": "<p>The X-Men were mutant heroes who now had to battle tiny robots called Nano-Sentinels</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s3-p3",
+ "direction": null,
+ "pictures": []
+}

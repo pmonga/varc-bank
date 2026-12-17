@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:09.531Z",
+ "year": 2019,
+ "slot": 2,
+ "section": "varc",
+ "number": 11,
+ "kind": "choices",
+ "text": "According to the passage, colonial powers located their capitals:",
+ "html": "\n            \n                <div><p>According to the passage, colonial powers located their capitals:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "based on political expediency.",
+   "html": "<p>based on political expediency.</p>"
+  },
+  {
+   "id": "2",
+   "text": "to promote their trading interests.",
+   "html": "<p>to promote their trading interests.</p>"
+  },
+  {
+   "id": "3",
+   "text": "where they had the densest populations.",
+   "html": "<p>where they had the densest populations.</p>"
+  },
+  {
+   "id": "4",
+   "text": "to showcase their power and prestige.",
+   "html": "<p>to showcase their power and prestige.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s2-p3",
+ "direction": null,
+ "pictures": []
+}

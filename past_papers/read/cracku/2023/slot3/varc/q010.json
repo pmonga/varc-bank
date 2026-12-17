@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:38.147Z",
+ "year": 2023,
+ "slot": 3,
+ "section": "varc",
+ "number": 10,
+ "kind": "choices",
+ "text": "Which one of the following statements, if true, would undermine the central idea of the passage?",
+ "html": "\n            \n                <div><p>Which one of the following statements, if true, would undermine the central idea of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Affluent archaeologically-rich source countries can afford to carry out their own excavations.",
+   "html": "<p>Affluent archaeologically-rich source countries can afford to carry out their own excavations.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Museums established in economically deprived archaeologically-rich source countries can display the antiques discovered there.",
+   "html": "<p>Museums established in economically deprived archaeologically-rich source countries can display the antiques discovered there.</p>"
+  },
+  {
+   "id": "3",
+   "text": "UNESCO finances archaeological research in poor, but archaeologically-rich source countries.",
+   "html": "<p>UNESCO finances archaeological research in poor, but archaeologically-rich source countries.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Western countries will have to apologise to countries for looting their cultural property in the past century.",
+   "html": "<p>Western countries will have to apologise to countries for looting their cultural property in the past century.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s3-p2",
+ "direction": null,
+ "pictures": []
+}

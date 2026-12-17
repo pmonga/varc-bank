@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:51.562Z",
+ "year": 2024,
+ "slot": 2,
+ "section": "varc",
+ "number": 7,
+ "kind": "choices",
+ "text": "Given the insights provided by Penteriani’s research and Wilkinson’s statement, which of the following conclusions can be drawn about the relationship between landscape heterogeneity and human-carnivore conflicts?",
+ "html": "\n            \n                <div><p>Given the insights provided by Penteriani’s research and Wilkinson’s statement, which of the following conclusions can be drawn about the relationship between landscape heterogeneity and human-carnivore conflicts?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Low-income countries with vast, contiguous wilderness areas are less prone to human-carnivore conflicts because these areas lack the human presence necessary for such encounters.",
+   "html": "<p>Low-income countries with vast, contiguous wilderness areas are less prone to human-carnivore conflicts because these areas lack the human presence necessary for such encounters.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Landscape heterogeneity, characterized by a mix of farmland and natural habitats, inherently reduces the chances of human-carnivore conflicts by providing more refuge for wildlife away from human activity.",
+   "html": "<p>Landscape heterogeneity, characterized by a mix of farmland and natural habitats, inherently reduces the chances of human-carnivore conflicts by providing more refuge for wildlife away from human activity.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Homogeneous landscapes with uniform agricultural practices are more likely to experience high rates of human-carnivore conflicts due to the predictability of resources.",
+   "html": "<p>Homogeneous landscapes with uniform agricultural practices are more likely to experience high rates of human-carnivore conflicts due to the predictability of resources.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The diversity and interspersion of working landscapes with carnivore habitats in rural areas increase the statistical probability of encounters between humans and carnivores.",
+   "html": "<p>The diversity and interspersion of working landscapes with carnivore habitats in rural areas increase the statistical probability of encounters between humans and carnivores.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s2-p2",
+ "direction": null,
+ "pictures": []
+}

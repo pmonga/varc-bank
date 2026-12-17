@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:57.843Z",
+ "year": 2021,
+ "slot": 3,
+ "section": "varc",
+ "number": 5,
+ "kind": "choices",
+ "text": "Which one of the following sets of words and phrases serves best as keywords of the passage?",
+ "html": "\n            \n                <div><p>Which one of the following sets of words and phrases serves best as keywords of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Electric current; Heat; Quantum effects.",
+   "html": "<p>Electric current; Heat; Quantum effects.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Silicon Nitride; Energy; Grandfather Clock.",
+   "html": "<p>Silicon Nitride; Energy; Grandfather Clock.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Measuring Time; Accuracy; Entropy.",
+   "html": "<p>Measuring Time; Accuracy; Entropy.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Membrane; Arrow of time; Entropy.",
+   "html": "<p>Membrane; Arrow of time; Entropy.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s3-p1",
+ "direction": null,
+ "pictures": []
+}

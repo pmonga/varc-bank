@@ -17,3 +17,4 @@ The VARC bank. One line for each note, newest last. The agent adds its line befo
 
 ## Notes
 
+- **0001, 17 Dec 2026: the VARC section read out of the kept pages, no request made.** New `--kept-only` run (reads `raw/` only, sends nothing). 642 VARC questions in 24 papers, as expected: 102 passages with 438 questions, 204 questions standing alone, 111 typed, 15 with a key from the page (not official). Reader mended: paragraphs kept apart; "answer individually" blocks and directions are no longer taken as passages; no passage crosses a section's end. `scripts/pastpapers/check.ts` added, to be run by every later note: it passes.

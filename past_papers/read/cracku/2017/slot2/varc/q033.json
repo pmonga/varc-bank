@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 33,
+ "kind": "choices",
+ "text": "In paragraph 1, the author uses blankets as a device to",
+ "html": "\n            \n                <div><p>In paragraph 1, the author uses blankets as a device to</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "evoke the bitter cold of winter in the minds of readers.",
+   "html": "<p>evoke the bitter cold of winter in the minds of readers.</p>"
+  },
+  {
+   "id": "2",
+   "text": "explain how blankets work to keep us warm.",
+   "html": "<p>explain how blankets work to keep us warm.</p>"
+  },
+  {
+   "id": "3",
+   "text": "draw an analogy between blankets and the snow pack.",
+   "html": "<p>draw an analogy between blankets and the snow pack.</p>"
+  },
+  {
+   "id": "4",
+   "text": "alert readers to the fatal effects of excessive exposure to the cold.",
+   "html": "<p>alert readers to the fatal effects of excessive exposure to the cold.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p5",
+ "direction": null,
+ "pictures": []
+}

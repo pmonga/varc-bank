@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 1,
+ "kind": "choices",
+ "text": "The central idea of this passage is that:",
+ "html": "\n            \n                <div><p>The central idea of this passage is that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the closure of malls has affected the economic and social life of middle-class America.",
+   "html": "<p>the closure of malls has affected the economic and social life of middle-class America.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Is the advantages of malls outweigh their disadvantages.",
+   "html": "<p>Is the advantages of malls outweigh their disadvantages.</p>"
+  },
+  {
+   "id": "3",
+   "text": "malls used to perform a social function that has been lost.",
+   "html": "<p>malls used to perform a social function that has been lost.</p>"
+  },
+  {
+   "id": "4",
+   "text": "malls are closing down because people have found alternate ways to shop.",
+   "html": "<p>malls are closing down because people have found alternate ways to shop.</p>"
+  }
+ ],
+ "key": "3",
+ "key_official": false,
+ "passage": "cracku-2017-s1-p1",
+ "direction": null,
+ "pictures": []
+}

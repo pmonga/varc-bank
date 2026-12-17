@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:11.044Z",
+ "year": 2022,
+ "slot": 2,
+ "section": "varc",
+ "number": 16,
+ "kind": "choices",
+ "text": "All of the following are reasons for octopuses being “misfits” EXCEPT that they:",
+ "html": "\n            \n                <div><p>All of the following are reasons for octopuses being “misfits” EXCEPT that they:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "are consumed by humans and other animals.",
+   "html": "<p>are consumed by humans and other animals.</p>"
+  },
+  {
+   "id": "2",
+   "text": "do not possess an outer protective shell.",
+   "html": "<p>do not possess an outer protective shell.</p>"
+  },
+  {
+   "id": "3",
+   "text": "exhibit higher intelligence than other molluscs.",
+   "html": "<p>exhibit higher intelligence than other molluscs.</p>"
+  },
+  {
+   "id": "4",
+   "text": "have several arms",
+   "html": "<p>have several arms</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s2-p3",
+ "direction": null,
+ "pictures": []
+}

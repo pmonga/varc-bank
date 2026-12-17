@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 14,
+ "kind": "choices",
+ "text": "According to the author, the main reason for Tesla's remarkable sales is that",
+ "html": "\n            \n                <div><p>According to the author, the main reason for Tesla's remarkable sales is that</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "in the long run, the Tesla is more cost effective than fossil fuel-driven cars.",
+   "html": "<p>in the long run, the Tesla is more cost effective than fossil fuel-driven cars.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the US government has announced a tax subsidy for Tesla buyers.",
+   "html": "<p>the US government has announced a tax subsidy for Tesla buyers.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the company is rapidly upscaling the number of specialised charging stations for customer convenience.",
+   "html": "<p>the company is rapidly upscaling the number of specialised charging stations for customer convenience.</p>"
+  },
+  {
+   "id": "4",
+   "text": "people believe in the autonomy represented by private cars.",
+   "html": "<p>people believe in the autonomy represented by private cars.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p3",
+ "direction": null,
+ "pictures": []
+}

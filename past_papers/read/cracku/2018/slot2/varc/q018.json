@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:55.634Z",
+ "year": 2018,
+ "slot": 2,
+ "section": "varc",
+ "number": 18,
+ "kind": "choices",
+ "text": "The passage given below is followed by four summaries. Choose the option that best captures the author’s position.\nThe early optimism about sport's deterrent effects on delinquency was premature as researchers failed to find any consistent relationships between sports participation and deviance. As the initial studies were based upon cross-sectional data and the effects captured were short-term, it was problematic to test and verify the temporal sequencing of events suggested by the deterrence theory. The correlation between sport and delinquency could not be disentangled from class and cultural variables known. Choosing individuals to play sports in the first place was problematic, which became more acute in the subsequent decades as researchers began to document just how closely sports participation was linked to social class indicators.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four summaries. Choose the option that best captures the author’s position.<br></strong>The early optimism about sport's deterrent effects on delinquency was premature as researchers failed to find any consistent relationships between sports participation and deviance. As the initial studies were based upon cross-sectional data and the effects captured were short-term, it was problematic to test and verify the temporal sequencing of events suggested by the deterrence theory. The correlation between sport and delinquency could not be disentangled from class and cultural variables known. Choosing individuals to play sports in the first place was problematic, which became more acute in the subsequent decades as researchers began to document just how closely sports participation was linked to social class indicators.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "There is a direct relationship between sport participation and delinquency but it needs more empirical evidence.",
+   "html": "<p>There is a direct relationship between sport participation and delinquency but it needs more empirical evidence.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Statistical and empirical weaknesses stand in the way of inferring any relationship between sports participation and deviance.",
+   "html": "<p>Statistical and empirical weaknesses stand in the way of inferring any relationship between sports participation and deviance.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Sports participation is linked to class and cultural variables such as education, income, and social capital.",
+   "html": "<p>Sports participation is linked to class and cultural variables such as education, income, and social capital.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Contradicting the previous optimism, latter researchers have proved that there is no consistent relationship between sports participation and deviance.",
+   "html": "<p>Contradicting the previous optimism, latter researchers have proved that there is no consistent relationship between sports participation and deviance.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:01.077Z",
+ "year": 2024,
+ "slot": 3,
+ "section": "varc",
+ "number": 9,
+ "kind": "choices",
+ "text": "The author is unlikely to disagree with any of the following EXCEPT:",
+ "html": "\n            \n                <div><p>The author is unlikely to disagree with any of the following EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the proposal for a zonal segregation of the Martian landscape into regions for different purposes.",
+   "html": "<p>the proposal for a zonal segregation of the Martian landscape into regions for different purposes.</p>"
+  },
+  {
+   "id": "2",
+   "text": "that while NASA’s earlier missions were not ideal in their approach to space contamination, they likely did no grave damage.",
+   "html": "<p>that while NASA’s earlier missions were not ideal in their approach to space contamination, they likely did no grave damage.</p>"
+  },
+  {
+   "id": "3",
+   "text": "space contamination should be minimised until the possibility of life on the astronomical body being explored is ruled out.",
+   "html": "<p>space contamination should be minimised until the possibility of life on the astronomical body being explored is ruled out.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the exorbitant costs of continuing to keep the space environment pristine may be unsustainable.",
+   "html": "<p>the exorbitant costs of continuing to keep the space environment pristine may be unsustainable.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s3-p2",
+ "direction": null,
+ "pictures": []
+}

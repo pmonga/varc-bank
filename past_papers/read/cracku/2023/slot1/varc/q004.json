@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:24.468Z",
+ "year": 2023,
+ "slot": 1,
+ "section": "varc",
+ "number": 4,
+ "kind": "choices",
+ "text": "All of the following claims contribute to the “remapping” discussed by the passage,\nEXCEPT:",
+ "html": "\n            \n                <div><p>All of the following claims contribute to the “remapping” discussed by the passage,<br>EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Indian Ocean novels have gone beyond the specifics of national concerns to explore rich regional pasts.",
+   "html": "<p>Indian Ocean novels have gone beyond the specifics of national concerns to explore rich regional pasts.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the world of early international trade and commerce was not the sole domain of white Europeans.",
+   "html": "<p>the world of early international trade and commerce was not the sole domain of white Europeans.</p>"
+  },
+  {
+   "id": "3",
+   "text": "cosmopolitanism originated in the West and travelled to the East through globalisation.",
+   "html": "<p>cosmopolitanism originated in the West and travelled to the East through globalisation.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the global south, as opposed to the global north, was the first centre of globalisation.",
+   "html": "<p>the global south, as opposed to the global north, was the first centre of globalisation.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s1-p1",
+ "direction": null,
+ "pictures": []
+}

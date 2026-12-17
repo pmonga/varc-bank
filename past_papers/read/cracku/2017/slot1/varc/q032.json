@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 32,
+ "kind": "choices",
+ "text": "Sports facilities built for the Olympics are not fully utilised after the Games are over because",
+ "html": "\n            \n                <div><p>Sports facilities built for the Olympics are not fully utilised after the Games are over because</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "their scale and the costs of operating them are large.",
+   "html": "<p>their scale and the costs of operating them are large.</p>"
+  },
+  {
+   "id": "2",
+   "text": "their location away from the city centre usually limits easy access.",
+   "html": "<p>their location away from the city centre usually limits easy access.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the authorities do not adapt them to local conditions.",
+   "html": "<p>the authorities do not adapt them to local conditions.</p>"
+  },
+  {
+   "id": "4",
+   "text": "they become outdated having being built with little planning and under time pressure.",
+   "html": "<p>they become outdated having being built with little planning and under time pressure.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p5",
+ "direction": null,
+ "pictures": []
+}

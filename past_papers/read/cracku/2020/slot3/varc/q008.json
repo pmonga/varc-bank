@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:31.284Z",
+ "year": 2020,
+ "slot": 3,
+ "section": "varc",
+ "number": 8,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nThe dominant hypotheses in modern science believe that language evolved to allow humans to exchange factual information about the physical world. But an alternative view is that language evolved, in modern humans at least, to facilitate social bonding. It increased our ancestors’ chances of survival by enabling them to hunt more successfully or to cooperate more extensively. Language meant that things could be explained and that plans and past experiences could be shared efficiently.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</strong></p>\n<p>The dominant hypotheses in modern science believe that language evolved to allow humans to exchange factual information about the physical world. But an alternative view is that language evolved, in modern humans at least, to facilitate social bonding. It increased our ancestors’ chances of survival by enabling them to hunt more successfully or to cooperate more extensively. Language meant that things could be explained and that plans and past experiences could be shared efficiently.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Since its origin, language has been continuously evolving to higher forms, from being used to identify objects to ensuring human survival by enabling our ancestors to bond and cooperate.",
+   "html": "<p>Since its origin, language has been continuously evolving to higher forms, from being used to identify objects to ensuring human survival by enabling our ancestors to bond and cooperate.</p>"
+  },
+  {
+   "id": "2",
+   "text": "From the belief that humans invented language to process factual information, scholars now think that language was the outcome of the need to ensure social cohesion and thus human survival.",
+   "html": "<p>From the belief that humans invented language to process factual information, scholars now think that language was the outcome of the need to ensure social cohesion and thus human survival.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Most believe that language originated from a need to articulate facts, but others think it emerged from the need to promote social cohesion and cooperation, thus enabling human survival.",
+   "html": "<p>Most believe that language originated from a need to articulate facts, but others think it emerged from the need to promote social cohesion and cooperation, thus enabling human survival.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Experts are challenging the narrow view of the origin of language, as being merely used to describe facts and label objects, to being necessary to promote more complex interactions among humans",
+   "html": "<p>Experts are challenging the narrow view of the origin of language, as being merely used to describe facts and label objects, to being necessary to promote more complex interactions among humans</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

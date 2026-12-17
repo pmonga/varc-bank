@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 10,
+ "kind": "choices",
+ "text": "According to the passage, the invention of the printing press did all of the following EXCEPT",
+ "html": "\n            \n                <div><p>According to the passage, the invention of the printing press did all of the following EXCEPT</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "promoted the spread of enlightened political views across countries.",
+   "html": "<p>promoted the spread of enlightened political views across countries.</p>"
+  },
+  {
+   "id": "2",
+   "text": "gave people direct access to authentic medical information and religious texts.",
+   "html": "<p>gave people direct access to authentic medical information and religious texts.</p>"
+  },
+  {
+   "id": "3",
+   "text": "shortened the time taken to produce books and pamphlets.",
+   "html": "<p>shortened the time taken to produce books and pamphlets.</p>"
+  },
+  {
+   "id": "4",
+   "text": "enabled people to perform various tasks simultaneously.",
+   "html": "<p>enabled people to perform various tasks simultaneously.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p2",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:51.562Z",
+ "year": 2024,
+ "slot": 2,
+ "section": "varc",
+ "number": 1,
+ "kind": "choices",
+ "text": "According to the passage, which of the following is the only reason NOT given in favour of making peer review data public?",
+ "html": "\n            \n                <div><p>According to the passage, which of the following is the only reason NOT given in favour of making peer review data public?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "It will deal with peer review fraud such as authors publishing bogus reviews of their work.",
+   "html": "<p>It will deal with peer review fraud such as authors publishing bogus reviews of their work.</p>"
+  },
+  {
+   "id": "2",
+   "text": "It would highlight the gender and race biases currently existing in the selection of reviewers.",
+   "html": "<p>It would highlight the gender and race biases currently existing in the selection of reviewers.</p>"
+  },
+  {
+   "id": "3",
+   "text": "It could address various inefficiencies and fraudulent practices that continue in academic publishing process.",
+   "html": "<p>It could address various inefficiencies and fraudulent practices that continue in academic publishing process.</p>"
+  },
+  {
+   "id": "4",
+   "text": "It can tackle the problem of selecting appropriately qualified reviewers for academic writing.",
+   "html": "<p>It can tackle the problem of selecting appropriately qualified reviewers for academic writing.</p>"
+  }
+ ],
+ "key": "4",
+ "key_official": false,
+ "passage": "cracku-2024-s2-p1",
+ "direction": null,
+ "pictures": []
+}

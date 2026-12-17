@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:14.514Z",
+ "year": 2025,
+ "slot": 2,
+ "section": "varc",
+ "number": 16,
+ "kind": "choices",
+ "text": "Which one of the following observations is a valid conclusion to draw from the statement that “the sciences involved are today highly instrumentalised and could not progress successfully without constant improvements upon the respective instrumental trajectories”?",
+ "html": "\n            \n                <div><p>Which one of the following observations is a valid conclusion to draw from the statement that “the sciences involved are today highly instrumentalised and could not progress successfully without constant improvements upon the respective instrumental trajectories”?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The use of instruments in scientific trajectories must be respected in order to see successful progress in them.",
+   "html": "<p>The use of instruments in scientific trajectories must be respected in order to see successful progress in them.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The growth of scientific technologies has led to the embodiment of progress in the trajectories of improvement.",
+   "html": "<p>The growth of scientific technologies has led to the embodiment of progress in the trajectories of improvement.</p>"
+  },
+  {
+   "id": "3",
+   "text": "In both astronomy and microbiology, progress has been the consequence of improvements in the instruments they use.",
+   "html": "<p>In both astronomy and microbiology, progress has been the consequence of improvements in the instruments they use.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Highly instrumentalised work in the sciences has resulted in the progressive improvement of scientific constants.",
+   "html": "<p>Highly instrumentalised work in the sciences has resulted in the progressive improvement of scientific constants.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s2-p3",
+ "direction": null,
+ "pictures": []
+}

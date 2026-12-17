@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:18.088Z",
+ "year": 2022,
+ "slot": 3,
+ "section": "varc",
+ "number": 15,
+ "kind": "choices",
+ "text": "In the context of the passage, all of the following statements are true EXCEPT:",
+ "html": "\n            \n                <div><p>In the context of the passage, all of the following statements are true EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Indian texts influenced Orientalist scholars.",
+   "html": "<p>Indian texts influenced Orientalist scholars.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Orientalist scholarship influenced Indians.",
+   "html": "<p>Orientalist scholarship influenced Indians.</p>"
+  },
+  {
+   "id": "3",
+   "text": "India’s spiritualism served as a salve for European colonisers.",
+   "html": "<p>India’s spiritualism served as a salve for European colonisers.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Orientalists’ understanding of Indian history was linked to colonial concerns.",
+   "html": "<p>Orientalists’ understanding of Indian history was linked to colonial concerns.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s3-p3",
+ "direction": null,
+ "pictures": []
+}

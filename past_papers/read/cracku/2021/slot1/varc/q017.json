@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:40.895Z",
+ "year": 2021,
+ "slot": 1,
+ "section": "varc",
+ "number": 17,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nMcGurk and MacDonald (1976) reported a powerful multisensory illusion occurring with audio-visual speech. They recorded a voice articulating a consonant ‘ba-ba-ba’ and dubbed it with a face articulating another consonant ‘ga-ga-ga’. Even though the acoustic speech signal was well recognized alone, it was heard as another consonant after dubbing with incongruent visual speech i.e., ‘da-da-da’. The illusion, termed as the McGurk effect, has been replicated many times, and it has sparked an abundance of research. The reason for the great impact is that this is a striking demonstration of multisensory integration, where that auditory and visual information is merged into a unified, integrated percept.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</strong></p>\n<p>McGurk and MacDonald (1976) reported a powerful multisensory illusion occurring with audio-visual speech. They recorded a voice articulating a consonant ‘ba-ba-ba’ and dubbed it with a face articulating another consonant ‘ga-ga-ga’. Even though the acoustic speech signal was well recognized alone, it was heard as another consonant after dubbing with incongruent visual speech i.e., ‘da-da-da’. The illusion, termed as the McGurk effect, has been replicated many times, and it has sparked an abundance of research. The reason for the great impact is that this is a striking demonstration of multisensory integration, where that auditory and visual information is merged into a unified, integrated percept.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Visual speech mismatched with auditory speech can result in the perception of an entirely different message: this illusion is known as the McGurk effect.",
+   "html": "<p>Visual speech mismatched with auditory speech can result in the perception of an entirely different message: this illusion is known as the McGurk effect.</p>"
+  },
+  {
+   "id": "2",
+   "text": "When the quality of auditory information is poor, the visual information wins over the auditory information.",
+   "html": "<p>When the quality of auditory information is poor, the visual information wins over the auditory information.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The McGurk effect which is a demonstration of multisensory integration has been replicated many times.",
+   "html": "<p>The McGurk effect which is a demonstration of multisensory integration has been replicated many times.</p>"
+  },
+  {
+   "id": "4",
+   "text": "When the auditory speech signal does not match the visual speech movements, the acoustic speech signal is confusing and integration of the two is imperfect.",
+   "html": "<p>When the auditory speech signal does not match the visual speech movements, the acoustic speech signal is confusing and integration of the two is imperfect.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

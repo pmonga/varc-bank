@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:55.634Z",
+ "year": 2018,
+ "slot": 2,
+ "section": "varc",
+ "number": 3,
+ "kind": "choices",
+ "text": "Based on information provided in the passage, we can conclude all of the following EXCEPT:",
+ "html": "\n            \n                <div><p>Based on information provided in the passage, we can conclude all of the following EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "none of Saturn’s moons ever had suitable conditions for life to evolve.",
+   "html": "<p>none of Saturn’s moons ever had suitable conditions for life to evolve.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Thethys and Dione are less than 100 million years old.",
+   "html": "<p>Thethys and Dione are less than 100 million years old.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Saturn’s lighter rings discolour faster than rings with greater mass.",
+   "html": "<p>Saturn’s lighter rings discolour faster than rings with greater mass.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Saturn’s rings were created from the remains of older moons.",
+   "html": "<p>Saturn’s rings were created from the remains of older moons.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s2-p1",
+ "direction": null,
+ "pictures": []
+}

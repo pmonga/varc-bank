@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 25,
+ "kind": "choices",
+ "text": "The 1968 study is used here to show that",
+ "html": "\n            \n                <div><p>The 1968 study is used here to show that</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "as they get older, children usually learn to be more creative.",
+   "html": "<p>as they get older, children usually learn to be more creative.</p>"
+  },
+  {
+   "id": "2",
+   "text": "schooling today does not encourage creative thinking in children.",
+   "html": "<p>schooling today does not encourage creative thinking in children.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the more children learn, the less creative they become.",
+   "html": "<p>the more children learn, the less creative they become.</p>"
+  },
+  {
+   "id": "4",
+   "text": "technology today prevents children from being creative.",
+   "html": "<p>technology today prevents children from being creative.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p4",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:38.147Z",
+ "year": 2023,
+ "slot": 3,
+ "section": "varc",
+ "number": 2,
+ "kind": "choices",
+ "text": "The main difficulty in studying romanticism is the:",
+ "html": "\n            \n                <div><p>The main difficulty in studying romanticism is the:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "elusive and suggestive nature of romantic aesthetics.",
+   "html": "<p>elusive and suggestive nature of romantic aesthetics.</p>"
+  },
+  {
+   "id": "2",
+   "text": "lack of clear conceptual contours of the domain.",
+   "html": "<p>lack of clear conceptual contours of the domain.</p>"
+  },
+  {
+   "id": "3",
+   "text": "controversial and scandalous history of romantic literature.",
+   "html": "<p>controversial and scandalous history of romantic literature.</p>"
+  },
+  {
+   "id": "4",
+   "text": "absence of written accounts by romantic poets and artists.",
+   "html": "<p>absence of written accounts by romantic poets and artists.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s3-p1",
+ "direction": null,
+ "pictures": []
+}

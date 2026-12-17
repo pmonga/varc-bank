@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 2,
+ "kind": "choices",
+ "text": "Why does the author say in paragraph 2, 'the massive distribution centers Amazon has opened across the country, often not too far from malls the company helped shutter'?",
+ "html": "\n            \n                <div><p>Why does the author say in paragraph 2, 'the massive distribution centers Amazon has opened across the country, often not too far from malls the company helped shutter'?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "To highlight the irony of the situation.",
+   "html": "<p>To highlight the irony of the situation.</p>"
+  },
+  {
+   "id": "2",
+   "text": "To indicate that malls and distribution centres are located in the same area.",
+   "html": "<p>To indicate that malls and distribution centres are located in the same area.</p>"
+  },
+  {
+   "id": "3",
+   "text": "To show that Amazon is helping certain brands go online.",
+   "html": "<p>To show that Amazon is helping certain brands go online.</p>"
+  },
+  {
+   "id": "4",
+   "text": "To indicate that the shopping habits of the American middle class have changed.",
+   "html": "<p>To indicate that the shopping habits of the American middle class have changed.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p1",
+ "direction": null,
+ "pictures": []
+}

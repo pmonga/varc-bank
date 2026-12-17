@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:38.147Z",
+ "year": 2023,
+ "slot": 3,
+ "section": "varc",
+ "number": 5,
+ "kind": "choices",
+ "text": "According to the passage, recent studies on romanticism avoid “a single definition, a specific time, or a specific place” because they:",
+ "html": "\n            \n                <div><p>According to the passage, recent studies on romanticism avoid “a single definition, a specific time, or a specific place” because they:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "understand that the variety of romanticisms renders a general analysis impossible.",
+   "html": "<p>understand that the variety of romanticisms renders a general analysis impossible.</p>"
+  },
+  {
+   "id": "2",
+   "text": "prefer to highlight the paradox of romantic aesthetics as a concept.",
+   "html": "<p>prefer to highlight the paradox of romantic aesthetics as a concept.</p>"
+  },
+  {
+   "id": "3",
+   "text": "prefer to focus on the fundamental concerns of the romantics.",
+   "html": "<p>prefer to focus on the fundamental concerns of the romantics.</p>"
+  },
+  {
+   "id": "4",
+   "text": "seek to discredit Lovejoy’s scepticism regarding romanticism.",
+   "html": "<p>seek to discredit Lovejoy’s scepticism regarding romanticism.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s3-p1",
+ "direction": null,
+ "pictures": []
+}

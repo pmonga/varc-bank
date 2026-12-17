@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:21.614Z",
+ "year": 2025,
+ "slot": 3,
+ "section": "varc",
+ "number": 3,
+ "kind": "choices",
+ "text": "On the basis of the passage, which one of the following explains the main difference between imagination and memory?",
+ "html": "\n            \n                <div><p>On the basis of the passage, which one of the following explains the main difference between imagination and memory?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Imagination is a genetic gift to humans whereas memory is central to human consciousness.",
+   "html": "<p>Imagination is a genetic gift to humans whereas memory is central to human consciousness.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Tribal groups value memory over imagination when it comes to creating art and literature.",
+   "html": "<p>Tribal groups value memory over imagination when it comes to creating art and literature.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Imagination needs to be cultivated whereas memory is more intuitive because it is racial and sensory.",
+   "html": "<p>Imagination needs to be cultivated whereas memory is more intuitive because it is racial and sensory.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Imagination helps humans make sense of space while memory helps them understand time.",
+   "html": "<p>Imagination helps humans make sense of space while memory helps them understand time.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s3-p1",
+ "direction": null,
+ "pictures": []
+}

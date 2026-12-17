@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 3,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nA distinguishing feature of language is our ability to refer to absent things, known as displaced reference. A speaker can bring distant referents to mind in the absence of any obvious stimuli. Thoughts, not limited to the here and now, can pop into our heads for unfathomable reasons. This ability to think about distant things necessarily precedes the ability to talk about them. Thought precedes meaningful referential communication. A prerequisite for the emergence of human-like meaningful symbols is that the mental categories they relate to can be invoked even in the absence of immediate stimuli.",
+ "html": "\n            \n                <div><p>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</p>\n<p>A distinguishing feature of language is our ability to refer to absent things, known as displaced reference. A speaker can bring distant referents to mind in the absence of any obvious stimuli. Thoughts, not limited to the here and now, can pop into our heads for unfathomable reasons. This ability to think about distant things necessarily precedes the ability to talk about them. Thought precedes meaningful referential communication. A prerequisite for the emergence of human-like meaningful symbols is that the mental categories they relate to can be invoked even in the absence of immediate stimuli.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Displaced reference is particular to humans and thoughts pop into our heads for no real reason.",
+   "html": "<p>Displaced reference is particular to humans and thoughts pop into our heads for no real reason.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Thoughts precede all speech acts and these thoughts pop up in our heads even in the absence of any stimulus.",
+   "html": "<p>Thoughts precede all speech acts and these thoughts pop up in our heads even in the absence of any stimulus.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Thoughts are essential to communication and only humans have the ability to think about objects not present in their surroundings.",
+   "html": "<p>Thoughts are essential to communication and only humans have the ability to think about objects not present in their surroundings.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The ability to think about objects not present in our environment precedes the development of human communication.",
+   "html": "<p>The ability to think about objects not present in our environment precedes the development of human communication.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

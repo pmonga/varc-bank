@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 13,
+ "kind": "choices",
+ "text": "The author claims that omitting mention of Indians who served in the Second World War from the new National War Memorial is:",
+ "html": "\n            \n                <div><p>The author claims that omitting mention of Indians who served in the Second World War from the new National War Memorial is:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "is something which can be rectified in future by constructing a separate memorial.",
+   "html": "<p>is something which can be rectified in future by constructing a separate memorial.</p>"
+  },
+  {
+   "id": "2",
+   "text": "a reflection of misplaced priorities of the post-independence Indian governments.",
+   "html": "<p>a reflection of misplaced priorities of the post-independence Indian governments.</p>"
+  },
+  {
+   "id": "3",
+   "text": "appropriate as their names can always be included in the India Gate memorial.",
+   "html": "<p>appropriate as their names can always be included in the India Gate memorial.</p>"
+  },
+  {
+   "id": "4",
+   "text": "a reflection of the academic and popular view of India’s role in the War.",
+   "html": "<p>a reflection of the academic and popular view of India’s role in the War.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s1-p2",
+ "direction": null,
+ "pictures": []
+}

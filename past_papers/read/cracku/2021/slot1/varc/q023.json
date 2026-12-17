@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:40.895Z",
+ "year": 2021,
+ "slot": 1,
+ "section": "varc",
+ "number": 23,
+ "kind": "choices",
+ "text": "In which one of the following scenarios would the cuttlefish’s behaviour demonstrate self-control?",
+ "html": "\n            \n                <div><p>In which one of the following scenarios would the cuttlefish’s behaviour demonstrate self-control?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Asian shore crabs and raw prawns are simultaneously released while a live grass shrimp drawer labelled with a triangle is placed in front of the cuttlefish, to be opened after one minute.",
+   "html": "<p>Asian shore crabs and raw prawns are simultaneously released while a live grass shrimp drawer labelled with a triangle is placed in front of the cuttlefish, to be opened after one minute.</p>"
+  },
+  {
+   "id": "2",
+   "text": "raw prawns are released while a live grass shrimp drawer labelled with a square is placed in front of the cuttlefish.",
+   "html": "<p>raw prawns are released while a live grass shrimp drawer labelled with a square is placed in front of the cuttlefish.</p>"
+  },
+  {
+   "id": "3",
+   "text": "raw prawns are released while an Asian shore crab drawer labelled with a triangle is placed in front of the cuttlefish, to be opened after one minute.",
+   "html": "<p>raw prawns are released while an Asian shore crab drawer labelled with a triangle is placed in front of the cuttlefish, to be opened after one minute.</p>"
+  },
+  {
+   "id": "4",
+   "text": "live grass shrimp are released while two raw prawn drawers labelled with a circle and a triangle respectively are placed in front of the cuttlefish; the triangle-labelled drawer is opened after 50 seconds.",
+   "html": "<p>live grass shrimp are released while two raw prawn drawers labelled with a circle and a triangle respectively are placed in front of the cuttlefish; the triangle-labelled drawer is opened after 50 seconds.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s1-p4",
+ "direction": null,
+ "pictures": []
+}

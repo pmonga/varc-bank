@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:38.147Z",
+ "year": 2023,
+ "slot": 3,
+ "section": "varc",
+ "number": 11,
+ "kind": "choices",
+ "text": "From the passage we can infer that the author is likely to advise poor, but archaeologically-rich source countries to do all of the following, EXCEPT:",
+ "html": "\n            \n                <div><p>From the passage we can infer that the author is likely to advise poor, but archaeologically-rich source countries to do all of the following, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "fund institutes in other countries to undertake archaeological exploration in the source country reaping the benefits of cutting-edge techniques.",
+   "html": "<p>fund institutes in other countries to undertake archaeological exploration in the source country reaping the benefits of cutting-edge techniques.</p>"
+  },
+  {
+   "id": "2",
+   "text": "allow foreign countries to analyse and exhibit the archaeological finds made in the source country.",
+   "html": "<p>allow foreign countries to analyse and exhibit the archaeological finds made in the source country.</p>"
+  },
+  {
+   "id": "3",
+   "text": "to find ways to motivate other countries to finance archaeological explorations in their country.",
+   "html": "<p>to find ways to motivate other countries to finance archaeological explorations in their country.</p>"
+  },
+  {
+   "id": "4",
+   "text": "adopt China’s strategy of dropping its cultural property laws and carrying out archaeological research through international collaboration.",
+   "html": "<p>adopt China’s strategy of dropping its cultural property laws and carrying out archaeological research through international collaboration.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s3-p2",
+ "direction": null,
+ "pictures": []
+}

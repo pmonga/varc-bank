@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 31,
+ "kind": "choices",
+ "text": "In paragraph 6, the author provides the examples of crowberry and alpine azalea to demonstrate that",
+ "html": "\n            \n                <div><p>In paragraph 6, the author provides the examples of crowberry and alpine azalea to demonstrate that</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Despite frigid temperatures, several species survive in temperate and Arctic regions.",
+   "html": "<p>Despite frigid temperatures, several species survive in temperate and Arctic regions.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Due to frigid temperatures in the temperate and Arctic regions, plant species that survive tend to be shrubs rather than trees.",
+   "html": "<p>Due to frigid temperatures in the temperate and Arctic regions, plant species that survive tend to be shrubs rather than trees.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The crowberry and alpine azalea are abundant in temperate and Arctic regions.",
+   "html": "<p>The crowberry and alpine azalea are abundant in temperate and Arctic regions.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The stability of the subnivium depends on several interrelated factors, including shrubs on the forest floor.",
+   "html": "<p>The stability of the subnivium depends on several interrelated factors, including shrubs on the forest floor.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p5",
+ "direction": null,
+ "pictures": []
+}

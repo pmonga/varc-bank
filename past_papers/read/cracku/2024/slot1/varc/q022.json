@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:44.800Z",
+ "year": 2024,
+ "slot": 1,
+ "section": "varc",
+ "number": 22,
+ "kind": "choices",
+ "text": "The text uses the word ‘exclosures’ because Wild Deserts has adopted a measure of",
+ "html": "\n            \n                <div><p>The text uses the word ‘exclosures’ because Wild Deserts has adopted a measure of</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "restoring cattle damaged deserts to green landscapes.",
+   "html": "<p>restoring cattle damaged deserts to green landscapes.</p>"
+  },
+  {
+   "id": "2",
+   "text": "ridding the main desert of feral cats and large bilbies",
+   "html": "<p>ridding the main desert of feral cats and large bilbies</p>"
+  },
+  {
+   "id": "3",
+   "text": "excluding animals to make the islands predator-free.",
+   "html": "<p>excluding animals to make the islands predator-free.</p>"
+  },
+  {
+   "id": "4",
+   "text": "barring the entry of invasive species.",
+   "html": "<p>barring the entry of invasive species.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s1-p4",
+ "direction": null,
+ "pictures": []
+}

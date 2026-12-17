@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 30,
+ "kind": "choices",
+ "text": "Which one of the following comes closest in meaning to the author’s understanding of topophilia?",
+ "html": "\n            \n                <div><p>Which one of the following comes closest in meaning to the author’s understanding of topophilia?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Scientists have found that most creatures, including humans, are either born with or cultivate a strong sense of topography.",
+   "html": "<p>Scientists have found that most creatures, including humans, are either born with or cultivate a strong sense of topography.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The tendency of many cultures to represent their land as “motherland” or “fatherland” may be seen as an expression of their topophilia",
+   "html": "<p>The tendency of many cultures to represent their land as “motherland” or “fatherland” may be seen as an expression of their topophilia</p>"
+  },
+  {
+   "id": "3",
+   "text": "Nomadic societies are known to have the least affinity for the lands through which they traverse because they tend to be topophobic.",
+   "html": "<p>Nomadic societies are known to have the least affinity for the lands through which they traverse because they tend to be topophobic.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The French are not overly patriotic, but they will refuse to use English as far as possible, even when they know it well.",
+   "html": "<p>The French are not overly patriotic, but they will refuse to use English as far as possible, even when they know it well.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p5",
+ "direction": null,
+ "pictures": []
+}

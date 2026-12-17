@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:38.147Z",
+ "year": 2023,
+ "slot": 3,
+ "section": "varc",
+ "number": 8,
+ "kind": "choices",
+ "text": "Which one of the following statements best expresses the paradox of patrimony laws?",
+ "html": "\n            \n                <div><p>Which one of the following statements best expresses the paradox of patrimony laws?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "They were aimed at protecting cultural property, but instead reduced business for auctioneers like Sotheby’s.",
+   "html": "<p>They were aimed at protecting cultural property, but instead reduced business for auctioneers like Sotheby’s.</p>"
+  },
+  {
+   "id": "2",
+   "text": "They were intended to protect cultural property, but instead resulted in the neglect of historical sites.",
+   "html": "<p>They were intended to protect cultural property, but instead resulted in the neglect of historical sites.</p>"
+  },
+  {
+   "id": "3",
+   "text": "They were intended to protect cultural property, but instead resulted in the withholding of national treasure from museums.",
+   "html": "<p>They were intended to protect cultural property, but instead resulted in the withholding of national treasure from museums.</p>"
+  },
+  {
+   "id": "4",
+   "text": "They were aimed at protecting cultural property, but instead reduced new archaeological discoveries.",
+   "html": "<p>They were aimed at protecting cultural property, but instead reduced new archaeological discoveries.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s3-p2",
+ "direction": null,
+ "pictures": []
+}

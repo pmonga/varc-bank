@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:55.634Z",
+ "year": 2018,
+ "slot": 2,
+ "section": "varc",
+ "number": 4,
+ "kind": "choices",
+ "text": "The phrase “leaving laundry hanging on a line downwind from a smokestack” is used to explain how the ringed planet's:",
+ "html": "\n            \n                <div><p>The phrase “leaving laundry hanging on a line downwind from a smokestack” is used to explain how the ringed planet's:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "rings lose mass over time.",
+   "html": "<p>rings lose mass over time.</p>"
+  },
+  {
+   "id": "2",
+   "text": "rings discolour and darken over time.",
+   "html": "<p>rings discolour and darken over time.</p>"
+  },
+  {
+   "id": "3",
+   "text": "moons create a gap between the rings.",
+   "html": "<p>moons create a gap between the rings.</p>"
+  },
+  {
+   "id": "4",
+   "text": "atmosphere absorbs comet dust.",
+   "html": "<p>atmosphere absorbs comet dust.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s2-p1",
+ "direction": null,
+ "pictures": []
+}

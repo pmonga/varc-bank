@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:57.843Z",
+ "year": 2021,
+ "slot": 3,
+ "section": "varc",
+ "number": 18,
+ "kind": "choices",
+ "text": "Which one of the following statements best summarises the central point of the passage?",
+ "html": "\n            \n                <div><p>Which one of the following statements best summarises the central point of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Robots will use nano-robots on their feet and wheels to climb walls or move on ceilings.",
+   "html": "<p>Robots will use nano-robots on their feet and wheels to climb walls or move on ceilings.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Nano-robots made from molecules that react to water have become increasingly useful.",
+   "html": "<p>Nano-robots made from molecules that react to water have become increasingly useful.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Once the stuff of science fiction, nano-robots now feature in cutting-edge scientific research.",
+   "html": "<p>Once the stuff of science fiction, nano-robots now feature in cutting-edge scientific research.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The field of robotics is likely to be featured more and more in comics like the New X-Men.",
+   "html": "<p>The field of robotics is likely to be featured more and more in comics like the New X-Men.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s3-p3",
+ "direction": null,
+ "pictures": []
+}

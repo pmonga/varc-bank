@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:23.368Z",
+ "year": 2020,
+ "slot": 2,
+ "section": "varc",
+ "number": 6,
+ "kind": "choices",
+ "text": "Which set of keywords below most closely captures the arguments of the passage?",
+ "html": "\n            \n                <div><p>Which set of keywords below most closely captures the arguments of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Visual Culture, Aesthetic Value, Lay Audience, Visual Experience.",
+   "html": "<p>Visual Culture, Aesthetic Value, Lay Audience, Visual Experience.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Visual Construction of Reality, Work of Genius, Ethnography, Epiphenomena.",
+   "html": "<p>Visual Construction of Reality, Work of Genius, Ethnography, Epiphenomena.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Imagery, Visual Practices, Lifeworlds, Structures of Perception.",
+   "html": "<p>Imagery, Visual Practices, Lifeworlds, Structures of Perception.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Scholars, Social Analysis, Michelangelo and Leonardo, Interpretive Devices.",
+   "html": "<p>Scholars, Social Analysis, Michelangelo and Leonardo, Interpretive Devices.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s2-p1",
+ "direction": null,
+ "pictures": []
+}

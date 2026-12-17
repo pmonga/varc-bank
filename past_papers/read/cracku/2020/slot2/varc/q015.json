@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:23.368Z",
+ "year": 2020,
+ "slot": 2,
+ "section": "varc",
+ "number": 15,
+ "kind": "choices",
+ "text": "All of the following statements, if true, could be seen as supporting the arguments in the passage, EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following statements, if true, could be seen as supporting the arguments in the passage, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The example of agricultural finance helps us to see how to concentrate corporate activity in the renewable energy sector.",
+   "html": "<p>The example of agricultural finance helps us to see how to concentrate corporate activity in the renewable energy sector.</p>"
+  },
+  {
+   "id": "2",
+   "text": "One reason for the perpetuation of social injustice lies in the problem of the disposal of toxic waste.",
+   "html": "<p>One reason for the perpetuation of social injustice lies in the problem of the disposal of toxic waste.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Marginalised people in Africa, Asia and Latin America have often been the main sufferers of corporate mineral extraction projects",
+   "html": "<p>Marginalised people in Africa, Asia and Latin America have often been the main sufferers of corporate mineral extraction projects</p>"
+  },
+  {
+   "id": "4",
+   "text": "The possible negative impacts of renewable energy need to be studied before it can be offered as a financial investment opportunity.",
+   "html": "<p>The possible negative impacts of renewable energy need to be studied before it can be offered as a financial investment opportunity.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s2-p2",
+ "direction": null,
+ "pictures": []
+}

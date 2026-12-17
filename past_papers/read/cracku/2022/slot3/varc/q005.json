@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:18.088Z",
+ "year": 2022,
+ "slot": 3,
+ "section": "varc",
+ "number": 5,
+ "kind": "choices",
+ "text": "The author notes that, “At the start of the twentieth century, Americans were predominately a rural population, but by the century’s mid-point most lived in urban areas.” Which one of the following statements, if true, does not contradict this statement?",
+ "html": "\n            \n                <div><p>The author notes that, “At the start of the twentieth century, Americans were predominately a rural population, but by the century’s mid-point most lived in urban areas.” Which one of the following statements, if true, does not contradict this statement?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Economists have found that throughout the twentieth century, the size of the labour force in America has always been largest in rural areas.",
+   "html": "<p>Economists have found that throughout the twentieth century, the size of the labour force in America has always been largest in rural areas.</p>"
+  },
+  {
+   "id": "2",
+   "text": "A population census conducted in 1952 showed that more Americans lived in rural areas than in urban ones.",
+   "html": "<p>A population census conducted in 1952 showed that more Americans lived in rural areas than in urban ones.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The estimation of per capita income in America in the mid-twentieth century primarily required data from rural areas.",
+   "html": "<p>The estimation of per capita income in America in the mid-twentieth century primarily required data from rural areas.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Demographic transition in America in the twentieth century is strongly marked by an out-migration from rural areas.",
+   "html": "<p>Demographic transition in America in the twentieth century is strongly marked by an out-migration from rural areas.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s3-p1",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:49.120Z",
+ "year": 2021,
+ "slot": 2,
+ "section": "varc",
+ "number": 4,
+ "kind": "choices",
+ "text": "According to the last paragraph of the passage, “We hold our beliefs and presumptive knowledges more or less confidently, usually depending on” something. Which one of the following most broadly captures what we depend on?",
+ "html": "\n            \n                <div><p>According to the last paragraph of the passage, “We hold our beliefs and presumptive knowledges more or less confidently, usually depending on” something. Which one of the following most broadly captures what we depend on?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "How we come to hold them; how widely they are held in our social circles.",
+   "html": "<p>How we come to hold them; how widely they are held in our social circles.</p>"
+  },
+  {
+   "id": "2",
+   "text": "All of the options listed here.",
+   "html": "<p>All of the options listed here.</p>"
+  },
+  {
+   "id": "3",
+   "text": "How much of a stake we have in them; what resources there are to support them.",
+   "html": "<p>How much of a stake we have in them; what resources there are to support them.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Remaining outside the academy; ignoring epistemic anxieties.",
+   "html": "<p>Remaining outside the academy; ignoring epistemic anxieties.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s2-p1",
+ "direction": null,
+ "pictures": []
+}

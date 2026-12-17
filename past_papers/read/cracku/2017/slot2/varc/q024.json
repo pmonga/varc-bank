@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 24,
+ "kind": "choices",
+ "text": "Jane Jacobs believed that cities that are more creative",
+ "html": "\n            \n                <div><p>Jane Jacobs believed that cities that are more creative</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "have to struggle to retain their creativity.",
+   "html": "<p>have to struggle to retain their creativity.</p>"
+  },
+  {
+   "id": "2",
+   "text": "have to 'squelch' unproductive people and promote creative ones.",
+   "html": "<p>have to 'squelch' unproductive people and promote creative ones.</p>"
+  },
+  {
+   "id": "3",
+   "text": "have leaders and institutions that do not block creativity.",
+   "html": "<p>have leaders and institutions that do not block creativity.</p>"
+  },
+  {
+   "id": "4",
+   "text": "typically do not start off as creative hubs.",
+   "html": "<p>typically do not start off as creative hubs.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p4",
+ "direction": null,
+ "pictures": []
+}

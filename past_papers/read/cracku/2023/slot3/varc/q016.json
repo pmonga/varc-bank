@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:38.147Z",
+ "year": 2023,
+ "slot": 3,
+ "section": "varc",
+ "number": 16,
+ "kind": "choices",
+ "text": "According to the author, for Pinker as well as the ancient Greek philosophers, rational thinking involves all of the following EXCEPT:",
+ "html": "\n            \n                <div><p>According to the author, for Pinker as well as the ancient Greek philosophers, rational thinking involves all of the following EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "an awareness of underlying assumptions in an argument and gaps in one’s own knowledge",
+   "html": "<p>an awareness of underlying assumptions in an argument and gaps in one’s own knowledge</p>"
+  },
+  {
+   "id": "2",
+   "text": "the belief that the ability to reason logically encompasses an ethical and moral dimension.",
+   "html": "<p>the belief that the ability to reason logically encompasses an ethical and moral dimension.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the primacy of conscious sequential reasoning as the basis for seminal human achievements.",
+   "html": "<p>the primacy of conscious sequential reasoning as the basis for seminal human achievements.</p>"
+  },
+  {
+   "id": "4",
+   "text": "arriving at independent conclusions irrespective of who is presenting the argument.",
+   "html": "<p>arriving at independent conclusions irrespective of who is presenting the argument.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s3-p3",
+ "direction": null,
+ "pictures": []
+}

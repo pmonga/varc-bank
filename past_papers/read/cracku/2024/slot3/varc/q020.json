@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:01.077Z",
+ "year": 2024,
+ "slot": 3,
+ "section": "varc",
+ "number": 20,
+ "kind": "choices",
+ "text": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit.\nSentence: This reality is putting stress on employees who have to pay for transport, desk lunches, more childcare, clothing and that after-work socialisation - costs they haven’t incurred for nearly two years.\nParagraph: ___(1)___. Prices are rising at their fastest rate in 40 years; consequently, return-to-office-related costs have shot up - think petrol and food, for instance.___(2)___. Yet wages haven’t kept up with inflation - even despite the salary growth many workers have enjoyed during a favourable pandemic labour market. ___(3)___.This is especially jarring for workers who were able to save during remote work, when these expenditures weren’t a factor. ___(4)___. In April 2022, Umus, a London university lecturer, told BBC Worklife that they were spending nearly a quarter of what they made every day on return-to-work costs.",
+ "html": "\n            \n                <div><p><strong>There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit.</strong></p>\n<p><strong>Sentence</strong>: This reality is putting stress on employees who have to pay for transport, desk lunches, more childcare, clothing and that after-work socialisation - costs they haven’t incurred for nearly two years.</p>\n<p><strong>Paragraph</strong>: ___(1)___. Prices are rising at their fastest rate in 40 years; consequently, return-to-office-related costs have shot up - think petrol and food, for instance.___(2)___. Yet wages haven’t kept up with inflation - even despite the salary growth many workers have enjoyed during a favourable pandemic labour market. ___(3)___.This is especially jarring for workers who were able to save during remote work, when these expenditures weren’t a factor. ___(4)___. In April 2022, Umus, a London university lecturer, told BBC Worklife that they were spending nearly a quarter of what they made every day on return-to-work costs.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Option 4",
+   "html": "<p>Option 4</p>"
+  },
+  {
+   "id": "2",
+   "text": "Option 3",
+   "html": "<p>Option 3</p>"
+  },
+  {
+   "id": "3",
+   "text": "Option 2",
+   "html": "<p>Option 2</p>"
+  },
+  {
+   "id": "4",
+   "text": "Option 1",
+   "html": "<p>Option 1</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

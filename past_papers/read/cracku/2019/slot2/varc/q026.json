@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:09.531Z",
+ "year": 2019,
+ "slot": 2,
+ "section": "varc",
+ "number": 26,
+ "kind": "choices",
+ "text": "All of the following statements about British colonialism can be inferred from the first paragraph, EXCEPT that it:",
+ "html": "\n            \n                <div><p>All of the following statements about British colonialism can be inferred from the first paragraph, EXCEPT that it:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "allowed some to consider the colonies as experimental sites.",
+   "html": "<p>allowed some to consider the colonies as experimental sites.</p>"
+  },
+  {
+   "id": "2",
+   "text": "faced resistance from existing structural forms of Indian modernity.",
+   "html": "<p>faced resistance from existing structural forms of Indian modernity.</p>"
+  },
+  {
+   "id": "3",
+   "text": "was at least partly an outcome of Enlightenment rationalism.",
+   "html": "<p>was at least partly an outcome of Enlightenment rationalism.</p>"
+  },
+  {
+   "id": "4",
+   "text": "was at least partly shaped by the project of European modernity.",
+   "html": "<p>was at least partly shaped by the project of European modernity.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s2-p5",
+ "direction": null,
+ "pictures": []
+}

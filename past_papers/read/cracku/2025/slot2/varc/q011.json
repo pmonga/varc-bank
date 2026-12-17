@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:14.514Z",
+ "year": 2025,
+ "slot": 2,
+ "section": "varc",
+ "number": 11,
+ "kind": "choices",
+ "text": "The author of the passage is least likely to agree with which one of the following claims?",
+ "html": "\n            \n                <div><p>The author of the passage is least likely to agree with which one of the following claims?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The neutrality of AI is conducive to critical thinking.",
+   "html": "<p>The neutrality of AI is conducive to critical thinking.</p>"
+  },
+  {
+   "id": "2",
+   "text": "ChatGPT favours AI companies and their officials, like Sam Altman, in its responses.",
+   "html": "<p>ChatGPT favours AI companies and their officials, like Sam Altman, in its responses.</p>"
+  },
+  {
+   "id": "3",
+   "text": "When we use AI, we become accomplices to the exploitative practices of big tech companies.",
+   "html": "<p>When we use AI, we become accomplices to the exploitative practices of big tech companies.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The neutrality of AI is motivated by economic considerations.",
+   "html": "<p>The neutrality of AI is motivated by economic considerations.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s2-p2",
+ "direction": null,
+ "pictures": []
+}

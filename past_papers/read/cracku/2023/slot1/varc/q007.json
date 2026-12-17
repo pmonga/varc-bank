@@ -1,0 +1,19 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:24.468Z",
+ "year": 2023,
+ "slot": 1,
+ "section": "varc",
+ "number": 7,
+ "kind": "typed",
+ "text": "The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.\n1. Algorithms hosted on the internet are accessed by many, so biases in AI models have resulted in much larger impact, adversely affecting far larger groups of people.\n2. Though “algorithmic bias” is the popular term, the foundation of such bias is not in algorithms, but in the data; algorithms are not biased, data is, as algorithms merely reflect persistent patterns that are present in the training data.\n3. Despite their widespread impact, it is relatively easier to fix AI biases than human-generated biases, as it is simpler to identify the former than to try to make people unlearn behaviors learnt over generations.\n4. The impact of biased decisions made by humans is localised and geographically confined, but with the advent of AI, the impact of such decisions is spread over a much wider scale.",
+ "html": "\n            \n                <div><p>The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.</p>\n<p>1. Algorithms hosted on the internet are accessed by many, so biases in AI models have resulted in much larger impact, adversely affecting far larger groups of people.<br>2. Though “algorithmic bias” is the popular term, the foundation of such bias is not in algorithms, but in the data; algorithms are not biased, data is, as algorithms merely reflect persistent patterns that are present in the training data.<br>3. Despite their widespread impact, it is relatively easier to fix AI biases than human-generated biases, as it is simpler to identify the former than to try to make people unlearn behaviors learnt over generations.<br>4. The impact of biased decisions made by humans is localised and geographically confined, but with the advent of AI, the impact of such decisions is spread over a much wider scale.</p></div>\n            \n        ",
+ "choices": [],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

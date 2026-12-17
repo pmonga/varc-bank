@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:14.514Z",
+ "year": 2025,
+ "slot": 2,
+ "section": "varc",
+ "number": 8,
+ "kind": "choices",
+ "text": "On the basis of the purpose of the examples in the passage, pick the odd one out from the following AI-generated responses mentioned in the passage:",
+ "html": "\n            \n                <div><p>On the basis of the purpose of the examples in the passage, pick the odd one out from the following AI-generated responses mentioned in the passage:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "“When I queried ChatGPT about its rhetoric, it responded: ‘The way I communicate is designed to foster trust and confidence in my responses, which can be both helpful and potentially misleading'.”",
+   "html": "<p>“When I queried ChatGPT about its rhetoric, it responded: ‘The way I communicate is designed to foster trust and confidence in my responses, which can be both helpful and potentially misleading'.”</p>"
+  },
+  {
+   "id": "2",
+   "text": "“...when my father asked ChatGPT to edit his writing, it transmuted his perfectly correct Indian English into American English.”",
+   "html": "<p>“...when my father asked ChatGPT to edit his writing, it transmuted his perfectly correct Indian English into American English.”</p>"
+  },
+  {
+   "id": "3",
+   "text": "“Over time, ChatGPT seemed to be guiding me to write a more positive book about big tech - including editing my description of OpenAI’s CEO, Sam Altman, to call him ‘a visionary and a pragmatist’.”",
+   "html": "<p>“Over time, ChatGPT seemed to be guiding me to write a more positive book about big tech - including editing my description of OpenAI’s CEO, Sam Altman, to call him ‘a visionary and a pragmatist’.”</p>"
+  },
+  {
+   "id": "4",
+   "text": "“When I prompted Microsoft’s Bing Image Creator to produce a picture of engineers and space explorers, it gave me an entirely male cast of characters...”",
+   "html": "<p>“When I prompted Microsoft’s Bing Image Creator to produce a picture of engineers and space explorers, it gave me an entirely male cast of characters...”</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s2-p2",
+ "direction": null,
+ "pictures": []
+}

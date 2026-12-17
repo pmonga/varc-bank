@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:55.634Z",
+ "year": 2018,
+ "slot": 2,
+ "section": "varc",
+ "number": 13,
+ "kind": "choices",
+ "text": "What main point does the author want to convey through the examples of the police officer and the surgeon?",
+ "html": "\n            \n                <div><p>What main point does the author want to convey through the examples of the police officer and the surgeon?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Some professionals are likely to be significantly influenced by the design of performance measurement systems.",
+   "html": "<p>Some professionals are likely to be significantly influenced by the design of performance measurement systems.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Metrics-linked rewards may encourage unethical behaviour among some professionals.",
+   "html": "<p>Metrics-linked rewards may encourage unethical behaviour among some professionals.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Critical public roles should not be evaluated on metrics-based performance measures.",
+   "html": "<p>Critical public roles should not be evaluated on metrics-based performance measures.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The actions of police officers and surgeons have a significantly impact on society.",
+   "html": "<p>The actions of police officers and surgeons have a significantly impact on society.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s2-p3",
+ "direction": null,
+ "pictures": []
+}

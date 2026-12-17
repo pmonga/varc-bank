@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:14.514Z",
+ "year": 2025,
+ "slot": 2,
+ "section": "varc",
+ "number": 17,
+ "kind": "choices",
+ "text": "The passage given below is followed by four summaries. Choose the option that best captures the essence of the passage.\nFor millennia, in the process of opening up land for agriculture, gardens, grazing and hunting, humans have created ecological “mosaics”, or “patchworks”: landscapes holding a mixture of habitats, like meadows, gardens and forests. These were not designed as nature reserves, but often catered to hugely diverse animal life. Research indicates that European hay meadows cultivated for animal feed were actually more successful at preserving a vast array of species than meadows explicitly cultivated for biodiversity. Studying the early Holocene, researchers have found that human presence was about as likely to increase biodiversity as reduce it. Of course, not all human-created landscapes have the same value. A paved subdivision with astroturfed lawns is very different to a village with diverse vegetable and flower gardens. But scientists continue to find evidence that the old idea of humans as antithetical to nature is also wrong-headed, and that rosy visions of thriving, human-free environments are more imaginary than real.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four summaries. Choose the option that best captures the essence of the passage.</strong></p>\n<p>For millennia, in the process of opening up land for agriculture, gardens, grazing and hunting, humans have created ecological “mosaics”, or “patchworks”: landscapes holding a mixture of habitats, like meadows, gardens and forests. These were not designed as nature reserves, but often catered to hugely diverse animal life. Research indicates that European hay meadows cultivated for animal feed were actually more successful at preserving a vast array of species than meadows explicitly cultivated for biodiversity. Studying the early Holocene, researchers have found that human presence was about as likely to increase biodiversity as reduce it. Of course, not all human-created landscapes have the same value. A paved subdivision with astroturfed lawns is very different to a village with diverse vegetable and flower gardens. But scientists continue to find evidence that the old idea of humans as antithetical to nature is also wrong-headed, and that rosy visions of thriving, human-free environments are more imaginary than real.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "In our attempts to shape the world around us to our needs, humans have often created landscapes like meadows, gardens, and forests, which support hugely diverse species, and are more successful at preserving them, than parks created specifically for this.",
+   "html": "<p>In our attempts to shape the world around us to our needs, humans have often created landscapes like meadows, gardens, and forests, which support hugely diverse species, and are more successful at preserving them, than parks created specifically for this.</p>"
+  },
+  {
+   "id": "2",
+   "text": "In terms of preserving biodiversity, scientists are finding increasing evidence that human action is not always antithetical to nature, but often assists the preservation of meadows, landscapes, and flourishing of species.",
+   "html": "<p>In terms of preserving biodiversity, scientists are finding increasing evidence that human action is not always antithetical to nature, but often assists the preservation of meadows, landscapes, and flourishing of species.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Studying the early Holocene and human practices over millennia, researchers say that while agricultural meadows, gardens, and forests were not explicitly designed as nature reserves, they actually preserved a vast array of species, belying the idea that humans harm nature.",
+   "html": "<p>Studying the early Holocene and human practices over millennia, researchers say that while agricultural meadows, gardens, and forests were not explicitly designed as nature reserves, they actually preserved a vast array of species, belying the idea that humans harm nature.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Contrary to the idea that humans always hurt nature and that it thrives in their absence, a lot of human action across history has been equally likely to increase biodiversity than reduce it, often creating varied ecological landscapes that support a vast array of species.",
+   "html": "<p>Contrary to the idea that humans always hurt nature and that it thrives in their absence, a lot of human action across history has been equally likely to increase biodiversity than reduce it, often creating varied ecological landscapes that support a vast array of species.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

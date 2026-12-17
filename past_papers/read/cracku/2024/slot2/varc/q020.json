@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:51.562Z",
+ "year": 2024,
+ "slot": 2,
+ "section": "varc",
+ "number": 20,
+ "kind": "choices",
+ "text": "In the context of the passage, which one of the following conclusions CANNOT be reached?",
+ "html": "\n            \n                <div><p>In the context of the passage, which one of the following conclusions CANNOT be reached?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The spice trade was a driver of colonial expansion.",
+   "html": "<p>The spice trade was a driver of colonial expansion.</p>"
+  },
+  {
+   "id": "2",
+   "text": "India was colonised for its spices and gold.",
+   "html": "<p>India was colonised for its spices and gold.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Tobacco was more marketable than spices.",
+   "html": "<p>Tobacco was more marketable than spices.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Colonialism was motivated by the demand for spices.",
+   "html": "<p>Colonialism was motivated by the demand for spices.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s2-p4",
+ "direction": null,
+ "pictures": []
+}

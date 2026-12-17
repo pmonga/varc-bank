@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:57.843Z",
+ "year": 2021,
+ "slot": 3,
+ "section": "varc",
+ "number": 23,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nThe human mind is wired to see patterns. Not only does the brain process information as it comes in, it also stores insights from all our past experiences. Every interaction, happy or sad, is catalogued in our memory. Intuition draws from that deep memory well to inform our decisions going forward. In other words, intuitive decisions are based on data, and not contrary to data as many would like to assume. When we subconsciously spot patterns, the body starts firing neurochemicals in both the brain and gut. These “somatic markers” are what give us that instant sense that something is right … or that it’s off. Not only are these automatic processes faster than rational thought, but our intuition draws from decades of diverse qualitative experience (sights, sounds, interactions, etc.) - a wholly human feature that big data alone could never accomplish.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</strong></p>\n<p>The human mind is wired to see patterns. Not only does the brain process information as it comes in, it also stores insights from all our past experiences. Every interaction, happy or sad, is catalogued in our memory. Intuition draws from that deep memory well to inform our decisions going forward. In other words, intuitive decisions are based on data, and not contrary to data as many would like to assume. When we subconsciously spot patterns, the body starts firing neurochemicals in both the brain and gut. These “somatic markers” are what give us that instant sense that something is right … or that it’s off. Not only are these automatic processes faster than rational thought, but our intuition draws from decades of diverse qualitative experience (sights, sounds, interactions, etc.) - a wholly human feature that big data alone could never accomplish.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Intuition is infinitely richer than big data which is based on rational thought and accomplishes more than what big data can.",
+   "html": "<p>Intuition is infinitely richer than big data which is based on rational thought and accomplishes more than what big data can.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Intuitions are automatic processes and are therefore faster than rational thought, and so decisions based on them are better.",
+   "html": "<p>Intuitions are automatic processes and are therefore faster than rational thought, and so decisions based on them are better.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Intuition draws from deep memory, and may not be related to data, but to decades of diverse qualitative experience.",
+   "html": "<p>Intuition draws from deep memory, and may not be related to data, but to decades of diverse qualitative experience.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Intuitions are neuro-chemical firings based on pattern recognition and draw upon a rich and vast database of experiences.",
+   "html": "<p>Intuitions are neuro-chemical firings based on pattern recognition and draw upon a rich and vast database of experiences.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

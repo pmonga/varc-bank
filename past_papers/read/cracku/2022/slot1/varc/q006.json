@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:04.644Z",
+ "year": 2022,
+ "slot": 1,
+ "section": "varc",
+ "number": 6,
+ "kind": "choices",
+ "text": "The value that the modern West assigns to “an unassailable original” has resulted in all of the following EXCEPT:",
+ "html": "\n            \n                <div><p>The value that the modern West assigns to “an unassailable original” has resulted in all of the following EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "it discourages them from simultaneous displays of multiple copies of a painting.",
+   "html": "<p>it discourages them from simultaneous displays of multiple copies of a painting.</p>"
+  },
+  {
+   "id": "2",
+   "text": "it allows regular employment for certain craftsmen.",
+   "html": "<p>it allows regular employment for certain craftsmen.</p>"
+  },
+  {
+   "id": "3",
+   "text": "it discourages them from making interventions in ancient art.",
+   "html": "<p>it discourages them from making interventions in ancient art.</p>"
+  },
+  {
+   "id": "4",
+   "text": "it discourages them from carrying out human cloning.",
+   "html": "<p>it discourages them from carrying out human cloning.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s1-p1",
+ "direction": null,
+ "pictures": []
+}

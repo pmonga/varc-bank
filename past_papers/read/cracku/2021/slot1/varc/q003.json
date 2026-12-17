@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:40.895Z",
+ "year": 2021,
+ "slot": 1,
+ "section": "varc",
+ "number": 3,
+ "kind": "choices",
+ "text": "On the basis of the passage, which one of the following worldviews can be inferred to be closest to that of the Classic Maya?",
+ "html": "\n            \n                <div><p>On the basis of the passage, which one of the following worldviews can be inferred to be closest to that of the Classic Maya?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "A tribe that perceives its hunting weapons as sacred person-artefacts because of their significance to its survival.",
+   "html": "<p>A tribe that perceives its hunting weapons as sacred person-artefacts because of their significance to its survival.</p>"
+  },
+  {
+   "id": "2",
+   "text": "A tribe that perceives plants as person-plants because they form an ecosystem and are marked by needs of nutrition.",
+   "html": "<p>A tribe that perceives plants as person-plants because they form an ecosystem and are marked by needs of nutrition.</p>"
+  },
+  {
+   "id": "3",
+   "text": "A futuristic society that perceives robots to be persons as well as robots because of their similarity to humans.",
+   "html": "<p>A futuristic society that perceives robots to be persons as well as robots because of their similarity to humans.</p>"
+  },
+  {
+   "id": "4",
+   "text": "A tribe that perceives its utensils as person-utensils in light of their functionality and bodily needs.",
+   "html": "<p>A tribe that perceives its utensils as person-utensils in light of their functionality and bodily needs.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s1-p1",
+ "direction": null,
+ "pictures": []
+}

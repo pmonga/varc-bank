@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:24.468Z",
+ "year": 2023,
+ "slot": 1,
+ "section": "varc",
+ "number": 14,
+ "kind": "choices",
+ "text": "The author criticises scholars who are not geographers for all of the following reasons EXCEPT:",
+ "html": "\n            \n                <div><p>The author criticises scholars who are not geographers for all of the following reasons EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "their rejection of the role of biogeographic factors in social and cultural phenomena.",
+   "html": "<p>their rejection of the role of biogeographic factors in social and cultural phenomena.</p>"
+  },
+  {
+   "id": "2",
+   "text": "their outdated interpretations of past cultural and historical phenomena.",
+   "html": "<p>their outdated interpretations of past cultural and historical phenomena.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the importance they place on the role of individual decisions when studying human phenomena",
+   "html": "<p>the importance they place on the role of individual decisions when studying human phenomena</p>"
+  },
+  {
+   "id": "4",
+   "text": "their labelling of geographic explanations as deterministic.",
+   "html": "<p>their labelling of geographic explanations as deterministic.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s1-p3",
+ "direction": null,
+ "pictures": []
+}

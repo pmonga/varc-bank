@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:55.634Z",
+ "year": 2018,
+ "slot": 2,
+ "section": "varc",
+ "number": 5,
+ "kind": "choices",
+ "text": "Data provided by Cassini challenged the assumption that:",
+ "html": "\n            \n                <div><p>Data provided by Cassini challenged the assumption that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "new celestial bodies can form from the destruction of old celestial bodies.",
+   "html": "<p>new celestial bodies can form from the destruction of old celestial bodies.</p>"
+  },
+  {
+   "id": "2",
+   "text": "all big things in the solar system have been around since the beginning.",
+   "html": "<p>all big things in the solar system have been around since the beginning.</p>"
+  },
+  {
+   "id": "3",
+   "text": "there was life on earth when Saturn’s rings were being formed.",
+   "html": "<p>there was life on earth when Saturn’s rings were being formed.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Saturn’s ring system is composed mostly of water ice.",
+   "html": "<p>Saturn’s ring system is composed mostly of water ice.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s2-p1",
+ "direction": null,
+ "pictures": []
+}

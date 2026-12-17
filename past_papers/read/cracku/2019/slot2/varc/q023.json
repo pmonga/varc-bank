@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:09.531Z",
+ "year": 2019,
+ "slot": 2,
+ "section": "varc",
+ "number": 23,
+ "kind": "choices",
+ "text": "The author’s critics would argue that:",
+ "html": "\n            \n                <div><p>The author’s critics would argue that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Language is insufficient to bridge cultural barriers.",
+   "html": "<p>Language is insufficient to bridge cultural barriers.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Empathy can overcome identity politics.",
+   "html": "<p>Empathy can overcome identity politics.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Linguistic politics can be erased.",
+   "html": "<p>Linguistic politics can be erased.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Orientalism cannot be practiced by Egyptians.",
+   "html": "<p>Orientalism cannot be practiced by Egyptians.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s2-p4",
+ "direction": null,
+ "pictures": []
+}

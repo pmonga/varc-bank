@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:14.514Z",
+ "year": 2025,
+ "slot": 2,
+ "section": "varc",
+ "number": 18,
+ "kind": "choices",
+ "text": "Which one of the following is a valid conclusion to draw from the author’s statement that, “The pursuit of such a topic speaks to the valuable knowledge produced from bridging disciplines and combining material from both the arts and the sciences to better understand the human condition.”?",
+ "html": "\n            \n                <div><p>Which one of the following is a valid conclusion to draw from the author’s statement that, “The pursuit of such a topic speaks to the valuable knowledge produced from bridging disciplines and combining material from both the arts and the sciences to better understand the human condition.”?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "A comprehensive bridging of the human condition can best be achieved by a disciplined pursuit of human understanding.",
+   "html": "<p>A comprehensive bridging of the human condition can best be achieved by a disciplined pursuit of human understanding.</p>"
+  },
+  {
+   "id": "2",
+   "text": "A comprehensive understanding of the valuable knowledge produced by the arts and sciences can best be achieved by studying the human condition.",
+   "html": "<p>A comprehensive understanding of the valuable knowledge produced by the arts and sciences can best be achieved by studying the human condition.</p>"
+  },
+  {
+   "id": "3",
+   "text": "A comprehensive understanding of the human condition can best be achieved by combining the findings of disciplines from the arts and the sciences.",
+   "html": "<p>A comprehensive understanding of the human condition can best be achieved by combining the findings of disciplines from the arts and the sciences.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The literary descriptions of the emotions we experience in the places we visit can contribute to our understanding of the arts and sciences.",
+   "html": "<p>The literary descriptions of the emotions we experience in the places we visit can contribute to our understanding of the arts and sciences.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s2-p4",
+ "direction": null,
+ "pictures": []
+}

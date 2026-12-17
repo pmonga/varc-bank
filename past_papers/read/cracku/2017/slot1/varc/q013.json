@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 13,
+ "kind": "choices",
+ "text": "The author attributes the French and American revolutions to the invention of the printing press because",
+ "html": "\n            \n                <div><p>The author attributes the French and American revolutions to the invention of the printing press because</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "maps enabled large numbers of Europeans to travel and settle in the American continent.",
+   "html": "<p>maps enabled large numbers of Europeans to travel and settle in the American continent.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the rapid spread of information exposed people to new ideas on freedom and democracy.",
+   "html": "<p>the rapid spread of information exposed people to new ideas on freedom and democracy.</p>"
+  },
+  {
+   "id": "3",
+   "text": "it encouraged religious freedom among the people by destroying the monopoly of religious leaders on the scriptures.",
+   "html": "<p>it encouraged religious freedom among the people by destroying the monopoly of religious leaders on the scriptures.</p>"
+  },
+  {
+   "id": "4",
+   "text": "it made available revolutionary strategies and opinions to the people.",
+   "html": "<p>it made available revolutionary strategies and opinions to the people.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p2",
+ "direction": null,
+ "pictures": []
+}

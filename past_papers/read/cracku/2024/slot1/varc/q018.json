@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:44.800Z",
+ "year": 2024,
+ "slot": 1,
+ "section": "varc",
+ "number": 18,
+ "kind": "choices",
+ "text": "In the first paragraph the author is making the point that economists like Becker",
+ "html": "\n            \n                <div><p>In the first paragraph the author is making the point that economists like Becker</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "benefitted from the application of their principles and concepts to non-economic phenomena.",
+   "html": "<p>benefitted from the application of their principles and concepts to non-economic phenomena.</p>"
+  },
+  {
+   "id": "2",
+   "text": "had begun to borrow concepts from other disciplines but were averse to the latter applying economic principles.",
+   "html": "<p>had begun to borrow concepts from other disciplines but were averse to the latter applying economic principles.</p>"
+  },
+  {
+   "id": "3",
+   "text": "used economics to analyse non-market behaviour, without incorporating perspectives from other areas of inquiry.",
+   "html": "<p>used economics to analyse non-market behaviour, without incorporating perspectives from other areas of inquiry.</p>"
+  },
+  {
+   "id": "4",
+   "text": "tended to guard their discipline from poaching by academics from other subject areas.",
+   "html": "<p>tended to guard their discipline from poaching by academics from other subject areas.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s1-p3",
+ "direction": null,
+ "pictures": []
+}

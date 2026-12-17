@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:16.602Z",
+ "year": 2020,
+ "slot": 1,
+ "section": "varc",
+ "number": 17,
+ "kind": "choices",
+ "text": "The author believes that the new ruling class of politicians betrayed the principles of the French Revolution, but does not specify in what way. In the context of the passage, which statement below is the likeliest explanation of that betrayal?",
+ "html": "\n            \n                <div><p>The author believes that the new ruling class of politicians betrayed the principles of the French Revolution, but does not specify in what way. In the context of the passage, which statement below is the likeliest explanation of that betrayal?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The new ruling class was constituted mainly of anarchists who were against the destructive impact of the Revolution on the market.",
+   "html": "<p>The new ruling class was constituted mainly of anarchists who were against the destructive impact of the Revolution on the market.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The anarchists did not want a new ruling class, but were not politically strong enough to stop them.",
+   "html": "<p>The anarchists did not want a new ruling class, but were not politically strong enough to stop them.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The new ruling class struck a deal with the old ruling class to share power between them.",
+   "html": "<p>The new ruling class struck a deal with the old ruling class to share power between them.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The new ruling class rode to power on the strength of the workers’ revolutionary anger, but then turned to oppress that very class.",
+   "html": "<p>The new ruling class rode to power on the strength of the workers’ revolutionary anger, but then turned to oppress that very class.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s1-p3",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 16,
+ "kind": "choices",
+ "text": "According to the author, wearable technologies and social media are contributing most to:",
+ "html": "\n            \n                <div><p>According to the author, wearable technologies and social media are contributing most to:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "making individuals aware of stress in their lives.",
+   "html": "<p>making individuals aware of stress in their lives.</p>"
+  },
+  {
+   "id": "2",
+   "text": "depression as a thing of the past.",
+   "html": "<p>depression as a thing of the past.</p>"
+  },
+  {
+   "id": "3",
+   "text": "disciplining individuals to be happy.",
+   "html": "<p>disciplining individuals to be happy.</p>"
+  },
+  {
+   "id": "4",
+   "text": "happiness as a “personal project”.",
+   "html": "<p>happiness as a “personal project”.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s1-p3",
+ "direction": null,
+ "pictures": []
+}

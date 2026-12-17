@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:16.602Z",
+ "year": 2020,
+ "slot": 1,
+ "section": "varc",
+ "number": 2,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nFor years, movies and television series like Crime Scene Investigation (CSI) paint an unrealistic picture of the “science of voices.” In the 1994 movie Clear and Present Danger an expert listens to a brief recorded utterance and declares that the speaker is “Cuban, aged 35 to 45, educated in the [...] eastern United States.” The recording is then fed to a supercomputer that matches the voice to that of a suspect, concluding that the probability of correct identification is 90%. This sequence sums up a good number of misimpressions about forensic phonetics, which have led to errors in real- life justice. Indeed, that movie scene exemplifies the so-called “CSI effect”—the phenomenon in which judges hold unrealistic expectations of the capabilities of forensic science.",
+ "html": "\n            \n                <div><p>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.<br><br>For years, movies and television series like Crime Scene Investigation (CSI) paint an unrealistic picture of the “science of voices.” In the 1994 movie Clear and Present Danger an expert listens to a brief recorded utterance and declares that the speaker is “Cuban, aged 35 to 45, educated in the [...] eastern United States.” The recording is then fed to a supercomputer that matches the voice to that of a suspect, concluding that the probability of correct identification is 90%. This sequence sums up a good number of misimpressions about forensic phonetics, which have led to errors in real- life justice. Indeed, that movie scene exemplifies the so-called “CSI effect”—the phenomenon in which judges hold unrealistic expectations of the capabilities of forensic science.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Although voice recognition is often presented as evidence in legal cases, its scientific basis can be shaky.",
+   "html": "<p>Although voice recognition is often presented as evidence in legal cases, its scientific basis can be shaky.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Voice recognition as used in many movies to identify criminals has been used to identify criminals in real life also.",
+   "html": "<p>Voice recognition as used in many movies to identify criminals has been used to identify criminals in real life also.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Movies and televisions have led to the belief that the use of forensic phonetics in legal investigations is robust and fool proof.",
+   "html": "<p>Movies and televisions have led to the belief that the use of forensic phonetics in legal investigations is robust and fool proof.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Voice recognition has started to feature prominently in crime-scene intelligence investigations because of movies and television series.",
+   "html": "<p>Voice recognition has started to feature prominently in crime-scene intelligence investigations because of movies and television series.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

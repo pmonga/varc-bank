@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 34,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nPhysics is a pure science that seeks to understand the behavior of matter without regard to whether it will afford any practical benefit. Engineering is the correlative applied science in which physical theories are put to some specific use, such as building a bridge or a nuclear reactor. Engineers obviously rely heavily on the discoveries of physicists, but an engineer's knowledge of the world is not the same as the physicist's knowledge. In fact, an engineer's know-how will often depend on physical theories that, from the point of view of pure physics, are false. There are some reasons for this. First, theories that are false in the purest and strictest sense are still sometimes very good approximations to the true ones, and often have the added virtue of being much easier to work with. Second, sometimes the true theories apply only under highly idealized conditions which can only be created under controlled experimental situations. The engineer finds that in the real world, theories rejected by physicists yield more accurate predictions than the ones that they accept.",
+ "html": "\n            \n                <div><p>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</p>\n<p>Physics is a pure science that seeks to understand the behavior of matter without regard to whether it will afford any practical benefit. Engineering is the correlative applied science in which physical theories are put to some specific use, such as building a bridge or a nuclear reactor. Engineers obviously rely heavily on the discoveries of physicists, but an engineer's knowledge of the world is not the same as the physicist's knowledge. In fact, an engineer's know-how will often depend on physical theories that, from the point of view of pure physics, are false. There are some reasons for this. First, theories that are false in the purest and strictest sense are still sometimes very good approximations to the true ones, and often have the added virtue of being much easier to work with. Second, sometimes the true theories apply only under highly idealized conditions which can only be created under controlled experimental situations. The engineer finds that in the real world, theories rejected by physicists yield more accurate predictions than the ones that they accept.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Though engineering draws heavily from pure science, it contributes to knowledge, by incorporating the constraints and conditions in the real world.",
+   "html": "<p>Though engineering draws heavily from pure science, it contributes to knowledge, by incorporating the constraints and conditions in the real world.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Engineering and physics fundamentally differ on matters like building a bridge or a nuclear reactor.",
+   "html": "<p>Engineering and physics fundamentally differ on matters like building a bridge or a nuclear reactor.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The relationship between pure and applied science is strictly linear, with the pure science directing applied science, and never the other way round.",
+   "html": "<p>The relationship between pure and applied science is strictly linear, with the pure science directing applied science, and never the other way round.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The unique task of the engineer is to identify, understand, and interpret the design constraints to produce a successful result.",
+   "html": "<p>The unique task of the engineer is to identify, understand, and interpret the design constraints to produce a successful result.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

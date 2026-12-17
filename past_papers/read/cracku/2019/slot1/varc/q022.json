@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 22,
+ "kind": "choices",
+ "text": "All of the following serve as evidence for the character of Aladdin being based on Hanna Diyab EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following serve as evidence for the character of Aladdin being based on Hanna Diyab EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Diyab’s narration of the original story to Galland.",
+   "html": "<p>Diyab’s narration of the original story to Galland.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Diyab’s humble origins and class struggles, as recounted in his travelogue.",
+   "html": "<p>Diyab’s humble origins and class struggles, as recounted in his travelogue.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Diyab’s description of the wealth of Versailles in his travelogue.",
+   "html": "<p>Diyab’s description of the wealth of Versailles in his travelogue.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Diyab’s cosmopolitanism and cross-cultural experience.",
+   "html": "<p>Diyab’s cosmopolitanism and cross-cultural experience.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p4",
+ "direction": null,
+ "pictures": []
+}

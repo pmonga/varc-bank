@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:11.044Z",
+ "year": 2022,
+ "slot": 2,
+ "section": "varc",
+ "number": 22,
+ "kind": "choices",
+ "text": "“Think beyond all the qualifications that might trail after this bald statement . . .” In the context of the passage, what is the author trying to communicate in this quoted extract?",
+ "html": "\n            \n                <div><p>“Think beyond all the qualifications that might trail after this bald statement . . .” In the context of the passage, what is the author trying to communicate in this quoted extract?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "A bald statement is one that is trailed by a series of qualifying clarifications and caveats.",
+   "html": "<p>A bald statement is one that is trailed by a series of qualifying clarifications and caveats.</p>"
+  },
+  {
+   "id": "2",
+   "text": "A bald statement is one that requires no qualifications to infer its meaning.",
+   "html": "<p>A bald statement is one that requires no qualifications to infer its meaning.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Although there may be many caveats and other considerations, the statement is essentially true.",
+   "html": "<p>Although there may be many caveats and other considerations, the statement is essentially true.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Thinking beyond qualifications allows us to give free reign to musical expressions.",
+   "html": "<p>Thinking beyond qualifications allows us to give free reign to musical expressions.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s2-p4",
+ "direction": null,
+ "pictures": []
+}

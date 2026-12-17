@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:14.514Z",
+ "year": 2025,
+ "slot": 2,
+ "section": "varc",
+ "number": 10,
+ "kind": "choices",
+ "text": "The author compares AI-generated texts with “a beige office building” for all of the following reasons EXCEPT:",
+ "html": "\n            \n                <div><p>The author compares AI-generated texts with “a beige office building” for all of the following reasons EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "AI generates generalised responses that lack specificity and nuance.",
+   "html": "<p>AI generates generalised responses that lack specificity and nuance.</p>"
+  },
+  {
+   "id": "2",
+   "text": "AI tends to blame its training data when scrutinised for its biases.",
+   "html": "<p>AI tends to blame its training data when scrutinised for its biases.</p>"
+  },
+  {
+   "id": "3",
+   "text": "AI aims to foster a feeling of trust and credibility among its users.",
+   "html": "<p>AI aims to foster a feeling of trust and credibility among its users.</p>"
+  },
+  {
+   "id": "4",
+   "text": "AI-generated texts often exhibit a warm, polite, and collegial tone.",
+   "html": "<p>AI-generated texts often exhibit a warm, polite, and collegial tone.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s2-p2",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:38.147Z",
+ "year": 2023,
+ "slot": 3,
+ "section": "varc",
+ "number": 3,
+ "kind": "choices",
+ "text": "According to the romantics, aesthetics:",
+ "html": "\n            \n                <div><p>According to the romantics, aesthetics:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "should be confined to a specific domain separate from the practical and theoretical aspects of life.",
+   "html": "<p>should be confined to a specific domain separate from the practical and theoretical aspects of life.</p>"
+  },
+  {
+   "id": "2",
+   "text": "is primarily the concern of philosophers and artists, rather than of ordinary people.",
+   "html": "<p>is primarily the concern of philosophers and artists, rather than of ordinary people.</p>"
+  },
+  {
+   "id": "3",
+   "text": "is widely considered to be irrelevant to human existence.",
+   "html": "<p>is widely considered to be irrelevant to human existence.</p>"
+  },
+  {
+   "id": "4",
+   "text": "permeates all aspects of human life, philosophical and mundane.",
+   "html": "<p>permeates all aspects of human life, philosophical and mundane.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s3-p1",
+ "direction": null,
+ "pictures": []
+}

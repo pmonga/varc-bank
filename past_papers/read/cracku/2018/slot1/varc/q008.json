@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 8,
+ "kind": "choices",
+ "text": "In the first paragraph, Bradshaw uses the term “violence” to describe the recent change in the human-elephant relationship because, according to her:",
+ "html": "\n            \n                <div><p>In the first paragraph, Bradshaw uses the term “violence” to describe the recent change in the human-elephant relationship because, according to her:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "both humans and elephants have killed members of each other’s species.",
+   "html": "<p>both humans and elephants have killed members of each other’s species.</p>"
+  },
+  {
+   "id": "2",
+   "text": "there is a purposefulness in human and elephant aggression towards each other.",
+   "html": "<p>there is a purposefulness in human and elephant aggression towards each other.</p>"
+  },
+  {
+   "id": "3",
+   "text": "human-elephant interactions have changed their character over time.",
+   "html": "<p>human-elephant interactions have changed their character over time.</p>"
+  },
+  {
+   "id": "4",
+   "text": "elephant herds and their habitat have been systematically destroyed by humans.",
+   "html": "<p>elephant herds and their habitat have been systematically destroyed by humans.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s1-p1",
+ "direction": null,
+ "pictures": []
+}

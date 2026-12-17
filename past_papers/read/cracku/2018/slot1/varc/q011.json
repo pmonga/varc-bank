@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 11,
+ "kind": "choices",
+ "text": "The phrase “mood music” is used in the second paragraph to indicate that the Second World War is viewed as:",
+ "html": "\n            \n                <div><p>The phrase “mood music” is used in the second paragraph to indicate that the Second World War is viewed as:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "setting the stage for the emergence of the India-Pakistan rivalry in the subcontinent.",
+   "html": "<p>setting the stage for the emergence of the India-Pakistan rivalry in the subcontinent.</p>"
+  },
+  {
+   "id": "2",
+   "text": "a part of the narrative on the ill-effects of colonial rule on India.",
+   "html": "<p>a part of the narrative on the ill-effects of colonial rule on India.</p>"
+  },
+  {
+   "id": "3",
+   "text": "a tragic period in terms of loss of lives and national wealth.",
+   "html": "<p>a tragic period in terms of loss of lives and national wealth.</p>"
+  },
+  {
+   "id": "4",
+   "text": "a backdrop to the subsequent independence and partition of the region.",
+   "html": "<p>a backdrop to the subsequent independence and partition of the region.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s1-p2",
+ "direction": null,
+ "pictures": []
+}

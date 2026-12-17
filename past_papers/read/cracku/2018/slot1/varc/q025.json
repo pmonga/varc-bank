@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 25,
+ "kind": "choices",
+ "text": "Which of the following, if found to be true, would negate the main message of the passage?",
+ "html": "\n            \n                <div><p>Which of the following, if found to be true, would negate the main message of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "A study affirming the sole influence of natural selection and inheritance on evolution.",
+   "html": "<p>A study affirming the sole influence of natural selection and inheritance on evolution.</p>"
+  },
+  {
+   "id": "2",
+   "text": "A study highlighting the criticality of epigenetic inheritance to evolution.",
+   "html": "<p>A study highlighting the criticality of epigenetic inheritance to evolution.</p>"
+  },
+  {
+   "id": "3",
+   "text": "A study indicating the primacy of ecological impact on human adaptation.",
+   "html": "<p>A study indicating the primacy of ecological impact on human adaptation.</p>"
+  },
+  {
+   "id": "4",
+   "text": "A study affirming the influence of socio-cultural markers on evolutionary processes.",
+   "html": "<p>A study affirming the influence of socio-cultural markers on evolutionary processes.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s1-p4",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:40.895Z",
+ "year": 2021,
+ "slot": 1,
+ "section": "varc",
+ "number": 1,
+ "kind": "choices",
+ "text": "Which one of the following, if true about the Classic Maya, would invalidate the purpose of the iPhone example in the passage?",
+ "html": "\n            \n                <div><p>Which one of the following, if true about the Classic Maya, would invalidate the purpose of the iPhone example in the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The clay incense burner with spiky appliques was categorised only as a person and not as a tree by the Classic Maya.",
+   "html": "<p>The clay incense burner with spiky appliques was categorised only as a person and not as a tree by the Classic Maya.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Unlike modern societies equipped with mobile phones, the Classic Maya did not have any communicating objects.",
+   "html": "<p>Unlike modern societies equipped with mobile phones, the Classic Maya did not have any communicating objects.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Classic Maya songs represent both humans and non-living objects as characters, talking and interacting with each other.",
+   "html": "<p>Classic Maya songs represent both humans and non-living objects as characters, talking and interacting with each other.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The personhood of the incense burner and the stone chopper was a function of their usefulness to humans.",
+   "html": "<p>The personhood of the incense burner and the stone chopper was a function of their usefulness to humans.</p>"
+  }
+ ],
+ "key": "4",
+ "key_official": false,
+ "passage": "cracku-2021-s1-p1",
+ "direction": null,
+ "pictures": []
+}

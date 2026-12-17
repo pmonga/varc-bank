@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:09.531Z",
+ "year": 2019,
+ "slot": 2,
+ "section": "varc",
+ "number": 27,
+ "kind": "choices",
+ "text": "Which one of the following 5-word sequences best captures the flow of the arguments in the passage?",
+ "html": "\n            \n                <div><p>Which one of the following 5-word sequences best captures the flow of the arguments in the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Colonial policy—Enlightenment—external modernity—subjection — underdevelopment.",
+   "html": "<p>Colonial policy—Enlightenment—external modernity—subjection — underdevelopment.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Military power—colonialism—restructuring—feudalism—capitalism.",
+   "html": "<p>Military power—colonialism—restructuring—feudalism—capitalism.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Military power—arrogance—laboratory—modernity—capitalism.",
+   "html": "<p>Military power—arrogance—laboratory—modernity—capitalism.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Colonial policy—arrogant rationality—resistance—independence—development.",
+   "html": "<p>Colonial policy—arrogant rationality—resistance—independence—development.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s2-p5",
+ "direction": null,
+ "pictures": []
+}

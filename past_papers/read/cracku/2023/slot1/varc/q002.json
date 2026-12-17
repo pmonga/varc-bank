@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:24.468Z",
+ "year": 2023,
+ "slot": 1,
+ "section": "varc",
+ "number": 2,
+ "kind": "choices",
+ "text": "On the basis of the nature of the relationship between the items in each pair below, choose the odd pair out:",
+ "html": "\n            \n                <div><p>On the basis of the nature of the relationship between the items in each pair below, choose the odd pair out:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Indian Ocean novels : Outward-looking",
+   "html": "<p>Indian Ocean novels : Outward-looking</p>"
+  },
+  {
+   "id": "2",
+   "text": "Postcolonial novels : Border-crossing",
+   "html": "<p>Postcolonial novels : Border-crossing</p>"
+  },
+  {
+   "id": "3",
+   "text": "Indian Ocean world : Slavery",
+   "html": "<p>Indian Ocean world : Slavery</p>"
+  },
+  {
+   "id": "4",
+   "text": "Postcolonial novels : Anti-colonial nationalism",
+   "html": "<p>Postcolonial novels : Anti-colonial nationalism</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s1-p1",
+ "direction": null,
+ "pictures": []
+}

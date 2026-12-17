@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:57.843Z",
+ "year": 2021,
+ "slot": 3,
+ "section": "varc",
+ "number": 2,
+ "kind": "choices",
+ "text": "None of the following statements can be inferred from the passage EXCEPT that:",
+ "html": "\n            \n                <div><p>None of the following statements can be inferred from the passage EXCEPT that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the arrow of time has not yet been tested for atomic clocks.",
+   "html": "<p>the arrow of time has not yet been tested for atomic clocks.</p>"
+  },
+  {
+   "id": "2",
+   "text": "quantum computers are likely to produce more heat and, hence, more entropy, because of the emphasis on their clocks' accuracy.",
+   "html": "<p>quantum computers are likely to produce more heat and, hence, more entropy, because of the emphasis on their clocks' accuracy.</p>"
+  },
+  {
+   "id": "3",
+   "text": "grandfather clocks are likely to produce less heat and, hence, less entropy, because they are not as accurate.",
+   "html": "<p>grandfather clocks are likely to produce less heat and, hence, less entropy, because they are not as accurate.</p>"
+  },
+  {
+   "id": "4",
+   "text": "a clock with a 50-nanometre-thick membrane of silicon nitride has been made to vibrate, producing electric currents.",
+   "html": "<p>a clock with a 50-nanometre-thick membrane of silicon nitride has been made to vibrate, producing electric currents.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s3-p1",
+ "direction": null,
+ "pictures": []
+}

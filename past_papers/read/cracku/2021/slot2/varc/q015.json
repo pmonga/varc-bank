@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:49.120Z",
+ "year": 2021,
+ "slot": 2,
+ "section": "varc",
+ "number": 15,
+ "kind": "choices",
+ "text": "The author implies that, like scholars, successful leaders:",
+ "html": "\n            \n                <div><p>The author implies that, like scholars, successful leaders:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "today know how to create social cohesion better than in the past.",
+   "html": "<p>today know how to create social cohesion better than in the past.</p>"
+  },
+  {
+   "id": "2",
+   "text": "use myths to attain the first type of power.",
+   "html": "<p>use myths to attain the first type of power.</p>"
+  },
+  {
+   "id": "3",
+   "text": "know how to balance truth and social unity.",
+   "html": "<p>know how to balance truth and social unity.</p>"
+  },
+  {
+   "id": "4",
+   "text": "need to leverage both types of power to remain in office.",
+   "html": "<p>need to leverage both types of power to remain in office.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s2-p3",
+ "direction": null,
+ "pictures": []
+}

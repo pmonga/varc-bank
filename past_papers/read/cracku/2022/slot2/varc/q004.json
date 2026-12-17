@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:11.044Z",
+ "year": 2022,
+ "slot": 2,
+ "section": "varc",
+ "number": 4,
+ "kind": "choices",
+ "text": "In this passage, the author is making the claim that:",
+ "html": "\n            \n                <div><p>In this passage, the author is making the claim that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the objective of best solutions in engineering has shifted the focus of pedagogy from humanism and social obligations to technological perfection.",
+   "html": "<p>the objective of best solutions in engineering has shifted the focus of pedagogy from humanism and social obligations to technological perfection.</p>"
+  },
+  {
+   "id": "2",
+   "text": "engineering students today are taught to focus on objective technical outcomes, independent of the social dimensions of their work.",
+   "html": "<p>engineering students today are taught to focus on objective technical outcomes, independent of the social dimensions of their work.</p>"
+  },
+  {
+   "id": "3",
+   "text": "engineering students today are trained to be non-subjective in their reasoning as this best enables them to develop much-needed universal solutions.",
+   "html": "<p>engineering students today are trained to be non-subjective in their reasoning as this best enables them to develop much-needed universal solutions.</p>"
+  },
+  {
+   "id": "4",
+   "text": "technical-social dualism has emerged as a technique for engineering students to incorporate social considerations into their technical problem-solving processes.",
+   "html": "<p>technical-social dualism has emerged as a technique for engineering students to incorporate social considerations into their technical problem-solving processes.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s2-p1",
+ "direction": null,
+ "pictures": []
+}

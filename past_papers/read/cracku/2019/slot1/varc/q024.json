@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 24,
+ "kind": "choices",
+ "text": "Which of the following does not contribute to the passage’s claim about the authorship of Aladdin?",
+ "html": "\n            \n                <div><p>Which of the following does not contribute to the passage’s claim about the authorship of Aladdin?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The narrative sensibility of Diyab’s travelogue.",
+   "html": "<p>The narrative sensibility of Diyab’s travelogue.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Galland’s acknowledgment of Diyab in his diary.",
+   "html": "<p>Galland’s acknowledgment of Diyab in his diary.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The story-line of many French fairy tales of the 18th century.",
+   "html": "<p>The story-line of many French fairy tales of the 18th century.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The depiction of the affluence of Versailles in Diyab’s travelogue.",
+   "html": "<p>The depiction of the affluence of Versailles in Diyab’s travelogue.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p4",
+ "direction": null,
+ "pictures": []
+}

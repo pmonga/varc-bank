@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:16.602Z",
+ "year": 2020,
+ "slot": 1,
+ "section": "varc",
+ "number": 23,
+ "kind": "choices",
+ "text": "Which one of the following conditions, if true, could have ensured that male northern elephant seal dialects did not disappear?",
+ "html": "\n            \n                <div><p>Which one of the following conditions, if true, could have ensured that male northern elephant seal dialects did not disappear?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Besides Isla Guadalupe, there was one more surviving colony with the same average male call tempo from which no migration took place.",
+   "html": "<p>Besides Isla Guadalupe, there was one more surviving colony with the same average male call tempo from which no migration took place.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The call tempo of individual male seals in host colonies changed to match the average call tempo of immigrant male seals.",
+   "html": "<p>The call tempo of individual male seals in host colonies changed to match the average call tempo of immigrant male seals.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Besides Isla Guadalupe, there was one more founder colony with the same average male call tempo from which male seals migrated to various other colonies.",
+   "html": "<p>Besides Isla Guadalupe, there was one more founder colony with the same average male call tempo from which male seals migrated to various other colonies.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The call tempo of individual immigrant male seals changed to match the average tempo of resident male seals in the host colony.",
+   "html": "<p>The call tempo of individual immigrant male seals changed to match the average tempo of resident male seals in the host colony.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s1-p4",
+ "direction": null,
+ "pictures": []
+}

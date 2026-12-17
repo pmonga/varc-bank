@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:44.800Z",
+ "year": 2024,
+ "slot": 1,
+ "section": "varc",
+ "number": 17,
+ "kind": "choices",
+ "text": "The author critiques Schiller’s approach to behavioural economics for",
+ "html": "\n            \n                <div><p>The author critiques Schiller’s approach to behavioural economics for</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "ignoring the marginal role that media and politics play in influencing people’s behaviour.",
+   "html": "<p>ignoring the marginal role that media and politics play in influencing people’s behaviour.</p>"
+  },
+  {
+   "id": "2",
+   "text": "denigrating the role of institutions while creating a link between behavioural economics and perceptions",
+   "html": "<p>denigrating the role of institutions while creating a link between behavioural economics and perceptions</p>"
+  },
+  {
+   "id": "3",
+   "text": "linking emotions and rational behaviour without considering the mediation of social institutions.",
+   "html": "<p>linking emotions and rational behaviour without considering the mediation of social institutions.</p>"
+  },
+  {
+   "id": "4",
+   "text": "relying excessively on storytelling as the main influence on the formation of perceptions.",
+   "html": "<p>relying excessively on storytelling as the main influence on the formation of perceptions.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s1-p3",
+ "direction": null,
+ "pictures": []
+}

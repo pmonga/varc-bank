@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:51.562Z",
+ "year": 2024,
+ "slot": 2,
+ "section": "varc",
+ "number": 4,
+ "kind": "choices",
+ "text": "According to the passage, some are opposed to making peer reviews public for all the following reasons EXCEPT that it",
+ "html": "\n            \n                <div><p>According to the passage, some are opposed to making peer reviews public for all the following reasons EXCEPT that it</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "makes reviewers reluctant to review manuscripts, especially if these are critical of the submitted work.",
+   "html": "<p>makes reviewers reluctant to review manuscripts, especially if these are critical of the submitted work.</p>"
+  },
+  {
+   "id": "2",
+   "text": "leaves the reviewers unexposed to unwarranted and unjustified criticism or comments from others.",
+   "html": "<p>leaves the reviewers unexposed to unwarranted and unjustified criticism or comments from others.</p>"
+  },
+  {
+   "id": "3",
+   "text": "deters reviewers from producing honest, if critical, reviews that are vital to the sound publishing process.",
+   "html": "<p>deters reviewers from producing honest, if critical, reviews that are vital to the sound publishing process.</p>"
+  },
+  {
+   "id": "4",
+   "text": "delays the manuscript evaluation process as reviewers would take longer to write their reviews.",
+   "html": "<p>delays the manuscript evaluation process as reviewers would take longer to write their reviews.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s2-p1",
+ "direction": null,
+ "pictures": []
+}

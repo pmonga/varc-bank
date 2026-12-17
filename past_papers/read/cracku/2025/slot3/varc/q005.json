@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:21.614Z",
+ "year": 2025,
+ "slot": 3,
+ "section": "varc",
+ "number": 5,
+ "kind": "choices",
+ "text": "All of the following, if true, would weaken the passage’s claims about the hallucinatory tribal imagination EXCEPT that:",
+ "html": "\n            \n                <div><p>All of the following, if true, would weaken the passage’s claims about the hallucinatory tribal imagination EXCEPT that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "tribal art excludes the depiction of the mundane reality of everyday life and objects.",
+   "html": "<p>tribal art excludes the depiction of the mundane reality of everyday life and objects.</p>"
+  },
+  {
+   "id": "2",
+   "text": "tribal narratives exhibit a chronological beginning, middle, and end.",
+   "html": "<p>tribal narratives exhibit a chronological beginning, middle, and end.</p>"
+  },
+  {
+   "id": "3",
+   "text": "tribal stories depict the natural world in accordance with rational scientific knowledge.",
+   "html": "<p>tribal stories depict the natural world in accordance with rational scientific knowledge.</p>"
+  },
+  {
+   "id": "4",
+   "text": "shamanic rituals involving conversing with the dead often feature in tribal stories.",
+   "html": "<p>shamanic rituals involving conversing with the dead often feature in tribal stories.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s3-p1",
+ "direction": null,
+ "pictures": []
+}
