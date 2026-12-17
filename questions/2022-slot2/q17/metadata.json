@@ -1,0 +1,26 @@
+{
+  "id": "2022-s2-q17",
+  "section": "VARC",
+  "area": "RC",
+  "kind": null,
+  "source": {
+    "exam": "CAT",
+    "year": 2022,
+    "slot": 2,
+    "number": 17,
+    "site": "cracku",
+    "read_file": "past_papers/read/cracku/2022/slot2/varc/q017.json"
+  },
+  "key": {
+    "value": null,
+    "from": null,
+    "official": false,
+    "agrees_with_ours": null
+  },
+  "status": "draft",
+  "review": [],
+  "made": "taken as it is",
+  "created": "2026-12-17",
+  "updated": "2026-12-17",
+  "version": 1
+}

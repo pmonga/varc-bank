@@ -1,0 +1,30 @@
+{
+  "id": "2022-s2-q14",
+  "year": 2022,
+  "slot": 2,
+  "number": 14,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which of the following statements best represents the essence of the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "It is usual in social thought to treat culture and tradition as different from institutions."
+    },
+    {
+      "id": "2",
+      "text": "Language is the fundamental formal institution for social life and for science."
+    },
+    {
+      "id": "3",
+      "text": "The stock exchange and the black market are both market institutions."
+    },
+    {
+      "id": "4",
+      "text": "Institutions are structures that serve to coordinate the actions of individuals."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s2-p2",
+  "from": "past_papers/read/cracku/2022/slot2/varc/q014.json"
+}

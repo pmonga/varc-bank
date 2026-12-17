@@ -1,0 +1,30 @@
+{
+  "id": "2022-s2-q23",
+  "year": 2022,
+  "slot": 2,
+  "number": 23,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Based on the passage, which one of the following statements is a valid argument about the emergence of music/musicking?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Anyone who can perceive and experience music must be considered capable of musicking."
+    },
+    {
+      "id": "2",
+      "text": "Although musicking is not language-like, it shares the quality of being a form of expression."
+    },
+    {
+      "id": "3",
+      "text": "20,000 years ago, human musical capacities were not very different from what they are today."
+    },
+    {
+      "id": "4",
+      "text": "All musical work is located in the overlap between linguistic capacity and music production."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s2-p4",
+  "from": "past_papers/read/cracku/2022/slot2/varc/q023.json"
+}

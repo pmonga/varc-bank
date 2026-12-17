@@ -1,0 +1,30 @@
+{
+  "id": "2022-s2-q16",
+  "year": 2022,
+  "slot": 2,
+  "number": 16,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following are reasons for octopuses being “misfits” EXCEPT that they:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "are consumed by humans and other animals."
+    },
+    {
+      "id": "2",
+      "text": "do not possess an outer protective shell."
+    },
+    {
+      "id": "3",
+      "text": "exhibit higher intelligence than other molluscs."
+    },
+    {
+      "id": "4",
+      "text": "have several arms"
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s2-p3",
+  "from": "past_papers/read/cracku/2022/slot2/varc/q016.json"
+}

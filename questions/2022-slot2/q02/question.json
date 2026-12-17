@@ -1,0 +1,30 @@
+{
+  "id": "2022-s2-q02",
+  "year": 2022,
+  "slot": 2,
+  "number": 2,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "We can infer that the author would approve of a more evolved engineering pedagogy that includes all of the following EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "making considerations of environmental sustainability intrinsic to the development of technological solutions."
+    },
+    {
+      "id": "2",
+      "text": "a more responsible approach to technical design and problem-solving than a focus on speed in developing and bringing to scale."
+    },
+    {
+      "id": "3",
+      "text": "design that is based on the needs of communities using local knowledge and responding to local priorities."
+    },
+    {
+      "id": "4",
+      "text": "moving towards technical-social dualism where social community needs are incorporated in problem-definition and solutions."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s2-p1",
+  "from": "past_papers/read/cracku/2022/slot2/varc/q002.json"
+}

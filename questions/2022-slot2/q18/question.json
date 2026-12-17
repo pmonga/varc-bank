@@ -1,0 +1,30 @@
+{
+  "id": "2022-s2-q18",
+  "year": 2022,
+  "slot": 2,
+  "number": 18,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Based on the passage, we can infer that all of the following statements, if true, would weaken the camouflaging adeptness of Cephalopods EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the number of chromatophores in Cephalopods is half the number of iridophores and leucophores."
+    },
+    {
+      "id": "2",
+      "text": "the temperature of water at the depths at which Cephalopods reside renders the transmission of neural signals difficult."
+    },
+    {
+      "id": "3",
+      "text": "light reflects the colours red, green, and yellow at the depths at which Cephalopods reside."
+    },
+    {
+      "id": "4",
+      "text": "the hydrostatic pressure at the depths at which Cephalopods reside renders radial muscle movements difficult."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s2-p3",
+  "from": "past_papers/read/cracku/2022/slot2/varc/q018.json"
+}

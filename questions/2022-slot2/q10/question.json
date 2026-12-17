@@ -1,0 +1,30 @@
+{
+  "id": "2022-s2-q10",
+  "year": 2022,
+  "slot": 2,
+  "number": 10,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. The trajectory of cheerfulness through the self is linked to the history of the word ‘cheer’ which comes from an Old French meaning ‘face’.\n2. Translations of the Bible into vernacular languages, expanded the noun ‘cheer’ into the more abstract ‘cheerful-ness’, something that circulates as an emotional and social quality defining the self and a moral community.\n3. When you take on a cheerful expression, no matter what the state of your soul, your cheerfulness moves into the self: the interior of the self is changed by the power of cheer.\n4. People in the medieval ‘Canterbury Tales’ have a ‘piteous’ or a ‘sober’ cheer; ‘cheer’ is an expression and a body part, lying at the intersection of emotions and physiognomy.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "The trajectory of cheerfulness through the self is linked to the history of the word ‘cheer’ which comes from an Old French meaning ‘face’."
+    },
+    {
+      "number": 2,
+      "text": "Translations of the Bible into vernacular languages, expanded the noun ‘cheer’ into the more abstract ‘cheerful-ness’, something that circulates as an emotional and social quality defining the self and a moral community."
+    },
+    {
+      "number": 3,
+      "text": "When you take on a cheerful expression, no matter what the state of your soul, your cheerfulness moves into the self: the interior of the self is changed by the power of cheer."
+    },
+    {
+      "number": 4,
+      "text": "People in the medieval ‘Canterbury Tales’ have a ‘piteous’ or a ‘sober’ cheer; ‘cheer’ is an expression and a body part, lying at the intersection of emotions and physiognomy."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2022/slot2/varc/q010.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2022-s2-q15",
+  "year": 2022,
+  "slot": 2,
+  "number": 15,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Based on the passage, it can be inferred that camouflaging techniques in an octopus are most dissimilar to those in:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "sea snails"
+    },
+    {
+      "id": "2",
+      "text": "cuttlefish"
+    },
+    {
+      "id": "3",
+      "text": "polar bears"
+    },
+    {
+      "id": "4",
+      "text": "squids"
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s2-p3",
+  "from": "past_papers/read/cracku/2022/slot2/varc/q015.json"
+}

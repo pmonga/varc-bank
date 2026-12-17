@@ -1,0 +1,30 @@
+{
+  "id": "2022-s2-q01",
+  "year": 2022,
+  "slot": 2,
+  "number": 1,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (option 1, 2, 3, or 4) the following sentence would best fit.\nSentence: Most were first-time users of a tablet and a digital app.\nParagraph: Aage Badhein’s USP lies in the ethnographic research that constituted the foundation of its development process. Customizations based on learning directly from potential users were critical to making this self-paced app suitable for both a literate and non-literate audience. ___(1)___ The user interface caters to a Hindi-speaking audience who have minimal to no experience with digital services and devices. ___(2)___ The content and functionality of the app are suitable for a wide audience. This includes youth preparing for an independent role in life or a student ready to create a strong foundation of financial management early in her life. ___(3)___ Household members desirous of improving their family’s financial strength to reach their aspirations can also benefit. We piloted Aage Badhein in early 2021 with over 400 women from rural areas. ___(4)___ The digital solution generated a large amount of interest in the communities.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Option 1"
+    },
+    {
+      "id": "2",
+      "text": "Option 2"
+    },
+    {
+      "id": "3",
+      "text": "Option 3"
+    },
+    {
+      "id": "4",
+      "text": "Option 4"
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2022/slot2/varc/q001.json"
+}

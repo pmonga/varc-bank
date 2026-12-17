@@ -1,0 +1,30 @@
+{
+  "id": "2022-s2-q11",
+  "year": 2022,
+  "slot": 2,
+  "number": 11,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "“Consider the fact that the stock exchange and the black market are both market institutions, one formal one not.” Which one of the following statements best explains this quote, in the context of the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Market instruments can be formally traded in the stock exchange and informally traded in the black market."
+    },
+    {
+      "id": "2",
+      "text": "The stock exchange and the black market are both organised to function by rules."
+    },
+    {
+      "id": "3",
+      "text": "The stock exchange and the black market are examples of how, even within the same domain, different kinds of institutions can co-exist."
+    },
+    {
+      "id": "4",
+      "text": "The stock exchange and the black market are both dependent on the market to survive."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s2-p2",
+  "from": "past_papers/read/cracku/2022/slot2/varc/q011.json"
+}

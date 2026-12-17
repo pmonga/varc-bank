@@ -1,0 +1,30 @@
+{
+  "id": "2022-s2-q05",
+  "year": 2022,
+  "slot": 2,
+  "number": 5,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author gives all of the following reasons for why marginalised people are systematically discriminated against in technology-related interventions EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "“But those technical ideals are at their core social and political choices determined by a dominant culture focused on economic growth for the most privileged segments of society.”"
+    },
+    {
+      "id": "2",
+      "text": "“And we hardly question whether devices are built sustainably, which has led to a crisis of medical waste and health care accounting for 10 percent of U.S. greenhouse gas emissions.”"
+    },
+    {
+      "id": "3",
+      "text": "“These racially based adjustments are derived from research done by eugenicists who thought these racial differences were biologically determined and who considered nonwhite people as inferior.”"
+    },
+    {
+      "id": "4",
+      "text": "“Beyond physical failings, subjective beliefs treated as facts by those in decision-making roles can encode social inequities.”"
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s2-p1",
+  "from": "past_papers/read/cracku/2022/slot2/varc/q005.json"
+}
