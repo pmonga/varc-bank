@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read what Uber leads to",
+      "steps": [
+        "Uber is named in paragraph 6 as working towards cars summoned like taxis.",
+        "The next line says the private car's end is to reinvent public transport: choice 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "1 is paragraph 5's point, made without Uber.",
+        "2 is said, but only as a result of the change, after only when.",
+        "4 is never said. 3 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Crash-proof cars are paragraph 5's point; Uber is not used for it."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The end of jams follows from the change; it is not what Uber is brought in to show."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "No such contest of sales is mentioned."
+    }
+  ],
+  "check": "Uber stands for the taxi-like future, and that future is the private car turned public.",
+  "sure": "sure",
   "doubt": null
 }

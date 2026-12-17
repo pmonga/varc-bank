@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What Jacobs held about the more creative cities.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "Every city has creative people; the difference is how many leaders and institutions there are that block them."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Paragraph 5.",
+  "ways": [
+    "read what Jacobs said",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It uses Jacobs's own word for blockers."
+    },
+    {
+      "choice": "1",
+      "why_tempting": "The passage speaks of creativity being blocked."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Creative places seem to have grown so."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

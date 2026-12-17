@@ -1,8 +1,50 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read what the example is for",
+      "steps": [
+        "Paragraph 6 opens by calling the effects of a colder subnivium complex, then gives the shrubs as an example: they block wind, hold deeper snow, keep soil warm and speed decay and nutrient release.",
+        "So they show that the subnivium's state turns on many linked things, shrubs among them: choice 4."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "1 and 3 are about survival or numbers, not the point.",
+        "2: shrubs against trees is never said. 4 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Survival in the cold is not what the shrubs are brought in to show."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "No comparison of shrubs and trees is made."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "How common they are is never said."
+    }
+  ],
+  "check": "The example follows for example after a line calling the effects complex: it shows links, which is choice 4.",
+  "sure": "sure",
   "doubt": null
 }

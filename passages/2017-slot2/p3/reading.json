@@ -1,6 +1,43 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Electric cars, and the myth of freedom that the private car has always sold.",
+  "kind_of_writing": "An opinion essay, a commentary on technology and culture.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Claims the petrol age is ending and gives signs: hybrids, a maker's pledge, Tesla's strong early sales despite few charging points."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Puts part of Tesla's success down to its founder, who sells a dream people want."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Names that dream as the main factor: the private car as a stage for myths of self-fulfilment that hide the traffic drivers live in."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Calls the electric car the newest fantasy of power, yet one that could reshape the landscape: cleaner and quieter cities, new rich despots, and silent danger."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Takes the dream further, to cars with sensors that never hit anyone."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Shows the end of the line: driverless cars need no owner, work like taxis, and turn the private car into public transport; ends with a wry jab about bicycles."
+    }
+  ],
+  "tone": "Sceptical and ironic, with dry humour."
 }

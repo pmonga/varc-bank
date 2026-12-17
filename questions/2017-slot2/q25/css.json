@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the study of children over time is used to show.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      4
+    ],
+    "in_our_words": "Schools and institutions stifle creativity; the study shows it draining away from early childhood to adulthood."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The end of paragraph 3, just before the study.",
+  "ways": [
+    "read what the study follows",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "The scores fall as children grow and learn."
+    },
+    {
+      "choice": "1",
+      "why_tempting": "Children and learning are both in the study."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A present-day cause can seem to fit a claim about schooling today."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "very near"
     }
   }
 }

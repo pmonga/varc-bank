@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The conclusion the author reaches.",
+  "kind": "main-idea",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      6
+    ],
+    "in_our_words": "The dream of autonomy in a car leads, by its own logic, to cars that work as public transport."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Paragraph 6.",
+  "ways": [
+    "go to the end of the line",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is close to the line on the private car becoming a public utility."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Sensors that steer away from danger are in paragraph 5."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Bicycles are the last word of the passage."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

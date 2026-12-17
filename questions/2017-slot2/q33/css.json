@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why the author opens with blankets.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "As we stay warm under a blanket, plants and animals shelter under snow."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The word similarly in paragraph 1.",
+  "ways": [
+    "read the likeness",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Paragraph 4 does explain how blankets keep heat."
+    },
+    {
+      "choice": "1",
+      "why_tempting": "The paragraph opens on the frigid season."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Life and death comes later in the passage."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

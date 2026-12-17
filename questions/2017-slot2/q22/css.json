@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the author means by calling it ironic in paragraph 3.",
+  "kind": "meaning-in-context",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "Institutions built to manage and keep the fruits of creativity, like bureaucracies and schools, are the ones that stifle it."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Paragraph 3's first two lines.",
+  "ways": [
+    "read what the irony is",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "Bureaucracies are named in the same lines."
+    },
+    {
+      "choice": "1",
+      "why_tempting": "It is a true point of the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It has the shape of an irony."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

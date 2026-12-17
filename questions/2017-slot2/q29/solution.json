@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "untangle the stem, then find the false one",
+      "steps": [
+        "The stem wants the one statement not true by the passage.",
+        "Paragraph 5 grants that warmer winters may seem to help some species at first glance, but says the subnivium grows colder and less steady; no good effect on the subnivium is given: choice 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "check the other three",
+      "steps": [
+        "1: paragraph 4 makes stability turn on depth and density together.",
+        "3: paragraph 2 gives the steady temperature and the gap of 30 to 40 degrees.",
+        "4: paragraph 6's field experiment removing snow showed frost damage to roots. Only 2 is left."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "True: paragraph 4."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "True: paragraph 2."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "True: removing snow led to frost, root damage and plant deaths."
+    }
+  ],
+  "check": "The only good of warming the passage grants is a seeming one, for species, and it is at once withdrawn.",
+  "sure": "sure",
   "doubt": null
 }

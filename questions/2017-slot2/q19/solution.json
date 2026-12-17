@@ -1,8 +1,69 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "25341",
+  "ways": [
+    {
+      "name": "the world changes, so we retell",
+      "steps": [
+        "2 is a general claim that points back to nothing, and 5 needs it: 2 opens.",
+        "2-5: 5's world we try to capture points back to the world 2's stories reflect.",
+        "5-3: 3 gives the result of 5's changing world: the stories are never quite right, so we retell them in our time (a claim after its reason, marked by after all).",
+        "3-4: 4's And even if we get them quite right answers 3's never quite right, and its them points to 3's stories.",
+        "4-1: 1's hence draws the conclusion for Indian stories from 3 and 4, so it closes.",
+        "So 2, 5, 3, 4, 1."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "the sixteen one-move orders tried",
+      "steps": [
+        "52341: 5 opens, and its world we try to capture has no world before it; fails.",
+        "53241: 5 opens, and 2 cuts 3 from 4; fails.",
+        "53421: 5 opens, and 2 cuts 4 from 1's hence; fails.",
+        "53412: 2 last, after the hence that should close; fails.",
+        "23541: 3 before 5: its never quite right comes before 5's reason, and 5 cuts 3 from 4; fails.",
+        "23451: 5 cuts 4 from 1 and is cut from 2; fails.",
+        "23415: 1's hence before 5, which then closes on nothing; fails.",
+        "32541: 3 opens with its after all and no reason before it; fails.",
+        "25431: 4's even if right comes before 3's never right; fails.",
+        "25413: the same fault, and 3 closes after the hence; fails.",
+        "42531: 4 opens on And and them; fails.",
+        "24531: 4 after 2: its them and even if right have nothing to answer; fails.",
+        "25314: 1's hence cuts 3 from 4, and 4 closes; fails.",
+        "12534: 1 opens on hence; fails.",
+        "21534: 1 second, its hence drawing on nothing yet; fails.",
+        "25134: 1's hence cuts 5 from 3; fails.",
+        "None of the sixteen survives on links; the order is sure."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "23541",
+      "why_wrong": "3's never quite right comes before 5 gives its reason, and 4 is cut from 3."
+    },
+    {
+      "choice": "25431",
+      "why_wrong": "4's even if we get them right comes before 3 says they are never right."
+    }
+  ],
+  "check": "Read in order: stories reflect the world, the world moves on, so we retell, and even a right telling is only right for us; hence the retelling of Indian stories matters now.",
+  "sure": "sure",
   "doubt": null
 }

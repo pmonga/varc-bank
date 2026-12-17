@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The central idea of the passage on creativity.",
+  "kind": "main-idea",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2,
+      7
+    ],
+    "in_our_words": "Creativity is in everyone and grows through contact with others, which cities give; institutions stifle it, so a fully creative society is still to be built."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Paragraph 1's question and its answer.",
+  "ways": [
+    "find the thesis and what hangs on it",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "The divide has a paragraph of its own."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It matches the closing call for a society that rewards everyone's creativity."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Paragraph 4's study shows creativity falling with age."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "very near"
     }
   }
 }

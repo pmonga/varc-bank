@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which summary best gives the point of a short text on Socrates and Bacon.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Both asked useful questions aimed at disproving claims; Socrates by exceptions, Bacon also by observation and experiment."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The opening line on what the two shared.",
+  "ways": [
+    "keep the core, test the extras",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Observation and experiment sit next to the phrase on what Bacon had in common with Socrates."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Finding exceptions is the Socratic method's tool."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Proving and disproving are both named."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What can be inferred from the passage on the subnivium.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      6
+    ],
+    "in_our_words": "Harm to the subnivium spreads from soil to plants to whole populations and the cycling of nutrients."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Paragraph 3's second line.",
+  "ways": [
+    "find the ripple in the passage",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "The subnivium is placed in temperate and Arctic regions."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Layers and warmth echo the blanket image."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The passage speaks only of cold regions."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

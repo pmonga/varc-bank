@@ -1,8 +1,49 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "follow the reason across paragraphs 2 and 3",
+      "steps": [
+        "Paragraph 2 gives part of the cause to the founder, who sells a dream the world wants to believe.",
+        "Paragraph 3 calls that dream the most important factor and draws it as the private car's myth of freedom: choice 4."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "1 and 2: cost over time and a tax subsidy are never given.",
+        "3: paragraph 1 says the charging stations are few, and no plan to add them is given. 4 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The car's cost over time is never weighed."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "No subsidy is mentioned."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage stresses how few the charging stations are."
+    }
+  ],
+  "check": "Paragraph 3's this last points back to the dream of paragraph 2 and ranks it first.",
+  "sure": "sure",
   "doubt": null
 }

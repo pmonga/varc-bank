@@ -1,8 +1,50 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "keep the core, test the extras",
+      "steps": [
+        "The text sets meaning by use against the dictionary's fixed definitions and ends with the lexicographer drawing a meaning out of use.",
+        "Choice 3 holds both: meaning moves, definitions stand still, and definitions come from use."
+      ],
+      "skills": [
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "1 calls definitions artificial and dogmatic, words the text does not use, and leaves out where they come from.",
+        "2 says use makes things worse, which the text never says.",
+        "4 ranks dictionary meaning above use, the reverse. 3 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Too harsh on definitions, and it drops the point that they are drawn from use."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The text does not call meaning by use a problem; lexicographers draw from it, not against it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The reverse of the text, which finds meaning in the exchange of words."
+    }
+  ],
+  "check": "The last line, on the lexicographer abstracting from use, is what 3 alone keeps.",
+  "sure": "sure",
   "doubt": null
 }

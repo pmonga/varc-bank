@@ -1,6 +1,49 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "What fosters human creativity and what stifles it.",
+  "kind_of_writing": "An argumentative essay in the first person by a writer on cities.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "States the thesis: all are born creative, and creativity grows from contact with other creative people, not from lone genius."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Makes cities the main source, for their mixed people, meeting places and means to turn ideas into reality."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Names the irony that the institutions built to manage creativity, schools among them, are what stifle it."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Gives a study whose scores of original thinking fall steeply from early childhood to adulthood."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Brings in Jacobs: every city has creative people, but some have more leaders and institutions that block them."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Ties creativity to the class divide: only a third or so do creative work; the rest are in rote jobs."
+    },
+    {
+      "paragraphs": [
+        7
+      ],
+      "what_it_does": "Closes: creativity itself thrives, but a society that rewards everyone's is still far off."
+    }
+  ],
+  "tone": "Earnest and hopeful, critical of institutions that stifle."
 }

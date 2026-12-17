@@ -1,8 +1,50 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "keep the core, test the extras",
+      "steps": [
+        "The text opens on what the two shared: skill at asking useful questions, aimed at disproving; the Socratic method finds exceptions, and Bacon weighs disproof as much as proof.",
+        "Choice 1 holds that: questioning to disprove arguments and theories."
+      ],
+      "skills": [
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "2 gives Socrates the observation and experiment that are Bacon's alone.",
+        "3 makes exceptions a tool of confirming, the reverse of the text.",
+        "4 has them examine both sides in order to prove, where the shared stress is on disproving. 1 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Observation and experiment are Bacon's; nothing gives them to Socrates."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Exceptions disprove in the text; they do not confirm."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It ends on proving, where what the two share is the weight on disproving."
+    }
+  ],
+  "check": "The first line and the Socratic method's use of exceptions both point to questioning that disproves: choice 1.",
+  "sure": "sure",
   "doubt": null
 }

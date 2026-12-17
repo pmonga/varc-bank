@@ -1,19 +1,29 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of five sentences on a champion and the tournament does not fit the paragraph.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The tournament seems timeless, and its champion, winning at an age far past the usual, seemed so too."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Sentence 1's its and similar, which tie it to 2.",
+  "ways": [
+    "keep the timeless theme",
+    "take each out in turn"
+  ],
+  "traps": [
+    {
+      "choice": "5",
+      "why_tempting": "It turns from the past fortnight to the future."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 5,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "5",
+      "closeness": "near"
     }
   }
 }

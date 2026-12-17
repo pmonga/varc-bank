@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the likeness",
+      "steps": [
+        "Paragraph 1 starts with us under a blanket in winter, then says plants and animals likewise shelter under snow.",
+        "The word similarly marks a likeness between the blanket and the snow cover: choice 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-figurative-language"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "1: the cold is a backdrop, not the point.",
+        "2: how blankets work is paragraph 4's matter, and there it serves the snow.",
+        "4: no deadly effects are named in paragraph 1. 3 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The cold sets the scene, but the blanket leads to the snow cover."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 1 does not explain how blankets work."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "No danger from cold is raised in paragraph 1."
+    }
+  ],
+  "check": "Similarly ties the person under the blanket to the creatures under the snow: an analogy.",
+  "sure": "sure",
   "doubt": null
 }

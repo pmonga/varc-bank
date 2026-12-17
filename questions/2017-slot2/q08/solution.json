@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "untangle the stem, then find the praise",
+      "steps": [
+        "The stem wants the one trait the writer does not praise.",
+        "Single use (no shopping, no email) is praised, so is the care forced by having no easy revision, and so is the cheering clack of the keys.",
+        "The ink coming off the ribbon is a drawback granted at the start and never turned to praise: choice 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "test each against the text",
+      "steps": [
+        "1: praised as freedom from distraction.",
+        "2: a fault at first, but the care it forces before each key is the passage's main praise.",
+        "3: the sound is called encouraging. Only 4 is left."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Praised: one use only means no distractions."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Praised in effect: having no easy revision is what forces order before typing."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Praised: the noise of the keys is called encouraging."
+    }
+  ],
+  "check": "Of the four, only the mess of ink stays a plain fault in the passage.",
+  "sure": "sure",
   "doubt": null
 }

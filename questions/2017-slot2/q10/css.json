@@ -1,19 +1,29 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of five sentences on hidden meanings in logos does not fit the paragraph.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "A bank's well known logo hides a star group; brands also hide stories, and designers do so to draw people in."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Sentence 5's But, which ties it to 2.",
+  "ways": [
+    "the pointing word with nothing to point to",
+    "take each out in turn"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "It widens from logos to brands' stories, a step away from the one bank logo."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "very near"
     }
   }
 }

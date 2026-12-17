@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the dates of the finds are used to show.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "The finds are mostly from the 780s, some much older, so trade in Danish markets came before the raids on Britain."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The line in paragraph 3 that follows the dates.",
+  "ways": [
+    "read the lines after it",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It uses both dates the passage gives."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "725 is given as a date of Viking activity."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The passage does say the antler came from elsewhere in Scandinavia."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which statement best gives the author's argument on cars.",
+  "kind": "main-idea",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      4,
+      6
+    ],
+    "in_our_words": "The private car sells a dream of freedom it cannot deliver; its logical end is public transport."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Paragraph 3, which says the dream is the main factor.",
+  "ways": [
+    "the thread of the whole",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is the first line of the passage."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The founder gets a paragraph of praise."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Uber and Tesla are both named."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the shrubs named in paragraph 6 are meant to show.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      6
+    ],
+    "in_our_words": "Shrubs block wind and hold deeper snow, which keeps soil insulated and aids decay: the subnivium's state rests on linked factors."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Paragraph 6's opening line.",
+  "ways": [
+    "read what the example is for",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The shrubs do live in cold regions."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "They grow along the forest floor."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "They are named as typical plants."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "far"
     }
   }
 }

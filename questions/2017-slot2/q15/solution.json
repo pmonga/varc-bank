@@ -1,8 +1,49 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "go to the end of the line",
+      "steps": [
+        "Paragraph 6 ends the argument: driverless cars become ownerless, the private car becomes a public utility, and the dream of independence has only bicycles left.",
+        "Choice 3 holds both halves: the dream of autonomy and the likely public future."
+      ],
+      "skills": [
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "1 is too firm: will no longer and will have to, where the passage speaks of a likely course and of cars used like taxis.",
+        "2 is a step of paragraph 5, not the conclusion.",
+        "4 takes the wry last line as a plain claim. 3 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Too strong, and it drops the dream of autonomy the conclusion turns on."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "A step on the way (paragraph 5), not the conclusion."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The bicycles are a jest, not a claim that they alone give autonomy."
+    }
+  ],
+  "check": "The close asks what becomes of the fantasy of independence once cars are public: both halves of choice 3.",
+  "sure": "sure",
   "doubt": null
 }

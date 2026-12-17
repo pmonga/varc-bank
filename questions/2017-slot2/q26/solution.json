@@ -1,8 +1,50 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "what the count must take for granted",
+      "steps": [
+        "Paragraph 6 counts as creative workers those who work with their minds and puts the rest in rote jobs.",
+        "That count holds only if work with one's hands is taken as not creative: choice 1."
+      ],
+      "skills": [
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "2 is the estimate itself, a result of the count, not what it rests on.",
+        "3 says only some should be valued, which the author argues against.",
+        "4 speaks of most cities and is his claim, not its premise. 1 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "A figure the count yields, not an assumption beneath it."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The author wants everyone's creativity rewarded, the reverse."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "A claim the paragraph makes, and it says nothing of most cities."
+    }
+  ],
+  "check": "Deny choice 1 and the two thirds in manual and rote work might be creative, so the divide the author draws would fall.",
+  "sure": "sure",
   "doubt": null
 }

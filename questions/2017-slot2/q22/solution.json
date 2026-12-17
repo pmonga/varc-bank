@@ -1,8 +1,50 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read what the irony is",
+      "steps": [
+        "Paragraph 3 calls it ironic that the institutions built to manage and carry on the fruits of creativity are what stifle it.",
+        "The irony is a tool turned against its own aim: choice 2."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "1 is paragraph 1's point, with no irony in it.",
+        "3 and 4 are never said. 2 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "True to paragraph 1, but not what the irony of paragraph 3 is about."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "No link between the size of the creative crowd and its stifling is drawn."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage does not say bureaucracies follow from successful cities."
+    }
+  ],
+  "check": "The irony is in the gap between what the institutions were built for and what they do.",
+  "sure": "sure",
   "doubt": null
 }

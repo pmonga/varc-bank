@@ -1,8 +1,57 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "1",
+  "ways": [
+    {
+      "name": "the pointing word with nothing to point to",
+      "steps": [
+        "2-5: 5's But turns from 2's well known logo to the star group hidden in it.",
+        "3 says it is not only logos with hidden shapes, which needs 5's hidden constellation before it.",
+        "4 gives the designers' reason for hidden references, after 3's riddles.",
+        "1 opens on those for shapes and swooshes that no sentence here names, and none of the others needs it: 1 is out, leaving 2, 5, 3, 4."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "take each out in turn",
+      "steps": [
+        "Without 2, 5's But has nothing to turn from; without 5, 3's not just hidden shapes has nothing before it.",
+        "Without 3 or 4 the paragraph still runs but loses its widening or its reason.",
+        "Without 1 nothing is lost. 1 is out."
+      ],
+      "skills": [
+        "S-odd-sentence"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "5's But needs the logo of 2 before it."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It builds on 5's hidden shape and leads into 4's riddles and stories."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It gives the reason for the hidden references and closes the line."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It holds the hidden shape that 3 and 4 build on."
+    }
+  ],
+  "check": "2, 5, 3, 4: a known logo, its hidden stars, hidden meanings more widely, and why designers use them; each leans on the one before.",
+  "sure": "not sure",
+  "doubt": "Rival 3: 1 can be read as an opening that speaks of logos in general, its those meaning the ones we all know, giving 1, 2, 5, 4: logos run deeper than they look, the bank's logo as a case, its hidden stars, and why designers hide such things. Then 3, which widens from hidden shapes to brands' stories, is the extra. We keep 1 out because its pointing word has nothing here to point to."
 }

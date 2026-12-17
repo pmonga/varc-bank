@@ -1,6 +1,43 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "The subnivium, the layer between snow and ground, and how a warming climate threatens it.",
+  "kind_of_writing": "A popular science explanation.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Uses our winter blanket to bring in the subnivium, a vital ecosystem few know of."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Explains its steady temperature near freezing, far warmer than the winter air, and the species that rely on it."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Stresses that shelter under snow can decide survival, so damage to this layer from a warming climate will spread through the whole system."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Explains what makes it stable: enough snow, and the mix of depth and low density, with the blanket image again."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Shows why warmer winters do not help: a shorter snow season and rain on snow make the layer denser, so the subnivium grows colder and less steady."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Gives the complex effects: shrubs hold deeper snow and warm the soil, and an experiment removing snow shows frost damage to roots."
+    }
+  ],
+  "tone": "Informative and explanatory, with quiet concern."
 }

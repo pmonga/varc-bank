@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which summary best gives the point of a short text on meaning and dictionaries.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Words get their meaning from how they are used; a dictionary fixes a meaning drawn from that use."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The contrast of meaning by use with the dictionary-first view.",
+  "ways": [
+    "keep the core, test the extras",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It uses the gold standard and free exchange images."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The dictionary is said to seem to fix meaning."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Slippery language and lexicographers fixing meaning are both in the text."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

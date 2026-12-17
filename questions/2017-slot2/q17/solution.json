@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read the question the bicycles answer",
+      "steps": [
+        "The bicycles close paragraph 6 as the answer to what becomes of our dreams of independence once cars are public.",
+        "So they are where the fantasy of autonomy may, wryly, end up: choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-read-tone"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-tone-words"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "1: the founder is not in paragraph 6.",
+        "3: safety and greenness are not the point there.",
+        "4: buses are never named. 2 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The founder and his investments play no part in paragraph 6."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The bicycles answer a question about independence, not about safety or the environment."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Buses are never mentioned."
+    }
+  ],
+  "check": "The line just before asks what will happen to our fantasies of independence; the bicycles are the answer.",
+  "sure": "sure",
   "doubt": null
 }

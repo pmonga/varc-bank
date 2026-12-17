@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the author's figures on creative workers take for granted.",
+  "kind": "assumption",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      6
+    ],
+    "in_our_words": "Only those who work with their minds are counted as doing creative work; the rest are said to have their creativity wasted."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The list of creative jobs, all of them work of the mind.",
+  "ways": [
+    "what the count must take for granted",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It is a figure from the paragraph."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Wasted creativity of low-wage workers is in the paragraph."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It names the artists and writers of the list."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

@@ -1,8 +1,49 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the governments",
+      "steps": [
+        "The passage ties the offices in Russia and the US to privacy: a typed page locked away reaches others only if you hand it over.",
+        "That is control over who reads it: choice 4."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "1 gives a reason the passage never gives.",
+        "2 turns cause and effect round: the use keeps the lines going, not the other way.",
+        "3 is a reason of eBay buyers, not of governments. 4 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "No future use is given as a reason."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The production lines stay open because of demand; that is not why governments type."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Nostalgia is the pull for private buyers, not for governments."
+    }
+  ],
+  "check": "The line that names the governments begins with that is why, pointing back to privacy.",
+  "sure": "sure",
   "doubt": null
 }

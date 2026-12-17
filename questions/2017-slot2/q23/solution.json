@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the thesis and what hangs on it",
+      "steps": [
+        "Paragraph 1 states the thesis: creativity is social, not the gift of a lone genius, and grows from contact with other creative people.",
+        "Paragraph 2 makes cities its source for that reason; paragraphs 3 to 6 say what blocks this gift.",
+        "Choice 1 is the claim the rest turns on."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "2 is denied in paragraph 7.",
+        "3 says widening, which the passage does not say.",
+        "4 is a hope drawn from paragraphs 6 and 7 only. 1 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 7 says creativity itself is not in danger."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The divide is said to follow inequality; that it is widening is not said, and it is one paragraph's point."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Close to the ending, but narrowed to jobs and leaving out the social frame of the opening half."
+    }
+  ],
+  "check": "The opening asks what fosters creativity and answers with other creative people; cities, blockers and the divide are all read through that answer.",
+  "sure": "not sure",
+  "doubt": "Rival 4: paragraphs 6 and 7 end on two thirds of people in rote jobs and a call for a society that rewards the creativity of all; a reader who weights the ending would take 4. We keep 1 because 4 speaks only of jobs, and the first half, which sets the frame, makes creativity a social process that cities foster and institutions block."
 }

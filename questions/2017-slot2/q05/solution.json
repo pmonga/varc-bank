@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "untangle the stem, then find the claim not held",
+      "steps": [
+        "The stem wants the one claim the passage does not support.",
+        "Paragraph 2 says the antler, shed and easy to gather from the herds in Norway, came on Viking ships; the animals themselves are never said to be shipped.",
+        "So choice 1, with reindeer carried for trade, is the claim not held."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "check the other three against the text",
+      "steps": [
+        "2: paragraphs 1 and 3 say they began trading before the raids.",
+        "3: paragraph 2 makes such combs part of their culture and a sign of good health.",
+        "4: paragraph 3 sees a trade network reaching craftsmen in Denmark and elsewhere in Scandinavia. Only 1 is left."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Holds: they are said to have started out trading in northern markets, before the raids."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Holds: paragraph 2 makes the combs part of their culture and a sign of good health."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Holds, as the passage puts it: a likely network in which Norsemen supplied craftsmen in Denmark and beyond."
+    }
+  ],
+  "check": "The material moved, not the animals: the point that antlers are shed and easy to collect only makes sense if antler was carried.",
+  "sure": "sure",
   "doubt": null
 }
