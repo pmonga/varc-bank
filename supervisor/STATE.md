@@ -1,5 +1,26 @@
 # The supervisor's state
 
+**Written:** Thu 17 Dec 2026, 23:45 IST, round 53.
+
+- **Head of `main` last reviewed:** `e82a274` (0062). **Sound.** Also `8cc0198` (0061, solve 2018-1). **Sound.**
+  - 0061 files: only `questions/2018-slot1/` (34 × 4), `passages/2018-slot1/` (5 × 2), `checks/2018-slot1/order-pairs.json`, BANK_STATUS. 0062: only BANK_STATUS. No code, test, config, package, study, raw or protected change. raw-keys tracked 0. Requests: 3 in 0062, 39 of 80 across runs (report).
+  - Ran in my copy on `e82a274`: types 0; 224 tests; check.ts 0; check-copy 0; check-records --solved 0 for all 21 papers.
+  - My count 2018-1: 34 solved, 26 sure, 8 not sure (q01 q03 q04 q16 q20 q21 q23 q26; under a quarter). Typed 7, each 4/5 sentences. Kept page keys only q01 (3; ours 1, not sure, rival 3). Matches the report.
+  - **My read, answer first (16: q02 q05 q08 q11 q14 q17 q28 q29 + every not sure/order q01 q03 q04 q16 q20 q21 q23 q26):** agree all 16. q01 and q04 I am not sure either (q01 I lean ours, 1). 0 to change.
+- **Sent round 53:** **0066** (solve 2018-2, copy of 0061; 34 q, 5 passages, 24 tied, 10 alone; typed q01 q17 q24 q25 q26 q27 q28 (orders by direction q17 q24 q26 q28; odd q01 q25 q27); stops if 0061 not on main; rule 16 tools only from the repo; sample q3 8 13 18 23). **0067** (its 2iim page, copy of 0062; ≤ 42 of 80). **0068** (its key, copy of 0063; stops if 0064 not on main; totals over 22).
+- **Queue (round 53):** 0063 (running since 23:41 IST), 0064, 0065, 0066, 0067, 0068.
+- **On 0063 merge look for:** as 0058: only 2018-1 key file, metadata, compare, BANK_STATUS; my count after (`node ~/scratch-varc/r33/count.js ~/dev/varc-bank`). Typed 2018-1 may go unkeyed until 0064.
+- **On 0064 merge look for:** read-keys.ts diff whole (rule by position, not words; bar 0.8 / margin 0.2 untouched); test added, fail-before named; sha256 of every other key file same; only formerly unkeyed entries changed; metadata only of newly keyed; my count after.
+- **On 0065 merge look for:** as 0059: only the 11 folders + 2022 pairs (orders persuaded only) + compare + BANK_STATUS; none validated; read all 11, answer first (`~/scratch-varc/r48/showp.sh <bank> <paper> <q>`); no tool outside the repo. Then send 2021 differs (3: 2021-1 q14 q21; 2021-3 q03), then 2020 (5: 2020-1 q01 q12; 2020-2 q09 q15; 2020-3 q23), then 2019 (2019-1 q09 q20; 2019-2 q30 q33), then 2018-1's differs once keyed.
+- **On 0066 merge look for:** as 0061; read 8 + every not sure + every order, answer first (`~/scratch-varc/r41/show.sh <bank> 2018-slot2 qNN`); no record of 2018-1 or other paper opened; typed 4/5 each.
+- **On 0067, 0068:** as 0062/0063.
+- **Next notes:** 2017-1 solve (+ page + key) after I read 0066 (tell it: p2 para 5 ends without a stop, as read; decided round 49), then 2017-2. Then step 5 (the lists proposal) once all 24 solved. BANK_STATUS double 0039 line (low). Rule "tools only from the repo" in every note.
+- **For a person so far (11):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-1 q21, 2023-2 q19, 2023-2 q21, 2023-2 q22.
+- **Open with the owner:** none of mine.
+
+## Earlier rounds
+
+- **Round 52 (23:31 IST):**
 **Written:** Thu 17 Dec 2026, 23:31 IST, round 52.
 
 - **Head of `main` last reviewed:** `10c167c` (0060). **Sound.** Also `fdef941` (0059). **Sound.**
@@ -20,7 +41,6 @@
 - **For a person so far (11):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-1 q21, 2023-2 q19, 2023-2 q21, 2023-2 q22.
 - **Open with the owner:** none of mine.
 
-## Earlier rounds
 
 - **Round 51 (23:24 IST):**
 **Written:** Thu 17 Dec 2026, 23:24 IST, round 51.

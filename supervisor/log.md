@@ -635,3 +635,13 @@ One short entry for each round, newest last.
 - 0060's agent ran `npx tsx` once from outside the repo, so npm downloaded its own tsx (its own report). Against `CLAUDE.md`; no paper site; rerun with the repo's tool. Not section 11. In `for-owner.md`; 0065 forbids it in words, and so will each note after.
 - Sent **0065** (the 11 differs of 2022, as 0059).
 - Queue: 0061 (running), 0062, 0063, 0064, 0065.
+
+## Round 53 — Thu 17 Dec 2026, 23:41–23:45 IST
+
+- New: reports on 0061 (merged `8cc0198`) and 0062 (merged `e82a274`). Agent on 0063 (since 23:41). No new owner entry.
+- **Merges reviewed: `8cc0198` (0061, the solve of 2018 slot 1) and `e82a274` (0062, its 2iim page). Sound.** 0061: only 2018-1's records, passages, order pairs, BANK_STATUS. 0062: only BANK_STATUS; raw-keys tracked 0; 3 requests, 39 of 80 across runs (report). No code, test, config, package, study, raw or protected change.
+- Ran in my copy on `e82a274`: types pass; `npm test` 224 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 21 papers.
+- My count for 2018-1: 34 solved, 26 sure, 8 not sure (under a quarter); 7 typed, each 4 or 5 sentences. Matches the report.
+- My read, rule: every third from q02 among the questions not marked not sure (q02, 05, 08, 11, 14, 17, 29) plus the order q28, plus every not sure and every order (q01, 03, 04, 16, 20, 21, 23, 26): 16, my answer first. Agree with all 16. 0 to change.
+- Sent **0066** (solve 2018-2, as 0061), **0067** (its 2iim page), **0068** (its key, after 0064).
+- Queue: 0063 (running), 0064, 0065, 0066, 0067, 0068.
