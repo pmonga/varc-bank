@@ -1,0 +1,30 @@
+{
+  "id": "2025-s3-q04",
+  "year": 2025,
+  "slot": 3,
+  "number": 4,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following best explains why tribals in India worship their dead ancestors?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "For tribals, conversing with the dead becomes a way of seeking control over time."
+    },
+    {
+      "id": "2",
+      "text": "Tribals show respect to their ancestors through terracotta and carved-wood objects."
+    },
+    {
+      "id": "3",
+      "text": "Tribals possess a sophisticated knowledge system that is based on memory."
+    },
+    {
+      "id": "4",
+      "text": "Tribals seek territorial domination over the spaces that they inhabit."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s3-p1",
+  "from": "past_papers/read/cracku/2025/slot3/varc/q004.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2025-s3-q24",
+  "year": 2025,
+  "slot": 3,
+  "number": 24,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following statements may be considered valid inferences from the passage EXCEPT that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "despite increasing evidence of opposition to dams as well as alternatives to them, they continue to be built."
+    },
+    {
+      "id": "2",
+      "text": "smaller, though not inconsequential, dams are safer than large dam projects."
+    },
+    {
+      "id": "3",
+      "text": "processes of colonisation have used dam-building to make people vacate their territories."
+    },
+    {
+      "id": "4",
+      "text": "dam-building has proved to be an extremely costly enterprise that may not be justifiable."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s3-p4",
+  "from": "past_papers/read/cracku/2025/slot3/varc/q024.json"
+}

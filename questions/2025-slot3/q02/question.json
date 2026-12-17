@@ -1,0 +1,30 @@
+{
+  "id": "2025-s3-q02",
+  "year": 2025,
+  "slot": 3,
+  "number": 2,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Non-human living forms exhibit human emotions in tribal narratives because tribal narratives:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "have a self-conscious form."
+    },
+    {
+      "id": "2",
+      "text": "accommodate existential fluidity."
+    },
+    {
+      "id": "3",
+      "text": "abandon all rules and regulations."
+    },
+    {
+      "id": "4",
+      "text": "are rudimentary and underdeveloped."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s3-p1",
+  "from": "past_papers/read/cracku/2025/slot3/varc/q002.json"
+}

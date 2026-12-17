@@ -1,0 +1,30 @@
+{
+  "id": "2025-s3-q21",
+  "year": 2025,
+  "slot": 3,
+  "number": 21,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following sets of terms is closest to mapping the key arguments of the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Partisan act - Threatened livelihoods - Toxic algae - Quarter century"
+    },
+    {
+      "id": "2",
+      "text": "Lucrative contracts - Sacrifice zone - Expected lives - Global balance"
+    },
+    {
+      "id": "3",
+      "text": "Mega-infrastructure - Sacrifice zone - Worshipping modernity - Water impoundment"
+    },
+    {
+      "id": "4",
+      "text": "Physical instantiation - Partisan act - Decided democratically - Alternative energy"
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s3-p4",
+  "from": "past_papers/read/cracku/2025/slot3/varc/q021.json"
+}

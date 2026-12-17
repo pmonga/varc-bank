@@ -1,0 +1,30 @@
+{
+  "id": "2025-s3-q23",
+  "year": 2025,
+  "slot": 3,
+  "number": 23,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The word “instantiation” is used in the first paragraph. Which one of the following pairs of terms would be the best substitute for it in the context of its usage in the paragraph?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Exemplification and manifestation"
+    },
+    {
+      "id": "2",
+      "text": "Concreteness and viability"
+    },
+    {
+      "id": "3",
+      "text": "Durability and timeliness"
+    },
+    {
+      "id": "4",
+      "text": "Development and construction"
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s3-p4",
+  "from": "past_papers/read/cracku/2025/slot3/varc/q023.json"
+}

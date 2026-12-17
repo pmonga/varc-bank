@@ -1,0 +1,30 @@
+{
+  "id": "2025-s3-q10",
+  "year": 2025,
+  "slot": 3,
+  "number": 10,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Choose the one option below that comes closest to being the opposite of “utilitarianism”.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The committee adopted a non-egoist framework, ranking policies by their contribution to overall social welfare and treating self-interest as a derivative concern within institutional evaluation."
+    },
+    {
+      "id": "2",
+      "text": "The authors advocated an absolutist stance, following exceptionless rules regardless of outcomes and evaluating choices by broadest societal benefit."
+    },
+    {
+      "id": "3",
+      "text": "The council followed a prioritarian approach, assigning greater moral weight to improvements for the worst-off rather than to maximising total welfare across the affected population."
+    },
+    {
+      "id": "4",
+      "text": "The policy was cast as deontological ethics, selecting the option that delivered the highest total benefit to citizens while presenting duty as a secondary consideration in public decision-making."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s3-p2",
+  "from": "past_papers/read/cracku/2025/slot3/varc/q010.json"
+}

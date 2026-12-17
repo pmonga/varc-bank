@@ -1,0 +1,30 @@
+{
+  "id": "2025-s3-q20",
+  "year": 2025,
+  "slot": 3,
+  "number": 20,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the passage, which one of the following reforms is yet to happen in India’s forest policies?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Recognising the state’s claim to forest land use."
+    },
+    {
+      "id": "2",
+      "text": "A ban on deforestation."
+    },
+    {
+      "id": "3",
+      "text": "Recognising the significance of forests to ecology."
+    },
+    {
+      "id": "4",
+      "text": "Involving local people in cultivating forests."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s3-p3",
+  "from": "past_papers/read/cracku/2025/slot3/varc/q020.json"
+}

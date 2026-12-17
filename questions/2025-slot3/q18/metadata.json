@@ -1,0 +1,26 @@
+{
+  "id": "2025-s3-q18",
+  "section": "VARC",
+  "area": "RC",
+  "kind": null,
+  "source": {
+    "exam": "CAT",
+    "year": 2025,
+    "slot": 3,
+    "number": 18,
+    "site": "cracku",
+    "read_file": "past_papers/read/cracku/2025/slot3/varc/q018.json"
+  },
+  "key": {
+    "value": null,
+    "from": null,
+    "official": false,
+    "agrees_with_ours": null
+  },
+  "status": "draft",
+  "review": [],
+  "made": "taken as it is",
+  "created": "2026-12-17",
+  "updated": "2026-12-17",
+  "version": 1
+}
