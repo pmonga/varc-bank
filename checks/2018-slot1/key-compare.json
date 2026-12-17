@@ -31,10 +31,10 @@
     },
     {
       "id": "2018-s1-q04",
-      "ours": "1",
+      "ours": "2",
       "sure": "not sure",
       "key": "2",
-      "result": "differ"
+      "result": "agree"
     },
     {
       "id": "2018-s1-q05",
@@ -157,10 +157,10 @@
     },
     {
       "id": "2018-s1-q22",
-      "ours": "1",
-      "sure": "sure",
+      "ours": "5",
+      "sure": "not sure",
       "key": "5",
-      "result": "differ"
+      "result": "agree"
     },
     {
       "id": "2018-s1-q23",
@@ -199,10 +199,10 @@
     },
     {
       "id": "2018-s1-q28",
-      "ours": "3241",
-      "sure": "sure",
+      "ours": "1324",
+      "sure": "not sure",
       "key": "1324",
-      "result": "differ"
+      "result": "agree"
     },
     {
       "id": "2018-s1-q29",
@@ -249,19 +249,19 @@
   ],
   "totals": {
     "questions": 34,
-    "agree": 29,
-    "differ": 4,
+    "agree": 32,
+    "differ": 1,
     "no_key": 1,
     "sure": {
-      "questions": 26,
+      "questions": 24,
       "agree": 24,
-      "differ": 2,
+      "differ": 0,
       "no_key": 0
     },
     "not_sure": {
-      "questions": 8,
-      "agree": 5,
-      "differ": 2,
+      "questions": 10,
+      "agree": 8,
+      "differ": 1,
       "no_key": 1
     },
     "first_site": {
