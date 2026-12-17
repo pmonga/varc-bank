@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q12",
+  "year": 2019,
+  "slot": 2,
+  "number": 12,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the author, relocating government agencies has not always been a success for all of the following reasons EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "a rise in pollution levels and congestion in the new locations."
+    },
+    {
+      "id": "2",
+      "text": "the difficulty of attracting talented, well-skilled people in more remote areas."
+    },
+    {
+      "id": "3",
+      "text": "increased avenues of corruption away from the capital city."
+    },
+    {
+      "id": "4",
+      "text": "high staff losses, as people may not be prepared to move to smaller towns."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s2-p3",
+  "from": "past_papers/read/cracku/2019/slot2/varc/q012.json"
+}

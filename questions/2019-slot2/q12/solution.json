@@ -1,0 +1,52 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find each failing, then the one not given",
+      "steps": [
+        "Seek the one reason the passage does not give.",
+        "Trouble drawing qualified workers: paragraph 6 (choice 2); corruption: paragraph 7 (choice 3); attrition above four in five: paragraph 4 (choice 4).",
+        "Pollution and congestion at the new sites are not said; clogging is said only of capitals: choice 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "test choice 1",
+      "steps": [
+        "The only clogging in the passage is of capitals, which moving is meant to ease.",
+        "Choice 1 moves it to the new sites, which the passage never does."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 6: small poor towns struggle to draw the best qualified."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 7: isolation lets corruption grow."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 4: attrition can top four in five."
+    }
+  ],
+  "check": "Three choices each have their paragraph; choice 1 has none.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,38 @@
+{
+  "asks": "What the author's closing question about which way is east implies.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4
+    ],
+    "in_our_words": "Where people of three lands share a language, the line between observer and observed, east and west, blurs."
+  },
+  "entry_point": "The scene of shared speech just before the question.",
+  "ways": [
+    "read the scene before the question",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Three nations in one market looks like globalisation."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The question casts doubt on the word orientalist."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Goodwill sounds like the empathy he praises."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

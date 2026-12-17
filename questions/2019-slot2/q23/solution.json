@@ -1,0 +1,53 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "carry their view one step",
+      "steps": [
+        "Paragraph 2: the critics call the piece orientalist and say an Egyptian woman would have had more insight.",
+        "So they hold that who you are gives an insight a foreigner lacks, even one who speaks the language.",
+        "Against the author, they would say language is not enough to cross cultural lines: choice 1."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 2 is the author's side, not theirs; choice 3 is said by no one.",
+        "Choice 4: they say an Egyptian would do better, not that Egyptians cannot be orientalist.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "That empathy can beat identity politics is the author's case, not the critics'."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "That the politics of language can be erased is said by no one."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "They claim more insight for an insider; whether an Egyptian could be orientalist is not their point."
+    }
+  ],
+  "check": "Choice 1 is the very claim the author spends paragraph 3 answering.",
+  "sure": "sure",
+  "doubt": null
+}

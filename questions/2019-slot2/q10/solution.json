@@ -1,0 +1,53 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "match the kind of act",
+      "steps": [
+        "Paragraph 3: she calls it the West taking hold of a foreign culture, an old battle, and wants the countries to own the scans.",
+        "The like act is a Western museum seizing another land's ancient objects: choice 2."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 1: tourists' photos take no ownership of a culture.",
+        "Choice 3: illegal downloading wrongs a maker, not one culture taking another's.",
+        "Choice 4: harvesting data concerns users, not heritage.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Tourists sharing photos take no ownership of a land's heritage."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Piracy of content is theft from a maker, not the West taking from other cultures."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Harvesting user data is about privacy, not cultural heritage."
+    }
+  ],
+  "check": "Choice 2 keeps all three parts of her view: the West, another land's heritage, and ownership taken.",
+  "sure": "sure",
+  "doubt": null
+}

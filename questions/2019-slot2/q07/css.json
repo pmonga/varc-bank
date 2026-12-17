@@ -1,0 +1,39 @@
+{
+  "asks": "What the critics mean by calling the project a digital colonialism.",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "The nonprofit, not the countries where the sites stand, owns the scans; a critic calls that the West taking another culture."
+  },
+  "entry_point": "Who owns the copyright, at the end of paragraph 2.",
+  "ways": [
+    "follow the term to its ground",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It sounds like harm done by a foreign power."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It fits outsiders acting over the heads of locals."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It mixes copyright with permission, so it sits closest."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

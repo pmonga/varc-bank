@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read the scene before the question",
+      "steps": [
+        "Paragraph 4 asks the question after picturing people from three lands meeting, all speaking so that each understands.",
+        "The point: shared speech blurs who is watching whom, so the east and west divide fails.",
+        "So learning another language can ease cultural divides: choice 4."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-figurative-language"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 1: the cause he points to is speech, not globalisation.",
+        "Choice 2: he does not date orientalism to the past; he says the label misfits here.",
+        "Choice 3: goodwill alone is not his point; the language is.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "People of three lands meeting is the scene, but the cause he names is shared speech."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "He does not say orientalism is a thing of the past; he disputes the label in this case."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "He credits learning the language, not goodwill alone."
+    }
+  ],
+  "check": "Choice 4 joins the question to the essay's thread: language is what dissolves the divide.",
+  "sure": "sure",
+  "doubt": null
+}

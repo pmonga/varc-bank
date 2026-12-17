@@ -1,0 +1,37 @@
+{
+  "asks": "What the professor of art crime likens the nonprofit's ownership of the scans to.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "She sees it as the latest case of a Western nation taking a foreign culture, part of a long struggle, and wants the countries to own the scans."
+  },
+  "entry_point": "The long struggle she names, in paragraph 3.",
+  "ways": [
+    "match the kind of act",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Photos of monuments put online look like the scans."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Copyright and the internet both feature in the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A platform profiting from content is near the charge about ads."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "asks": "Which of five sentences on one-panel comics does not belong.",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences are about the reader's inference of unseen moments; the fifth credits the creator, which the others never do."
+  },
+  "entry_point": "Who does the imagining in each sentence.",
+  "ways": [
+    "build the four, find the one left",
+    "test 2 as a close"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "A general opener can look loose."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "Its likeness can read as a side remark."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "far"
+    }
+  }
+}

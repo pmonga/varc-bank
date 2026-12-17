@@ -1,0 +1,52 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "match each choice to a reason given",
+      "steps": [
+        "Seek the one choice that is not a reason cities are good to live in.",
+        "Paragraph 5: jobs in town spare the forest (choices 1 and 3); paragraph 6: cities turn rustic people worldly (choice 2).",
+        "Suburbs and office areas appear only as places where that change happens, not as a reason: choice 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "test the odd one",
+      "steps": [
+        "Choice 4 is a fact of layout; it carries no claim of good.",
+        "The other three each name a benefit the passage gives."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 5 shows a city's jobs saving the forest around it."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 6 says cities transform those who come to them."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraphs 5 and 6 name jobs as one thing cities offer."
+    }
+  ],
+  "check": "Suburbs are named in passing in the last paragraph; nowhere are they why cities are good.",
+  "sure": "sure",
+  "doubt": null
+}

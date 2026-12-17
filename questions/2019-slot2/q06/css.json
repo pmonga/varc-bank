@@ -1,0 +1,37 @@
+{
+  "asks": "Which fact would most undo the archaeologist's objections.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "He objects that the firm gains ads and traffic, and that the scans belong on the sites of museums and schools."
+  },
+  "entry_point": "The archaeologist's two complaints in paragraph 2.",
+  "ways": [
+    "name the objection, find what removes it",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Ads are his very word."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It seems to end the arrangement he dislikes."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Copyright is the next point in the same paragraph."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

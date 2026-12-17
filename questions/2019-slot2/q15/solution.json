@@ -1,0 +1,52 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read the two horns",
+      "steps": [
+        "Paragraph 6: choose small poor towns and they gain jobs but lack skilled staff; choose bigger cities with good infrastructure and the most deprived places gain little.",
+        "Both horns are places to move offices to: remote places with poor amenities or larger ones with good amenities: choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 1: keeping offices in the largest city is not a horn.",
+        "Choice 3: incentives to private firms are not in the dilemma.",
+        "Choice 4: easing big cities against jobs elsewhere is not the pair.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Neither horn keeps the offices in the largest city."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The dilemma is where offices go, not how private firms are coaxed."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Easing crowded capitals is one of the aims of paragraph 3, not a horn of the dilemma."
+    }
+  ],
+  "check": "Choice 2 sets the two destinations of paragraph 6 side by side.",
+  "sure": "sure",
+  "doubt": null
+}

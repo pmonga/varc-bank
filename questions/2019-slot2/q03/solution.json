@@ -1,0 +1,52 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find each reason, then the one not given",
+      "steps": [
+        "Turn the stem: seek the one choice the passage does not give as a green feature.",
+        "Recycling and sorting rubbish are in paragraph 2 (recycling units, ragpickers, tons sorted daily); travel on foot, bicycle and shared taxi is in paragraph 1.",
+        "Clean streets are given nowhere as a reason: choice 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "test choice 3 against paragraph 2",
+      "steps": [
+        "The only streets in the passage are those whose sweepings gleaners sift in an Asian city, which is about gathering waste, not about clean streets in squatter settlements.",
+        "So choice 3 has no ground, while the other three each have a line."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 2 calls recycling a way of life in most slums."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 1 says people move on foot, by bicycle and by shared taxi, low in energy."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 2 gives the daily tonnage of rubbish sorted in a Mumbai slum."
+    }
+  ],
+  "check": "Each of 1, 2 and 4 has its line in the first two paragraphs; 3 has none.",
+  "sure": "sure",
+  "doubt": null
+}

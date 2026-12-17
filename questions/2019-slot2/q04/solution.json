@@ -1,0 +1,55 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find the ground, then what denies it",
+      "steps": [
+        "The author's stand: cities are green because density cuts the use of land, energy and material per head.",
+        "A statement that density itself raises carbon dioxide and warming strikes at that ground: choice 2.",
+        "The others touch health, crime or cost, not greenness."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 1: disease from sorting rubbish is a harm to health, not a sign that cities are less green.",
+        "Choice 3: crime lies outside the claim about greenness.",
+        "Choice 4: utilities costing more over time says nothing of use per head.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "A health cost of sorting rubbish; it leaves the green claim standing."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Crime is a social harm the author already grants in the last paragraph; it says nothing of greenness."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Rising costs for city dwellers say nothing of whether they use less than people elsewhere."
+    }
+  ],
+  "check": "If density raised emissions, the root of the green case would be turned against it.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,38 @@
+{
+  "asks": "Which is not given as a source of language's power to change a person.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      5
+    ],
+    "in_our_words": "Learning a language, with its lows and gains, transforms; speech outweighs inborn identity; what you speak is as much the self as race or sex."
+  },
+  "entry_point": "The turn not, then paragraphs 3 and 5.",
+  "ways": [
+    "find each source, then the one not given",
+    "test choice 3"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Its ups and downs sound like the twists of choice 3."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Mediate is an abstract word that may hide its match."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Intrinsic may seem too strong."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

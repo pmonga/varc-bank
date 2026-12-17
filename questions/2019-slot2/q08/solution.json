@@ -1,0 +1,52 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "who says what",
+      "steps": [
+        "Seek the claim the scanning firms would not make for themselves.",
+        "Saving sites against loss, letting distant viewers walk the temples, and free use are all the firms' own case in paragraph 1.",
+        "A big company draping itself in culture is the critics' charge in paragraph 2; no firm would argue it: choice 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "test choice 4 against the critics",
+      "steps": [
+        "Paragraph 2 opens on the critics' claim that the firm wraps itself in the shine of culture.",
+        "Choice 4 restates that charge, so it is the critics' word, not the firms'."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The case for scanning in paragraph 1: scans keep what war and quakes destroy."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The scans let viewers wander the temples from afar."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The firm says it earns nothing from the site, so the images come free."
+    }
+  ],
+  "check": "Only choice 4 is a charge made against the firms; the other three are what they say for themselves.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q07",
+  "year": 2019,
+  "slot": 2,
+  "number": 7,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "By “digital colonialism”, critics of the CyArk-Google project are referring to the fact that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the scanning process can damage delicate frescos and statues at the sites."
+    },
+    {
+      "id": "2",
+      "text": "CyArk and Google have not shared the details of digitisation with the host countries."
+    },
+    {
+      "id": "3",
+      "text": "countries where the scanned sites are located do not own the scan copyrights."
+    },
+    {
+      "id": "4",
+      "text": "CyArk and Google have been scanning images without copyright permission from host countries."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s2-p2",
+  "from": "past_papers/read/cracku/2019/slot2/varc/q007.json"
+}

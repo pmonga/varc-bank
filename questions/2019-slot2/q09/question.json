@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q09",
+  "year": 2019,
+  "slot": 2,
+  "number": 9,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Based on his views mentioned in the passage, one could best characterise Dr. Watrall as being:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "uneasy about the marketing of archaeological images for commercial use by firms such as Google and CyArk."
+    },
+    {
+      "id": "2",
+      "text": "dismissive of laypeople’s access to specialist images of archaeological and cultural sites."
+    },
+    {
+      "id": "3",
+      "text": "critical about the links between a non-profit and a commercial tech platform for distributing archaeological images."
+    },
+    {
+      "id": "4",
+      "text": "opposed to the use of digital technology in archaeological and cultural sites in developing countries."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s2-p2",
+  "from": "past_papers/read/cracku/2019/slot2/varc/q009.json"
+}

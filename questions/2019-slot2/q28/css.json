@@ -1,0 +1,37 @@
+{
+  "asks": "What follows from the sentence that change from within does not apply because change came as an outside force.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "Change from within is the wrong model: India's change was driven from outside, by colonial plans."
+  },
+  "entry_point": "The word endogenous, change from within.",
+  "ways": [
+    "read the key word",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It uses the words external and force."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Endogenous and external both appear in it."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A look-alike word."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find the core",
+      "steps": [
+        "The passage: designers meant open plans to free people; firms used them to pack in workers, a desk assembly line; cubicles tried to put some soul back.",
+        "The core is the gap between the designers' ideal and the use firms made of it.",
+        "Choice 3 gives that: not as the idealists meant, since they became tools to squeeze labour."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 1 is a guess about what might have been.",
+        "Choice 2 gives cubicles as the result but drops why it went wrong.",
+        "Choice 4 says firms reject democracy, more than is said.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "A counterfactual the passage does not make."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It leaves out why the plan went wrong, the passage's centre."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Overstated: firms acted less from ideals than from wanting to fit more workers in, not from a rejection of democracy."
+    }
+  ],
+  "check": "Choice 3 holds both the designers' aim and the firms' use, which is the passage's turn.",
+  "sure": "sure",
+  "doubt": null
+}

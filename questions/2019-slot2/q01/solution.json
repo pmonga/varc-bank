@@ -1,0 +1,53 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read what the claim says",
+      "steps": [
+        "The architect's claim in paragraph 3 is that city dwellers use less land, energy and water and pollute less than people in sparser places.",
+        "A claim grates when it runs against what people believe, so most people think cities are hard on the environment.",
+        "Choice 1 says just that: they do not see cities as eco-friendly."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choices 2 and 4 name particular ills (crowding, disease, crime) that the claim does not speak to; it is about the environment only.",
+        "Choice 3 is about cities as homes in general, wider than the claim.",
+        "Choice 1 stays."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Crowding is not what the claim denies; pollution is only one part of its point, and the choice drifts from greenness to crowds."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Too wide: the claim is about the environment, not whether cities are good homes."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Disease and crime come from the last paragraph, not from what the claim runs against."
+    }
+  ],
+  "check": "Put choice 1 in: the claim says cities are the greenest settlement, people believe they are not green, and so it grates.",
+  "sure": "sure",
+  "doubt": null
+}

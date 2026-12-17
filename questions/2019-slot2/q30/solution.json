@@ -1,0 +1,54 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "keep all three parts",
+      "steps": [
+        "The passage: language is found only in our line; it is not one thing but a bundle of traits evolved over a long time; and it draws on old primate abilities such as memory.",
+        "Choice 2 keeps all three: a derived trait found only in humans, evolved over time, involving memory."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-academic-vocabulary"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 1 drops that language is ours alone.",
+        "Choice 3 drops the uniqueness and the old abilities, and calls it linguistic evolution only.",
+        "Choice 4 keeps only the opening claim.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It drops that language is unique to humans, the passage's first claim."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It drops uniqueness and memory, and calls the process linguistic only, though the passage says it draws on more than linguistic parts."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Only the opening claim; it misses the bundle and the old abilities."
+    }
+  ],
+  "check": "Choice 2 is the only one that keeps each of the passage's three moves.",
+  "sure": "sure",
+  "doubt": null
+}

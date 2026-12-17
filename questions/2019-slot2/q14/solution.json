@@ -1,0 +1,52 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find what backers say",
+      "steps": [
+        "Seek the reason backers would not give.",
+        "Paragraph 2 gives freer regulators (choice 2) and fresh ideas outside the capital (choice 3); paragraph 4 gives savings on space and pay (choice 4).",
+        "Paragraph 7 counts distance from the press as a harm, raised by critics; backers would not cite it: choice 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "see what the passage makes of it",
+      "steps": [
+        "Paragraph 7 says that when officials sit far from where reporters live, corruption grows.",
+        "So a weaker tie between officials and the press is a cost, not a backer's reason: choice 1."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 2: regulators work best away from lobbying."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 2: officials in the provinces get new ideas."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 4: space costs more, and pay is higher, in capitals."
+    }
+  ],
+  "check": "Only choice 1 runs against the move in the passage's own terms.",
+  "sure": "sure",
+  "doubt": null
+}

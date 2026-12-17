@@ -1,0 +1,33 @@
+{
+  "asks": "Which of five sentences on ocean plastic does not belong.",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences run through why ocean plastic harms: animals eat it, it lingers in the gut, it soaks up pollutants; the fifth gives its size spread."
+  },
+  "entry_point": "Which sentence names a harm, and which does not.",
+  "ways": [
+    "build the chain of harm",
+    "test 2"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "It begins on a phrase that sets it aside from the rest."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A broad claim of importance can look like a loose opener."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "far"
+    }
+  }
+}

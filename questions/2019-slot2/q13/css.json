@@ -1,0 +1,37 @@
+{
+  "asks": "What the long pedigree of the aim of better lives implies.",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "The aim is old: a postwar British move is given at once as its case."
+  },
+  "entry_point": "The phrase, and the postwar case that follows it.",
+  "ways": [
+    "read the phrase",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "One may take pedigree as standing or wide acceptance."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Pedigree suggests high birth, hence the elite."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The word long draws the reader to time taken."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

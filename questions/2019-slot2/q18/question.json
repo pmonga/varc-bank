@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q18",
+  "year": 2019,
+  "slot": 2,
+  "number": 18,
+  "answer_form": "typed",
+  "direction": "The four sentences (labelled 1, 2, 3, 4) given below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequence of the order of the sentences and key in the sequence of the four numbers as your answer.",
+  "text": "1. Living things—animals and plants—typically exhibit correlational structure.\n2. Adaptive behaviour depends on cognitive economy, treating objects as equivalent.\n3. The information we receive from our senses, from the world, typically has structure and order, and is not arbitrary.\n4. To categorize an object means to consider it equivalent to other things in that category, and different—along some salient dimension—from things that are not.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Living things—animals and plants—typically exhibit correlational structure."
+    },
+    {
+      "number": 2,
+      "text": "Adaptive behaviour depends on cognitive economy, treating objects as equivalent."
+    },
+    {
+      "number": 3,
+      "text": "The information we receive from our senses, from the world, typically has structure and order, and is not arbitrary."
+    },
+    {
+      "number": 4,
+      "text": "To categorize an object means to consider it equivalent to other things in that category, and different—along some salient dimension—from things that are not."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2019/slot2/varc/q018.json"
+}

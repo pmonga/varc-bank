@@ -1,0 +1,37 @@
+{
+  "asks": "The order of four sentences from a study of gendered time in caring work.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The usual feminist picture of clock-time, its harmful results, a finding against it, and the article's thesis of many times shared by men and women."
+  },
+  "entry_point": "The pointing word at the start of sentence 1.",
+  "ways": [
+    "follow the pointing word and the answer",
+    "try the near orders"
+  ],
+  "traps": [
+    {
+      "choice": "3412",
+      "why_tempting": "A finding can make a vivid opener."
+    },
+    {
+      "choice": "4123",
+      "why_tempting": "An abstract often states its thesis before its evidence."
+    },
+    {
+      "choice": "4213",
+      "why_tempting": "The thesis may seem to belong right after the background."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "4123",
+      "closeness": "very near"
+    }
+  }
+}

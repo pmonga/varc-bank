@@ -1,0 +1,49 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find the line",
+      "steps": [
+        "Paragraph 1 says the coastal capitals were chosen by empires bent on trade.",
+        "So they were placed to serve trade: choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choices 1, 3 and 4 give reasons (expediency, population, prestige) the passage never names.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Expediency is not the reason given; trade is."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The density of people is not given as a reason."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "A show of power is not mentioned."
+    }
+  ],
+  "check": "The one reason the passage gives, trade, is choice 2.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read the sentence in its place",
+      "steps": [
+        "Just before, the state holds the high ground but thinly and from outside, while as heir of the Enlightenment it cannot stay so modest.",
+        "So it would not accept high standing at the price of standing apart; it began to bring its modern logic into Indian society.",
+        "Choice 4 keeps both parts: a sense of being apart, and modernity brought in to change society."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 1 reads settle as a bill settled; choice 2 reads cost as money spent.",
+        "Choice 3 reads settle for as unsettled, and says the state developed India, which paragraph 3 denies.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-academic-vocabulary"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It turns settle for into a cost not settled, a play on the sentence's words."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The cost here is not money; nothing is said of justifying expense."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It misreads settle for, and says the state developed India, the reverse of the underdevelopment in paragraph 3."
+    }
+  ],
+  "check": "Read choice 4 back into the paragraph: the cautious, apart phase gives way to the push of modern reason, as the paragraph runs.",
+  "sure": "sure",
+  "doubt": null
+}

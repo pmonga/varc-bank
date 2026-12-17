@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q10",
+  "year": 2019,
+  "slot": 2,
+  "number": 10,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In Dr. Thompson’s view, CyArk owning the copyright of its digital scans of archaeological sites is akin to:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "tourists uploading photos of monuments onto social media."
+    },
+    {
+      "id": "2",
+      "text": "the seizing of ancient Egyptian artefacts by a Western museum."
+    },
+    {
+      "id": "3",
+      "text": "the illegal downloading of content from the internet."
+    },
+    {
+      "id": "4",
+      "text": "digital platforms capturing users’ data for market research."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s2-p2",
+  "from": "past_papers/read/cracku/2019/slot2/varc/q010.json"
+}

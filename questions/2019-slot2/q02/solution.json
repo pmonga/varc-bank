@@ -1,0 +1,54 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the paragraph's job",
+      "steps": [
+        "Paragraph 5 says the city stops forest loss by giving people jobs, so they live in town instead of clearing the jungle.",
+        "The passage as a whole argues that cities are good for the environment.",
+        "So the city is there to show how urban life helps the environment: choice 1."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 2: the savings on services are paragraph 4's point, not this one's.",
+        "Choice 4: where factories find workers is not discussed.",
+        "Choice 3: jobs are the means here; the end is the forest saved. Choice 1 stays."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The savings on pipes, roads and schools belong to paragraph 4; the city is not cited for them."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The jobs are the means; the example is there for the forest they spare, not to sell cities as job centres."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Where labour comes from is not the point; the people who moved are named to show the forest spared."
+    }
+  ],
+  "check": "The paragraph frames the city as the answer to deforestation, an environmental point, which is choice 1.",
+  "sure": "sure",
+  "doubt": null
+}

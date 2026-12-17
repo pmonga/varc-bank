@@ -1,0 +1,53 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "map the run",
+      "steps": [
+        "The run: colonial policy (start of paragraph 1); Enlightenment reason drives it (paragraph 1); modernity comes from outside and is tied to subjection (paragraph 2); its fruit is underdevelopment (paragraph 3).",
+        "Choice 1 has those five, in that order."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 2 ends on feudalism and capitalism, which the passage says did not apply.",
+        "Choice 3 leaves out the outside character and ends on capitalism.",
+        "Choice 4 ends on independence and development, not the passage's stops.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Feudalism and capitalism are what the passage says the change was not."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The laboratory is a detail, and capitalism the wrong end."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage ends on underdevelopment, not development."
+    }
+  ],
+  "check": "Each step of choice 1 can be pinned to its paragraph, in order.",
+  "sure": "sure",
+  "doubt": null
+}

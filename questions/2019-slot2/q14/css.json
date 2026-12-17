@@ -1,0 +1,39 @@
+{
+  "asks": "Which reason backers of moving government offices would be least likely to give.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      4,
+      7
+    ],
+    "in_our_words": "Backers cite freer regulators, fresh ideas and savings; officials far from the press are given as a cost, by critics."
+  },
+  "entry_point": "The word LEAST, and paragraph 7 on the press.",
+  "ways": [
+    "find what backers say",
+    "see what the passage makes of it"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Independence may sound like a critic's worry."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Fresh thinking is told in a mocking tone, so one may think backers would not stand by it."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Infrastructure is wider than the passage's office space, so a careful reader may doubt it."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

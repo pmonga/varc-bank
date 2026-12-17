@@ -1,0 +1,80 @@
+{
+  "answer": "2143",
+  "ways": [
+    {
+      "name": "fix the turn, then place the definition",
+      "steps": [
+        "Sentence 4 opens on a turning word that needs a dim view just before it; only 1 gives one (the music heard as noise): 1 then 4.",
+        "Sentence 3 tells the listener their view may change once they see the skill needed; it needs the first view of 1, and closes the turn that 4 opens: 4 then 3.",
+        "Sentence 2 defines the term; no pointing word or mark fixes its place, so the pair 2 before 1 is not fixed by a link: it goes first only because a term is usually defined where it is first used.",
+        "So 2, 1, 4, 3."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "try the near orders",
+      "steps": [
+        "Orders 1243, 2413, 2431 and 4213 fail: the turning word of 4 loses the dim view it needs just before it.",
+        "Order 2134 fails: 4 would turn against 3, which has already turned the view round.",
+        "Orders 3214 and 2314 fail: the change of mind in 3 comes before the first view it changes.",
+        "Orders 1432 and 1423 fail on no link: only the habit of defining a term first puts 2 at the start."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1243",
+      "why_wrong": "The definition comes between the dim view and the turn, so 4's turning word follows a neutral sentence."
+    },
+    {
+      "choice": "1423",
+      "why_wrong": "No link fails, but the term is used three times before it is defined, and 3's change of mind is cut from the turn it closes."
+    },
+    {
+      "choice": "1432",
+      "why_wrong": "No link fails, but the definition comes last, after the close, when the term has long been in use."
+    },
+    {
+      "choice": "2134",
+      "why_wrong": "4's turn would follow 3, which has already turned the view round."
+    },
+    {
+      "choice": "2314",
+      "why_wrong": "The change of mind comes before the first view it changes."
+    },
+    {
+      "choice": "2413",
+      "why_wrong": "The turning word of 4 follows the definition, which holds no view to turn from."
+    },
+    {
+      "choice": "2431",
+      "why_wrong": "4 turns against the definition, and 3's change of mind comes before the first view."
+    },
+    {
+      "choice": "3214",
+      "why_wrong": "It opens on a change of mind about a thing not yet named or judged."
+    },
+    {
+      "choice": "4213",
+      "why_wrong": "It opens on a turning word with nothing before it."
+    }
+  ],
+  "check": "Read 2, 1, 4, 3: term, first view, turn, change of mind; each turn has what it needs before it.",
+  "sure": "not sure",
+  "doubt": "Rival 1432 (and 1423): no pointing word or mark fixes the place of the definition, sentence 2; a reader may open on the newcomer's view of noise and put the definition last, after the change of mind, or just before it. The case for ours: the other three use the term freely, so it is set out first."
+}

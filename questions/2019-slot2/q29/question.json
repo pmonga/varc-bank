@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q29",
+  "year": 2019,
+  "slot": 2,
+  "number": 29,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, 4) given below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequence of the order of the sentences and key in the sequence of the four numbers as your answer.\n1. Such a belief in the harmony of nature requires a purpose presumably imposed by the goodness and wisdom of a deity.\n2. These parts, all fit together into an integrated, well-ordered system that was created by design.\n3. Historically, the notion of a balance of nature is part observational, part metaphysical, and not scientific in any way.\n4. It is an example of an ancient belief system called teleology, the notion that what we call nature has a predetermined destiny associated with its component parts.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Such a belief in the harmony of nature requires a purpose presumably imposed by the goodness and wisdom of a deity."
+    },
+    {
+      "number": 2,
+      "text": "These parts, all fit together into an integrated, well-ordered system that was created by design."
+    },
+    {
+      "number": 3,
+      "text": "Historically, the notion of a balance of nature is part observational, part metaphysical, and not scientific in any way."
+    },
+    {
+      "number": 4,
+      "text": "It is an example of an ancient belief system called teleology, the notion that what we call nature has a predetermined destiny associated with its component parts."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2019/slot2/varc/q029.json"
+}

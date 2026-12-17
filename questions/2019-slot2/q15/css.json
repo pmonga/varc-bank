@@ -1,0 +1,37 @@
+{
+  "asks": "What the dilemma in paragraph 6 is between.",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      6
+    ],
+    "in_our_words": "Small poor towns gain jobs but lack skilled workers; bigger equipped cities draw skilled people but the poorest areas gain little."
+  },
+  "entry_point": "The two horns set out in paragraph 6.",
+  "ways": [
+    "read the two horns",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It has the right kinds of places but frames one as staying."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Private jobs follow public ones in paragraph 5."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It echoes the first aim and jobs."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

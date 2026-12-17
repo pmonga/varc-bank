@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q15",
+  "year": 2019,
+  "slot": 2,
+  "number": 15,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The “dilemma” mentioned in the passage refers to:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "keeping government agencies in the largest city with good infrastructure or moving them to a remote area with few amenities."
+    },
+    {
+      "id": "2",
+      "text": "relocating government agencies to boost growth in remote areas with poor amenities or to relatively larger cities with good amenities."
+    },
+    {
+      "id": "3",
+      "text": "encouraging private enterprises to relocate to smaller towns or not incentivising them in order to keep government costs in those towns low."
+    },
+    {
+      "id": "4",
+      "text": "concentrating on decongesting large cities or focusing on boosting employment in relatively larger cities."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s2-p3",
+  "from": "past_papers/read/cracku/2019/slot2/varc/q015.json"
+}

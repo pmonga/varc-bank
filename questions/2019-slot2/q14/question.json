@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q14",
+  "year": 2019,
+  "slot": 2,
+  "number": 14,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Based on the passage, people who support decentralising central government functions are LEAST likely to cite which of the following reasons for their view?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "It could weaken the nexus between bureaucrats and media in the capital."
+    },
+    {
+      "id": "2",
+      "text": "More independence could be enjoyed by regulatory bodies located away from political centres."
+    },
+    {
+      "id": "3",
+      "text": "Policy makers may benefit from fresh thinking in a new environment."
+    },
+    {
+      "id": "4",
+      "text": "It reduces expenses as infrastructure costs and salaries are lower in smaller cities."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s2-p3",
+  "from": "past_papers/read/cracku/2019/slot2/varc/q014.json"
+}

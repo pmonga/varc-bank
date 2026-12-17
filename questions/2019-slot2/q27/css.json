@@ -1,0 +1,39 @@
+{
+  "asks": "Which five-step chain best gives the flow of the passage's argument.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "The passage runs from colonial policy, through Enlightenment reason and modernity brought from outside and tied to subjection, to underdevelopment."
+  },
+  "entry_point": "The last word of each chain against how the passage ends.",
+  "ways": [
+    "map the run",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Military power opens the account."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Arrogance and laboratory are words of paragraph 1."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Resistance and independence appear in paragraph 1."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

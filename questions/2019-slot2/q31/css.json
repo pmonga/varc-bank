@@ -1,0 +1,37 @@
+{
+  "asks": "The best summary of a passage on how open-plan offices came about.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Designers meant open plans to free people; firms used them to pack in workers; cubicles tried to restore some soul."
+  },
+  "entry_point": "The gap between what the designers meant and what firms did.",
+  "ways": [
+    "find the core",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It names the utopian inventors and the firms."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The passage ends on cubicles."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It uses the passage's word ideology."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

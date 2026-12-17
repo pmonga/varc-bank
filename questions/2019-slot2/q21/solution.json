@@ -1,0 +1,53 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "carry his view to the case",
+      "steps": [
+        "The author holds that an outsider can understand a people, and that struggling with their language is how.",
+        "So he would back the study and ask the ethnographer to learn the tribe's language first: choice 2."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 1 is the critics' view, which he rejects.",
+        "Choice 3 puts race and gender first, which he says weighed less than speech.",
+        "Choice 4: a translator skips the learning he calls transformative.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The critics' view in paragraph 2, which he argues against."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "He says his race and sex counted for less than his ability to talk."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "A translator takes away the struggle with the language that he says builds empathy."
+    }
+  ],
+  "check": "Choice 2 keeps both his yes to outsiders and his stress on learning the language.",
+  "sure": "sure",
+  "doubt": null
+}

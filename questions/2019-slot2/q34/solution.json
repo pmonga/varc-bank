@@ -1,0 +1,57 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "build the chain of harm",
+      "steps": [
+        "Sentence 4 opens: ocean plastic is a grave problem.",
+        "Sentence 1: chiefly because animals eat it; sentence 5: eating it harms, as it stays in the gut.",
+        "Sentence 3's aside about clogged guts needs 5's harm to the gut before it, and adds pollutants.",
+        "Sentence 2, on how the plastic is spread across sizes, is taken up by none: 2."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "test 2",
+      "steps": [
+        "The four are a chain of why plastic harms.",
+        "Sentence 2 is a fact of measurement, not a harm; it breaks the chain."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Ties the problem to animals eating plastic."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Adds a further harm after the harm to the gut."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The opener, naming the problem."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "Gives the harm of eating it, which 3 then goes beyond."
+    }
+  ],
+  "check": "Read 4, 1, 5, 3: a whole account of the harm; 2 has no place in it.",
+  "sure": "sure",
+  "doubt": null
+}

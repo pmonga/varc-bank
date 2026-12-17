@@ -1,0 +1,52 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read the phrase",
+      "steps": [
+        "A pedigree is a line of descent; a long one means old.",
+        "The paragraph backs it at once with a move made after the second world war.",
+        "So the aim is not new and has been tried before: choice 4."
+      ],
+      "skills": [
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 1 speaks of spread, not age; choice 2 of support, which the phrase does not touch.",
+        "Choice 3 turns a long past into a long wait.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Common across countries is about spread, not age."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Support by the elite is not in the phrase."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It confuses a long history with a long time to results."
+    }
+  ],
+  "check": "Choice 4 fits both the word and the historical case given right after it.",
+  "sure": "sure",
+  "doubt": null
+}

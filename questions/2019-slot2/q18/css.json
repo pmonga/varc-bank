@@ -1,0 +1,37 @@
+{
+  "asks": "The order of four sentences on how we sort things into categories.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "What it is to categorize, why we treat things as alike (economy), why the world allows it (structured input), and a case (living things)."
+  },
+  "entry_point": "The gloss in sentence 2 that restates the definition in 4.",
+  "ways": [
+    "fix the two pairs, then join them",
+    "try the near orders"
+  ],
+  "traps": [
+    {
+      "choice": "2431",
+      "why_tempting": "Sentence 2 reads like a strong opening claim."
+    },
+    {
+      "choice": "3142",
+      "why_tempting": "A paragraph can open on the world and come to categories after."
+    },
+    {
+      "choice": "4312",
+      "why_tempting": "Economy can look like a closing moral."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "3142",
+      "closeness": "very near"
+    }
+  }
+}

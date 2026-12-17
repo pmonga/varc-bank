@@ -1,0 +1,58 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "build the four, find the one left",
+      "steps": [
+        "Sentence 1 opens: inference in one-panel comics.",
+        "Sentence 3 says the joke needs the reader to picture the moment before or after.",
+        "Sentence 5 likens it to a strip of panels of which one is shown; sentence 4's pointing word for the missing panels needs 5: 1, 3, 5, 4 is whole.",
+        "Sentence 2 credits the creator's part, but the four are about the reader's work; it is left: 2."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test 2 as a close",
+      "steps": [
+        "As a close, sentence 2 would have to sum up the reader's part in the joke.",
+        "It names the creator instead, so it sums up nothing the four say."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The opener that names the topic, inference in one-panel comics."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Gives the reader's task, which 5 and 4 develop."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Its pointing word needs 5, and it closes the run."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "The image of the unseen panels that 4 builds on."
+    }
+  ],
+  "check": "Read 1, 3, 5, 4: each link holds and all is about the reader's work; 2 would shift the credit to the creator.",
+  "sure": "sure",
+  "doubt": null
+}

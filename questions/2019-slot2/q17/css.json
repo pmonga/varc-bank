@@ -1,0 +1,37 @@
+{
+  "asks": "The order of four sentences on music outside a key.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "A definition of the term, the newcomer's dim view, a turn to its importance, and the change of mind once the skill is seen."
+  },
+  "entry_point": "The turning word that opens sentence 4.",
+  "ways": [
+    "fix the turn, then place the definition",
+    "try the near orders"
+  ],
+  "traps": [
+    {
+      "choice": "1243",
+      "why_tempting": "Defining the term right after it first appears looks natural."
+    },
+    {
+      "choice": "1423",
+      "why_tempting": "The definition can seem to show the skill that 3 speaks of."
+    },
+    {
+      "choice": "1432",
+      "why_tempting": "The newcomer's view makes a lively opener, and the definition can seem a footnote."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "1432",
+      "closeness": "very near"
+    }
+  }
+}

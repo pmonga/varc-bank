@@ -1,0 +1,53 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "follow the term to its ground",
+      "steps": [
+        "The phrase in paragraph 1 is filled in later by the copyright point: the nonprofit, not the host countries, owns the scans.",
+        "Paragraph 3: a critic calls this the West taking a foreign culture, and wants the countries to own the scans.",
+        "Taking ownership of another land's heritage is the colonial part: choice 3."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-figurative-language"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 1: no harm to the sites from scanning is raised.",
+        "Choices 2 and 4: the nonprofit says it works closely with local authorities; neither secrecy nor want of permission is charged.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Damage to the sites by scanning is never raised."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The nonprofit says it works with the authorities; keeping details back is not the charge."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The charge is about who owns the scans, not that they were made without leave."
+    }
+  ],
+  "check": "The critics' wish, that the countries own the scans, is the reverse of the fact in choice 3.",
+  "sure": "sure",
+  "doubt": null
+}

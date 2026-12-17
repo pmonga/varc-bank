@@ -1,0 +1,34 @@
+{
+  "id": "2019-s2-q33",
+  "year": 2019,
+  "slot": 2,
+  "number": 33,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five sentences related to a topic are given below in a jumbled order. Four of them form a coherent and unified paragraph. Identify the odd sentence that does not go with the four. Key in the number of the option that you choose.\n1. Socrates told us that ‘the unexamined life is not worth living’ and that to ‘know thyself’ is the path to true wisdom\n2. It suggests that you should adopt an ancient rhetorical method favored by the likes of Julius Caesar and known as ‘illeism’ - or speaking about yourself in the third person.\n3. Research has shown that people who are prone to rumination also often suffer from impaired decision making under pressure and are at a substantially increased risk of depression.\n4. Simple rumination - the process of churning your concerns around in your head - is not the way to achieve self-realization.\n5. The idea is that this small change in perspective can clear your emotional fog, allowing you to see past your biases.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Socrates told us that ‘the unexamined life is not worth living’ and that to ‘know thyself’ is the path to true wisdom"
+    },
+    {
+      "number": 2,
+      "text": "It suggests that you should adopt an ancient rhetorical method favored by the likes of Julius Caesar and known as ‘illeism’ - or speaking about yourself in the third person."
+    },
+    {
+      "number": 3,
+      "text": "Research has shown that people who are prone to rumination also often suffer from impaired decision making under pressure and are at a substantially increased risk of depression."
+    },
+    {
+      "number": 4,
+      "text": "Simple rumination - the process of churning your concerns around in your head - is not the way to achieve self-realization."
+    },
+    {
+      "number": 5,
+      "text": "The idea is that this small change in perspective can clear your emotional fog, allowing you to see past your biases."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2019/slot2/varc/q033.json"
+}

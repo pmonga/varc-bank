@@ -1,0 +1,52 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find each source, then the one not given",
+      "steps": [
+        "Seek the one thing the passage does not give.",
+        "Paragraph 3: the struggle of learning transforms (choice 1); his speech mattered more than his race and sex (choice 2). Paragraph 5: what you speak is as basic to the self as ethnicity (choice 4).",
+        "Languages changing over the centuries is never raised: choice 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "test choice 3",
+      "steps": [
+        "Choice 3 is about languages changing, not about people changed by learning one; it shifts the subject.",
+        "The other three each tie to a line."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 3 calls the learning, with its embarrassments and gains, transformative."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 3: his speech counted for more than his inborn identity."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 5: the words in your head are as basic to the self as ethnicity or gender."
+    }
+  ],
+  "check": "Choices 1, 2 and 4 each have a line in paragraphs 3 or 5; choice 3 has none.",
+  "sure": "sure",
+  "doubt": null
+}
