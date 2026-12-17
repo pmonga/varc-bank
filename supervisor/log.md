@@ -655,3 +655,14 @@ One short entry for each round, newest last.
 - 2018-1: 3 differ (q01, q22, q28), to the 2018 differs re-read later. 4 no key: q02, q04, q21 are 0064's shape; q16 is weak at the choice and stays for later.
 - No note sent: the queue holds five.
 - Queue: 0064 (running), 0065, 0066, 0067, 0068.
+
+## Round 55 — Thu 17 Dec 2026, 23:57–23:59 IST
+
+- New: report on 0064, merged as `ed3ca42`. Agent on 0065 (since 23:53). No new owner entry.
+- **Merge reviewed: `ed3ca42` (0064, the key reader reads a direction line set apart). Sound.** read-keys.ts diff read whole: a closed rule by where the block sits, tried only after a question fails in its passage and alone, so earlier matches stay; bar and margin unchanged. Tests 224→227, only added, made-up words. No config, fetch, package, passages, study, raw or protected change; no request.
+- Ran in my copy on `ed3ca42`: types pass; `npm test` 227 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 21 papers.
+- sha256: the other 19 key files are the same bytes. In the 2 changed, only the 5 formerly unkeyed entries changed; metadata only of those 5.
+- My count: 480 validated, 497 agree, 38 differ, 5 no key. Matches the report.
+- New differs 2018-1 q04 and 2019-2 q18 go to their year's re-read.
+- No note sent: the queue holds four.
+- Queue: 0065 (running), 0066, 0067, 0068.

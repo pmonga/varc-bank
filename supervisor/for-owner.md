@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **17 Dec 2026, 23:59 IST. The key reader mended for typed questions whose direction their page sets apart (note 0064, merged and checked).** All checks pass (227 tests); my count from the files is the same. No other key changed.
+  - 5 newly keyed (2018 slot 1: 3; 2019 slot 2: 2). 3 agree and are validated; 2 differ (2018-1 q04, 2019-2 q18), to be read again with their year.
+  - **All 21 keyed papers: 480 validated, 38 differ, 5 without a key.**
+  - Next: 2022's differs read again (0065, running), CAT 2018 slot 2 solved and keyed (0066 to 0068).
+
 - **17 Dec 2026, 23:53 IST. CAT 2018 slot 1 keyed (note 0063, merged and checked).** All checks pass (224 tests); my count from the files is the same.
   - 34 questions: 27 agree (all validated), 3 differ (q01 not sure; q22, q28 sure), 4 without a key. Nothing settled; the 3 go to the 2018 re-read later.
   - 3 of the 4 without a key are the shape the key reader mend fixes (0064, running). The 4th (q16) waits for a later look.
