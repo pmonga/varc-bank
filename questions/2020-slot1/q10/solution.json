@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "1",
+  "ways": [
+    {
+      "name": "go to the words and their neighbours",
+      "steps": [
+        "Paragraph 3: the size of a bolt held steady for centuries (measure), and cloth values were more stable than coins' (worth, a sign of quality).",
+        "The same paragraph's run of strengths adds a steady supply; the steady and stable words sit in that run of reliability.",
+        "Lighter weight is ease of carrying, not reliability: choice 1 is not shown."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-negative-stems"
+      ]
+    },
+    {
+      "name": "strike what is shown",
+      "steps": [
+        "Measure is shown by the steady size.",
+        "Quality is shown by the stable value.",
+        "Supply is shown in the same list of strengths.",
+        "Transport is left: 1."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The stable value of cloth points to its worth holding, a form of reliable quality."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Steady is used of the bolt's fixed size, a reliable measure."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The paragraph's list of strengths gives cloth a supply with fewer problems, the same kind of reliability."
+    }
+  ],
+  "check": "Paragraph 3 ties steadiness to size and stability to value, and sets both among strengths that include supply; nothing in that sense is said of moving cloth about.",
+  "sure": "not sure",
+  "doubt": "The rival is 4. Neither of the two words is used of supply either: paragraph 3 says only that cloth had fewer supply problems. Our pick rests on the reading that fewer problems with supply is a kind of reliability the paragraph lists beside the steady size and stable value, while ease of carrying is a matter of weight, not of being reliable at all."
 }

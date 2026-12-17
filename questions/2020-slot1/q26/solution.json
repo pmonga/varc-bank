@@ -1,8 +1,47 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3124",
+  "ways": [
+    {
+      "name": "opener, then the pair",
+      "steps": [
+        "Opener: 3 frames the topic, a region's security since a set date, with both continuity and change.",
+        "1 gives the continuity: old tensions among the states of the region.",
+        "2 gives the change: a rising power's claims as a new worry.",
+        "4's 'these concerns' points back to 2, and closes with outside states taking interest: 3124."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "frame, then its two halves",
+      "steps": [
+        "3 names two things, continuity and change; the next two sentences fill them in that order.",
+        "1 is what stays (old tensions), 2 is what is new (a rising power).",
+        "4 must follow 2, as its concerns are 2's: 3124."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3214",
+      "why_wrong": "It puts the new concern before the lasting tensions, reversing the order the frame sets, and parts 4 from the concerns it points to."
+    }
+  ],
+  "check": "Read 3124: the frame, the lasting tensions, the new pressure, and the outside interest it draws.",
+  "sure": "sure",
   "doubt": null
 }

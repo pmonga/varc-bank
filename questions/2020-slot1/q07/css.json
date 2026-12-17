@@ -1,19 +1,40 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which statement cannot be drawn from the passage.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "in_our_words": "Paragraph 1 says grammar organizes what we say; paragraph 2 equates subject and predicate with noun and verb; paragraph 3 allows fragments; paragraph 5 offers simple sentences as a safety net, not a goal."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Turn the stem and test each choice against the paragraph it draws on.",
+  "ways": [
+    "find the one unsupported",
+    "check each by its paragraph"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Rules matter so much in the passage that allowing incomplete sentences sounds wrong."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Same is a strong word, which may seem too much."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A reader may doubt that the author means critics."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "far"
     }
   }
 }

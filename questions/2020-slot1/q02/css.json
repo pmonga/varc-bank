@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The best summary of a paragraph on how screen dramas shape belief about identifying people by voice.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph uses a film scene to show how screen dramas create false ideas of voice science, which lead judges to expect too much."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Ask what the paragraph blames: the screen, for a false belief. Then look for a choice that keeps both.",
+  "ways": [
+    "main point, then match",
+    "strike the faulty summaries"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is a fair thing to say about the science and sounds careful."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It links films and real crime-solving, as the paragraph does, but in the wrong way."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It ties films to real investigations, which seems to echo the paragraph's effect on justice."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

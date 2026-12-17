@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find the one unsupported",
+      "steps": [
+        "Turn the stem: three can be drawn from the passage; find the one that cannot.",
+        "Choice 3 makes simple sentences grammar's main aim; the passage says grammar organizes speech, and even notes the manual warns against too many simple sentences.",
+        "Choice 3 is the one."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "check each by its paragraph",
+      "steps": [
+        "Choice 1: paragraph 3 says fragments are allowed.",
+        "Choice 2: paragraph 2 sets the noun as subject and the verb as predicate.",
+        "Choice 4: paragraph 3's police stand for those who enforce rules, a figure of speech.",
+        "Choice 3 has no support."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-figurative-language"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 3 says plainly that one need not write complete sentences every time."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 2 pairs subject with noun and predicate with verb."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The phrase is plainly figurative, standing for rule-minded critics."
+    }
+  ],
+  "check": "The passage gives grammar the job of organizing words so that we understand each other, and treats simple sentences as a fallback; choice 3 overstates.",
+  "sure": "sure",
   "doubt": null
 }

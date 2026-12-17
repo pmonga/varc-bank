@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "go to the closing paragraph",
+      "steps": [
+        "Paragraph 5 says our money today has some likeness to the Tang's: different forms for different sizes of payment.",
+        "Choice 4 states that likeness.",
+        "Keep 4."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike the unsupported",
+      "steps": [
+        "Choice 1: grain spoiled yet was used for tax and salaries, so it is false.",
+        "Choice 2: coins were lasting, but more valuable than cloth is not said.",
+        "Choice 3: grain was used far less than coins and cloth.",
+        "Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Grain rotted easily, yet the state took it as tax and named salaries in it."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The passage says coins lasted but never that they were worth more than cloth."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Grain is said to have been used much less than the other two."
+    }
+  ],
+  "check": "Paragraph 5 draws the likeness itself: a mix of forms, each fit for a kind of payment, then and now.",
+  "sure": "sure",
   "doubt": null
 }

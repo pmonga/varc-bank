@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "3",
+  "ways": [
+    {
+      "name": "go to the comparison",
+      "steps": [
+        "Paragraph 5 compares: several forms, each for its kind of payment, and a system in the middle of change.",
+        "Different materials and different uses are shared, and change is set as the frame of the comparison.",
+        "Shifting value is said only of Tang coins in paragraph 3: choice 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike what is shared",
+      "steps": [
+        "Choice 1: coins, notes and cards, as coins, cloth and grain.",
+        "Choice 2: small and large payments use different forms in both.",
+        "Choice 4: our system is changing, the frame the author puts on the likeness.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Both use several materials, coins and cloth then, coins, notes and cards now."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Both suit each form to a size of payment, as paragraphs 4 and 5 show."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 5 puts the likeness in a system that is now changing, which the comparison takes as common ground."
+    }
+  ],
+  "check": "Paragraph 3 alone speaks of values moving, and only of Tang coins; paragraph 5's list of likenesses does not include it.",
+  "sure": "not sure",
+  "doubt": "The rival is 4. The passage says our system is changing before our eyes but says nothing of the Tang system changing, so change too is not shown as shared. Our pick rests on the reading that the passage sets out likenesses and offers the change as the present's frame, while value that rises and falls is said only of Tang coins and nowhere of modern money."
 }

@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "main point, then match",
+      "steps": [
+        "Say the passage's concerns: anarchism, its stand against the state, and its strands that weigh the individual's freedom against shared ownership.",
+        "Choice 1 holds the creed, its enemy and the freedom of the individual.",
+        "Keep 1."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike the sets with a stray",
+      "steps": [
+        "Choice 2 holds strike, which never comes up, and egoism, one strand only.",
+        "Choice 3 holds protection and liberals, side points.",
+        "Choice 4 holds betrayal, central to two paragraphs but absent from the strands that fill the second half.",
+        "Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Strikes are never mentioned and egoism is one thinker's strand."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Protection and liberals are side points, not the passage's concerns."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Betrayal and power belong to the origin story of paragraphs 2 and 3, not to the survey of strands that follows."
+    }
+  ],
+  "check": "Each paragraph fits under choice 1: the creed defined, its origins, the state as enemy, communal and individual strands that weigh personal freedom.",
+  "sure": "sure",
   "doubt": null
 }

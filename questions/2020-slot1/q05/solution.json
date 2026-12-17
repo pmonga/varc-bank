@@ -1,8 +1,56 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "name the pattern, then match",
+      "steps": [
+        "Name the pattern: put any one of a kind with any one of a second kind, and the result is always a whole of the named sort.",
+        "Choice 1 does that: any vegetable with spice always gives a dish.",
+        "The others need more than two parts, or the wrong parts, to make their whole: keep 1."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "test each against the rule",
+      "steps": [
+        "Read the stem: of the four, only one is like the quoted lines.",
+        "Choice 2: one tree is not an orchard; the whole fails.",
+        "Choice 3: nouns alone make no sentence, against the passage itself.",
+        "Choice 4: people with like gear are not yet a team.",
+        "Choice 1 stands."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "A single tree in a field does not make an orchard; the parts do not give the whole every time."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It drops the verb; the passage says a sentence needs both kinds of word."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Shared gear does not make a team; the pairing does not give the whole."
+    }
+  ],
+  "check": "Choice 1 keeps the two features: any one item of each kind, and a whole of the named sort that always results.",
+  "sure": "sure",
   "doubt": null
 }

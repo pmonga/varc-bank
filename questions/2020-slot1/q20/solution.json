@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "go to what defines the creed",
+      "steps": [
+        "Paragraph 4 names the state as the anarchists' foe; paragraph 5 sets them apart from state socialists by rejecting any central authority.",
+        "Choice 2 states that common ground.",
+        "Keep 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike the overstated",
+      "steps": [
+        "Choice 1: Proudhon took up the word, but not every strand comes from him; one comes from Stirner.",
+        "Choice 3: the communal strand stresses shared control, not the individual.",
+        "Choice 4 denies any common idea, against paragraph 4.",
+        "Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Strands come from Stirner and American writers too; the passage does not trace all to Proudhon."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The main strand is communal, so the individual's primacy is not common to all."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage gives a common enemy, the state, so there is a shared idea."
+    }
+  ],
+  "check": "Every strand in paragraphs 4 to 6 rejects central state power, the one thread they share.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the author's stance, then match",
+      "steps": [
+        "The author's stance: agreed rules of grammar matter, and help writers judge their own work.",
+        "Choice 1, a tool that keeps grammar rules steady to help writers, serves that end.",
+        "Keep 1."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike what he would not back",
+      "steps": [
+        "Choice 2 pushes for breaking rules, which he allows only for the sure.",
+        "Choice 3 is about avoiding rhetoric; he speaks of being lost in it, not of avoiding it.",
+        "Choice 4 attacks fixed rules, against his praise of agreed rules.",
+        "Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "He grants rule-breaking only to those sure they write well; a general licence goes beyond him."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "He offers simple sentences as a help when rhetoric confuses, not a course against rhetoric."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "He praises rules we agree on; a critique of standard rules runs against him."
+    }
+  ],
+  "check": "Paragraph 1 says communication needs agreed rules; paragraph 4 says grasping grammar lets one judge one's writing; a tool that keeps the rules in view fits both.",
+  "sure": "sure",
   "doubt": null
 }

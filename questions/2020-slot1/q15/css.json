@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The best summary of a paragraph on the old view of intelligence and the criticism it now meets.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph sets out the century-old view of intelligence as inborn and measurable, then gives the biologists' two doubts: whether it is one thing, and whether its heritability in humans can be measured."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Find the two things the biologists ask about, then look for a choice that keeps both.",
+  "ways": [
+    "main point, then match",
+    "strike the faulty summaries"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It repeats the old view in nearly its own terms."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The paragraph does describe the old view as fixed and measurable, so the choice sounds right."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It starts with the same words as choice 1 and seems to go further."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "very near"
     }
   }
 }

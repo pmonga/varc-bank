@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find the one unsupported",
+      "steps": [
+        "Turn the stem: three follow from the study; find the one that does not.",
+        "Paragraph 5: with more migrants, every site's tempo drifted back to the founding colony's average, not past it.",
+        "Choice 3 says the island's tempo would soon pass the founders': it does not follow."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "check each by its paragraph",
+      "steps": [
+        "Choice 1: dialects came from chance in who settled new sites after the near loss of the species (paragraphs 2 and 4).",
+        "Choice 2: each male kept his own tempo for life (paragraph 4).",
+        "Choice 4: the island's slow average rose and later the dialects were gone (paragraphs 3 to 5).",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The dialects came from small founding groups after the near loss of the species, so without it they might not have formed."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 4 says each male kept the same tempo all his life."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The island began slowest and moved to the founders' average, so its average rose until the dialects were gone."
+    }
+  ],
+  "check": "Paragraph 5 says all sites regressed to the founding colony's average; the slowest island rising to that average does not take it past.",
+  "sure": "sure",
   "doubt": null
 }

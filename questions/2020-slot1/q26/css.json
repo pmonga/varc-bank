@@ -1,19 +1,29 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on security in a region of Asia.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The four sentences: a frame of continuity and change, an old tension, a new pressure, and the response it draws from outside."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The sentence that frames continuity and change opens; the one that points back to concerns closes.",
+  "ways": [
+    "opener, then the pair",
+    "frame, then its two halves"
+  ],
+  "traps": [
+    {
+      "choice": "3214",
+      "why_tempting": "The rising power is the more striking point and seems to deserve to come first."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3214",
+      "closeness": "far"
     }
   }
 }

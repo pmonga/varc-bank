@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why calls were faster in the southern breeding sites, by inference.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      4
+    ],
+    "in_our_words": "Paragraph 2 says all seals came from one founding herd; paragraph 4 says where tempos were fast, fast callers likely settled first."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Go to paragraph 4's account of where faster tempos came from.",
+  "ways": [
+    "go to the founder idea",
+    "strike the wrong causes"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It names the southern sites and the migration of the early 1970s."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It speaks of recolonising, a word from the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It names a real difference in the calls from paragraph 5."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "far"
     }
   }
 }

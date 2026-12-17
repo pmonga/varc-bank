@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "main point, then match",
+      "steps": [
+        "Say the paragraph's point: Europe has remade itself in every age, and now, as the world turned multipolar, it gave up old ways and united.",
+        "Choice 1 keeps both halves: change through the ages in step with world order, ending in union.",
+        "The others drop the long history or twist a cause; keep 1."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike the faulty summaries",
+      "steps": [
+        "Choice 2 turns German unification into a cause that sped things up; the text says the union was meant to soften it.",
+        "Choice 3 says the change was internal and successful, and never reaches the union.",
+        "Choice 4 speaks of lowering differences but leaves out the centuries of change.",
+        "Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It makes Germany's unification a force that hastened the union, where the text gives a wish to cushion it, and it drops the history."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It adds that the change was a success and leaves out the end point, a united Europe."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It catches only the last step, a drive toward sameness, and loses Europe's long record of remaking itself."
+    }
+  ],
+  "check": "Choice 1 read alone gives the arc of the paragraph: repeated change, a new world order, union as the end.",
+  "sure": "sure",
   "doubt": null
 }

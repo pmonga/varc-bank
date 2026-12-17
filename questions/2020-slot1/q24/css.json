@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which choice best sums up how the seals' calls changed over the whole period.",
+  "kind": "main-idea",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 1 gives dialects between sites; paragraph 4 says each male's tempo was fixed; paragraph 5 says dialects vanished while calls grew complex and more varied between males."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "List the three features the last paragraph compares, then check each choice on all three.",
+  "ways": [
+    "main point, then match",
+    "check each of the three features"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It echoes the passage's story of migration after near extinction and a return to the founders' tempo."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It shares the first words of choice 1 and lists the same three features."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It has the right structure change, so a quick reader stops there."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

@@ -1,19 +1,41 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The sentence that does not belong among five on speech under slavery.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences are on how the enslaved used speech in bondage and how masters feared it; one is on the speech customs of their home societies."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Find the frame sentence and the claim it sets up, then see which sentence steps away in time.",
+  "ways": [
+    "build the chain, find the spare",
+    "test each for its link"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It might seem a separate claim about resistance rather than about speech itself."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Its pointing word has no clear partner at first sight."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It brings in white liberty, a different group, which can look off topic."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "It shares oaths with 3, so the pair can seem to go together."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "5",
+      "closeness": "near"
     }
   }
 }

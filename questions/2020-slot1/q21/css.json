@@ -1,19 +1,29 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on the history of poison and germ weapons.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The four sentences: an old practice, bans on it, why the bans failed, and a new science that opened fresh means."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The sentence on the long history can only open; then ask what dangers the bans in 2 refer to.",
+  "ways": [
+    "opener, then the pair",
+    "test the two orders left"
+  ],
+  "traps": [
+    {
+      "choice": "1324",
+      "why_tempting": "The word dangers in 2 seems to call for something new and alarming, which 3 offers."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1324",
+      "closeness": "very near"
     }
   }
 }

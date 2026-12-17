@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "main point, then match",
+      "steps": [
+        "Say the point: films and TV give a false picture of what voice science can do, and judges have come to expect too much of it, with real errors.",
+        "Choice 3 keeps the cause, the screen, and the false belief that the method is sure.",
+        "Keep 3."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike the faulty summaries",
+      "steps": [
+        "Choice 1 says the science can be shaky but drops the screen, which is the paragraph's subject.",
+        "Choice 2 says screen methods have been used in real cases with success, which the text never claims.",
+        "Choice 4 says voice work grew in real inquiries because of films, also not in the text.",
+        "Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "True to the drift but it leaves out what the paragraph is about, the screen's effect on belief."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It claims a real-life use the paragraph does not report; the text speaks of errors, not of success."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It invents a rise of voice work in real investigations caused by films."
+    }
+  ],
+  "check": "Choice 3 holds the subject, the screen, and the effect, an inflated belief in the method; the film scene and the judges both fit under it.",
+  "sure": "sure",
   "doubt": null
 }

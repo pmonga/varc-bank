@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "main point, then match",
+      "steps": [
+        "Say the change: at first, simple calls, little difference between males, clear differences between sites; now, complex calls, much difference between males, sites alike.",
+        "Choice 2 states those three shifts.",
+        "Keep 2."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "check each of the three features",
+      "steps": [
+        "Choice 1 covers only tempo and has a gradual rise at every site, though some sites were faster than the founders.",
+        "Choice 3 reverses the change in structure and keeps regional variety at the end.",
+        "Choice 4 reverses individual and regional variety.",
+        "Choice 2 alone gets all three right."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It covers tempo only and has every site rising, though sites first settled by faster callers would fall back to the founders' average."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It turns the change in structure round and keeps the regional variety that vanished."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It turns round the change in individual and regional variety."
+    }
+  ],
+  "check": "Paragraph 5 gives the end state: dialects gone, more variety between males, more complex calls; choice 2 runs from the opposite start to that.",
+  "sure": "sure",
   "doubt": null
 }

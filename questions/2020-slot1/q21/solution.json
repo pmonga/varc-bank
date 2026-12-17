@@ -1,8 +1,47 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "1243",
+  "ways": [
+    {
+      "name": "opener, then the pair",
+      "steps": [
+        "Opener: 1 sets the long history of poison used against people and armies.",
+        "2's dangers are those of 1, and its bans are on poisoned weapons, so 2 follows 1.",
+        "4 says the treaties of 2 lacked any control and so failed.",
+        "3 closes by turning to the new science that opened a fresh path to germ weapons: 1243."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "test the two orders left",
+      "steps": [
+        "With 1 first and 4 after 2, try 1324 and 1243.",
+        "In 1324, 2's ban on poisoned weapons would answer the germ science of 3, a poor match, and the first ban would come too early for that science.",
+        "In 1243, the ban answers the poisons of 1, and 3 starts the next step: keep 1243."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1324",
+      "why_wrong": "It makes the bans on poisoned weapons answer the new germ science, though they pick up the poisons of sentence 1."
+    }
+  ],
+  "check": "Read 1243: poison's long use, bans on it, the bans' failure for want of control, and then the new science that opened another road.",
+  "sure": "not sure",
+  "doubt": "The rival is 1324. Sentence 3's new prospects for germ weapons could be the dangers that 2 says were soon seen, so 3 would sit before 2, and 4 would close on the treaties failing. Our order rests on 2's ban being of poisoned weapons, which picks up the poisons of 1, and on the first ban coming before the founding of microbiology could be its cause; 3 then opens the next chapter after the treaties fail."
 }

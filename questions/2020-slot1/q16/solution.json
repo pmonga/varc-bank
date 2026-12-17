@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the claim never made",
+      "steps": [
+        "Turn the stem: three are made in the passage; find the one that is not.",
+        "Choice 4 speaks of a popular view of anarchism as lawless and violent, and of a mainstream distrust of collective ideas; neither appears.",
+        "Choice 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "check each by its paragraph",
+      "steps": [
+        "Choice 1: paragraphs 2 and 3 tell how the revolution went wrong through new rulers' betrayal.",
+        "Choice 2: paragraphs 3 and 4 give state violence and the state as enemy, though the stated cause is wider.",
+        "Choice 3: paragraph 6 gives several individualist strands with autonomy in view.",
+        "Choice 4 is nowhere: it is the answer."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraphs 2 and 3 tie the revolution's bad end to the new rulers who betrayed the people."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraphs 3 and 4 give state violence and terror and name the state as the enemy, so the argument is in the passage in some form."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 6 speaks of several individualist traditions and of protecting one's own autonomy."
+    }
+  ],
+  "check": "No paragraph speaks of how the public sees anarchism or of distrust of collectivism; the other three each have a paragraph behind them.",
+  "sure": "sure",
   "doubt": null
 }

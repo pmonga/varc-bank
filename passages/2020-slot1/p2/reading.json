@@ -1,6 +1,37 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "How the Tang state of China used three kinds of money, coins, cloth and grain, each with its own uses, strengths and faults, and how our own mix of money compares.",
+  "kind_of_writing": "Economic history, explaining and comparing, with a closing turn to the present.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Sets out the three monies and weighs coins: handy and lasting for small trade, but scarce for want of copper, and a tax in coin would burden farmers who make cloth or grain."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Gives the faults of cloth: it wears and loses worth, and cutting a bolt into pieces cuts its value, so it cannot serve small trades."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Gives the strengths of cloth over coins: wide production and supply, lighter for big sums, a bolt's size fixed for centuries, values steadier than coins'."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Says which money served which use: cloth for large dealings by rule, coins for small and local ones, grain for a share of tax and for naming salaries though it spoiled."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Compares today's money: several forms for payments of different sizes, while the whole is shifting toward electronic payment."
+    }
+  ],
+  "tone": "Neutral and informative, with mild interest in the parallel to today."
 }

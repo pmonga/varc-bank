@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "2",
+  "ways": [
+    {
+      "name": "main point, then match",
+      "steps": [
+        "Say the main concern: a grasp of grammar is needed for good writing; break the rules only when you know you write well, and lean on the simple noun-verb sentence.",
+        "Choice 2 puts the stake most plainly: poor grammar gives poor sentences.",
+        "The others each hold one part: keep 2."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike the parts",
+      "steps": [
+        "Choice 1 is the hinge of paragraphs 3 and 4, one step of the argument.",
+        "Choice 3 is the advice on simple sentences in paragraph 5, a tool.",
+        "Choice 4 is the definition in paragraph 2, the core it builds on but not its purpose.",
+        "Choice 2 states the stake behind them all."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It is the turn from the manual's advice to the author's point, one step only."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It is the practical advice of the last paragraph, a part taken for the whole."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It is the definition the author builds on, not the concern he builds toward."
+    }
+  ],
+  "check": "Each paragraph serves the worth of grammar: the comic error, the noun and verb core, when rules may be broken, judging one's work, the safety net; choice 2 states that worth.",
+  "sure": "not sure",
+  "doubt": "The rival is 4. Paragraphs 2, 4 and 5 all return to noun and verb as the core of a sentence, so a reader may take that core as the main concern. Our pick rests on the passage's aim, to show that grammar matters and to urge a grasp of it; the noun and verb core is the means it offers, and the closing image is of grammar as a whole, not of the two parts."
 }

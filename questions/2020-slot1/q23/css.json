@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which condition would have kept the dialects from vanishing.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 4 says each male keeps his tempo and newcomers shifted averages; paragraph 5 says ongoing migration drew all sites back to the founders' tempo and the dialects vanished."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Name the cause of the loss, migration that mixed tempos, and look for the condition that blocks it.",
+  "ways": [
+    "find the cause, then block it",
+    "test each condition"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "A separate colony with no migration sounds like isolation, the source of dialects."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It speaks of tempo changing to match, the same words as 4, the other way round."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "A second founder colony seems to add variety."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

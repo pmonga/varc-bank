@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which way of paying a small local price would make poor economic sense in the period.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2,
+      4
+    ],
+    "in_our_words": "Paragraph 1 and 4 say coins served small and local trade; paragraph 2 says worn cloth lost worth and cut cloth lost much more."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Find what the passage says about paying small sums with cloth.",
+  "ways": [
+    "go to the rule on cutting cloth",
+    "test each payment"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Grain spoiled and was little used, so it feels unsound."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Paragraph 2 says worn cloth lost value, which sounds like a loss."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Coins were scarce, which may seem to make them a poor choice."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }
