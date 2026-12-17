@@ -23,13 +23,16 @@
  *   7. no eight words in a row of any past passage or question (every read file in past_papers/read) in our records
  *      (solution.json, css.json, reading.json) or anywhere in study/ or checks/ (the whole folder; note 0006);
  *   8. with --solved: no record of ours of the paper is still empty, and every metadata has its kind;
- *   9. the rule for "validated" (the planning chat's ruling, 17 Dec; note 0007). Two solves of ours that agree are weak proof in VARC:
- *      they come from the same reader. So a status of "validated" or "active" is allowed only when one of these holds:
- *        (a) the solve is "sure", and the record has a key (key.value not null) and key.agrees_with_ours is true; or
+ *   9. the rule for "validated" (the planning chat's ruling, 17 Dec; note 0007; mended in note 0053 to from-owner.md entry 3 and the
+ *      design copy v1.02, section 1). Two solves of ours that agree are weak proof in VARC: they come from the same reader. So a status
+ *      of "validated" or "active" is allowed only when one of these holds:
+ *        (a) the record has a key (key.value not null) and key.agrees_with_ours is true, whether the solve is "sure" or "not sure",
+ *            and its review holds no entry "re-solved after the key was read"; or
  *        (b) review holds an entry by "person" (a person who settled it), with its note, what and on set.
- *      A "not sure" question may be "validated" (or "active") only by (b). Otherwise the check fails and names the question.
- *      (a) reads whichever key the record rightly holds (rule 4). A record whose review holds an entry with what exactly
- *      "re-solved after the key was read" (note 0036: its solve was written after the key was seen) may be validated only by (b).
+ *      Otherwise the check fails and names the question. A "not sure" record that is validated keeps its doubt and its rival: rule 5
+ *      fails a not sure solve with no doubt said, whatever its status. (a) reads whichever key the record rightly holds (rule 4).
+ *      A record whose review holds an entry with what exactly "re-solved after the key was read" (note 0036: its solve was written
+ *      after the key was seen) may be validated only by (b), never by code.
  *  10. with --solved, when checks/<year>-slot<slot>/order-pairs.json exists (note 0016): each typed order against the pairs its own
  *      first way fixes. The file is, by question id ("q06"), { pairs: [["a","b"], ...], first?: "a", way: "<the way's name>" }: numbers
  *      and a name only, no text. Every question listed exists, is of kind order-sentences and is solved (its solution filled, with an
@@ -461,15 +464,14 @@ function checkMetadata(at: string, m: any, p: Paper, r: ReturnType<typeof readPa
     if (!filled) problems.push(`${at}: status ${m.status}, but its solution.json and css.json are not both filled`);
     if (!m.review.length) problems.push(`${at}: status ${m.status}, with no entry in review`);
     if (m.status === "validated" || m.status === "active") {
-      // 9. (a) sure, and a key that agrees; or (b) settled by a person
+      // 9. (a) a key that agrees, sure or not sure, and not re-solved after the key; or (b) settled by a person
       const k = m.key;
       const resolved = m.review.some((e: any) => !!e && typeof e === "object" && e.what === RESOLVED_AFTER_KEY);
-      const byKey = !resolved && sure === "sure" && !!k && typeof k === "object" && k.value !== null && k.value !== undefined && k.agrees_with_ours === true;
+      const byKey = !resolved && !!k && typeof k === "object" && k.value !== null && k.value !== undefined && k.agrees_with_ours === true;
       const byPerson = m.review.some((e: any) => !!e && typeof e === "object" && e.by === "person" && isStr(e.note) && isStr(e.what) && isStr(e.on));
-      if (!byKey && !byPerson) problems.push(sure === "not sure"
-        ? `${at}: status ${m.status}, but the solve is not sure and no person settled it (an entry by "person" with note, what and on)`
-        : resolved ? `${at}: status ${m.status}, but it was re-solved after the key was read and no person settled it (an entry by "person" with note, what and on)`
-        : `${at}: status ${m.status}, but it has neither a sure solve with a key that agrees nor an entry by "person" with note, what and on`);
+      if (!byKey && !byPerson) problems.push(resolved
+        ? `${at}: status ${m.status}, but it was re-solved after the key was read and no person settled it (an entry by "person" with note, what and on)`
+        : `${at}: status ${m.status}, but it has neither a key that agrees with our solve nor an entry by "person" with note, what and on`);
     }
   }
   if (m.made !== "taken as it is") problems.push(`${at}: made is not "taken as it is"`);
