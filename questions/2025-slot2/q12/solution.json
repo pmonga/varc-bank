@@ -1,13 +1,13 @@
 {
-  "answer": "1432",
+  "answer": "1423",
   "ways": [
     {
       "name": "find the pairs that must sit together",
       "steps": [
-        "Sentence 4 points back to a notion of films holding dual citizenship as cinema and literature; that notion is sentence 1, so 1 then 4.",
+        "Sentence 4 points back to a notion of films as both cinema and literature at once; that notion is sentence 1, so 1 then 4.",
         "Sentence 4 ends on the assumption that literature is the frame for studying adaptation; sentence 2 shows that assumption holding even as films draw from many other sources, so 4 then 2.",
-        "Sentence 3 begins as if, reading a motive into the stubborn tie of sentence 2, so it closes.",
-        "Key 1432."
+        "Sentence 3 begins 'as if', reading a motive into the stubborn tie that 2 has just shown, so 2 then 3, and 3 closes.",
+        "Key 1423."
       ],
       "skills": [
         "S-order-sentences",
@@ -23,8 +23,8 @@
       "steps": [
         "Sentence 1 needs nothing before it: it brings in the phrase it discusses.",
         "Sentence 3 interprets a pattern already shown, so it comes last.",
-        "Of 4 and 2, 4 points back to 1 by this, so it comes second; 2 follows.",
-        "Key 1432."
+        "Of 4 and 2, 4 points back to 1 by 'this', so it comes second; 2, the evidence for 4's assumption, comes third and leads into 3.",
+        "Key 1423."
       ],
       "skills": [
         "S-order-sentences"
@@ -37,15 +37,15 @@
   ],
   "wrong": [
     {
-      "choice": "2143",
-      "why_wrong": "Putting 2 first leaves sentence 4's claim of the assumption after the evidence for it, and 1 cuts between them."
+      "choice": "1432",
+      "why_wrong": "Our first answer, typed against its own steps. It puts 3's motive before the evidence of 2 it is read into, and leaves 2's plain evidence to close after the interpretation."
     },
     {
-      "choice": "1423",
-      "why_wrong": "Sentence 3's as if reading needs the stubborn attachment of sentence 2 before it, not after."
+      "choice": "2143",
+      "why_wrong": "Putting 2 first leaves sentence 4's claim of the assumption after the evidence for it, and 1 cuts between them."
     }
   ],
-  "check": "Read 1432: the phrase, the deeper assumption beneath it, the evidence of that assumption, the motive read into it; each link holds.",
-  "sure": "not sure",
-  "doubt": "1423: the record's own steps put 4 after 1 and 2 after 4, and leave 3 to close, which spells 1423, not the 1432 given as the answer. Its answer and its steps disagree, so it is marked not sure and left for a person to settle; the answer is not changed here."
+  "check": "Read 1423: the phrase, the deeper assumption beneath it, the evidence of that assumption, the motive read into it; each link holds.",
+  "sure": "sure",
+  "doubt": "Our first answer was 1432, which our own steps did not spell: they fixed 1-4, 4-2 and 2-3. No case for 1432 is left."
 }

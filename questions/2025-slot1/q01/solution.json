@@ -1,52 +1,56 @@
 {
-  "answer": "3142",
+  "answer": "2143",
   "ways": [
     {
-      "name": "opener, then the fixed pairs",
+      "name": "fix the block, then place the remark",
       "steps": [
-        "Look for the one sentence that names its subject in full: only 3 does; 1, 2 and 4 each lean on an 'it' that needs a noun before it.",
-        "Sentence 1's 'in fact' and its run of uses widen 3's claim that power works from inside a task: 3 then 1.",
-        "Sentence 4 opens with a summing-up mark and sums up the list in 1: 1 then 4.",
-        "Sentence 2 is a short remark on how simple the idea is; it closes once the argument is laid out: 3142."
+        "Sentence 4 opens with a summing-up mark, and what it sums up is the run of uses in 1: 1 then 4.",
+        "Sentence 3 says again, in its sharpest and most abstract form, what 4 has just said: power is not a weight brought from outside but works within the task itself. A restatement that names the mechanism in full fits as the close: 4 then 3.",
+        "That leaves the block 1-4-3 and the short remark of 2, which can go only first or last.",
+        "Sentence 1's 'in fact' pushes a claim further, so it needs a claim before it; 2 gives one (the idea is simple once found, in politics), and 1 widens it to every kind of task. Last, after the strong close of 3, the remark of 2 would fall flat: 2143."
       ],
       "skills": [
         "S-order-sentences",
         "S-sentence-links"
       ],
       "knowledge": [
-        "K-reference-words",
         "K-signal-words",
         "K-paragraph-roles"
       ]
     },
     {
-      "name": "test the block both ways",
+      "name": "test the two places for 2",
       "steps": [
-        "Fix the pair 1-4: a list, then its summary.",
-        "Try the block before and after 3: after 3 the 'it' of 1 has its noun; before 3 the paragraph opens on a bare 'it'.",
-        "Try 2 at each end: first, its 'it' has nothing to point to; last, it comments on the whole. So 3142."
+        "Fix 1-4 (a list, then its summary) and 4-3 (the summary, then its restatement).",
+        "Try 2 last (1432): 'in fact' in 1 opens the paragraph with nothing to push further, and a light remark trails after the defining line.",
+        "Try 2 first (2143): 'in fact' widens 2's claim, and the paragraph ends on its weightiest line.",
+        "Keep 2143."
       ],
       "skills": [
         "S-order-sentences",
-        "S-sentence-links"
+        "S-eliminate"
       ],
       "knowledge": [
-        "K-reference-words",
-        "K-signal-words"
+        "K-signal-words",
+        "K-reference-words"
       ]
     }
   ],
   "wrong": [
     {
-      "choice": "1423",
-      "why_wrong": "It also opens on a bare pronoun, and puts the closing remark of 2 between the summary and the restatement."
+      "choice": "3142",
+      "why_wrong": "Our first answer. It puts 3 first because 3 alone names the mechanism, but 3 restates 4, so it must come after it; and it leaves 2's light remark to trail after the summary, closing on the weakest line."
     },
     {
       "choice": "1432",
-      "why_wrong": "It opens on a bare pronoun with no noun before it, and makes 3 restate what 4 has just summed up."
+      "why_wrong": "It keeps the block 1-4-3 but opens on 1, whose 'in fact' then has no claim before it to push further, and ends on 2's remark after the defining line."
+    },
+    {
+      "choice": "1423",
+      "why_wrong": "It splits the summary of 4 from the line of 3 that restates it, with 2's remark between them."
     }
   ],
-  "check": "Read as 3142: each 'it' has its noun before it, 'in fact' widens, 'in short' sums up, and the last line comments on the whole; no link breaks.",
-  "sure": "not sure",
-  "doubt": "An order opening with 1 (1432 or 1423) could be argued if the paragraph is read as picking up in mid-argument, with 3 as a restating line; we hold 3 first because it alone names its subject in full. The second solve (note 0004) gave 2143: open on 2 as the plain remark, let 1 widen it to every use, let 4 sum that up with its marker of a summary, and close on 3 as the most abstract restatement; against it, 2 also opens on a pronoun with nothing named before it."
+  "check": "Read as 2143: the idea is simple once found; in fact it fits any task; in short it works from within; the mechanism, named in full, is that inner working. Each link holds; the opening pronoun leans on what came before the excerpt.",
+  "sure": "sure",
+  "doubt": "Our first answer was 3142, on the case that only 3 names its subject in full and so can open. That case does not hold: a paragraph cut from a longer text may open on a pronoun, and 3 restates 4, so it cannot come before it."
 }

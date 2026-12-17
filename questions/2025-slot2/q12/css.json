@@ -14,19 +14,19 @@
   ],
   "traps": [
     {
-      "choice": "2143",
-      "why_tempting": "Sentence 2 is long and general and reads like an opener."
+      "choice": "1432",
+      "why_tempting": "Sentences 4 and 3 both speak of what haunts or drives the field, so the motive may seem to follow the assumption at once."
     },
     {
-      "choice": "1423",
-      "why_tempting": "Sentences 4 and 2 both speak of literature as the frame, so 3 may seem to fit between."
+      "choice": "2143",
+      "why_tempting": "Sentence 2 is long and general and reads like an opener."
     }
   ],
   "measures": {
     "steps": 4,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "2143",
+      "choice": "1432",
       "closeness": "near"
     }
   }

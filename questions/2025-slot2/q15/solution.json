@@ -1,13 +1,13 @@
 {
-  "answer": "4",
+  "answer": "1",
   "ways": [
     {
       "name": "list the passage's marks of an instrument, then test each",
       "steps": [
-        "Gather what the passage says of instruments: they extend what can be known, either by receiving signals or by acting on the thing studied, and they improve along a path.",
-        "Scalpel and oven act on what they touch, like the interventional ones.",
-        "A milestone gives knowledge of distance, a fixed aid to knowing where one is.",
-        "A saxophone makes music; it neither receives, acts on an object to know it, nor serves inquiry; choose 4."
+        "Gather what the passage says of instruments: some are receptive, taking in signals the eye cannot (the telescopes of paragraph 1); some are interventional, acting on what they work with (biology's tools in paragraph 2); and all improve along a path of better and better versions.",
+        "A scalpel and an oven act on what they touch: interventional. Both have also been bettered over time.",
+        "A saxophone acts on air to make sound, and its design has been improved over its history; it fits the active style and the path of improvement, if loosely.",
+        "A milestone takes in nothing, acts on nothing and has no path of improvement; it is a fixed marker. It fits least: choose 1."
       ],
       "skills": [
         "S-apply-idea"
@@ -17,11 +17,12 @@
       ]
     },
     {
-      "name": "sort by purpose",
+      "name": "ask what each one does",
       "steps": [
-        "Ask what each is for: the passage's instruments serve to know or to work on the world.",
-        "Scalpel and oven work on things; a milestone tells something about the world.",
-        "A saxophone is for art, so it is furthest from what the passage describes; choose 4."
+        "The passage marks an instrument by what it does: receive, or act on.",
+        "Scalpel, oven and saxophone each do something to a material: tissue, food, air.",
+        "A milestone does nothing; it only stands where it is placed.",
+        "Choose 1."
       ],
       "skills": [
         "S-apply-idea",
@@ -34,8 +35,8 @@
   ],
   "wrong": [
     {
-      "choice": "1",
-      "why_wrong": "A milestone at least gives knowledge of distance, a fixed aid to knowing, which is near the receptive side."
+      "choice": "4",
+      "why_wrong": "Our first answer. We judged by purpose, art against knowing, but the passage's marks are receiving, acting on, and improving along a path; a saxophone acts on air and has a history of better designs, so it meets more of them than a milestone."
     },
     {
       "choice": "2",
@@ -46,7 +47,7 @@
       "why_wrong": "A scalpel cuts into tissue, the clearest case of an interventional instrument."
     }
   ],
-  "check": "Three of the four either act on a thing or tell us about the world; the saxophone does neither.",
+  "check": "Three of the four act on some material and have been improved over time; the milestone neither receives, nor acts, nor improves.",
   "sure": "not sure",
-  "doubt": "The rival is choice 1. A milestone neither receives emissions nor acts on anything, and nothing in it improves along a path, so a reader may find it the least fit. The case for 4: a milestone still yields knowledge of distance, a kind of measuring aid, and an oven and a scalpel act on what they touch, as the interventional instruments do; a saxophone is an instrument only in the musical sense, made to produce sound for art, and does not serve to know or to work on any object. Both readings hold some weight."
+  "doubt": "Our first answer was 4. Its case: the passage speaks of instruments of science, which serve to know the world; a milestone still gives knowledge of distance, while a saxophone serves art and no inquiry. Against it, 'serving to know' is not one of the marks the passage gives; on receiving, acting and improving, the milestone fits least."
 }

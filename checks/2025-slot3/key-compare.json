@@ -6,10 +6,10 @@
   "questions": [
     {
       "id": "2025-s3-q01",
-      "ours": "2134",
+      "ours": "2143",
       "sure": "not sure",
       "key": "2143",
-      "result": "differ",
+      "result": "agree",
       "second": "2143"
     },
     {
@@ -199,8 +199,8 @@
   ],
   "totals": {
     "questions": 24,
-    "agree": 22,
-    "differ": 2,
+    "agree": 23,
+    "differ": 1,
     "no_key": 0,
     "sure": {
       "questions": 19,
@@ -210,8 +210,8 @@
     },
     "not_sure": {
       "questions": 5,
-      "agree": 3,
-      "differ": 2,
+      "agree": 4,
+      "differ": 1,
       "no_key": 0
     },
     "first_site": {
