@@ -1,11 +1,12 @@
 # What the design says about the VARC bank
 
-**Version:** 1.01 · **Date:** 17 Dec 2026 · **Status:** A copy, kept by the planning chat, of what the owner's design pages and his words say about a section's bank. The pages themselves are in the product's repo (`architecture/06_Content_and_the_Content_Engine.md`, `architecture/06a_The_Course_Map.md`), not here. Where this copy and a page differ, the page holds. The bank's agent never changes this page.
+**Version:** 1.02 · **Date:** 17 Dec 2026 · **Status:** A copy, kept by the planning chat, of what the owner's design pages and his words say about a section's bank. The pages themselves are in the product's repo (`architecture/06_Content_and_the_Content_Engine.md`, `architecture/06a_The_Course_Map.md`), not here. Where this copy and a page differ, the page holds. The bank's agent never changes this page.
 
 ## Change Log
 
 | Version | Date | Change |
 |---|---|---|
+| 1.02 | 17 Dec 2026 | Section 1: when a past question is "validated", made the same as entry 3 of `from-owner.md`: the key agreeing with our solve is enough, sure or not sure; a not-sure one keeps its doubt and its rival. A record rewritten after its key was seen is validated only by a person. |
 | 1.01 | 17 Dec 2026 | The owner's words of 6:21 pm: the key may come from the second site; its explanations may be read too (used in one case only); a made set may be built on a passage from a published source, as CAT's are. Sections 1 and 6. Also the planning chat's read of the sample paper (nothing is validated before a key or a person). |
 | 1.00 | 17 Dec 2026 | First version, written from the QA bank's copy (v1.06) and the owner's words of 17 Dec: he needs real students soon, with all three tutors. What was settled by trial in the QA bank is carried here as it stands. What is special to VARC is marked as a proposal. |
 
@@ -21,7 +22,7 @@
 - **Every way is kept** (16 Dec). In VARC a "way" is a way of reaching the answer that a student could really use: reading for the main idea and then testing each choice; going to the lines the question points to; striking out the choices that cannot be right; for a jumble, finding the pair that must sit together. The shortest sound way first.
 - **Every past question gets a key before a student sees it.** The key is the site's reading, not an official key, and is marked so. **The key for VARC comes from the same second site the owner allowed for QA (17 Dec, 6:21 pm: "yes you may use the other server for answer key"),** by the rules of `from-owner.md`, entry 3: its list of papers and the VARC page of each paper only; its pages kept on the box, never committed; only the answers kept; a paper's key fetched only after that paper is solved.
 - **That site's explanations ("you may get explanations from there too").** Used narrowly, by the planning chat's choice inside his word: only where our answer and the key differ, to understand the reading behind the key. Our solution is then written afresh from the passage in our own words. Nothing of the explanation is copied, kept or shown. The earlier rule stands everywhere else: a site's solution is never the base of ours.
-- **Two solves of ours that agree are weak proof in VARC** (the sample paper, 17 Dec). A question is "validated" only when the key agrees with a solve that was sure, or a person has settled it.
+- **Two solves of ours that agree are weak proof in VARC** (the sample paper, 17 Dec). A question is "validated" only when the key agrees with our own blind solve, or a person has settled it. Where that solve was "not sure", the record keeps its doubt and the rival choice: her tutor will meet students who pick it. **A record rewritten after its key was seen is never validated by code: only a person can.**
 - **He needs real students soon, with a VARC tutor** (17 Dec: "the small invited group will need all the three tutors"). So what a tutor teaches from comes first: the questions solved, the skills, and a learning note for each skill.
 - **The lists are decided by the planning chat on his behalf** (17 Dec: "You decide, I will just go through your final list"). He goes through the final list and may change it.
 
