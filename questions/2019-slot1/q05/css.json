@@ -1,0 +1,39 @@
+{
+  "asks": "Which of four suppositions would not weaken what the author argues.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      3,
+      4
+    ],
+    "in_our_words": "The author holds that too much choice troubles buyers, that they turn to guides such as influencers, and that the market fails the poor; three choices strike one of these, one does not."
+  },
+  "entry_point": "Turning the stem into a search for the one choice that leaves the author's claims standing.",
+  "ways": [
+    "test each choice against a claim",
+    "list the author's claims first"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It speaks of sales figures, like choice 4, and can look like mere business data."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It sounds like a good thing, and a reader may not see that it cuts against paragraph 3."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It speaks of how buyers feel, which can seem far from the author's claims about the market."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

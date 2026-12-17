@@ -1,0 +1,55 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "test each choice against the lines on the revivals",
+      "steps": [
+        "Turn the stem: find the choice the passage does not support.",
+        "Paragraph 4 says renewal, which it calls electrification, comes in many forms, and names sources other than rock.",
+        "Choice 1 says it needed rock; the passage says the reverse: choice 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "find support for the other three",
+      "steps": [
+        "Choice 2: purists distrusted folk set to rock in the late sixties (paragraph 4), the era of folk-rock's peak (paragraph 6).",
+        "Choice 3: each revival changed folk, as Sharp said it always changes (paragraphs 4 to 6).",
+        "Choice 4: the forties revival was sparked by a dream of revolution, the sixties by freedom of words and melody (paragraphs 5 and 6).",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The purists' distrust of folk in rock form shows the critique."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The revivals each changed folk, which bears out Sharp's view."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "A revolutionary dream and new freedom drove the two revivals, which supports it."
+    }
+  ],
+  "check": "Paragraph 4 says renewal comes in many forms and names war, modernism and mysticism as sources; choice 1's would not have happened without rock is ruled out.",
+  "sure": "sure",
+  "doubt": null
+}

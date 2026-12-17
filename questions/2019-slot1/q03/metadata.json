@@ -1,0 +1,33 @@
+{
+  "id": "2019-s1-q03",
+  "section": "VARC",
+  "area": "VA",
+  "kind": "summary",
+  "source": {
+    "exam": "CAT",
+    "year": 2019,
+    "slot": 1,
+    "number": 3,
+    "site": "cracku",
+    "read_file": "past_papers/read/cracku/2019/slot1/varc/q003.json"
+  },
+  "key": {
+    "value": null,
+    "from": null,
+    "official": false,
+    "agrees_with_ours": null
+  },
+  "status": "solved",
+  "review": [
+    {
+      "by": "agent",
+      "note": "0050",
+      "what": "first blind solve",
+      "on": "2026-12-17"
+    }
+  ],
+  "made": "taken as it is",
+  "created": "2026-12-17",
+  "updated": "2026-12-17",
+  "version": 1
+}

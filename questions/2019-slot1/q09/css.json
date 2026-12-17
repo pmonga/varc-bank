@@ -1,0 +1,33 @@
+{
+  "asks": "Which of five sentences on how the deaf were once shut out does not belong.",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences tell of a belief that excluded the deaf, its cases and the start of the fight against it; one turns to the origins of signing."
+  },
+  "entry_point": "Sentence 4's pointing back to a prejudice, which gathers 5, 2 and 3 behind it.",
+  "ways": [
+    "build the line from prejudice to pushback",
+    "find the change of subject"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It is about an ancient thinker, which can look far from the rest."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Its legal case can look like a side detail."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "far"
+    }
+  }
+}

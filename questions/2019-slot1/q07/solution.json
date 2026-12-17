@@ -1,0 +1,54 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "apply both of the author's concerns",
+      "steps": [
+        "The author has two concerns: too many options trouble buyers (paragraphs 1 and 2), and goods aimed at the well-off leave poorer buyers without basics such as fresh food (paragraph 3).",
+        "So the author would favour a small range at a low price.",
+        "Ten products at the lower price band: choice 1."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out by each concern",
+      "steps": [
+        "By the concern about too much choice, the ranges of 25 go: choices 2 and 4.",
+        "By the concern for poorer buyers and basic food, the higher prices go: choice 3.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "A range of 25 brings back the burden of choice the author describes."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The higher price serves the well-off, while the author worries that poorer buyers cannot get basic food."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It has both faults: a wide range and the higher price."
+    }
+  ],
+  "check": "Choice 1 is the only plan that meets both concerns of the author: few options and a price poorer buyers can pay.",
+  "sure": "sure",
+  "doubt": null
+}

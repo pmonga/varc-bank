@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "test each choice against a claim",
+      "steps": [
+        "Turn the stem: three choices hurt a claim of the author; find the one that does not.",
+        "Choice 1 hurts the claim that tired shoppers turn to influencers; choice 2 hurts the claim that the poor lose out as choice grows; choice 3 hurts the claim that many options make buyers anxious.",
+        "Choice 4 says firms with fewer options grow faster than those that curate for target buyers; that fits the author's view that buyers prefer few options, and weakens nothing: choice 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "list the author's claims first",
+      "steps": [
+        "The claims: too much choice troubles buyers (paragraph 1); they turn to guides such as influencers (paragraph 1); the market fails the poor (paragraph 3); simple firms will widen their ranges (paragraph 4).",
+        "Match: 1 against the influencer claim, 2 against the claim about the poor, 3 against the claim on choice.",
+        "Choice 4 matches none as a blow, and if anything supports the first claim: choice 4."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "If firms using influencers sold much less, shoppers do not lean on influencers as the author says: it weakens."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "If more options made goods cheaper for the poor, the author's claim that the poor lose out falls: it weakens."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "If buyers felt stronger with more options, the claim that choice makes them anxious falls: it weakens."
+    }
+  ],
+  "check": "Choice 4 compares two kinds of firm and favours the one with fewer options, in line with the research in paragraph 1; it is the only choice no claim of the author is hurt by.",
+  "sure": "sure",
+  "doubt": null
+}

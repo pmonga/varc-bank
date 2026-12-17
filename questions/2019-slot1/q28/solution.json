@@ -1,0 +1,82 @@
+{
+  "answer": "3241",
+  "ways": [
+    {
+      "name": "pair the need with its answer",
+      "steps": [
+        "Opener: 1 opens on until then, which needs a time named before it; 2 answers a need to learn; 4 speaks of a new norm, which needs the present state before it. 3 sets out the present state and the need, and opens.",
+        "Pair 3-2: 3 says we will have to learn how to deal with fair criticism; 2 answers how, with perhaps we need to learn to weigh a hundred replies as one. A need and its answer.",
+        "Pair 4-1: 1's until then points to the time when 4's new norm arises.",
+        "Pair 2-4: the blocks go 3-2 then 4-1, since 4-1 cannot open (4's new norm needs the present state of 3 before it); 2 asks readers to weigh repeated replies less, and 4 foresees a norm against sending them.",
+        "Order 3241."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "test the orders that move one sentence",
+      "steps": [
+        "Moving 2 to the end (3412) puts the answer to 3's need of learning after the norm and its interval; 3's how is left unanswered next to it, and 2's perhaps reads as an afterthought: it fails on 3-2.",
+        "Moving 2 between 4 and 1 (3421) splits until then from the norm it points to: it fails.",
+        "Moving 3 later (2341, 2431, 2413) opens on 2's answer before the need is set: they fail.",
+        "Moving 4 or 1 (3214, 3124, 1324, 4321) splits 4-1 or opens on until then or on the new norm: they fail.",
+        "All nine fail on a link: 3241."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3412",
+      "why_wrong": "2 answers 3's need to learn how to cope; put last, it is cut off from that need by the norm and its interval."
+    },
+    {
+      "choice": "3421",
+      "why_wrong": "2 splits until then in 1 from the norm in 4 that it points to."
+    },
+    {
+      "choice": "3214",
+      "why_wrong": "1's until then comes before the norm it points to."
+    },
+    {
+      "choice": "3124",
+      "why_wrong": "1's until then has no time named before it."
+    },
+    {
+      "choice": "1324",
+      "why_wrong": "It opens on until then, which points to nothing."
+    },
+    {
+      "choice": "4321",
+      "why_wrong": "It opens on a new norm with no present state to differ from, and splits 4 from 1."
+    },
+    {
+      "choice": "2341",
+      "why_wrong": "It opens on an answer before the need is set."
+    },
+    {
+      "choice": "2431",
+      "why_wrong": "It opens on an answer before the need, and splits 4 from 1."
+    },
+    {
+      "choice": "2413",
+      "why_wrong": "It opens on an answer before the need, and splits 4 from 1."
+    }
+  ],
+  "check": "Read 3241: the present and the need, a way to meet it, the norm to come, and the bad interval until it comes; until then has its time just before it.",
+  "sure": "sure",
+  "doubt": null
+}

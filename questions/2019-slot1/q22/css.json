@@ -1,0 +1,39 @@
+{
+  "asks": "Which of four facts does not support the view that the hero is modelled on Diyab.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "Diyab's poor youth, his wonder at the palace and his life between two worlds tie him to the hero; that he told the tale only makes him its source."
+  },
+  "entry_point": "Telling apart who told the tale from whom the tale is about.",
+  "ways": [
+    "ask what each choice proves",
+    "tell source from model"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Hard youth is not stated to match the hero in so many words."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It sounds like evidence of authorship rather than of the hero."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Cosmopolitan is not the passage's word, so it may seem unsupported."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

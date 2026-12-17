@@ -1,0 +1,55 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "say the finding, then test each change",
+      "steps": [
+        "Turn the stem: three choices would undo the finding; find the one that would not.",
+        "The finding: nearly all the outer surface was colder than the air, and so may draw heat from it; the feet were the warmest part.",
+        "Choice 2 makes the feet one degree warmer; the feet were already above the air's temperature and are not part of the finding: choice 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "check each choice against the numbers",
+      "steps": [
+        "Choice 1: feathers that pass no heat cannot gain it by convection: it undoes the finding.",
+        "Choice 3: with the air far colder, the feathers would be warmer than the air: it undoes it.",
+        "Choice 4: feathers above freezing and above the air's temperature: it undoes it.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "A coat that passes no heat would rule out the small gain by convection the study reports."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "If the air were that cold, the feathers would be warmer than it, the reverse of the finding."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "If the feathers read above zero, they would be warmer than the air, the reverse of the finding."
+    }
+  ],
+  "check": "With the feet one degree warmer, the head, chest and back are still colder than the air, so the finding holds; each other change reverses it.",
+  "sure": "sure",
+  "doubt": null
+}

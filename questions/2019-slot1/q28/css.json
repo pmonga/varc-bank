@@ -1,0 +1,33 @@
+{
+  "asks": "The order of four sentences on coping with criticism on social media.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The need to learn to take fair criticism, a way of weighing piled-up replies, a norm to come against repeating a point, and mob rule until then."
+  },
+  "entry_point": "The until then of 1, which ties it to the norm in 4.",
+  "ways": [
+    "pair the need with its answer",
+    "test the orders that move one sentence"
+  ],
+  "traps": [
+    {
+      "choice": "3412",
+      "why_tempting": "After the bleak line on mob rule, 2's suggestion can read as a stopgap."
+    },
+    {
+      "choice": "3421",
+      "why_tempting": "2's hundred replies can seem to lead into mob rule."
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "3412",
+      "closeness": "near"
+    }
+  }
+}

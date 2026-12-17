@@ -1,0 +1,82 @@
+{
+  "answer": "4123",
+  "ways": [
+    {
+      "name": "chain the pointing words",
+      "steps": [
+        "Opener: 1 points with a this to the method, 2 points with these to algorithms, 3 speaks of the algorithm as known; only 4 needs nothing before it, since it says what the method is. 4 opens.",
+        "Pair 4-1: 1 points with a this back to the method 4 has just defined, and gives the reader's own meeting with it.",
+        "Pair 2-3: 2 states a general fault (the method misses circumstances); 3 is its case (a gift bought for someone else sets off a run of wrong suggestions). A general claim and its case.",
+        "Pair 1-2: the two blocks must go 4-1 then 2-3, since 2's these needs the algorithm already named and turns to its problem only after the method has been shown at work in 1.",
+        "Order 4123."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "test the orders that move one sentence",
+      "steps": [
+        "Moving 4 later (1423, 1243, 1234) leaves 1 opening on a this with nothing to point to: they fail.",
+        "Moving 2 to the front (2413) leaves its these with nothing named; moving it after 3 (4132) puts the case of the fault before the fault is named, so 3's misfire comes with no turn to mark it: they fail.",
+        "Moving 1 after 2 (4213) or to the end (4231) puts the reader's first meeting with the method after its fault, breaking the pair 4-1 and leaving the closing line a neutral aside: they fail.",
+        "Moving 3 to the front (3412) opens on the algorithm before any algorithm is named; moving it after 4 (4312) shows the misfire before the method is described: they fail.",
+        "All nine fail on a link: 4123."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4132",
+      "why_wrong": "3 is the case of the fault that 2 names; put first, the misfire comes with no turn marked, and 2 then repeats it."
+    },
+    {
+      "choice": "4213",
+      "why_wrong": "1 shows the method at work and must follow its definition in 4; after the fault it reads as a step back."
+    },
+    {
+      "choice": "4231",
+      "why_wrong": "1 closes on a neutral aside after the fault's case, and its this sits far from 4."
+    },
+    {
+      "choice": "1423",
+      "why_wrong": "1 opens with a this that points to nothing."
+    },
+    {
+      "choice": "1243",
+      "why_wrong": "1 opens with a this that points to nothing, and 2's these has no algorithm before it."
+    },
+    {
+      "choice": "1234",
+      "why_wrong": "1 opens with a this that points to nothing, and the definition comes last."
+    },
+    {
+      "choice": "2413",
+      "why_wrong": "2 opens with these algorithms before any algorithm is named."
+    },
+    {
+      "choice": "3412",
+      "why_wrong": "3 opens on the algorithm before any is named, and shows the misfire before the method."
+    },
+    {
+      "choice": "4312",
+      "why_wrong": "3 shows the misfire before the method is shown at work and before its fault is named."
+    }
+  ],
+  "check": "Read 4123: the method defined, the reader's own meeting with it, its fault, the case of the fault; every pointing word has its thing before it.",
+  "sure": "sure",
+  "doubt": null
+}

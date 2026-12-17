@@ -1,0 +1,55 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the term where it is used",
+      "steps": [
+        "Paragraph 6 ends: as a loved place can be suddenly seen, so places of fear can make one feel dread or anxiety, which it names with this term.",
+        "So the term means dread of certain places.",
+        "Choice 1: choice 1."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ]
+    },
+    {
+      "name": "strike out the misreadings",
+      "steps": [
+        "Choice 2 reads the term as fear of a subject of study.",
+        "Choice 3 makes the fear one of people, not places.",
+        "Choice 4 makes it a figure for a homeland shutting out outsiders.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The term is fear of places, not of studying land forms."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It is fear of places, not of people."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The term is used plainly for dread of places, not as a figure for a homeland."
+    }
+  ],
+  "check": "Put choice 1 in the term's place: places that make one feel dread or anxiety; it reads true.",
+  "sure": "sure",
+  "doubt": null
+}

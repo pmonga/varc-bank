@@ -1,0 +1,55 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the paragraph on why tellers return",
+      "steps": [
+        "Paragraph 4 says drama is not the only draw: the tale also tells of Easterners coming to Paris, which speaks to us today.",
+        "That is the experience of the traveller behind the tale, still meaningful now.",
+        "Choice 1: choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the faults",
+      "steps": [
+        "Choice 2 is the drama of the plot, which the paragraph says is not the only reason.",
+        "Choice 3 is the first half of Horta's point, leaving out the half that speaks to today.",
+        "Choice 4 is an old view the passage turns away from.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The plot's drama is named as not the only reason; the passage stresses something more."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Half of the point: the history of France and the East, without the Easterner in Paris that speaks to today."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Orientalism is the older account the passage says is turned round."
+    }
+  ],
+  "check": "Choice 1 holds both halves of paragraph 4's reason: the traveller's experience behind the tale, and its meaning now.",
+  "sure": "sure",
+  "doubt": null
+}

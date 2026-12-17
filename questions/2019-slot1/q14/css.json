@@ -1,0 +1,33 @@
+{
+  "asks": "The order of four sentences on recommendation algorithms and their faults.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "A definition, the reader's own brush with the method, a general fault, and a case of the fault."
+  },
+  "entry_point": "Sentence 4, the only one that needs nothing before it.",
+  "ways": [
+    "chain the pointing words",
+    "test the orders that move one sentence"
+  ],
+  "traps": [
+    {
+      "choice": "4132",
+      "why_tempting": "1 and 3 both begin with an if-you clause, so they seem to belong side by side."
+    },
+    {
+      "choice": "4213",
+      "why_tempting": "2's these algorithms can point straight back to 4's definition."
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "4132",
+      "closeness": "near"
+    }
+  }
+}

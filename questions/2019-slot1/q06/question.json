@@ -1,0 +1,30 @@
+{
+  "id": "2019-s1-q06",
+  "year": 2019,
+  "slot": 1,
+  "number": 6,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Based on the passage, all of the following can be inferred about consumer behaviour EXCEPT that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "having too many product options can be overwhelming for consumers."
+    },
+    {
+      "id": "2",
+      "text": "too many options have made it difficult for consumers to trust products."
+    },
+    {
+      "id": "3",
+      "text": "consumers tend to prefer products by start-ups over those by established companies."
+    },
+    {
+      "id": "4",
+      "text": "consumers are susceptible to marketing images that they see on social media."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s1-p1",
+  "from": "past_papers/read/cracku/2019/slot1/varc/q006.json"
+}

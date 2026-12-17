@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read the sentence the word sits in",
+      "steps": [
+        "The word marks a surprise: by keeping their outer surface colder than the air, the birds may draw heat from it (paragraph 4).",
+        "Colder outside, warmer inside: the surprise is that cold at one part helps the whole body stay warm.",
+        "Choice 4 says exactly that: choice 4."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ]
+    },
+    {
+      "name": "strike out the reversals",
+      "steps": [
+        "Choice 1 turns it round: it is the outer surface that is colder, not the body.",
+        "Choices 2 and 3 set the two kinds of heat transfer against each other, but the surprise is about cold bringing warmth, not about one transfer beside the other; choice 2 also swaps loss and gain.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-context-clues"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It reverses the parts: the surface is kept cold, and the body warm."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It swaps the two: the body loses heat by radiation and gains by convection."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Its facts are right, but it is not the surprise the word marks: cold at the surface bringing in warmth."
+    }
+  ],
+  "check": "Put choice 4 in place of the word's point: keeping the outer part colder lets the bird take heat from the air, which is the oddity the word flags.",
+  "sure": "sure",
+  "doubt": null
+}

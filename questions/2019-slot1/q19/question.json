@@ -1,0 +1,30 @@
+{
+  "id": "2019-s1-q19",
+  "year": 2019,
+  "slot": 1,
+  "number": 19,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following are causes for plurality and diversity within the British folk tradition EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "that British folk continues to have traces of pagan influence from the dark ages."
+    },
+    {
+      "id": "2",
+      "text": "paradoxically, folk forms are both popular and unpopular."
+    },
+    {
+      "id": "3",
+      "text": "the fluidity of folk forms owing to their history of oral mode of transmission."
+    },
+    {
+      "id": "4",
+      "text": "that British folk forms can be traced to the remote past of the country."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s1-p3",
+  "from": "past_papers/read/cracku/2019/slot1/varc/q019.json"
+}

@@ -1,0 +1,54 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "say the claim, then test each choice",
+      "steps": [
+        "The claim: the tale came from Diyab and may be drawn from his life.",
+        "His gift for a young hero's mind (paragraph 4), Galland's diary naming him as the teller (paragraph 1) and his picture of the palace's wealth (paragraph 2) all back it.",
+        "The plots of French fairy tales belong to the older view, which the new claim replaces: choice 3."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-negative-stems"
+      ]
+    },
+    {
+      "name": "tell the old account from the new",
+      "steps": [
+        "Paragraph 3 sets two accounts side by side: the old (French tales, Western fancy) and the new (Diyab's own life).",
+        "A choice drawn from the old account cannot support the new.",
+        "Choice 3 is drawn from the old: choice 3."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Horta cites Diyab's skill with a young hero as a reason he, not Galland, could shape such a figure."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Galland's diary naming Diyab as the teller is the first clue to Diyab's part."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The palace's wealth in his memoir matches the tale's palace, a key piece of evidence."
+    }
+  ],
+  "check": "Remove choice 3 and the case for Diyab loses nothing; remove any other and it loses a support.",
+  "sure": "sure",
+  "doubt": null
+}

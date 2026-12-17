@@ -1,0 +1,38 @@
+{
+  "asks": "What the statement that the bond is hard to design for and cannot be measured means.",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      5
+    ],
+    "in_our_words": "The bond differs from person to person and fades, so it cannot be planned for or counted."
+  },
+  "entry_point": "The sentence's place in paragraph 5, after the doubt about design.",
+  "ways": [
+    "read the sentence with its reason",
+    "strike out the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It names new urbanism and a sense of place, both in paragraph 5."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It has the word quantify."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It names philosophers, who are named in the same sentence."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

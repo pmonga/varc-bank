@@ -1,0 +1,54 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "say the prediction, then test each choice against it",
+      "steps": [
+        "The prediction (paragraph 4): firms with few products will be pushed to widen their ranges, because their investors want growth that one good product cannot bring; so no purchase offers a way out of excess.",
+        "Choice 3 shows what follows once the two firms widen, which develops the prediction. Choice 2 ties these firms to the broken, class-split market of paragraph 3, part of the no-way-out close. Choice 4 adds outside pressure on their profits, which could only add to the push to grow.",
+        "Choice 1 says the firms meet their goals without widening their range: it denies the reason for the prediction and adds nothing to it: choice 1."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-negative-stems"
+      ]
+    },
+    {
+      "name": "find the choice that cuts the prediction's reason",
+      "steps": [
+        "The prediction rests on one link: growth demands force a wider range.",
+        "A choice that breaks that link cannot add depth to the prediction; choice 1 breaks it, since sales surge with the same small range.",
+        "The others either build on the prediction or leave it as it is: choice 1."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It places these firms inside the broken market of paragraph 3, which deepens the claim that buying the right thing is no escape."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It gives a cost of the widening the author foresees, which deepens the prediction."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Heavier taxes squeeze profit, which adds to the pressure to grow by widening; it bears on the prediction, if loosely."
+    }
+  ],
+  "check": "Read choice 1 beside paragraph 4: paragraph 4 says one great product cannot bring the growth investors want; choice 1 says it can; a claim that removes the prediction's reason adds the least to it.",
+  "sure": "not sure",
+  "doubt": "Rival: choice 4. Case for it: a tax rise meant to help rival firms has nothing to do with investors, growth or range, so it may be read as adding nothing at all, while choice 1 at least bears on the prediction, if against it. We hold that a statement denying the prediction adds the least, and that the tax could add to the pressure to grow; a careful reader could take least depth as least relevant."
+}

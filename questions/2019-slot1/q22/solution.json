@@ -1,0 +1,54 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "ask what each choice proves",
+      "steps": [
+        "Turn the stem: three choices show the hero is modelled on Diyab; find the one that does not.",
+        "His hard youth, his wonder at the palace's wealth and his place between East and West each tie the hero to his life (paragraphs 2 and 3).",
+        "That he told the tale to Galland shows he was the source of the story, not that the hero is himself: choice 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "tell source from model",
+      "steps": [
+        "Two claims in the passage differ: Diyab told the tale (paragraph 1), and the hero is based on his life (paragraphs 2 and 3).",
+        "Choices 2, 3 and 4 back the second; choice 1 backs only the first.",
+        "Choice 1."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The hero's rise from poverty mirrors the hard youth Diyab describes (paragraph 2)."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "His account of the palace matches the palace in the tale (paragraph 2)."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Horta says he was placed to join East and West, as the tale does (paragraph 3)."
+    }
+  ],
+  "check": "Telling a tale proves who passed it on; it says nothing on whom the hero is drawn from, while each other choice links the hero to Diyab's life.",
+  "sure": "sure",
+  "doubt": null
+}

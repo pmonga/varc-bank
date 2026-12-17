@@ -1,0 +1,55 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the example in its sentence",
+      "steps": [
+        "Paragraph 6: such residents say they keep their community's distinct identity by placing themselves above others and by deepening class and race divides.",
+        "That is shutting others out to hold a sense of superiority.",
+        "Choice 3: choice 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the faults",
+      "steps": [
+        "Choice 1 says the reverse: less exclusion.",
+        "Choice 2 joins the residents to the elites' nationalist projects, a different example in the same paragraph.",
+        "Choice 4 calls their stance sensitive, the reverse of the passage.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It reverses the point: the residents shut others out, they do not reduce exclusion."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Nationalist projects belong to the governing elites of the example before; dread belongs to the example after."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage shows them deepening class and race divides, not responding to them with care."
+    }
+  ],
+  "check": "Choice 3 restates the sentence on the residents: they set themselves above others and keep class and race lines.",
+  "sure": "sure",
+  "doubt": null
+}

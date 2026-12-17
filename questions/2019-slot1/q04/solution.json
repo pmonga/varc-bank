@@ -1,0 +1,55 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "follow the two firms through the passage",
+      "steps": [
+        "The firms first appear in paragraph 2 as the other way out: a few good products, freedom from choice.",
+        "They return in paragraph 4, where both have widened their ranges under investors' demand for growth.",
+        "So the passage uses them to show that firms set against too much choice may end up offering it: choice 3."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the faults",
+      "steps": [
+        "Choice 1 fits paragraph 2 only and misses where the firms end up in paragraph 4.",
+        "Choice 2 is the reverse of paragraph 3, which says such goods serve the well-off.",
+        "Choice 4 speaks of an even spread of goods, which paragraph 3 says the market lacks.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Half right: the firms begin as exceptions, but the overall purpose is that they may stop being so."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The passage says such goods serve those with money, not the poor."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage says goods are not evenly spread, and gives the firms no such role."
+    }
+  ],
+  "check": "Paragraph 4 opens by saying the very shape of these firms may push them to wide ranges, and closes on the two firms' new lines: choice 3 is what that shows.",
+  "sure": "sure",
+  "doubt": null
+}

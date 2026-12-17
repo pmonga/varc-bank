@@ -1,0 +1,39 @@
+{
+  "asks": "Which statement about the folk revivals of the forties and sixties the passage does not support.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      4,
+      5,
+      6
+    ],
+    "in_our_words": "Renewal of folk has many sources, rock only one; the revivals were driven by politics and freedom and drew some critics."
+  },
+  "entry_point": "The line in paragraph 4 that renewal takes many forms.",
+  "ways": [
+    "test each choice against the lines on the revivals",
+    "find support for the other three"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Critique is not named for the revival as such, only for folk set to rock."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Sharp is from an earlier time, so linking him to the revivals can look unsupported."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The second wave strictly means the forties, while freedom is said of the sixties."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

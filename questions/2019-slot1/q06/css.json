@@ -1,0 +1,38 @@
+{
+  "asks": "Which statement about buyers cannot be inferred from the passage.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "The passage shows buyers swamped by choice, short of confidence and swayed by influencers, but never says they prefer new firms."
+  },
+  "entry_point": "Turning the stem into a search for the one claim with no ground.",
+  "ways": [
+    "seek support for each choice",
+    "look for the claim outside the text"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is so plainly stated that a reader may think it too obvious to be the inference."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Trust is not named outright, so a reader may think it unsupported."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Marketing images is wider than influencers, and a reader may think it goes beyond the text."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

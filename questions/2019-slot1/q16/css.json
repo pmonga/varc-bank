@@ -1,0 +1,37 @@
+{
+  "asks": "What the reference to a radical designer and his prints is meant to show.",
+  "kind": "purpose-of-part",
+  "rests_on": {
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "As a radical's designs now cover polite furniture, so radical folk aims led to music seen as conservative."
+  },
+  "entry_point": "The paired as-so comparison in paragraph 3.",
+  "ways": [
+    "read the comparison",
+    "strike out the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Archaic origins and popularity are themes of the same paragraph."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The paragraph does list folk's spread into design and fashion."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It has both words of the change, radical and genteel."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

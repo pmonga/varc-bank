@@ -1,0 +1,38 @@
+{
+  "asks": "Which case is closest to the author's sense of the bond with place.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      6
+    ],
+    "in_our_words": "The bond is a feeling for a place; love of one's homeland is one form of it."
+  },
+  "entry_point": "The definition in the first sentence of paragraph 1.",
+  "ways": [
+    "apply the definition",
+    "strike out the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Topography looks like the term's root."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It uses the passage's other term, for fear of places."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It touches on patriotism, which the passage names."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "far"
+    }
+  }
+}

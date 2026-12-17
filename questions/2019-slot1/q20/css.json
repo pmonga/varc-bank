@@ -1,0 +1,33 @@
+{
+  "asks": "Which of five sentences on scientific word endings as symbols does not belong.",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Three suffixes are symbols, like shields; each meant something, the one for control most of all; that suffix stood for an age's faith in managing all. A line on the pride of the suffix repeats the shield."
+  },
+  "entry_point": "The link between control at the end of 1 and managing in 2.",
+  "ways": [
+    "follow the suffixes to what they stood for",
+    "test each sentence for need"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It moves to a broad cultural mode, which looks like a change of subject."
+    },
+    {
+      "choice": "1",
+      "why_tempting": "It explains three suffixes one by one, which can look like a list apart from the image of the shield."
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "very near"
+    }
+  }
+}

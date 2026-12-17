@@ -1,0 +1,55 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "say what the inversion is, then find what removes its ground",
+      "steps": [
+        "The inversion: the tale would be an Easterner's view of France, not a Western fancy about the East (paragraph 3).",
+        "Its ground is the match between Diyab's picture of the palace and the palace in Galland's tale (paragraph 2).",
+        "If the two pictures of wealth had nothing in common, that ground goes and the inversion falls: choice 3."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out what leaves the inversion standing",
+      "steps": [
+        "Choice 1: a French city other than the palace still gives an Easterner looking at France; the inversion stands.",
+        "Choice 2: if French tales lacked such plots, the old account weakens and the new one gains.",
+        "Choice 4: Galland crediting Diyab supports Diyab's part.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Any French setting still makes it an Easterner meeting France; the inversion holds, though one link to the tale loosens."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It weakens the old account, which only helps the inversion."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Credit from Galland would strengthen Diyab's role, not undo it."
+    }
+  ],
+  "check": "Without the match of the two palaces, nothing ties the tale to Diyab's view of France; each other choice leaves that tie or adds to it.",
+  "sure": "sure",
+  "doubt": null
+}

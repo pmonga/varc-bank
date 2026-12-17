@@ -1,0 +1,33 @@
+{
+  "subject": "Topophilia, the bond between people and places: its kinds, why design cannot easily make it, and its darker side.",
+  "kind_of_writing": "An expository essay, in the manner of a reference work.",
+  "run": [
+    {
+      "paragraphs": [
+        1,
+        2
+      ],
+      "what_it_does": "Defines the term after Tuan: the bond differs from person to person and by many factors; it is not the strongest feeling, but once roused it can make a place a symbol."
+    },
+    {
+      "paragraphs": [
+        3,
+        4
+      ],
+      "what_it_does": "Names three kinds of response: sudden delight in a view, the deeper bond to a place long known, and pleasure in touch and smell."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Notes that planners try to design for it, but such efforts may disappoint, since the feeling fades and cannot be planned or measured; reflective writers voice it best."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Turns to the dark side: love of homeland used for war and cleansing, enclaves that shut others out, and places that rouse dread."
+    }
+  ],
+  "tone": "Neutral and scholarly, a little doubtful of design schemes."
+}

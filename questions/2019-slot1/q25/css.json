@@ -1,0 +1,39 @@
+{
+  "asks": "Which account of where the tale came from the author would accept.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "Diyab told Galland the tale, which may be drawn from his own life, and Galland put it into his translation."
+  },
+  "entry_point": "The diary note in paragraph 1 that Galland heard the tale from Diyab.",
+  "ways": [
+    "put the passage's account together",
+    "strike out by the facts"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The memoir and the palace are the passage's main evidence."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The collection did begin from an incomplete medieval manuscript."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It keeps Diyab as the teller."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

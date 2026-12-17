@@ -1,0 +1,40 @@
+{
+  "asks": "Which of four does not add to the passage's case on who made the tale.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "The case for Diyab rests on Galland's diary, Diyab's memoir of the palace and his gift for a young hero; French fairy tales belong to the older account."
+  },
+  "entry_point": "Paragraph 3's contrast of the old and new accounts.",
+  "ways": [
+    "say the claim, then test each choice",
+    "tell the old account from the new"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Narrative sensibility is vague and can seem off the point of authorship."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Galland never credited Diyab in print, so a reader may think Galland gave him no credit anywhere."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Wealth can seem a mere detail of the story."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

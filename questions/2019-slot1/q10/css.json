@@ -1,0 +1,39 @@
+{
+  "asks": "Which of four things can make the penguins lose body heat.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      6,
+      7
+    ],
+    "in_our_words": "Eating and the thick coat keep the birds warm and convection returns a little heat; the hard breeding cycle, with a long fast, is what makes their warmth scarce."
+  },
+  "entry_point": "Striking out each choice the passage shows as a help to warmth.",
+  "ways": [
+    "strike out what the passage says helps",
+    "read the last paragraph's reason"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Metabolism is named in the same lines as heat loss."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The feathers are colder than the air, which can sound like a loss."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Convection is a way heat moves, and many readers think of it as cooling."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

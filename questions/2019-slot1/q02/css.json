@@ -1,0 +1,37 @@
+{
+  "asks": "Which summary best keeps the point of a short text on a book about hidden persuasion in advertising.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The book was about advertisers using hidden motives and messages above the threshold that sway people without their knowing; it was not about the subliminal."
+  },
+  "entry_point": "The correction in the middle of the text: the book never spoke of the subliminal.",
+  "ways": [
+    "match the core claims",
+    "strike out by the threshold"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It has the hidden motives, the text's key phrase."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It has the right level, above the threshold, and fails only on awareness."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It echoes the common view of the book that the text sets out to correct."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}
