@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Thu 17 Dec 2026, 22:40 IST, round 46.
+
+- **Head of `main` last reviewed:** `f5ba396` (0053 merged; its report not yet in). **0052 `06865c9`: sound. 0053 `f5ba396`: sound on its diff and counts; read its report next round.**
+  - 0052: read-keys.ts diff whole (passage = `p` just before a list with no `p` of its own; typed digits in one `b` only on a question with no choices). Tests 190→196, none loosened, none removed. Files: read-keys.ts, 2 test files, key file 2019-1, 34 metadata of 2019-1, compare file, BANK_STATUS. No fetch (local parse only); no protected, config, package, raw, passages or study change.
+  - The agent's point (direction lines taken as a "passage"): judged harmless. Such a "passage" matches none of ours, its questions are matched as alone, and a test proves it. No note.
+  - 0053: check-records rule 9 (a) and key.ts diffs whole: (a) now sure or not sure, never with a "re-solved after the key was read" entry; doubt kept. Tests 196→202; mended tests now assert the new rule and still fail a not-sure differ / no key / re-solved. Only 54 metadata.json in questions; checks/ unchanged.
+  - Ran in my copy on `f5ba396`: types 0; 202 tests; check.ts 0; check-copy 0; `check-records --paper <y>-<s> --solved` 0 for all 19 papers; 8-word runs 2019-slot1 0.
+  - My count: validated 420 (366 sure, 54 not sure); agree 425; differ 43 (19 sure, 24 not sure); no key 4. Agrees left solved: 5, all the re-solved 2025 ones (2025-1 q01; 2025-2 q07, q12, q15; 2025-3 q01). All 54 new entries keep "not sure" and a doubt. Matches both reports/commits.
+  - 2019-1 differs: q09 (sure), q20 (not sure), both odd-one-out. Join the differs list (2019 differs after 2020's).
+- **Sent round 46:** nothing (queue holds five).
+- **Queue (round 46):** 0053 (report pending), 0054, 0055, 0056, 0057, 0058.
+- **On 0053 report:** read whole; check its numbers against mine above.
+- **On 0054–0058 merge look for:** as round 44 below (unchanged).
+- **Next notes:** as round 44 below, plus 2019 differs (2019-1 q09 q20) after 2020's.
+- **Open with the owner:** none of mine.
+
+## Earlier rounds
+
+- **Round 45 (22:28 IST):**
+
 **Written:** Thu 17 Dec 2026, 22:28 IST, round 45.
 
 - **Head of `main` last reviewed:** `3cda28e` (0051, the 2iim page of 2019-1 fetched). **Sound.** Only BANK_STATUS (one line). raw-keys tracked 0. Requests per the report: 3 this note, 33 of 80 across runs, all 200, one host.
@@ -10,7 +30,6 @@
 - **On 0053–0058 merge look for:** as round 44 below (unchanged).
 - **Next notes, open with the owner:** as round 44 below (unchanged).
 
-## Earlier rounds
 
 - **Round 44 (22:20 IST):**
 

@@ -565,3 +565,13 @@ One short entry for each round, newest last.
 - 0052 reviewed whole next round, with its report.
 - No note sent: the queue holds six.
 - Queue: 0052 (report pending), 0053, 0054, 0055, 0056, 0057, 0058.
+
+## Round 46 — Thu 17 Dec 2026, 22:32–22:40 IST
+
+- New: report on 0052. 0053 merged as `f5ba396`, its report not yet in. No new owner entry.
+- **Merges reviewed: `06865c9` (0052, 2019-1 key; the key reader mended) and `f5ba396` (0053, not-sure agrees validated). Sound.** Read the read-keys.ts, check-records.ts and key.ts diffs whole. Tests 190→196→202, none removed, none loosened, no skip/only/todo. No protected, config, package, raw, passages or study change. No request made.
+- Ran in my copy on `f5ba396`: types pass; `npm test` 202 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 19 papers; 8-word runs 2019-1: 0.
+- My count: 425 agree, 43 differ, 4 no key; validated 420 (54 not sure, each keeps its doubt). The 5 agrees still solved are the re-solved 2025 records, as the rule says. Matches.
+- The agent's point on direction lines read as a "passage": harmless (they match none of ours; a test proves the questions go as alone). No note.
+- No note sent: the queue holds five.
+- Queue: 0053 (report pending), 0054, 0055, 0056, 0057, 0058.
