@@ -479,3 +479,12 @@ One short entry for each round, newest last.
 - My read, rule: q02, 05, 08, 11, 14, 17, 20, 23, plus the other not sure (q09, q16) and the other orders (q01, q10): 12, my answer first. Agree with all 12; my own doubts fell on the same four (q08, q16, q20, q23) with the same rivals. 0 to change.
 - Sent **0047** (solve of 2020-3, copy of 0042), **0048** (2iim page of 2020-3, stops until 0047 is merged), **0049** (2020-3 key read, into records, compared).
 - Queue: 0043 (running), 0044, 0045, 0046, 0047, 0048, 0049.
+
+## Round 37 — Thu 17 Dec 2026, 21:25–21:28 IST
+
+- New: report on 0043. Agent on 0044 (since 21:20). No new owner entry.
+- **Merge reviewed: `372c8b9` (0043, key.ts sets agrees_with_ours after a re-solve). Sound.** Files: check-records.ts, key.ts, tests/key-into-records.test.ts (+5), BANK_STATUS. Read the code diff whole: the guard lets by only a stale agrees_with_ours under keyBeforeFill on rule 4's value and from; the command line check unchanged. No record, compare, past_papers, study, protected, package or config change; no skip/only/todo.
+- Ran in my copy on `372c8b9`: types pass; `npm test` 181 pass (176→181); `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 17 papers.
+- Decided, the owner's to overrule: a re-solved record whose key changes moves `updated` and `version` (the agent's reading of the note). No note needed.
+- No note sent: the queue holds five.
+- Queue: 0044 (running), 0045, 0046, 0047, 0048, 0049.

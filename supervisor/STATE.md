@@ -1,6 +1,23 @@
 # The supervisor's state
 
-**Written:** Thu 17 Dec 2026, 21:21 IST, round 36.
+**Written:** Thu 17 Dec 2026, 21:28 IST, round 37.
+
+- **Head of `main` last reviewed:** `372c8b9` (0043, key.ts follows a re-solve). **Sound.** Files: check-records.ts (guard lets a stale agrees_with_ours by only under keyBeforeFill and on rule 4's value and from), key.ts (re-solved record: key by rule 4, status never changed, updated + version moved only when the key's bytes change), tests/key-into-records.test.ts (+5), BANK_STATUS. No record, compare, past_papers, study, protected, package or config change; no skip/only/todo.
+  - Ran in my copy on `372c8b9`: types; 181 tests (176→181); check.ts 0; check-copy 0; `check-records --paper <y>-<s> --solved` 0 for all 17 papers. `git diff 3dd0da0..372c8b9` over questions, checks, past_papers, passages, study: empty.
+  - **Decided (the owner's to overrule):** the agent's reading of "only if" as "exactly when" (a re-solved record's changed key moves `updated` to the day and `version` up by one) stands. A record that changes says so in its version.
+- **Queue (round 37):** 0044 (running since 21:20; amended in round 35), 0045, 0046, 0047, 0048, 0049.
+- **On 0044 merge look for (round 35):** read-keys + tests only in code; fetch.ts diff at most `export`; every non-tied key entry same bytes; report item 8.
+- **On 0045 merge look for:** only BANK_STATUS; raw-keys tracked 0; ≤ 27 of 80.
+- **On 0046 merge look for:** as 0041; only 2020-2's metadata; my count after (`~/scratch-varc/r33/count.js`).
+- **On 0047 merge look for:** as 0042; read 8 (q02,05,08,11,14,17,20,23) + every not sure + the orders, answer first.
+- **On 0048 merge look for:** only BANK_STATUS; raw-keys tracked 0; across runs ≤ 30 of 80.
+- **On 0049 merge look for:** as 0041/0046; only 2020-3's metadata; my count after.
+- **Next notes:** solve 2019-1 after I read 0047 (copy of 0047; 34 q, 5 passages, 7 typed by round-29 scratch build: find typed by read files with no choices); resend of 0040 when the planning chat mends the design page; the 33 differs of 2021–2024 when the planning chat says yes; 2017/2018 reader mend before their builds.
+- **Open with the owner (unchanged):** 0040 vs design section 1 (21:03); the 33 differs re-read (20:58); explanations fetch (recommend no). from-owner.md unchanged since 19:33 IST.
+
+## Earlier rounds
+
+- **Round 36 (21:21 IST):**
 
 - **Head of `main` last reviewed:** `3dd0da0` (0042, solve of 2020-2). **Sound.** Files: only `questions/2020-slot2/` (26 × 4), `passages/2020-slot2/` (4), `checks/2020-slot2/order-pairs.json`, BANK_STATUS. No code, test, study, protected, package or config change.
   - Ran in my copy on `3dd0da0`: types; 176 tests; check.ts 0; check-copy 0; `check-records --paper <y>-<s> --solved` 0 for all 17 papers.
@@ -18,7 +35,6 @@
 - **Next notes:** solve 2019-1 after I read 0047 (copy of 0047; 34 q, 5 passages, 7 typed by round-29 scratch build: find typed by read files with no choices); resend of 0040 when the planning chat mends the design page; the 33 differs of 2021–2024 when the planning chat says yes; 2017/2018 reader mend before their builds.
 - **Open with the owner (unchanged):** 0040 vs design section 1 (21:03); the 33 differs re-read (20:58); explanations fetch (recommend no). from-owner.md unchanged since 19:33 IST.
 
-## Earlier rounds
 
 - **Round 35:**
 - **Head of `main` last reviewed:** `24ee100` (0041, key of 2020-1). **Sound.** Files: read-keys.ts (mend: lettered sentences A., B. and a lettered typed mark, only on a question with no choices; words beside a one-letter mark must match the sentence it names, words beside an order → no key), tests (keys.test.ts +4, keys_made_up.ts), key file 2020-slot1, 23 metadata.json of 2020-1, compare file, BANK_STATUS. No protected, package, config, fetch.ts, .gitignore, passages or study change. Key file: 2iim, official false, only why_none strings >4 words. raw-keys tracked 0.
