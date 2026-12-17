@@ -12,6 +12,8 @@ Nothing yet.
 
 ## Decided for you (yours to overrule)
 
+- **17 Dec 2026, 17:34 IST. A record whose own steps disagree with its answer is marked "not sure".** In CAT 2025 slot 2 q12 (a sentence order) the first solve's two ways both lead to 1423, but it keyed 1432 and marked it sure. The second solve gave 1423. I did not have the answer changed: a disagreement is settled by a person. Note 0012 marks it "not sure", names 1423 and why, and leaves it for a person. It is the plainest of the three for a person to look at.
+
 - **17 Dec 2026, 17:26 IST. A solver may look at one filled record of the sample, for its layout.** The solver of 2025 slot 2 opened one filled question of the sample to see how a record is laid out, not to solve; that question is on another passage. From note 0010 a solver may open the four files of one question of 2025 slot 1 for that, nothing more of another paper, and says which. A second blind solver still opens nothing of the first.
 
 - **17 Dec 2026, 17:10 IST. Who may mark a question "validated".** Note 0007 puts the planning chat's rule of 17 Dec into the check: "validated" only when the solve is sure and a key agrees, or when a person has settled it (a review entry marked "person"). A not-sure question only by a person. Today nothing is validated.
@@ -26,6 +28,13 @@ Nothing yet.
 - **17 Dec 2026, 15:05 IST. The shape of a question's records, for the sample.** Note 0002 builds it as I proposed from the design copy, section 4: one folder for each question (question, solution, structure, metadata) and one for each passage (its text as it was, by code; and our reading of it, in our words). The page's key is kept out of every record until our solve is committed, then filled by code and compared. It is a proposal: the planning chat reads it with the sample paper (CAT 2025 slot 1) and may change it.
 
 ## Taken in (no question)
+
+- **17 Dec 2026, 17:34 IST. The second blind solve of CAT 2025 slot 2 is in (note 0009), and checked.** 24 questions: 21 agree, 3 differ (q06, q12, q15). Listed for a person, not settled.
+  - **q12** is a slip, not a reading: see "Decided for you". From the next solve on, a solver checks each typed order against its own steps before it commits.
+  - **q06** (a summary): first solve 1, not sure; second 4, sure. I first read 1; on a second read I lean to 4 (choice 1 misstates who got the small sum). Not sure.
+  - **q15** (which thing the passage's account fits least): first 4, second 1, both not sure. I am torn too.
+  - Not sure in either solve: 9 of 24. So far: slot 1, 1 of 24 differ; slot 2, 3 of 24. The third paper (0010, 0011) is running; I bring the rate on three papers when it is in.
+  - 108 tests and all checks pass; nothing fetched; no record changed.
 
 - **17 Dec 2026, 17:26 IST. CAT 2025 slot 2 is solved (note 0008) and checked by my read.** 24 questions: 18 sure, 6 not sure (a quarter, the most allowed); each not sure names its rival and the case for it. The page marks a key for 1 question; it agrees with ours. Answers spread 4, 4, 6, 6 over choices 1 to 4. I solved 8 sure questions myself first: I agree with all 8. Of the 6 not sure, I would not settle any either. 108 tests and all checks pass; nothing fetched. Its second blind solve (0009) is running. Sent: 0010 (solve of 2025 slot 3) and 0011 (its second blind solve, the last paper solved twice).
 

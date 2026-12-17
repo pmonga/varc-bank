@@ -136,3 +136,18 @@ One short entry for each round, newest last.
   - The solver opened one filled slot-1 question for layout, against rule 3, and says so. Decided, the owner's to overrule: allowed from 0010, one question, for layout only, named. In `for-owner.md`.
 - Sent 0010 (solve of 2025 slot 3) and 0011 (its second blind solve, the last).
 - Queue: 0009 (running), 0010, 0011.
+
+## Round 10 — Thu 17 Dec 2026, 17:30–17:36 IST
+
+- New: report on 0009. Agent now on 0010; 0011 queued.
+- **Merge reviewed: `3f4dd65` (0009). Sound.**
+  - Files: only `checks/2025-slot2/{second-solve,compare}.json` and `BANK_STATUS.md`. No protected file, no code, no package file, nothing in `past_papers/`, `questions/`, `passages/`, `study/`.
+  - Order: second solve `2b81e4e` alone, then compare `25f91d8`, then status `8a905b2`.
+  - Ran in my copy: `npm run types` passes; `npm test` 108 pass; `check.ts` 0; `check-records --paper 2025-2 --solved` 0; `--paper 2025-1 --solved` 0; `compare --paper 2025-2` 0, tree clean after. Secrets: none in the diff. `BANK_STATUS.md`: counts only.
+  - The report's blindness account read: it opened slot 1's second solve and questions for shape only (allowed), ran `copiedRuns` on its draft printing field names only. Fine.
+  - The 3 differences read by me: q12 — the 0008 record's two ways both lead to 1423 but it keys 1432, sure, and lists 1423 as wrong: a slip of keying, not a reading; I read 1423. q06 — I now lean 4 (choice 1 misstates who got the small sum), not sure; round 9 I read 1. q15 — torn.
+- Not stopped: 3 of 24 differ, but one is a slip; the readings that differ are 2 of 24; not sure 6 of 24 in the first solve (the planning chat's line is more than a quarter).
+- Decided, the owner's to overrule: a record whose own steps disagree with its answer is marked not sure, rival named, answer unchanged, for a person. In `for-owner.md`.
+- Sent 0012 (q12 marked not sure; q01 slot 1 doubt adds 2143; `keyed()` temp folders). It waits for 0010 and 0011 to merge.
+- From 0013, every solve note: check each typed key against the solver's own pairs before committing.
+- Queue: 0010 (running), 0011, 0012.
