@@ -856,3 +856,9 @@ One short entry for each round, newest last.
 
 - New: the report on 0088 (merge `a33cbc8`, reviewed by its diff in round 73). Read whole: sound; counts 30 / 39 / 7 as mine; tests 240 -> 246, fail-first; its two "not quite as worded" points (one reader-test line, a short page subsection) were in the diff I read and are accepted. `main` unchanged since. No new owner entry. Agent on 0089 since 02:42 IST.
 - No note sent. Queue: 0089 (running), 0090.
+
+## Round 75 — Fri 18 Dec 2026, 02:56–02:58 IST
+
+- New: the report on 0089 (merge `01845e5`, the learning-note sample of `S-locate-and-read`). Read whole; diff only the check, its tests, the note, BANK_STATUS. Ran types 0, 278 tests (246 + 32), check-notes 0, check.ts 0, check-copy 0, lists 0, for-a-person 0, check-records --solved 0 for all 24. Rule-4 ids re-derived by code: same 13. Eight-words over `study/` incl. notes: 0. Answered all 3 examples and the try blind first: agree on all 4. Sound.
+- To the planning chat (for-owner Open, 02:58): does the note's shape stand; my yes, with examples nearer CAT grade and mistakes covering a misread stem. One small slip noted for the next batch.
+- No note sent: after 0090 (running since 02:51) the agent waits on the lists and the shape. No new owner entry.

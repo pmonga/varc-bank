@@ -1,5 +1,21 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 02:58 IST, round 75.
+
+- **Head of `main` last reviewed:** `01845e5` (0089, the learning-note sample). **Sound.**
+  - Diff from `a33cbc8`: `scripts/bank/check-notes.ts` (reads files only, no fetch), `tests/check-notes.test.ts` (32 new) + `tests/notes_made_up.ts`, `study/notes/S-locate-and-read.json`, BANK_STATUS. No skip/only/todo, no address, no secret, no record/list/package/protected change.
+  - Ran in my copy on `01845e5`: types 0; 278 tests; check-notes 0; check.ts 0; check-copy 0; lists --check 0; for-a-person --check 0; check-records --solved 0 for all 24 papers.
+  - Rule-4 ids: my count 287 any / 241 first way; every 20th from the 1st = the same 13 ids (`python3 -I ~/scratch-varc/r75/ids.py` from bank root). Eight-words over all of `study/` incl. notes (`~/scratch-varc/r75/eight.py`): 0. No past passage on its four subjects (salt in 2 passages in passing only).
+  - Read whole, answered blind first: ex1 2, ex2 3, ex3 1, try 4: all as the note. Findings for the planning chat (for-owner 02:58): examples well below CAT grade; mistakes should cover a misread stem; slip: mistake "borrows a word" (fault twist) points to ex3 choice 4 whose line says "outside the text".
+- **Queue (round 75):** 0090 (running since 02:51 IST: the two page mends). Nothing after it.
+- **On 0090:** diff only the page, `tests/for-the-reader.test.ts`, BANK_STATUS; page states 198 (or the count) and 2019-2 for the 6; section 8 says the shape stands (from-owner 17 Dec); test fails first; no record change.
+- **Next notes:** after 0090 the agent stands idle until the planning chat decides the lists (02:36) and the note shape (02:58). When the lists decision lands: note mending records to decided ids (139 if as proposed) and skills.md/knowledge.md. When the shape stands: learning notes in batches (a few skills a note), with whatever changes it rules; mend the 0089 slip in the first batch. BANK_STATUS double 0039 line (low). Any future fetch note's gate names check-copy.
+- **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
+- **Open with the owner:** the lists (02:36 IST); the learning-note shape (02:58 IST).
+
+## Earlier rounds
+
+- **Round 74 (02:51 IST):**
 **Written:** Fri 18 Dec 2026, 02:51 IST, round 74.
 
 - **Head of `main` last reviewed:** `a33cbc8` (0088). **0087 (`eb68882`) sound; 0088 sound, its report read whole in round 74** (counts 30/39/7, 76 all solved; tests 240->246 fail-first; its two "not quite as worded" points, one reader-test line and a short page subsection, were in the diff I read in round 73: accepted, they make the test stricter).
@@ -15,7 +31,6 @@
 - **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
 - **Open with the owner:** the lists (02:36 IST).
 
-## Earlier rounds
 
 - **Round 72 (02:38 IST):**
 **Written:** Fri 18 Dec 2026, 02:38 IST, round 72.

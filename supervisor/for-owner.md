@@ -230,6 +230,12 @@ Nothing.
 
 ## Open
 
+- **18 Dec 2026, 02:58 IST. Does the shape of the learning note stand (the sample, note 0089)?** File: `study/notes/S-locate-and-read.json`. Merged and checked: all checks pass (278 tests, up 32); a new check by code (`check-notes.ts`) holds every note to the shape.
+  - **What it holds:** the idea (5 lines); what she must know (2 knowledge entries); 3 worked examples, easiest first; 6 usual mistakes drawn from 13 of our past records (every twentieth, by rule; I checked the ids); one to try, its answer kept apart. Passages are our own (177 to 190 words; couriers, salt pans, library fines, lichens), none on a past passage's subject, no eight words of the bank.
+  - **My read:** I answered all four blind first; I agree with every answer. The same five steps run through each example. Sound.
+  - **What I would do:** accept the shape, with two changes for the next notes: (1) the examples are well below CAT grade (the wrong choices are easy to strike); the last example should carry one close wrong choice, as a real paper does; (2) let "the usual mistakes" cover a misread question too, not only a wrong choice (the agent asks this; one of its six is about an EXCEPT question). One small slip, mended with the next batch: one mistake names a fault its example's line does not.
+  - **What waits on it:** every other learning note. After 0090 the agent stands idle until this and the lists (02:36 IST) are decided.
+
 - **18 Dec 2026, 02:36 IST. Do the lists stand as proposed (note 0086)?** Files: `study/kinds.md`, `study/modules.md`, `study/lists-proposal.md`.
   - **What I would do:** accept them, with one change: keep `S-judge-summary` only if the same rule that merges the sentence skills does not apply to it (66 of its 73 uses are the summary kind). I would keep it; it is also how she tests a main-idea choice.
   - Also yes to: `S-eliminate` as a habit, the `S-build-paragraph` merge, dropping `K-ethics-terms` and `complete-paragraph`. `author-agrees` stays its own kind inside the inference module (it keeps its own share by year).
