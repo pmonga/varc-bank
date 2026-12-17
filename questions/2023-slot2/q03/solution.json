@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "carry the author's view to the new case",
+      "steps": [
+        "The author holds that the historian's work is choosing and interpreting facts; dates and places are only a precondition.",
+        "He adds that the battle matters only because historians judge it a major event.",
+        "So his book would weigh why the battle happened and why it mattered.",
+        "Choice 1, the social, political and economic causes, is interpretation of that kind. Choose 1."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the fact-gathering choices",
+      "steps": [
+        "2: a timeline of events is the accuracy the author calls a mere precondition.",
+        "3: drawing facts from records is the common-sense view he attacks.",
+        "4: it joins interpretation to the helper sciences, which he ties to basic facts, not to interpretation.",
+        "1 is left. Choose 1."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "A timeline stays with dates and sequence, the necessary but lesser part of the work."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Getting facts out of records is the common-sense method the author argues against."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The helper sciences supply basic facts; the author does not rest interpretation on them, so the choice mixes two things."
+    }
+  ],
+  "check": "The author's case is that selection and reading give facts their weight; only 1 goes past fixing facts to explaining them.",
+  "sure": "sure",
   "doubt": null
 }

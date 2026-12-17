@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "go to both mentions",
+      "steps": [
+        "The author names the forum's elite in paragraph 4, where greed is called liberalism's chief enemy.",
+        "Paragraph 1 adds the picture of private jets flown in to talk of a shared future.",
+        "People who speak for shared values while heaping up perks show hypocrisy. Choose 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-read-tone"
+      ],
+      "knowledge": [
+        "K-tone-words",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the rest",
+      "steps": [
+        "1: no forecast is made about a return of older liberalism.",
+        "2: who controls the debate, and shelter from hardship, are not raised.",
+        "4: the passage mocks the elite's talk of a shared future; it does not credit liberalism with it.",
+        "3 is left. Choose 3."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage makes no forecast about a return of older liberalism."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Who leads the debate, and shelter from hardship, are not raised."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage mocks the elite's talk of a shared future; it does not say liberalism stirred such interest."
+    }
+  ],
+  "check": "Greed among those who gather to discuss the common good is the point both mentions make.",
+  "sure": "sure",
   "doubt": null
 }

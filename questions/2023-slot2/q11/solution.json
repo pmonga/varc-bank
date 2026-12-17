@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the turn against the aim",
+      "steps": [
+        "Thrifting is taken up to help the planet.",
+        "Paragraph 5 shows worn second-hand clothes shed more fibres and pollute the water.",
+        "A step meant to help that brings its own harm is ironic. Choose 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the rest",
+      "steps": [
+        "2: cost to retailers is the luxury brands' worry, not a feature of thrifting.",
+        "3: cheap luxury is not in the passage, and it would be no reversal.",
+        "4: an anti-consumer stance fits thrifting; it does not turn against it.",
+        "1 is left. Choose 1."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Cost is spoken of for recycling by luxury brands, not for thrifting."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage never says thrifting sells luxury cheaply, and that would be no reversal."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Holding an anti-consumer view would fit thrifting, not undercut it."
+    }
+  ],
+  "check": "Irony needs an outcome against the aim; only 1 sets a green aim against a green harm.",
+  "sure": "sure",
   "doubt": null
 }

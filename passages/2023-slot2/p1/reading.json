@@ -1,6 +1,25 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Whether history is a store of fixed facts waiting to be found, or what historians make by choosing and reading facts.",
+  "kind_of_writing": "An argumentative essay on the method of history (historiography).",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Sets out the view the author will attack: the positivists' worship of facts, history as a body of settled facts found in records, a scholar's hard core against soft interpretation (with the author's aside that the soft part is worth more), and a newspaperman's motto that facts are sacred."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Asks what a historical fact is and makes a first point: basic facts of date and place are not the historian's main concern; getting them right is a precondition, like sound materials for a builder, and helper disciplines such as archaeology supply them."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Makes the second point: which facts count is the historian's prior choice; selecting and ordering facts shapes opinion; facts speak only when called; a famous battle matters because historians judge it so; history is selective, and the belief in an objective core of facts is a stubborn fallacy."
+    }
+  ],
+  "tone": "Critical and assured, with dry irony toward the common-sense view."
 }

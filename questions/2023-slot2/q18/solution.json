@@ -1,8 +1,47 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4312",
+  "ways": [
+    {
+      "name": "opener, then the pairs",
+      "steps": [
+        "4 opens: it states the Western stance the rest answer.",
+        "3 opens with However and their views, which point back to 4's Western concepts.",
+        "1 names this theme, the clash of 4 and 3, and brings in the novel.",
+        "2 names the novel's author and how he casts the clash, so it follows 1: 4312."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "test the rival",
+      "steps": [
+        "Try 4123: this theme in 1 would point only to a one-sided claim, and However in 3 would sit far from the plural concepts it answers.",
+        "Try 4312: the rebuttal follows the claim, the theme is the clash, and the author's handling closes.",
+        "Keep 4312."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4123",
+      "why_wrong": "It leaves this theme in 1 pointing to a one-sided claim, and puts the rebuttal far from the plural concepts it answers."
+    }
+  ],
+  "check": "4312 reads as claim, rebuttal, a work that voices the clash, and its author's handling of it.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Where a sentence pushing the record of kissing a thousand years back fits.",
+  "kind": "place-sentence",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The question's own paragraph: an earlier claim of kissing in South Asia, a new claim of kissing in Mesopotamia a thousand years before, then the clay tablets that show it."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Do the arithmetic of the two dates; the sentence must follow the earlier one.",
+  "ways": [
+    "follow the dates",
+    "test each gap"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Gap 3 is near the ancient writing that is the evidence."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Gap 4 follows the clear examples on the tablets."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Gap 1 follows the first date, and a hurried reader may take choice 3's place for gap 1's number or the reverse."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

@@ -1,6 +1,37 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Netflix's growth in Europe, and whether it threatens European culture or helps bind Europe together.",
+  "kind_of_writing": "Journalistic commentary on business and culture, of the magazine kind.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Opens with the idea that Europe's shared language is translation, and likens Netflix's dubbing and subtitling to the EU's own translators."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Gives the economics: American viewers now accept foreign shows, a French series became a world hit, the American share of Netflix's own shows fell from three quarters to half, and it makes more in Europe than big national broadcasters."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Sets limits: comedy travels badly while crime puzzles and bloody history travel well, some countries' shows export poorly, and national broadcasters still hold most viewing in an ageing continent."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Gives the fear in Brussels and national capitals of Netflix as a cultural ruler, grants that its shows can feel placeless and that big decisions stay in America."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Answers that the fear is misplaced: American firms often help Europe integrate, through translation and social media, and shared shows give Europeans something in common, which a union of currency and aid needs; it ends with a wry line on fictional wars beating real ones."
+    }
+  ],
+  "tone": "Brisk and wry, mildly contrarian, warm toward Netflix's role."
 }

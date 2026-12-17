@@ -1,8 +1,47 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "4213",
+  "ways": [
+    {
+      "name": "opener, then the pairs",
+      "steps": [
+        "4 opens: it calls consciousness an emergent property, which the rest explain.",
+        "2 follows 4: it takes up emergence and states the rule that the whole has what the parts lack.",
+        "1 applies the rule: no single neuron, as no single ant, holds a complex trait.",
+        "3 opens on Nonetheless and must follow the negative in 1: together the neurons give rise to emotions: 4213."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "test the rival",
+      "steps": [
+        "Try 4132: the ants come before any rule is stated, and 2 closes by stepping back to what experts agree.",
+        "Try 4213: the rule, then the case, then the turn to what the whole achieves.",
+        "Keep 4213, the run from general to case."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4132",
+      "why_wrong": "It puts the general rule last, after the neuron case has already shown it, so the paragraph ends by stepping back."
+    }
+  ],
+  "check": "4213 reads as claim, rule, the case of single neurons, and what they do together.",
+  "sure": "not sure",
+  "doubt": "The rival is 4132. The ant picture can follow the opener at once as the first image of emergence, 1 and 3 still sit together, and 2 can close by saying that, though the mechanism is unknown, experts agree on the principle. Our order rests on 2 taking up the word emergence from 4 and stating the rule before the case."
 }

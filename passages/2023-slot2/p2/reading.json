@@ -1,6 +1,43 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Whether buying second-hand clothes really answers the harm done by fast fashion.",
+  "kind_of_writing": "A journalistic feature with an opinion, on fashion and the environment.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Introduces a charity's campaign for second-hand shopping over cheap fast-fashion brands, and says casual online buyers feed an industry that burns much energy."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Gives the scale of clothing waste in Britain and its harm: burning releases gases, dyes and toxins leak into soil and water, and a scientist warns the harm reaches our food."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Presents second-hand buying as the usual answer: resale is growing, a figure shows the saving, and thrifting has become fashionable, with vintage shops all over London."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Turns with irony: buyers feel both stylish and green, but do they ask whether their thrifting actually helps?"
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Gives the snag: a study finds older garments shed more microfibres that reach rivers and seas; the advice is to buy well-made pieces that shed less and last longer."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Explains why resale firms lag in Britain: luxury brands do not want their stock sold cheaply, many young buyers think only new goods are normal, and an industry figure says brands will put their name first unless recycling pays."
+    }
+  ],
+  "tone": "Sceptical and lightly ironic, concerned for the environment."
 }

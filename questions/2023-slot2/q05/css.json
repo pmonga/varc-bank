@@ -1,19 +1,41 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of five sentences on book bans does not belong.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The five sentences of the question: an earlier ban of a fantasy novel, a remark that it foreshadowed later censorship, a present surge, a count of challenges, and a general claim about silencing authors."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Pair the two sentences on the same novel, then link the present surge to its count.",
+  "ways": [
+    "chain the facts, find the one left over",
+    "find the theme"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Its talk of moral or religious censorship sounds general, like 2."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Now, with no earlier time named, can look loose."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "One novel can look like a side example."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "A bare count can look as though it could stand anywhere."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

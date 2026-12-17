@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which finding would weaken the conclusion of the last paragraph.",
+  "kind": "strengthen-weaken",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "Paragraph 5 concludes that streamers, by sending the same shows into homes across Europe, give Europeans something in common."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "State the conclusion in a line: the same shows, watched across borders, bind Europe.",
+  "ways": [
+    "state the conclusion, then find what breaks it",
+    "strike out the rest"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Losing ground sounds bad for Netflix's role."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Hits from France are in the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It shows audiences split, which seems to deny a common culture."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

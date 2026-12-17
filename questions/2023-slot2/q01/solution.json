@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "go to the line, then match",
+      "steps": [
+        "Find archaeology by name: paragraph 2 lists it among the helper disciplines.",
+        "Read around it: the historian may lean on these for basic details such as a battle's date and place.",
+        "The author calls getting such details right a precondition of the work, a matter of accuracy.",
+        "Choice 2 says archaeology helps fix factual accuracy. Choose 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out the rest",
+      "steps": [
+        "1: the passage says nothing of finding the oldest civilisations.",
+        "3: the author says accuracy is not the historian's essential function, so the helpers do not serve the primary duty.",
+        "4: interpreting is the historian's own work; the helpers only supply basic facts.",
+        "2 is left. Choose 2."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage never ties archaeology to locating early civilisations; that is outside knowledge."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The author says accuracy is a necessary condition, not the historian's essential function."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The helper sciences supply basic facts; interpretation is the historian's own task in the passage."
+    }
+  ],
+  "check": "Paragraph 2 ties the helper sciences to getting dates and places right, which is accuracy and nothing more.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What archaeology does for the historian, by the passage.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "The second paragraph puts archaeology among helper disciplines a historian may lean on for basic details of date and place, which the author treats as a matter of accuracy only."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Find archaeology by name; it sits in a list at the end of paragraph 2.",
+  "ways": [
+    "go to the line, then match",
+    "strike out the rest"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is what archaeology does in general, outside the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Helpers seem to serve the main job, and accuracy sounds like a duty."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Interpretation is the passage's theme, so the word draws the eye."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

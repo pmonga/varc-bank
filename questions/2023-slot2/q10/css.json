@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What slow fashion, the opposite of fast fashion, would most likely mean.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "Paragraph 5 advises well-made pieces, which shed fewer fibres and wear well, unlike the quick, wasteful turnover of the opening paragraphs."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Ask what the opposite of quick turnover is, then find the passage's advice.",
+  "ways": [
+    "from the passage's own advice",
+    "strike out the rest"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It echoes a harm named in paragraph 2."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Vintage shops are the passage's main alternative to fast brands."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Fibre shedding is the passage's main worry about second-hand clothes."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

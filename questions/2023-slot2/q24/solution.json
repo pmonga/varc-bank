@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "follow the dates",
+      "steps": [
+        "The sentence says probably much earlier and moves the record of kissing back a thousand years.",
+        "The paragraph's dates: 3,500 years ago for South Asia, then 4,500 years ago for Mesopotamia, a thousand apart.",
+        "So it follows the Mesopotamian claim, at gap 2.",
+        "Gap 2 is choice 4. Choose 4."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "test each gap",
+      "steps": [
+        "Gap 1 follows the first date, but nothing earlier has been named yet.",
+        "Gap 3 sits between how people wrote and the tablets that survive.",
+        "Gap 4 follows the romantic examples, and the next line turns to friendship.",
+        "Gap 2 is left; it is choice 4."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Choice 1 is gap 3: the sentence would split the note on writing from the tablets that carry it."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Choice 2 is gap 4: it would come between the romantic examples and the friendship point, far from the date it revises."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Choice 3 is gap 1: nothing earlier has been named there, so much earlier has nothing to compare with."
+    }
+  ],
+  "check": "4,500 less 3,500 is the thousand years the sentence names; it fits only after the Mesopotamian date.",
+  "sure": "sure",
   "doubt": null
 }

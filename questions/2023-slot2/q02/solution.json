@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "turn the stem, then test each",
+      "steps": [
+        "Restate: find the one choice that does not cut against the claim that facts need a historian to give them voice.",
+        "1: a fact whose truth is independent of the historian would speak by itself; it weakens.",
+        "2: facts objective whatever their setting deny that context gives them meaning; it weakens.",
+        "4: if order had no bearing on meaning, arranging facts could not shape opinion; it weakens.",
+        "3: facts that differ from person to person fit the author's view, so it does not weaken. Choose 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "find the one that agrees",
+      "steps": [
+        "Look for the choice that sits with the author rather than against him.",
+        "Only 3 makes a fact depend on who holds it, near the author's view that the historian decides which facts count.",
+        "A choice in line with the claim cannot weaken it. Choose 3."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Truth apart from the historian would let facts speak for themselves, which weakens the claim."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Objective facts untouched by context deny that setting and arrangement give facts their sense."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "If order made no difference to meaning, the author's point about arranging facts would fail."
+    }
+  ],
+  "check": "Three choices make facts stand free of the one who presents them; only 3 makes them depend on a viewpoint.",
+  "sure": "sure",
   "doubt": null
 }

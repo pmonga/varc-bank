@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The best summary of a short passage on imagining how the past could have gone.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The question's own paragraph: people imagine other pasts for many reasons, which it lists, and the ability develops in childhood and aids reasoning about others' beliefs."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Name the passage's two halves before reading the choices.",
+  "ways": [
+    "the two parts, then test",
+    "strike out the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Preparing for the future is in the passage."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Its first half matches the passage's opening."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "False beliefs is the passage's closing idea."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

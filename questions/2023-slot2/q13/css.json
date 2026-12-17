@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which claim about Netflix in Europe the passage does not support.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "Paragraph 2 gives the hit and the falling American share; paragraph 3 says national broadcasters still dominate viewing; paragraph 4 says decisions stay with American executives."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Turn the EXCEPT and check each choice against its paragraph.",
+  "ways": [
+    "turn the stem, then test each",
+    "spot the overstatement"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Potential sounds like a hedge the passage may not make."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It narrows the passage's overall figure to the EU, a detail the passage does not state."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Dominate seems too strong for a market where streaming is growing."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 5,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

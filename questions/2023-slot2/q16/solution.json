@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "state the conclusion, then find what breaks it",
+      "steps": [
+        "The final paragraph concludes that streamers send the same shows across the continent, giving Europeans a shared culture.",
+        "That needs people in different countries to watch the same shows.",
+        "Wide variance in viewing from country to country means they do not. Choose 1."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "strike out the rest",
+      "steps": [
+        "2: the claim names Netflix and its fellows, so share moving among them leaves it.",
+        "3: viewers in North America are outside the claim.",
+        "4: tastes split by age within each country, not between countries.",
+        "1 is left. Choose 1."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The claim covers Netflix and other streamers together, so share moving among them does not touch it."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Popularity in North America says nothing about a culture shared within Europe."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "A split by age runs inside every country, so shows can still cross borders."
+    }
+  ],
+  "check": "The conclusion is about common viewing across borders; only 1 shows viewing differs by border.",
+  "sure": "sure",
   "doubt": null
 }

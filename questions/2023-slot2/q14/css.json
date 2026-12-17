@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "How the author sees Netflix's rise in Europe.",
+  "kind": "author-agrees",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 4 gives the officials' fear of cultural rule; paragraph 5 answers it, casting American firms, Netflix among them, as aids to European integration."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Find where the author speaks for himself: the turn at the start of paragraph 5.",
+  "ways": [
+    "read the author's turn",
+    "author or others"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Netflix plainly supplies entertainment."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "A whole paragraph sets out the threat."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The passage talks of economics and of rivals taking Europe's share."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }
