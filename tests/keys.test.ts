@@ -10,7 +10,7 @@ import { afterEach, describe, expect, it } from "vitest";
 import { BAR, MARGIN, matchPaper, readKeyPage, readKeys, type Ours } from "../scripts/pastpapers/read-keys.js";
 import { copyCheck } from "../scripts/pastpapers/check-copy.js";
 import { DIRECTION, PARAS, SLOT, YEAR, fresh, solved } from "./bank_made_up.js";
-import { EXPLANATION, EXPLANATION_WORDS, HEADING, SOUND_PAGE, THEIR_Q1, THEIR_Q2, THEIR_Q3, THEIR_Q4, THEIR_Q5, page, type MadeUpQuestion } from "./keys_made_up.js";
+import { EXPLANATION, EXPLANATION_WORDS, HEADING, LETTERED_Q3, LETTERED_Q4, SOUND_PAGE, THEIR_Q1, THEIR_Q2, THEIR_Q3, THEIR_Q4, THEIR_Q5, page, type MadeUpQuestion } from "./keys_made_up.js";
 
 const made: string[] = [];
 afterEach(() => { for (const root of made.splice(0)) rmSync(root, { recursive: true, force: true }); });
@@ -313,5 +313,43 @@ describe("the copy check (note 0028)", () => {
     const r = copyCheck(root);
     expect(r.code).toBe(0);
     expect(r.message).toMatch(/no kept key pages/);
+  });
+
+});
+
+describe("lettered typed questions on the key page (note 0041)", () => {
+  it("reads lettered sentences (A., B., ...) and a typed mark in letters in a b, as numbers in their order (note 0041)", () => {
+    const p = readKeyPage(page([{ passage: null, questions: [LETTERED_Q3, LETTERED_Q4] }]));
+    expect(p.questions[0].sentences.map((x) => x.number)).toEqual([1, 2, 3, 4]);
+    expect(p.questions[0].sentences[0].text).toBe("Finally the loaves cool on wooden racks near the open window.");
+    expect(p.questions[0].mark).toEqual({ letter: null, typed: "4321", words: "" });
+    expect(p.questions[1].sentences.map((x) => x.number)).toEqual([1, 2, 3, 4, 5]);
+    expect(p.questions[1].mark).toEqual({ letter: null, typed: "1", words: "Fishermen in the town prefer blue boats painted every spring." });
+  });
+
+  it("keys a lettered order and a lettered sentence that does not belong, into our numbering (note 0041)", () => {
+    const root = ready(page([{ passage: PARAS, questions: [THEIR_Q2, THEIR_Q1, THEIR_Q5, LETTERED_Q4, LETTERED_Q3] }]));
+    expect(readKeys({ root, year: YEAR, slot: SLOT }).code).toBe(0);
+    const k = keyFile(root);
+    expect(k.questions[id(3)].key).toBe("2413");
+    expect(k.questions[id(4)].key).toBe("3");
+    expect(k.questions[id(4)].why_none).toBeNull();
+  });
+
+  it("gives no key when the words beside a lettered mark are not the sentence its letter names, or stand beside an order (note 0041)", () => {
+    const q4 = { ...LETTERED_Q4, tip: "<b>B</b><br>Fishermen in the town prefer blue boats painted every spring." };
+    const q3 = { ...LETTERED_Q3, tip: "<b>DCBA</b><br>Finally the loaves cool on wooden racks near the open window." };
+    const root = ready(page([{ passage: PARAS, questions: [THEIR_Q2, THEIR_Q1, THEIR_Q5, q4, q3] }]));
+    expect(readKeys({ root, year: YEAR, slot: SLOT }).code).toBe(0);
+    const k = keyFile(root);
+    expect(k.questions[id(4)].key).toBeNull();
+    expect(k.questions[id(4)].why_none).toMatch(/words/);
+    expect(k.questions[id(3)].key).toBeNull();
+    expect(k.questions[id(3)].why_none).toMatch(/words/);
+  });
+
+  it("a bare letter in a b is no mark on a question with choices (note 0041)", () => {
+    const p = readKeyPage(page([{ passage: null, questions: [{ ...THEIR_Q1, tip: "<b>D</b>" }] }]));
+    expect(p.questions[0].mark).toBeNull();
   });
 });
