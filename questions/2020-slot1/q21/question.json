@@ -1,0 +1,30 @@
+{
+  "id": "2020-s1-q21",
+  "year": 2020,
+  "slot": 1,
+  "number": 21,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. Man has used poisons for assassination purposes ever since the dawn of civilization, against individual enemies but also occasionally against armies.\n2. These dangers were soon recognized, and resulted in two international declarations—in 1874 in Brussels and in 1899 in The Hague—that prohibited the use of poisoned weapons.\n3. The foundation of microbiology by Louis Pasteur and Robert Koch offered new prospects for those interested in biological weapons because it allowed agents to be chosen and designed on a rational basis.\n4. Though treaties were all made in good faith, they contained no means of control, and so fail",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Man has used poisons for assassination purposes ever since the dawn of civilization, against individual enemies but also occasionally against armies."
+    },
+    {
+      "number": 2,
+      "text": "These dangers were soon recognized, and resulted in two international declarations—in 1874 in Brussels and in 1899 in The Hague—that prohibited the use of poisoned weapons."
+    },
+    {
+      "number": 3,
+      "text": "The foundation of microbiology by Louis Pasteur and Robert Koch offered new prospects for those interested in biological weapons because it allowed agents to be chosen and designed on a rational basis."
+    },
+    {
+      "number": 4,
+      "text": "Though treaties were all made in good faith, they contained no means of control, and so fail"
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2020/slot1/varc/q021.json"
+}

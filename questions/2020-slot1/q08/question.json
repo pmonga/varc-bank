@@ -1,0 +1,30 @@
+{
+  "id": "2020-s1-q08",
+  "year": 2020,
+  "slot": 1,
+  "number": 8,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Inferring from the passage, the author could be most supportive of which one of the following practices?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The availability of language software that will standardise the rules of grammar as an aid to writers."
+    },
+    {
+      "id": "2",
+      "text": "A campaign demanding that a writer’s creative license should allow the breaking of grammatical rules."
+    },
+    {
+      "id": "3",
+      "text": "A Creative Writing course that focuses on how to avoid the use of rhetoric."
+    },
+    {
+      "id": "4",
+      "text": "The critique of standardised rules of punctuation and capitalisation."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s1-p1",
+  "from": "past_papers/read/cracku/2020/slot1/varc/q008.json"
+}

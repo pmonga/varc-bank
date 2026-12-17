@@ -1,0 +1,30 @@
+{
+  "id": "2020-s1-q01",
+  "year": 2020,
+  "slot": 1,
+  "number": 1,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nAs Soviet power declined, the world became to some extent multipolar, and Europe strove to define an independent identity. What a journey Europe has undertaken to reach this point. It had in every century changed its internal structure and invented new ways of thinking about the nature of international order. Now at the culmination of an era, Europe, in order to participate in it, felt obliged to set aside the political mechanisms through which it had conducted its affairs for three and a half centuries. Impelled also by the desire to cushion the emergent unification of Germany, the new European Union established a common currency in 2002 and a formal political structure in 2004. It proclaimed a Europe united, whole, and free, adjusting its differences by peaceful mechanisms.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Europe has consistently changed in keeping with the changing world order and that has culminated in a united Europe."
+    },
+    {
+      "id": "2",
+      "text": "The establishment of a formal political structure in Europe was hastened by the unification of Germany and the emergence of a multipolar world."
+    },
+    {
+      "id": "3",
+      "text": "Europe has consistently changed its internal structure to successfully adapt to the changing world order."
+    },
+    {
+      "id": "4",
+      "text": "Europe has chosen to lower political and economic heterogeneity, in order to adapt itself to an emerging multi-polar world."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2020/slot1/varc/q001.json"
+}

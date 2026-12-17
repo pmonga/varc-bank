@@ -1,0 +1,30 @@
+{
+  "id": "2020-s1-q15",
+  "year": 2020,
+  "slot": 1,
+  "number": 15,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nFor nearly a century most psychologists have embraced one view of intelligence. Individuals are born with more or less intelligence potential (I.Q.); this potential is heavily influenced by heredity and difficult to alter; experts in measurement can determine a person’s intelligence early in life, currently from paper-and-pencil measures, perhaps eventually from examining the brain in action or even scrutinizing his/her genome. Recently, criticism of this conventional wisdom has mounted. Biologists ask if speaking of a single entity called “intelligence” is coherent and question the validity of measures used to estimate heritability of a trait in humans, who, unlike plants or animals, are not conceived and bred under controlled conditions.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Biologists have questioned the long-standing view that ‘intelligence’ is a single entity and the attempts to estimate it's heritability."
+    },
+    {
+      "id": "2",
+      "text": "Biologists have criticised that conventional wisdom that individuals are born with more or less intelligence potential."
+    },
+    {
+      "id": "3",
+      "text": "Biologists have started questioning psychologists' view of 'intelligence' as a measurable immutable characteristic of an individual."
+    },
+    {
+      "id": "4",
+      "text": "Biologists have questioned the view that ‘intelligence’ is a single entity and the ways in which what is inherited"
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2020/slot1/varc/q015.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2020-s1-q09",
+  "year": 2020,
+  "slot": 1,
+  "number": 9,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "During the Tang period, which one of the following would not be an economically sound decision for a small purchase in the local market that is worth one-eighth of a bolt of cloth?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Making the payment with the appropriate weight of grain."
+    },
+    {
+      "id": "2",
+      "text": "Paying with a faded bolt of cloth that has approximately the same value."
+    },
+    {
+      "id": "3",
+      "text": "Using coins issued by the government to make the payment."
+    },
+    {
+      "id": "4",
+      "text": "Cutting one-eighth of the fabric from a new bolt to pay the amount."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s1-p2",
+  "from": "past_papers/read/cracku/2020/slot1/varc/q009.json"
+}

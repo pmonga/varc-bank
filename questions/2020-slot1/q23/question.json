@@ -1,0 +1,30 @@
+{
+  "id": "2020-s1-q23",
+  "year": 2020,
+  "slot": 1,
+  "number": 23,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following conditions, if true, could have ensured that male northern elephant seal dialects did not disappear?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Besides Isla Guadalupe, there was one more surviving colony with the same average male call tempo from which no migration took place."
+    },
+    {
+      "id": "2",
+      "text": "The call tempo of individual male seals in host colonies changed to match the average call tempo of immigrant male seals."
+    },
+    {
+      "id": "3",
+      "text": "Besides Isla Guadalupe, there was one more founder colony with the same average male call tempo from which male seals migrated to various other colonies."
+    },
+    {
+      "id": "4",
+      "text": "The call tempo of individual immigrant male seals changed to match the average tempo of resident male seals in the host colony."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s1-p4",
+  "from": "past_papers/read/cracku/2020/slot1/varc/q023.json"
+}

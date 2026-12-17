@@ -1,0 +1,30 @@
+{
+  "id": "2020-s1-q26",
+  "year": 2020,
+  "slot": 1,
+  "number": 26,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. Tensions and sometimes conflict remain an issue in and between the 11 states in South East Asia (Brunei Darussalam, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam).\n2. China’s rise as a regional military power and its claims in the South China Sea have become an increasingly pressing security concern for many South East Asian states.\n3. Since the 1990s, the security environment of South East Asia has seen both continuity and profound changes.\n4. These concerns cause states from outside the region to take an active interest in South East Asian security.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Tensions and sometimes conflict remain an issue in and between the 11 states in South East Asia (Brunei Darussalam, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste and Vietnam)."
+    },
+    {
+      "number": 2,
+      "text": "China’s rise as a regional military power and its claims in the South China Sea have become an increasingly pressing security concern for many South East Asian states."
+    },
+    {
+      "number": 3,
+      "text": "Since the 1990s, the security environment of South East Asia has seen both continuity and profound changes."
+    },
+    {
+      "number": 4,
+      "text": "These concerns cause states from outside the region to take an active interest in South East Asian security."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2020/slot1/varc/q026.json"
+}

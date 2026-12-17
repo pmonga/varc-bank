@@ -1,0 +1,30 @@
+{
+  "id": "2020-s1-q18",
+  "year": 2020,
+  "slot": 1,
+  "number": 18,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following best expresses the similarity between American individualist anarchists and free-market liberals as well as the difference between the former and the latter?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Both prioritise individual autonomy; but the former also emphasise mutual dependence, while the latter do not do so."
+    },
+    {
+      "id": "2",
+      "text": "Both reject the regulatory power of the state; but the former favour a people’s state, while the latter favour state intervention in markets."
+    },
+    {
+      "id": "3",
+      "text": "Both have sophisticated arguments for capitalism; but the former argue for a morally upright capitalism, while the latter argue that the market is the only morality"
+    },
+    {
+      "id": "4",
+      "text": "Both are founded on the moral principles of altruism; but the latter conceive of the market as a force too mystical for the former to comprehend."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s1-p3",
+  "from": "past_papers/read/cracku/2020/slot1/varc/q018.json"
+}

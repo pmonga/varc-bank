@@ -1,0 +1,30 @@
+{
+  "id": "2020-s1-q22",
+  "year": 2020,
+  "slot": 1,
+  "number": 22,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following can be inferred from Le Boeuf’s study as described in the passage EXCEPT that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "male northern elephant seals might not have exhibited dialects had they not become nearly extinct in the nineteenth century."
+    },
+    {
+      "id": "2",
+      "text": "changes in population and migration had no effect on the call pulse rate of individual male northern elephant seals."
+    },
+    {
+      "id": "3",
+      "text": "the influx of new northern elephant seals into Año Nuevo Island would have soon made the call pulse rate of its male seals exceed that of those at Isla Guadalupe."
+    },
+    {
+      "id": "4",
+      "text": "the average call pulse rate of male northern elephant seals at Año Nuevo Island increased from the early 1970s till the disappearance of dialects."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s1-p4",
+  "from": "past_papers/read/cracku/2020/slot1/varc/q022.json"
+}
