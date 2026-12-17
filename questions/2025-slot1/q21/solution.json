@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "list the moves, then match",
+      "steps": [
+        "The run: noise can lead to order, with a warning about tracing apps; complex systems face heavy-tailed events; one tail event raises the odds of more; the market in the pandemic as a case; changing rules explain why.",
+        "Choice 2 carries that run, in order: choose it."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 1 says outcomes follow the bell curve, the opposite of the passage.",
+        "Choice 3 says 'always' and 'invariably' about speculators, from one hedged example.",
+        "Choice 4 says the passage rejects uses in markets, when it uses a market as its example.",
+        "Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage says such outcomes are heavy-tailed, not normal, and that extremes matter."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It turns one hedged example into a rule with 'always' and 'invariably'."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage applies the idea to markets; it does not confine it to hosts and parasites."
+    }
+  ],
+  "check": "Each clause of choice 2 matches a paragraph, in order; each other choice contradicts one.",
+  "sure": "sure",
   "doubt": null
 }

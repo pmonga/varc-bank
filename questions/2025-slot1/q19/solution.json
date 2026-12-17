@@ -1,8 +1,49 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3421",
+  "ways": [
+    {
+      "name": "close, then the fixed pairs",
+      "steps": [
+        "Sentence 1 begins with 'But' and widens to everyone: it closes.",
+        "The 'them' of 4 needs women named before it: 3 then 4.",
+        "The broken taboos of 2 follow the coach's pushing in 4: 4 then 2.",
+        "So 3421."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "follow the story",
+      "steps": [
+        "Pick the opener: 3 sets up the stereotype and names women.",
+        "Follow the story: held back (4), then set free (2).",
+        "Close with the turn to all of us (1): 3421."
+      ],
+      "skills": [
+        "S-order-sentences"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1342",
+      "why_wrong": "A sentence that begins with 'But' and turns to everyone cannot open; it needs the case of women first."
+    },
+    {
+      "choice": "3241",
+      "why_wrong": "Breaking taboos (2) comes before the coaching that breaks them (4), and the 'them' of 4 then points to the wrong place."
+    }
+  ],
+  "check": "3421: women named, then held back, then set free, then the turn to everyone; every link holds.",
+  "sure": "sure",
   "doubt": null
 }

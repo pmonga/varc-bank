@@ -1,6 +1,37 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "How courts of the nineteenth century judged a defendant's state of mind, and how medicine and law came to share that task.",
+  "kind_of_writing": "Historical writing on law and medicine, of a scholarly kind.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "The paper's directions for the questions; not part of the passage's argument."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Opens on how hard it is to know another mind: a leading legal thinker held such judgments to be inferences made through empathy, easy when the accused resembled the judges and shaky when not."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Brings in the doctors of madness: once insanity was thought to need experts, they entered the courtroom, hired by both sides."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Draws a line, blame being a legal idea tied to punishment rather than a medical one, then shows the two fields leaning on each other until neither could do without the other."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Names what bound the two professions (class, race, sex, faith, money, schools) and what split them: where criminal responsibility ends, as the doctors kept widening what counted as madness."
+    }
+  ],
+  "tone": "Measured and analytic, with a quiet critical edge about the judges' bias."
 }

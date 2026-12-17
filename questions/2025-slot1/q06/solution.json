@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "4",
+  "ways": [
+    {
+      "name": "map the two halves, then match",
+      "steps": [
+        "Map the passage: the first long paragraph gives three ways inequality may help growth, with studies showing a short-run gain and a long-run loss; the next gives the larger body of work that finds harm, and the question of the vote and redistribution.",
+        "Ask which choice says only what the passage says.",
+        "Choice 4 reports the three ways and the short-run gain with a long-run cost; it leaves out much of the second half but claims nothing false.",
+        "Each other choice makes a claim the passage does not make: choose 4."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out claims the passage does not make",
+      "steps": [
+        "Choice 1 gives the passage a verdict, that ignoring time horizons is a mistake, which it never gives.",
+        "Choice 2 says the passage ignores topics it in fact discusses.",
+        "Choice 3 says the passage argues that inequality speeds growth, when it reports both sides and leans the other way.",
+        "Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage reports short- and long-run findings but never says that leaving one out is a mistake; the verdict is added."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The passage does discuss schooling, birth rates and redistribution under a wider vote, so it cannot be said to overlook them."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage does not argue that inequality speeds growth; it lays out both sides and says most studies find harm."
+    }
+  ],
+  "check": "Each part of choice 4 has its place in the first long paragraph and nothing in it is contradicted by the second; it is incomplete rather than wrong, while each other choice holds a false claim.",
+  "sure": "not sure",
+  "doubt": "Choice 4 covers only the first half of the passage; a reader who wants the whole may take choice 1, which touches the short- and long-run contrast, though it adds a verdict the passage does not give."
 }

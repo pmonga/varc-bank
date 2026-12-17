@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which finding most supports the claim that one extreme event raises the odds of more.",
+  "kind": "strengthen-weaken",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "The fourth paragraph says once a rare, large event happens, further such events become likelier, citing market swings after a fall and aftershocks."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "State the claim's prediction, then look for that pattern in the data.",
+  "ways": [
+    "state the prediction, find the pattern",
+    "strike out the weakeners"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is set in epidemics, a field the passage uses."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It mentions floods, a kind of extreme event."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It uses earthquakes, the passage's own example."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "far"
     }
   }
 }

@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the passage says a certain kind of nineteenth-century expert was.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "The third paragraph names doctors who studied and treated madness, and gives this term as what they were called."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Find the term in the passage; its sense is given in the same sentence.",
+  "ways": [
+    "go to the term",
+    "strike out the word-play"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It uses the last paragraph's idea of pushing boundaries, which these doctors really did."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Lawyers and doctors both appear in the passage, and the word suggests a foreigner."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The same word-play as 3, with a pairing of professions that the passage does use."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "far"
     }
   }
 }

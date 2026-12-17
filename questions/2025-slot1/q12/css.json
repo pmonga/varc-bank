@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The writer's aim across the passage.",
+  "kind": "main-idea",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3,
+      5
+    ],
+    "in_our_words": "The opening poses two doubts about this music; the next parts answer the first, and the last answers the second."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The two numbered questions at the start, and the last paragraph's naming of the second objection.",
+  "ways": [
+    "follow the two objections",
+    "strike out the part taken for the whole"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The contrast between the older and newer ideas of music fills much of the first paragraph."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The passage is about this kind of music and its new terms."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The serious composer is praised in the fourth paragraph."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

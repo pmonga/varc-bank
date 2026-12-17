@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Where a quoted line about methods fits in a paragraph.",
+  "kind": "place-sentence",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph opens on the sisters keeping their great-grandfather's methods and then shows one instrument made by hand."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Is the sentence a general claim or a detail? A general claim goes before its example.",
+  "ways": [
+    "the general line before its example",
+    "test each gap"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "A quote could seem to close the part on their craft before the family history."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The praise of the old method's tone, just before gap 2, seems to invite a quote about tradition."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A quote could seem to lead into the demand for their work."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

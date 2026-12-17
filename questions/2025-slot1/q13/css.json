@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "How the problem of communication relates to the questions at the start.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "The first paragraph says the newer view brings listeners closer; the next says a barrier of new forms and terms remains and lifts with understanding. (The paper's second paragraph is the record's third.)"
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The linking words at the start of the next paragraph: a problem still remains.",
+  "ways": [
+    "read across the paragraph break",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It repeats the passage's own phrase about a new language of forms."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The second doubt is answered elsewhere, so a reader may think the parts are separate."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It does link the two, as the question asks."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

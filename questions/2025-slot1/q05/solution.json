@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the list it sits in",
+      "steps": [
+        "The word sits in a list of ways an accused person could differ from the officials: illness, sex, race and this word.",
+        "Each other item is a group a person belongs to, so this one should be too.",
+        "The sense that fits is a person's faith or church; the last paragraph even names a shared faith among the officials.",
+        "Choice 1 says so."
+      ],
+      "skills": [
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out the misreadings",
+      "steps": [
+        "Choice 3 misreads an old phrase that means 'by means of'.",
+        "Choice 4 misreads the verb as a blow, where it means 'seemed to'.",
+        "Choice 2 takes the word as a trait claimed in defence, which the list does not support.",
+        "Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-academic-vocabulary"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The list is of ways the accused differed from the officials, not of things claimed in defence; it reads the word in a sense the sentence does not use."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The old phrase means 'by means of'; it is not a form of 'did not', and nothing says a confession was false."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The verb here means 'seemed to' the officials; no blow is described."
+    }
+  ],
+  "check": "Put 'faith' in place of the word: the list reads as four kinds of difference from the officials, and it matches the shared faith named among those men in the last paragraph.",
+  "sure": "sure",
   "doubt": null
 }

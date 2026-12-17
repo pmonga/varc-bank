@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which case shows the reverse of the widening of democracy.",
+  "kind": "meaning-in-context",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "Near the end of the second paragraph, wider democracy is explained as the vote reaching more classes, raising the political weight of poorer voters."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Fix what the process means in the passage: more people with a vote.",
+  "ways": [
+    "say the process, then reverse it",
+    "strike out the mislabels"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It uses a word for rule by a few, which sounds like the opposite."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It uses a word for total control, which also sounds like the opposite."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It ends on rule by one, the clearest opposite, though its acts point the other way."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

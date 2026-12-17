@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read what the three arguments share",
+      "steps": [
+        "Find the three arguments in the first long paragraph: big one-off costs met by rich backers where finance is thin, pay tied to effort, and concentrated share ownership.",
+        "Note the studies cited: a gain in the short and middle run, a loss in the long run.",
+        "So the three are there to show that inequality can help growth under some conditions, for a time.",
+        "Choice 3 says this."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the overreach",
+      "steps": [
+        "Choice 1 says in every period and every economy, which the long-run finding contradicts.",
+        "Choice 2 says mature stock markets may harm investment, which is not said.",
+        "Choice 4 reverses the ownership point.",
+        "Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage limits the gain to the short and middle run and to some settings; 'every period' is too broad."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The passage says that without such markets wealth must be concentrated; it never says mature markets harm investment."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It reverses the third argument: spread ownership slows decisions and invites free riders."
+    }
+  ],
+  "check": "Choice 3's three settings map one to one onto the three arguments, and its short-term limit matches the time limit in the cited studies.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,8 +1,61 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the sentence the rest do not need",
+      "steps": [
+        "Sentence 2 opens with 'But' and coins the term freedom over death, so it needs a sentence before it and must come before any sentence that uses the term as known.",
+        "Sentence 5, on freedom being hard to pin down, is the natural ground for that 'But': 5 then 2.",
+        "Sentence 3 calls legal assisted dying a further step; sentence 1, on how change has already widened this freedom, gives the earlier steps: 1 then 3.",
+        "That gives 5-2-1-3 with every link in place; sentence 4, on how many people back this freedom, uses the term as known and adds a point on opinion that no link needs: 4 is odd."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-unity"
+      ]
+    },
+    {
+      "name": "drop each in turn",
+      "steps": [
+        "Drop 5: the 'But' of 2 has nothing to turn from.",
+        "Drop 2: the term is used without being brought in.",
+        "Drop 1: the 'further step' of 3 has no earlier steps.",
+        "Drop 3: 5-2-1-4 ends on opinion, with no conclusion.",
+        "Dropping 4 leaves the tightest line: 4 is odd."
+      ],
+      "skills": [
+        "S-odd-sentence"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Without it, the 'further step' of sentence 3 has no steps before it."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It coins the key term; without it the term appears unexplained."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It is the paragraph's conclusion, the step the argument builds to."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It sets up the turn in sentence 2; without it, 'But' has nothing to turn from."
+    }
+  ],
+  "check": "5-2-1-3 reads as one line: a caveat, the writer's claim, how far the freedom has come, and the next step; sentence 4 fits nowhere without repeating.",
+  "sure": "not sure",
+  "doubt": "Sentence 5 could be argued as the odd one: it is about freedom in general, and a reader may let 4 open and take the 'But' of 2 as turning from public opinion. We hold 4 out because it uses the term before 2 brings it in."
 }

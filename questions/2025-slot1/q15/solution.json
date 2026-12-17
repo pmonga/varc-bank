@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the contrast in the sentence",
+      "steps": [
+        "In the fourth paragraph the serious composer can reuse old patterns but finds the new medium's magic in exploring languages and forms of a certain kind.",
+        "The phrase is set against the traditional: forms that belong to the medium alone.",
+        "'Particular', special to it, fits."
+      ],
+      "skills": [
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "'Generic' is the reverse.",
+        "'Unaesthetic' clashes with the magic the same sentence speaks of.",
+        "'Indescribable' goes too far: the forms are new, not beyond words, and the paragraph before names their terms.",
+        "Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-context-clues"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It is the reverse: the forms are the medium's own, not common to all."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The same sentence finds the art's magic in these forms, so they are not without beauty."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The forms are new but described; the paragraph before even gives their terms."
+    }
+  ],
+  "check": "Put 'particular to the medium' in the sentence: it holds the contrast with traditional patterns.",
+  "sure": "sure",
   "doubt": null
 }

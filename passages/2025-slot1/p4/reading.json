@@ -1,6 +1,43 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Traits of complex systems: order out of noise, heavy-tailed risks, and rules that change.",
+  "kind_of_writing": "A popular science essay on complexity, with hints for policy.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "The paper's directions for the questions; not part of the passage's argument."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Says complex systems bear on global problems; shows randomness producing order in fish; warns that tracing apps might raise the very contact they aim to cut."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Contrasts bell-curve events with the heavy-tailed events of settings driven by contagion, where extremes are still rare but larger and more common than expected."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Adds that one tail event makes more of them likelier, naming these second-order tail events."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Notes that tail events grow out of cascades, with the market's crash and rebound early in the pandemic as a case, in part linked to former sports bettors."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Explains why: a first event changes costs and rules, a case of nonstationarity, also seen in hosts and parasites evolving against each other."
+    }
+  ],
+  "tone": "Explanatory and cautionary."
 }

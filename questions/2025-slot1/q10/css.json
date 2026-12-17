@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The summary that best keeps the essence of a short text.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The text sets respectful borrowing against wrongful borrowing, lists the harms of the latter, and closes by stressing that the harm reaches into society."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Find the sentence the writer marks as essential: it is the last.",
+  "ways": [
+    "find the point the text builds to",
+    "strike out, then weigh the last two"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It uses the words respect and context, which the text uses."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It opens on the global world the text names."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It repeats the most vivid parts of the middle, the thin line and the harms."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "very near"
     }
   }
 }

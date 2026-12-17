@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "test the strong word first",
+      "steps": [
+        "EXCEPT: find the choice the passage does not support.",
+        "Choice 4 says the passage puts the market's rebound solely on former sports bettors; the passage says only some of it may be due to them.",
+        "'Solely' and 'overriding' overstate it: choose 4."
+      ],
+      "skills": [
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "check each choice against its paragraph",
+      "steps": [
+        "Choice 1 against the bank runs, the buying sprees and the fish case of patterns nobody aimed at: supported.",
+        "Choice 2 against the paragraph on rules changing after a first tail event: supported.",
+        "Choice 3 against the paragraph on heavy tails: supported.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Supported: the passage ties contagion to bank runs and buying sprees and shows local choices making patterns nobody aimed at."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Supported: a first tail event changes the rules and raises the odds of more."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Supported: heavy tails make extremes more frequent and larger than the bell curve predicts."
+    }
+  ],
+  "check": "The fifth paragraph hedges twice (only some of the swing, and only possibly), the opposite of 'solely' and 'overriding'.",
+  "sure": "sure",
   "doubt": null
 }

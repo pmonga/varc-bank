@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "state the prediction, find the pattern",
+      "steps": [
+        "The claim: after a first extreme event, more extreme events become likelier.",
+        "Evidence that strengthens it shows extremes clustering after a first one.",
+        "Choice 3: after a crash, extreme days come far more often for weeks: it fits."
+      ],
+      "skills": [
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "strike out the weakeners",
+      "steps": [
+        "Choices 1 and 4 show a return to normal after a first event: they weaken the claim.",
+        "Choice 2 shows no heavy tails and no first event at all: off the point.",
+        "Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It shows later outbreaks back at their usual level, with no rise in extremes after the first: it weakens the claim."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It is about thin-tailed data with no first event and no later ones; it does not bear on the claim, and leans against heavy tails."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It shows activity back to normal within hours, the opposite of aftershocks: it weakens the claim."
+    }
+  ],
+  "check": "Only choice 3 shows the predicted pattern: a first extreme event followed by more extremes than usual.",
+  "sure": "sure",
   "doubt": null
 }

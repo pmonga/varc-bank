@@ -1,19 +1,40 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which group of ideas is closest to the passage's concerns.",
+  "kind": "main-idea",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "The passage runs from judging a mind in court, to doctors of madness entering the courtroom, to blame as a legal idea tied to punishment, to the two professions' shared ground and disputes."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Say the passage's theme in a few words before reading the sets.",
+  "ways": [
+    "name the theme first",
+    "find the stray item in each set"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Empathy is a word the second paragraph uses about judging a mind."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Judgement and accounts both echo the passage's wording."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Assessment and empathy both come from the second paragraph, so the set starts well."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

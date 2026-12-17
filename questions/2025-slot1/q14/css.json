@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which role the quoted description of music does not play.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "Late in the first paragraph the older idea of music as feeling is set against a newer, objective definition, and accepting it is said to bring listeners nearer this music."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "An EXCEPT question: find the line behind each choice; the one without a line is the answer.",
+  "ways": [
+    "say what the description does",
+    "test each choice against the text"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "'Expand' is a stronger word than the passage uses."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "'Complicate' sounds like a criticism rather than a role."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The passage speaks of coming closer to understanding, not of classing, so a strict reader may strike it."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

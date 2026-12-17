@@ -1,19 +1,41 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The best summary of the passage.",
+  "kind": "main-idea",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "in_our_words": "From order out of noise, to heavy tails, to tail events breeding more, a market case, and a closing idea that explains the change of rules."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "List the passage's main moves, then match.",
+  "ways": [
+    "list the moves, then match",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It speaks of the bell curve, which the passage discusses."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It draws on the market case of former bettors."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It uses the passage's own terms for changing rules and for hosts and parasites."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "far"
     }
   }
 }

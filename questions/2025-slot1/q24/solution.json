@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find what 'this need' points to",
+      "steps": [
+        "The paragraph's first full sentence speaks of something wearing away 'this need'; the need must be named just before it.",
+        "Gap 1 is the only place before it.",
+        "The sentence to place names silver's use for display, which is the need: it fits at gap 1.",
+        "Gap 1 is choice 3."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test each gap",
+      "steps": [
+        "Gap 2 follows a quote on silver under candles and leads into the trade surviving; a general line of history breaks that.",
+        "Gap 3 sits between the trade's two kinds of buyers and another factor; it does not fit.",
+        "Gap 4 ends on museums; a line on display would step back to the start.",
+        "Gap 1 stands: choice 3."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "At the end, after museum buying, a general line on silver for display goes back to the start of the argument."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Gap 3 sits between the buyers keeping the trade alive and the next factor; the line breaks the run of factors."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Gap 2 lies between the candlelight quote and the point about the trade surviving; a line on display would interrupt."
+    }
+  ],
+  "check": "With the sentence at gap 1, 'this need' points to silver as display, and the next lines explain how lighting and dining wore that need away.",
+  "sure": "sure",
   "doubt": null
 }

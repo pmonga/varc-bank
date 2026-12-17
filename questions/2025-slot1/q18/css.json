@@ -1,19 +1,41 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of five sentences does not belong in the paragraph.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences build a case that the hanging was meant to be met bodily and from all round; one is about its political message."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Follow the pointing words (this, so, that) to build the chain; the sentence left out is the odd one.",
+  "ways": [
+    "build the thread, see what is left",
+    "check each sentence's links"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It names a second scholar and an idea about shape that can look like a new topic."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It speaks of art in general, not this work."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It sounds like a conclusion that might stand alone."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "It is short and could seem a stray detail."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "far"
     }
   }
 }

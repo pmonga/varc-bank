@@ -167,6 +167,9 @@ describe("the check of the records (c)", () => {
     const r = run(root, true);
     expect(r.problems).toEqual([]);
     expect(r.code).toBe(0);
+    // marked solved, with its review entry: still 0
+    for (let n = 1; n <= 5; n++) edit(Q(root, n, "metadata.json"), (m) => { m.status = "solved"; m.review.push({ by: "agent", note: "0003", what: "first blind solve", on: "2099-02-02" }); });
+    expect(run(root, true).problems).toEqual([]);
   });
 
   /** Each broken case: what is broken, how, and the problem the check must name for it. */
@@ -189,6 +192,8 @@ describe("the check of the records (c)", () => {
     ["metadata's key is marked official", (r) => edit(Q(r, 1, "metadata.json"), (m) => { m.key.official = true; }), /q01\/metadata\.json: key not marked not official/],
     ["a level field", (r) => edit(Q(r, 3, "question.json"), (q) => { q.level = "hard"; }), /q03\/question\.json: a field \.level: no level and no time/],
     ["a time field", (r) => edit(Q(r, 3, "metadata.json"), (m) => { m.time = 90; }), /q03\/metadata\.json: a field \.time: no level and no time/],
+    ["a status not in the list", (r) => edit(Q(r, 1, "metadata.json"), (m) => { m.status = "done"; }), /q01\/metadata\.json: status not one of/],
+    ["an empty record is marked solved", (r) => edit(Q(r, 1, "metadata.json"), (m) => { m.status = "solved"; m.review.push({ by: "agent", note: "0003", what: "first blind solve", on: "2099-02-02" }); }), /q01\/metadata\.json: status solved, but its solution\.json and css\.json are not both filled/],
   ];
   const brokenSolve: [string, (root: string) => void, RegExp][] = [
     ["the answer is not one of the choices", (r) => edit(Q(r, 1, "solution.json"), (s) => { s.answer = "5"; }), /q01\/solution\.json: the answer is not one of the choices/],
@@ -210,6 +215,8 @@ describe("the check of the records (c)", () => {
     ["eight words of a past question in a css", (r) => edit(Q(r, 3, "css.json"), (c) => { c.entry_point = "first the flour and water are mixed with a little salt"; }), /q03\/css\.json: entry_point holds eight words in a row/],
     ["eight words of a past choice in a solution", (r) => edit(Q(r, 5, "solution.json"), (s) => { s.check = "the third said tea is grown on hills and drunk widely"; }), /q05\/solution\.json: check holds eight words in a row/],
     ["eight words of a past passage in a reading", (r) => edit(P(r, 1, "reading.json"), (g) => { g.tone = "written in pencil and often smudged by salt spray"; }), /p1\/reading\.json: tone holds eight words in a row/],
+    ["a solved record has no review", (r) => edit(Q(r, 2, "metadata.json"), (m) => { m.status = "solved"; m.review = []; }), /q02\/metadata\.json: status solved, with no entry in review/],
+    ["a record marked solved has its css emptied", (r) => { edit(Q(r, 2, "metadata.json"), (m) => { m.status = "solved"; m.review.push({ by: "agent", note: "0003", what: "first blind solve", on: "2099-02-02" }); }); wr(Q(r, 2, "css.json"), rd(Q(fresh(), 2, "css.json"))); }, /q02\/metadata\.json: status solved, but its solution\.json and css\.json are not both filled/],
     ["eight words of a past passage in study/", (r) => writeFileSync(join(r, "study", "notes.md"), "An example: their notes, written in pencil and often smudged by salt.\n"), /study\/notes\.md: holds eight words in a row/],
   ];
   const expectOnly = (problems: string[], want: RegExp): void => {

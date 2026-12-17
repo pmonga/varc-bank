@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Where a line about silver for display fits in a paragraph.",
+  "kind": "place-sentence",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The sentence after the first gap refers to a need that changes in lighting and dining wore away, which must be named before it."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The pointing phrase 'this need' in the sentence after gap 1.",
+  "ways": [
+    "find what 'this need' points to",
+    "test each gap"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "A line of history could seem to close the paragraph."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The trade staying busy might seem to call for a line on silver's lasting role."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "After the candlelight quote, a line on display seems to sum up."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }
