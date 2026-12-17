@@ -1,13 +1,13 @@
 {
-  "answer": "1",
+  "answer": "3",
   "ways": [
     {
-      "name": "build the paragraph the links allow",
+      "name": "follow the pointing words",
       "steps": [
-        "Sentence 2 names hate-speech detection and its purpose; sentence 4 opens on it, which points back to that detection: the pair 2-4.",
-        "Sentence 3 turns to a flaw of the present detection models: they miss context.",
-        "Sentence 5 opens on for instance and shows the flaw: the models cannot tell whether a group's name is used to harm, which is a failure to read context: the pair 3-5, a claim and its case.",
-        "Sentence 1 speaks of machine learning in general picking up human biases; the paragraph 2-4-3-5 is whole without it: sentence 1."
+        "Sentence 2 names hate-speech detection and what it is for; sentence 4 opens on it, which can only point back to that detection: 2-4.",
+        "Sentence 4 brings in complex algorithms; sentence 1 speaks of the data that feeds these algorithms, a pointer that needs algorithms already named: 4-1.",
+        "Sentence 1 claims the models pick up human-like bias from their training data; sentence 5 opens on for instance and ends on the cause, models trained on lopsided data heavy with hate speech: 1-5, a claim and its case.",
+        "2-4-1-5 reads whole. Sentence 3 has no pointer to tie it in; it brings a new word, context, that none of the four uses: sentence 3 is the odd one."
       ],
       "skills": [
         "S-odd-sentence",
@@ -19,41 +19,42 @@
       ]
     },
     {
-      "name": "test each sentence's fit",
+      "name": "drop each and read the rest",
       "steps": [
-        "Remove 2: sentence 4 opens on it with nothing to point to.",
-        "Remove 4 or 5: a step of the account or the case of the flaw is lost.",
-        "Remove 3: 2-4-1-5 can read, but 5's case is about telling use in context, not about human-like bias.",
-        "Remove 1: 2-4-3-5 is one line on detection, its flaw and a case: sentence 1 is the odd one."
+        "Drop 2: sentence 4's it has nothing to point to.",
+        "Drop 4: sentence 1's these algorithms has no algorithms before it.",
+        "Drop 1: 2-4-3-5 can read, but 5 gives its failing a cause, the training data, that 3 never names, and the pointer in 1 is left with no use.",
+        "Drop 3: 2-4-1-5 holds every link, and 5's because-clause is the very bias from data that 1 claims. Sentence 3 is the odd one."
       ],
       "skills": [
         "S-odd-sentence",
         "S-eliminate"
       ],
       "knowledge": [
-        "K-paragraph-unity"
+        "K-paragraph-unity",
+        "K-reference-words"
       ]
     }
   ],
   "wrong": [
     {
-      "choice": "2",
-      "why_wrong": "It names the detection that sentence 4's pointing word needs, so it opens the paragraph."
+      "choice": "1",
+      "why_wrong": "Our first pick. We read it as a remark on machine learning at large, but its these algorithms points back to the algorithms sentence 4 names, and sentence 5's case ends on the same cause it claims, bias from lopsided training data."
     },
     {
-      "choice": "3",
-      "why_wrong": "It states the flaw, missing context, of which sentence 5 is the example."
+      "choice": "2",
+      "why_wrong": "It names the detection that sentence 4's opening word needs, so it opens the paragraph."
     },
     {
       "choice": "4",
-      "why_wrong": "It says how the detection named in 2 works, and the paragraph needs it before the flaw."
+      "why_wrong": "It brings in the algorithms that sentence 1 points back to."
     },
     {
       "choice": "5",
-      "why_wrong": "It is the example the claim of missing context calls for."
+      "why_wrong": "It is the case that bears out sentence 1's claim, and its stated cause is that claim's cause."
     }
   ],
-  "check": "Read 2, 4, 3, 5: what detection is, how it works, what it misses, and an example of what it misses.",
+  "check": "Read 2, 4, 1, 5: what detection is, that it runs on algorithms, that such algorithms take on bias from their data, and a case of that bias with its cause.",
   "sure": "not sure",
-  "doubt": "Sentence 3 is the rival. Sentence 5 also says the models are trained on unbalanced data, which fits sentence 1's point on learning bias from training data, so 2-4-1-5 can stand with 3 as the odd one; the case for 1 as odd is that it speaks of machine learning in general and that 5's example is chiefly about reading words in context."
+  "doubt": "Our old answer was 1, and its case is still there in part: sentence 5's example, the trouble telling whether a group's name is used to harm, is also a failure to read context, so 2-4-3-5 can stand as a flaw and its case. It is weaker because sentence 1's pointer needs sentence 4, while sentence 3 has no tie to any sentence, and sentence 5 names training data, not context, as the cause."
 }

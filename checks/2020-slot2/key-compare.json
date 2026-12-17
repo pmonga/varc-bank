@@ -105,7 +105,7 @@
     {
       "id": "2020-s2-q15",
       "ours": "1",
-      "sure": "sure",
+      "sure": "not sure",
       "key": "4",
       "result": "differ"
     },
@@ -193,15 +193,15 @@
     "differ": 2,
     "no_key": 1,
     "sure": {
-      "questions": 21,
+      "questions": 20,
       "agree": 19,
-      "differ": 1,
+      "differ": 0,
       "no_key": 1
     },
     "not_sure": {
-      "questions": 5,
+      "questions": 6,
       "agree": 4,
-      "differ": 1,
+      "differ": 2,
       "no_key": 0
     },
     "first_site": {

@@ -1,16 +1,17 @@
 {
-  "answer": "1",
+  "answer": "4",
   "ways": [
     {
-      "name": "main point, then match",
+      "name": "find the turn, then match",
       "steps": [
-        "Say the paragraph's point: Europe has remade itself in every age, and now, as the world turned multipolar, it gave up old ways and united.",
-        "Choice 1 keeps both halves: change through the ages in step with world order, ending in union.",
-        "The others drop the long history or twist a cause; keep 1."
+        "The paragraph opens on a new state of the world: Soviet power fades and power spreads among several centres.",
+        "The history of centuries of change is the road to this point, not the point itself.",
+        "The turn comes next: to take part in the new era, Europe gave up the separate political ways it had used for over three centuries, and set up one currency and one political structure.",
+        "So the essence is a deliberate move toward sameness, in money and in politics, made to fit a world with many centres of power: choice 4."
       ],
       "skills": [
-        "S-judge-summary",
-        "S-main-point"
+        "S-main-point",
+        "S-judge-summary"
       ],
       "knowledge": [
         "K-summary-tests"
@@ -19,10 +20,10 @@
     {
       "name": "strike the faulty summaries",
       "steps": [
-        "Choice 2 turns German unification into a cause that sped things up; the text says the union was meant to soften it.",
-        "Choice 3 says the change was internal and successful, and never reaches the union.",
-        "Choice 4 speaks of lowering differences but leaves out the centuries of change.",
-        "Choice 1 stands."
+        "Choice 1 tells a story of steady change that flows into union; the paragraph tells of a break, old ways set aside, and it has Europe inventing ideas of world order rather than following them.",
+        "Choice 2 makes German unity a force that sped up the union; the text gives the union as a cushion for it, and its main cause as the new multipolar world.",
+        "Choice 3 stops at the long history and calls it successful; it never reaches the union, which is where the paragraph lands.",
+        "Choice 4 holds the cause, the act and its two sides, money and politics: keep 4."
       ],
       "skills": [
         "S-eliminate",
@@ -36,19 +37,19 @@
   ],
   "wrong": [
     {
+      "choice": "1",
+      "why_wrong": "Our first pick. It reads the union as the smooth end of steady adaptation, but the paragraph presents it as a break: Europe felt it had to drop the political machinery of three and a half centuries. It also casts Europe as keeping pace with world order, where the paragraph has Europe devising ideas of that order. Its word for the end point echoes the paragraph's phrase about an era, not Europe's own path."
+    },
+    {
       "choice": "2",
-      "why_wrong": "It makes Germany's unification a force that hastened the union, where the text gives a wish to cushion it, and it drops the history."
+      "why_wrong": "It turns German unity into what hastened the union, where the text says the union was meant to soften it, and it leaves out the break with old ways."
     },
     {
       "choice": "3",
-      "why_wrong": "It adds that the change was a success and leaves out the end point, a united Europe."
-    },
-    {
-      "choice": "4",
-      "why_wrong": "It catches only the last step, a drive toward sameness, and loses Europe's long record of remaking itself."
+      "why_wrong": "It holds only the backdrop of centuries of change, adds that the change succeeded, and never reaches the union the paragraph ends on."
     }
   ],
-  "check": "Choice 1 read alone gives the arc of the paragraph: repeated change, a new world order, union as the end.",
+  "check": "Read choice 4 alone: a multipolar world, and Europe giving up its separate ways in money and politics to fit it; that is the move the paragraph is built to show.",
   "sure": "sure",
-  "doubt": null
+  "doubt": "Our old answer was 1. Its case: the paragraph does dwell on Europe remaking itself in every century, and choice 4 leaves that history out. It is weaker because the history is only the road to the point, and choice 1 makes the union a continuation where the paragraph makes it a setting aside of old ways."
 }
