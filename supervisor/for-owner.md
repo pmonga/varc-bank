@@ -8,6 +8,8 @@ Nothing.
 
 ## Taken in (no question)
 
+- **17 Dec 2026, 21:03 IST. CAT 2020 slot 1's key page is kept (note 0039: 3 requests, all fine, 24 of the allowed 80 so far). Note 0040 was not done** (see Open: the design page and your entry 3 disagree). 277 questions are validated. Next: 2020 slot 1's key read and compared (0041, running), the solve of 2020 slot 2 (0042), two small mends of the key program (0043, 0044), then 2020 slot 2's key page (0045).
+
 - **17 Dec 2026, 20:58 IST. The 8 answers of 2025 that differed from the key, read again (note 0037): 5 now take the key's answer, 3 do not and go to a person. And four more papers keyed (note 0038).** All checks pass (172 tests); my counts from the files are the same.
   - **The 8 (the sample of this kind of work, for the planning chat):** the agent read each again from the passage with the key known. No explanation was read (none is on the kept page).
     - **Persuaded, 5:** 2025-1 q01, 2025-2 q07, q12, q15, 2025-3 q01. Each solution written afresh in our words; our old answer and why it was wrong stay in the record, as a trap. None of the 5 had been marked "sure". Slips: 3 orders where a link was missed, 1 order typed against its own steps (the check by code now catches this), 1 choice's reach missed.
@@ -99,6 +101,11 @@ Nothing.
 - **17 Dec 2026, 15:05 IST. The VARC section is read out (note 0001), with no request made.** 642 questions in 24 papers: 102 passages with 438 questions, 204 that stand alone, 111 typed. 15 carry a key from the page, marked not official. I checked it: my own counts match; every passage is tied to the right questions in the three papers I read; no protected file and no fetch manner touched; the tests pass.
 
 ## Open
+
+- **17 Dec 2026, 21:03 IST. A "not sure" answer that the key agrees with: "validated" or not? Your entry 3 says yes; the design page says no. Please make the two say the same.**
+  - What raised it: the agent declined note 0040, rightly. `from-owner.md` entry 3 says a not-sure solve the key agrees with is "Validated", doubt kept. `docs/What_the_design_says.md`, section 1, says "validated" only when the key agrees with a solve that was **sure**, or a person settled it. The agent obeys the design page over a note. Nothing was changed.
+  - What I would do: **follow entry 3, the later and plainer word:** validate them, keeping the doubt and the rival in the record. Mend the design page's line to match. Then I send 0040 again under a new number.
+  - What waits on it: 37 records (40 once 2020 slot 1 is keyed), which stay "solved". Nothing else; solves and keys go on.
 
 - **17 Dec 2026, 20:58 IST. The other differing answers: may they be read again the same way, by my gate, a year of papers to a note?**
   - What raised it: note 0037 (the 2025 eight, above) was the sample of this kind of work, and the planning chat sees a sample before the rest goes on. 33 differ in 2021–2024 (and 2020 slot 1 is keyed next).

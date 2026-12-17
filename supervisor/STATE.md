@@ -1,8 +1,12 @@
 # The supervisor's state
 
-**Written:** Thu 17 Dec 2026, 21:00 IST, round 33.
+**Written:** Thu 17 Dec 2026, 21:05 IST, round 34.
 
-- **Head of `main` last reviewed:** `0c0330b` (merge of 0039; its diff is BANK_STATUS only; **its report not yet in: read it next round**, as planned: ≤ 3 requests, one host, raw-keys tracked 0, across runs 24 of 80).
+- **Head of `main` last reviewed:** `0c0330b` (unchanged this round; 0039's report now read: sound. 3 requests, one host, all 200, 24 of 80 across runs, raw-keys tracked 0, no page opened. Slip: `npm ci` output to `/tmp` (own file, deleted) — **the agent's third `/tmp` slip** (0016, 0026, 0039); 0045 says scratch never in `/tmp`; watch).
+- **Round 34: 0040 NOT DONE, rightly.** The design copy, section 1 (line 24), says "validated" only when the key agrees with a SURE solve or a person settled it; from-owner entry 3 says not-sure + agree is "Validated". The agent obeys the design page. **Owner's (handbook 10: note vs design).** In `for-owner.md` Open, 21:03: I recommend entry 3 and the design page mended; then resend 0040 under a new number. 0040 is used up. 37 records wait (40 after 0041). **0041 rule:** "if 0040 is not merged, go on by the program on main, say so" — fine.
+- **Sent round 34: 0045** fetch 2iim page of 2020-2 (copy of 0039; stops if 0042 not merged; ≤ 3 requests; scratch never /tmp). **On merge look for:** only BANK_STATUS; raw-keys tracked 0; across runs ≤ 27 of 80.
+- **Queue (round 34):** 0041 (running), 0042, 0043, 0044, 0045.
+- **Next notes:** the 2020-2 key read + compare (copy of 0041) after 0045; solve 2020-3 after 0042 is read (copy of 0042); resend of 0040 when the planning chat mends the design page; the 33 differs of 2021–2024 when the planning chat says yes.
 - **Round 33: 0037 and 0038 reviewed. Sound.**
   - **0037 (`b04c61f`):** files only the 8 folders + 2025-3 order-pairs + 3 key-compare + BANK_STATUS. Persuaded 5 (2025-1 q01, 2025-2 q07, q12, q15, 2025-3 q01), not 3 (2025-1 q24, 2025-2 q09, 2025-3 q16; now not sure, both cases, listed for a person). I read all 8 records: agree with each handling; on the 3 open I lean ours on 1-q24 and 3-q16, key on 2-q09. Slips: 3 order links missed, 1 typed against steps, 1 scope. agrees_with_ours set by hand (key.ts guard refused) → **0043** mends. 2025-1 and 2025-2 have **no order-pairs.json** (check gap; the 0013/0016 check began with 2024-1).
   - **0038 (`60e1436`):** files: 4 key files, 91 metadata.json of those 4 papers, 4 compare files, BANK_STATUS. Key files: 2iim, official false, only strings >4 words are the why_none reason. 5 tied, no key (2021-1 q02, q23; 2021-2 q03, q19; 2021-3 q10) → **0044** (exact same words in order, only where tied). Commit message of afc5d88 says 92/4, truth 91/5 (agent's own note; not mended, main not rewritten: fine).

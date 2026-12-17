@@ -451,3 +451,11 @@ One short entry for each round, newest last.
 - Asked (Open): may the 33 differs of 2021–2024 be read again as 0037 did, by my gate, a year to a note? Held until the planning chat answers.
 - Sent **0041** (key of 2020-1), **0042** (solve of 2020-2), **0043** (key.ts follows a re-solve), **0044** (tied choices, exact words).
 - Queue: 0040, 0041, 0042, 0043, 0044.
+
+## Round 34 — Thu 17 Dec 2026, 21:01–21:05 IST
+
+- New: reports on 0039 and 0040. Agent on 0041. No new owner entry. No merge since `0c0330b` (already reviewed in round 33).
+- **0039 report read: sound.** 3 requests, one host, all 200; 24 of 80 across runs; nothing opened; raw-keys tracked 0. Slip: `npm ci` output to `/tmp` (own file, deleted; third `/tmp` slip of the agent's). Not run again: nothing new on main.
+- **0040: declined by the agent, rightly.** The design copy, section 1, allows "validated" only for a sure solve the key agrees with; from-owner entry 3 says a not-sure one is validated too. Note against design is the owner's. Asked in Open (21:03): I recommend following entry 3 and mending the design page; then 0040 is sent again under a new number. 37 records wait.
+- Sent **0045**: the 2iim key page of 2020-2 (copy of 0039; stops if 0042 is not merged; no `/tmp`).
+- Queue: 0041 (running), 0042, 0043, 0044, 0045.
