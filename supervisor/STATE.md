@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Thu 17 Dec 2026, 22:58 IST, round 49.
+
+- **Head of `main` last reviewed:** `b104dce` (0055, paragraphs cut by the page joined). **Sound.**
+  - Files: read.ts, check.ts, renumber.ts (diffs read whole: closed rule `isCut`, join one space/none after a dash, check.ts fails on a cut left, renumber moves numbers only where the join explains the passage), 2 test files (202→209, only additions, no skip/only/todo), 6 read files (one line each), inventory.json (time only, requests 0), passages 2019-1 p2 p3 p5 and 2023-3 p1, 11 question folders of 2019-1 (css/solution: numbers; q18 and q13 words mended, read), BANK_STATUS. No raw, keys, checks, study, package, metadata or protected change.
+  - Ran in my copy on `b104dce`: types 0; 209 tests; check.ts 0 (it now holds my cut scan: 0 left); check-copy 0; check-records --solved 0 for all 19 papers.
+  - My count: validated 420; differ 36; no key 4. Unchanged, as it must be.
+  - **Decided (owner's to overrule):** 2017-1 p2 5/6 (no stop, next a capital, a new `<p>`) stays two paragraphs: a lost full stop, not a cut. In for-owner. Tell the 2017-1 solve note: its p2 para 5 ends without a stop, as read.
+- **Sent round 49:** nothing (queue holds four).
+- **Queue (round 49):** 0056 (running since 22:52 IST), 0057, 0058, 0059.
+- **On 0056 merge look for:** as round 44 (below). 2019-2 records built on the joined read (p4 5+6, p5 1+2): check passages p4/p5 paragraph counts follow the read file.
+- **On 0057, 0058 merge look for:** as round 44 (below).
+- **On 0059 merge look for:** as round 48 (below). Then the 2022 differs note, etc. (round 48).
+- **For a person so far (from re-reads):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14.
+- **Next notes:** solve 2019-3 after I read 0056 (+ its page + key); 2022 differs after I read 0059; 2017/2018 reader mend (gaps) before their builds; BANK_STATUS double 0039 line (low).
+- **Open with the owner:** none of mine.
+
+## Earlier rounds
+
+- **Round 48 (22:49 IST):**
+
 **Written:** Thu 17 Dec 2026, 22:49 IST, round 48.
 
 - **Head of `main` last reviewed:** `aacdf3f` (0054, the 10 differs of 2024 read again). **Sound.**

@@ -129,6 +129,8 @@ Nothing. (Your answer of 22:02 closed the three; see Answered.)
 
 ## Decided for you (yours to overrule)
 
+- **17 Dec 2026, 22:58 IST. The joins are done (note 0055, merged and checked); one place in CAT 2017 slot 1 is left as two paragraphs.** 9 cut paragraphs joined in 3 papers; our paragraph numbers mended (30 by code, 27 by hand); no answer or status changed; 209 tests and all checks pass; nothing fetched. The agent asked about one more place (2017 slot 1, passage 2, paragraphs 5 and 6): the first ends without a full stop, but the next begins a new sentence with a capital, on a new paragraph of the page. That is a paragraph end with its full stop lost, not a cut. It stays as read; the closed rule is not widened. Nothing waits on it.
+
 - **17 Dec 2026, 22:20 IST. A paragraph the site's page cut mid-sentence is joined back into one, by the program.** In CAT 2019 slot 1 the reader split 6 paragraphs at page breaks; 2019 slot 2 has 2 more, 2023 slot 3 one. The rule is closed: the first part ends with no full stop and the next begins with a small letter. Then our paragraph numbers are mended by code (note 0055), so a student sees the passage's own paragraphs and our solution points to the right one. No answer changes. Nothing waits on you.
 
 - **17 Dec 2026, 22:04 IST. CAT 2020 slot 3 q05 and q21 stay without a key, for a person.** On q05 the site's mark carries extra words beside the order; on q21 the mark's letter names one choice while its words are another's (a misprint on their page). The program refused both, as it should. Keying them by hand would be a guess. With 2020 slot 1 q21 and 2020 slot 2 q10, that makes 4 questions with no key. Nothing waits on it.

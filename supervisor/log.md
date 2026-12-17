@@ -592,3 +592,13 @@ One short entry for each round, newest last.
 - Read all 10 myself, my answer first. Persuaded 7: I reach the key on 6; 2024-2 q18 I lean the key but it can be argued (marked not sure). Not persuaded 3: each truly argues; rightly for a person. Each persuaded names a thing in the passage, not the key. 0 to change.
 - Sent **0059** (the 9 differs of 2023, as 0054; stops if 0055 not on main).
 - Queue: 0055 (running), 0056, 0057, 0058, 0059.
+
+## Round 49 — Thu 17 Dec 2026, 22:54–22:58 IST
+
+- New: report on 0055, merged as `b104dce`. Agent on 0056 (since 22:52). No new owner entry.
+- **Merge reviewed: `b104dce` (0055, paragraphs cut by the page joined). Sound.** Read the read.ts, check.ts and renumber.ts diffs whole: a closed rule, no meaning judged. Tests 202→209, only added, none loosened. Read files: 6, one passage line each; raw, keys, checks, metadata, study and protected files untouched; no request (inventory requests 0). In the records only paragraph numbers moved, and two sentences mended (2019-1 q13, q18), read.
+- Ran in my copy on `b104dce`: types pass; `npm test` 209 pass; `check.ts` 0 (now fails on any cut left); `check-copy.ts` 0; `check-records --solved` 0 for all 19 papers.
+- My count: 420 validated, 36 differ, 4 no key. Unchanged.
+- The agent's ask (2017-1 passage 2, paragraphs 5/6): the next begins a new sentence with a capital on a new page paragraph; a lost full stop, not a cut. Decided, the owner's to overrule: left as read. In `for-owner.md`.
+- No note sent: the queue holds four.
+- Queue: 0056 (running), 0057, 0058, 0059.
