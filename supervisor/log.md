@@ -708,3 +708,14 @@ One short entry for each round, newest last.
 - Read all 3 myself, my answer first. 2021-1 q14 (persuaded): I reach the key; the record names the passage's hedge that our first solve missed. 2021-1 q21 (not persuaded): I lean the key mildly. 2021-3 q03 (not persuaded): I lean ours. 0 to change. Person list now 19.
 - Sent **0075** (the 8 differs of 2018, as 0074).
 - Queue: 0070 (running), 0071, 0072, 0073, 0074, 0075.
+
+## Round 60 — Fri 18 Dec 2026, 00:49–00:54 IST
+
+- New: report on 0070, merged as `8d8c267`. 0071 also merged (`d316af6`, BANK_STATUS only); its report is not in yet. No new owner entry.
+- **Merge reviewed: `8d8c267` (0070, CAT 2017 slot 1 solved blind). Sound.** Only 2017-1's question and passage records, its order-pairs file, BANK_STATUS. No code, test, config, package, study, raw or protected change. Solve committed before the key run; no request.
+- Ran in my copy on `d316af6`: types pass; `npm test` 227 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 23 papers.
+- My count: 34 solved, 26 sure, 8 not sure. Matches the report.
+- Read 18 myself, my answer first (rule: q = 1 mod 4 outside the report's sample and the not-sure list, plus q02 q06; every not sure; every order). Same as the record on 15. q30: my first order differed; on a second look I agree with the record. q08: I lean the rival the record names. q19: I lean an order the record lists as a failing near rival; it is marked not sure; the key will tell. 0 to change.
+- Built 2017 slot 2 in a scratch clone for its numbers: 34 questions, 5 passages, 24 tied, 10 alone, 7 typed (all five sentences); check passes. Clone deleted.
+- Sent **0076** (solve 2017-2, the last paper), **0077** (its key page), **0078** (its key).
+- Queue: 0072, 0073, 0074, 0075, 0076, 0077, 0078.
