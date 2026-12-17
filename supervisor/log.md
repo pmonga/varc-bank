@@ -42,3 +42,20 @@ One short entry for each round, newest last.
 - Found: 0003 rule 11 asks for status `solved`, which the check does not allow. The agent will meet it; I look when 0003 merges.
 - Sent 0005: the direction line out of the passage (reader, kept-only), `direction` in `passage.json` and `question.json`, 2025 slot 1's paragraph numbers mended, no answer changed.
 - Queue: 0003 (running), 0004, 0005. Then stop for the planning chat's read of the sample.
+
+## Round 4 — Thu 17 Dec 2026, 15:23–15:25 IST
+
+- New: report on 0003. Agent now on 0004.
+- **Merge reviewed: `914c747` (0003). Sound.**
+  - Files: no protected file, no package file, nothing in `past_papers/`. Only `scripts/bank/{records,check-records}.ts`, `tests/bank.test.ts`, `study/{skills,knowledge}.md`, `BANK_STATUS.md`, and the records of 2025 slot 1.
+  - Order: the solve `c80e26e` before the key `e1b7b66` (an empty commit: no page key for this paper); after the solve only `BANK_STATUS.md` changed. No answer changed after the key.
+  - The check's mend read whole: status "solved" added, and any status past draft now needs solution and css filled and a review entry. Stricter, not looser; 4 tests. **Decided, the owner's to overrule: it stands.** Listed in `for-owner.md`.
+  - Tests: 71 → 75, no `.skip`/`.only`/`.todo`.
+  - Ran in my copy: `npm run types` passes; `npm test` 75 pass; `check.ts` 0; `check-records.ts --paper 2025-1 --solved` all pass.
+  - Counts mine, from the files: 24 solved, 19 sure, 5 not sure (q01, q02, q06, q10, q17), 48 ways, kinds and skill uses as the report gives them, all 24 status "solved".
+  - My blind read, rule: every question whose number divides by 3 (q03, q06, q09, q12, q15, q18, q21, q24), my answer first: 8 of 8 agree. q06 I too find not sure (4 is incomplete; 1 adds a verdict). Read q06's solution and q24's css whole: every wrong choice has its why; ways real; skills general. 0 to change.
+  - Eight-words search by code, every 8-word run of the paper's passages and questions against all 54 of our files of the paper and `study/`: 0 hits.
+  - Secrets: none in the diff.
+- Noted: choice "1" is the answer of 9 of 20 choice questions. Not a fault by itself; watch the second solve.
+- Sent nothing: 0004 running, 0005 queued, then the stop for the planning chat.
+- Queue: 0004 (running), 0005.
