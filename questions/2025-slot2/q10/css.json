@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which reason is not one for likening chatbot text to a dull office building.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      4
+    ],
+    "in_our_words": "The second paragraph glosses the image as plain output in a polite, warm, colleague-like voice meant to make users feel safe; the bot's blaming of its training data comes in the fourth, on another point."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The quoted image, found in paragraph 2, and the word EXCEPT.",
+  "ways": [
+    "go to the comparison",
+    "strike out what the paragraph gives"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "A building is not obviously about lacking nuance, so this can seem a stretch."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Trust is the topic of paragraph 3, so it may seem to belong there rather than to the image."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Warmth seems the opposite of a beige, lifeless building."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "far"
     }
   }
 }

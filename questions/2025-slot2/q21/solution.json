@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "negate each statement and test it",
+      "steps": [
+        "Restate: for three choices, their denial clashes with the passage; find the one whose denial does not.",
+        "Deny choice 4: humans do interact with places in subjective, emotional ways; that is the passage's own view, so no clash.",
+        "Deny 3: vivid sensory writing cannot capture how we know place, against paragraphs 1 and 2. Deny 1: descriptions need visual aids to give a real sense, against paragraph 2's claim that feeling is as real as a map. Deny 2: literature gives no insight into movement and migration, against paragraphs 2 and 3.",
+        "Choose 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "spot the statement the passage already rejects",
+      "steps": [
+        "Three statements agree with the passage, so their denial clashes with it.",
+        "Choice 4 is itself against the passage: it says place is only topography.",
+        "Its denial agrees with the passage, so it is the exception; choose 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Its denial, that descriptions need visual aids to convey a real place, goes against the passage's claim that literary feeling of place is real."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Its denial, that literature gives no insight on movement and migration, goes against the passage's claim that literature adds to cultural geography's concerns."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Its denial, that sensory writing cannot capture our many-sided sense of place, goes against paragraphs 1 and 2."
+    }
+  ],
+  "check": "Only choice 4 is a claim the passage denies; denying it again lands on the passage's own view.",
+  "sure": "sure",
   "doubt": null
 }

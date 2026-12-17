@@ -23,3 +23,4 @@ One entry a line, in the form the check reads (`scripts/bank/check-records.ts`):
 - `S-order-sentences` — Put sentences in order — find the opener, fix the pairs that must sit together, and find the close — rests on: `K-reference-words`, `K-signal-words`, `K-paragraph-roles`
 - `S-odd-sentence` — Find the sentence that does not belong — build the paragraph the links allow and find the sentence it does not need — rests on: `K-paragraph-unity`, `K-reference-words`
 - `S-place-sentence` — Place a sentence in a gap — fit a sentence where what comes before it and after it both hold — rests on: `K-reference-words`, `K-signal-words`, `K-paragraph-unity`
+- `S-untangle-stem` — Untangle a turned stem — restate a stem with EXCEPT, a not, a least, or a double turn as a plain search for one kind of choice before reading the choices — rests on: `K-negative-stems`, `K-question-stems`

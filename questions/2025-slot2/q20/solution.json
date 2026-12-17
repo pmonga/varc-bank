@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "go to the example",
+      "steps": [
+        "Find the example in paragraph 4: a literary description of a place can hold sound, light, and how people of different race or class meet the same place differently.",
+        "Its point, stated just before it, is that literature joins what several sciences study.",
+        "Of the choices, only 2 is part of what the example shows.",
+        "Choose 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out what is not the example",
+      "steps": [
+        "Strike 1: the passage never ranks science above literature; it wants both.",
+        "Strike 3: architects are not in the example.",
+        "Strike 4: absence comes in the next sentence, added with also, as a further point, not the example.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage holds both approaches needed together and never calls science more accurate."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Architects appear only in paragraph 3, and nothing is said of their methods for sound or light."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Absence is a further point in the next sentence, brought in by also, not what the example illustrates."
+    }
+  ],
+  "check": "The example lists sound, light, and different groups meeting one place differently; choice 2 is in it, the others are not.",
+  "sure": "sure",
   "doubt": null
 }

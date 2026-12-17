@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the pigment most likely does for the fish.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      4,
+      5
+    ],
+    "in_our_words": "The fourth paragraph links large fat cells, their bursting and inflammation, and notes the yellow pigment; the fifth rejects the tie to eyes and proposes the pigment as a check on inflammation."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The word carotenoids, and the researcher's closing proposal in paragraph 5.",
+  "ways": [
+    "go to the lines named",
+    "strike out the unsupported"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It was the researchers' first guess, stated in paragraph 5 before it was tested."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The pigment sits in fat, and the fish are said to be built to store nutrients."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The passage does say the fat is bright yellow because of the pigment."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "far"
     }
   }
 }

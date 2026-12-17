@@ -1,19 +1,41 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of five sentences on research into a group of chemicals does not belong.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Five lines on a group of lasting man-made chemicals: new research linking them to changes in gene activity and disease, its worth and reach, their number and uses, and why they are called lasting."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Sentence 2, which spells out the name and must open, and the research block that follows it.",
+  "ways": [
+    "fix the opener and the block on the research",
+    "ask what the paragraph is about"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is pure background on uses, with nothing on health."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It is the longest line and holds many disease names."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It speaks only of what may be found, so it can seem a loose end."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "It turns to doctors and treatment, a step away from the research."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "very near"
     }
   }
 }

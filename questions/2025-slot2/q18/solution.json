@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "restate the line and match",
+      "steps": [
+        "Restate the line in paragraph 3: joining arts and sciences yields knowledge that helps us understand the human condition.",
+        "Choice 3 says understanding the human condition comes best by combining the two.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the reversed and the garbled",
+      "steps": [
+        "Strike 1: bridging the human condition is a jumble of the line's words.",
+        "Strike 2: it reverses the line, making the human condition the means and the knowledge the goal.",
+        "Strike 4: it narrows to emotions and makes the arts and sciences the goal.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It shuffles the line's words; one does not bridge a human condition."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It reverses means and end: the line uses arts and sciences to understand the human condition."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It narrows to felt emotion and turns the end into understanding the arts and sciences."
+    }
+  ],
+  "check": "Line: bridging arts and sciences serves understanding of the human condition; choice 3 keeps that order of means and end.",
+  "sure": "sure",
   "doubt": null
 }

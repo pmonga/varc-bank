@@ -1,8 +1,58 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "3",
+  "ways": [
+    {
+      "name": "fix the opener and the block on the research",
+      "steps": [
+        "Sentence 2 opens: it is the only one that spells out the name the others shorten, and it states the new research.",
+        "Sentences 5 and 4 follow it: the findings and their worth, then what else the research may show.",
+        "One background line fits to tell what the chemicals are: sentence 1, their number and uses.",
+        "Sentence 3, on their lasting in the environment, links to nothing the research found; key 3."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    },
+    {
+      "name": "ask what the paragraph is about",
+      "steps": [
+        "The paragraph is a report on research linking the chemicals to disease through gene activity.",
+        "Sentences 2, 5 and 4 are the research; sentence 1 says what the chemicals are, which a reader needs.",
+        "Sentence 3 is about how long they last, a different topic; key 3."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It tells the reader what the chemicals are and what they are used for, background a report on them needs."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It spells out the name and states the research, so it must open."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It carries the research further, to diseases not yet known, after the findings."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It gives the worth of the findings, directly after the research is stated."
+    }
+  ],
+  "check": "Read 2, 5, 4, 1: the research, its worth, its reach, what the chemicals are; the lasting in the environment is the one point no other line uses.",
+  "sure": "not sure",
+  "doubt": "The rival is sentence 1. Sentence 2 must open, since it spells out the name the others shorten, and 5 and 4 follow it as the findings and their reach; one of the two background lines, 1 or 3, must go. The case for 3 as the odd one: 1 tells what these chemicals are and where they are used, which a report of new research on them needs, while 3's point that they never break down bears on nothing the research found. The case for 1: sentence 3's these points back to the chemicals, and it could follow sentence 2 directly, leaving 1's account of their uses as the extra. The pointing word in 3 even fits sentence 1's compounds best, so a careful reader may keep 1 and 3 together and find the odd one elsewhere."
 }

@@ -1,8 +1,56 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find the line that answers the sentence",
+      "steps": [
+        "The sentence says buyers could not believe hands made the cloth, and rumours gave it to spirits.",
+        "Look for a line that answers this: the one after gap 1 opens on the cloth being spun by hand from a rare cotton.",
+        "Placed at gap 1, the rumour sits after the cloth is named as the most prized in the world, and the truth of its making follows.",
+        "Gap 1 is choice 2."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out the gaps that break a run",
+      "steps": [
+        "Gaps 2 and 3 sit inside the account of the cotton plant and its spinning; the sentence would cut that account in two.",
+        "That leaves gaps 1 and 4.",
+        "At gap 4 the sentence would follow the list of famous wearers and turn back to how the cloth was made after the paragraph has left that topic.",
+        "At gap 1 it follows the naming of the cloth and leads into how it was made; choose gap 1, choice 2."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-place-sentence"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "At the end, the talk of hands comes after the paragraph has moved from the making to the wearers, and no line answers the rumour."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Gap 3 lies between the plant's flowering and the spinning, inside a single account of the making."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Gap 2 lies between the cleaning ritual and the plant's yearly growth, which run on as one account."
+    }
+  ],
+  "check": "Read it at gap 1: the cloth is named, its makers doubted, then the hand-spinning is told; nothing points back to a missing line.",
+  "sure": "not sure",
+  "doubt": "The rival is choice 1 (the last gap). The sentence speaks of Western buyers and of the cloth's fame, so it can close the paragraph after the list of famous European wearers, ending on the legend. The case for the first gap: the sentence on doubt that hands made it sits best just before the line that begins with its being spun by hand, which then answers the rumour; and the closing list already ends the paragraph well."
 }

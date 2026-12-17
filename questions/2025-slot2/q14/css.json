@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which statement is a valid inference from the passage.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "The first paragraph credits Galileo with the early observations, Newton with reflecting telescopes, and the twentieth century with the new astronomy, and calls astronomy receptive; the second calls biology interventional and both embodied."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The turned stem (all may be rejected, EXCEPT), which asks for the one valid inference.",
+  "ways": [
+    "untangle the stem, then test each",
+    "strike out by fact"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The passage does use both words, interventional and embodied, so a difference between them sounds learned."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Newton and the Venus and Jupiter findings are in the same paragraph, close together."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Newton's work did extend astronomy, and the new astronomy is named in the same paragraph."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

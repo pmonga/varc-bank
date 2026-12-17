@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which summary best keeps the point of a paragraph on the board game's origin and its inventor's lost credit.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph tells of a game made to warn against monopoly, in a harsh and a sharing version, later sold in simpler form by another man to a publisher who paid the inventor a small sum without royalties and named him the sole inventor, so her name and aim were forgotten."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The close of the paragraph: whose name and message were left in the shadows.",
+  "ways": [
+    "state the essence, then match",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It rightly says the inventor's design was taken and she was barely named."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It uses the paragraph's own detail of the basement and refining a simpler version."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Its facts on the simpler version, the small payment and the scant credit are right."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "very near"
     }
   }
 }

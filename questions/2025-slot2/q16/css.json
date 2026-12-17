@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which conclusion follows from the line that both sciences need ever better instruments to progress.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "The second paragraph says both fields are today so bound to instruments that they cannot advance without improving them."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The quoted line, found in paragraph 2, and the two fields it covers.",
+  "ways": [
+    "restate the line and match",
+    "strike out the garbled and the off-topic"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It keeps the words instruments, trajectories and progress from the line."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It uses the passage's own terms, embodiment and trajectory."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It keeps highly instrumentalised and improvement from the line."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "one sentence",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

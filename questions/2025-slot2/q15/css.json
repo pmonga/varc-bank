@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of four objects the passage's account of instruments fits least.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "The first paragraph calls astronomy's instruments receptive, detecting and receiving signals; the second calls biology's interventional, acting on what they study; both improve along a path."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The two styles the passage names, receptive and interventional, held up to each object.",
+  "ways": [
+    "list the passage's marks of an instrument, then test each",
+    "sort by purpose"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "A milestone is a stone, not a device, and nothing about it improves or acts."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "A kitchen oven seems far from any science."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "A scalpel is a tool of surgery rather than of research."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "very near"
     }
   }
 }

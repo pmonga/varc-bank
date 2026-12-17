@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "restate the line and match",
+      "steps": [
+        "Read the line in paragraph 2: in both fields, the sciences need constant improvement of their instruments to progress.",
+        "The two fields are astronomy and biology at the small scale.",
+        "Choice 3 says progress in both came from better instruments, which follows.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the garbled and the off-topic",
+      "steps": [
+        "Strike 4: constants are not instruments and are never mentioned.",
+        "Strike 2: it shuffles the passage's words into a claim it does not make.",
+        "Strike 1: respect for instruments is a vague duty, not a conclusion from need.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The line speaks of need and improvement, not of any duty to respect instruments."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It rearranges the passage's terms into a claim about technology causing embodiment that the line does not make."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The line is about improving instruments, not about improving scientific constants."
+    }
+  ],
+  "check": "Both fields named; progress tied to better instruments; nothing added: choice 3.",
+  "sure": "sure",
   "doubt": null
 }

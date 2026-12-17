@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of four quoted examples serves a different purpose from the rest.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      4
+    ],
+    "in_our_words": "The third paragraph gives two cases of bias the author met; the fourth gives the bot's seeming tilt toward big tech, and then its own words on why it speaks as it does."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The phrase on the purpose of the examples: sort them by what each is used to show.",
+  "ways": [
+    "ask what each example is there to show",
+    "group the choices"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It is about the author's father, not the author, which can set it apart."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It sits in a different paragraph from choices 2 and 4, and the author hedges on it."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is the only one from a different product, an image maker."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

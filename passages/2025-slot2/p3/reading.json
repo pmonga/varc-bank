@@ -1,6 +1,19 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "How the sciences rest on their instruments, set out by contrasting astronomy, whose instruments mostly receive, with biology, whose instruments act on what they study.",
+  "kind_of_writing": "Scholarly writing in the philosophy and history of science.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Opens on sciences having different cultures, then traces astronomy: long bound to visible light and the human eye, widened by early lensed telescopes, improved by Galileo and later Newton along a path of ever bigger and better, then opened to the whole spectrum by the new astronomy; it calls astronomy an instrument-bound science that is still mainly receptive."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Sets biology beside it, through a scholar who moved into it from physics: its instruments intervene, as in gene splicing; yet both fields cannot advance without better instruments, so the sciences are embodied in instruments, in different styles, mathematics coming last through computers."
+    }
+  ],
+  "tone": "Measured, descriptive and scholarly."
 }

@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which conclusion follows from the line on the value of joining arts and sciences.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "The third paragraph says the study of place shows the value of joining arts and sciences to understand the human condition better."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The quoted line, at the start of paragraph 3, read for its means and its end.",
+  "ways": [
+    "restate the line and match",
+    "strike out the reversed and the garbled"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It keeps the line's words: bridging, pursuit, human understanding."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It holds every key word of the line, only in a different order."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The passage does say literature conveys the feeling of places."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one sentence",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

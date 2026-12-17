@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "2",
+  "ways": [
+    {
+      "name": "untangle the stem, then test each choice",
+      "steps": [
+        "Restate: find the one choice that, if true, clashes with the passage.",
+        "Choice 1: the passage says microscopes can be, not always are, interventional, so one instrument doing both does not clash.",
+        "Choice 3 adds a fact about microscopes the passage does not touch; choice 4 is about the past and about gravity, while the passage's claim of need is about today.",
+        "Choice 2 ties a science's culture to computers and denies mathematics one until now, against the passage's view that each science has its culture and differs only in its style of embodiment; choose 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "go to the lines on mathematics",
+      "steps": [
+        "Find the end of paragraph 2: mathematics is perhaps the last discipline to take on technical embodiment, through computers.",
+        "Set it beside paragraph 1's opening: different sciences show different cultures.",
+        "Choice 2 says mathematics is only now gaining a scientific culture, which swaps embodiment for culture and denies the passage's frame; choose 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage sorts styles by discipline and allows that biological instruments are only often interventional, so a dual instrument does not clash."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage says nothing of microscopes and the spectrum, so this adds without clashing."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage's claim of need is for the sciences today and never mentions gravity, so a past discovery without instruments leaves it standing."
+    }
+  ],
+  "check": "Each of 1, 3 and 4 can be added to the passage without denying any of its sentences; 2 denies its frame of every science having a culture of its own.",
+  "sure": "not sure",
+  "doubt": "The rival is choice 4. A reader may take the passage's claim that the sciences cannot progress without improving instruments to be denied by a great discovery made with none. The case for 2: that claim is about the sciences today, and the passage never speaks of gravity, so 4 leaves it standing; choice 2 instead makes mathematics lack a scientific culture until computers came, while the passage holds that each science has its own culture and treats mathematics as a science only lately embodied in machines. But choice 2's clash with the passage is one of reading culture against embodiment, so the doubt stands."
 }

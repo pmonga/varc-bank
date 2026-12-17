@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why the seeming waste of starting an eye and then losing it cannot be avoided.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "The second paragraph: every embryo of the species begins an eye, and since brain and eye form together, the least harmful path to no eye is to make one and then undo it."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The quoted pair of words, found in paragraph 2, and the researcher's reason that follows them.",
+  "ways": [
+    "go to the lines named",
+    "strike out what the paragraph does not give"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Scarce food is the passage's main reason for losing costly parts, so it feels like the reason for any loss."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Darkness is the obvious cause anyone would guess for eyes failing in a cave."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It echoes paragraph 1, where losses are balanced by gains."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "far"
     }
   }
 }

@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1432",
+  "ways": [
+    {
+      "name": "find the pairs that must sit together",
+      "steps": [
+        "Sentence 4 points back to a notion of films holding dual citizenship as cinema and literature; that notion is sentence 1, so 1 then 4.",
+        "Sentence 4 ends on the assumption that literature is the frame for studying adaptation; sentence 2 shows that assumption holding even as films draw from many other sources, so 4 then 2.",
+        "Sentence 3 begins as if, reading a motive into the stubborn tie of sentence 2, so it closes.",
+        "Key 1432."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "find the opener and the close",
+      "steps": [
+        "Sentence 1 needs nothing before it: it brings in the phrase it discusses.",
+        "Sentence 3 interprets a pattern already shown, so it comes last.",
+        "Of 4 and 2, 4 points back to 1 by this, so it comes second; 2 follows.",
+        "Key 1432."
+      ],
+      "skills": [
+        "S-order-sentences"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2143",
+      "why_wrong": "Putting 2 first leaves sentence 4's claim of the assumption after the evidence for it, and 1 cuts between them."
+    },
+    {
+      "choice": "1423",
+      "why_wrong": "Sentence 3's as if reading needs the stubborn attachment of sentence 2 before it, not after."
+    }
+  ],
+  "check": "Read 1432: the phrase, the deeper assumption beneath it, the evidence of that assumption, the motive read into it; each link holds.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "state the inference and find its denial",
+      "steps": [
+        "Find the researcher's conclusion in paragraph 5: having eyes or not has no tie to how much carotenoid the fat holds.",
+        "A result that shows such a tie would undo it.",
+        "Choice 3 has yellow fat only in eyeless young: pigment then goes with having no eyes.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "test each result against the conclusion",
+      "steps": [
+        "Choice 1, eyed young with white fat: fits either view, so it proves nothing against the conclusion.",
+        "Choice 2, eyed young with yellow fat: shows pigment without eyelessness, which supports the conclusion.",
+        "Choice 4, eyeless young with white fat: is what the passage itself reports in support.",
+        "Choice 3 alone ties pigment to eyelessness; choose it."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Eyed young with pale fat are what both views expect, so they do not touch the conclusion."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Eyed young with yellow fat show pigment apart from eyelessness, which backs the conclusion."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Eyeless young with pale fat are the very finding the passage gives in support."
+    }
+  ],
+  "check": "Deny the conclusion and it reads: the pigment does follow eyelessness; only choice 3 is a result of that shape.",
+  "sure": "sure",
   "doubt": null
 }
