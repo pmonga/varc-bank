@@ -5,7 +5,8 @@
  *   npx tsx scripts/bank/key-compare.ts --all          (every paper with a key file in past_papers/keys/)
  *
  * It reads past_papers/keys/<year>-slot<slot>.json (source 2iim, not official), each question's solution.json (its answer and its
- * sure), and, where they exist, metadata.key.value (the first site's mark) and checks/<year>-slot<slot>/second-solve.json. It writes
+ * sure), and, where they exist, the read file's key (the first site's mark; from note 0036 read there, since metadata.key now holds the
+ * 2iim key) and checks/<year>-slot<slot>/second-solve.json. It does not read status. It writes
  * checks/<year>-slot<slot>/key-compare.json and nothing else:
  *   - for each question: id, ours, sure, key (the 2iim value, or null), result (agree, differ or no key); second (the second solve's
  *     answer) where there is a second solve; first_site {key, agrees_with_2iim} where the first site marks a key;
@@ -79,7 +80,6 @@ export function keyCompare(o: Paper): KeyCompareResult {
   for (const q of r.questions) {
     const id = qid(p.year, p.slot, q.number);
     const s = readJson(join(qDir(p, q.number), "solution.json"));
-    const m = readJson(join(qDir(p, q.number), "metadata.json"));
     const ours = String(s.answer);
     const sure = String(s.sure);
     const k = kf.questions[id];
@@ -87,7 +87,7 @@ export function keyCompare(o: Paper): KeyCompareResult {
     const result: Result = key === null ? "no key" : agrees(ours, key) ? "agree" : "differ";
     const row: KeyRow = { id, ours, sure, key, result };
     if (second && second.has(id)) row.second = second.get(id)!;
-    const fs = m && m.key && typeof m.key.value === "string" && m.key.value.trim() ? m.key.value : null;
+    const fs = typeof q.key === "string" && q.key.trim() ? q.key : null;
     if (fs !== null) {
       const a = key === null ? null : agrees(fs, key);
       row.first_site = { key: fs, agrees_with_2iim: a };

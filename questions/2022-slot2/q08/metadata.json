@@ -12,22 +12,28 @@
     "read_file": "past_papers/read/cracku/2022/slot2/varc/q008.json"
   },
   "key": {
-    "value": null,
-    "from": null,
+    "value": "2143",
+    "from": "2iim",
     "official": false,
-    "agrees_with_ours": null
+    "agrees_with_ours": true
   },
-  "status": "solved",
+  "status": "validated",
   "review": [
     {
       "by": "agent",
       "note": "0025",
       "what": "first blind solve",
       "on": "2026-12-17"
+    },
+    {
+      "by": "code",
+      "note": "0036",
+      "what": "the 2iim key agrees with a sure solve",
+      "on": "2026-12-17"
     }
   ],
   "made": "taken as it is",
   "created": "2026-12-17",
   "updated": "2026-12-17",
-  "version": 1
+  "version": 2
 }

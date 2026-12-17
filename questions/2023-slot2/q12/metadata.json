@@ -12,10 +12,10 @@
     "read_file": "past_papers/read/cracku/2023/slot2/varc/q012.json"
   },
   "key": {
-    "value": null,
-    "from": null,
+    "value": "3",
+    "from": "2iim",
     "official": false,
-    "agrees_with_ours": null
+    "agrees_with_ours": false
   },
   "status": "solved",
   "review": [
