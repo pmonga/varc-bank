@@ -782,3 +782,7 @@ One short entry for each round, newest last.
 - **Decided, the owner's to overrule:** our made-up stems are reworded; the check is not touched. In `for-owner.md` under "Decided for you".
 - Sent **0082** (the mend), **0083–0086** (0078–0081 again, each behind 0082 and its own predecessor), **0087** (`docs/For_the_reader.md` and a test that every field path is named; no record change; what a student sees left open).
 - Queue: 0081 (running, will stop), 0082, 0083, 0084, 0085, 0086, 0087.
+
+## Round 67 — Fri 18 Dec 2026, 01:54–01:55 IST
+
+- Nothing new to review: report on 0081 is the expected stop (0080 not on main; nothing changed; main still `a467259`). No owner entry. Agent on 0082. Queue: 0082 (running), 0083–0087. End of round.

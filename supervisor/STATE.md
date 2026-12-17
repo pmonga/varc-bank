@@ -1,6 +1,6 @@
 # The supervisor's state
 
-**Written:** Fri 18 Dec 2026, 01:52 IST, round 66.
+**Written:** Fri 18 Dec 2026, 01:55 IST, round 67 (nothing new: 0081 stopped at start, as expected; state below is round 66's, still true).
 
 - **Head of `main` last reviewed:** `a467259` (0077, the 2iim key page of 2017-2 kept). **Sound.**
   - Diff: BANK_STATUS only (one line). raw-keys tracked 0. Report: 3 requests (robots dry run; robots + 1 page), one host, all 200, no redirect, set-cookie 0; 48 of 80 across runs (45 after 0071 + 3: matches).
@@ -9,7 +9,7 @@
   - Not section 11: our own made-up words in a common form; nothing of the site's copied.
   - **Decided, the owner's to overrule:** reword our made-up stems; check-copy untouched.
 - **Sent round 66:** **0082** (reword the made-up stems in the two test files, and any test quoting them, e.g. `tests/keys.test.ts:200`; check-copy unchanged; tests count same; `tests/pastpapers_kept.test.ts` DIRECTION looked at, kept if not flagged). **0083** = 0078 again, **0084** = 0079 again, **0085** = 0080 again (stops if 0083/0084 not on main), **0086** = 0081 again (stops if 0085 not on main); each stops if 0082 not on main. **0087** `docs/For_the_reader.md` + a test that every field path in the records is named on the page; no record change; says what a student sees is open with the owner.
-- **Queue (round 66):** 0081 (running; will stop), 0082, 0083, 0084, 0085, 0086, 0087.
+- **Queue (round 67):** 0082 (running since 01:49 IST), 0083, 0084, 0085, 0086, 0087. 0081 stopped at start (0080 not on main), changed nothing: right.
 - **On 0082:** diff only `tests/` + BANK_STATUS; check-copy.ts unchanged (`git diff main -- scripts` empty); test count 227 same; read the diff: no expectation dropped/widened; reworded stems keep what the reader needs. Report must show check-copy 1 → 0.
 - **On 0083, 0084:** as 0071/0072 and 0075 (count: `node ~/scratch-varc/r33/count.js ~/dev/varc-bank`; read 0084's 5 answer first with `~/scratch-varc/r48/showp.sh <bank> <paper> <q>`). Check 2017-2 not sure ones against the key. **On 0085:** same, for the 2017-2 differs.
 - **On 0086:** diff only `scripts/bank/lists.ts`, tests, `study/` (3 new md + counts.json), BANK_STATUS; no questions/passages/checks/past_papers change; skills.md/knowledge.md unchanged; tests rise; `lists.ts --check` 0; counts.json numbers only (kinds sum 642: my count before 0084/0085 fact-stated 118, inference 112, summary 66, order 63, main-idea 49, odd 48, strengthen-weaken 41, purpose 40, meaning 37, author-agrees 34, place 27, tone 4, assumption 3); eight-words search over study/. Then the proposal to `for-owner.md` "Taken in" for the planning chat to decide (step 5 is theirs).
