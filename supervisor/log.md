@@ -59,3 +59,19 @@ One short entry for each round, newest last.
 - Noted: choice "1" is the answer of 9 of 20 choice questions. Not a fault by itself; watch the second solve.
 - Sent nothing: 0004 running, 0005 queued, then the stop for the planning chat.
 - Queue: 0004 (running), 0005.
+
+## Round 5 — Thu 17 Dec 2026, 15:30–15:32 IST
+
+- New: report on 0004. Agent now on 0005.
+- **Merge reviewed: `d0f527d` (0004). Sound.**
+  - Files: no protected file, no package file, nothing in `past_papers/`, `questions/`, `passages/` or `study/`. Only `checks/2025-slot1/{second-solve,compare}.json`, `scripts/bank/{compare,check-records}.ts`, `tests/bank.test.ts`, `BANK_STATUS.md`.
+  - Order: the second solve `e1fe15d` alone, before the compare `3f59085`.
+  - Code read whole: `compare.ts` writes only `compare.json`, settles nothing; a typed order agrees only on the exact digits (`agrees`, whitespace aside). The eight-words code moved into exported `copiedRuns`/`copiedInFolder`, one copy; `check-records.ts` behaves as before.
+  - Tests: 75 → 79, no `.skip`/`.only`/`.todo`.
+  - Ran in my copy: `npm run types` passes; `npm test` 79 pass; `check.ts` 0; `check-records.ts --paper 2025-1 --solved` 0; `compare.ts --paper 2025-1` 0 in a scratch copy, same bytes.
+  - Counts mine, from both files: 23 agree, 1 disagrees (q01: 3142 vs 2143, both not sure); not sure first 5, second 4, either 5. Same as the report and as my STATE.
+  - My read as a teacher, rule: every question whose number is 1 more than a multiple of 3 (q01, q04, q07, q10, q13, q16, q19, q22), plus the not-sure ones not yet read (q02, q17); my answer first. 9 agreed answers, I agree with all 9. q01: I read 2143, not sure; not settled, listed for a person. 0 to change.
+  - Eight-words over `checks/`: by `compare.ts`, 0 hits. Secrets: none in the diff.
+- Found: the second solver knew the first's not-sure ids from `BANK_STATUS.md` (the report says so). Small; in STATE for the next second-solve note.
+- Sent 0006 (two small check mends: `checks/` in `check-records.ts`'s eight-words test; a proof of `key.ts`'s committed guard). Needs no owner's word and touches no record, so it cannot be undone by the planning chat's read.
+- Queue: 0005 (running), 0006. Then stop for the planning chat's read of the sample.
