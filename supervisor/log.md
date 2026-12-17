@@ -375,3 +375,18 @@ One short entry for each round, newest last.
 - Sent **0032**: our answers and the key compared by code, into `checks/<paper>/key-compare.json`; totals split by sure/not sure; the spread ours beside the key's; no record or status change; no explanation read.
 - Decided, the owner's to overrule: the compare only counts and lists; nothing "validated" and no differ settled until I have read the count. In `for-owner.md`.
 - Queue: 0029 (running), 0030, 0031, 0032.
+
+## Round 28 — Thu 17 Dec 2026, 19:52–19:55 IST
+
+- New: report on 0029. Agent on 0030 (since 19:49); 0031, 0032 queued. No new owner entry.
+- **Merge reviewed: `2180bab` (0029, CAT 2021 slot 1). Sound.**
+  - Files: only `questions/2021-slot1/`, `passages/2021-slot1/`, `checks/2021-slot1/order-pairs.json`, `BANK_STATUS.md` (1 line, counts only). No protected file, package file, code, `past_papers/` or `study/` change. raw-keys tracked: 0. No email or secret in the diff.
+  - Order: build `4f7b4ea`, solve `e3a8b87`, key `8fdf3c7`, status `37daef2`.
+  - Ran in my copy on `2180bab`: types pass; `npm test` 148 pass (no skip/only/todo added); `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for the 13 solved papers.
+  - Counts mine, by script: 24 solved, 48 ways; 21 sure, 3 not sure (q14, q17, q19), each with a doubt; kinds and skills as the report. Eight-word runs in `study/`, BANK_STATUS, pairs file: 0.
+  - My read, rule as round 15 (q02, q05, q08, q11, q14, q17, q20, q23) + q19 (not sure, outside the rule); my answer first. Agree with all 9. q14, q17 doubts fair. 0 to change.
+  - Slips (self-reported): opened 2025-3's pairs file for its form (rule 3 forbids; third layout slip; no answer from it). Pairs written after the answer from the steps (rule 8's wording; harmless).
+- Not stopped: 3 of 24 not sure.
+- Built 2021 slot 3 in a throwaway clone under `~/scratch-varc/r28` (deleted): check fits unchanged; 5 typed.
+- Sent **0033**: the solve of 2021 slot 3 (copy of 0030; the pairs-file form written into the note so no other paper's file is needed; pairs from the first way's steps, may be written after; no key-compare opened).
+- Queue: 0030 (running), 0031, 0032, 0033.

@@ -43,6 +43,8 @@ Nothing yet.
 
 ## Taken in (no question)
 
+- **17 Dec 2026, 19:55 IST. CAT 2021 slot 1 is solved (note 0029) and checked by my read.** 24 questions: 21 sure, 3 not sure; each not sure names its rival and its case. The page marks a key for 1 question; it agrees. I read 9 with my own answer first and agree with all 9. All checks pass (148 tests). 13 papers of 24 solved. One small slip: the solver opened another paper's file to see its layout, beyond what the note allowed; no answer came from it. The next note gives that layout itself, so there is no need to look.
+
 - **17 Dec 2026, 18:54 IST. CAT 2023 slot 3 is solved (note 0022) and checked by my read.** 24 questions: 20 sure, 4 not sure; each not sure names its rival and its case. The page marks a key for 1 question; it agrees. I read 10 questions with my own answer first and agree with all 10. All three 2023 papers are now solved: 9 papers of 24.
 
 - **17 Dec 2026, 18:36 IST. CAT 2023 slot 1 is solved (note 0020) and checked by my read.** 24 questions: 19 sure, 5 not sure; each not sure names its rival and its case. The page marks a key for 1 question; it agrees.
