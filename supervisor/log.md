@@ -120,3 +120,19 @@ One short entry for each round, newest last.
   - The report owns a slip (a check's output aimed at a loose `/tmp` file; refused, nothing written). Noted; no harm.
 - Sent nothing: 0008 running, 0009 queued.
 - Queue: 0008, 0009.
+
+## Round 9 — Thu 17 Dec 2026, 17:24–17:28 IST
+
+- New: report on 0008. Agent now on 0009; nothing queued after it.
+- **Merge reviewed: `2ef11f3` (0008). Sound.**
+  - Files: only `questions/2025-slot2/`, `passages/2025-slot2/`, `study/{skills,knowledge}.md`, `BANK_STATUS.md`. No protected file, no package file, no code, nothing in `past_papers/` or `checks/`.
+  - Order: build `165820e`, solve `b37a0cb`, key `136628c` (q01 metadata only: page key agrees), status `0dcffa7`.
+  - Ran in my copy: `npm run types` passes; `npm test` 108 pass; `check.ts` 0; `check-records.ts --paper 2025-2 --solved` 0; `--paper 2025-1 --solved` 0 (its eight-words test over `study/` and `checks/` included).
+  - Counts mine, by script: 18 sure, 6 not sure (q05, q06, q07, q13, q15, q22), all 24 `solved`, all with 2+ ways; kinds and answer spread (1:4, 2:4, 3:6, 4:6) as the report. Each not-sure doubt names a rival and its case.
+  - Passages p1–p4 read whole: tied right; p3's 2 paragraphs look like the source.
+  - My read as a teacher, rule: every question whose number is 2 more than a multiple of 3 (q02, q05, q08, q11, q14, q17, q20, q23), q24 added to make 8 sure ones, plus every not-sure one; my answer first. 8 sure: I agree with all 8. Not sure: I would not settle any of the 6 either (q07 and q22 I am torn too). 0 to change.
+  - New entries `S-untangle-stem`, `K-negative-stems`: general, used by 8 questions. Right grain.
+  - Secrets: none in the diff. `BANK_STATUS.md`: counts only.
+  - The solver opened one filled slot-1 question for layout, against rule 3, and says so. Decided, the owner's to overrule: allowed from 0010, one question, for layout only, named. In `for-owner.md`.
+- Sent 0010 (solve of 2025 slot 3) and 0011 (its second blind solve, the last).
+- Queue: 0009 (running), 0010, 0011.

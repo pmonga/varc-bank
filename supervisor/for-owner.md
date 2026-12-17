@@ -12,6 +12,8 @@ Nothing yet.
 
 ## Decided for you (yours to overrule)
 
+- **17 Dec 2026, 17:26 IST. A solver may look at one filled record of the sample, for its layout.** The solver of 2025 slot 2 opened one filled question of the sample to see how a record is laid out, not to solve; that question is on another passage. From note 0010 a solver may open the four files of one question of 2025 slot 1 for that, nothing more of another paper, and says which. A second blind solver still opens nothing of the first.
+
 - **17 Dec 2026, 17:10 IST. Who may mark a question "validated".** Note 0007 puts the planning chat's rule of 17 Dec into the check: "validated" only when the solve is sure and a key agrees, or when a person has settled it (a review entry marked "person"). A not-sure question only by a person. Today nothing is validated.
 
 - **17 Dec 2026, 15:44 IST. A passage's direction may be two lines.** In 5 of 102 passages (2022 slot 1 p1–p4, 2023 slot 3 p4) the page puts a second short heading line under the usual one. Both go into the passage's direction, each on its line, so the passage's text is its own. I let it stand.
@@ -24,6 +26,8 @@ Nothing yet.
 - **17 Dec 2026, 15:05 IST. The shape of a question's records, for the sample.** Note 0002 builds it as I proposed from the design copy, section 4: one folder for each question (question, solution, structure, metadata) and one for each passage (its text as it was, by code; and our reading of it, in our words). The page's key is kept out of every record until our solve is committed, then filled by code and compared. It is a proposal: the planning chat reads it with the sample paper (CAT 2025 slot 1) and may change it.
 
 ## Taken in (no question)
+
+- **17 Dec 2026, 17:26 IST. CAT 2025 slot 2 is solved (note 0008) and checked by my read.** 24 questions: 18 sure, 6 not sure (a quarter, the most allowed); each not sure names its rival and the case for it. The page marks a key for 1 question; it agrees with ours. Answers spread 4, 4, 6, 6 over choices 1 to 4. I solved 8 sure questions myself first: I agree with all 8. Of the 6 not sure, I would not settle any either. 108 tests and all checks pass; nothing fetched. Its second blind solve (0009) is running. Sent: 0010 (solve of 2025 slot 3) and 0011 (its second blind solve, the last paper solved twice).
 
 - **17 Dec 2026, 17:10 IST. The read of the sample is taken in; the bank goes on.** Notes sent: 0007 (the "assumption" kind, q23 moved to it; the "validated" rule; two leftover brackets out; no answer changed), 0008 (the solve of CAT 2025 slot 2), 0009 (its second blind solve). q02 left as it is, as you asked. Then 2025 slot 3 with its second solve, and from there one solve a paper, by my read.
 
