@@ -761,3 +761,14 @@ One short entry for each round, newest last.
 - My slip: 0075 gave the records check under `scripts/pastpapers/`; it is `scripts/bank/`. The agent found it. New notes will name the right folder.
 - No note sent: the queue holds four.
 - Queue: 0076 (running), 0077, 0078, 0079.
+
+## Round 65 — Fri 18 Dec 2026, 01:35–01:40 IST
+
+- New: report on 0076, merged as `f2f9575`. Agent on 0077 (since 01:35). No new owner entry.
+- **Merge reviewed: `f2f9575` (0076, CAT 2017 slot 2 solved blind, the last paper). Sound.** Only 136 question files, 10 passage files, the 2017-2 order-pairs file, BANK_STATUS. No code, test, config, package, study, raw or protected change; no request. Solve committed before the key run (which found no key).
+- Ran in my copy on `f2f9575`: types pass; `npm test` 227 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 24 papers.
+- My count: 34 solved, 27 sure, 7 not sure, as the report. Totals: 537 validated, 570 agree, 31 differ, 41 no key (34 are 2017-2, keyed next).
+- Read 17 myself, my answer first: by rule q = 1 mod 4 outside the report's sample and the not-sure list (q05 q09 q17 q21 q29 q33), plus q02 q06; every not sure (7); the two sure orders (q19 q34). Same as the record on all 17. 0 to change.
+- Low: after the solve commit the agent searched the read files for "key"; no key value was there. No harm; noted.
+- All 24 papers are now solved. Sent **0080** (the 2017-2 differs; list taken from the compare file) and **0081** (step 5: the lists proposed, counted by code; no record change; the planning chat decides).
+- Queue: 0077 (running), 0078, 0079, 0080, 0081. Next round: `docs/For_the_reader.md` as 0082.

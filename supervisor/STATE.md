@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 01:40 IST, round 65.
+
+- **Head of `main` last reviewed:** `f2f9575` (0076, CAT 2017 slot 2 solved blind, the last paper). **Sound.**
+  - Files: 136 under `questions/2017-slot2/`, 10 under `passages/2017-slot2/`, `checks/2017-slot2/order-pairs.json` (q01 3 pairs; q11, q19, q34 4 each), BANK_STATUS. No code, test, config, package, study, raw, gitignore or protected change. Commits: build `478bd02`, solve `f1c4300`, key run `9dfacd7` (empty: no 2iim file yet, page marks none): solve before key.
+  - Ran in my copy on `f2f9575`: types 0; 227 tests; check.ts 0; check-copy 0; check-records --solved 0 for all 24 papers.
+  - My count: 2017-2 34 solved, 27 sure, 7 not sure (q01 q10 q11 q23 q25 q30 q32). Matches the report. Totals: validated 537; agree 570; differ 31; no key 41 (34 of 2017-2 not yet keyed + 7).
+  - Blind: agent opened only 2024-1 q05 for layout (allowed). Slip (low): after the solve commit it searched 2017-2 read files for "key"; it saw no key value (the page marks none). Solve was already committed: no harm.
+  - **My read, answer first, 17:** rule q = 1 mod 4 outside report sample and not-sure list (q05 q09 q17 q21 q29 q33) + q02 q06; every not sure (7); sure orders q19 q34. Same as the record on all 17 (on q01, q10, q11, q23, q25, q30, q32 I lean the record's answer too). **0 to change.**
+- **Sent round 65:** **0080** (2017-2 differs, generic: list taken from key-compare.json; stops if 0078 or 0079 not on main; none differ → BANK_STATUS only). **0081** (step 5, the lists proposal: `scripts/bank/lists.ts` + test, `study/counts.json`, `study/kinds.md`, `study/modules.md`, `study/lists-proposal.md`; `lists.ts --check`; no record change; skills.md/knowledge.md not edited; stops if 0080 not on main).
+- **Queue (round 65):** 0077 (running since 01:35 IST), 0078, 0079, 0080, 0081.
+- **On 0077, 0078:** as 0071/0072 (count: `node ~/scratch-varc/r33/count.js ~/dev/varc-bank`). Check 2017-2 not sure ones against the key.
+- **On 0079:** as 0075, 5 folders of 2017-1; pairs file only for a persuaded order; read all 5 answer first (`~/scratch-varc/r48/showp.sh <bank> <paper> <q>`). **On 0080:** same, for the 2017-2 differs.
+- **On 0081:** diff only `scripts/bank/lists.ts`, tests, `study/` (3 new md + counts.json), BANK_STATUS; no questions/passages/checks/past_papers change; skills.md/knowledge.md unchanged; tests rise; `lists.ts --check` 0; counts.json numbers only (kinds sum 642: my count fact-stated 118, inference 112, summary 66, order 63, main-idea 49, odd 48, strengthen-weaken 41, purpose 40, meaning 37, author-agrees 34, place 27, tone 4, assumption 3 before 0079/0080); eight-words search over study/. Then the proposal goes to `for-owner.md` "Taken in" for the planning chat to decide (step 5 is theirs).
+- **Next notes:** `docs/For_the_reader.md` (from-owner entry 2: "when all are solved"; all are solved now): what each field of each record means and which statuses may be shown (nothing shown as settled before key or person; entry 5's open question on what a student sees). Write it next round as 0082. Also look then at the 2025-1 summary question that holds its direction line in `text`. Then step 6 (learning-note sample) waits on the planning chat's decision of the lists. No-key left (7: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21) for a later look or a person. BANK_STATUS double 0039 line (low).
+- **For a person so far (27):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-1 q21, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27. Persuaded where I lean our old answer (a person's glance): 2018-1 q22, q28.
+- **Open with the owner:** none of mine.
+
+## Earlier rounds
+
+- **Round 64 (01:24 IST):**
 **Written:** Fri 18 Dec 2026, 01:24 IST, round 64.
 
 - **Head of `main` last reviewed:** `109b174` (0075, the 8 differs of 2018 read again). **Sound.**
@@ -17,7 +37,6 @@
 - **For a person so far (27):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-1 q21, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27. Persuaded where I lean our old answer (a person's glance): 2018-1 q22, q28.
 - **Open with the owner:** none of mine.
 
-## Earlier rounds
 
 - **Round 63 (01:20 IST):**
 **Written:** Fri 18 Dec 2026, 01:20 IST, round 63.

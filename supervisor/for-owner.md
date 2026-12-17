@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 01:40 IST. CAT 2017 slot 2 solved blind (note 0076, merged and checked). All 24 papers are now solved.** All checks pass (227 tests); my count from the files is the same.
+  - 34 questions: 27 sure, 7 not sure. I read 17 myself, my answer first: I agree with every one.
+  - Its key is next (0077 running, 0078), then the differs of 2017-1 (0079) and 2017-2 (0080).
+  - **Step 5 started (note 0081):** the kinds with their share by year, the skills, the knowledge and the modules, counted by code and written as a proposal. No record changes. It comes to the planning chat to decide.
+  - Next after that: `docs/For_the_reader.md` for the product's reader (entry 2 asked for it once all are solved).
+
 - **18 Dec 2026, 01:24 IST. The 8 differing answers of 2018 read again (note 0075, merged and checked).** All checks pass (227 tests); my count from the files is the same.
   - 5 persuaded by the key (2018-1 q04, q22, q28; 2018-2 q25, q28): each names what our first read missed. I reach the key on 3; on 2018-1 q22 and q28 I lean our old answer mildly. Both stay "not sure" with our old case written: for a person's glance.
   - 3 not persuaded (2018-1 q01, 2018-2 q17, q27), "not sure", both cases written, listed for a person.
