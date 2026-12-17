@@ -361,3 +361,17 @@ One short entry for each round, newest last.
 - Took entry 4 into `STATE.md`: the spread of the keys beside ours, by code, goes in the compare note; the 2017/2018 reader mend before those builds (already planned); the counts after three papers' keys go high in `for-owner.md`.
 - No note sent: two queued ahead.
 - Queue: 0028 (running), 0029, 0030.
+
+## Round 27 — Thu 17 Dec 2026, 19:44–19:52 IST
+
+- New: report on 0028. Agent on 0029 (since 19:40); 0030 queued. No new owner entry.
+- **Merge reviewed: `333ddb4` (0028, the key reader and matcher, CAT 2025 slot 1). Sound.**
+  - Diff `bc406aa..333ddb4`: `read-keys.ts`, `check-copy.ts`, `tests/keys.test.ts`, `tests/keys_made_up.ts`, `past_papers/keys/2025-slot1.json`, `BANK_STATUS.md`. No protected file, no package file, no `.gitignore`, `config/` or `fetch.ts` change. raw-keys tracked: 0.
+  - Read the reader whole: takes only passage p, stem p, `ol.choice > li` and the one "Correct Answer" tooltip; marked choice matched by its words (position never our id); typed via sentences into our numbering; two-to-one and weak/tied give no key. Bar 0.8, margin 0.2, in code.
+  - Key file: 24 ids, all keyed, `2iim`, `official: false`, no text or address; scores ≥ 0.941, margins ≥ 0.486 (my count).
+  - Ran in my copy on `333ddb4`: types pass; `npm test` 148 pass (130 → 148; no skip/only/todo); `check.ts` 0; `check-copy.ts` 0 (no kept pages in my copy, so trivially; the agent's run on the real pages: 0, its word); `check-records --solved` 0 for 12 papers. No secret or address in the diff (only `example.invalid` in the made-up test page).
+  - q01 cross-check could not be made: 2025 slot 1 has no first-site key. My note's error; the agent said so.
+- Sent **0031**: the same reader for the other ten kept papers; no compare, no record change.
+- Sent **0032**: our answers and the key compared by code, into `checks/<paper>/key-compare.json`; totals split by sure/not sure; the spread ours beside the key's; no record or status change; no explanation read.
+- Decided, the owner's to overrule: the compare only counts and lists; nothing "validated" and no differ settled until I have read the count. In `for-owner.md`.
+- Queue: 0029 (running), 0030, 0031, 0032.
