@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "match the lines on the road narrative",
+      "steps": [
+        "Paragraph 1 says the road narrative of that decade stressed the independence of travel by road and the worth of rural folk ways.",
+        "Independence of road travel is the freedom travel gives: choice 4."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out the twists",
+      "steps": [
+        "Choice 1 says the travellers took part in local ways; the text says only that the books valued them.",
+        "Choice 2 says the books built up a wish for independence in the heroes; the text says they stressed the independence of the road.",
+        "Choice 3 adds that the self found was set apart from others; the text says only that the heroes found themselves.",
+        "Choice 4 is left: choice 4."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The books valued rural folk ways; nothing says the travellers took part in them."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It turns a stress on the independence of road travel into the growth of a wish in the heroes."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It adds a contrast with others to the heroes' finding of themselves."
+    }
+  ],
+  "check": "The text's stress on how independent the road traveller is matches a celebration of the freedom of travel.",
+  "sure": "sure",
   "doubt": null
 }

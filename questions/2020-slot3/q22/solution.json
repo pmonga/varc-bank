@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find where the reviewer departs from the book",
+      "steps": [
+        "The book holds, with Rousseau, that civilisation with its coercion, classes and laws chains people, and that farming brought war and injustice.",
+        "The reviewer says the truth lies between the stated positions and that the choice between Hobbes and Rousseau is false, since humanity is both.",
+        "So the reviewer does not accept the book's picture of civilisation as coercive and unjust: choice 4."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out the points of agreement or silence",
+      "steps": [
+        "Choice 2: the reviewer grants that farming brought disease.",
+        "Choice 3: the reviewer grants that small bands can live in friendly, property-less ways.",
+        "Choice 1: the reviewer notes that knowledge grew with settlement, but the book is not said to hold any view on that, so no difference of views is shown.",
+        "Choice 4 is left: choice 4."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The reviewer raises the growth of knowledge as something the book overlooks, not as a view of the book's that the reviewer rejects."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The reviewer grants that settling and taming animals may have brought disease."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The reviewer grants that small groups can live in friendly, property-less ways; the doubt is only about large settlements."
+    }
+  ],
+  "check": "The reviewer's closing line rejects the either-or of the book, whose Rousseau side is civilisation as chains: choice 4.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "negate each choice and test it",
+      "steps": [
+        "Turn the stem round: find the choice whose opposite backs the writer.",
+        "The opposite of choice 2 is that the crisis was a failure of collective action to fix the problems.",
+        "The writer blames slow governments and says everyone is in this together; a failure to act together fits that: choice 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "strike out the choices whose truth the writer holds",
+      "steps": [
+        "Choice 1: the writer holds that the gap between science and the arts has narrowed; its opposite would oppose the writer.",
+        "Choice 3: the writer holds that most people lack the basics of finance; its opposite would oppose the writer.",
+        "Choice 4: whether it lasted two years is not a claim of the writer's; its opposite backs nothing.",
+        "Choice 2 is left: choice 2."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The writer believes the science-arts gap has narrowed, so if this were false it would undercut the writer."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The writer holds that most people do not grasp finance, so if this were false it would undercut the writer."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The two years are how long the writer has followed the crisis, not its length; its being false backs no claim."
+    }
+  ],
+  "check": "Negated, choice 2 says joint action failed; the writer's charge against sluggish governments and the shared fate both agree.",
+  "sure": "sure",
   "doubt": null
 }

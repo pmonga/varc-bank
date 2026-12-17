@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The best summary of a short passage on why language evolved.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The passage sets a leading view on facts against a second view on bonding, and says bonding aided survival."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The word marking the first view as the dominant one, and the turn to the other view.",
+  "ways": [
+    "match the two views and the gain",
+    "strike out the twists"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It has both views and survival, and only its claim of a shift in scholarly opinion is wrong."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It speaks of a challenge to a narrow view, which sounds like the turn in the passage."
+    },
+    {
+      "choice": "1",
+      "why_tempting": "It mentions bonding, cooperation and survival, the words of the passage."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

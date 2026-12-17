@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What does not shape feminist scholars' view of Victorian women travellers.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "Gender roles, the scholars' own lens and the making of identity all drive the studies; class is only one tie among many and no clash of classes is discussed."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The turn in the stem, and the word tensions in one choice.",
+  "ways": [
+    "find what the scholars' reading does not draw on",
+    "strike out what the paragraph shows"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "It sounds like a general academic aim rather than an influence."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Perspective is not named as such; the paragraph uses names of schools of thought."
+    },
+    {
+      "choice": "1",
+      "why_tempting": "It adds the word issues, which the paragraph does not use."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "far"
     }
   }
 }

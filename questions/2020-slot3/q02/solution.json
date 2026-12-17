@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "match the claim to a line on wealth and contact",
+      "steps": [
+        "The claim ties wealth to buying time away from screens.",
+        "Only one quoted line also ties a social class to how much people live off screens: the close of paragraph 4, which says ease with people may mark class.",
+        "That line rests on the contrast just before it of rich children with less screen time and poor children with more: choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the lines that speak of no class",
+      "steps": [
+        "Choice 1 says the services cost nothing; it says nothing of the rich staying off screens.",
+        "Choice 3 says screens fill a gap in lonely lives; it speaks of everyone, not of the rich.",
+        "Choice 4 says the platforms are unhealthy; it gives a reason one might avoid them, but not that the rich do.",
+        "Choice 2 is left: it makes contact with people a mark of class: choice 2."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It says the services are free and the same for all; it does not show the rich paying to keep away."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It speaks of screens filling a social gap for people at large, with no word on wealth."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It gives the harm that makes screens look low, but not that the well-off are the ones who step away."
+    }
+  ],
+  "check": "Put the claim and choice 2 side by side: both say that how much one lives off screens follows one's class.",
+  "sure": "sure",
   "doubt": null
 }

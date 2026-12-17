@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which programme the writer would most likely back.",
+  "kind": "author-agrees",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The writer wants the gap in understanding between the financial world and ordinary readers narrowed."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The writer's claim that the gap between finance and the public must narrow.",
+  "ways": [
+    "match the writer's stated aim",
+    "strike out what the passage does not ask for"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It is about education, like the right answer, but aims at research rather than at the public."
+    },
+    {
+      "choice": "1",
+      "why_tempting": "The writer did call for laws to control risky products, which sounds like policy reform."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The writer is critical of finance as a closed priesthood, which an extreme remedy might seem to answer."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

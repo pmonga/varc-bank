@@ -1,6 +1,19 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Why a novelist wrote a book on the financial crisis: the story is gripping, and the public must close its gap in knowing how money works.",
+  "kind_of_writing": "The opening of a book, in the first person: the writer's reasons for writing it.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Tells how the writer came to the crisis while researching a novel, foresaw a disaster late, and gives the first reason for the book: the story is fascinating. Then argues the gap between finance and ordinary readers is now wider than the old one between science and the arts, and hopes to bridge it as an outsider."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Says the writer and reader need the same understanding, and points to the irony that after decades of individualism the crisis shows everyone shares one fate, for years to come."
+    }
+  ],
+  "tone": "Engaged and frank, a little indignant at slow governments, and keen to bring the reader along."
 }

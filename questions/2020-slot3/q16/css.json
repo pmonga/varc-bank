@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why scholars say Victorian women grew through their travels.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "Studies from the 1970s showed women's identities were formed differently abroad than at home, and so showed self-development through travel."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The word thereby in the line on identities at home and away.",
+  "ways": [
+    "find the reason the paragraph gives",
+    "strike out the misplaced reasons"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "Diverse identities appear in the same paragraph."
+    },
+    {
+      "choice": "1",
+      "why_tempting": "The paragraph is about feminist readings, so the word feminist sounds right."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The women's class is named in the paragraph."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

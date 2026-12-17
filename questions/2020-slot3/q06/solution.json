@@ -1,8 +1,58 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "3",
+  "ways": [
+    {
+      "name": "build the paragraph the links allow",
+      "steps": [
+        "Sentence 1 says showing inner worth by outward look rested on a split between being a woman and being feminine; sentence 5 explains the split (one fixed by birth, the other a process): the pair 1-5.",
+        "Sentence 2 follows: looks came to stand for conduct, and meeting the feminine ideal was judged by skill with beauty products; it carries 1's link between look and inner worth.",
+        "Sentence 4 draws the cost: women of the working class and women of colour are run down for failing that beauty ideal, which 2 made the measure.",
+        "Sentence 3 brings in a new actor, the makeover media, and says in general which ways of being a woman count as good or bad; no sentence needs it, and the paragraph 1-5-2-4 is whole without it: sentence 3."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test each sentence's fit",
+      "steps": [
+        "Remove 1, 5 or 2: the split between woman and feminine, or the step from look to conduct, is lost, and the rest hangs loose.",
+        "Remove 4: 1-5-2-3 also reads, but 3 shifts from the measure of femininity to what the media does today.",
+        "Remove 3: 1-5-2-4 runs from the idea to its measure to who is punished by it, one line of thought: sentence 3 is the odd one."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It sets up the split between woman and feminine that sentence 5 explains; the paragraph opens on it."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It turns the idea into a measure by looks and beauty products, which sentence 4 needs before it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It names who is run down for missing the beauty ideal that sentence 2 makes the measure, so it closes the paragraph."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It explains the split that sentence 1 names, so the two belong together."
+    }
+  ],
+  "check": "Read 1, 5, 2, 4: each step leans on the one before, and no sentence points to the media that only 3 brings in.",
+  "sure": "not sure",
+  "doubt": "Sentence 4 is the rival. Sentence 3 also follows 2 (its sorting of womanhood into good and bad echoes the measure of the ideal, and its race and class match 4), so 1-5-2-3 can stand, with 4 as the odd one; 3 and 4 even read well as a general claim and its case, which leaves one of them out either way."
 }

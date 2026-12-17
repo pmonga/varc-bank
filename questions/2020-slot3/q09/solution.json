@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the first sentence exactly",
+      "steps": [
+        "The first sentence says the writer has followed the crisis for over two years.",
+        "So the interest in it has run for at least two years: choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the misreadings",
+      "steps": [
+        "Choice 2 takes following as being pursued by someone; that is not the sense here.",
+        "Choice 3 says the crisis ran longer than the interest; the sentence says nothing of the crisis ending.",
+        "Choice 4 reads following as travelling and speaks of many crises; neither is there.",
+        "Choice 1 is left: choice 1."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-context-clues"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It takes following in the sense of being pursued, while the writer means keeping track of the crisis."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The sentence says nothing of when the crisis ends, so nothing of it outlasting the interest."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It adds travel and many crises; the writer follows one crisis, by study."
+    }
+  ],
+  "check": "More than two years of following means the interest is not under two years old: choice 1 says just that.",
+  "sure": "sure",
   "doubt": null
 }

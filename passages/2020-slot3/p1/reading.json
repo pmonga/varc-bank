@@ -1,6 +1,43 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "How time on screens is turning into a mark of class, with the rich buying their way back to face-to-face contact.",
+  "kind_of_writing": "An opinion piece in a newspaper, cut down, arguing from studies and from what tech workers do at home.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "States the claim: contact with people is becoming something the well-off pay for, while screens spread among the poor."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Says the free web was once open to all alike, and now looks cheap and unhealthy, so the rich step out of it while others cannot."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Gives the evidence of harm: a large study links heavy screen use in children to weaker test scores and changed brains, and adults to low mood."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Sets the push of laptops into public schools against the near screen-free schools the builders of tech pick for their own children, and draws the class line."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Blames the large tech firms for misleading the public, with experts paid to keep eyes on screens, so that real contact grows scarce."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Adds two forces that keep people on screens: work that punishes being offline, and lonely lives in which screens fill a gap."
+    }
+  ],
+  "tone": "Worried and critical of the tech firms, with a sharp eye on the gap between rich and poor."
 }

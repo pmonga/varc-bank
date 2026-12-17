@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find what runs through all three paragraphs",
+      "steps": [
+        "Paragraph 1: travellers write of their journeys and find themselves on them.",
+        "Paragraph 2: pictures of others in travel books are bound up with the writer's sense of self.",
+        "Paragraph 3: women wrote of their own experiences abroad, and of who they became.",
+        "Each is a first-person account of one's own life and self: autobiographical writing, choice 3."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the far genres",
+      "steps": [
+        "Choice 1: travel writing is tied to power, but it is a personal account, not reporting on politics.",
+        "Choice 2: feminist writing is how some scholars study it, not what it is.",
+        "Choice 4: nothing says travel writing is invented or set in the past.",
+        "Choice 3 is left: choice 3."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Its ties to empire are studied by scholars, but travel writing is a personal narrative, not news about politics."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Feminist work is a way of studying travel writing, not a genre it resembles."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Nothing in the passage treats travel writing as fiction about the past."
+    }
+  ],
+  "check": "Self-discovery, the sense of self and women's own accounts in all three paragraphs point to writing about one's own life.",
+  "sure": "not sure",
+  "doubt": "Choice 1 is the rival: the second paragraph, the longest, treats travel writing as a discourse in the service of imperial politics, so a reader may see it as nearest to political writing; the case against is that journalism is reporting, while each paragraph shows a writer narrating a personal journey."
 }

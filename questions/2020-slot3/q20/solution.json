@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the lines on collapse",
+      "steps": [
+        "Paragraph 3 says that, by the book's author, modern scholars see a civilisation's fall as a reprieve, when slaves win freedom and culture flowers.",
+        "A time of freedom and flowering culture is a time that lets societies and cultures change: choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out the other views",
+      "steps": [
+        "Choice 2, a step back, is the traditional view the book argues against.",
+        "Choice 3 ties collapse to the veneer theory, which the book rejects.",
+        "Choice 4 calls collapse a passing phase to be put right, which is not his view.",
+        "Choice 1 is left: choice 1."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Collapse as decline is the traditional view of a dark age, the one the book sets aside."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The veneer theory is what the book blames for the fear of collapse, not its own account of collapse."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The book does not treat collapse as a phase to be fixed; it treats it as a release."
+    }
+  ],
+  "check": "A reprieve in which the enslaved go free and culture flowers is change for the better in society and culture: choice 1.",
+  "sure": "sure",
   "doubt": null
 }

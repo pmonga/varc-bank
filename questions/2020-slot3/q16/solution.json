@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the reason the paragraph gives",
+      "steps": [
+        "Paragraph 3 says studies showed women's gendered identities were worked out one way at home and another way abroad.",
+        "That difference is what is said to show their self-development through travel.",
+        "So the self was reshaped away from home: choice 4."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out the misplaced reasons",
+      "steps": [
+        "Choice 1: the feminist view is the scholars', not something the women gained.",
+        "Choice 2: their class is said of them, but it is not given as the cause of self-development.",
+        "Choice 3: diverse identities are what the later studies stress in the narratives, not a quest the women set out on.",
+        "Choice 4 is left: choice 4."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The feminist lens belongs to the scholars studying the women, not to what the women developed."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The women were middle and upper class, but the passage does not give that as why travel developed them."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Diverse identities are what later scholars stress, not a quest the travellers were on."
+    }
+  ],
+  "check": "The sentence on self-development is drawn straight from the claim that identity differed at home and away; choice 4 restates that.",
+  "sure": "sure",
   "doubt": null
 }

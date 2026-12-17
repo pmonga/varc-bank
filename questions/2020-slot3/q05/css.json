@@ -1,19 +1,33 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on exaptation, nested organisation and the brain.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "A term is defined, then used; two ideas are named as given and carried to a new organ; the short name of the organ is then used bare."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Sentence 4 names two ideas as already given, so both must come before it.",
+  "ways": [
+    "define, build, apply, narrow",
+    "move one sentence and test"
+  ],
+  "traps": [
+    {
+      "choice": "2314",
+      "why_tempting": "Sentence 1 speaks of nesting, which seems to follow the doll picture of sentence 3 at once."
+    },
+    {
+      "choice": "3241",
+      "why_tempting": "Sentence 3 opens with a broad frame, which can look like an opener."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2314",
+      "closeness": "near"
     }
   }
 }

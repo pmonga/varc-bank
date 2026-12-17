@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "match the two views and the gain",
+      "steps": [
+        "The passage sets the main view (language arose to pass on facts about the world) against another (it arose for social bonds), and says the bonds helped survival through hunting and working together.",
+        "A summary must keep both views, the main one as the common one, and the gain in survival.",
+        "Choice 3 has the common view, the other view, and the survival through cooperation: choice 3."
+      ],
+      "skills": [
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out the twists",
+      "steps": [
+        "Choice 1 adds steady growth to higher forms; the passage says nothing of that.",
+        "Choice 2 says scholars have now moved over; the passage keeps the fact view as the main one.",
+        "Choice 4 speaks of labelling objects and of experts challenging, and drops survival.",
+        "Choice 3 is left: choice 3."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It invents a steady rise to higher forms of language and drops the clash of two views."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It says scholars have now moved to the social view, while the passage keeps the fact view as the leading one."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It adds labelling objects, calls the main view narrow, and leaves out survival."
+    }
+  ],
+  "check": "Choice 3 holds the two views in their weights and the gain to survival, and adds nothing.",
+  "sure": "sure",
   "doubt": null
 }

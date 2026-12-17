@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "How the passage says the big tech firms mislead the public.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      4,
+      5
+    ],
+    "in_our_words": "The firms tell poorer families that screens are good and sold laptops to schools, yet in their own valley they send children to schools that keep screens out."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The phrase on confusing the public in paragraph 5, read with the school story just before it.",
+  "ways": [
+    "read the lines around the phrase",
+    "strike out what is not said"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Paragraph 2 speaks of data and attention being sold, so a choice on data mining sounds familiar."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Paragraph 5 does name psychologists and neuroscientists on staff, so the choice borrows real words."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The bill on disconnecting is in the passage, in the next paragraph."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

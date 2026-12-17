@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which claim, if untrue, would back the writer.",
+  "kind": "strengthen-weaken",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "The writer faults the slowness of governments and says the crisis shows everyone shares one fate."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The double turn: the claim is false, and its falsehood must back the writer.",
+  "ways": [
+    "negate each choice and test it",
+    "strike out the choices whose truth the writer holds"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "The two years in the opening line make it feel tied to the text."
+    },
+    {
+      "choice": "1",
+      "why_tempting": "A reader who loses the turn picks a claim the writer makes."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is the writer's claim, so a reader who forgets the negation picks it."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

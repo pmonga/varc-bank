@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find what the scholars' reading does not draw on",
+      "steps": [
+        "Turn the stem round: three things shape the feminist scholars' reading; find the one that does not.",
+        "Paragraph 3 shows the scholars working with gender (men as explorers, women as travellers), with their own lens (liberal, then later a newer turn), and with how identity is made at home and away.",
+        "Class appears only as one of the ties through which women's identities were worked, and as the class the women came from; nothing speaks of tension between classes: choice 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out what the paragraph shows",
+      "steps": [
+        "Choice 1: the gender roles of men and women are central to the paragraph; struck out.",
+        "Choice 3: the paragraph names a liberal and a later turn in perspective; struck out.",
+        "Choice 4: identities negotiated at home and away, and split ones later; struck out.",
+        "Choice 2 is left: choice 2."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The paragraph turns on ideas of men as explorers and women as travellers or as tied to the home, so gender plainly shapes the reading."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The paragraph names the liberal view and the later turn, so the scholars' own lens plainly shapes the reading."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "How identity forms at home and away, and in fragments, is the core of the studies described."
+    }
+  ],
+  "check": "Class is named as a tie of identity and as the women's rank, not as a conflict; the other three are each the subject of a line.",
+  "sure": "sure",
   "doubt": null
 }

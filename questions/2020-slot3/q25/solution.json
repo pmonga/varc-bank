@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "2",
+  "ways": [
+    {
+      "name": "keep the comparison the passage opens with",
+      "steps": [
+        "The passage opens on a claim that metabolic theory may found ecology as genetic theory founds evolutionary biology.",
+        "The rest shows that genetic theory's success lies in many models of many kinds, loosely tied by a shared base.",
+        "A summary must keep genetic theory's range and foundational place, and the hope for metabolic theory: choice 2."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the twists and gaps",
+      "steps": [
+        "Choice 1 says metabolic theory need not follow that path, which the passage does not say.",
+        "Choice 3 says metabolic theory must have the same range; the passage says only that it may become a base.",
+        "Choice 4 keeps genetic theory alone and drops metabolic theory and ecology.",
+        "Choice 2 is left: choice 2."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It says metabolic theory need not grow the same way, a claim the passage never makes."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It turns the hope that metabolic theory may found ecology into a demand that it must have the same range."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It leaves out metabolic theory and ecology, the comparison the passage is built on."
+    }
+  ],
+  "check": "Choice 2 holds both theories and their fields, as the opening claim pairs them, and keeps the range of genetic theory.",
+  "sure": "not sure",
+  "doubt": "Choice 4 is the rival: all but the first sentence of the passage is about how genetic theory's range of models made it a success, and choice 4 states that lesson, while choice 2 keeps the comparison but leaves out that the range is the cause of success; a reader may weigh the body over the opening."
 }

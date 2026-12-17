@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What follows from the passage's first sentence.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The opening line gives a span of over two years during which the writer kept track of the crisis."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The span of time in the opening line, and the sense of following there.",
+  "ways": [
+    "read the first sentence exactly",
+    "strike out the misreadings"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "It too speaks of time and the crisis, and the second paragraph says the aftermath will last."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It plays on a second sense of the verb."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It keeps the two years."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one sentence",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "far"
     }
   }
 }
