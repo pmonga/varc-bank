@@ -8,6 +8,9 @@ Nothing.
 
 ## Taken in (no question)
 
+- **17 Dec 2026, 23:17 IST. CAT 2019 slot 2 is solved (note 0056) and its key page kept (0057); both checked.** 34 questions: 29 sure, 5 not sure (q17, q18, q19, q29, q33); each names its rival and its case. I read 12 with my own answer first and agree with all 12. All checks pass (209 tests). 3 requests, all fine (36 of the allowed 80). **20 papers of 24 solved; all of 2019 is done** (2017 to 2019 had two slots each). Its key is read in 0058 (running).
+  - Next, as you asked on 17 Dec (7:34 pm): the mend for the 2017/2018 typed questions first (0060: 9 questions whose sentences the build misreads, 5 of which the check did not catch). Then CAT 2018 slot 1 solved and keyed (0061 to 0063).
+
 - **17 Dec 2026, 22:41 IST. CAT 2019 slot 1 keyed, and the "not sure" answers the key agrees with now validated (notes 0052, 0053, merged and checked).** All checks pass (202 tests); my count from the files is the same.
   - 2019 slot 1: 34 questions, 32 agree, 2 differ (q09 sure, q20 not sure), 0 without a key.
   - 54 "not sure" answers the key agrees with are now validated; each keeps its doubt and its rival.

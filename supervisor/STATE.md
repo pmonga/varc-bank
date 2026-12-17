@@ -1,5 +1,28 @@
 # The supervisor's state
 
+**Written:** Thu 17 Dec 2026, 23:16 IST, round 50.
+
+- **Head of `main` last reviewed:** `7eebd02` (0057). **Sound.** Also `57d4a71` (0056, solve 2019-2). **Sound.**
+  - 0056 files: only `questions/2019-slot2/` (34 × 4), `passages/2019-slot2/` (5 × 2), `checks/2019-slot2/order-pairs.json`, BANK_STATUS. 0057: only BANK_STATUS. No code, test, config, package, study, raw, protected change. raw-keys tracked 0. Requests: 3 in 0057, 36 of 80 across runs (report).
+  - Ran in my copy on `7eebd02`: types 0; 209 tests; check.ts 0; check-copy 0; check-records --solved 0 for all 20 papers.
+  - My count 2019-2: 34 solved, 29 sure, 5 not sure (q17, q18, q19, q29, q33); choice 6/9/7/5 of 27. Matches. All 4 orders not sure (q18 for a two-pair swap). Overall unchanged: 36 differ, 4 no key; 2019-2 unkeyed until 0058.
+  - **My read, answer first (12: q02, 05, 08, 11, 14, 20, 23 + every not sure/order q17, 18, 19, 29, 33):** agree all 12; q33 I weighed the same rival (1). 0 to change.
+- **My slip:** STATE said "solve 2019-3". CAT 2019 had two slots (as 2017, 2018): 24 papers = 6×3 + 3×2. 2019 is done. Next papers: 2018-1, 2018-2, 2017-1, 2017-2.
+- **Found (scratch build `~/scratch-varc/r50/root`):** 9 typed questions of 2017/2018 read wrong at the build (`sentencesOf` knows only "N. "): 5 with no sentence (2018-1 q04, q20, q21, q22, q27; labels "N)") — check-records does NOT catch these; 4 with sentence 1 missed (2018-1 q02 "1.X"; 2017-1 q15 "l."; 2017-2 q19, q27 "1:"). Read files fine; fix is in `records.ts`. All 83 typed in the 20 solved papers have 4 or 5 sentences.
+- **Sent round 50:** **0060** (sentencesOf: labels N . : ) with/without space, plus "l" as 1 only where no 1 and a 2; check-records fails a typed question with < 4 sentences; tests on made-up text; proof 0 differences over the 83 solved typed; scratch builds of the 4 papers check 0; nothing of them committed). **0061** (solve 2018-1, copy of 0056; stops if 0060 not on main; typed q02, q04, q20, q21, q22, q27, q28). **0062** (2iim page of 2018-1, copy of 0057; ≤ 39 of 80). **0063** (key of 2018-1, copy of 0058; totals over 21).
+- **Queue (round 50):** 0058 (running since 23:09 IST), 0059, 0060, 0061, 0062, 0063.
+- **On 0058 merge look for:** as round 44 (below): only 2019-2's key file, metadata, compare, BANK_STATUS; reader bytes same for others; my count after.
+- **On 0059 merge look for:** as round 48 (below): each "persuaded" names a thing in the passage, not the key; read all 9 myself, answer first; none validated. Then send 2022 differs (11: 2022-1 q01 q06 q09 q11 q20 q24; 2022-2 q13; 2022-3 q01 q11 q20 q22), then 2021 (3), 2020 (5), 2019 (2019-1 q09 q20 + any of 2019-2), each after my read of the one before.
+- **On 0060 merge look for:** records.ts and check-records.ts diffs whole (closed rule only; "l" only by its narrow case); tests added, fail-before named; no file under questions/passages/checks/past_papers/study; rule 5 differences 0; four scratch checks 0 and the typed counts (2018-1: 7, incl. q02 4 sent.; 2017-1 q15, 2017-2 q19 q27 5 sent.).
+- **On 0061 merge look for:** as 0056 (round 44); read 8 + every not sure + every order, answer first (`~/scratch-varc/r41/show.sh`); typed sentences 4/5 each.
+- **Next notes:** solve 2018-2 (+ page + key) after I read 0061; then 2017-1 (tell it: p2 para 5 ends without a stop, as read; decided round 49), 2017-2. 2022 differs after I read 0059. BANK_STATUS double 0039 line (low).
+- **For a person so far (from re-reads):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14.
+- **Open with the owner:** none of mine.
+
+## Earlier rounds
+
+- **Round 49 (22:58 IST):**
+
 **Written:** Thu 17 Dec 2026, 22:58 IST, round 49.
 
 - **Head of `main` last reviewed:** `b104dce` (0055, paragraphs cut by the page joined). **Sound.**
@@ -15,8 +38,6 @@
 - **For a person so far (from re-reads):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14.
 - **Next notes:** solve 2019-3 after I read 0056 (+ its page + key); 2022 differs after I read 0059; 2017/2018 reader mend (gaps) before their builds; BANK_STATUS double 0039 line (low).
 - **Open with the owner:** none of mine.
-
-## Earlier rounds
 
 - **Round 48 (22:49 IST):**
 

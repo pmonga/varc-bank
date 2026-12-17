@@ -602,3 +602,15 @@ One short entry for each round, newest last.
 - The agent's ask (2017-1 passage 2, paragraphs 5/6): the next begins a new sentence with a capital on a new page paragraph; a lost full stop, not a cut. Decided, the owner's to overrule: left as read. In `for-owner.md`.
 - No note sent: the queue holds four.
 - Queue: 0056 (running), 0057, 0058, 0059.
+
+## Round 50 — Thu 17 Dec 2026, 23:11–23:17 IST
+
+- New: reports on 0056 and 0057. Agent on 0058 (since 23:09). No new owner entry.
+- **Merges reviewed: `57d4a71` (0056, the solve of 2019 slot 2) and `7eebd02` (0057, its 2iim page). Sound.** 0056: only 2019-2's records, its order pairs, BANK_STATUS. 0057: only BANK_STATUS; raw-keys tracked 0; 3 requests, 36 of 80 across runs (report). No code, test, config, package, study, raw or protected change.
+- Ran in my copy on `7eebd02`: types pass; `npm test` 209 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 20 papers.
+- My count for 2019-2: 34 solved, 29 sure, 5 not sure (under a quarter); spread 6/9/7/5 of 27. Matches the report.
+- My read, rule: q02, 05, 08, 11, 14, 20, 23 (q17 of the 3-step falls among the orders), plus every not sure and every order (q17, 18, 19, 29, 33): 12, my answer first. Agree with all 12. 0 to change.
+- My slip: my state named a "2019 slot 3" to solve. There is none: 2017 to 2019 had two slots. 2019 is done.
+- Found by a scratch build of the four papers left: 9 typed questions of 2017/2018 read wrong at the build (sentence labels the code does not know); the check misses 5 of them (no sentence at all). The owner asked for this mend first (entry 4).
+- Sent **0060** (the build reads every label form by a closed rule; the check fails a typed question with fewer than 4 sentences; nothing solved moves), **0061** (solve 2018-1, after 0060), **0062** (its 2iim page), **0063** (its key read and compared).
+- Queue: 0058 (running), 0059, 0060, 0061, 0062, 0063.
