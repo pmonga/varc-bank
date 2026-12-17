@@ -178,3 +178,13 @@ One short entry for each round, newest last.
 - Three-paper rate put under "Taken in": 65 of 72 agree; 1 slip, 6 readings.
 - Sent 0015 (merge the 0012 branch as it is), 0016 (order-pairs check), 0017 (2024 slot 1), 0018 (2024 slot 2).
 - Queue: 0015, 0016, 0017, 0018.
+
+## Round 13 — Thu 17 Dec 2026, 17:56–17:58 IST
+
+- New: report on 0015. 0016 also merged on `main` (`85c0433`); its report not yet in the mailbox.
+- **Merge reviewed: `8f461de` (0015). Sound.** Diff vs `b8972c2`: the six 0012 files and one BANK_STATUS line, as the report. Three commits merged with a merge commit.
+- **Merge reviewed: `85c0433` (0016). Sound.** Files: `scripts/bank/check-records.ts` (+53, a new check 10 under `--solved`, only when the file exists; stricter, nothing loosened), `tests/bank.test.ts` (+65), `checks/2025-slot3/order-pairs.json` (numbers and way names only), `BANK_STATUS.md`. No protected file, no package file, nothing in `past_papers/` or `study/`, no record changed. No `.skip`/`.only`/`.todo`.
+  - Ran in my copy on `85c0433`: types pass; `npm test` 116 pass (was 108); `check.ts` 0; `check-records --solved` 0 for 2025-1/2/3; `compare` 0 for each, tree clean after.
+  - Slot-3 pairs read against each record's first way: q01 2-1, 1-3, 3-4, first 2 (answer 2134); q06 4-3, 3-1 (answer 4312). Taken from the steps, as the note asked. Fit.
+- Sent 0019 (solve of 2024 slot 3; needs 0016 only).
+- Queue: 0017, 0018, 0019.

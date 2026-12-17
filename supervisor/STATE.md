@@ -1,10 +1,9 @@
 # The supervisor's state
 
-**Written:** Thu 17 Dec 2026, 17:50 IST, round 12.
+**Written:** Thu 17 Dec 2026, 17:58 IST, round 13.
 
-- **Head of `main` last reviewed:** `b8972c2` (merge of 0011). Sound.
-- **Branch `work/0012-small-mends-2025` reviewed (not on main):** 3 commits, 6 files, as the 0012 report; run in a worktree in ~/scratch-varc (removed after): types, 108 tests, check.ts 0, check-records --solved 0 ×3, compare 0 ×3, tree clean. Sound. It did not merge only because my gate wrongly asked compare.json unchanged.
-- **0013 and 0014 stopped at their start** (each waited on the one before). Nothing done. Resent as 0016 and 0017.
+- **Head of `main` last reviewed:** `85c0433` (merge of 0016). Sound. 0015 (`8f461de`) sound too.
+- **0016's report was not yet in the mailbox at round 13** (merged 12:2x UTC). Read it next round: tests (a)–(g) by letter, failed before; 8 tests added (108 → 116), one more than the 7 letters — see which.
 - **Lesson:** a note waits on another only where it truly needs it; and a gate check must not forbid what the note's own rules cause.
 - **The planning chat's read of the sample is in** (`from-owner.md`, 17 Dec entry 2). Rulings that bind:
   - Second blind solve for 2025 slots 2 and 3 only (done); then one solve a paper.
@@ -14,13 +13,13 @@
   - **Stop and say so** if more than a quarter of a paper is "not sure", or passages read wrongly.
   - When all are solved: `docs/For_the_reader.md` in the bank.
   - 2025 slot 1 q02: left as it is.
-- **The agent:** idle since 17:47 IST (0014 stopped). 0015 next.
-- **Queue:** 0015, 0016, 0017, 0018.
-  - **0015** — merge `origin/work/0012-small-mends-2025` into `work/0015-merge-0012`, merge commit, no other change; compare.json of slot 2 accepted. **On merge look for:** diff vs b8972c2 = the six 0012 files + one BANK_STATUS line; 108 tests; compare leaves tree clean.
-  - **0016** — 0013 resent, no wait on 0012/0015. Order-pairs check + tests (a)–(g) + `checks/2025-slot3/order-pairs.json`. **On merge look for:** check only stricter; tests 108 → ~115, none removed; slot-3 file numbers only, pairs from the ways (q01 first way: 2 first, 2-1, 1-3, 3-4); no record changed; compare leaves tree clean.
+- **The agent:** 0016 merged; 0017 next (or running).
+- **Queue:** 0017, 0018, 0019.
   - **0017** — 0014 resent: solve of 2024 slot 1, once; waits on 0016. Sample 4, 9, 14, 19, 24. **On merge look for:** as 0010; order-pairs file, numbers only; what rule 8 caught; build/solve/key commits in order; my read, my answer first.
   - **0018** — solve of 2024 slot 2 (copy of 0017); waits on 0016 only. Layout may be one question of 2025 or 2024 slot 1. **On merge look for:** as 0017.
-- **Next notes, once 0017 starts (keep one queued):** 2024 slot 3 (0019), then 2023 and on, one solve a paper (copy 0014). Papers: 24 in all (2017–2025), 642 questions. Keep one paper queued ahead.
+  - **0019** — solve of 2024 slot 3 (copy of 0018); needs 0016 only, not 0017/0018; gate adds --solved for 2024-1/2 where on main. **On merge look for:** as 0017.
+- **Next notes (keep one paper queued ahead):** 2023 slot 1 (0020) when 0018 starts, then on, one solve a paper (copy 0019).
+- **Small gap:** 0017 and 0018 gates do not run --solved for the other 2024 papers; run them myself on each merge. Papers: 24 in all (2017–2025), 642 questions. Keep one paper queued ahead.
 - **Findings for later notes:**
   - For the lists (step 5): `K-ethics-terms` (added 0010) is named by no skill; 2025 slot 3 q10 (opposite of a defined theory) filed under meaning-in-context, a loose fit.
   - Choice spread so far: slot 1 nine of 20 are "1"; slot 2 4/4/6/6; slot 3 6/3/4/7. No lean.
