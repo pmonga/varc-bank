@@ -7,7 +7,7 @@
  *   1. every question the read files have for the paper has its folder and four files, and every passage its two; no folder beyond them;
  *      each file has its fields, no others, with the right types;
  *   2. question.json and passage.json are what the build makes from the read files (text, direction, choices, sentences, passage tie, counts):
- *      so no key is in them; a typed question's numbered sentences, as read, are 1 to n in a row (note 0020);
+ *      so no key is in them; a typed question's numbered sentences, as read, are 1 to n in a row (note 0020), and at least 4 (note 0060);
  *   3. no field named level or time, in any record;
  *   4. metadata: its fields by code; a status past "draft" (solved, validated, active) only with solution.json and css.json filled and
  *      an entry in review; its kind is the css's kind once that is filled; its key (note 0036) is empty (not yet filled), or is exactly
@@ -222,6 +222,8 @@ export function checkRecords(o: CheckOptions): CheckResult {
     if (!existsSync(d)) { problems.push(`${at}: no folder`); continue; }
     const want = questionRecord(p, r, q.number);
     // 2. a typed question: the numbered sentences read are 1 to n, in a row (note 0020: a sentence the reader missed shows as a gap)
+    // note 0060: and there are at least 4 of them (every typed question of the 20 papers solved before it had 4 or 5; none is a pass)
+    if (q.kind === "typed" && want.sentences.length < 4) problems.push(`${at}/question.json: it has ${want.sentences.length} numbered sentences read, fewer than 4 (a sentence was missed by the reader)`);
     if (q.kind === "typed" && want.sentences.length && want.sentences.some((x, i) => x.number !== i + 1)) problems.push(`${at}/question.json: its numbered sentences read are not 1 to ${want.sentences.length} in a row (a sentence was missed by the reader)`);
     const qs = load(join(d, "question.json"));
     if (qs.ok) {

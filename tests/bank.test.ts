@@ -12,6 +12,7 @@ import { checkRecords } from "../scripts/bank/check-records.js";
 import { committed, fillKey } from "../scripts/bank/key.js";
 import { compare } from "../scripts/bank/compare.js";
 import { joinNumbers, lowerParagraphs, mentions, renumber } from "../scripts/bank/renumber.js";
+import { sentencesOf } from "../scripts/bank/records.js";
 
 import { DIRECTION, ODD_TEXT, ORDER_TEXT, P, PARAS, PASSAGE, Q, Q_DIRECTION, SLOT, YEAR, choices, edit, fresh, madeUp, rd, readQ, run, solve, solved, wr } from "./bank_made_up.js";
 
@@ -589,8 +590,80 @@ describe("the numbered sentences of a typed question (note 0020)", () => {
   });
   it("(b) a typed question whose sentences, as read, leave a gap fails the check, even unsolved, and names the question", () => {
     const root = madeUp(); made.push(root);
-    setText(root, "2. First", "2) First");
+    setText(root, "2. First", "2- First"); // note 0060: "2)" is now a label, so the gap is made with a dash, which is none
     build({ root, year: YEAR, slot: SLOT, today: "2099-02-01" });
+    expect(rd(Q(root, 3, "question.json")).sentences.map((s: any) => s.number)).toEqual([1, 3, 4]);
+    const r = run(root);
+    expect(r.code).toBe(1);
+    expect(r.problems).toContainEqual(expect.stringMatching(/q03\/question\.json: its numbered sentences read are not 1 to 3 in a row/));
+  });
+});
+
+describe("the labels of a numbered sentence, read whole (note 0060)", () => {
+  /** Made-up sentences of a typed question, each line with the label given. */
+  const lines = (labels: string[]) => [
+    "Made-up words before the sentences: key in the order.",
+    ...labels.map((l, i) => `${l}${["The kettle sings on the stove.", "Steam fogs the kitchen window.", "Someone pours the water on the leaves.", "The cups are set out on a tray."][i]}`),
+  ].join("\n");
+  const nums = (t: string) => sentencesOf(t).map((x) => x.number);
+  for (const [name, mark] of [["a number and a closing bracket, a space after", ") "], ["a number and a closing bracket, no space", ")"], ["a number and a full stop, no space", "."],
+    ["a number and a colon, a space after", ": "], ["a number and a colon, no space", ":"]] as const)
+    it(`(a) reads ${name}`, () => {
+      const r = sentencesOf(lines(["1", "2", "3", "4"].map((n) => n + mark)));
+      expect(r.map((x) => x.number)).toEqual([1, 2, 3, 4]);
+      expect(r[0].text).toBe("The kettle sings on the stove.");
+      expect(r[3].text).toBe("The cups are set out on a tray.");
+    });
+  for (const mark of [". ", ": ", ") "])
+    it(`(b) reads a lower-case l with "${mark.trim()}" as sentence 1, where no line is labelled 1 and a line is labelled 2`, () => {
+      const r = sentencesOf(lines(["l" + mark, "2" + mark, "3" + mark, "4" + mark]));
+      expect(r.map((x) => x.number)).toEqual([1, 2, 3, 4]);
+      expect(r[0].text).toBe("The kettle sings on the stove.");
+    });
+  it("(c) does not read the l where a line is labelled 1", () => {
+    const t = ["1: The kettle sings on the stove.", "l. A made-up line that is not a sentence.", "2: Steam fogs the kitchen window.", "3: Someone pours the water.", "4: The cups are set out."].join("\n");
+    const r = sentencesOf(t);
+    expect(r.map((x) => x.number)).toEqual([1, 2, 3, 4]);
+    expect(r[0].text).toBe("The kettle sings on the stove.");
+  });
+  it("(d) does not read the l where no line is labelled 2", () => {
+    expect(nums(["l) The kettle sings on the stove.", "3) Steam fogs the kitchen window.", "4) Someone pours the water."].join("\n"))).toEqual([3, 4]);
+  });
+  it("(e) reads no other letter, no number of three digits, and no label with nothing after it", () => {
+    const t = ["1)", "a) The kettle sings on the stove.", "I. Steam fogs the window.", "123. A made-up count.", "2) Someone pours the water.", "3) The cups are set out.", "4)   "].join("\n");
+    expect(nums(t)).toEqual([2, 3]);
+  });
+});
+
+describe("a typed question's numbered sentences, at the check (note 0060)", () => {
+  const made: string[] = [];
+  afterEach(() => { for (const root of made.splice(0)) rmSync(root, { recursive: true, force: true }); });
+  const readFile = (root: string, n: number) => join(root, "past_papers", "read", "cracku", String(YEAR), `slot${SLOT}`, "varc", `q${String(n).padStart(3, "0")}.json`);
+  const setText = (root: string, f: (t: string) => string) => { const p = readFile(root, 3); const v = rd(p); v.text = f(v.text); writeFileSync(p, JSON.stringify(v)); };
+  const built = (f: (t: string) => string) => { const root = madeUp(); made.push(root); setText(root, f); build({ root, year: YEAR, slot: SLOT, today: "2099-02-01" }); return root; };
+  it("(a) every sentence labelled with a closing bracket is read, and the check passes", () => {
+    const root = built((t) => t.replace(/^(\d)\. /gm, "$1) "));
+    expect(rd(Q(root, 3, "question.json")).sentences.map((s: any) => s.number)).toEqual([1, 2, 3, 4]);
+    const r = run(root);
+    expect(r.problems).toEqual([]);
+    expect(r.code).toBe(0);
+  });
+  it("(b) a typed question with 3 sentences, 1 to 3 in a row, fails the check, even unsolved, and names the question", () => {
+    const root = built((t) => t.split("\n").filter((l) => !l.startsWith("4. ")).join("\n"));
+    expect(rd(Q(root, 3, "question.json")).sentences.map((s: any) => s.number)).toEqual([1, 2, 3]);
+    const r = run(root);
+    expect(r.code).toBe(1);
+    expect(r.problems).toContainEqual(expect.stringMatching(/q03\/question\.json: it has 3 numbered sentences read, fewer than 4/));
+  });
+  it("(c) a typed question with no sentence read fails the check", () => {
+    const root = built((t) => t.replace(/^(\d)\. /gm, "($1) "));
+    expect(rd(Q(root, 3, "question.json")).sentences).toEqual([]);
+    const r = run(root);
+    expect(r.code).toBe(1);
+    expect(r.problems).toContainEqual(expect.stringMatching(/q03\/question\.json: it has 0 numbered sentences read, fewer than 4/));
+  });
+  it("(d) a gap among sentences labelled with a closing bracket still fails the check", () => {
+    const root = built((t) => t.replace(/^(\d)\. /gm, "$1) ").replace("2) First", "2- First"));
     expect(rd(Q(root, 3, "question.json")).sentences.map((s: any) => s.number)).toEqual([1, 3, 4]);
     const r = run(root);
     expect(r.code).toBe(1);
