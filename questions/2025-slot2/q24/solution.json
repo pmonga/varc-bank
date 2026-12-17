@@ -1,0 +1,47 @@
+{
+  "answer": "2413",
+  "ways": [
+    {
+      "name": "find the pairs that must sit together",
+      "steps": [
+        "Sentence 2 opens: it brings in the smell of old books with no pointer back.",
+        "Sentence 4's this familiar aroma points to 2, so 2 then 4.",
+        "Sentence 3's these compounds points to the compounds released in 1, so 1 then 3.",
+        "4 says the smell comes from slow chemical change; 1 tells that change; key 2413."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "go from general to particular",
+      "steps": [
+        "The smell (2), the claim that it is chemistry (4), the process (1), the compounds and their smells (3).",
+        "Each step narrows the one before; key 2413."
+      ],
+      "skills": [
+        "S-order-sentences"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2143",
+      "why_wrong": "It splits 1 and 3, leaving these compounds pointing to the aroma, not to compounds."
+    },
+    {
+      "choice": "2134",
+      "why_wrong": "It sets the claim that the smell is chemistry after the chemistry has been told, and this familiar aroma ends far from the smell."
+    }
+  ],
+  "check": "Read 2413: each pointer (this aroma, these compounds) has its noun just before it.",
+  "sure": "sure",
+  "doubt": null
+}

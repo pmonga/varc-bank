@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "test each line against the gap between claim and deed",
+      "steps": [
+        "Restate: find the line that does not show the products doing other than their makers claim.",
+        "Choices 1, 2 and 3 all bear on the products' bias or slant beneath a neutral, kind face, which the makers say they avoid.",
+        "Choice 4 is about users sharing the blame for big tech's power; it says nothing of what the makers claim or what the products do.",
+        "Choose 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "place each line in the run",
+      "steps": [
+        "Choice 4 comes from paragraph 1, the book's case on user complicity.",
+        "Choices 1, 2 and 3 come from paragraphs 3 and 4, where the products' errors and slant are set against their makers' claims.",
+        "The one from the other part is the exception; choose 4."
+      ],
+      "skills": [
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The male-only picture is a case of bias, which the makers say they are working against."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It sets the product's neutral surface against the false or biased answers beneath it."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It hedges, but it still reports a seeming tilt toward big tech, against the maker's stated aim not to sway users."
+    }
+  ],
+  "check": "Only choice 4 is about users rather than about the products and their makers' claims.",
+  "sure": "sure",
+  "doubt": null
+}

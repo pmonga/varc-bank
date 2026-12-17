@@ -1,0 +1,39 @@
+{
+  "asks": "Which quoted line does not show a gap between what the firms say of their products and what the products do.",
+  "kind": "purpose-of-part",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      3,
+      4
+    ],
+    "in_our_words": "The first paragraph makes users complicit in big tech's gains; the third and fourth set the products' errors, bias and slant against the makers' claims of neutrality."
+  },
+  "entry_point": "The word EXCEPT, then which side each line speaks of: the products, or the users.",
+  "ways": [
+    "test each line against the gap between claim and deed",
+    "place each line in the run"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is a plain report of a result, with no claim by any firm beside it."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It states the author's aim in running the dialogues, not a finding."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The author admits not knowing and only guessing, so it seems to affirm nothing."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

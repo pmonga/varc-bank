@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "state the essence, then match",
+      "steps": [
+        "State the point: human use of land has often made mixed landscapes rich in species, as likely to raise biodiversity as to lower it; the view that humans oppose nature and that nature thrives without them is wrong.",
+        "Choice 4 keeps both the finding and the view it overturns, including nature without humans.",
+        "Choose 4."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Strike 1: it makes a general claim that human landscapes beat parks made for species, from one case of hay meadows, and drops the view being overturned.",
+        "Strike 3: it puts the meadow findings in the Holocene studies, mixing two findings.",
+        "Strike 2: it is close, but it speaks of preserving meadows and leaves out the picture of thriving nature without humans.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It widens one finding on hay meadows into a rule and leaves out the old view the paragraph argues against."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It keeps the clash with the old view but drops the picture of nature thriving without humans and the mixed landscapes, and garbles what is preserved."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It credits the Holocene research with the meadow findings, joining two separate studies."
+    }
+  ],
+  "check": "The paragraph builds to two ideas being wrong, humans as against nature and nature best without them; only choice 4 names both, with the mixed landscapes.",
+  "sure": "sure",
+  "doubt": null
+}

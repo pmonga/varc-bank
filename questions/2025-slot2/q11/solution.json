@@ -1,0 +1,55 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "test each claim against the author's view",
+      "steps": [
+        "The author says the neutral, colleague-like surface can lull us into taking in false or biased answers with little critical thought.",
+        "Choice 1 says the opposite: that this neutrality helps critical thought.",
+        "The other three are things the author says or leans toward.",
+        "Choose 1."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out what the author holds",
+      "steps": [
+        "Strike 3: paragraph 1 makes users complicit in big tech's gains.",
+        "Strike 4: paragraph 5 ties the trusted manner to funders' need for returns.",
+        "Strike 2: the author reports the bot seeming to favour big tech and its head, while hedging.",
+        "Choice 1 is left, and it reverses paragraph 4."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The author reports this tilt in paragraph 4, though unsure of its cause, so leans toward agreeing."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "This is the book's own claim in paragraph 1."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 5 links the trusted manner to the need for more use and returns."
+    }
+  ],
+  "check": "Paragraph 4 says the neutral surface dulls critical engagement; choice 1 is its reverse.",
+  "sure": "sure",
+  "doubt": null
+}

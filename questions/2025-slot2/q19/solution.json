@@ -1,0 +1,54 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "test each against paragraph 2",
+      "steps": [
+        "Read paragraph 2: literature gives the feeling of a place that science lacks; that feeling counts as fully real, on a par with a survey map; histories live in memory and imagination.",
+        "Choice 3 says the feeling can replace the map; the paragraph says only that it is as real, beside it.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out what the paragraph says",
+      "steps": [
+        "Strike 1: literature gives the emotional side of place.",
+        "Strike 2: the spiritual side is no less real.",
+        "Strike 4: histories of place live on in memory and imagination.",
+        "Choice 3 is left: it goes too far."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 2 says literature supplies the emotional side of place."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 2 says the spiritual or emotional side is no less real than the physical layout."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 2 says histories of places live on in memory and imagination."
+    }
+  ],
+  "check": "As real as a map is not able to replace a map; the paragraph and the whole passage want the two together.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,39 @@
+{
+  "asks": "Which statement could be false without clashing with the passage.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "The first paragraph praises sensory writing; the second holds the emotional side of place to be real and place known in many modes; the third lists migration among geographers' concerns to which literature can add."
+  },
+  "entry_point": "The double turn of the stem (if false, would contradict, EXCEPT), restated as a search for the one statement the passage itself rejects.",
+  "ways": [
+    "negate each statement and test it",
+    "spot the statement the passage already rejects"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Satellite imagery is nowhere in the passage, so the statement looks unrelated and safe to deny."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The passage ties migration to cultural geographers, not to literature, and not to physical geography, so its denial may seem harmless."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Multi-modal and the language of the senses come from different paragraphs, which may make the link seem loose."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "asks": "What the example of a literary description of place is used to show.",
+  "kind": "purpose-of-part",
+  "rests_on": {
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "The fourth paragraph says literature spans several sciences and gives as example a description holding sound, light and how race or class change the same place for different people; absence is added after."
+  },
+  "entry_point": "The words for example in paragraph 4, and the sentence they belong to.",
+  "ways": [
+    "go to the example",
+    "strike out what is not the example"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The passage compares literary and scientific approaches throughout."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Noises and light are named in the example, and architecture is named in the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is said in the very next sentence, in nearly the same sense."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

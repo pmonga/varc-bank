@@ -1,0 +1,33 @@
+{
+  "asks": "The order of four sentences on how the study of film adaptation stays tied to literature.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences: a phrase that treats adaptations as both cinema and literature; a deeper assumption under that notion; evidence that studies keep literature as the source though films borrow widely; a reading of why."
+  },
+  "entry_point": "The phrase this contradictory notion in sentence 4, which points to sentence 1.",
+  "ways": [
+    "find the pairs that must sit together",
+    "find the opener and the close"
+  ],
+  "traps": [
+    {
+      "choice": "2143",
+      "why_tempting": "Sentence 2 is long and general and reads like an opener."
+    },
+    {
+      "choice": "1423",
+      "why_tempting": "Sentences 4 and 2 both speak of literature as the frame, so 3 may seem to fit between."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "2143",
+      "closeness": "near"
+    }
+  }
+}

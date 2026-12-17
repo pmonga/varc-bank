@@ -1,0 +1,30 @@
+{
+  "id": "2025-s2-q21",
+  "year": 2025,
+  "slot": 2,
+  "number": 21,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following statements, if false, would contradict the arguments in the passage, EXCEPT that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "descriptions of places do not need satellite imagery or other visual aids to give a “real” sense of the place."
+    },
+    {
+      "id": "2",
+      "text": "literature provides us with deep insights into the ways in which movement and migration affect physical geography."
+    },
+    {
+      "id": "3",
+      "text": "highly vivid writing, employing the language of the senses, can capture the multi-modal manner in which humans experience places."
+    },
+    {
+      "id": "4",
+      "text": "humans do not interact with places in subjective, emotional ways because places are only physical topography."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s2-p4",
+  "from": "past_papers/read/cracku/2025/slot2/varc/q021.json"
+}

@@ -1,0 +1,37 @@
+{
+  "asks": "Which summary best keeps the point of a paragraph on human-made landscapes and biodiversity.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph says human land use made mixed habitats rich in species, cites hay meadows and the early Holocene, grants that not every human landscape is good, and ends that seeing humans as against nature, and picturing nature thriving without them, are both mistaken."
+  },
+  "entry_point": "The paragraph's last sentence, where the two mistaken ideas are named.",
+  "ways": [
+    "state the essence, then match",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It keeps the meadows, gardens and forests and the success over reserves."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It keeps the paragraph's turn against the old view in nearly its own sense."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It names the Holocene, the millennia and the reserves, so it seems complete."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

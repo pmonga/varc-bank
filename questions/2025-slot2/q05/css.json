@@ -1,0 +1,37 @@
+{
+  "asks": "Where in the paragraph a given sentence on the cloth's rumoured unearthly making fits best.",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph names the cloth, then tells its hand-spinning from a rare cotton, the plant, the spinners, the fineness and the famous wearers; the line after the first gap begins on the hand-spinning, which answers the rumour in the sentence."
+  },
+  "entry_point": "The phrase on human hands in the sentence, matched with the line that begins on the cloth being spun by hand.",
+  "ways": [
+    "find the line that answers the sentence",
+    "strike out the gaps that break a run"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The sentence speaks of Western buyers and of legend, so it seems to close the list of European admirers."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The spinners and fine threads after gap 3 could seem to be what buyers doubted."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The strange cleaning ritual before gap 2 is the kind of detail that could feed a rumour."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "very near"
+    }
+  }
+}

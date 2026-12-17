@@ -1,0 +1,37 @@
+{
+  "asks": "Which outcome of the cross would undo the researcher's conclusion that eyes and pigment are not linked.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "The fifth paragraph: the guess that pigment builds up because the fish lack eyes is tested by crossing the two forms; no tie is found, and some eyeless fish have pale fat."
+  },
+  "entry_point": "The word invalidate, and the conclusion of paragraph 5 that there is no link.",
+  "ways": [
+    "state the inference and find its denial",
+    "test each result against the conclusion"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It mixes eyes and white fat, which can look like a pattern."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It links eyes and yellow fat, so it seems to show some tie between the two."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It repeats a finding of the passage word for word in sense, which feels safe."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "asks": "Which claim the author would most reject.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      4,
+      5
+    ],
+    "in_our_words": "The fourth paragraph says the neutral surface lulls users out of critical engagement; the first makes users complicit; the fifth ties the trusted manner to money."
+  },
+  "entry_point": "The words least likely, then the author's view of the neutral surface in paragraph 4.",
+  "ways": [
+    "test each claim against the author's view",
+    "strike out what the author holds"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The author says there is no research on it and only guesses, so it can seem the claim the author would not back."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Accomplices is a strong word that may seem harsher than the author's own."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The author never uses the word neutrality with money in the same line, so the tie may look made up."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

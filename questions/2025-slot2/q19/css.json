@@ -1,0 +1,38 @@
+{
+  "asks": "Which statement is not true of the second paragraph's argument.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      4
+    ],
+    "in_our_words": "The second paragraph holds the emotional side of place to be as real as a map, alongside it; the fourth says both approaches are needed together."
+  },
+  "entry_point": "The words not true, then the comparison with a surveyor's map in paragraph 2.",
+  "ways": [
+    "test each against paragraph 2",
+    "strike out what the paragraph says"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Analysing descriptions is not the paragraph's own wording."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Considered as real may seem stronger than what is said."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The paragraph says histories live on in memory, not that literary accounts are filled with them."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

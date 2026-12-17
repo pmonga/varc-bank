@@ -20,3 +20,4 @@ One entry a line, in the form the check reads (`scripts/bank/check-records.ts`):
 - `K-context-clues` — Clues to a word's sense — the sense of a word in a text comes from what is around it: the list it sits in, a contrast, a restatement, an example; a word may carry a less common sense
 - `K-academic-vocabulary` — Words of academic English — common words and set phrases of serious prose, including borrowed Latin phrases and older idioms, and their usual senses
 - `K-argument-support` — How evidence bears on a claim — evidence strengthens a claim when it shows the pattern the claim predicts; a necessary assumption is a premise without which the claim fails, found by denying it
+- `K-negative-stems` — Turned stems — EXCEPT, not true, least likely, if false it would contradict, and every one but one may be rejected all turn the search around; some stack two turns, and each turn flips what is sought

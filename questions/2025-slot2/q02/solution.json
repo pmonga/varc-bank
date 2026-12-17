@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "go to the lines named",
+      "steps": [
+        "Find the seeming waste in paragraph 2: embryos begin an eye and then its cells die.",
+        "Read the reason given next: brain and eye form together in early growth, so the eye must start before it can be lost.",
+        "Match: the reason rests on cave embryos growing as surface embryos do at the start; that is choice 4.",
+        "Choose 4."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out what the paragraph does not give",
+      "steps": [
+        "Strike 1: poor food is paragraph 3's reason for losing tissue, not the reason the waste cannot be avoided.",
+        "Strike 2: the passage never says darkness kills the eye cells.",
+        "Strike 3: the gains in other senses are paragraph 1's point and do not explain the waste.",
+        "Choice 4 is left, and it fits the shared early growth of paragraph 2."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Poor food explains why unused tissue is costly, not why the eye must first be made and then lost."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The passage gives no role to darkness in killing the eye cells; the cells die by the fish's own growth."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Gains in other senses offset the loss but do not explain why the waste cannot be avoided."
+    }
+  ],
+  "check": "Paragraph 2 says all embryos of the species start an eye because eye and brain form together; choice 4 says the same in other words.",
+  "sure": "sure",
+  "doubt": null
+}

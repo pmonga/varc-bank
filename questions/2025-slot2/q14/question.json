@@ -1,0 +1,30 @@
+{
+  "id": "2025-s2-q14",
+  "year": 2025,
+  "slot": 2,
+  "number": 14,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following statements may be rejected as valid inferences from the passage EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "interventionist instruments, or instruments that intervene directly in scientific inquiry, are different from embodied instruments, or instruments that embody scientific inquiry."
+    },
+    {
+      "id": "2",
+      "text": "the advances in telescopy made by Newton with reflecting telescopes allowed early modern astronomers to observe the phases of Venus and the satellites of Jupiter."
+    },
+    {
+      "id": "3",
+      "text": "the author distinguishes between the receptive and interventionist uses of instruments in the sciences by comparing astronomy and biology, respectively."
+    },
+    {
+      "id": "4",
+      "text": "Isaac Newton’s experiments with reflecting telescopes were the earliest versions of the “new astronomy” referred to in the passage."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s2-p3",
+  "from": "past_papers/read/cracku/2025/slot2/varc/q014.json"
+}

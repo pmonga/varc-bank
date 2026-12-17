@@ -1,0 +1,30 @@
+{
+  "id": "2025-s2-q11",
+  "year": 2025,
+  "slot": 2,
+  "number": 11,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author of the passage is least likely to agree with which one of the following claims?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The neutrality of AI is conducive to critical thinking."
+    },
+    {
+      "id": "2",
+      "text": "ChatGPT favours AI companies and their officials, like Sam Altman, in its responses."
+    },
+    {
+      "id": "3",
+      "text": "When we use AI, we become accomplices to the exploitative practices of big tech companies."
+    },
+    {
+      "id": "4",
+      "text": "The neutrality of AI is motivated by economic considerations."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s2-p2",
+  "from": "past_papers/read/cracku/2025/slot2/varc/q011.json"
+}

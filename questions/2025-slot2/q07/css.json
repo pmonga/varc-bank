@@ -1,0 +1,41 @@
+{
+  "asks": "Which of five sentences of a comedy review does not belong with the other four.",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Five lines of a review of a comedy show on colour: its form with crayon drawings, the man's doodle-like look, his ideas on colour, his manner of speech, and a verdict on his hunt for a new colour."
+  },
+  "entry_point": "Sentence 4, the only one that names the show, and the crayon drawings that sentence 1 answers.",
+  "ways": [
+    "find the pairs that must sit together",
+    "build the paragraph and see what is left"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "His hair and antlers seem a side detail beside the show itself."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Its admission that he has failed so far can seem out of step with a review's praise."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It brings in an earlier show by name, which can look like a stray."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "Its list of odd topics can seem to wander from the paragraph."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "very near"
+    }
+  }
+}

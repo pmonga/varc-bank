@@ -1,0 +1,38 @@
+{
+  "asks": "Which statement, if true, would clash with the passage.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "The first paragraph opens on sciences having different cultures; the second says both fields need better instruments today and that mathematics comes last into technical embodiment, by way of computers."
+  },
+  "entry_point": "The double turn of the stem (none, EXCEPT), which asks for the one choice that clashes.",
+  "ways": [
+    "untangle the stem, then test each choice",
+    "go to the lines on mathematics"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The passage sets receptive and interventional as two contrasting styles, so one instrument being both seems to break it."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It extends the telescope story to microscopes, which the passage did not do."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It seems to deny that science needs instruments, the passage's main claim."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "very near"
+    }
+  }
+}

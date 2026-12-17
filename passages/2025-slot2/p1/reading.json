@@ -1,0 +1,37 @@
+{
+  "subject": "How a cave-dwelling fish lost its eyes over many generations, and how its body came to cope with scarce and irregular food.",
+  "kind_of_writing": "Popular science journalism, built around the words of the researchers who study the fish.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Sets the frame: each time this fish settled in a cave its eyes went, but other senses grew sharper (taste, chemical sense, the feel of moving water)."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Shows how the eye goes: every embryo begins one and then its cells die off; a researcher reads this seeming waste as forced, since brain and eye grow as one."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Gives the reason the loss pays: food in the cave is poor, so costly unused tissue is a burden; lab work finds the fish built to take in and hold nutrients."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Turns to fat: stored fat usually harms the body through swollen cells and inflammation, yet these fish show less of it; they gorge when food comes, and their fat is coloured yellow by carotenoids."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Tests the guess that the pigment comes with having no eyes: crossing the two forms shows no such tie, so the researcher proposes the pigment as one more guard against inflammation."
+    }
+  ],
+  "tone": "Curious and explanatory, with a light touch of humour."
+}

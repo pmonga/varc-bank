@@ -1,0 +1,30 @@
+{
+  "id": "2025-s2-q18",
+  "year": 2025,
+  "slot": 2,
+  "number": 18,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following is a valid conclusion to draw from the author’s statement that, “The pursuit of such a topic speaks to the valuable knowledge produced from bridging disciplines and combining material from both the arts and the sciences to better understand the human condition.”?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "A comprehensive bridging of the human condition can best be achieved by a disciplined pursuit of human understanding."
+    },
+    {
+      "id": "2",
+      "text": "A comprehensive understanding of the valuable knowledge produced by the arts and sciences can best be achieved by studying the human condition."
+    },
+    {
+      "id": "3",
+      "text": "A comprehensive understanding of the human condition can best be achieved by combining the findings of disciplines from the arts and the sciences."
+    },
+    {
+      "id": "4",
+      "text": "The literary descriptions of the emotions we experience in the places we visit can contribute to our understanding of the arts and sciences."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s2-p4",
+  "from": "past_papers/read/cracku/2025/slot2/varc/q018.json"
+}

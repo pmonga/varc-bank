@@ -1,0 +1,55 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "state the essence, then match",
+      "steps": [
+        "State the paragraph's point: a left-leaning woman invented the game, in two versions, to teach against monopoly; a later seller sold a simpler copy, was credited, and she was paid little with no royalties and long forgotten.",
+        "Choice 1 keeps her, the two versions, the copying, the credit lost and the royalties denied.",
+        "Choices 2, 3 and 4 add claims of their own or put others at the centre.",
+        "Choose 1."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Strike 3: it turns the story round and praises the seller's own work.",
+        "Strike 2: it calls the seller and publisher celebrated icons and says they built a world success, neither stated.",
+        "Strike 4: it adds the publisher's capitalist motive and commercial success, and leaves out what the game was made to teach.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It adds fame and a worldwide success the paragraph does not state, and its tone of snatching goes past what is said."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It reverses the point, crediting the seller's basement labour, the very story the paragraph says hid the truth."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It centres the publisher and adds a capitalist motive and a commercial success the paragraph never gives."
+    }
+  ],
+  "check": "The paragraph's weight is the inventor's lost credit and pay; only choice 1 keeps her at the centre without adding outside claims.",
+  "sure": "not sure",
+  "doubt": "The rival is choice 4. It gets right that the publisher bought a simpler version from the later seller and gave the inventor little money and little credit. The case against it: it adds a capitalist motive and a commercial success the paragraph never states, and puts the publisher, not the inventor's lost credit, at the centre. Choice 1 keeps the lost credit, the two versions and the denied royalties, but its money detail can be read as the seller's price rather than hers, so a careful reader may still prefer 4."
+}

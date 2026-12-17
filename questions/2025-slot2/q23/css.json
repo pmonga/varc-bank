@@ -1,0 +1,37 @@
+{
+  "asks": "Where in a paragraph on the history of taste a given sentence on taste and judgment fits best.",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph says a scholar chose taste over judgment to bring out a neglected change, tells that change in the seventeenth and early eighteenth centuries, and then adds that tracing it recovers forgotten thinkers."
+  },
+  "entry_point": "The words at the time in the sentence, which need a period named before them.",
+  "ways": [
+    "find what the sentence points back to",
+    "strike out the gaps"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The sentence on taste and judgment seems a fitting opener before the scholar's choice of taste over judgment."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Gap 2 follows the line on choosing taste over judgment, which the sentence seems to explain."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Its mention of a thinker restoring a link may seem to follow the recovery of neglected thinkers."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

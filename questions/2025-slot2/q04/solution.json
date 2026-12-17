@@ -1,0 +1,53 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "go to the lines named",
+      "steps": [
+        "Find the carotenoids in paragraphs 4 and 5.",
+        "Read the researcher's view at the end of paragraph 5: the pigment may be one more means of holding down inflammation, which matters for fish that overeat.",
+        "Tie it to paragraph 4: inflammation comes when fat cells swell and burst.",
+        "Choose 4."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the unsupported",
+      "steps": [
+        "Strike 1: the passage finds no tie between pigment and eyes.",
+        "Strike 2: nutrient storage is set in paragraph 3 by the genes, not by the pigment.",
+        "Strike 3: the colour is what the pigment shows, not what it is for.",
+        "Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The cross showed no link between pigment and eyes, so it is no stand-in for them."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The passage never gives the pigment a part in storing nutrients."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The yellow colour is a sign of the pigment, not its likely use."
+    }
+  ],
+  "check": "Paragraph 5 ends on the pigment as a guard against inflammation; paragraph 4 names burst fat cells as its cause; choice 4 joins the two.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2025-s2-q10",
+  "year": 2025,
+  "slot": 2,
+  "number": 10,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author compares AI-generated texts with “a beige office building” for all of the following reasons EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "AI generates generalised responses that lack specificity and nuance."
+    },
+    {
+      "id": "2",
+      "text": "AI tends to blame its training data when scrutinised for its biases."
+    },
+    {
+      "id": "3",
+      "text": "AI aims to foster a feeling of trust and credibility among its users."
+    },
+    {
+      "id": "4",
+      "text": "AI-generated texts often exhibit a warm, polite, and collegial tone."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s2-p2",
+  "from": "past_papers/read/cracku/2025/slot2/varc/q010.json"
+}

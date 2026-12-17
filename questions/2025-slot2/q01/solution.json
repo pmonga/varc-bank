@@ -1,0 +1,56 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "test each choice for whether it is about the fish",
+      "steps": [
+        "Restate the stem: find the one choice that does not tell how this fish has adapted.",
+        "Check each choice for its subject: three speak of the cavefish, its cave or its fat.",
+        "Choice 3 speaks of fat cells bursting in people and other animals in general: it is the harm the fish has escaped, not the fish's own change.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "place each choice in the run of the passage",
+      "steps": [
+        "Find each quoted line in its paragraph: choices 1 and 2 in paragraph 3, choices 3 and 4 in paragraph 4.",
+        "Ask what each line does there: 1 gives why losing tissue helps the fish, 2 the poor food that shaped it, 4 its gorging and fat store.",
+        "Choice 3 is the general background on fat and inflammation against which the fish's lower inflammation is set.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It gives the reason losing unused tissue served the fish, so it bears on its adaptation."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It describes the scant food the fish live on, the condition its body is shaped to meet."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It describes the fish storing much fat when food comes, one of its adaptations."
+    }
+  ],
+  "check": "Of the four lines only the third names no cavefish at all; it is the general case the fish departs from.",
+  "sure": "sure",
+  "doubt": null
+}

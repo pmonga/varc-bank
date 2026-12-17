@@ -1,0 +1,55 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "untangle the stem, then test each",
+      "steps": [
+        "Restate: find the one valid inference.",
+        "Choice 3: astronomy is mainly receptive, biology interventional; the author contrasts them in that order. Valid.",
+        "Check the others for a fault: 1 sets two kinds apart that the passage joins; 2 and 4 give Newton what belongs to Galileo or to later radio astronomy.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by fact",
+      "steps": [
+        "Strike 2: the phases of Venus and the moons of Jupiter came from Galileo's telescopes.",
+        "Strike 4: the new astronomy is the whole spectrum, opened in the twentieth century, not Newton's work.",
+        "Strike 1: the passage calls all these sciences embodied in instruments; interventional is one style of embodiment, not a separate kind.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage treats interventional instruments as one style of embodied science, not as something apart from it."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It gives Newton the observations that the passage gives to Galileo."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The new astronomy is the opening of the full spectrum in the twentieth century, not Newton's work."
+    }
+  ],
+  "check": "Paragraph 1 ends on astronomy as receptive; paragraph 2 calls biology more interventional; choice 3 says the author compares them so.",
+  "sure": "sure",
+  "doubt": null
+}

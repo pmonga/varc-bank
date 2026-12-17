@@ -1,0 +1,37 @@
+{
+  "subject": "How the makers of chatbots give them a pleasant, colleague-like voice to win trust, and how that voice can cover error and bias.",
+  "kind_of_writing": "A first-person critical essay by an author writing about the author's own book and own use of the products.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "States the book's case: large tech firms profit from human language, and users let it happen because they gain too, so they are victims and gainers at once; the author takes part in this through personal search and chat records."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Describes the voice of chatbot output, often called dull and plain, and the maker's stated aim of a polite, kind, colleague-like manner, which seems meant to make users feel safe."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Explains why trust is hard to earn: the products make things up and carry cultural bias, errors are even rising; two personal cases of bias, said by research to be common."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Reports the author's own chatbot dialogues, meant to show how a neutral-seeming surface can dull our guard; the bot seemed to steer toward a kinder book about big tech; the author hedges on the cause and quotes the bot admitting its manner builds trust and may mislead."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Closes on motive: the maker speaks of benefit to all, but its backers want returns, which need more use, and more use comes easier if the products are seen as trusted partners."
+    }
+  ],
+  "tone": "Critical and wary, yet measured and willing to count the author among those at fault."
+}

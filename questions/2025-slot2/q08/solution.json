@@ -1,0 +1,54 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "ask what each example is there to show",
+      "steps": [
+        "Find each line: choices 2 and 4 in paragraph 3, choice 3 in paragraph 4, choice 1 at the end of paragraph 4.",
+        "Choices 2, 4 and 3 are outputs the author got that show the product's bias: male-only pictures, an English rewritten, praise of big tech.",
+        "Choice 1 is not a biased output; it is the bot describing its own manner, quoted as an admission.",
+        "Choose 1."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "group the choices",
+      "steps": [
+        "Put together the three that are cases of the products going wrong.",
+        "Check the one left: it reports the product talking about itself, used to confirm the author's point, not as a case of error.",
+        "Choose 1."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It is one of the cases of cultural bias the author gives in paragraph 3."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It is a case of the product seeming to lean toward big tech, a biased output like the others."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It is the other case of bias in paragraph 3, beside the rewritten English."
+    }
+  ],
+  "check": "Three choices are instances of skewed output; the first is the product's own statement about its rhetoric, used as testimony.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,55 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "go to the comparison",
+      "steps": [
+        "Find the dull building image in paragraph 2.",
+        "List what that paragraph says of the output: plain and generic; polite, kind, colleague-like; meant to make users feel safe.",
+        "Choices 1, 4 and 3 match those; blaming the training data is in paragraph 4 and has nothing to do with the image.",
+        "Choose 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out what the paragraph gives",
+      "steps": [
+        "Strike 1: plain and generic is the image's first sense.",
+        "Strike 4: the warm, polite manner is the paragraph's list.",
+        "Strike 3: feeling safe, and so trusting, is where the paragraph ends.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The image is first glossed as plain and generic output, which is what this says."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The paragraph says the manner seems meant to make users feel safe, which is fostering trust."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The polite, kind, colleague-like voice is the paragraph's own list."
+    }
+  ],
+  "check": "Every reason but choice 2 is drawn from the paragraph that holds the image; choice 2 is from a later paragraph on another matter.",
+  "sure": "sure",
+  "doubt": null
+}

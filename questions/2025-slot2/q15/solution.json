@@ -1,0 +1,52 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "list the passage's marks of an instrument, then test each",
+      "steps": [
+        "Gather what the passage says of instruments: they extend what can be known, either by receiving signals or by acting on the thing studied, and they improve along a path.",
+        "Scalpel and oven act on what they touch, like the interventional ones.",
+        "A milestone gives knowledge of distance, a fixed aid to knowing where one is.",
+        "A saxophone makes music; it neither receives, acts on an object to know it, nor serves inquiry; choose 4."
+      ],
+      "skills": [
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "sort by purpose",
+      "steps": [
+        "Ask what each is for: the passage's instruments serve to know or to work on the world.",
+        "Scalpel and oven work on things; a milestone tells something about the world.",
+        "A saxophone is for art, so it is furthest from what the passage describes; choose 4."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "A milestone at least gives knowledge of distance, a fixed aid to knowing, which is near the receptive side."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "An oven acts on what is put in it, which fits the interventional style."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "A scalpel cuts into tissue, the clearest case of an interventional instrument."
+    }
+  ],
+  "check": "Three of the four either act on a thing or tell us about the world; the saxophone does neither.",
+  "sure": "not sure",
+  "doubt": "The rival is choice 1. A milestone neither receives emissions nor acts on anything, and nothing in it improves along a path, so a reader may find it the least fit. The case for 4: a milestone still yields knowledge of distance, a kind of measuring aid, and an oven and a scalpel act on what they touch, as the interventional instruments do; a saxophone is an instrument only in the musical sense, made to produce sound for art, and does not serve to know or to work on any object. Both readings hold some weight."
+}
