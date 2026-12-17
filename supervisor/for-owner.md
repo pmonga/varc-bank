@@ -12,6 +12,8 @@ Nothing yet.
 
 ## Decided for you (yours to overrule)
 
+- **17 Dec 2026, 19:26 IST. The key is read from the second site's pages one paper first.** The 11 solved papers' key pages are now on the box (note 0026: 13 requests, all fine, nothing opened). Note 0028 writes a program that takes only the marked answers out of a page and matches them to our questions by their words, with no guess; it is proved on a made-up page first, and run on CAT 2025 slot 1 alone. Nobody reads the site's explanations in it. A check by code makes sure no run of eight words of those pages is in any file we commit. I read that one paper's result before the other ten are run; then the compare with our answers, in a note of its own.
+
 - **17 Dec 2026, 18:54 IST. A paragraph of CAT 2023 slot 3, passage 1, split in mid-sentence, is left as it is.** The page itself puts a line break inside that sentence, so the reading made two paragraphs of one. No question is tied wrongly and no answer depends on it. A person reading the passage will see the break; the reader page for the product (`For_the_reader.md`) will say such breaks are the page's.
 
 - **17 Dec 2026, 18:36 IST. How the key is fetched, held to your rule by code.** Note 0023 sets up the second site for VARC and proves its manners by tests first. Then a dry run only: its robots.txt and its list of papers, at most 4 requests, no paper's page. My additions inside your rule: the program itself refuses to fetch a paper's page unless that paper's solve passes its check and is committed; at most 2 pages a paper; at most 80 requests to that site in all runs together. The pages of the papers already solved come in the next note, after I read the dry run.

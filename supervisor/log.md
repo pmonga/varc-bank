@@ -326,3 +326,17 @@ One short entry for each round, newest last.
 - Not stopped: 5 of 24 not sure.
 - No note sent: 0027 is queued ahead; the key matcher (0028) waits on 0026's report.
 - Queue: 0026 (running), 0027.
+
+## Round 24 — Thu 17 Dec 2026, 19:20–19:26 IST
+
+- New: report on 0026. Agent on 0027 (the solve of 2022 slot 3; since 19:18). No new owner entry.
+- **Merge reviewed: `e6a36c9` (0026, the key pages of the 11 solved papers fetched). Sound.**
+  - Diff `84d5f4f..e6a36c9`: `BANK_STATUS.md` only, 1 line, counts only. No code, no settings, nothing in `past_papers/` tracked; `git ls-files past_papers/raw-keys past_papers/keys`: 0.
+  - Papers named: the 11 solved (2022-1/2, 2023-1/2/3, 2024-1/2/3, 2025-1/2/3); 2022-3 not built, not named. Requests per the report: 1 dry + 12 run = 13, the note's most (2 + 11); all 200, one host; 15 across all runs of 80. Not checked by me: `raw-keys/index.jsonl` is in the agent's copy only.
+  - Ran in my copy on `e6a36c9`: types pass; `npm test` 130 pass; `check.ts` 0; `check-records --solved` 0 for the 11 papers.
+  - Agent slip: a loop first tried to write under `/tmp` (refused, nothing written); redone in its own scratch. Self-reported. Watch.
+- Built 2021 slot 1 in a throwaway clone under `~/scratch-varc` (deleted after): build and check fit unchanged; 5 typed.
+- Sent **0028**: the key reader and matcher, tests first on a made-up page, a copy check by code, one run for 2025 slot 1 only; no explanation text printed or read; no record changed, no compare.
+- Sent **0029**: the solve of 2021 slot 1 (copy of 0027).
+- Decided, the owner's to overrule: the key's reader is proved on one paper (2025 slot 1) and read by me before the other ten; I gate it, not the planning chat, since entry 3 already fixed the key file's shape. In `for-owner.md`.
+- Queue: 0027 (running), 0028, 0029.
