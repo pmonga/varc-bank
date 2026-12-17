@@ -1,6 +1,25 @@
 # The supervisor's state
 
-**Written:** Thu 17 Dec 2026, 21:50 IST, round 40.
+**Written:** Thu 17 Dec 2026, 21:57 IST, round 41.
+
+- **Head of `main` last reviewed:** `2a1b4ca` (0047, the solve of 2020-3). **Sound.** Files: only `questions/2020-slot3/` (26 × 4), `passages/2020-slot3/` (4), `checks/2020-slot3/order-pairs.json`, BANK_STATUS. No code, test, study, package or protected change.
+  - Ran in my copy on `2a1b4ca`: types; 190 tests; check.ts 0; check-copy 0; `check-records --paper <y>-<s> --solved` 0 for all 18 papers; 8-word runs 2020-slot3 0 (`node ~/scratch-varc/runs.js ~/dev/varc-bank 2020-slot3`).
+  - My count: 26 solved (review 0047), 20 sure, 6 not sure (q06, q18, q23, q24, q25, q26); spread 4/6/3/8 of 21; pairs q05 3, q07 2, q26 3; every question 2 ways. Page key q01 agrees. Matches the report.
+  - **My read, answer first (14: q02,05,06,07,08,11,14,17,18,20,23,24,25,26; rule: 8 by the 3-step + every not sure + every order):** agree all 14 (`~/scratch-varc/r41/show.sh` prints a question without its answer). 0 to change.
+  - My slip, caught by the agent: 0047 rule 1 listed "2020-3" for "2020-2". Harmless.
+- **Sent round 41:** **0050** solve 2019-1 (copy of 0047; 34 q, 5 passages, 24 tied, 10 alone, typed q01, q09, q14, q20, q21, q27, q28; stops if 0047 not on main; `key.ts --note 0050`). **0051** 2iim page of 2019-1 (copy of 0048; stops if 0050 not merged; first paper before 2020 on that list: stop if not one page). **0052** key of 2019-1 read, into records, compared (copy of 0049; stops if 0050 or 0051 not merged; `--note 0052`).
+- **Queue (round 41):** 0048 (running since 21:52 IST), 0049, 0050, 0051, 0052.
+- **On 0048 merge look for:** only BANK_STATUS; raw-keys tracked 0; across runs ≤ 30 of 80.
+- **On 0049 merge look for:** as 0041/0046; only 2020-3's metadata + key + compare file; my count after (`~/scratch-varc/r33/count.js`).
+- **On 0050 merge look for:** as 0047; read 8 (q02,05,08,11,14,17,20,23 or nearest) + every not sure + every order, answer first. 34 questions: watch the not-sure share (stop above a quarter).
+- **On 0051 merge look for:** only BANK_STATUS; ≤ 33 of 80; one page.
+- **On 0052 merge look for:** as 0049; only 2019-1's files.
+- **Next notes:** solve 2019-2 after I read 0050 (34 q? check by a scratch build; `~/scratch-varc/r29/build-2019-2.txt`); resend of 0040 when the planning chat mends the design page; the differs (40 + any of 2020-3) when the planning chat says yes; 2017/2018 reader mend before their builds; BANK_STATUS double 0039 line (low).
+- **Open with the owner (unchanged):** 0040 vs design section 1 (21:03); the differs re-read (20:58); explanations fetch (recommend no). from-owner.md unchanged since 19:33 IST.
+
+## Earlier rounds
+
+- **Round 40 (21:50 IST):**
 
 - **Head of `main` last reviewed:** `aec1c4b` (0046, the 2iim key of 2020-2 read, into records, compared). **Sound.** Files: key file 2020-slot2, 25 metadata.json of 2020-2 (key fields only; q10 unchanged), compare file, BANK_STATUS. No code, config, test, package, .gitignore, passages, study, raw or protected change. Key file holds no site text (only why_none, our words). raw-keys tracked 0.
   - Ran in my copy on `aec1c4b`: types; 190 tests; check.ts 0; check-copy 0; `check-records --paper <y>-<s> --solved` 0 for all 17 papers; 8-word runs 2020-slot2 0 (`node ~/scratch-varc/runs.js ~/dev/varc-bank 2020-slot2`).
@@ -14,7 +33,7 @@
 - **Next notes:** solve 2019-1 after I read 0047 (copy of 0047; 34 q, 5 passages, 7 typed by round-29 scratch build: find typed by read files with no choices); resend of 0040 when the planning chat mends the design page; the differs (now 40, incl. 2020-1 q01/q12, 2020-2 q09/q15) when the planning chat says yes; 2017/2018 reader mend before their builds; BANK_STATUS double 0039 line (low).
 - **Open with the owner (unchanged):** 0040 vs design section 1 (21:03); the 33 differs re-read (20:58); explanations fetch (recommend no). from-owner.md unchanged since 19:33 IST.
 
-## Earlier rounds
+
 
 - **Round 39 (21:42 IST):**
 

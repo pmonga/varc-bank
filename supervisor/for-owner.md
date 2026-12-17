@@ -8,6 +8,8 @@ Nothing.
 
 ## Taken in (no question)
 
+- **17 Dec 2026, 21:58 IST. CAT 2020 slot 3 is solved (note 0047) and checked by my read.** 26 questions: 20 sure, 6 not sure; each not sure names its rival and its case. The page keys 1 question; it agrees. I read 14 with my own answer first and agree with all 14. All checks pass (190 tests). All of 2020 is solved: 18 papers of 24. Next: 2020 slot 3's key (0048, 0049), then CAT 2019 slot 1 solved (0050), its key page and key (0051, 0052).
+
 - **17 Dec 2026, 21:50 IST. CAT 2020 slot 2's key read and compared (note 0046, merged and checked).** 26 questions: 23 agree, 2 differ (q09 not sure, q15 sure), 1 without a key (q10). 19 validated. All checks pass (190 tests); my count from the files is the same.
   - **All 17 keyed papers:** 370 agree, 40 differ, 2 without a key; 321 validated. Sure: 323 agree, 18 differ. Not sure: 47 agree, 22 differ.
   - On this paper both our answers and the key lean to choice 1 (11 and 10 of 21): it is the paper's, not the solver's.
