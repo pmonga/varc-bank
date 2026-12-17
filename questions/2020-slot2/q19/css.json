@@ -1,19 +1,40 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "How, in the reviewer's view, piracy can best be checked in the long run.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "in_our_words": "Need and poverty are the root of piracy; force and technology fail or move it; old remedies stall."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The root causes in Lehr's quoted words in paragraph 4.",
+  "ways": [
+    "find the root cause",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Stringent deterrents sound firm and sensible."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Welfare did end piracy in one country in the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Robot ships are a proposal named in the passage."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

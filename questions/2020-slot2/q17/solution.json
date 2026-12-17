@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the question's job",
+      "steps": [
+        "Paragraph 3 says piracy's motive is need joined with greed; the question that follows asks, with a dry turn, why anyone would starve on the land when a raid paid so much.",
+        "It is a rhetorical question, wryly pointing to why so many turned pirate: ironic, choice 3."
+      ],
+      "skills": [
+        "S-read-tone"
+      ],
+      "knowledge": [
+        "K-tone-words",
+        "K-figurative-language"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1: facetious about peasant hardship; the sentence does not joke about hardship.",
+        "Choice 2: analytical; a rhetorical question does not analyse a contrast.",
+        "Choice 4: indignant at pirates' wealth; there is no anger. Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-read-tone"
+      ],
+      "knowledge": [
+        "K-tone-words",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The aim is the motive for piracy, not a jest about how hard peasant life was."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "A question asked for effect, with no answer given, is not analysis."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "No outrage at pirate wealth is shown; the sum is used to make the motive plain."
+    }
+  ],
+  "check": "The sentence serves the paragraph's point on need and greed, and its form is a wry question: ironic, about why people took to piracy.",
+  "sure": "sure",
   "doubt": null
 }

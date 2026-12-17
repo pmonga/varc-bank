@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read it in its paragraph",
+      "steps": [
+        "In paragraph 3, the sentence is followed by: they were unique makers whose work changed how people saw and felt.",
+        "So the point is that social study cannot fully explain their genius, though study of reception helps: choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 says social beings cannot be analysed; nothing says so.",
+        "Choice 3 says they cannot be analysed at all; the passage says only not fully, and goes on to analyse reception.",
+        "Choice 4 says no analyses exist; a misreading. Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It reverses things: the passage does not say people cannot be analysed but art can."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It goes too far: social study is said to fall short, not to be ruled out, and reception study is urged."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The sentence is about the limits of analysis, not about its absence."
+    }
+  ],
+  "check": "Choice 2 keeps the word fully: social accounts fall short of the genius, which matches the next sentence on unique makers.",
+  "sure": "sure",
   "doubt": null
 }

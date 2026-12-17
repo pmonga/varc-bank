@@ -1,19 +1,40 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which set of key words best covers the passage's argument.",
+  "kind": "main-idea",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "The passage is built as four numbered concerns: all images, practice, life worlds, perception."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The signposts first, second, third, fourth.",
+  "ways": [
+    "map the concerns",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It begins with the passage's own field, visual culture."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It opens with a phrase from paragraph 2 and ends with the last word of the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The two artists are the most vivid detail."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

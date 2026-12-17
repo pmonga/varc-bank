@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find what the text builds",
+      "steps": [
+        "The text sets two bases of decision side by side: intuition is quick but hard to explain; information is slow but its reasons can be stated.",
+        "Choice 2 keeps both sides and both points of contrast, speed and the power to give reasons. So 2."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 says one way is better, a judgement the text does not make.",
+        "Choice 3 covers intuition only, half of the text.",
+        "Choice 4 says we choose by the time we have, a cause the text never gives. Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It adds a verdict that information is better; the text only describes."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It covers one side and leaves out decisions by information."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It adds a reason for choosing between the two that the text does not give."
+    }
+  ],
+  "check": "Choice 2 holds both kinds and the two ways they differ, with nothing added.",
+  "sure": "sure",
   "doubt": null
 }

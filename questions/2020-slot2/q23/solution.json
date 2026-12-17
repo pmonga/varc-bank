@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the one that fuses two claims",
+      "steps": [
+        "The stem wants the choice not implied by the passage.",
+        "Paragraph 2 gives weak neural inhibition of impulses and testosterone as two separate lines of thought; nothing joins them into weak regulation of the hormone, nor calls it a common theory. So choice 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "check each against the passage",
+      "steps": [
+        "Choice 2: paragraph 1, the victim must as a rule wish to avoid the act; implied.",
+        "Choice 3: paragraph 2, for Freud mental illness, an aggressive behaviour, may come from holding down aggressive urges; loosely implied.",
+        "Choice 4: suicide counted as self-directed aggression means a case where the victim does not avoid the act; the word generally allows it; implied. Choice 1 is the exception."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 1 makes the victim's wish to avoid a condition of true aggression."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 2 ties mental illness, listed as an aggressive behaviour, to holding down aggressive urges."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Counting suicide as aggression means the act need not be avoided by its target, which the hedge generally allows."
+    }
+  ],
+  "check": "Choice 1 is a blend of two separate points of paragraph 2 into a single claim the passage never makes.",
+  "sure": "not sure",
+  "doubt": "Rival 3: for Freud the passage roots aggression in an inborn death instinct, and ties only mental illness, in a hedged aside, to holding down urges; so 3 too may be read as not implied. Ours holds that 3 follows loosely from that aside, while 1 joins two separate claims into one never made."
 }

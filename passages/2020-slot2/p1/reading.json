@@ -1,6 +1,43 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "What the study of visual culture is, and the concerns a scholar of it should keep.",
+  "kind_of_writing": "An academic statement of method, from the field of cultural and art studies.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Sums up two claims: visual culture is what images and ways of looking do to make and change the worlds people live in, and its study reads images and the gazes that put them to work."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "The first concern: look at every kind of image, low as well as high, not only the beautiful, since any image can show how reality is built by sight."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "The second concern: study what images do in use; even great artists, whom social study cannot fully explain, are best understood through how their work has been received."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "The third concern: treat images, practices and style as making social relations, which calls for methods such as fieldwork among people and studies of reception."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "The fourth concern: study vision itself, at once a working of the body and a set of habits a culture builds, resting on shared terms with images."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "The close: images are to be taken as evidence that explains, not as mere side effects."
+    }
+  ],
+  "tone": "Measured and prescriptive; a scholar setting out a programme."
 }

@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find the one not discussed",
+      "steps": [
+        "The stem wants the argument the passage does not take up.",
+        "Freud's death instinct is named as a source of aggression, but nothing says societies hold aggression in check by moderating it. So choice 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "check each against the passage",
+      "steps": [
+        "Choice 1: paragraph 2 ends on men's higher testosterone as one explanation of their higher aggression.",
+        "Choice 2: paragraph 2 gives several biological accounts.",
+        "Choice 4: paragraph 1 classes aggression by intent. Choice 3 is the exception."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 2 says men are more aggressive and offers higher testosterone as one explanation."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 2 sets out inborn, biological accounts of aggression."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 1 sorts aggression by its intent, and by its forms."
+    }
+  ],
+  "check": "No sentence speaks of how societies control aggression; choice 3 adds a claim to Freud's theory.",
+  "sure": "sure",
   "doubt": null
 }

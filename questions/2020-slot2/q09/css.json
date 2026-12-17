@@ -1,19 +1,41 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of five sentences on stories of assault does not belong.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences share the theme of whose time we look at, past or future; one is about the stories turning into a genre."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The theme of past and future set by the sentence on temporalities.",
+  "ways": [
+    "find the line, find the spare",
+    "test each sentence as the odd one"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It overlaps with 4 and 3, so it can look like a repeat to drop."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It could look like a new start rather than the core."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "One result could seem to hang without its cause."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Even could seem to need a sentence that is missing."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 5,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

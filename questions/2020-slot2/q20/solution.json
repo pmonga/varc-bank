@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the one not named",
+      "steps": [
+        "The stem wants the factor the passage does not give for today's rise.",
+        "The passage says warships are always too few and pirates return when they leave, but never that watch over the seas has fallen. So choice 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "check each against its paragraph",
+      "steps": [
+        "Choice 2: paragraph 5, a large ransom drew pirates to the coast.",
+        "Choice 3: paragraph 4, more global shipping means rich pickings.",
+        "Choice 4: paragraph 4, colonialism upset old balances of power and drew opportunists. Choice 1 is the exception."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 5: a ransom of millions drew opportunists from across the country."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 4: a rise in shipping gives freebooters rich pickings."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 4: colonialism weakened fragile balances of power, letting opportunists in."
+    }
+  ],
+  "check": "Too few warships is put as a constant rule, not as a fall; no decrease in watching is given as a cause.",
+  "sure": "not sure",
+  "doubt": "Rival 4: the passage speaks of colonialism upsetting balances of power, not ties among countries, and of the past more than of today's rise, so 4 too may be read as not given. Ours holds that 4 restates paragraph 4 loosely, while nothing at all speaks of a fall in surveillance."
 }

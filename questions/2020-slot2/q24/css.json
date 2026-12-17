@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The three factors by which theories of aggression are grouped.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The end of the first paragraph names the three variables: the aggressor, the setting, the target."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The phrase three key variables in paragraph 1.",
+  "ways": [
+    "go to the three variables",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Psychology and medicine are the passage's fields."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Hostile and instrumental are the passage's own terms."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A neat three-step scale looks like a classing."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "far"
     }
   }
 }

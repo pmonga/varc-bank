@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find what the text builds",
+      "steps": [
+        "The text: after the treaty, a theory was needed for secular rule; Hobbes gave it: fearing a war of all against all, people handed their rights to a sovereign in exchange for security.",
+        "Choice 4 holds the exchange and its cause, insecurity. So 4."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 keeps the giving up of rights but drops what was got for it and why.",
+        "Choice 2 makes limiting the papacy the aim; the papacy was already confined.",
+        "Choice 3 adds sovereign equality as a goal of the people; the text sets it as the context. Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Half right: the surrender of rights is there, but not the security received or the fear behind it."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The papacy had been confined before; Hobbes's theory is not framed as a curb on it."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It wrongly makes sovereign equality something the people sought to set up."
+    }
+  ],
+  "check": "Choice 4 keeps the exchange of rights for security and the fear that drove it, which is the core of the text.",
+  "sure": "sure",
   "doubt": null
 }

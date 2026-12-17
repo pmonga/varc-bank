@@ -1,8 +1,62 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1342",
+  "ways": [
+    {
+      "name": "chain the links",
+      "steps": [
+        "1 opens: 3 opens on it, 2 on this tendency, and 4's case needs the general claim; 1 sets out the belief that we see everything and the limit of the brain.",
+        "Pair 1-3: it in 3 is the brain of 1, which cannot take in all.",
+        "Pair 3-4: 4 gives the striking case of the general claim of 3, that even big changes can pass unseen.",
+        "Pair 4-2: this tendency in 2, to be blind to changes, names what 4 just showed; 2 also sums up the whole, so it closes. So 1342."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "test the near rivals",
+      "steps": [
+        "Moving 1 (3142, 3412, 3421): 3 would open on it with no brain named.",
+        "Moving 3 (1432, 1423): it in 3 would follow 4 or 2 and point to the wrong thing.",
+        "Moving 4 (4132, 1432, 1324): in 4132 this tendency follows 3, on the brain's limits, not on missing changes; in 1324 the term comes before the case it names.",
+        "Moving 2 (2134, 1234): 2 would open on this, or sit before the case it names and split 3 from its it. None of the nine survives."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4132",
+      "why_wrong": "This tendency in 2 would follow 3, on the brain's limits, rather than 4, which shows the blindness it names; the case would also come before the general claim."
+    },
+    {
+      "choice": "4213",
+      "why_wrong": "The term would be given after one case only and the paragraph would end on the reason, leaving 2's summing phrase on the immediate environment before the sentence it echoes."
+    },
+    {
+      "choice": "1324",
+      "why_wrong": "The term would come before the case it names."
+    },
+    {
+      "choice": "3142",
+      "why_wrong": "It in 3 cannot open."
+    }
+  ],
+  "check": "1342 runs: what you think you see versus what the brain can handle, its limit, the striking case, then the name for it; every pointing word finds its noun.",
+  "sure": "sure",
   "doubt": null
 }

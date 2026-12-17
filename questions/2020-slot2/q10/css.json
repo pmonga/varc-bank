@@ -1,19 +1,41 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on failing to notice changes.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "One sentence's it needs the brain named before it; the term for the blindness points to the case of missed big changes and sums up the whole."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The sentences that open on it and on this tendency.",
+  "ways": [
+    "chain the links",
+    "test the near rivals"
+  ],
+  "traps": [
+    {
+      "choice": "4132",
+      "why_tempting": "A striking case can look like a good opener."
+    },
+    {
+      "choice": "4213",
+      "why_tempting": "Naming the term early is a common pattern in definitions."
+    },
+    {
+      "choice": "1324",
+      "why_tempting": "The term could seem to sum up the brain's limit."
+    },
+    {
+      "choice": "3142",
+      "why_tempting": "It could be taken to mean the reader's attention."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4132",
+      "closeness": "near"
     }
   }
 }

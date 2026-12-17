@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What can be inferred from the first paragraph about the author's view.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The opening paragraph asks for scrutiny of renewables and lists their costs to people and environment."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The but in the third sentence of paragraph 1.",
+  "ways": [
+    "read the first paragraph's stance",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It has the same form as the answer, with one word changed."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Doubt about renewables can suggest a contest with other fuels."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Returns on investment close the paragraph."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "far"
     }
   }
 }

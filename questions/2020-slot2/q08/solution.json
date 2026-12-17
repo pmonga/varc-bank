@@ -1,8 +1,62 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "2413",
+  "ways": [
+    {
+      "name": "chain the links",
+      "steps": [
+        "2 opens: 4 needs it for resultant, 1 opens on But, and 3 on a comparison (however, much greater) that needs something before it.",
+        "Pair 2-4: the radiation of 4 is the result of the fission named in 2, and 4's greatest threat restates 2's most dangerous change as its effect.",
+        "Pair 4-1: But in 1 turns from the grave threat just stated to where the public looks instead, the bomb.",
+        "Pair 1-3: however and much greater in 3 compare the peaceful uses with the bomb of 1, so 3 must follow 1. So 2413."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "test the near rivals",
+      "steps": [
+        "Moving 2 (4213, 4123, 4132): 4 would open on resultant with nothing before it.",
+        "Moving 1 (1243, 2143, 2431): 1 cannot open on But; in 2143 the bomb sits between, then greatest threat in 4 is undercut by 3's much greater; in 2431, 3 would compare before the bomb is named.",
+        "Moving 3 (3241, 2341): 3's comparison would come before its other term, the bomb.",
+        "Moving 4 to the end (2134): it reads, with resultant taken as from peaceful uses; it fails only on fit, since 4's flat claim would follow 3's hedged one and lose its tie to fission. It survives on links."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2134",
+      "why_wrong": "4 would follow the hedged comparison of 3 and lose its direct tie to fission as its cause; the flat claim of greatest threat then overstates what 3 only allows."
+    },
+    {
+      "choice": "2143",
+      "why_wrong": "Greatest threat in 4 would be followed by a claim that another danger may be much greater, which jars."
+    },
+    {
+      "choice": "2431",
+      "why_wrong": "3 compares with the bomb before 1 has named it."
+    },
+    {
+      "choice": "4213",
+      "why_wrong": "Resultant in 4 needs its cause before it."
+    }
+  ],
+  "check": "2413 runs: the gravest human change, its effect, the public's eye on the bomb, then the turn that peaceful use may be worse; each link holds.",
+  "sure": "not sure",
+  "doubt": "Rival order 2134: fission as the gravest change, the public's eye on the bomb, peaceful use perhaps worse, then the radiation that results, read as the result of peaceful use. It breaks no pointing word; ours rests on 4 restating 2 as its effect and on the flat claim of 4 not following the hedge of 3."
 }

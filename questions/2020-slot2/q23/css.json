@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which statement does not follow from the passage.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "The victim's wish to avoid is a condition; Freud's instinct and the suppression aside; low inhibition and testosterone are separate points."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The word EXCEPT, then the two biological claims in paragraph 2.",
+  "ways": [
+    "find the one that fuses two claims",
+    "check each against the passage"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Cannot really be could seem stronger than generally."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Freud's theory rests on an instinct, which could make the suppression claim look wrong."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It seems to contradict the condition in paragraph 1."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "very near"
     }
   }
 }

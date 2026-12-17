@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read the logic before it",
+      "steps": [
+        "Paragraph 2: by the old story, an emperor is a pirate on a larger scale, so empire-builders were the greatest pirates.",
+        "Calling a history that adds conquistadors and a trading company more eclectic counts them as pirates too: colonialism as organised piracy, choice 4."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 speaks of blame; the reviewer speaks of scope, and says the narrow choice makes comparison possible.",
+        "Choice 2 compares the strength of past and present piracy; not said.",
+        "Choice 3 makes them the cause of modern piracy; not said here. Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The point is what the book's scope includes, not how much blame it assigns."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "No comparison of strength between past and present piracy is drawn."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The lines do not make these figures the ground of today's piracy."
+    }
+  ],
+  "check": "Only if colonial ventures count as piracy would a fuller history of piracy include them; choice 4 is the premise the line needs.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The best summary of a short text on two bases of decision.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Two kinds of decision are contrasted, one fast and hard to explain, one slow and easy to explain."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The phrase that sets the two sides of the spectrum.",
+  "ways": [
+    "find what the text builds",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The text does praise the accuracy of decisions by information."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Every part of it is true of the text."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Speed is a theme of the text."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

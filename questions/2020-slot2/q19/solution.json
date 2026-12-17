@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the root cause",
+      "steps": [
+        "Paragraph 4: where poverty stays, the roots of piracy are what they were centuries ago; paragraph 5: force and technology only shift or delay it.",
+        "So the lasting cure is to remove the poverty and the gap in gains: choice 1."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 2: joint deterrents are shown failing through distrust (paragraph 6).",
+        "Choice 3: welfare is shown working once but hostage to corruption, and lucrative is an odd, overstated word.",
+        "Choice 4: technology, like robot ships, only moves the target (paragraph 5). Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 6 shows such cooperation failing on distrust; it is not offered as the cure."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Welfare is shown as a means that worked once but depended on funds getting past corruption; lucrative schemes are never urged."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 5 says technology would only shift pirates to poorer targets."
+    }
+  ],
+  "check": "Each other remedy is shown to fail or shift the problem; only removing poverty answers the root cause the passage names.",
+  "sure": "sure",
   "doubt": null
 }

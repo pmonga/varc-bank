@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What a technical word in the closing sentence means.",
+  "kind": "meaning-in-context",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      6
+    ],
+    "in_our_words": "The close sets the word against evidence that explains, so it names a side effect with no power to explain."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The not that sets the word against evidence.",
+  "ways": [
+    "read the contrast",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Over-arching can sound like a scholarly fit."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Epic looks like the first part of the word."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Analysis is the theme of the whole passage."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one sentence",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }
