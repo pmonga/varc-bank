@@ -20,14 +20,14 @@ export const PARAS = [
 ];
 export const PASSAGE = PARAS.join("\n");
 export const ORDER_TEXT = [
-  "The four sentences (labelled 1, 2, 3, and 4) below, when put in order, make a paragraph. Key in the order of the four numbers.",
+  "Once laid in order, the four sentences underneath (tagged 1, 2, 3 and 4) form a piece; key in the four digits of the order.",
   "1. Then the baker shapes the risen dough into round loaves for the oven.",
   "2. First the flour and water are mixed with a little salt and yeast.",
   "3. Finally the loaves cool on wooden racks near the open window.",
   "4. The mixture is left under a cloth until it has doubled in size.",
 ].join("\n");
 export const ODD_TEXT = [
-  "Five sentences (labelled 1, 2, 3, 4, and 5) are given below. Four make a paragraph; key in the number of the one that does not belong.",
+  "Five sentences are listed underneath, tagged 1, 2, 3, 4 and 5; four form a piece. Key in the digit of the stray: one odd line out.",
   "1. Mangrove roots trap mud that the tide carries in from the bay.",
   "2. Over years the trapped mud builds new land along the shore.",
   "3. Fishermen in the town prefer blue boats painted every spring.",

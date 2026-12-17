@@ -197,8 +197,8 @@ describe("two more shapes of their typed questions (note 0031)", () => {
    *  direction run over lines, one of them opening with a number that is not a sentence's. */
   const WRAPPED_Q3: MadeUpQuestion = {
     stem: [
-      "The four sentences (labelled 1, 2, 3, and",
-      "4) below, when put in order, make a paragraph. Key in the order of the four numbers.",
+      "Once laid in order, the four sentences underneath (tagged 1, 2, 3 and",
+      "4) form a piece; key in the four digits of the order.",
       "1. Finally the loaves cool",
       "on wooden racks near the open window.",
       "2.",
