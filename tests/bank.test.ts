@@ -6,7 +6,7 @@ import { execFileSync } from "node:child_process";
 import { mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it } from "vitest";
 import { build } from "../scripts/bank/build.js";
 import { checkRecords } from "../scripts/bank/check-records.js";
 import { committed, fillKey } from "../scripts/bank/key.js";
@@ -471,9 +471,14 @@ describe("the assumption kind and the rule for validated (note 0007)", () => {
     rmSync(root, { recursive: true, force: true });
   });
 
+  /** The made-up papers keyed() makes in a test; each is removed after that test, passed or failed. */
+  const made: string[] = [];
+  afterEach(() => { for (const root of made.splice(0)) rmSync(root, { recursive: true, force: true }); });
+
   /** A solved made-up paper with its key filled: q01's key agrees with ours, q05's does not, q02 has none. Every record marked solved. */
   const keyed = (): string => {
     const root = solved();
+    made.push(root);
     edit(Q(root, 5, "solution.json"), (s) => { s.answer = "4"; s.wrong = [1, 2, 3].map((c) => ({ choice: String(c), why_wrong: "it misses the hills" })); });
     edit(Q(root, 5, "css.json"), (c) => { c.traps = [1, 2, 3].map((x) => ({ choice: String(x), why_tempting: "it sounds close" })); });
     expect(fillKey({ root, year: YEAR, slot: SLOT, today: "2099-05-01" }).code).toBe(0);
