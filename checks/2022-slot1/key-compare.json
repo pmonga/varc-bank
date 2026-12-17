@@ -6,10 +6,10 @@
   "questions": [
     {
       "id": "2022-s1-q01",
-      "ours": "3",
+      "ours": "2",
       "sure": "not sure",
       "key": "2",
-      "result": "differ",
+      "result": "agree",
       "first_site": {
         "key": "2",
         "agrees_with_2iim": true
@@ -46,7 +46,7 @@
     {
       "id": "2022-s1-q06",
       "ours": "2",
-      "sure": "sure",
+      "sure": "not sure",
       "key": "4",
       "result": "differ"
     },
@@ -67,7 +67,7 @@
     {
       "id": "2022-s1-q09",
       "ours": "2",
-      "sure": "sure",
+      "sure": "not sure",
       "key": "4",
       "result": "differ"
     },
@@ -80,10 +80,10 @@
     },
     {
       "id": "2022-s1-q11",
-      "ours": "1243",
+      "ours": "2143",
       "sure": "not sure",
       "key": "2143",
-      "result": "differ"
+      "result": "agree"
     },
     {
       "id": "2022-s1-q12",
@@ -143,10 +143,10 @@
     },
     {
       "id": "2022-s1-q20",
-      "ours": "2",
+      "ours": "4",
       "sure": "not sure",
       "key": "4",
-      "result": "differ"
+      "result": "agree"
     },
     {
       "id": "2022-s1-q21",
@@ -172,25 +172,25 @@
     {
       "id": "2022-s1-q24",
       "ours": "3",
-      "sure": "sure",
+      "sure": "not sure",
       "key": "4",
       "result": "differ"
     }
   ],
   "totals": {
     "questions": 24,
-    "agree": 18,
-    "differ": 6,
+    "agree": 21,
+    "differ": 3,
     "no_key": 0,
     "sure": {
-      "questions": 20,
+      "questions": 17,
       "agree": 17,
-      "differ": 3,
+      "differ": 0,
       "no_key": 0
     },
     "not_sure": {
-      "questions": 4,
-      "agree": 1,
+      "questions": 7,
+      "agree": 4,
       "differ": 3,
       "no_key": 0
     },
@@ -206,8 +206,8 @@
     "ours": {
       "1": 2,
       "2": 9,
-      "3": 8,
-      "4": 2
+      "3": 7,
+      "4": 3
     },
     "key": {
       "1": 2,
