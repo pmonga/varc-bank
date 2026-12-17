@@ -255,3 +255,17 @@ One short entry for each round, newest last.
   - Agent's warning: 9 typed questions of 2017/2018 read with sentence gaps; the check will stop those builds. Kept in STATE for those notes.
 - Not stopped: 5 of 24 not sure.
 - Queue: 0021 (running), 0022, 0023, 0024.
+
+## Round 19 — Thu 17 Dec 2026, 18:44–18:48 IST
+
+- New: report on 0021. Agent on 0022; 0023, 0024 queued. No new owner entry.
+- No new note: two queued behind the running one; 0025 (key fetch) waits on 0023's dry run, as planned.
+- **Merge reviewed: `9dc27ce` (0021, CAT 2023 slot 2). Sound.**
+  - Files: only `questions/2023-slot2/`, `passages/2023-slot2/`, `checks/2023-slot2/order-pairs.json`, `BANK_STATUS.md`. No protected file, no package file, no code, nothing in `past_papers/` or `study/`.
+  - Order: build `cef75d7`, solve `3fda109`, key `765f559` (q01 only, agrees), status `f158190`.
+  - Ran in my copy on `9dc27ce`: types pass; `npm test` 118 pass; `check.ts` 0; `check-records --solved` 0 for 2025-1/2/3, 2024-1/2/3, 2023-1/2.
+  - Counts mine, by script: 24 solved, two ways each; 19 sure, 5 not sure (q08, q12, q17, q19, q22); kinds and skills as the report; 20 choice 7/4/6/3. Eight-word runs in `study/`, `BANK_STATUS.md`, the pairs file: 0. Secrets: none.
+  - My read, rule as round 15 (q02, q05, q08, q11, q14, q17, q20, q23) plus q12, q19, q22; my answer first. Agree with all 11. Not-sure doubts fair. 0 to change. Passages p1–p4 read: tied right. (A double-print in my own script made p1 look doubled; checked: the record is single.)
+  - Slip: for layout the agent opened more of 2025 slot 3 than rule 3 allows (two questions' files, a reading, a pairs file). Self-reported; another paper; not used to solve. Tightened rule 3 of queued 0024 (not started). Decided; small.
+- Not stopped: 5 of 24 not sure.
+- Queue: 0022 (running), 0023, 0024.
