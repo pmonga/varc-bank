@@ -19,7 +19,12 @@
  *      a filled reading.json: every field set, its parts on paragraphs the passage has;
  *   7. no eight words in a row of any past passage or question (every read file in past_papers/read) in our records
  *      (solution.json, css.json, reading.json) or anywhere in study/ or checks/ (the whole folder; note 0006);
- *   8. with --solved: no record of ours of the paper is still empty, and every metadata has its kind.
+ *   8. with --solved: no record of ours of the paper is still empty, and every metadata has its kind;
+ *   9. the rule for "validated" (the planning chat's ruling, 17 Dec; note 0007). Two solves of ours that agree are weak proof in VARC:
+ *      they come from the same reader. So a status of "validated" or "active" is allowed only when one of these holds:
+ *        (a) the solve is "sure", and the record has a key (key.value not null) and key.agrees_with_ours is true; or
+ *        (b) review holds an entry by "person" (a person who settled it), with its note, what and on set.
+ *      A "not sure" question may be "validated" (or "active") only by (b). Otherwise the check fails and names the question.
  * Records left empty by the build pass without --solved.
  */
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
@@ -216,7 +221,7 @@ export function checkRecords(o: CheckOptions): CheckResult {
     const tq: TheQuestion = { q, want, kind, odd };
     if (sFilled) checkSolution(`${at}/solution.json`, s, tq, lists, problems);
     if (cFilled) checkCss(`${at}/css.json`, c, tq, sFilled ? s : null, q.passage === null ? null : paraCount.get(want.passage!) ?? null, problems);
-    if (meta.ok) checkMetadata(`${at}/metadata.json`, meta.v, p, r, q, kind, sFilled ? s.answer : null, !!o.solved, sFilled && cFilled, problems);
+    if (meta.ok) checkMetadata(`${at}/metadata.json`, meta.v, p, r, q, kind, sFilled ? s.answer : null, sFilled ? s.sure : null, !!o.solved, sFilled && cFilled, problems);
   }
 
   // 3. no level and no time
@@ -373,7 +378,7 @@ function checkCss(at: string, c: any, t: TheQuestion, s: any | null, paragraphs:
   if (!CLOSENESS.includes(m.best_wrong.closeness)) problems.push(`${at}: measures.best_wrong.closeness not set to one of ${CLOSENESS.join(", ")}`);
 }
 
-function checkMetadata(at: string, m: any, p: Paper, r: ReturnType<typeof readPaper>, q: ReadQuestion, kind: string | null, answer: unknown, solved: boolean, filled: boolean, problems: string[]): void {
+function checkMetadata(at: string, m: any, p: Paper, r: ReturnType<typeof readPaper>, q: ReadQuestion, kind: string | null, answer: unknown, sure: unknown, solved: boolean, filled: boolean, problems: string[]): void {
   const want = ["id", "section", "area", "kind", "source", "key", "status", "review", "made", "created", "updated", "version"];
   if (!fields(at, m, want, problems)) return;
   const code = metadataCode(p, r, q.number, kind);
@@ -386,6 +391,15 @@ function checkMetadata(at: string, m: any, p: Paper, r: ReturnType<typeof readPa
   else if (STATUS.includes(m.status) && m.status !== "draft") {
     if (!filled) problems.push(`${at}: status ${m.status}, but its solution.json and css.json are not both filled`);
     if (!m.review.length) problems.push(`${at}: status ${m.status}, with no entry in review`);
+    if (m.status === "validated" || m.status === "active") {
+      // 9. (a) sure, and a key that agrees; or (b) settled by a person
+      const k = m.key;
+      const byKey = sure === "sure" && !!k && typeof k === "object" && k.value !== null && k.value !== undefined && k.agrees_with_ours === true;
+      const byPerson = m.review.some((e: any) => !!e && typeof e === "object" && e.by === "person" && isStr(e.note) && isStr(e.what) && isStr(e.on));
+      if (!byKey && !byPerson) problems.push(sure === "not sure"
+        ? `${at}: status ${m.status}, but the solve is not sure and no person settled it (an entry by "person" with note, what and on)`
+        : `${at}: status ${m.status}, but it has neither a sure solve with a key that agrees nor an entry by "person" with note, what and on`);
+    }
   }
   if (m.made !== "taken as it is") problems.push(`${at}: made is not "taken as it is"`);
   for (const k of ["created", "updated"]) if (typeof m[k] !== "string" || !/^\d{4}-\d{2}-\d{2}/.test(m[k])) problems.push(`${at}: ${k} not a date`);

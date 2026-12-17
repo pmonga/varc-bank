@@ -13,7 +13,7 @@ export const SECTION = "varc";
 
 /** The kinds of question, a first list (a proposal, to be corrected from the papers). A kind added is named in the note's report. */
 export const KINDS = {
-  RC: ["main-idea", "author-agrees", "inference", "purpose-of-part", "strengthen-weaken", "tone", "fact-stated", "meaning-in-context"],
+  RC: ["main-idea", "author-agrees", "inference", "purpose-of-part", "strengthen-weaken", "assumption", "tone", "fact-stated", "meaning-in-context"],
   VA: ["order-sentences", "odd-one-out", "summary", "place-sentence", "complete-paragraph"],
 } as const;
 export const ALL_KINDS: string[] = [...KINDS.RC, ...KINDS.VA];
