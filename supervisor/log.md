@@ -340,3 +340,17 @@ One short entry for each round, newest last.
 - Sent **0029**: the solve of 2021 slot 1 (copy of 0027).
 - Decided, the owner's to overrule: the key's reader is proved on one paper (2025 slot 1) and read by me before the other ten; I gate it, not the planning chat, since entry 3 already fixed the key file's shape. In `for-owner.md`.
 - Queue: 0027 (running), 0028, 0029.
+
+## Round 25 — Thu 17 Dec 2026, 19:28–19:34 IST
+
+- New: report on 0027. Agent on 0028 (since 19:26); 0029 queued. No new owner entry.
+- Sent **0030** first: the solve of 2021 slot 2 (copy of 0029). Built it in a throwaway clone under `~/scratch-varc/r25` (deleted after): check fit unchanged; 5 typed (q06, q12, q18 four sentences; q01, q24 five).
+- **Merge reviewed: `bc406aa` (0027, CAT 2022 slot 3). Sound.**
+  - Files: only `questions/2022-slot3/`, `passages/2022-slot3/`, `checks/2022-slot3/order-pairs.json`, `BANK_STATUS.md` (1 line, counts only). No protected file, no package file, no code, nothing in `past_papers/` or `study/`. raw-keys/keys tracked: 0.
+  - Order: build `8e99f08`, solve `9cebbfd`, status `a92d209`. No key commit: the kept page marks no key for this paper (key.ts changed nothing).
+  - Ran in my copy on `bc406aa`: types pass; `npm test` 130 pass; `check.ts` 0; `check-records --solved` 0 for the 12 solved papers.
+  - Counts mine, by script: 24 solved, two ways each (48); 21 sure, 3 not sure (q11, q17, q20), each with a `doubt`; kinds and skills as the report; 21 choice 4/5/7/5. Eight-word runs in `study/` etc.: 0. No email or secret in the change.
+  - My read, rule as round 15 (q02, q05, q08, q11, q14, q17, q20, q23; the three not sure fall inside it); my answer first. Agree with all 8. Doubts fair. 0 to change.
+  - Layout: opened 2025-3 q01 only, within rule 3.
+- Not stopped: 3 of 24 not sure.
+- Queue: 0028 (running), 0029, 0030.
