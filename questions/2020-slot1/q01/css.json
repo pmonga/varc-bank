@@ -5,14 +5,18 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "The paragraph moves from Europe's repeated reinvention over centuries to its choice, in a multipolar world, to drop old mechanisms and form a union."
+    "in_our_words": "After a brief look back at Europe's repeated reinvention, the paragraph turns: in a multipolar world Europe dropped its old separate mechanisms and set up a common currency and a common political structure."
   },
-  "entry_point": "Hold the two halves of the paragraph, the long run of change and the union at its end, and look for a choice with both.",
+  "entry_point": "Find the turn in the paragraph, the old ways set aside, and its reason, the new multipolar world; then look for a choice that holds both.",
   "ways": [
-    "main point, then match",
+    "find the turn, then match",
     "strike the faulty summaries"
   ],
   "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It keeps the long history and ends on union, and its word for the end point echoes the paragraph; but it reads a break as a smooth continuation."
+    },
     {
       "choice": "2",
       "why_tempting": "It names real facts from the paragraph, German unity and a political structure."
@@ -20,18 +24,14 @@
     {
       "choice": "3",
       "why_tempting": "Its first words echo the paragraph's line on Europe changing its internal structure in every century."
-    },
-    {
-      "choice": "4",
-      "why_tempting": "A common currency and one political body do sound like lowering differences."
     }
   ],
   "measures": {
-    "steps": 3,
+    "steps": 4,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "4",
-      "closeness": "near"
+      "choice": "1",
+      "closeness": "very near"
     }
   }
 }
