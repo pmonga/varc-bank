@@ -1,0 +1,1345 @@
+{
+  "made_by": "scripts/bank/for-a-person.ts",
+  "settled": false,
+  "key_source": "2iim",
+  "key_official": false,
+  "counts": {
+    "all": 76,
+    "settle": 30,
+    "glance": 39,
+    "no_key": 7
+  },
+  "by_paper": {
+    "2025-3": {
+      "settle": 1,
+      "glance": 1,
+      "no_key": 0
+    },
+    "2025-2": {
+      "settle": 1,
+      "glance": 3,
+      "no_key": 0
+    },
+    "2025-1": {
+      "settle": 1,
+      "glance": 1,
+      "no_key": 0
+    },
+    "2024-3": {
+      "settle": 2,
+      "glance": 2,
+      "no_key": 0
+    },
+    "2024-2": {
+      "settle": 1,
+      "glance": 3,
+      "no_key": 0
+    },
+    "2024-1": {
+      "settle": 0,
+      "glance": 2,
+      "no_key": 0
+    },
+    "2023-3": {
+      "settle": 0,
+      "glance": 1,
+      "no_key": 0
+    },
+    "2023-2": {
+      "settle": 3,
+      "glance": 1,
+      "no_key": 0
+    },
+    "2023-1": {
+      "settle": 1,
+      "glance": 3,
+      "no_key": 0
+    },
+    "2022-3": {
+      "settle": 2,
+      "glance": 2,
+      "no_key": 0
+    },
+    "2022-2": {
+      "settle": 1,
+      "glance": 0,
+      "no_key": 0
+    },
+    "2022-1": {
+      "settle": 3,
+      "glance": 3,
+      "no_key": 0
+    },
+    "2021-3": {
+      "settle": 1,
+      "glance": 0,
+      "no_key": 0
+    },
+    "2021-2": {
+      "settle": 0,
+      "glance": 0,
+      "no_key": 0
+    },
+    "2021-1": {
+      "settle": 1,
+      "glance": 1,
+      "no_key": 0
+    },
+    "2020-3": {
+      "settle": 0,
+      "glance": 1,
+      "no_key": 2
+    },
+    "2020-2": {
+      "settle": 2,
+      "glance": 0,
+      "no_key": 1
+    },
+    "2020-1": {
+      "settle": 1,
+      "glance": 1,
+      "no_key": 1
+    },
+    "2019-2": {
+      "settle": 0,
+      "glance": 3,
+      "no_key": 0
+    },
+    "2019-1": {
+      "settle": 2,
+      "glance": 0,
+      "no_key": 0
+    },
+    "2018-2": {
+      "settle": 2,
+      "glance": 2,
+      "no_key": 0
+    },
+    "2018-1": {
+      "settle": 1,
+      "glance": 3,
+      "no_key": 1
+    },
+    "2017-2": {
+      "settle": 1,
+      "glance": 4,
+      "no_key": 0
+    },
+    "2017-1": {
+      "settle": 3,
+      "glance": 2,
+      "no_key": 2
+    }
+  },
+  "questions": [
+    {
+      "id": "2025-s3-q16",
+      "year": 2025,
+      "slot": 3,
+      "number": 16,
+      "group": "settle",
+      "kind": "place-sentence",
+      "ours": "1",
+      "key": "2",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2025-s2-q09",
+      "year": 2025,
+      "slot": 2,
+      "number": 9,
+      "group": "settle",
+      "kind": "purpose-of-part",
+      "ours": "4",
+      "key": "3",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2025-s1-q24",
+      "year": 2025,
+      "slot": 1,
+      "number": 24,
+      "group": "settle",
+      "kind": "place-sentence",
+      "ours": "3",
+      "key": "2",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2024-s3-q03",
+      "year": 2024,
+      "slot": 3,
+      "number": 3,
+      "group": "settle",
+      "kind": "strengthen-weaken",
+      "ours": "3",
+      "key": "2",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2024-s3-q14",
+      "year": 2024,
+      "slot": 3,
+      "number": 14,
+      "group": "settle",
+      "kind": "fact-stated",
+      "ours": "1",
+      "key": "4",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2024-s2-q08",
+      "year": 2024,
+      "slot": 2,
+      "number": 8,
+      "group": "settle",
+      "kind": "fact-stated",
+      "ours": "3",
+      "key": "1",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2023-s2-q19",
+      "year": 2023,
+      "slot": 2,
+      "number": 19,
+      "group": "settle",
+      "kind": "order-sentences",
+      "ours": "4213",
+      "key": "4132",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2023-s2-q21",
+      "year": 2023,
+      "slot": 2,
+      "number": 21,
+      "group": "settle",
+      "kind": "fact-stated",
+      "ours": "2",
+      "key": "1",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2023-s2-q22",
+      "year": 2023,
+      "slot": 2,
+      "number": 22,
+      "group": "settle",
+      "kind": "author-agrees",
+      "ours": "1",
+      "key": "3",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2023-s1-q05",
+      "year": 2023,
+      "slot": 1,
+      "number": 5,
+      "group": "settle",
+      "kind": "odd-one-out",
+      "ours": "5",
+      "key": "3",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2022-s3-q20",
+      "year": 2022,
+      "slot": 3,
+      "number": 20,
+      "group": "settle",
+      "kind": "inference",
+      "ours": "1",
+      "key": "2",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2022-s3-q22",
+      "year": 2022,
+      "slot": 3,
+      "number": 22,
+      "group": "settle",
+      "kind": "order-sentences",
+      "ours": "3214",
+      "key": "2314",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2022-s2-q13",
+      "year": 2022,
+      "slot": 2,
+      "number": 13,
+      "group": "settle",
+      "kind": "meaning-in-context",
+      "ours": "3",
+      "key": "4",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2022-s1-q06",
+      "year": 2022,
+      "slot": 1,
+      "number": 6,
+      "group": "settle",
+      "kind": "inference",
+      "ours": "2",
+      "key": "4",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2022-s1-q09",
+      "year": 2022,
+      "slot": 1,
+      "number": 9,
+      "group": "settle",
+      "kind": "summary",
+      "ours": "2",
+      "key": "4",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2022-s1-q24",
+      "year": 2022,
+      "slot": 1,
+      "number": 24,
+      "group": "settle",
+      "kind": "place-sentence",
+      "ours": "3",
+      "key": "4",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2021-s3-q03",
+      "year": 2021,
+      "slot": 3,
+      "number": 3,
+      "group": "settle",
+      "kind": "fact-stated",
+      "ours": "3",
+      "key": "2",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2021-s1-q21",
+      "year": 2021,
+      "slot": 1,
+      "number": 21,
+      "group": "settle",
+      "kind": "strengthen-weaken",
+      "ours": "3",
+      "key": "2",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2020-s2-q09",
+      "year": 2020,
+      "slot": 2,
+      "number": 9,
+      "group": "settle",
+      "kind": "odd-one-out",
+      "ours": "5",
+      "key": "4",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2020-s2-q15",
+      "year": 2020,
+      "slot": 2,
+      "number": 15,
+      "group": "settle",
+      "kind": "strengthen-weaken",
+      "ours": "1",
+      "key": "4",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2020-s1-q12",
+      "year": 2020,
+      "slot": 1,
+      "number": 12,
+      "group": "settle",
+      "kind": "fact-stated",
+      "ours": "3",
+      "key": "4",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2019-s1-q09",
+      "year": 2019,
+      "slot": 1,
+      "number": 9,
+      "group": "settle",
+      "kind": "odd-one-out",
+      "ours": "1",
+      "key": "2",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2019-s1-q20",
+      "year": 2019,
+      "slot": 1,
+      "number": 20,
+      "group": "settle",
+      "kind": "odd-one-out",
+      "ours": "5",
+      "key": "2",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2018-s2-q17",
+      "year": 2018,
+      "slot": 2,
+      "number": 17,
+      "group": "settle",
+      "kind": "order-sentences",
+      "ours": "3214",
+      "key": "3241",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2018-s2-q27",
+      "year": 2018,
+      "slot": 2,
+      "number": 27,
+      "group": "settle",
+      "kind": "odd-one-out",
+      "ours": "1",
+      "key": "3",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2018-s1-q01",
+      "year": 2018,
+      "slot": 1,
+      "number": 1,
+      "group": "settle",
+      "kind": "summary",
+      "ours": "1",
+      "key": "3",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2017-s2-q13",
+      "year": 2017,
+      "slot": 2,
+      "number": 13,
+      "group": "settle",
+      "kind": "fact-stated",
+      "ours": "3",
+      "key": "4",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2017-s1-q07",
+      "year": 2017,
+      "slot": 1,
+      "number": 7,
+      "group": "settle",
+      "kind": "summary",
+      "ours": "2",
+      "key": "3",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2017-s1-q19",
+      "year": 2017,
+      "slot": 1,
+      "number": 19,
+      "group": "settle",
+      "kind": "order-sentences",
+      "ours": "23145",
+      "key": "32145",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2017-s1-q30",
+      "year": 2017,
+      "slot": 1,
+      "number": 30,
+      "group": "settle",
+      "kind": "order-sentences",
+      "ours": "51423",
+      "key": "54123",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2025-s3-q01",
+      "year": 2025,
+      "slot": 3,
+      "number": 1,
+      "group": "glance",
+      "kind": "order-sentences",
+      "ours": "2143",
+      "key": "2143",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2025-s2-q07",
+      "year": 2025,
+      "slot": 2,
+      "number": 7,
+      "group": "glance",
+      "kind": "odd-one-out",
+      "ours": "3",
+      "key": "3",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2025-s2-q12",
+      "year": 2025,
+      "slot": 2,
+      "number": 12,
+      "group": "glance",
+      "kind": "order-sentences",
+      "ours": "1423",
+      "key": "1423",
+      "sure": "sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2025-s2-q15",
+      "year": 2025,
+      "slot": 2,
+      "number": 15,
+      "group": "glance",
+      "kind": "inference",
+      "ours": "1",
+      "key": "1",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2025-s1-q01",
+      "year": 2025,
+      "slot": 1,
+      "number": 1,
+      "group": "glance",
+      "kind": "order-sentences",
+      "ours": "2143",
+      "key": "2143",
+      "sure": "sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2024-s3-q07",
+      "year": 2024,
+      "slot": 3,
+      "number": 7,
+      "group": "glance",
+      "kind": "summary",
+      "ours": "3",
+      "key": "3",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2024-s3-q17",
+      "year": 2024,
+      "slot": 3,
+      "number": 17,
+      "group": "glance",
+      "kind": "place-sentence",
+      "ours": "3",
+      "key": "3",
+      "sure": "sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2024-s2-q13",
+      "year": 2024,
+      "slot": 2,
+      "number": 13,
+      "group": "glance",
+      "kind": "author-agrees",
+      "ours": "1",
+      "key": "1",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2024-s2-q14",
+      "year": 2024,
+      "slot": 2,
+      "number": 14,
+      "group": "glance",
+      "kind": "odd-one-out",
+      "ours": "4",
+      "key": "4",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2024-s2-q18",
+      "year": 2024,
+      "slot": 2,
+      "number": 18,
+      "group": "glance",
+      "kind": "inference",
+      "ours": "2",
+      "key": "2",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2024-s1-q03",
+      "year": 2024,
+      "slot": 1,
+      "number": 3,
+      "group": "glance",
+      "kind": "odd-one-out",
+      "ours": "1",
+      "key": "1",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2024-s1-q13",
+      "year": 2024,
+      "slot": 1,
+      "number": 13,
+      "group": "glance",
+      "kind": "inference",
+      "ours": "2",
+      "key": "2",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2023-s3-q12",
+      "year": 2023,
+      "slot": 3,
+      "number": 12,
+      "group": "glance",
+      "kind": "place-sentence",
+      "ours": "2",
+      "key": "2",
+      "sure": "sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2023-s2-q12",
+      "year": 2023,
+      "slot": 2,
+      "number": 12,
+      "group": "glance",
+      "kind": "summary",
+      "ours": "3",
+      "key": "3",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2023-s1-q07",
+      "year": 2023,
+      "slot": 1,
+      "number": 7,
+      "group": "glance",
+      "kind": "order-sentences",
+      "ours": "4123",
+      "key": "4123",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2023-s1-q21",
+      "year": 2023,
+      "slot": 1,
+      "number": 21,
+      "group": "glance",
+      "kind": "strengthen-weaken",
+      "ours": "3",
+      "key": "3",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2023-s1-q24",
+      "year": 2023,
+      "slot": 1,
+      "number": 24,
+      "group": "glance",
+      "kind": "order-sentences",
+      "ours": "4123",
+      "key": "4123",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2022-s3-q01",
+      "year": 2022,
+      "slot": 3,
+      "number": 1,
+      "group": "glance",
+      "kind": "order-sentences",
+      "ours": "4312",
+      "key": "4312",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2022-s3-q11",
+      "year": 2022,
+      "slot": 3,
+      "number": 11,
+      "group": "glance",
+      "kind": "place-sentence",
+      "ours": "2",
+      "key": "2",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2022-s1-q01",
+      "year": 2022,
+      "slot": 1,
+      "number": 1,
+      "group": "glance",
+      "kind": "place-sentence",
+      "ours": "2",
+      "key": "2",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2022-s1-q11",
+      "year": 2022,
+      "slot": 1,
+      "number": 11,
+      "group": "glance",
+      "kind": "order-sentences",
+      "ours": "2143",
+      "key": "2143",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2022-s1-q20",
+      "year": 2022,
+      "slot": 1,
+      "number": 20,
+      "group": "glance",
+      "kind": "main-idea",
+      "ours": "4",
+      "key": "4",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2021-s1-q14",
+      "year": 2021,
+      "slot": 1,
+      "number": 14,
+      "group": "glance",
+      "kind": "inference",
+      "ours": "1",
+      "key": "1",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2020-s3-q23",
+      "year": 2020,
+      "slot": 3,
+      "number": 23,
+      "group": "glance",
+      "kind": "odd-one-out",
+      "ours": "3",
+      "key": "3",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2020-s1-q01",
+      "year": 2020,
+      "slot": 1,
+      "number": 1,
+      "group": "glance",
+      "kind": "summary",
+      "ours": "4",
+      "key": "4",
+      "sure": "sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2019-s2-q18",
+      "year": 2019,
+      "slot": 2,
+      "number": 18,
+      "group": "glance",
+      "kind": "order-sentences",
+      "ours": "2431",
+      "key": "2431",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2019-s2-q30",
+      "year": 2019,
+      "slot": 2,
+      "number": 30,
+      "group": "glance",
+      "kind": "summary",
+      "ours": "1",
+      "key": "1",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2019-s2-q33",
+      "year": 2019,
+      "slot": 2,
+      "number": 33,
+      "group": "glance",
+      "kind": "odd-one-out",
+      "ours": "1",
+      "key": "1",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2018-s2-q25",
+      "year": 2018,
+      "slot": 2,
+      "number": 25,
+      "group": "glance",
+      "kind": "odd-one-out",
+      "ours": "3",
+      "key": "3",
+      "sure": "sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2018-s2-q28",
+      "year": 2018,
+      "slot": 2,
+      "number": 28,
+      "group": "glance",
+      "kind": "order-sentences",
+      "ours": "4213",
+      "key": "4213",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2018-s1-q04",
+      "year": 2018,
+      "slot": 1,
+      "number": 4,
+      "group": "glance",
+      "kind": "odd-one-out",
+      "ours": "2",
+      "key": "2",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2018-s1-q22",
+      "year": 2018,
+      "slot": 1,
+      "number": 22,
+      "group": "glance",
+      "kind": "odd-one-out",
+      "ours": "5",
+      "key": "5",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2018-s1-q28",
+      "year": 2018,
+      "slot": 1,
+      "number": 28,
+      "group": "glance",
+      "kind": "order-sentences",
+      "ours": "1324",
+      "key": "1324",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2017-s2-q01",
+      "year": 2017,
+      "slot": 2,
+      "number": 1,
+      "group": "glance",
+      "kind": "order-sentences",
+      "ours": "53421",
+      "key": "53421",
+      "sure": "sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2017-s2-q11",
+      "year": 2017,
+      "slot": 2,
+      "number": 11,
+      "group": "glance",
+      "kind": "order-sentences",
+      "ours": "43512",
+      "key": "43512",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2017-s2-q18",
+      "year": 2017,
+      "slot": 2,
+      "number": 18,
+      "group": "glance",
+      "kind": "summary",
+      "ours": "4",
+      "key": "4",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2017-s2-q28",
+      "year": 2017,
+      "slot": 2,
+      "number": 28,
+      "group": "glance",
+      "kind": "main-idea",
+      "ours": "3",
+      "key": "3",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2017-s1-q08",
+      "year": 2017,
+      "slot": 1,
+      "number": 8,
+      "group": "glance",
+      "kind": "odd-one-out",
+      "ours": "1",
+      "key": "1",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2017-s1-q20",
+      "year": 2017,
+      "slot": 1,
+      "number": 20,
+      "group": "glance",
+      "kind": "main-idea",
+      "ours": "2",
+      "key": "2",
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2020-s3-q05",
+      "year": 2020,
+      "slot": 3,
+      "number": 5,
+      "group": "no_key",
+      "kind": "order-sentences",
+      "ours": "2341",
+      "key": null,
+      "sure": "sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2020-s3-q21",
+      "year": 2020,
+      "slot": 3,
+      "number": 21,
+      "group": "no_key",
+      "kind": "purpose-of-part",
+      "ours": "4",
+      "key": null,
+      "sure": "sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2020-s2-q10",
+      "year": 2020,
+      "slot": 2,
+      "number": 10,
+      "group": "no_key",
+      "kind": "order-sentences",
+      "ours": "1342",
+      "key": null,
+      "sure": "sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2020-s1-q21",
+      "year": 2020,
+      "slot": 1,
+      "number": 21,
+      "group": "no_key",
+      "kind": "order-sentences",
+      "ours": "1243",
+      "key": null,
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2018-s1-q16",
+      "year": 2018,
+      "slot": 1,
+      "number": 16,
+      "group": "no_key",
+      "kind": "fact-stated",
+      "ours": "3",
+      "key": null,
+      "sure": "not sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: doubt",
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2017-s1-q03",
+      "year": 2017,
+      "slot": 1,
+      "number": 3,
+      "group": "no_key",
+      "kind": "meaning-in-context",
+      "ours": "4",
+      "key": null,
+      "sure": "sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: ways"
+      ]
+    },
+    {
+      "id": "2017-s1-q05",
+      "year": 2017,
+      "slot": 1,
+      "number": 5,
+      "group": "no_key",
+      "kind": "fact-stated",
+      "ours": "4",
+      "key": null,
+      "sure": "sure",
+      "status": "solved",
+      "cases_in": [
+        "solution.json: ways"
+      ]
+    }
+  ]
+}
