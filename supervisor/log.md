@@ -308,3 +308,21 @@ One short entry for each round, newest last.
   - My read, rule as round 15 (q02, q05, q08, q11, q14, q17, q20, q23) plus q01; my answer first. Agree with all 9. Not-sure doubts fair. 0 to change.
 - Not stopped: 4 of 24 not sure.
 - Queue: 0025 (running), 0026, 0027.
+
+
+## Round 23 — Thu 17 Dec 2026, 19:14–19:17 IST
+
+- New: report on 0025. Agent on 0026 (the key pages fetch; started 19:13); 0027 queued. No new owner entry.
+- **Merge reviewed: `84d5f4f` (0025, CAT 2022 slot 2). Sound.**
+  - Files: only `questions/2022-slot2/`, `passages/2022-slot2/`, `checks/2022-slot2/order-pairs.json`, `BANK_STATUS.md`. No protected file, no package file, no code, nothing in `past_papers/` or `study/`. Nothing of raw-keys/keys tracked.
+  - Order: build `0d31ae5`, solve `6d4cfa8`, key `d2089ec` (q01 only, agrees), status `cc4b638`.
+  - Ran in my copy on `84d5f4f`: types pass; `npm test` 130 pass; `check.ts` 0; `check-records --solved` 0 for the 11 solved papers.
+  - Counts mine, by script: 24 solved, two ways each; 19 sure, 5 not sure (q09, q10, q13, q19, q24), each with a `doubt`; kinds and skills as the report; 21 choice 3/3/6/9. Eight-word runs in `study/`, `BANK_STATUS.md`, the pairs file: 0. No email or secret in the change.
+  - My read, rule as round 15 (q02, q05, q08, q11, q14, q17, q20, q23) plus the not-sure q09, q10, q13, q19, q24; my answer first. Agree with all 13. q09 and q13 close, as their doubts say. 0 to change.
+  - The `--solved` check caught one 8-word run of ours in q13's css; the agent reworded it before the solve commit. The check works.
+  - Layout: opened 2025-3 q05 only (four files), within rule 3.
+  - Lean to choice 4 again (9 of 21; also 2024-2, 2023-3). Watch; the key will show if it is ours or the papers'.
+- My slip: one redirect of my own output to a file in `/tmp` (another user's file; the write was refused; nothing run or changed). Against the scratch rule; from now only `~/scratch-varc`.
+- Not stopped: 5 of 24 not sure.
+- No note sent: 0027 is queued ahead; the key matcher (0028) waits on 0026's report.
+- Queue: 0026 (running), 0027.
