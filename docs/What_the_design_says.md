@@ -1,11 +1,12 @@
 # What the design says about the VARC bank
 
-**Version:** 1.00 · **Date:** 17 Dec 2026 · **Status:** A copy, kept by the planning chat, of what the owner's design pages and his words say about a section's bank. The pages themselves are in the product's repo (`architecture/06_Content_and_the_Content_Engine.md`, `architecture/06a_The_Course_Map.md`), not here. Where this copy and a page differ, the page holds. The bank's agent never changes this page.
+**Version:** 1.01 · **Date:** 17 Dec 2026 · **Status:** A copy, kept by the planning chat, of what the owner's design pages and his words say about a section's bank. The pages themselves are in the product's repo (`architecture/06_Content_and_the_Content_Engine.md`, `architecture/06a_The_Course_Map.md`), not here. Where this copy and a page differ, the page holds. The bank's agent never changes this page.
 
 ## Change Log
 
 | Version | Date | Change |
 |---|---|---|
+| 1.01 | 17 Dec 2026 | The owner's words of 6:21 pm: the key may come from the second site; its explanations may be read too (used in one case only); a made set may be built on a passage from a published source, as CAT's are. Sections 1 and 6. Also the planning chat's read of the sample paper (nothing is validated before a key or a person). |
 | 1.00 | 17 Dec 2026 | First version, written from the QA bank's copy (v1.06) and the owner's words of 17 Dec: he needs real students soon, with all three tutors. What was settled by trial in the QA bank is carried here as it stands. What is special to VARC is marked as a proposal. |
 
 ## 1. What the owner decided
@@ -18,7 +19,9 @@
 - **Levels are kept flexible.** A question keeps its measures; it does not keep a level typed onto it.
 - **Our solutions are our own:** every past question gets our own solution, written from our own solve.
 - **Every way is kept** (16 Dec). In VARC a "way" is a way of reaching the answer that a student could really use: reading for the main idea and then testing each choice; going to the lines the question points to; striking out the choices that cannot be right; for a jumble, finding the pair that must sit together. The shortest sound way first.
-- **Every past question gets a key before a student sees it.** The key is the site's reading, not an official key, and is marked so. **Where the key for VARC comes from is not settled: the owner's yes of 16 Dec covers the QA pages of the second source only. Nothing is fetched for a key until an entry of `from-owner.md` allows it.**
+- **Every past question gets a key before a student sees it.** The key is the site's reading, not an official key, and is marked so. **The key for VARC comes from the same second site the owner allowed for QA (17 Dec, 6:21 pm: "yes you may use the other server for answer key"),** by the rules of `from-owner.md`, entry 3: its list of papers and the VARC page of each paper only; its pages kept on the box, never committed; only the answers kept; a paper's key fetched only after that paper is solved.
+- **That site's explanations ("you may get explanations from there too").** Used narrowly, by the planning chat's choice inside his word: only where our answer and the key differ, to understand the reading behind the key. Our solution is then written afresh from the passage in our own words. Nothing of the explanation is copied, kept or shown. The earlier rule stands everywhere else: a site's solution is never the base of ours.
+- **Two solves of ours that agree are weak proof in VARC** (the sample paper, 17 Dec). A question is "validated" only when the key agrees with a solve that was sure, or a person has settled it.
 - **He needs real students soon, with a VARC tutor** (17 Dec: "the small invited group will need all the three tutors"). So what a tutor teaches from comes first: the questions solved, the skills, and a learning note for each skill.
 - **The lists are decided by the planning chat on his behalf** (17 Dec: "You decide, I will just go through your final list"). He goes through the final list and may change it.
 
@@ -66,7 +69,8 @@ One folder for each question, and one for each passage.
 ## 6. Our own passages and questions (settled in the QA bank by trial; carried here)
 
 - **Kept from the parent:** the kind, the skills, the knowledge, the steps, the form, and the trap of each wrong choice. **Changed wholly:** the subject, the setting, the wording.
-- **A made passage is our own writing, on another subject than its parent's,** with the same kind of writing, the same run of the argument, about the same length and the same weight of reading. No sentence of the parent, and no eight words in a row of any past passage, is in it.
+- **Where a made passage comes from (the owner, 17 Dec, 6:21 pm): "Reading comprehension questions are picked from other sources by CAT itself we can use those or similar sources for building similar sets."** So a made set may stand on a passage cut from a published source, as CAT's do, with questions of our own; or on a passage of our own writing. Either way it is on another subject than its parent's, with the same kind of writing, about the same length and the same weight of reading. No sentence of the parent's passage is in it.
+- **Which sources, for now (the planning chat's care, until a lawyer has looked):** writing that is out of copyright; and writing whose licence allows cutting and use in a paid product, checked source by source (a licence that forbids changes, as some open sites use, does not allow a cut passage without the author's yes). **A cut from a modern book or article under copyright waits for the lawyer's word:** the law's exception names a question in an examination and a teacher in the course of instruction, and whether a company's practice set is inside it is his to say. Each made passage's record names its source, its author, its licence and what was cut. **A new site to fetch from is named in an entry of `from-owner.md` first, as always.**
 - **The answer is fixed first.** Then the choices: one right; each wrong choice built on the same trap as the parent's.
 - **A fresh session answers it blind** and must reach the same answer. In VARC this matters more than anywhere: an answer two careful readers would not agree on is a fault of the question, not of the reader. Such a question is not mended to fit. It is made again.
 - The place of the right choice is set by code.
