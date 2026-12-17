@@ -1,0 +1,34 @@
+{
+  "id": "2017-s2-q09",
+  "year": 2017,
+  "slot": 2,
+  "number": 9,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and coherent short paragraph. Identify the odd one out.\n1. Although we are born with the gift of language, research shows that we are surprisingly unskilled when it comes to communicating with others.\n2. We must carefully orchestrate our speech if we want to achieve our goals and bring our dreams to fruition.\n3. We often choose our words without thought, oblivious of the emotional effects they can have on others.\n4. We talk more than we need to, ignoring the effect we are having on those listening to us.\n5. We listen poorly, without realizing it, and we often fail to pay attention to the subtle meanings conveyed by facial expressions, body gestures, and the tone and cadence of our voice.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Although we are born with the gift of language, research shows that we are surprisingly unskilled when it comes to communicating with others."
+    },
+    {
+      "number": 2,
+      "text": "We must carefully orchestrate our speech if we want to achieve our goals and bring our dreams to fruition."
+    },
+    {
+      "number": 3,
+      "text": "We often choose our words without thought, oblivious of the emotional effects they can have on others."
+    },
+    {
+      "number": 4,
+      "text": "We talk more than we need to, ignoring the effect we are having on those listening to us."
+    },
+    {
+      "number": 5,
+      "text": "We listen poorly, without realizing it, and we often fail to pay attention to the subtle meanings conveyed by facial expressions, body gestures, and the tone and cadence of our voice."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2017/slot2/varc/q009.json"
+}

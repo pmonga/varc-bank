@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q24",
+  "year": 2017,
+  "slot": 2,
+  "number": 24,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Jane Jacobs believed that cities that are more creative",
+  "choices": [
+    {
+      "id": "1",
+      "text": "have to struggle to retain their creativity."
+    },
+    {
+      "id": "2",
+      "text": "have to 'squelch' unproductive people and promote creative ones."
+    },
+    {
+      "id": "3",
+      "text": "have leaders and institutions that do not block creativity."
+    },
+    {
+      "id": "4",
+      "text": "typically do not start off as creative hubs."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p4",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q024.json"
+}

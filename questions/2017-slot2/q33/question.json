@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q33",
+  "year": 2017,
+  "slot": 2,
+  "number": 33,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In paragraph 1, the author uses blankets as a device to",
+  "choices": [
+    {
+      "id": "1",
+      "text": "evoke the bitter cold of winter in the minds of readers."
+    },
+    {
+      "id": "2",
+      "text": "explain how blankets work to keep us warm."
+    },
+    {
+      "id": "3",
+      "text": "draw an analogy between blankets and the snow pack."
+    },
+    {
+      "id": "4",
+      "text": "alert readers to the fatal effects of excessive exposure to the cold."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p5",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q033.json"
+}

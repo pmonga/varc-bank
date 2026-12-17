@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q22",
+  "year": 2017,
+  "slot": 2,
+  "number": 22,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author uses 'ironic' in the third paragraph to point out that",
+  "choices": [
+    {
+      "id": "1",
+      "text": "people need social contact rather than isolation to nurture their creativity."
+    },
+    {
+      "id": "2",
+      "text": "institutions created to promote creativity eventually stifle it."
+    },
+    {
+      "id": "3",
+      "text": "the larger the creative population in a city, the more likely it is to be stifled."
+    },
+    {
+      "id": "4",
+      "text": "large bureaucracies and institutions are the inevitable outcome of successful cities."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p4",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q022.json"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2017-s2-q19",
+  "year": 2017,
+  "slot": 2,
+  "number": 19,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The five sentences labelled (1, 2, 3, 4, 5) given in this question, when properly sequenced, form a coherent paragraph. Each sentence is labelled with a number. Decide on the proper order for the sentences and key in this sequence of FIVE NUMBERS as your answer.\n1: The implications of retelling of Indian stories, hence, takes on new meaning in a modern India.\n2. The stories we tell reflect the world around us.\n3. We cannot help but retell the stories that we value — after all, they are never quite right for us — in our time.\n4. And even if we manage to get them quite right, they are only right for us — other people living around us will have different reasons for telling similar stories.\n5. As soon as we capture a story, the world we were trying to capture has changed.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "The implications of retelling of Indian stories, hence, takes on new meaning in a modern India."
+    },
+    {
+      "number": 2,
+      "text": "The stories we tell reflect the world around us."
+    },
+    {
+      "number": 3,
+      "text": "We cannot help but retell the stories that we value — after all, they are never quite right for us — in our time."
+    },
+    {
+      "number": 4,
+      "text": "And even if we manage to get them quite right, they are only right for us — other people living around us will have different reasons for telling similar stories."
+    },
+    {
+      "number": 5,
+      "text": "As soon as we capture a story, the world we were trying to capture has changed."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2017/slot2/varc/q019.json"
+}

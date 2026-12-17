@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q04",
+  "year": 2017,
+  "slot": 2,
+  "number": 4,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The evidence - \"Most of the artifacts also date to the 780s, but some are as old as 725\" — has been used in the passage to argue that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the beginning date of the Viking Age should be changed from 793 to 725."
+    },
+    {
+      "id": "2",
+      "text": "the Viking raids started as early as 725."
+    },
+    {
+      "id": "3",
+      "text": "some of the antler artifacts found in Denmark and Great Britain could have come from Scandinavia."
+    },
+    {
+      "id": "4",
+      "text": "the Vikings' trade relations with Europe pre-dates the Viking raids."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p1",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q004.json"
+}

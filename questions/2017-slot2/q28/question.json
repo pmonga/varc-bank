@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q28",
+  "year": 2017,
+  "slot": 2,
+  "number": 28,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The purpose of this passage is to",
+  "choices": [
+    {
+      "id": "1",
+      "text": "introduce readers to a relatively unknown ecosystem: the subnivium."
+    },
+    {
+      "id": "2",
+      "text": "explain how the subnivium works to provide shelter and food to several species."
+    },
+    {
+      "id": "3",
+      "text": "outline the effects of climate change on the subnivium."
+    },
+    {
+      "id": "4",
+      "text": "draw an analogy between the effect of blankets on humans and of snow cover on species living in the subnivium."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p5",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q028.json"
+}

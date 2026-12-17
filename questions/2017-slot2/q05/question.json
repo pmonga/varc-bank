@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q05",
+  "year": 2017,
+  "slot": 2,
+  "number": 5,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following hold true for Vikings EXCEPT",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Vikings brought reindeer from Norway to Denmark for trade purposes."
+    },
+    {
+      "id": "2",
+      "text": "Before becoming the raiders of northern Europe, Vikings had trade relations with European nations."
+    },
+    {
+      "id": "3",
+      "text": "Antler combs, regarded by the Vikings as a symbol of good health, were part of the Viking culture."
+    },
+    {
+      "id": "4",
+      "text": "Vikings, once upon a time, had trade relations with Denmark and Scandinavia."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p1",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q005.json"
+}

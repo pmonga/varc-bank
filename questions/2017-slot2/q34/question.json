@@ -1,0 +1,34 @@
+{
+  "id": "2017-s2-q34",
+  "year": 2017,
+  "slot": 2,
+  "number": 34,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The five sentences (labelled 1, 2, 3, 4, 5) given in this question, when properly sequenced, form a coherent paragraph. Each sentence is labelled with a number. Decide on the proper order for the sentences and key in this sequence of five numbers as your answer.\n1. This has huge implications for the health care system as it operates today, where depleted resources and time lead to patients rotating in and out of doctor's offices, oftentimes receiving minimal care or concern (what is commonly referred to as \"bed side manner\") from doctors.\n2. The placebo effect is when an individual's medical condition or pain shows signs of improvement based on a fake intervention that has been presented to them as a real one and used to be regularly dismissed by researchers as a psychological effect.\n3. The placebo effect is not solely based on believing in treatment, however, as the clinical setting in which treatments are administered is also paramount.\n4. That the mind has the power to trigger biochemical changes because the individual believes that a given drug or intervention will be effective could empower chronic patients through the notion of our bodies' capacity for self-healing.\n5. Placebo effects are now studied not just as foils for \"real\" interventions but as a potential portal into the self-healing powers of the body.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "This has huge implications for the health care system as it operates today, where depleted resources and time lead to patients rotating in and out of doctor's offices, oftentimes receiving minimal care or concern (what is commonly referred to as \"bed side manner\") from doctors."
+    },
+    {
+      "number": 2,
+      "text": "The placebo effect is when an individual's medical condition or pain shows signs of improvement based on a fake intervention that has been presented to them as a real one and used to be regularly dismissed by researchers as a psychological effect."
+    },
+    {
+      "number": 3,
+      "text": "The placebo effect is not solely based on believing in treatment, however, as the clinical setting in which treatments are administered is also paramount."
+    },
+    {
+      "number": 4,
+      "text": "That the mind has the power to trigger biochemical changes because the individual believes that a given drug or intervention will be effective could empower chronic patients through the notion of our bodies' capacity for self-healing."
+    },
+    {
+      "number": 5,
+      "text": "Placebo effects are now studied not just as foils for \"real\" interventions but as a potential portal into the self-healing powers of the body."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2017/slot2/varc/q034.json"
+}

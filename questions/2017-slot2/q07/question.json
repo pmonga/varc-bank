@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q07",
+  "year": 2017,
+  "slot": 2,
+  "number": 7,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the passage, some governments still use typewriters because:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "they do not want to abandon old technologies that may be useful in the future."
+    },
+    {
+      "id": "2",
+      "text": "they want to ensure that typewriter production lines remain in business."
+    },
+    {
+      "id": "3",
+      "text": "they like the nostalgic appeal of typewriter."
+    },
+    {
+      "id": "4",
+      "text": "they can control who reads the document."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p2",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q007.json"
+}

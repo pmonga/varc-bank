@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q16",
+  "year": 2017,
+  "slot": 2,
+  "number": 16,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In paragraphs 5 and 6, the author provides the example of Uber to argue that",
+  "choices": [
+    {
+      "id": "1",
+      "text": "in the future, electric cars will be equipped with mechanisms that prevent collisions."
+    },
+    {
+      "id": "2",
+      "text": "in the future, traffic jams will not exist."
+    },
+    {
+      "id": "3",
+      "text": "in the future, the private car will be transformed into a form of public transport."
+    },
+    {
+      "id": "4",
+      "text": "in the future, Uber rides will outstrip Tesla sales."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p3",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q016.json"
+}

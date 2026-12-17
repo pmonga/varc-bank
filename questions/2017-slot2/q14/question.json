@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q14",
+  "year": 2017,
+  "slot": 2,
+  "number": 14,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the author, the main reason for Tesla's remarkable sales is that",
+  "choices": [
+    {
+      "id": "1",
+      "text": "in the long run, the Tesla is more cost effective than fossil fuel-driven cars."
+    },
+    {
+      "id": "2",
+      "text": "the US government has announced a tax subsidy for Tesla buyers."
+    },
+    {
+      "id": "3",
+      "text": "the company is rapidly upscaling the number of specialised charging stations for customer convenience."
+    },
+    {
+      "id": "4",
+      "text": "people believe in the autonomy represented by private cars."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p3",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q014.json"
+}

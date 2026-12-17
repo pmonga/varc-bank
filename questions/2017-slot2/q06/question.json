@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q06",
+  "year": 2017,
+  "slot": 2,
+  "number": 6,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following best describes what the passage is trying to do?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "It describes why people continue to use typewriters even in the digital age."
+    },
+    {
+      "id": "2",
+      "text": "It argues that typewriters will continue to be used even though they are an obsolete technology."
+    },
+    {
+      "id": "3",
+      "text": "It highlights the personal benefits of using typewriters."
+    },
+    {
+      "id": "4",
+      "text": "It shows that computers offer fewer options than typewriters."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p2",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q006.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q13",
+  "year": 2017,
+  "slot": 2,
+  "number": 13,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author points out all of the following about electric cars EXCEPT",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Their reliance on rare materials for batteries will support despotic rule."
+    },
+    {
+      "id": "2",
+      "text": "They will reduce air and noise pollution."
+    },
+    {
+      "id": "3",
+      "text": "They will not decrease the number of traffic jams."
+    },
+    {
+      "id": "4",
+      "text": "They will ultimately undermine rather than further driver autonomy."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p3",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q013.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q15",
+  "year": 2017,
+  "slot": 2,
+  "number": 15,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author comes to the conclusion that",
+  "choices": [
+    {
+      "id": "1",
+      "text": "car drivers will no longer own cars but will have to use public transport."
+    },
+    {
+      "id": "2",
+      "text": "cars will be controlled by technology that is more efficient than car drivers."
+    },
+    {
+      "id": "3",
+      "text": "car drivers dream of autonomy but the future may be public transport."
+    },
+    {
+      "id": "4",
+      "text": "electrically powered bicycles are the only way to achieve autonomy in transportation."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p3",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q015.json"
+}

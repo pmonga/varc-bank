@@ -1,0 +1,30 @@
+{
+  "id": "2017-s2-q03",
+  "year": 2017,
+  "slot": 2,
+  "number": 3,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The primary purpose of the passage is:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "to explain the presence of reindeer antler combs in Denmark."
+    },
+    {
+      "id": "2",
+      "text": "to contradict the widely-accepted beginning date for the Viking Age in Britain, and propose an alternate one."
+    },
+    {
+      "id": "3",
+      "text": "to challenge the popular perception of Vikings as raiders by using evidence that suggests their early trade relations with Europe."
+    },
+    {
+      "id": "4",
+      "text": "to argue that besides being violent pillagers, Vikings were also skilled craftsmen and efficient traders."
+    }
+  ],
+  "sentences": [],
+  "passage": "2017-s2-p1",
+  "from": "past_papers/read/cracku/2017/slot2/varc/q003.json"
+}
