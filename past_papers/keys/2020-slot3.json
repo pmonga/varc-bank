@@ -1,0 +1,500 @@
+{
+  "source": "2iim",
+  "official": false,
+  "questions": {
+    "2020-s3-q01": {
+      "key": "2",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.984,
+          "margin": 0.586
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.724
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.875
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q02": {
+      "key": "2",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.984,
+          "margin": 0.586
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.698
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.895
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q03": {
+      "key": "4",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.984,
+          "margin": 0.586
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.704
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.806
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q04": {
+      "key": "4",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.984,
+          "margin": 0.586
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.698
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.905
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q05": {
+      "key": null,
+      "matched": {
+        "how": "alone",
+        "passage": null,
+        "question": {
+          "score": 0.955,
+          "margin": 0.603
+        },
+        "choice": null,
+        "sentences": null
+      },
+      "why_none": "their mark holds words beside an order"
+    },
+    "2020-s3-q06": {
+      "key": "3",
+      "matched": {
+        "how": "alone",
+        "passage": null,
+        "question": {
+          "score": 0.97,
+          "margin": 0.613
+        },
+        "choice": null,
+        "sentences": {
+          "count": 5,
+          "lowest_score": 1,
+          "smallest_margin": 0.698
+        }
+      },
+      "why_none": null
+    },
+    "2020-s3-q07": {
+      "key": "3142",
+      "matched": {
+        "how": "alone",
+        "passage": null,
+        "question": {
+          "score": 0.92,
+          "margin": 0.56
+        },
+        "choice": null,
+        "sentences": {
+          "count": 4,
+          "lowest_score": 1,
+          "smallest_margin": 0.688
+        }
+      },
+      "why_none": null
+    },
+    "2020-s3-q08": {
+      "key": "3",
+      "matched": {
+        "how": "alone",
+        "passage": null,
+        "question": {
+          "score": 1,
+          "margin": 0.718
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.525
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q09": {
+      "key": "1",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.984,
+          "margin": 0.592
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.586
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.36
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q10": {
+      "key": "4",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.984,
+          "margin": 0.592
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.654
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.548
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q11": {
+      "key": "3",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.984,
+          "margin": 0.592
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.632
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.444
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q12": {
+      "key": "1",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.984,
+          "margin": 0.592
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.577
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.75
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q13": {
+      "key": "2",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.984,
+          "margin": 0.592
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.577
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.75
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q14": {
+      "key": "2",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.981,
+          "margin": 0.677
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.652
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.429
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q15": {
+      "key": "4",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.981,
+          "margin": 0.677
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.756
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.846
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q16": {
+      "key": "4",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.981,
+          "margin": 0.677
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.652
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.7
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q17": {
+      "key": "4",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.981,
+          "margin": 0.677
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.813
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.5
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q18": {
+      "key": "3",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.981,
+          "margin": 0.677
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.74
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.5
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q19": {
+      "key": "1",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.984,
+          "margin": 0.582
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.683
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.778
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q20": {
+      "key": "1",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.984,
+          "margin": 0.582
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.685
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.765
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q21": {
+      "key": null,
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.984,
+          "margin": 0.582
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.692
+        },
+        "choice": null,
+        "sentences": null
+      },
+      "why_none": "the words of their mark differ from the choice its letter names"
+    },
+    "2020-s3-q22": {
+      "key": "4",
+      "matched": {
+        "how": "passage then question",
+        "passage": {
+          "score": 0.984,
+          "margin": 0.582
+        },
+        "question": {
+          "score": 1,
+          "margin": 0.683
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.75
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q23": {
+      "key": "3",
+      "matched": {
+        "how": "alone",
+        "passage": null,
+        "question": {
+          "score": 0.965,
+          "margin": 0.601
+        },
+        "choice": null,
+        "sentences": {
+          "count": 5,
+          "lowest_score": 1,
+          "smallest_margin": 0.793
+        }
+      },
+      "why_none": null
+    },
+    "2020-s3-q24": {
+      "key": "2",
+      "matched": {
+        "how": "alone then choice by the same words in order",
+        "passage": null,
+        "question": {
+          "score": 1,
+          "margin": 0.685
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.118
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q25": {
+      "key": "2",
+      "matched": {
+        "how": "alone",
+        "passage": null,
+        "question": {
+          "score": 1,
+          "margin": 0.685
+        },
+        "choice": {
+          "score": 1,
+          "margin": 0.346
+        },
+        "sentences": null
+      },
+      "why_none": null
+    },
+    "2020-s3-q26": {
+      "key": "4123",
+      "matched": {
+        "how": "alone",
+        "passage": null,
+        "question": {
+          "score": 0.956,
+          "margin": 0.592
+        },
+        "choice": null,
+        "sentences": {
+          "count": 4,
+          "lowest_score": 1,
+          "smallest_margin": 0.754
+        }
+      },
+      "why_none": null
+    }
+  }
+}
