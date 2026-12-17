@@ -1,0 +1,29 @@
+{
+  "id": "2025-s1-q12",
+  "year": 2025,
+  "slot": 1,
+  "number": 12,
+  "answer_form": "choice",
+  "text": "The goal of the author over the course of this passage is to:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "differentiate the modern composer from the nineteenth century composer"
+    },
+    {
+      "id": "2",
+      "text": "differentiate between electronic music and other forms of music."
+    },
+    {
+      "id": "3",
+      "text": "defend the “serious-minded composer” from Lejaren Hill and Stravinsky."
+    },
+    {
+      "id": "4",
+      "text": "defend electronic music from certain common charges."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s1-p3",
+  "from": "past_papers/read/cracku/2025/slot1/varc/q012.json"
+}

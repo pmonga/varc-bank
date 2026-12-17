@@ -1,0 +1,29 @@
+{
+  "id": "2025-s1-q19",
+  "year": 2025,
+  "slot": 1,
+  "number": 19,
+  "answer_form": "typed",
+  "text": "The four sentences (labelled 1, 2, 3, and 4) given below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.\n1. But man, woman or otherwise, there is no denying that the quality of our life and character will be significantly shaped by the way we handle our anger.\n2. Once the taboos have been broken, women usually experience letting their fists fly as intensely liberating.\n3. Though this might seem a stereotype, women—unlike men, who are frequently applauded for unbridled aggression—are often socialized to keep a lid on their ire.\n4. Many of them are so at odds with their aggressive feelings that, as a coach, I often have to stop them from pulling their punches and encourage them to extend their arms so their blows might actually reach their fleshy target.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "But man, woman or otherwise, there is no denying that the quality of our life and character will be significantly shaped by the way we handle our anger."
+    },
+    {
+      "number": 2,
+      "text": "Once the taboos have been broken, women usually experience letting their fists fly as intensely liberating."
+    },
+    {
+      "number": 3,
+      "text": "Though this might seem a stereotype, women—unlike men, who are frequently applauded for unbridled aggression—are often socialized to keep a lid on their ire."
+    },
+    {
+      "number": 4,
+      "text": "Many of them are so at odds with their aggressive feelings that, as a coach, I often have to stop them from pulling their punches and encourage them to extend their arms so their blows might actually reach their fleshy target."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2025/slot1/varc/q019.json"
+}

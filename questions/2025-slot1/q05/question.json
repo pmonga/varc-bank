@@ -1,0 +1,29 @@
+{
+  "id": "2025-s1-q05",
+  "year": 2025,
+  "slot": 1,
+  "number": 5,
+  "answer_form": "choice",
+  "text": "“Conversely, when a defendant struck officials as unlike themselves, whether by dint of disease, gender, confession, or race, the precariousness of judgments about mental state was exposed.” Which one of the following best describes the use of the word “confession” in this sentence?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Referring to the practice of 'confession' in some faiths, here it is a metaphor for the religion of the defendant."
+    },
+    {
+      "id": "2",
+      "text": "Referring to the gender, race or disease claimed as a defence by the defendant, here it is a synonym for 'professing' a gender, race, or disease."
+    },
+    {
+      "id": "3",
+      "text": "Referring to the defendant's confession of his or her crime as false, because 'dint' is an archaic form of 'didn't' or 'did not'."
+    },
+    {
+      "id": "4",
+      "text": "The defendants struck out at the officials and then confessed to the act."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s1-p1",
+  "from": "past_papers/read/cracku/2025/slot1/varc/q005.json"
+}

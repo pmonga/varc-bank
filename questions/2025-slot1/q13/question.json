@@ -1,0 +1,29 @@
+{
+  "id": "2025-s1-q13",
+  "year": 2025,
+  "slot": 1,
+  "number": 13,
+  "answer_form": "choice",
+  "text": "What relation does the “communication problem” mentioned in paragraph 2 have to the questions that the author recounts at the beginning of the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Unfamiliar forms and terms might get in the way of our seeing electronic music as music, but this can be overcome."
+    },
+    {
+      "id": "2",
+      "text": "Its unfamiliar “language of forms” and novel terms mean that we cannot see electronic music as music since it does not employ traditional musical concepts."
+    },
+    {
+      "id": "3",
+      "text": "None; they are unrelated to one another and form parts of different discussions."
+    },
+    {
+      "id": "4",
+      "text": "The communication problem is what allows us to see electronic music as music because music must be difficult to understand."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s1-p3",
+  "from": "past_papers/read/cracku/2025/slot1/varc/q013.json"
+}

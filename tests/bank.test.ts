@@ -1,0 +1,255 @@
+/**
+ * The proofs of the records of a question and a passage (the bank's note 0002): the build, the check of the records, and the key.
+ * Every paper here is made up. No text of a past paper is in this file.
+ */
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync, existsSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { describe, expect, it } from "vitest";
+import { build } from "../scripts/bank/build.js";
+import { checkRecords } from "../scripts/bank/check-records.js";
+import { fillKey } from "../scripts/bank/key.js";
+
+const YEAR = 2099, SLOT = 1;
+const DIRECTION = "The passage below is accompanied by a set of questions. Choose the best answer to each question.";
+const PARAS = [
+  "Lighthouse keepers on the windy northern cape kept careful logs of every passing ship and every change in the colour of the sea at dusk.",
+  "Their notes, written in pencil and often smudged by salt spray, were later gathered by a small museum that wished to show how lonely the work had been.",
+  "Yet the museum found that the keepers rarely wrote about loneliness at all; they wrote instead about gulls, lamp oil, broken clocks and the slow arrival of supply boats.",
+];
+const PASSAGE = [DIRECTION, ...PARAS].join("\n");
+const ORDER_TEXT = [
+  "The four sentences (labelled 1, 2, 3, and 4) below, when put in order, make a paragraph. Key in the order of the four numbers.",
+  "1. Then the baker shapes the risen dough into round loaves for the oven.",
+  "2. First the flour and water are mixed with a little salt and yeast.",
+  "3. Finally the loaves cool on wooden racks near the open window.",
+  "4. The mixture is left under a cloth until it has doubled in size.",
+].join("\n");
+const ODD_TEXT = [
+  "Five sentences (labelled 1, 2, 3, 4, and 5) are given below. Four make a paragraph; key in the number of the one that does not belong.",
+  "1. Mangrove roots trap mud that the tide carries in from the bay.",
+  "2. Over years the trapped mud builds new land along the shore.",
+  "3. Fishermen in the town prefer blue boats painted every spring.",
+  "4. Crabs and small fish shelter among the tangled roots at high water.",
+  "5. So the forest both makes the coast and feeds the life within it.",
+].join("\n");
+
+const choices = (xs: string[]) => xs.map((t, i) => ({ id: String(i + 1), text: t, html: `<p>${t}</p>` }));
+function readQ(n: number, kind: "choices" | "typed", text: string, cs: { id: string; text: string; html: string }[], passage: string | null, key: string | null) {
+  return { use: "show as it is", source: "cracku", address: "https://example.invalid/paper", fetched_at: "2099-01-01T00:00:00.000Z", year: YEAR, slot: SLOT, section: "varc", number: n, kind, text, html: `<p>${text}</p>`, choices: cs, key, key_official: false, passage, direction: null, pictures: [] };
+}
+
+/** A made-up repo: its read files for one paper, and the two lists, empty. */
+function madeUp(): string {
+  const root = mkdtempSync(join(tmpdir(), "varc-0002-test-"));
+  const dir = join(root, "past_papers", "read", "cracku", String(YEAR), `slot${SLOT}`);
+  mkdirSync(join(dir, "varc"), { recursive: true });
+  mkdirSync(join(dir, "passages"), { recursive: true });
+  const pid = `cracku-${YEAR}-s${SLOT}-p1`;
+  writeFileSync(join(dir, "passages", "p1.json"), JSON.stringify({ use: "show as it is", id: pid, source: "cracku", address: "https://example.invalid/paper", fetched_at: "2099-01-01T00:00:00.000Z", year: YEAR, slot: SLOT, section: "varc", questions: [1, 2], text: PASSAGE, html: "", pictures: [] }));
+  const qs = [
+    readQ(1, "choices", "What do the keepers' logs mostly record?", choices(["their loneliness", "daily things of the cape", "the museum's plans", "the price of oil"]), pid, "2"),
+    readQ(2, "choices", "Why does the writer mention the museum?", choices(["to praise it", "to set up a surprise", "to mock the keepers", "to date the logs"]), pid, null),
+    readQ(3, "typed", ORDER_TEXT, [], null, null),
+    readQ(4, "typed", ODD_TEXT, [], null, null),
+    readQ(5, "choices", "Which summary best fits a short note on tea?", choices(["tea is old", "tea cools slowly", "tea is grown on hills and drunk widely", "tea is green"]), null, "3"),
+  ];
+  for (const q of qs) writeFileSync(join(dir, "varc", `q${String(q.number).padStart(3, "0")}.json`), JSON.stringify(q));
+  mkdirSync(join(root, "study"), { recursive: true });
+  writeFileSync(join(root, "study", "skills.md"), "# Skills\n\nA draft.\n\n");
+  writeFileSync(join(root, "study", "knowledge.md"), "# Knowledge\n\nA draft.\n\n");
+  return root;
+}
+
+const Q = (root: string, n: number, f: string) => join(root, "questions", `${YEAR}-slot${SLOT}`, `q${String(n).padStart(2, "0")}`, f);
+const P = (root: string, n: number, f: string) => join(root, "passages", `${YEAR}-slot${SLOT}`, `p${n}`, f);
+const rd = (p: string): any => JSON.parse(readFileSync(p, "utf8"));
+const wr = (p: string, v: unknown) => writeFileSync(p, JSON.stringify(v, null, 2) + "\n");
+const edit = (p: string, f: (v: any) => void) => { const v = rd(p); f(v); wr(p, v); };
+const run = (root: string, solved = false) => checkRecords({ root, year: YEAR, slot: SLOT, solved });
+
+/** A sound solve, in made-up words of our own, and the two lists with its ids. */
+function solve(root: string): void {
+  writeFileSync(join(root, "study", "skills.md"), "# Skills\n\nA draft.\n\n- `S-find-the-thread` — Find the thread — follow what each part adds to the whole — rests on: `K-turn-words`\n");
+  writeFileSync(join(root, "study", "knowledge.md"), "# Knowledge\n\nA draft.\n\n- `K-turn-words` — Turn words — words like yet and but mark a change of direction\n");
+  const way = (steps: string[]) => ({ name: "read then test", steps, skills: ["S-find-the-thread"], knowledge: ["K-turn-words"] });
+  const sol = (answer: string, wrong: { choice: string; why_wrong: string }[]) => ({ answer, ways: [way(["see the turn", "match the choice"])], wrong, check: "each choice tried against the turn", sure: "sure", doubt: null });
+  const css = (kind: string, traps: { choice: string; why_tempting: string }[], best: string, paras: number[], need: string) => ({
+    asks: "what the logs hold", kind, rests_on: { paragraphs: paras, in_our_words: "the turn after the museum" }, entry_point: "the turn word",
+    ways: ["read then test"], traps, measures: { steps: 2, reading_needed: need, best_wrong: { choice: best, closeness: "near" } } });
+  const w = (ids: string[]) => ids.map((c) => ({ choice: c, why_wrong: `choice ${c} misses the point` }));
+  const t = (ids: string[]) => ids.map((c) => ({ choice: c, why_tempting: `choice ${c} sounds close` }));
+  wr(Q(root, 1, "solution.json"), sol("2", w(["1", "3", "4"])));
+  wr(Q(root, 1, "css.json"), css("fact-stated", t(["1", "3", "4"]), "1", [4], "one paragraph"));
+  wr(Q(root, 2, "solution.json"), sol("2", w(["1", "3", "4"])));
+  wr(Q(root, 2, "css.json"), css("purpose-of-part", t(["1", "3", "4"]), "1", [3, 4], "some paragraphs"));
+  wr(Q(root, 3, "solution.json"), sol("2413", [{ choice: "2143", why_wrong: "shaping comes after rising" }]));
+  wr(Q(root, 3, "css.json"), css("order-sentences", [{ choice: "2143", why_tempting: "then seems to follow first" }], "2143", [1, 2, 3, 4], "whole paragraph"));
+  wr(Q(root, 4, "solution.json"), sol("3", w(["1", "2", "4", "5"]).map((x) => ({ ...x, why_wrong: `sentence ${x.choice} is about the roots` }))));
+  wr(Q(root, 4, "css.json"), css("odd-one-out", [{ choice: "4", why_tempting: "it names the town's sea life" }], "4", [1, 2, 3, 4, 5], "whole paragraph"));
+  wr(Q(root, 5, "solution.json"), sol("3", w(["1", "2", "4"])));
+  wr(Q(root, 5, "css.json"), css("summary", t(["1", "2", "4"]), "1", [1], "whole paragraph"));
+  wr(P(root, 1, "reading.json"), { subject: "old logs of a remote post", kind_of_writing: "a short history", run: [{ paragraphs: [2, 3], what_it_does: "sets up what was expected" }, { paragraphs: [4], what_it_does: "turns it round" }], tone: "quietly ironic" });
+}
+
+const fresh = (): string => { const r = madeUp(); build({ root: r, year: YEAR, slot: SLOT, today: "2099-02-01" }); return r; };
+const solved = (): string => { const r = fresh(); solve(r); build({ root: r, year: YEAR, slot: SLOT, today: "2099-02-02" }); return r; };
+
+describe("the build (a)", () => {
+  it("writes every record in the shape, by code, and never copies the key", () => {
+    const root = fresh();
+    for (let n = 1; n <= 5; n++) for (const f of ["question.json", "solution.json", "css.json", "metadata.json"]) expect(existsSync(Q(root, n, f))).toBe(true);
+    for (const f of ["passage.json", "reading.json"]) expect(existsSync(P(root, 1, f))).toBe(true);
+    const q1 = rd(Q(root, 1, "question.json"));
+    expect(q1).toEqual({ id: "2099-s1-q01", year: 2099, slot: 1, number: 1, answer_form: "choice", text: "What do the keepers' logs mostly record?",
+      choices: [{ id: "1", text: "their loneliness" }, { id: "2", text: "daily things of the cape" }, { id: "3", text: "the museum's plans" }, { id: "4", text: "the price of oil" }],
+      sentences: [], passage: "2099-s1-p1", from: "past_papers/read/cracku/2099/slot1/varc/q001.json" });
+    const q3 = rd(Q(root, 3, "question.json"));
+    expect(q3.answer_form).toBe("typed");
+    expect(q3.choices).toEqual([]);
+    expect(q3.passage).toBeNull();
+    expect(q3.sentences.map((s: any) => s.number)).toEqual([1, 2, 3, 4]);
+    expect(q3.sentences[0].text).toBe("Then the baker shapes the risen dough into round loaves for the oven.");
+    const p = rd(P(root, 1, "passage.json"));
+    expect(p.id).toBe("2099-s1-p1");
+    expect(p.text).toBe(PASSAGE);
+    expect(p.paragraphs).toEqual([DIRECTION, ...PARAS]);
+    expect(p.paragraph_count).toBe(4);
+    expect(p.questions).toEqual(["2099-s1-q01", "2099-s1-q02"]);
+    expect(p.word_count).toBe(PASSAGE.split(/\s+/).length);
+    const m = rd(Q(root, 1, "metadata.json"));
+    expect(m).toMatchObject({ id: "2099-s1-q01", section: "VARC", area: "RC", kind: null, key: { value: null, from: null, official: false, agrees_with_ours: null },
+      status: "draft", review: [], made: "taken as it is", created: "2099-02-01", updated: "2099-02-01", version: 1,
+      source: { exam: "CAT", year: 2099, slot: 1, number: 1, site: "cracku", read_file: "past_papers/read/cracku/2099/slot1/varc/q001.json" } });
+    expect(rd(Q(root, 5, "metadata.json")).area).toBe("VA");
+    expect(rd(Q(root, 1, "solution.json"))).toEqual({ answer: null, ways: [], wrong: [], check: null, sure: null, doubt: null });
+    expect(rd(Q(root, 1, "css.json")).measures).toEqual({ steps: null, reading_needed: null, best_wrong: { choice: null, closeness: null } });
+    expect(rd(P(root, 1, "reading.json"))).toEqual({ subject: null, kind_of_writing: null, run: [], tone: null });
+    // the key: the read file of q01 marks "2" and q05 marks "3"; no record holds it
+    for (const n of [1, 5]) {
+      const all = ["question.json", "solution.json", "css.json", "metadata.json"].map((f) => readFileSync(Q(root, n, f), "utf8")).join("\n");
+      expect(all).not.toMatch(/"key_official"/);
+      expect(rd(Q(root, n, "metadata.json")).key.value).toBeNull();
+      expect(rd(Q(root, n, "question.json"))).not.toHaveProperty("key");
+    }
+    rmSync(root, { recursive: true, force: true });
+  });
+});
+
+describe("a second build (b)", () => {
+  it("leaves a filled solve as it was", () => {
+    const root = fresh();
+    solve(root);
+    const before = [1, 2, 3, 4, 5].flatMap((n) => ["solution.json", "css.json"].map((f) => readFileSync(Q(root, n, f), "utf8"))).concat(readFileSync(P(root, 1, "reading.json"), "utf8"));
+    edit(Q(root, 2, "metadata.json"), (m) => { m.review.push({ by: "someone", on: "2099-02-01", said: "read" }); m.status = "validated"; });
+    build({ root, year: YEAR, slot: SLOT, today: "2099-03-01" });
+    const after = [1, 2, 3, 4, 5].flatMap((n) => ["solution.json", "css.json"].map((f) => readFileSync(Q(root, n, f), "utf8"))).concat(readFileSync(P(root, 1, "reading.json"), "utf8"));
+    expect(after).toEqual(before);
+    const m2 = rd(Q(root, 2, "metadata.json"));
+    expect(m2.status).toBe("validated");
+    expect(m2.review).toHaveLength(1);
+    expect(m2.created).toBe("2099-02-01");
+    expect(m2.kind).toBe("purpose-of-part"); // the kind, by code, from the solve's css
+    // a third build changes nothing at all
+    const snap = () => [1, 2, 3, 4, 5].map((n) => readFileSync(Q(root, n, "metadata.json"), "utf8")).join("");
+    const s1 = snap();
+    build({ root, year: YEAR, slot: SLOT, today: "2099-04-01" });
+    expect(snap()).toBe(s1);
+    rmSync(root, { recursive: true, force: true });
+  });
+});
+
+describe("the check of the records (c)", () => {
+  it("ends with 0 on a sound made-up paper, unfilled", () => { const r = run(fresh()); expect(r.problems).toEqual([]); expect(r.code).toBe(0); });
+  it("ends with 0 on a sound made-up paper, solved, with and without --solved", () => {
+    const root = solved();
+    expect(run(root).problems).toEqual([]);
+    const r = run(root, true);
+    expect(r.problems).toEqual([]);
+    expect(r.code).toBe(0);
+  });
+
+  /** Each broken case: what is broken, how, and the problem the check must name for it. */
+  const broken: [string, (root: string) => void, RegExp][] = [
+    ["a question's folder is missing", (r) => rmSync(join(r, "questions", `${YEAR}-slot${SLOT}`, "q04"), { recursive: true }), /q04: no folder/],
+    ["a question's file is missing", (r) => rmSync(Q(r, 2, "css.json")), /q02\/css\.json: not there/],
+    ["a passage's file is missing", (r) => rmSync(P(r, 1, "reading.json")), /p1\/reading\.json: not there/],
+    ["a folder is there for no read question", (r) => mkdirSync(Q(r, 9, ""), { recursive: true }), /q09: no read question/],
+    ["a field has the wrong type", (r) => edit(Q(r, 1, "question.json"), (q) => { q.number = "1"; }), /q01\/question\.json: its number is not/],
+    ["a field of ours has the wrong type", (r) => edit(Q(r, 1, "solution.json"), (s) => { s.ways = "none"; }), /q01\/solution\.json: of the wrong type: ways/],
+    ["a field is missing", (r) => edit(Q(r, 1, "metadata.json"), (m) => { delete m.status; }), /q01\/metadata\.json: missing status/],
+    ["question.json's text is not the read file's", (r) => edit(Q(r, 2, "question.json"), (q) => { q.text += " Changed."; }), /q02\/question\.json: its text is not/],
+    ["question.json's choices are not the read file's", (r) => edit(Q(r, 2, "question.json"), (q) => { q.choices[1].text = "something else"; }), /q02\/question\.json: its choices is not/],
+    ["question.json's passage tie is not the read file's", (r) => edit(Q(r, 5, "question.json"), (q) => { q.passage = "2099-s1-p1"; }), /q05\/question\.json: its passage is not/],
+    ["passage.json's text is not the read file's", (r) => edit(P(r, 1, "passage.json"), (p) => { p.text = p.text.replace("gulls", "terns"); }), /p1\/passage\.json: its text is not/],
+    ["passage.json's word count is wrong", (r) => edit(P(r, 1, "passage.json"), (p) => { p.word_count += 1; }), /p1\/passage\.json: its word_count is not/],
+    ["passage.json's questions are not the ones that point to it", (r) => edit(P(r, 1, "passage.json"), (p) => { p.questions = ["2099-s1-q01"]; }), /p1\/passage\.json: its questions is not/],
+    ["a key is in question.json", (r) => edit(Q(r, 1, "question.json"), (q) => { q.key = "2"; }), /q01\/question\.json: fields beyond the shape: key/],
+    ["metadata's key is filled and not the read file's", (r) => edit(Q(r, 1, "metadata.json"), (m) => { m.key = { value: "3", from: "the kept page", official: false, agrees_with_ours: null }; }), /q01\/metadata\.json: key\.value is not the key of the read file/],
+    ["metadata's key is marked official", (r) => edit(Q(r, 1, "metadata.json"), (m) => { m.key.official = true; }), /q01\/metadata\.json: key not marked not official/],
+    ["a level field", (r) => edit(Q(r, 3, "question.json"), (q) => { q.level = "hard"; }), /q03\/question\.json: a field \.level: no level and no time/],
+    ["a time field", (r) => edit(Q(r, 3, "metadata.json"), (m) => { m.time = 90; }), /q03\/metadata\.json: a field \.time: no level and no time/],
+  ];
+  const brokenSolve: [string, (root: string) => void, RegExp][] = [
+    ["the answer is not one of the choices", (r) => edit(Q(r, 1, "solution.json"), (s) => { s.answer = "5"; }), /q01\/solution\.json: the answer is not one of the choices/],
+    ["a typed order is not a full order", (r) => edit(Q(r, 3, "solution.json"), (s) => { s.answer = "241"; }), /q03\/solution\.json: the answer is not a full order/],
+    ["a typed order repeats a sentence", (r) => edit(Q(r, 3, "solution.json"), (s) => { s.answer = "2441"; }), /q03\/solution\.json: the answer is not a full order/],
+    ["the sentence that does not belong is not a sentence", (r) => edit(Q(r, 4, "solution.json"), (s) => { s.answer = "7"; }), /q04\/solution\.json: the answer is not one of the sentence numbers/],
+    ["a wrong choice has no why_wrong", (r) => edit(Q(r, 1, "solution.json"), (s) => { s.wrong = s.wrong.slice(1); }), /q01\/solution\.json: no why_wrong for choice 1/],
+    ["a way has no steps", (r) => edit(Q(r, 2, "solution.json"), (s) => { s.ways[0].steps = []; }), /q02\/solution\.json ways\[0\]: no steps/],
+    ["a skill id is not in the list", (r) => edit(Q(r, 2, "solution.json"), (s) => { s.ways[0].skills = ["S-not-in-the-list"]; }), /skills id S-not-in-the-list is not in study\/skills\.md/],
+    ["a knowledge id is not in the list", (r) => edit(Q(r, 2, "solution.json"), (s) => { s.ways[0].knowledge = ["K-not-in-the-list"]; }), /knowledge id K-not-in-the-list is not in study\/knowledge\.md/],
+    ["a skill rests on knowledge not in the list", (r) => writeFileSync(join(r, "study", "skills.md"), "# Skills\n\n- `S-find-the-thread` — Find the thread — follow the parts — rests on: `K-turn-words`, `K-missing`\n"), /S-find-the-thread rests on K-missing/],
+    ["sure is not set", (r) => edit(Q(r, 5, "solution.json"), (s) => { s.sure = null; }), /q05\/solution\.json: sure is not set/],
+    ["a wrong choice has no trap", (r) => edit(Q(r, 1, "css.json"), (c) => { c.traps = c.traps.slice(1); }), /q01\/css\.json: no trap for choice 1/],
+    ["the measures are not set", (r) => edit(Q(r, 2, "css.json"), (c) => { c.measures.reading_needed = null; }), /q02\/css\.json: measures\.reading_needed not set/],
+    ["the steps measured are not the shortest way's", (r) => edit(Q(r, 2, "css.json"), (c) => { c.measures.steps = 5; }), /q02\/css\.json: measures\.steps is not the count/],
+    ["the kind is not one of the kinds", (r) => edit(Q(r, 2, "css.json"), (c) => { c.kind = "guesswork"; }), /q02\/css\.json: kind not one of the kinds/],
+    ["a level field in a filled css", (r) => edit(Q(r, 3, "css.json"), (c) => { c.measures.level = "hard"; }), /q03\/css\.json: a field \.measures\.level: no level and no time/],
+    ["eight words of a past passage in a solution", (r) => edit(Q(r, 1, "solution.json"), (s) => { s.ways[0].steps[1] = "they wrote instead about gulls, lamp oil, broken clocks"; }), /q01\/solution\.json: ways\[0\]\.steps\[1\] holds eight words in a row/],
+    ["eight words of a past question in a css", (r) => edit(Q(r, 3, "css.json"), (c) => { c.entry_point = "first the flour and water are mixed with a little salt"; }), /q03\/css\.json: entry_point holds eight words in a row/],
+    ["eight words of a past choice in a solution", (r) => edit(Q(r, 5, "solution.json"), (s) => { s.check = "the third said tea is grown on hills and drunk widely"; }), /q05\/solution\.json: check holds eight words in a row/],
+    ["eight words of a past passage in a reading", (r) => edit(P(r, 1, "reading.json"), (g) => { g.tone = "written in pencil and often smudged by salt spray"; }), /p1\/reading\.json: tone holds eight words in a row/],
+    ["eight words of a past passage in study/", (r) => writeFileSync(join(r, "study", "notes.md"), "An example: their notes, written in pencil and often smudged by salt.\n"), /study\/notes\.md: holds eight words in a row/],
+  ];
+  const expectOnly = (problems: string[], want: RegExp): void => {
+    expect(problems.some((x) => want.test(x)), `no problem matching ${want}: ${JSON.stringify(problems)}`).toBe(true);
+  };
+  for (const [what, breakIt, want] of broken) it(`ends with 1 when ${what}`, () => { const root = fresh(); expect(run(root).code).toBe(0); breakIt(root); const r = run(root); expect(r.code).toBe(1); expectOnly(r.problems, want); });
+  for (const [what, breakIt, want] of brokenSolve) it(`ends with 1 when ${what}`, () => { const root = solved(); expect(run(root).code).toBe(0); breakIt(root); const r = run(root); expect(r.code).toBe(1); expectOnly(r.problems, want); });
+  it("ends with 1 with --solved when a record is still empty, and 0 without", () => {
+    const root = fresh();
+    expect(run(root).code).toBe(0);
+    expect(run(root, true).code).toBe(1);
+    const half = solved();
+    wr(Q(half, 4, "css.json"), rd(Q(fresh(), 4, "css.json")));
+    expect(run(half).code).toBe(0);
+    expect(run(half, true).code).toBe(1);
+  });
+});
+
+describe("the key (d)", () => {
+  it("fills the key from the read file and sets agrees_with_ours true and false rightly", () => {
+    const root = solved();
+    edit(Q(root, 5, "solution.json"), (s) => { s.answer = "4"; s.wrong = [1, 2, 3].map((c) => ({ choice: String(c), why_wrong: "it misses the hills" })); });
+    edit(Q(root, 5, "css.json"), (c) => { c.traps = [1, 2, 3].map((x) => ({ choice: String(x), why_tempting: "it sounds close" })); });
+    expect(run(root).code).toBe(0);
+    const r = fillKey({ root, year: YEAR, slot: SLOT, today: "2099-05-01" });
+    expect(r.code).toBe(0);
+    expect(rd(Q(root, 1, "metadata.json")).key).toEqual({ value: "2", from: "the kept page", official: false, agrees_with_ours: true });
+    expect(rd(Q(root, 5, "metadata.json")).key).toEqual({ value: "3", from: "the kept page", official: false, agrees_with_ours: false });
+    expect(rd(Q(root, 2, "metadata.json")).key).toEqual({ value: null, from: null, official: false, agrees_with_ours: null });
+    expect(rd(Q(root, 1, "metadata.json")).updated).toBe("2099-05-01");
+    expect(r.counts).toEqual({ questions: 5, with_key: 2, agrees: 1, differs: 1 });
+    expect(run(root, true).code).toBe(0);
+    // a build after it keeps the key
+    build({ root, year: YEAR, slot: SLOT, today: "2099-06-01" });
+    expect(rd(Q(root, 1, "metadata.json")).key.value).toBe("2");
+  });
+  it("will not run before the solve", () => {
+    const root = fresh();
+    const r = fillKey({ root, year: YEAR, slot: SLOT, today: "2099-05-01" });
+    expect(r.code).toBe(1);
+    expect(rd(Q(root, 1, "metadata.json")).key.value).toBeNull();
+  });
+});

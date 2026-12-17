@@ -1,0 +1,29 @@
+{
+  "id": "2025-s1-q14",
+  "year": 2025,
+  "slot": 1,
+  "number": 14,
+  "answer_form": "choice",
+  "text": "The mention of Stravinsky's description of music in the first paragraph does all the following EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "help us determine which sounds are musical and which are not."
+    },
+    {
+      "id": "2",
+      "text": "respond to and expand upon earlier understandings of music."
+    },
+    {
+      "id": "3",
+      "text": "complicate our notion of what is communicated through music."
+    },
+    {
+      "id": "4",
+      "text": "allow us to classify electronic music as music."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s1-p3",
+  "from": "past_papers/read/cracku/2025/slot1/varc/q014.json"
+}

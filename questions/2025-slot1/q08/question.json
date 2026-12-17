@@ -1,0 +1,29 @@
+{
+  "id": "2025-s1-q08",
+  "year": 2025,
+  "slot": 1,
+  "number": 8,
+  "answer_form": "choice",
+  "text": "The primary function of the three-part case for a positive income inequality-economic growth link in the first half of the passage is to show that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "inequality boosts growth in every period and type of economy, regardless of finance or governance conditions."
+    },
+    {
+      "id": "2",
+      "text": "mature stock markets make wealth concentration unnecessary, yet they might still be harmful to investment."
+    },
+    {
+      "id": "3",
+      "text": "inequality can aid short-term growth in settings with high sunk costs, incentive alignment, and concentrated ownership."
+    },
+    {
+      "id": "4",
+      "text": "dispersed ownership speeds corporate decision-making and removes free rider problems."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s1-p2",
+  "from": "past_papers/read/cracku/2025/slot1/varc/q008.json"
+}

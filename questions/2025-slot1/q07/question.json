@@ -1,0 +1,29 @@
+{
+  "id": "2025-s1-q07",
+  "year": 2025,
+  "slot": 1,
+  "number": 7,
+  "answer_form": "choice",
+  "text": "The passage refers to \"democratization\". Choose the one option below that comes closest to the opposite of this process.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "After the emergency decree, the regime shifted toward authoritarianism as suffrage narrowed and opposition parties were deregistered."
+    },
+    {
+      "id": "2",
+      "text": "Corporate donations were capped and parties received public funding which was portrayed as establishing an oligarchy."
+    },
+    {
+      "id": "3",
+      "text": "Municipalities adopted participatory budgeting and recall elections which a press release called totalitarianism."
+    },
+    {
+      "id": "4",
+      "text": "The coalition imposed term limits and strengthened judicial review in order to further entrench autocratic rule."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s1-p2",
+  "from": "past_papers/read/cracku/2025/slot1/varc/q007.json"
+}
