@@ -1,8 +1,8 @@
 {
   "q01": {
-    "pairs": [["2", "1"], ["1", "3"], ["3", "4"]],
+    "pairs": [["2", "1"], ["1", "4"], ["4", "3"]],
     "first": "2",
-    "way": "opener, then the pair"
+    "way": "opener, the tie, then the close"
   },
   "q06": {
     "pairs": [["4", "3"], ["3", "1"]],

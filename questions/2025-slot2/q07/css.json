@@ -5,21 +5,21 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "Five lines of a review of a comedy show on colour: its form with crayon drawings, the man's doodle-like look, his ideas on colour, his manner of speech, and a verdict on his hunt for a new colour."
+    "in_our_words": "Four lines make one paragraph: the show's form with crayon drawings, then the man's look, his way of speaking and his ideas. The fifth judges a hunt for a new colour that the four never set up."
   },
-  "entry_point": "Sentence 4, the only one that names the show, and the crayon drawings that sentence 1 answers.",
+  "entry_point": "The run on the man in 1, 2 and 5, and the 'mission' in 3 that nothing before it names.",
   "ways": [
-    "find the pairs that must sit together",
-    "build the paragraph and see what is left"
+    "follow the run on the man",
+    "check each sentence's ties"
   ],
   "traps": [
     {
-      "choice": "1",
-      "why_tempting": "His hair and antlers seem a side detail beside the show itself."
+      "choice": "2",
+      "why_tempting": "No word ties his manner of speech to the line before or after, while 3 seems to pick up the colours of 5 as a verdict."
     },
     {
-      "choice": "3",
-      "why_tempting": "Its admission that he has failed so far can seem out of step with a review's praise."
+      "choice": "1",
+      "why_tempting": "His hair and antlers seem a side detail beside the show itself."
     },
     {
       "choice": "4",
@@ -34,8 +34,8 @@
     "steps": 4,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "1",
-      "closeness": "very near"
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

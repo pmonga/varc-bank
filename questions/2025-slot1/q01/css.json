@@ -5,28 +5,32 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "Sentence 3 names the mechanism and its claim; 1 lists its uses; 4 sums them up; 2 remarks on how simple the idea is."
+    "in_our_words": "Sentence 2 remarks how simple the idea is; 1 widens it to every task; 4 sums that up; 3 restates the summary as the mechanism's definition."
   },
-  "entry_point": "Which sentence can stand first: only one names its subject instead of using a pronoun.",
+  "entry_point": "The two signal words: 'in fact' in 1 needs a claim before it, and 'in short' in 4 sums up 1.",
   "ways": [
-    "opener, then the fixed pairs",
-    "test the block both ways"
+    "fix the block, then place the remark",
+    "test the two places for 2"
   ],
   "traps": [
     {
-      "choice": "1423",
-      "why_tempting": "The pair 1-4 is right, and the short remark of 2 can feel like a lead-in to a grand closing line."
+      "choice": "3142",
+      "why_tempting": "Sentence 3 alone names its subject in full, so it looks like the only opener."
     },
     {
       "choice": "1432",
-      "why_tempting": "Sentence 1 is long and full of matter, so it looks like the place to start, and 3 reads like a neat definition to end on."
+      "why_tempting": "The block 1-4-3 is right, and the short remark of 2 can seem a light closing aside."
+    },
+    {
+      "choice": "1423",
+      "why_tempting": "The pair 1-4 is right, and 3 reads like a neat definition to end on."
     }
   ],
   "measures": {
     "steps": 4,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "1432",
+      "choice": "3142",
       "closeness": "near"
     }
   }

@@ -1,13 +1,13 @@
 {
-  "answer": "2",
+  "answer": "3",
   "ways": [
     {
-      "name": "find the pairs that must sit together",
+      "name": "follow the run on the man",
       "steps": [
-        "Sentence 4 opens: it names the show, its form and the drawings in crayon.",
-        "Sentence 1 must follow it: the man himself looks like a child's drawing, set against the crayon drawings just named.",
-        "Sentences 5 and 3 run on colour: his colour ideas, then the search for a new colour that leaves the viewer pleased; 3 is the verdict that closes.",
-        "4, 1, 5, 3 stand by their links; sentence 2, on his manner of speech, is tied to none; key 2."
+        "Sentence 4 opens: it names the show, its seated form and its crayon drawings on a screen.",
+        "Sentences 1, 2 and 5 then make one run on the man himself: how he looks (1), how he speaks (2), how his mind works (5). 'Himself' in 1 turns from the drawings to him, and 'his' carries on through 2 and 5.",
+        "Sentence 3 rests on a hunt for a new colour that none of the other four sets up; read with them, its 'mission' points to nothing.",
+        "4, 1, 2, 5 make a paragraph with no loose end; key 3."
       ],
       "skills": [
         "S-odd-sentence",
@@ -19,16 +19,16 @@
       ]
     },
     {
-      "name": "build the paragraph and see what is left",
+      "name": "check each sentence's ties",
       "steps": [
-        "Take the opener (4) and the close (3).",
-        "Between them the review needs the man (1) and what his show says (5), the second leading into the colour hunt of 3.",
-        "Sentence 2 adds his way of speaking, which none of the others mentions or needs.",
-        "Key 2."
+        "Sentence 1: tied to 4 (doodle, crayon drawings) and to 2 (his look, then his voice).",
+        "Sentence 2: tied to 1 by the same run on the man, and to 5 by the strange ideas he voices.",
+        "Sentence 5: ends the run on his mind; its colour talk stands on its own.",
+        "Sentence 3: a closing verdict on a mission no other sentence names; it alone needs something outside the five. Key 3."
       ],
       "skills": [
         "S-odd-sentence",
-        "S-order-sentences"
+        "S-eliminate"
       ],
       "knowledge": [
         "K-paragraph-unity",
@@ -38,23 +38,23 @@
   ],
   "wrong": [
     {
-      "choice": "1",
-      "why_wrong": "It is tied to sentence 4: his doodle-like look answers the crayon drawings, so the paragraph needs it."
+      "choice": "2",
+      "why_wrong": "Our first answer. His manner of speech sits in the run of look, voice and mind, between 1 and 5; taking it out breaks that run, while the paragraph without 3 has no gap."
     },
     {
-      "choice": "3",
-      "why_wrong": "It is the verdict that closes the review, and its colour hunt picks up the colours of sentence 5."
+      "choice": "1",
+      "why_wrong": "It turns from the crayon drawings of 4 to the man, and opens the run on him."
     },
     {
       "choice": "4",
-      "why_wrong": "It is the only sentence that names the show and its form, so it must open."
+      "why_wrong": "It alone names the show and its form, so the paragraph opens on it."
     },
     {
       "choice": "5",
-      "why_wrong": "It gives the show's content and its colour ideas, which sentence 3 builds on."
+      "why_wrong": "It closes the run on the man with what his mind makes of things."
     }
   ],
-  "check": "Read 4, 1, 5, 3 aloud: form, look, ideas, verdict, each tied to the one before; sentence 2 can be dropped without a gap.",
+  "check": "Read 4, 1, 2, 5: the show, then the man's look, voice and mind, each tied to the one before; sentence 3 needs a colour hunt the paragraph never names.",
   "sure": "not sure",
-  "doubt": "The rival is sentence 1. The paragraph 4, 2, 5, 3 also reads well: the show's form, the performer's manner of speech, his ideas, the verdict; on that reading the line on his looks is the aside. The case for 2 as the odd one: sentence 1 is tied to sentence 4 by the picture of a child's drawing answering the crayon drawings, and by its stress on the man himself after his drawings; and 5 and 3 are tied by colour, so 4, 1, 5, 3 hold by links while 2 is held by none."
+  "doubt": "Our first answer was 2. Its case: 3 can close the review as its verdict, picking up the colours of 5, while 2 on his speech is tied to neither of its neighbours by a word. Against it, 3's 'mission' has no ground in the other four, and 2 sits in the run on the man's look, voice and mind."
 }

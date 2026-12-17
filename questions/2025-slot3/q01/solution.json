@@ -1,13 +1,13 @@
 {
-  "answer": "2134",
+  "answer": "2143",
   "ways": [
     {
-      "name": "opener, then the pair",
+      "name": "opener, the tie, then the close",
       "steps": [
         "Find the opener: 2 names the practice and says its power must be examined; the others assume it.",
-        "1 answers that call: the portrait creates a personal bond and offers a bodily manner, not only a programme.",
-        "3 widens 1: by putting a manner of being in place of problems and solutions, the photo works against thought and pushes politics aside.",
-        "4 draws a further effect on elections themselves and ends the paragraph: 2134."
+        "1 answers that call: the portrait makes a personal tie between candidate and voter, and offers a bodily manner, not only a programme.",
+        "4 draws from that personal tie its effect on elections: a bond of father and follower, against the rule of parties and their programmes. It stays with the vote, and its aside on Right and Left marks it as a step, not an ending.",
+        "3, opening 'inasmuch as', states the widest claim on what photography is and does to politics as a whole, and closes: 2143."
       ],
       "skills": [
         "S-order-sentences",
@@ -15,16 +15,16 @@
       ],
       "knowledge": [
         "K-paragraph-roles",
-        "K-reference-words"
+        "K-signal-words"
       ]
     },
     {
       "name": "test the two orders left",
       "steps": [
         "Fix 2 then 1, as both open the topic and answer it.",
-        "Try 2143: the paternal bond follows the personal tie, but then 3 returns to programme against manner, a step back to 1's point.",
-        "Try 2134: 3 restates 1's contrast in general terms, and 4 moves on to the vote as a whole.",
-        "Keep the order with no step back: 2134."
+        "Try 2134: 3 picks up the word for a manner of being from 1, but then the paragraph steps down from its widest claim to a narrower effect with a side remark, and ends on that.",
+        "Try 2143: from the personal tie to its effect on elections, then out to the general claim.",
+        "Keep the order that widens step by step: 2143."
       ],
       "skills": [
         "S-order-sentences",
@@ -32,17 +32,17 @@
       ],
       "knowledge": [
         "K-paragraph-roles",
-        "K-signal-words"
+        "K-reference-words"
       ]
     }
   ],
   "wrong": [
     {
-      "choice": "2143",
-      "why_wrong": "It puts the effect on elections before the general claim that grows straight out of sentence 1, so the thought steps back at the end."
+      "choice": "2134",
+      "why_wrong": "Our first answer. It ties 3 to 1 by their shared word for manner, but it then ends on 4, a narrower effect with a side remark, after the widest claim has been made."
     }
   ],
-  "check": "Read 2134 through: topic and call for analysis, what the portrait offers, what that does to politics, what it does to elections; each step leans on the one before.",
+  "check": "Read 2143 through: topic and call for analysis, the personal tie the portrait makes, what that tie does to elections, what photography does to politics as a whole; each step widens the one before.",
   "sure": "not sure",
-  "doubt": "The rival is 2143. Sentence 4 can follow 1 at once, since a personal tie between candidate and voter is the paternal bond it speaks of, and 3 can then close as the widest claim about what photography does to politics. Our order rests on 3 picking up 1's contrast between a programme and a bodily manner; both orders keep 2 and 1 first."
+  "doubt": "Our first answer was 2134. Its case: 3 takes up 1's contrast between a programme and a bodily manner, even its word for manner, so it can follow 1 at once, and 4 can then close on elections. The order 2143 rests on 4 growing out of 1's personal tie and on 3 being the widest, closing claim. Both keep 2 and 1 first."
 }

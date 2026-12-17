@@ -49,6 +49,6 @@
     }
   ],
   "check": "With the sentence at gap 1, 'this need' points to silver as display, and the next lines explain how lighting and dining wore that need away.",
-  "sure": "sure",
-  "doubt": null
+  "sure": "not sure",
+  "doubt": "Listed for a person. Ours, gap 1 (choice 3): the paragraph's first full sentence says lighting and kitchen dining wore away 'this need', and only the sentence to place, set at gap 1, names a need (silver for show) for it to point to. The key's, gap 3 (choice 2): the sentence says silver still is an element of show, which clashes with a need already worn away if it comes first, and sits well after the account of why the trade stayed lively, as one cause, before the museums brought in as another cause. The passage bears both: ours rests on the pointing word, the key's on 'still is' and the run of causes."
 }
