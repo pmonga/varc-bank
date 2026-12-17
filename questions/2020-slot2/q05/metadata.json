@@ -1,0 +1,26 @@
+{
+  "id": "2020-s2-q05",
+  "section": "VARC",
+  "area": "RC",
+  "kind": null,
+  "source": {
+    "exam": "CAT",
+    "year": 2020,
+    "slot": 2,
+    "number": 5,
+    "site": "cracku",
+    "read_file": "past_papers/read/cracku/2020/slot2/varc/q005.json"
+  },
+  "key": {
+    "value": null,
+    "from": null,
+    "official": false,
+    "agrees_with_ours": null
+  },
+  "status": "draft",
+  "review": [],
+  "made": "taken as it is",
+  "created": "2026-12-17",
+  "updated": "2026-12-17",
+  "version": 1
+}

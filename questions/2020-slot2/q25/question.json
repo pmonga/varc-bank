@@ -1,0 +1,30 @@
+{
+  "id": "2020-s2-q25",
+  "year": 2020,
+  "slot": 2,
+  "number": 25,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "“[A]n enemy combatant may be subjected to torture in order to extract useful intelligence, though those inflicting the torture may have no real feelings of anger or animosity toward their subject.” Which one of the following best explicates the larger point being made by the author here?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "In certain kinds of aggression, inflicting pain is not the objective, and is no more than a utilitarian means to achieve another end."
+    },
+    {
+      "id": "2",
+      "text": "Information revealed by subjecting an enemy combatant to torture is not always reliable because of the animosity involved."
+    },
+    {
+      "id": "3",
+      "text": "When an enemy combatant refuses to reveal information, the use of torture can sometimes involve real feelings of hostility."
+    },
+    {
+      "id": "4",
+      "text": "The use of torture to extract information is most effective when the torturer is not emotionally involved in the torture."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s2-p4",
+  "from": "past_papers/read/cracku/2020/slot2/varc/q025.json"
+}

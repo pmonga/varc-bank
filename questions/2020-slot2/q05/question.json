@@ -1,0 +1,30 @@
+{
+  "id": "2020-s2-q05",
+  "year": 2020,
+  "slot": 2,
+  "number": 5,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "“No amount of social analysis can account fully for the existence of Michelangelo or Leonardo.” In light of the passage, which one of the following interpretations of this sentence is the most accurate?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Socially existing beings cannot be analysed, unlike the art of Michelangelo or Leonardo which can."
+    },
+    {
+      "id": "2",
+      "text": "Social analytical accounts of people like Michelangelo or Leonardo cannot explain their genius."
+    },
+    {
+      "id": "3",
+      "text": "Michelangelo or Leonardo cannot be subjected to social analysis because of their genius."
+    },
+    {
+      "id": "4",
+      "text": "No analyses exist of Michelangelo’s or Leonardo’s social accounts."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s2-p1",
+  "from": "past_papers/read/cracku/2020/slot2/varc/q005.json"
+}

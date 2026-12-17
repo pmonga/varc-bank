@@ -1,0 +1,30 @@
+{
+  "id": "2020-s2-q24",
+  "year": 2020,
+  "slot": 2,
+  "number": 24,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author identifies three essential factors according to which theories of aggression are most commonly categorised. Which of the following options is closest to the factors identified by the author?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Aggressor - Circumstances of aggression - Victim."
+    },
+    {
+      "id": "2",
+      "text": "Psychologically - Sociologically - Medically."
+    },
+    {
+      "id": "3",
+      "text": "Hostile - Instrumental - Hormonal."
+    },
+    {
+      "id": "4",
+      "text": "Extreme - Moderate - Mild."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s2-p4",
+  "from": "past_papers/read/cracku/2020/slot2/varc/q024.json"
+}

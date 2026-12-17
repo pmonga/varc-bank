@@ -1,0 +1,30 @@
+{
+  "id": "2020-s2-q10",
+  "year": 2020,
+  "slot": 2,
+  "number": 10,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. While you might think that you see or are aware of all the changes that happen in your immediate environment, there is simply too much information for your brain to fully process everything.\n2. Psychologists use the term ‘change blindness’ to describe this tendency of people to be blind to changes though they are in the immediate environment.\n3. It cannot be aware of every single thing that happens in the world around you.\n4. Sometimes big shifts happen in front of your eyes and you are not at all aware of these changes.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "While you might think that you see or are aware of all the changes that happen in your immediate environment, there is simply too much information for your brain to fully process everything."
+    },
+    {
+      "number": 2,
+      "text": "Psychologists use the term ‘change blindness’ to describe this tendency of people to be blind to changes though they are in the immediate environment."
+    },
+    {
+      "number": 3,
+      "text": "It cannot be aware of every single thing that happens in the world around you."
+    },
+    {
+      "number": 4,
+      "text": "Sometimes big shifts happen in front of your eyes and you are not at all aware of these changes."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2020/slot2/varc/q010.json"
+}

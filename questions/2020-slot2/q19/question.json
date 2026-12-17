@@ -1,0 +1,30 @@
+{
+  "id": "2020-s2-q19",
+  "year": 2020,
+  "slot": 2,
+  "number": 19,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "We can deduce that the author believes that piracy can best be controlled in the long run:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "if we eliminate poverty and income disparities in affected regions."
+    },
+    {
+      "id": "2",
+      "text": "through international cooperation in enforcing stringent deterrents."
+    },
+    {
+      "id": "3",
+      "text": "through lucrative welfare schemes to improve the lives of people in affected regions."
+    },
+    {
+      "id": "4",
+      "text": "through the extensive deployment of technology to track ships and cargo."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s2-p3",
+  "from": "past_papers/read/cracku/2020/slot2/varc/q019.json"
+}

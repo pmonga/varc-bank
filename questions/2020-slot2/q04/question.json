@@ -1,0 +1,30 @@
+{
+  "id": "2020-s2-q04",
+  "year": 2020,
+  "slot": 2,
+  "number": 4,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following best describes the word “epiphenomena” in the last sentence of the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Overarching collections of images."
+    },
+    {
+      "id": "2",
+      "text": "Visual phenomena of epic proportions."
+    },
+    {
+      "id": "3",
+      "text": "Phenomena amenable to analysis."
+    },
+    {
+      "id": "4",
+      "text": "Phenomena supplemental to the evidence."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s2-p1",
+  "from": "past_papers/read/cracku/2020/slot2/varc/q004.json"
+}

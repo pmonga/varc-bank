@@ -1,0 +1,30 @@
+{
+  "id": "2020-s2-q20",
+  "year": 2020,
+  "slot": 2,
+  "number": 20,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author ascribes the rise in piracy today to all of the following factors EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "decreased surveillance of the high seas."
+    },
+    {
+      "id": "2",
+      "text": "the high rewards via ransoms for successful piracy attempts."
+    },
+    {
+      "id": "3",
+      "text": "the growth in international shipping with globalisation."
+    },
+    {
+      "id": "4",
+      "text": "colonialism’s disruption of historic ties among countries."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s2-p3",
+  "from": "past_papers/read/cracku/2020/slot2/varc/q020.json"
+}

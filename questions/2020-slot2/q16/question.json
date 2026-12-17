@@ -1,0 +1,30 @@
+{
+  "id": "2020-s2-q16",
+  "year": 2020,
+  "slot": 2,
+  "number": 16,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Based on the passage, we can infer that the author would be most supportive of which one of the following practices?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "More stringent global policies and regulations to ensure a more just system of toxic waste disposal."
+    },
+    {
+      "id": "2",
+      "text": "The study of the coexistence of marginalised people with their environments."
+    },
+    {
+      "id": "3",
+      "text": "Encouragement for the development of more environment-friendly carbon-based fuels."
+    },
+    {
+      "id": "4",
+      "text": "The localised, small-scale development of renewable energy systems."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s2-p2",
+  "from": "past_papers/read/cracku/2020/slot2/varc/q016.json"
+}

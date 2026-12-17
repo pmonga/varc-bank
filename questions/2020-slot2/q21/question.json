@@ -1,0 +1,30 @@
+{
+  "id": "2020-s2-q21",
+  "year": 2020,
+  "slot": 2,
+  "number": 21,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nThe rural-urban continuum and the heterogeneity of urban settings pose an obvious challenge to identifying urban areas and measuring urbanization rates in a consistent way within and across countries. An objective methodology for distinguishing between urban and rural areas that is based on one or two metrics with fixed thresholds may not adequately capture the wide diversity of places. A richer combination of criteria would better describe the multifaceted nature of a city’s function and its environment, but the joint interpretation of these criteria may require an element of human judgment.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "With the diversity of urban landscapes, measurable criteria for defining urban areas may need to be supplemented with human judgement."
+    },
+    {
+      "id": "2",
+      "text": "Current methodologies used to define urban and rural areas are no longer relevant to our being able to study trends in urbanisation."
+    },
+    {
+      "id": "3",
+      "text": "The difficulty of accurately identifying urban areas means that we need to create a rich combination of criteria that can be applied to all urban areas."
+    },
+    {
+      "id": "4",
+      "text": "Distinguishing between urban and rural areas might call for some judgement on the objective methodology being used to define a city’s functions."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2020/slot2/varc/q021.json"
+}
