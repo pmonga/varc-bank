@@ -1,0 +1,30 @@
+{
+  "id": "2020-s1-q25",
+  "year": 2020,
+  "slot": 1,
+  "number": 25,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "From the passage it can be inferred that the call pulse rate of male northern elephant seals in the southern rookeries was faster because:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the male northern elephant seals of Isla Guadalupe with faster call pulse rates might have been the original settlers of the southern rookeries."
+    },
+    {
+      "id": "2",
+      "text": "a large number of male northern elephant seals migrated from the southern rookeries to Año Nuevo Island in the early 1970s."
+    },
+    {
+      "id": "3",
+      "text": "a large number of male northern elephant seals from Año Nuevo Island might have migrated to the southern rookeries to recolonise them."
+    },
+    {
+      "id": "4",
+      "text": "the calls of male northern elephant seals in the southern rookeries have more sophisticated structures, containing doublets and triplets."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s1-p4",
+  "from": "past_papers/read/cracku/2020/slot1/varc/q025.json"
+}

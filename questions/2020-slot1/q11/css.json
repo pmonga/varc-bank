@@ -1,0 +1,38 @@
+{
+  "asks": "What can be drawn from the passage about how money was used in the period.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 4 gives each money its use and says grain, though it spoiled, served tax and salaries; paragraph 5 says today's money is in some ways alike."
+  },
+  "entry_point": "Test each choice against the paragraph that names its money.",
+  "ways": [
+    "go to the closing paragraph",
+    "strike the unsupported"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Grain spoiling and being little used makes the claim sound right."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Paragraph 1 praises coins as lasting, which seems to support it."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The state did require grain for tax, which looks like the reason given."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

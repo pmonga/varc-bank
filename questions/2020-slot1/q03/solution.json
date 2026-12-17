@@ -1,0 +1,46 @@
+{
+  "answer": "1432",
+  "ways": [
+    {
+      "name": "opener, then the chain",
+      "steps": [
+        "Opener: 1 states the problem, that plot alone does not show what the old tales meant to their tellers.",
+        "4 answers it with the method, digging into the words of the original records.",
+        "3 gives what that method finds: the tales concern a spiritual conflict with harmful shamans.",
+        "2 closes by turning to the good shamans and what they do: 1432."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "problem, method, finding",
+      "steps": [
+        "Sort by role: a problem (1), a method (4), a finding (3), a detail of the finding (2).",
+        "A finding needs its method before it, and a method its problem.",
+        "The good shamans of 2 are the other side of the harmful ones in 3, so 2 comes last: 1432."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1342",
+      "why_wrong": "It gives the finding before the way of reading that yields it, so the method in 4 arrives too late."
+    }
+  ],
+  "check": "Read 1432: problem with plot alone, the way in through the words, what the tales turn out to concern, and the good shamans set against the harmful ones.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,40 @@
+{
+  "asks": "Which statement cannot be drawn from the study as told.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 2 gives the one surviving herd; paragraph 3 the slow island's rising average; paragraph 4 each male's fixed tempo and the founder effect; paragraph 5 the drift back to the founders' average."
+  },
+  "entry_point": "Turn the stem, then test the strongest claim, the one that has a site pass the founders.",
+  "ways": [
+    "find the one unsupported",
+    "check each by its paragraph"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is a counterfactual and sounds bold."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Saying migration had no effect sounds too strong, since averages did change."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The passage records the rise only to the early 1970s."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

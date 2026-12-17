@@ -1,0 +1,54 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "main point, then match",
+      "steps": [
+        "Say the point: a long-held view treats intelligence as one inborn, measurable quantity; biologists now doubt that it is one thing and doubt how its heritability is estimated in people.",
+        "Choice 1 holds both doubts and the view they target.",
+        "Keep 1."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike the faulty summaries",
+      "steps": [
+        "Choice 2 keeps only that people are born with more or less, and drops both specific doubts.",
+        "Choice 3 has biologists doubt that intelligence can be measured and is fixed; they doubt its unity and the heritability measures.",
+        "Choice 4 begins well but stops before it says what it claims.",
+        "Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It is too thin: it gives the old view but not the two points the biologists raise."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It shifts the target of the criticism to measurability and fixity, which are not what the biologists question."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "As read it is cut off, so it does not finish its claim about what is inherited; it cannot be a full summary."
+    }
+  ],
+  "check": "Choice 1 matches the paragraph's two doubts, the unity of intelligence and the estimate of its heritability, and the long-held view behind them.",
+  "sure": "not sure",
+  "doubt": "The rival is 4. Its words in our read file stop part way, so its full claim cannot be judged; if it went on to name the measures of heritability, it would hold the same two doubts the biologists raise and could stand level with 1. Choice 3 also draws readers, since the paragraph does give the old view of intelligence as fixed, but the biologists do not attack measurability."
+}

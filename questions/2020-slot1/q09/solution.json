@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "go to the rule on cutting cloth",
+      "steps": [
+        "Paragraph 2: cutting cloth into pieces to pay a small sum greatly lowered its value.",
+        "Choice 4 does just that, cutting an eighth from a new bolt.",
+        "So 4 is the unsound one."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "test each payment",
+      "steps": [
+        "Choice 1: grain was money and could pay; not the worst.",
+        "Choice 2: a worn bolt worth about the price is a fair trade, since wear lowered its value to match.",
+        "Choice 3: coins suited small local trade.",
+        "Choice 4 loses value by cutting: it is the answer."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Grain was a money of the time, so paying a small sum in grain is not shown to be unsound."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "A worn bolt had less worth, so one worth about the price is a fair way to pay."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Coins were the money best fitted to small, local trade."
+    }
+  ],
+  "check": "Paragraph 2 says outright that cutting cloth to pay less than a bolt cut its worth sharply, the very act in choice 4.",
+  "sure": "sure",
+  "doubt": null
+}

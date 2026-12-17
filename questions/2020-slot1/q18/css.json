@@ -1,0 +1,38 @@
+{
+  "asks": "How the American individualists of the passage are like market liberals, and how they differ.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      6
+    ],
+    "in_our_words": "Paragraph 1 says anarchism carries liberal ideas to the end; paragraph 6 says these Americans valued autonomy but parted from liberals by distrust of capitalism and a stress on mutual aid."
+  },
+  "entry_point": "Go to paragraph 6 and find the two ways they differed; the likeness must be the autonomy they hold in common.",
+  "ways": [
+    "go to the last paragraph",
+    "strike the unsupported"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Both do distrust state power in some degree, so the first half sounds right."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Capitalism is named in paragraph 6, so it looks tied to the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Its talk of the common good recalls paragraph 6's good of all."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "far"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "go to the betrayal",
+      "steps": [
+        "Paragraph 3: the people rose, won at great cost, and the new rulers then used terror, secret police and an army to hold power.",
+        "Choice 4 says the new rulers rose on the workers' anger, then turned on them.",
+        "Keep 4."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike the unsupported",
+      "steps": [
+        "Choice 1 makes the new rulers anarchists, against the whole passage.",
+        "Choice 2 is about the anarchists' weakness, not the way of the betrayal.",
+        "Choice 3 brings in a deal with the old rulers, never mentioned.",
+        "Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The anarchists opposed the new rulers; they were not them."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It explains why the betrayal was not stopped, not what the betrayal was."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "A pact with the old ruling class appears nowhere in the passage."
+    }
+  ],
+  "check": "Paragraph 3 says the risen workers and peasants were betrayed by politicians who restored central power and used force on the people; choice 4 restates that.",
+  "sure": "sure",
+  "doubt": null
+}

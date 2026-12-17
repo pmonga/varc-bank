@@ -1,0 +1,37 @@
+{
+  "asks": "Which statement is like the passage's claim that a noun with a verb always makes a sentence.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "Paragraph 5 says pairing any naming word with any acting word gives a sentence every time, however strange."
+  },
+  "entry_point": "Untangle the double turn in the stem: it asks for the one that is similar. Then name the pattern of the quoted lines.",
+  "ways": [
+    "name the pattern, then match",
+    "test each against the rule"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It copies the take-and-put form of the quoted lines closely."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It talks of nouns and sentences, the very words of the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It forms a group from like parts, which looks like the rule."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

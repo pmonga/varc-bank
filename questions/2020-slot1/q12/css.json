@@ -1,0 +1,39 @@
+{
+  "asks": "Which feature is not shared, by the passage, between modern money and the period's.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 3 says coin values moved more than cloth's; paragraph 4 sets each money to its use; paragraph 5 gives today's forms and uses and says the system is changing."
+  },
+  "entry_point": "Read paragraph 5's comparison and tick off each choice it names.",
+  "ways": [
+    "go to the comparison",
+    "strike what is shared"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Different materials may seem too obvious to be the intended feature."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "A reader may think modern uses are not split as clearly."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Change is said only of today, so it too may seem unshared."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "very near"
+    }
+  }
+}

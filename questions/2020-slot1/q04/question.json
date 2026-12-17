@@ -1,0 +1,30 @@
+{
+  "id": "2020-s1-q04",
+  "year": 2020,
+  "slot": 1,
+  "number": 4,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements, if false, could be seen as supporting the arguments in the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "An understanding of grammar helps a writer decide if she/he is writing well or not."
+    },
+    {
+      "id": "2",
+      "text": "Regarding grammar, women writers tend to be more attentive to method and accuracy."
+    },
+    {
+      "id": "3",
+      "text": "It has been observed that writers sometimes disregard the rules of rhetoric."
+    },
+    {
+      "id": "4",
+      "text": "Perish the thought that complete sentences necessarily need nouns and verbs!"
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s1-p1",
+  "from": "past_papers/read/cracku/2020/slot1/varc/q004.json"
+}

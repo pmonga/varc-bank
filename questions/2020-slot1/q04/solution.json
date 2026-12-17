@@ -1,0 +1,55 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "deny each choice",
+      "steps": [
+        "Turn the stem: find the choice whose opposite agrees with the passage.",
+        "Choice 4 says complete sentences need not have nouns and verbs; its opposite, that they must, is the passage's own claim in paragraph 2.",
+        "Keep 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "strike by the passage",
+      "steps": [
+        "Choice 1 is the passage's claim in paragraph 4; if false, it hurts the case.",
+        "Choice 3 is a point the passage grants in paragraph 3; denying it does not help the case for grammar.",
+        "Choice 2 is off the topic; its truth or falsehood says nothing.",
+        "Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "This is what the passage argues; if it were false, the argument would be weakened, not supported."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Women writers' care is never raised; denying it neither helps nor hurts."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage grants this, quoting the manual; its being false would not back the case for learning grammar."
+    }
+  ],
+  "check": "Deny 4: every complete sentence needs a noun and a verb. Paragraph 2 says exactly that, so the denial supports the passage.",
+  "sure": "sure",
+  "doubt": null
+}

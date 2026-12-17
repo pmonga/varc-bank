@@ -1,0 +1,53 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "go to the founder idea",
+      "steps": [
+        "Paragraph 4: the dialects likely came from chance in who arrived first; where tempos were fast, fast callers from the founding herd happened to settle first.",
+        "Choice 1 says the first settlers of the southern sites might have been the faster callers of the founding island.",
+        "Keep 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike the wrong causes",
+      "steps": [
+        "Choice 2 is about migrants leaving the south, an effect on the other island, not a cause of southern speed.",
+        "Choice 3 sends slow callers south, which would slow the south.",
+        "Choice 4 is about structure today, not tempo then.",
+        "Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It explains why the island's average rose, not why the south was fast."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Slow callers moving south would lower, not raise, the southern tempo."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Complex call structure is a recent trait, not the reason for an old difference in tempo."
+    }
+  ],
+  "check": "Paragraph 4 gives chance in who settled first as the cause of a site's tempo; for fast sites, fast callers came first, as choice 1 says.",
+  "sure": "sure",
+  "doubt": null
+}

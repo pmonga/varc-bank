@@ -1,0 +1,30 @@
+{
+  "id": "2020-s1-q10",
+  "year": 2020,
+  "slot": 1,
+  "number": 10,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "When discussing textiles as currency in the Tang period, the author uses the words “steady” and “stable” to indicate all of the following EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "reliable transportation."
+    },
+    {
+      "id": "2",
+      "text": "reliable quality."
+    },
+    {
+      "id": "3",
+      "text": "reliable measurements."
+    },
+    {
+      "id": "4",
+      "text": "reliable supply."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s1-p2",
+  "from": "past_papers/read/cracku/2020/slot1/varc/q010.json"
+}

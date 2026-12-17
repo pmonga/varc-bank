@@ -1,0 +1,41 @@
+{
+  "asks": "Which quoted line best states the passage's main concern.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "The passage opens on why broken grammar confuses, defines the sentence, grants that rules can be broken by the sure, and ends on the noun-verb sentence as grammar's safe footing."
+  },
+  "entry_point": "Say in a line what the author wants the reader to take away, then find the quote that states it rather than a step on the way.",
+  "ways": [
+    "main point, then match",
+    "strike the parts"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The author himself calls this clause telling, so it looks central."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is the longest and gives the practical advice the passage ends on."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The noun and verb idea runs through three paragraphs."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "very near"
+    }
+  }
+}

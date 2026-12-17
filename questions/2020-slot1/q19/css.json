@@ -1,0 +1,42 @@
+{
+  "asks": "Which set of four ideas lies closest to the passage's concerns.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "in_our_words": "The passage defines anarchism, tells its origin in a betrayed revolution, makes the state its enemy, and surveys communal and individualist strands."
+  },
+  "entry_point": "Name the passage's subject and its main line, then look for the set with no stray idea.",
+  "ways": [
+    "main point, then match",
+    "strike the sets with a stray"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Revolution and egoism both appear in the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Revolution and state are central, and liberals are named twice."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Every word in it is in the passage, and betrayal is a vivid theme."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

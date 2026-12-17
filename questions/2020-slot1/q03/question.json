@@ -1,0 +1,30 @@
+{
+  "id": "2020-s1-q03",
+  "year": 2020,
+  "slot": 1,
+  "number": 3,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. Relying on narrative structure alone, indigenous significances of nineteenth-century San folktales are hard to determine.\n2. Using their supernatural potency, benign shamans transcend the levels of the San cosmos in order to deal with social conflict and to protect material resources and enjoy a measure of respect that sets them apart from ordinary people.\n3. Selected tales reveal that they deal with a form of spiritual conflict that has social implications and concern conflict between people and living or dead malevolent shamans.\n4. Meaning can be elicited, and the tales contextualized, by probing beneath the narrative of verbatim, original-language records and exploring the connotations of highly significant words and phrases.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Relying on narrative structure alone, indigenous significances of nineteenth-century San folktales are hard to determine."
+    },
+    {
+      "number": 2,
+      "text": "Using their supernatural potency, benign shamans transcend the levels of the San cosmos in order to deal with social conflict and to protect material resources and enjoy a measure of respect that sets them apart from ordinary people."
+    },
+    {
+      "number": 3,
+      "text": "Selected tales reveal that they deal with a form of spiritual conflict that has social implications and concern conflict between people and living or dead malevolent shamans."
+    },
+    {
+      "number": 4,
+      "text": "Meaning can be elicited, and the tales contextualized, by probing beneath the narrative of verbatim, original-language records and exploring the connotations of highly significant words and phrases."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2020/slot1/varc/q003.json"
+}

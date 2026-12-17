@@ -1,0 +1,30 @@
+{
+  "id": "2020-s1-q12",
+  "year": 2020,
+  "slot": 1,
+  "number": 12,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the passage, the modern currency system shares all the following features with that of the Tang, EXCEPT that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "it uses different materials as currency."
+    },
+    {
+      "id": "2",
+      "text": "it uses different currencies for different situations."
+    },
+    {
+      "id": "3",
+      "text": "its currencies fluctuate in value over time."
+    },
+    {
+      "id": "4",
+      "text": "it is undergoing transformation."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s1-p2",
+  "from": "past_papers/read/cracku/2020/slot1/varc/q012.json"
+}

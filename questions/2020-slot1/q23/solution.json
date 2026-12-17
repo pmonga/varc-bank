@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the cause, then block it",
+      "steps": [
+        "Paragraph 5: the dialects faded because migrants from the founding stock kept arriving and pulled each site's average to theirs.",
+        "If each newcomer took on the local tempo, the local average would hold.",
+        "Choice 4 says just that: keep 4."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "test each condition",
+      "steps": [
+        "Choice 1: a colony that sends no one changes nothing elsewhere.",
+        "Choice 2: residents taking the newcomers' tempo would speed the blending.",
+        "Choice 3: a second founder colony with the same tempo, sending migrants, blends the same way.",
+        "Choice 4 alone keeps the local tempo: 4."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "A colony that sends no migrants does not touch the mixing that wiped out the dialects."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Residents matching the newcomers would erase local tempos faster."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Another source with the same tempo sending migrants would blend the sites just as before."
+    }
+  ],
+  "check": "The dialects were lost by migrants pulling each average toward the founders'; if migrants matched each site's tempo, that pull is gone.",
+  "sure": "sure",
+  "doubt": null
+}

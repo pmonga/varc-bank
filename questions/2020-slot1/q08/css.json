@@ -1,0 +1,39 @@
+{
+  "asks": "Which practice the author would most likely support.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      3,
+      4
+    ],
+    "in_our_words": "Paragraph 1 says words need agreed rules; paragraph 3 allows rule-breaking only for the sure; paragraph 4 says grammar lets one judge one's own work."
+  },
+  "entry_point": "State what the author values in grammar, agreed rules as an aid, then carry it to each practice.",
+  "ways": [
+    "find the author's stance, then match",
+    "strike what he would not back"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Paragraph 3 does grant some freedom to break rules."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Paragraph 5 speaks of getting lost in rhetoric, which can look like a warning against it."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Capitals and full stops are named in paragraph 2, so the topic feels close."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

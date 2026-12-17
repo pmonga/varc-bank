@@ -1,0 +1,40 @@
+{
+  "asks": "The one idea all forms of anarchism share, by the passage.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      4,
+      5,
+      6
+    ],
+    "in_our_words": "Paragraph 1 gives the founder's idea of order without government; paragraph 4 makes the state the enemy; paragraphs 5 and 6 give strands that differ but all reject central authority."
+  },
+  "entry_point": "Look for what the passage says of anarchists as a whole, not of one strand.",
+  "ways": [
+    "go to what defines the creed",
+    "strike the overstated"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Proudhon is named as the one who adopted the word."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The individualist strands of paragraph 6 do stress autonomy."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It plays on the word anarchy and on the many strands."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "far"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "asks": "Which statement, if false, would back the passage's argument.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "Paragraph 2 makes noun and verb the two parts every sentence needs; paragraph 3 grants that good writers break rules; paragraph 4 says grammar lets you judge your own writing."
+  },
+  "entry_point": "Turn the stem into a search for a choice that is the opposite of something the passage claims.",
+  "ways": [
+    "deny each choice",
+    "strike by the passage"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is so plainly in line with the passage that a reader picks it without turning the stem."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It speaks of care for grammar, which sounds near the passage's theme."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The passage does mention it, and denying a concession can feel like strengthening the main line."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

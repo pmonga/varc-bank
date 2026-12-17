@@ -1,0 +1,37 @@
+{
+  "asks": "The best summary of a short paragraph on how Europe came to unite as world power spread out.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph moves from Europe's repeated reinvention over centuries to its choice, in a multipolar world, to drop old mechanisms and form a union."
+  },
+  "entry_point": "Hold the two halves of the paragraph, the long run of change and the union at its end, and look for a choice with both.",
+  "ways": [
+    "main point, then match",
+    "strike the faulty summaries"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It names real facts from the paragraph, German unity and a political structure."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Its first words echo the paragraph's line on Europe changing its internal structure in every century."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A common currency and one political body do sound like lowering differences."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

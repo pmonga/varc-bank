@@ -1,0 +1,40 @@
+{
+  "asks": "Which argument the author does not make.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "in_our_words": "Paragraphs 2 and 3 give the revolution's betrayal; paragraph 4 makes the state the enemy; paragraph 6 gives the individualist strands."
+  },
+  "entry_point": "Turn the stem and look for the choice with no paragraph behind it at all.",
+  "ways": [
+    "find the claim never made",
+    "check each by its paragraph"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The passage gives this as the anarchists' view, so a reader may think the author does not argue it himself."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Paragraph 4 says the cause is not merely state watchfulness, so the reason given in 2 is narrower than the author's."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "All is a strong word for the strands of paragraph 6."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

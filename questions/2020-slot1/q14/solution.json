@@ -1,0 +1,58 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "follow the pointing words",
+      "steps": [
+        "1 opens: for feminists, how we read is tied to what we read.",
+        "5 narrows it: the inquiry starts from seeing that the canon is male-centred and harms women readers.",
+        "4's 'this realization' points to 5; 2's 'this work' points to 4's task of recording it.",
+        "1542 is locked; 3, a general claim about how such books shape reading by gender, has no place: 3."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    },
+    {
+      "name": "strike the linked ones",
+      "steps": [
+        "2, 4 and 5 hang on each other by pointing words; 1 opens them.",
+        "3 has no pointing word and no partner pointing to it.",
+        "It restates part of 5 in other terms, so it is the spare: 3."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It opens the paragraph by tying how we read to what we read."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It gives the example that 'this work' asks for, after 4."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Its pointing word needs the realization in 5, and it leads to the example in 2."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It narrows 1 into the claim the rest depends on."
+    }
+  ],
+  "check": "Read 1542: a broad claim, what the inquiry starts from, the early task of recording it, a model case; whole without 3.",
+  "sure": "sure",
+  "doubt": null
+}

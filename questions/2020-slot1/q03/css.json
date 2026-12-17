@@ -1,0 +1,29 @@
+{
+  "asks": "The order of four sentences on how to find the meaning of old San folktales.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The four sentences: a problem of reading the tales, a method to meet it, what the method shows, and the role of good shamans."
+  },
+  "entry_point": "The sentence that names a difficulty can only open; the one offering a way to meet it follows.",
+  "ways": [
+    "opener, then the chain",
+    "problem, method, finding"
+  ],
+  "traps": [
+    {
+      "choice": "1342",
+      "why_tempting": "Sentence 3 opens on what selected tales show, which can seem to follow the problem directly."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "1342",
+      "closeness": "near"
+    }
+  }
+}

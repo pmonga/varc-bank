@@ -1,0 +1,58 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "build the chain, find the spare",
+      "steps": [
+        "4 frames the topic: speech marked free whites, yet slavery could not silence the enslaved.",
+        "1 says talk was the commonest way the enslaved resisted; 2 says their words stayed everywhere even under violence.",
+        "5 closes with the masters' fear of that talk.",
+        "3, on the speech customs of the lands the enslaved came from, is a step to the past that none of the others needs: 3 is out."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test each for its link",
+      "steps": [
+        "2 needs 'their' to point to the enslaved in 1 or 4; 5 needs talk already in view.",
+        "1 and 4 both speak of the enslaved using speech under bondage.",
+        "3 is about their home societies before bondage; drop it and nothing breaks: 3."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It names talk as the main means of resistance, the paragraph's core claim."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Its pointing word ties it to the enslaved, and it presses the point that their speech could not be stopped."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It frames the whole: speech as a mark of white freedom set against the slaves' talk that could not be silenced."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It gives the owners' fear of slave talk, the close the others build toward."
+    }
+  ],
+  "check": "Read 4, 1, 2, 5: a frame, the main claim, its strength, the masters' fear; it is whole without 3.",
+  "sure": "sure",
+  "doubt": null
+}

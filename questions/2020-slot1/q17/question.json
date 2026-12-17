@@ -1,0 +1,30 @@
+{
+  "id": "2020-s1-q17",
+  "year": 2020,
+  "slot": 1,
+  "number": 17,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author believes that the new ruling class of politicians betrayed the principles of the French Revolution, but does not specify in what way. In the context of the passage, which statement below is the likeliest explanation of that betrayal?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The new ruling class was constituted mainly of anarchists who were against the destructive impact of the Revolution on the market."
+    },
+    {
+      "id": "2",
+      "text": "The anarchists did not want a new ruling class, but were not politically strong enough to stop them."
+    },
+    {
+      "id": "3",
+      "text": "The new ruling class struck a deal with the old ruling class to share power between them."
+    },
+    {
+      "id": "4",
+      "text": "The new ruling class rode to power on the strength of the workers’ revolutionary anger, but then turned to oppress that very class."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s1-p3",
+  "from": "past_papers/read/cracku/2020/slot1/varc/q017.json"
+}

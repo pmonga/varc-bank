@@ -1,0 +1,53 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "go to the last paragraph",
+      "steps": [
+        "Paragraph 6: the American individualists stress protecting one's autonomy, which they share with liberals, and differ by distrust of capitalism and stress on mutualism.",
+        "Choice 1: both put autonomy first, but the former also stress mutual dependence.",
+        "Keep 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike the unsupported",
+      "steps": [
+        "Choice 2 gives the anarchists a people's state, against their rejection of the state.",
+        "Choice 3 has them argue for capitalism, which they mistrust.",
+        "Choice 4 grounds both in altruism and calls the market mystical, neither in the passage.",
+        "Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Anarchists oppose any central authority; a people's state is not theirs."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "They had an absolute mistrust of capitalism, not a case for it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Neither altruism as a base nor a mystical market appears in the passage."
+    }
+  ],
+  "check": "Autonomy is the shared ground (paragraph 1 places anarchism as liberalism carried to its end), and mutualism the difference named in paragraph 6.",
+  "sure": "sure",
+  "doubt": null
+}

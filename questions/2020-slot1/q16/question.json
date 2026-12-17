@@ -1,0 +1,30 @@
+{
+  "id": "2020-s1-q16",
+  "year": 2020,
+  "slot": 1,
+  "number": 16,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author makes all of the following arguments in the passage, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The failure of the French Revolution was because of its betrayal by the new class of politicians who emerged from it."
+    },
+    {
+      "id": "2",
+      "text": "For anarchists, the state is the enemy because all states apply violence and terror to maintain their control."
+    },
+    {
+      "id": "3",
+      "text": "Individualist anarchism is actually constituted of many streams, all of which focus on the autonomy of the individual."
+    },
+    {
+      "id": "4",
+      "text": "The popular perception of anarchism as espousing lawlessness and violence comes from a mainstream mistrust of collectivism."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s1-p3",
+  "from": "past_papers/read/cracku/2020/slot1/varc/q016.json"
+}

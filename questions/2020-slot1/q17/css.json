@@ -1,0 +1,38 @@
+{
+  "asks": "The likeliest way in which the new rulers betrayed the revolution.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "Paragraph 2 gives the revolution's end in terror and a new elite; paragraph 3 says the new rulers rebuilt central power and turned force on the people who had risen."
+  },
+  "entry_point": "Go to paragraph 3 and ask whom the new rulers turned on.",
+  "ways": [
+    "go to the betrayal",
+    "strike the unsupported"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It names anarchists and the revolution, words from the passage."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It sounds like a fair reading of the anarchists' place in history."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "A new rich elite in paragraph 2 hints at power shared with the rich."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "far"
+    }
+  }
+}

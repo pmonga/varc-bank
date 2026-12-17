@@ -1,0 +1,30 @@
+{
+  "id": "2020-s1-q05",
+  "year": 2020,
+  "slot": 1,
+  "number": 5,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "“Take any noun, put it with any verb, and you have a sentence. It never fails. Rocks explode. Jane transmits. Mountains float.” None of the following statements can be seen as similar EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Take any vegetable, put some spices in it, and you have a dish"
+    },
+    {
+      "id": "2",
+      "text": "Take an apple tree, plant it in a field, and you have an orchard."
+    },
+    {
+      "id": "3",
+      "text": "A group of nouns arranged in a row becomes a sentence."
+    },
+    {
+      "id": "4",
+      "text": "A collection of people with the same sports equipment is a sports team."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s1-p1",
+  "from": "past_papers/read/cracku/2020/slot1/varc/q005.json"
+}

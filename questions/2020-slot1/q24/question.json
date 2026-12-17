@@ -1,0 +1,30 @@
+{
+  "id": "2020-s1-q24",
+  "year": 2020,
+  "slot": 1,
+  "number": 24,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following best sums up the overall history of transformation of male northern elephant seal calls?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Owing to migrations in the aftermath of near species extinction, the average call pulse rates in the recolonised breeding locations exhibited a gradual increase until they matched the tempo at the founding colony."
+    },
+    {
+      "id": "2",
+      "text": "The calls have transformed from exhibiting simple composition, less individual variety, and great regional variety to complex composition, great individual variety, and less regional variety."
+    },
+    {
+      "id": "3",
+      "text": "Owing to migrations in the aftermath of near species extinction, the calls have transformed from exhibiting complex composition, less individual variety, and great regional variety to simple composition, less individual variety, and great regional variety."
+    },
+    {
+      "id": "4",
+      "text": "The calls have transformed from exhibiting simple composition, great individual variety, and less regional variety to complex composition, less individual variety, and great regional variety."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s1-p4",
+  "from": "past_papers/read/cracku/2020/slot1/varc/q024.json"
+}

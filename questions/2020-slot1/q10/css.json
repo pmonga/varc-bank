@@ -1,0 +1,37 @@
+{
+  "asks": "What the author does not mean by calling cloth steady and stable as money.",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "Paragraph 3 lists cloth's strengths: wide supply, light weight for big sums, a fixed bolt size and steadier values than coins."
+  },
+  "entry_point": "Find the two words in paragraph 3 and see what each is said of.",
+  "ways": [
+    "go to the words and their neighbours",
+    "strike what is shown"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Quality is not named, so it seems a candidate for the exception."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "A reader may think steady refers to value, not size."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The two words are not used of supply, so a close reader may pick it."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "very near"
+    }
+  }
+}
