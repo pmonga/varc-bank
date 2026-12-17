@@ -794,3 +794,13 @@ One short entry for each round, newest last.
 - Ran in my copy on `7b71a57`: types pass; `npm test` 227 pass (same count); `check.ts` 0; `check-copy.ts` 0 (only trivially here: no kept key pages on my box; the report gives 1 -> 0 in the agent's copy); `check-records --solved` 0 for all 24 papers.
 - No note sent: the queue holds four behind the running one.
 - Queue: 0083 (running), 0084, 0085, 0086, 0087.
+
+## Round 69 — Fri 18 Dec 2026, 02:07–02:12 IST
+
+- New: report on 0083, merged as `ee50ed3`. Agent on 0084 (since 02:03). No new owner entry.
+- **Merge reviewed: `ee50ed3` (0083, the 2iim key of 2017-2 read into records and compared). Sound.** Only the 34 metadata files of 2017-2 (key block), the 2017-2 key file (answers and match scores only), its compare file, BANK_STATUS. No script, test, config, package, passages, study, raw or protected change; raw-keys tracked 0; no request.
+- Ran in my copy on `ee50ed3`: types pass; `npm test` 227 pass; `check.ts` 0; `check-copy.ts` 0 (trivially here); `check-records --solved` 0 for all 24 papers.
+- My count: 566 validated, 599 agree, 36 differ (4 sure, 32 not sure), 7 no key. Matches the report.
+- 2017-2: 29 agree, 5 differ (q01, q11 not sure; q13, q18, q28 sure). Three sure answers differing in one paper is above our usual rate; 0085 reads them again, and I will read them with care.
+- No note sent: three queued behind the running one.
+- Queue: 0084 (running), 0085, 0086, 0087.

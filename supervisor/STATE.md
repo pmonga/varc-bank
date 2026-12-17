@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 02:12 IST, round 69.
+
+- **Head of `main` last reviewed:** `ee50ed3` (0083, the 2iim key of 2017-2 read into records and compared). **Sound.**
+  - Diff from `7b71a57`: the 34 `questions/2017-slot2/q*/metadata.json` (key block only), `past_papers/keys/2017-slot2.json` (fields: source, official, questions{key, matched, why_none}; nothing of the site's words), `checks/2017-slot2/key-compare.json`, BANK_STATUS. No script, test, config, package, passages, study, raw or protected change. raw-keys tracked 0. No request.
+  - Ran in my copy on `ee50ed3`: types 0; 227 tests; check.ts 0; check-copy 0 (trivially: no raw-keys here); check-records --solved 0 for all 24 papers.
+  - My count (`node ~/scratch-varc/r33/count.js`): validated 566 (491 sure, 75 not sure); agree 599 (sure 497, not sure 102); differ 36 (sure 4, not sure 32); no key 7. Matches the report.
+  - 2017-2: 29 agree (24 sure, 5 not sure: q10 q23 q25 q30 q32, validated as entry 5 rules); differ q01, q11 (not sure orders), **q13, q18, q28 (sure)**. 3 of 27 sure differ: above the 1 in 20 rate; none of the three was in my round-65 read. q02 keyed on a tied choice by the exact-words rule (margin 0.087); agrees with ours.
+- **Queue (round 69):** 0084 (running since 02:03 IST: 2017-1 differs), 0085 (2017-2 differs), 0086 (the lists proposal), 0087 (`docs/For_the_reader.md`).
+- **On 0084:** as 0075 (5 folders: 2017-1 q07 q08 q19 q20 q30; pairs file only for a persuaded order; read all 5 answer first with `~/scratch-varc/r48/showp.sh <bank> <paper> <q>`). **On 0085:** same, for 2017-2 q01 q11 q13 q18 q28; read the three sure ones with care: if two careful readers would not agree on more than one in ten of the paper, stop and say so (handbook 9).
+- **On 0086:** diff only `scripts/bank/lists.ts`, tests, `study/` (3 new md + counts.json), BANK_STATUS; no questions/passages/checks/past_papers change; skills.md/knowledge.md unchanged; tests rise; `lists.ts --check` 0; counts.json numbers only (kinds sum 642: my count before 0084/0085 fact-stated 118, inference 112, summary 66, order 63, main-idea 49, odd 48, strengthen-weaken 41, purpose 40, meaning 37, author-agrees 34, place 27, tone 4, assumption 3); eight-words search over study/. Then the proposal to `for-owner.md` "Taken in" for the planning chat to decide (step 5 is theirs).
+- **On 0087:** diff only docs/For_the_reader.md, test(s), BANK_STATUS; page says "validated" may be shown as settled, "solved" not; key not official; re-solved records only a person validates; what a student sees and passages word for word are open (not decided); no site address; test fails before page.
+- **Next notes:** step 6 (learning-note sample) waits on the planning chat's decision of the lists. Also look at the 2025-1 summary question that holds its direction line in `text`. No-key left (7: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21) for a later look or a person. BANK_STATUS double 0039 line (low). Any future fetch note's gate names check-copy.
+- **For a person so far (27):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-1 q21, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27. Persuaded where I lean our old answer (a person's glance): 2018-1 q22, q28.
+- **Open with the owner:** none of mine.
+
+## Earlier rounds
+
+- **Round 68 (02:05 IST):**
 **Written:** Fri 18 Dec 2026, 02:05 IST, round 68.
 
 - **Head of `main` last reviewed:** `7b71a57` (0082, the made-up test stems reworded). **Sound.**
@@ -14,7 +32,6 @@
 - **For a person so far (27):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-1 q21, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27. Persuaded where I lean our old answer (a person's glance): 2018-1 q22, q28.
 - **Open with the owner:** none of mine.
 
-## Earlier rounds
 
 - **Round 67 (01:55 IST):**
 **Written:** Fri 18 Dec 2026, 01:55 IST, round 67 (nothing new: 0081 stopped at start, as expected; state below is round 66's, still true).

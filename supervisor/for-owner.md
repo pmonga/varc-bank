@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 02:12 IST. CAT 2017 slot 2 keyed (note 0083, merged and checked). Every paper now has its key.** All checks pass (227 tests); my count from the files is the same.
+  - 34 questions: 29 agree (all validated), 5 differ (q01, q11 not sure; q13, q18, q28 sure), 0 without a key.
+  - Three "sure" answers differ in this one paper, more than our usual one in twenty. They are read again next (0085); if the paper proves hard to agree on, I stop and say so.
+  - **All 24 papers (642 questions): 599 agree, 36 differ, 7 without a key; 566 validated.** Sure: 497 agree, 4 differ. Not sure: 102 agree, 32 differ.
+  - Next: the differs of 2017-1 (0084 running) and 2017-2 (0085), then the lists proposal (0086) and the page for the product's reader (0087).
+
 - **18 Dec 2026, 01:50 IST. A short hold-up (about ten minutes of stopped notes), mended by note; nothing wrong in the bank.** The key page of CAT 2017 slot 2 came in (note 0077, merged and checked: 3 requests, one host, nothing opened; all checks pass, 227 tests). After it, our check that no eight words of a kept key page sit in our files flagged two of our own made-up test questions: their direction line is written in the usual CAT form, and the new page prints the same form. Nothing of the site's was copied.
   - The agent rightly stopped the next three notes (0078 to 0080) at their start; 0081 will stop too.
   - Sent **0082**: our made-up test lines reworded; the check stays exactly as it is. Then the four notes again as 0083 to 0086 (the 2017-2 key, the two 2017 differs, the lists proposal).
