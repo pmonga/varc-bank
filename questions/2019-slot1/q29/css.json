@@ -3,11 +3,11 @@
   "kind": "purpose-of-part",
   "rests_on": {
     "paragraphs": [
-      6
+      4
     ],
     "in_our_words": "Such residents keep their identity by setting themselves above others and keeping class and race apart, a dark form of attachment to place."
   },
-  "entry_point": "The sentence on the residents in paragraph 6.",
+  "entry_point": "The sentence on the residents in paragraph 4.",
   "ways": [
     "read the example in its sentence",
     "strike out the faults"
@@ -15,7 +15,7 @@
   "traps": [
     {
       "choice": "1",
-      "why_tempting": "It speaks of design, a theme of paragraph 5."
+      "why_tempting": "It speaks of design, a theme of paragraph 3."
     },
     {
       "choice": "2",

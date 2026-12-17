@@ -4,9 +4,9 @@
     {
       "name": "strike out what the passage says helps",
       "steps": [
-        "Paragraph 6: eating keeps the body warm, so choice 1 goes; the cold outer feathers may gain heat from the air by convection, so choice 4 goes.",
-        "Paragraph 2: the thick coat keeps the body warm, so choice 2 goes.",
-        "Paragraph 7: in breeding the birds trek far and the males fast for weeks, so heat lost cannot be made up by eating; of the choices only breeding can cost them heat: choice 3."
+        "Paragraph 3: eating keeps the body warm, so choice 1 goes; the cold outer feathers may gain heat from the air by convection, so choice 4 goes.",
+        "Paragraph 1: the thick coat keeps the body warm, so choice 2 goes.",
+        "Paragraph 4: in breeding the birds trek far and the males fast for weeks, so heat lost cannot be made up by eating; of the choices only breeding can cost them heat: choice 3."
       ],
       "skills": [
         "S-eliminate",
@@ -20,7 +20,7 @@
     {
       "name": "read the last paragraph's reason",
       "steps": [
-        "Paragraph 7 says the demanding breeding cycle is why every bit of warmth counts.",
+        "Paragraph 4 says the demanding breeding cycle is why every bit of warmth counts.",
         "Long walks and a long fast with no food mean the body spends heat it cannot replace.",
         "So the breeding process can be a cause of losing body heat: choice 3."
       ],
@@ -37,15 +37,15 @@
   "wrong": [
     {
       "choice": "1",
-      "why_wrong": "Eating is how the birds keep their warmth, not how they lose it (paragraph 6)."
+      "why_wrong": "Eating is how the birds keep their warmth, not how they lose it (paragraph 3)."
     },
     {
       "choice": "2",
-      "why_wrong": "The feathers insulate the body; the passage gives them no part in heat loss (paragraphs 2 and 6)."
+      "why_wrong": "The feathers insulate the body; the passage gives them no part in heat loss (paragraphs 1 and 3)."
     },
     {
       "choice": "4",
-      "why_wrong": "Here convection brings a little heat back from the air to the feathers (paragraph 6)."
+      "why_wrong": "Here convection brings a little heat back from the air to the feathers (paragraph 3)."
     }
   ],
   "check": "Only choice 3 names something the passage ties to a drain on the birds' warmth; each other choice is shown to keep or bring heat.",

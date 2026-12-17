@@ -10,7 +10,7 @@ import { join, resolve } from "node:path";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { check } from "../scripts/pastpapers/check.js";
 import { loadConfig, paperAddress, run, type Config, type Options, type World } from "../scripts/pastpapers/fetch.js";
-import { passageDirection, readPage } from "../scripts/pastpapers/read.js";
+import { cutPairs, joinCut, passageDirection, readPage } from "../scripts/pastpapers/read.js";
 
 const REPO = resolve(import.meta.dirname, "..");
 const REAL = loadConfig(REPO);
@@ -284,5 +284,66 @@ describe("the direction line out of the passage (note 0005)", () => {
       expect(r.code, what).toBe(1);
       expect(r.problems.join("\n"), what).toMatch(why);
     }
+  });
+});
+
+// ---- note 0055: a paragraph cut mid-sentence by the page is one paragraph; made-up words only ----
+/** A made-up paragraph cut in three by the page: the first two parts end with no sentence end, and the next part begins lower-case. */
+const CUT_A = "Made-up keepers of a cape wrote their logs by lamp light and", CUT_B = "kept them dry in a tin box, as the rules of the", CUT_C = "service asked of them.";
+const DASH_A = "Made-up gulls came in their hundreds every spring—", DASH_B = "indeed in some years in their thousands, to the same cliff.";
+const CUT_HTML = `<p>${CUT_A}<br>${CUT_B}<br>${CUT_C}</p><p>${para(1)}</p><p>${DASH_A}<br>${DASH_B}</p><p>${para(2)}</p>`;
+const CUT_PAGE = page([{ label: "VARC", blocks: [
+  { block: CUT_HTML, qs: [1, 2].map((n) => ({ n, text: `<p>Made-up reading question ${n}?</p>`, choices: four(`r${n}`) })) },
+] }]);
+
+describe("a paragraph cut mid-sentence by the page, joined (note 0055)", () => {
+  it("(a) the reader joins two paragraphs when the first ends with no sentence end and the next begins lower-case; one space, none after a dash", () => {
+    const s = REAL.sources[NAME];
+    const r = readPage(CUT_PAGE, s.read, s.not_open);
+    expect(r.passages[0].text.split("\n")).toEqual([`${CUT_A} ${CUT_B} ${CUT_C}`, para(1), `${DASH_A}${DASH_B}`, para(2)]);
+    expect(r.passages[0].html).toBe(CUT_HTML); // the page's block is kept whole in html
+    expect(joinCut(["made-up one and", "two and", "three.", "Four."])).toEqual({ paragraphs: ["made-up one and two and three.", "Four."], map: [1, 1, 1, 2] });
+  });
+  it("(a) a kept-only run writes the joined text in the passage's read file", async () => {
+    const out = keptFolder([{ slot: 1, html: CUT_PAGE }]), w = noRequests();
+    expect((await run(opts({ out }), w, config())).code).toBe(0);
+    expect(w.asked).toEqual([]);
+    expect(json(join(out, "read", NAME, "2030", "slot1", "passages", "p1.json")).text).toBe(`${CUT_A} ${CUT_B} ${CUT_C}\n${para(1)}\n${DASH_A}${DASH_B}\n${para(2)}`);
+  });
+  it("(b) it does not join after a full stop, a question or exclamation mark, a colon, an ellipsis, or one of them before a closing quote or bracket; nor before a capital", () => {
+    const keep = [
+      ["Made-up line ends here.", "made-up next line."],
+      ["Made-up line asks?", "made-up next line."],
+      ["Made-up line cries!", "made-up next line."],
+      ["Made-up line ends on a colon:", "made-up next line."],
+      ["Made-up line trails off…", "made-up next line."],
+      ["Made-up line trails off. . .", "made-up next line."],
+      ["Made-up line ends in a quote.”", "made-up next line."],
+      ["Made-up line ends in a bracket.)", "made-up next line."],
+      ["Made-up line with no end", "Made-up next line begins with a capital."],
+      ["Made-up line with no end", "“made-up next line begins with a quote.”"],
+    ];
+    for (const ps of keep) {
+      expect(joinCut(ps), ps.join(" | ")).toEqual({ paragraphs: ps, map: [1, 2] });
+      expect(cutPairs(ps.join("\n")), ps.join(" | ")).toEqual([]);
+    }
+    const s = REAL.sources[NAME];
+    const kept = readPage(page([{ label: "VARC", blocks: [{ block: `<p>${para(1)}<br>made-up next line.</p><p>Made-up heading:</p><p>made-up line after a colon.</p>`, qs: [{ n: 1, text: "<p>Made-up?</p>", choices: four("r") }] }] }]), s.read, s.not_open);
+    expect(kept.passages[0].text.split("\n")).toEqual([para(1), "made-up next line.", "Made-up heading:", "made-up line after a colon."]);
+  });
+  it("(c) check.ts ends with 1 on a passage whose text still holds a pair the rule would join, and with 0 once joined", async () => {
+    const out = keptFolder([{ slot: 1, html: CUT_PAGE }]);
+    expect((await run(opts({ out }), noRequests(), config())).code).toBe(0);
+    const cfg = { ...config(), sources: { [NAME]: { ...config().sources[NAME], slots: { default: 1 } } } };
+    const checkIt = (o: string) => check({ out: o, source: NAME, section: "varc", years: [2030], expected: { default: 2 } }, cfg);
+    expect(checkIt(out).problems).toEqual([]);
+    const f = join(out, "read", NAME, "2030", "slot1", "passages", "p1.json");
+    const v = json(f);
+    v.text = [CUT_A, CUT_B, CUT_C, para(1), DASH_A, DASH_B, para(2)].join("\n");
+    writeFileSync(f, JSON.stringify(v));
+    const r = checkIt(out);
+    expect(r.code).toBe(1);
+    expect(r.problems.join("\n")).toMatch(/passage p1\.json: its text holds a paragraph cut mid-sentence, not joined: paragraphs 1\/2, 2\/3, 5\/6/);
+    expect(cutPairs(v.text)).toEqual([1, 2, 5]);
   });
 });

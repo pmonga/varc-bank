@@ -4,7 +4,8 @@
  * section it is in, and the addresses of its pictures. Nothing else on the page is read: not the site's solution, explanation, video,
  * hints, or its own words around the question. A path is a CSS selector; `selector@attr` reads an attribute, `@attr` one of the node
  * itself.
- * Text is read with its paragraphs kept apart (`textOf`): each block, and each <br>, is a line of its own (the bank's note 0001).
+ * Text is read with its paragraphs kept apart (`textOf`): each block, and each <br>, is a line of its own (the bank's note 0001); in a
+ * passage, a paragraph cut mid-sentence by the page is joined again, by a closed rule (`isCut`: the bank's note 0055).
  */
 import { parse, type HTMLElement, type Node } from "node-html-parser";
 
@@ -88,6 +89,29 @@ export function passageDirection(text: string, list: string[] | undefined): { di
   return { direction: lines.slice(0, k).join("\n"), rest: lines.slice(k).join("\n") };
 }
 
+/** A sentence's end at the end of a line: `.`, `?`, `!`, `:` or `…`, with any closing quotes or brackets after it (note 0055). */
+const SENTENCE_END = /[.?!:…]["'”’)\]»}]*$/u;
+/** Whether two paragraphs in a row are one paragraph cut mid-sentence by the page (the bank's note 0055), by a closed rule: the first
+ * ends with no sentence end, and the second begins with a lower-case letter. Never by what a sentence means. */
+export const isCut = (first: string, second: string): boolean => !SENTENCE_END.test(first.trimEnd()) && /^\p{Ll}/u.test(second);
+/** Paragraphs with each cut joined: one space between the parts, none after a dash. `map[i]` is the joined paragraph number (from 1)
+ * that the paragraph i + 1 of the list given went into. */
+export function joinCut(paragraphs: string[]): { paragraphs: string[]; map: number[] } {
+  const out: string[] = [], map: number[] = [];
+  for (const x of paragraphs) {
+    const last = out.length - 1;
+    if (last >= 0 && isCut(out[last], x)) out[last] = /[-‐‑–—]$/u.test(out[last]) ? out[last] + x : `${out[last]} ${x}`;
+    else out.push(x);
+    map.push(out.length);
+  }
+  return { paragraphs: out, map };
+}
+/** The pairs of a text's paragraphs (its lines) that the rule would join: the number of the first of each pair, from 1. */
+export function cutPairs(text: string): number[] {
+  const lines = text.split("\n");
+  return lines.slice(1).flatMap((x, i) => isCut(lines[i], x) ? [i + 1] : []);
+}
+
 export function readPage(html: string, p: ReadPaths, gate: Gate): ReadPage {
   const d = parse(html);
   const gated = gate.marks.some((m) => d.querySelector(m) !== null);
@@ -113,7 +137,9 @@ export function readPage(html: string, p: ReadPaths, gate: Gate): ReadPage {
       else if (matches(p.direction, text)) current = { passage: null, direction: text, section: undefined };
       else {
         const { direction, rest } = passageDirection(text, p.passage_direction);
-        passages.push({ index: passages.length + 1, direction, text: rest, html: n.innerHTML, pictures: pics(n, p.picture) });
+        // a paragraph cut mid-sentence by the page is one paragraph (note 0055); html keeps the block as the page has it
+        const joined = joinCut(rest.split("\n")).paragraphs.join("\n");
+        passages.push({ index: passages.length + 1, direction, text: joined, html: n.innerHTML, pictures: pics(n, p.picture) });
         current = { passage: passages.length, direction: null, section: undefined };
       }
       continue;
