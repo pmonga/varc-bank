@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which summary best holds the core of a passage on a speech illusion.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Most of the passage describes the dubbing and the third sound heard; the end says why it matters."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Say in a line what the illusion is and why it matters; then test which choice holds the more of it.",
+  "ways": [
+    "say the core, then match",
+    "strike out the summaries that add or twist"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Sight winning over sound sounds like the illusion."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It holds the passage's last and weightiest sentence."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Mismatch between sight and sound is the passage's setup."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "very near"
     }
   }
 }

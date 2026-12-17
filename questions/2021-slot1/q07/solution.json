@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find today's cases in the passage, then match",
+      "steps": [
+        "The fourth paragraph names where moral selling is used now: food, fairly traded clothes, eco travel.",
+        "Each sells a purchase as doing good.",
+        "Sustainably farmed food is food sold as virtuous: choice 1."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "ask which purchase is sold as a good deed",
+      "steps": [
+        "Health supplements sell a benefit to the buyer, not a virtue.",
+        "Travel to unspoiled places sells beauty, not a good cause.",
+        "Ergonomic goods sell comfort.",
+        "Only sustainable farming sells the buyer a sense of doing right."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Health products sell a benefit to the buyer's body; no moral claim is made for buying them."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Going to unspoiled places is sold for its beauty, not as good conduct; eco travel would be, but this choice does not say so."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Products shaped for comfort sell use, not virtue."
+    }
+  ],
+  "check": "The idea the passage names is consumption joined to virtue; sustainable farming is the one choice sold as being good for the world.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,19 +1,33 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on warming and planting trees.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "A problem, a common response to it, the reason for the response, and what undoes it."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The sentence with two pointing words needs both nouns named before it; only one sentence names them both.",
+  "ways": [
+    "opener, then the chain of pointers",
+    "fix the pair, then place the rest"
+  ],
+  "traps": [
+    {
+      "choice": "2134",
+      "why_tempting": "Trees are named in 1, so 3's pointer seems to have its noun."
+    },
+    {
+      "choice": "1432",
+      "why_tempting": "1 reads like a topic sentence on its own."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2134",
+      "closeness": "near"
     }
   }
 }

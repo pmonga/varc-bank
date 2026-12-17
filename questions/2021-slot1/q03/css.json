@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which imagined worldview is nearest to how the Maya saw persons.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "Personhood switched on by needs and social part, never drawn from a human owner, and held alongside a thing's own nature."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Hold the second paragraph's two grounds, needs and community, and test each choice's reason against them.",
+  "ways": [
+    "list the marks of the Maya view, then match",
+    "strike out the human-centred grounds"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Calling weapons sacred person-objects sounds like the Maya faced tools."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Persons that are also robots echoes the both-at-once idea."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It names bodily needs and person-objects, both from the passage."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

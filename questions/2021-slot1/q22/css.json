@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which claim cannot be drawn from the cuttlefish experiment.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "Results show waiting and distraction; the last paragraph says social living and self-control are often linked but the link is untested."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Turn the stem around and look for the absolute claim.",
+  "ways": [
+    "turn the stem, then find the overreach",
+    "tick off what the experiment does show"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Like children may seem too broad a likeness."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Choice seems to read a mind into the animal."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The passage hedges with as if."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "far"
     }
   }
 }

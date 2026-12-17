@@ -1,8 +1,60 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "4",
+  "ways": [
+    {
+      "name": "build the paragraph the links allow",
+      "steps": [
+        "2 opens: space is open to all, but its law, made for states, fits commerce badly.",
+        "5 names the issue now: private firms after profit.",
+        "1 gives the gap: who owns mined resources is unclear, and a market is coming.",
+        "3 says national laws are only a first step, binding only a country's own firms: 2, 5, 1, 3; 4 is left out."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "test each sentence for its thread",
+      "steps": [
+        "The thread is law that does not yet fit private mining in space.",
+        "2, 5, 1 and 3 each add to that gap: old law, new actors, unclear ownership, weak national fixes.",
+        "4 turns to a quarrel between powers over one country's authority.",
+        "So 4 is the odd one."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It states the legal gap over mined resources that the national laws in 3 try to fill."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It opens the topic: space open to all, and law made for states."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It shows the national laws are a weak first step, the end of the thread on the gap in law."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It names what is at issue now, private firms seeking profit, which the gap concerns."
+    }
+  ],
+  "check": "Read 2, 5, 1, 3: topic and old law, the new issue, the open question, the partial fix; each step is about the gap, none about a dispute between nations.",
+  "sure": "not sure",
+  "doubt": "The rival is 1. 4 follows 3 closely, as it criticises the same national law, so 2, 5, 3, 4 also reads as a whole, with the market for minerals in 1 as a side point. Our answer rests on 4 turning to a dispute between powers, while 1 is the plain statement of the legal gap the rest is about."
 }

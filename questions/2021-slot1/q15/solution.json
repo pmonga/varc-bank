@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2341",
+  "ways": [
+    {
+      "name": "opener, then the chain of pointers",
+      "steps": [
+        "2 opens: it names who found what, in which fish.",
+        "3 begins with they, the biologists, and names the cells studied, once thought unable to regrow.",
+        "4's their means those cells, and its however limits the finding: it must follow 3.",
+        "1 widens to other species: such full regrowth is not proven there: 2341."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "fix the pairs, then place the rest",
+      "steps": [
+        "3's they needs the biologists of 2: 2 then 3.",
+        "4's their needs the cells of 3, close by: 3 then 4.",
+        "1, about other species, is left to close: 2341."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2314",
+      "why_wrong": "Placing 1 between 3 and 4 leaves 4's their pointing at other species instead of the cells."
+    },
+    {
+      "choice": "2134",
+      "why_wrong": "1 breaks the link between 2's biologists and 3's they."
+    }
+  ],
+  "check": "Read 2341 through: the finding, what was studied, the limit on it, and how it compares with other species; each pointer has its noun just before it.",
+  "sure": "sure",
   "doubt": null
 }

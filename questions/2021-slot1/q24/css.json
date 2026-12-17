@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which summary best holds the core of a passage on foreign peacekeepers.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Peacekeepers live apart, partly with reason, are resented, and would do better working from the ground up with communities."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Say the problem, its partial excuse and the remedy; find the choice that keeps all three.",
+  "ways": [
+    "say the core, then match",
+    "strike out what adds or narrows"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Local understanding is the heart of the remedy."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It says it is time for change, like the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It holds the vivid detail of posh lifestyles and local dislike."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

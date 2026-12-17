@@ -1,8 +1,56 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "name each paragraph's key idea, in order",
+      "steps": [
+        "First paragraph: More's utopia and the safety it buys.",
+        "Second: the tradition after him, where sameness wins.",
+        "Third: utopia's kinship with dystopia, limited by real communities of consent.",
+        "Utopia, security, homogeneity, intentional community: choice 1."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "test each choice's order and its last word",
+      "steps": [
+        "Choice 2 puts utopia after its own traits, and ends on dystopia, which the passage limits.",
+        "Choice 3 ends on coercion, which the passage ends by denying.",
+        "Choice 4 puts dystopia before utopia, against the run.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It begins with a trait of utopia before utopia itself and stops at dystopia, missing the closing turn to communities of consent."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It ends on coercion, while the passage ends on harmony that needs no force."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It puts dystopia before utopia, the reverse of how the passage moves."
+    }
+  ],
+  "check": "The four words of choice 1 match the four steps of the passage in the order they come.",
+  "sure": "sure",
   "doubt": null
 }

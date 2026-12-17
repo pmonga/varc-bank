@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What, by the review's account of the book, makes tea unlike other goods sold on morals.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "The end of the fourth paragraph: tea is a world apart because its sellers may truly have advanced civilisation and community."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Find the turn in the fourth paragraph that sets tea apart.",
+  "ways": [
+    "go to where tea is set apart",
+    "strike out what is not the difference"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Interest groups are a theme of the review."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The first paragraph stresses the wide range of groups."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Tea's spread worldwide is a theme of the last paragraph."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

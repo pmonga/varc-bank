@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "go to where tea is set apart",
+      "steps": [
+        "The fourth paragraph sets tea apart from other morally sold goods.",
+        "What sets it apart: its sellers not only gave buyers a sense of virtue but may really have helped civilisation and community.",
+        "That is a real good effect on society: choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out what is not the difference",
+      "steps": [
+        "Government groups are not the point of contrast.",
+        "Many groups did push tea, but the passage does not say that makes it unlike others.",
+        "A universal reach is not the stated difference.",
+        "The real effect on society is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The review does not single out government groups, nor make them the mark of difference."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Many groups did push tea, but that is not given as what makes it unlike other moral goods."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "A broad market is not what the review says sets tea apart."
+    }
+  ],
+  "check": "The paragraph's turn word introduces the contrast, and what follows it is that tea's marketing arguably did real good; choice 1 says that.",
+  "sure": "sure",
   "doubt": null
 }

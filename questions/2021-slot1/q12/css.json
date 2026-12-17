@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which argument the passage does not make.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "Each paragraph makes one of the three true claims; the first paragraph's line on More's day is the one twisted."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Turn the stem into a hunt for the one twisted claim, and test the first choice against its line first.",
+  "ways": [
+    "turn the stem, then test each against its line",
+    "tick off the three that are made"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Homogeneity and stability are not the passage's words for the communities."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Sinful or criminal is not quite the passage's word."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The word only makes it sound too strong."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

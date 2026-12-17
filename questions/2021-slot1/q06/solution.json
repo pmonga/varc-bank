@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2143",
+  "ways": [
+    {
+      "name": "opener, then the chain of pointers",
+      "steps": [
+        "2 opens: it states the problem, warming beyond two degrees.",
+        "1 gives a common answer to that problem: plant more trees.",
+        "4 gives the reason trees help: they take in carbon.",
+        "3 needs both trees and carbon named before it, as it points to them: it closes: 2143."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "fix the pair, then place the rest",
+      "steps": [
+        "3 points to trees and to the carbon they hold; 4 names both: 4 then 3.",
+        "4 gives a cause, and needs the claim it explains, which is 1: 1 then 4.",
+        "1 is a response, so the problem in 2 comes first: 2143."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2134",
+      "why_wrong": "3's pointer to what burning releases has nothing to point to until 4 names carbon."
+    },
+    {
+      "choice": "1432",
+      "why_wrong": "A response cannot come before the problem it answers."
+    }
+  ],
+  "check": "Read 2143 through: problem, popular answer, why the answer works, and what happens when the trees burn; every pointer has its noun before it.",
+  "sure": "sure",
   "doubt": null
 }

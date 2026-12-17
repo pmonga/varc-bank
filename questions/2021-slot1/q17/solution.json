@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "1",
+  "ways": [
+    {
+      "name": "say the core, then match",
+      "steps": [
+        "The core: a sound heard with a mismatched mouth movement is perceived as a third sound; this is the named illusion, much repeated and studied because it shows the senses merging.",
+        "Choice 1 states what the illusion is and names it.",
+        "Choice 3 states its fame and meaning but not what happens; 1 holds more of the core."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out the summaries that add or twist",
+      "steps": [
+        "Choice 2 brings in poor sound quality, which the passage does not mention.",
+        "Choice 4 calls the joining imperfect and the sound confusing, the reverse of a smooth merged percept.",
+        "Choice 3 leaves out what the effect is.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Poor sound quality is never mentioned; the sound alone was heard well."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It gives the effect's name and meaning but not what the effect is, which is most of the passage."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It says the joining fails, while the passage says sight and sound merge into one percept."
+    }
+  ],
+  "check": "A reader given only choice 1 knows what the illusion is and its name; given only 3, they know only that some effect was repeated.",
+  "sure": "not sure",
+  "doubt": "The rival is 3. The passage's last sentence says why the effect matters, as a striking case of the senses merging, and 3 keeps that point and the many repeats, which may be the essence a setter wants. Our answer rests on 1 holding the effect itself, the body of the passage, while 3 holds only its fame; 1 also says an entirely different message, a little more than a different consonant."
 }

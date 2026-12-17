@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What extra twist the burner example adds to the Maya view of personhood.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "The third paragraph shows objects that are persons yet keep their use and their material, then adds a burner that is also counted as a tree."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Find what the paragraph said just before the example; the example adds one more category to it.",
+  "ways": [
+    "read the example in its place",
+    "strike out the choices the paragraph does not allow"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The phrase about added complexity can read as a turn against what came before."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It shares nearly all its words with the answer, and a tree is a living thing unlike clay."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The tree is called sacred, which invites a reading about the holy."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

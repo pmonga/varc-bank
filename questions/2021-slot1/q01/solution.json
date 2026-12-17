@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the example's job, then the choice that breaks it",
+      "steps": [
+        "The phone example is there to show that a thing's personhood, for the Maya, did not come from its tie to a human owner or user.",
+        "A fact breaks that job only if it makes personhood depend on humans.",
+        "Choice 4 makes the person-objects persons because they serve humans: the very tie the example rules out."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out what leaves the point standing",
+      "steps": [
+        "Choice 1 is about the tree, not about humans; the point survives.",
+        "Choice 2 removes the aside about talking objects but not the claim that persons were not tied to people.",
+        "Choice 3 shows objects acting as persons, which fits the passage.",
+        "Only 4 is left, and it reverses the point."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It changes the burner's second category, a point about mixed categories, and says nothing on whether personhood came from humans."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It contradicts a side remark, but the example's purpose, that personhood was not drawn from a human owner, still stands."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Objects talking with humans as fellow characters agrees with the passage; it does not touch the example's point."
+    }
+  ],
+  "check": "Put 4 against the first paragraph: if usefulness to people made a thing a person, the Maya answer to the phone question would be yes, not no. So 4 alone undoes the example.",
+  "sure": "sure",
   "doubt": null
 }

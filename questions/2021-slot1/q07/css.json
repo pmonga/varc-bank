@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which present-day marketing joins buying with virtue as tea's did.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      4
+    ],
+    "in_our_words": "The theme is selling a purchase as a moral good; today this is seen in food, fairly traded clothes and eco travel."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Hold the idea of a purchase sold as a good act, and test each choice for a moral claim.",
+  "ways": [
+    "find today's cases in the passage, then match",
+    "ask which purchase is sold as a good deed"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Tea was sold for health, among other things."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It sounds like eco travel, which the passage names."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Designed for people's good sounds like a benefit, a near cousin of virtue."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

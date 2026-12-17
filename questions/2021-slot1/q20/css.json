@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of four stated differences between the two tests is not one.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "The second paragraph sets out both tests; the third gives the cuttlefish results, with no word on survival."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Turn the stem into a search for the difference the passage does not back.",
+  "ways": [
+    "turn the stem, then find the false difference",
+    "tick off the true differences"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is so plain that it may seem too obvious to be a point."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Symbolic means of communication is grander than the passage's training on shapes."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Longer time span is loose, as the cuttlefish trials also ran over rounds."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

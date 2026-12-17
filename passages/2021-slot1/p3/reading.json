@@ -1,6 +1,25 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Whether utopia, the ideal society of More and his followers, is close kin to dystopia.",
+  "kind_of_writing": "A scholarly argument in the history of ideas, drawing on utopian texts and their critics.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Lists the curbs life in More's Utopia imposes; says people of his day, given plenty and safety, might have found them fair, but readers now see a loss of privacy and variety, so the safety comes at a cost and looks dystopian."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Backs this with the later tradition: utopias that make wrongdoing nearly impossible by curbing passions, wealth, power, sex and family, so people grow alike and sameness wins over the individual; this model ruled early modern utopias and lasts into the last century."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "States the working hypothesis that utopia and dystopia are closer than thought, perhaps twins, but rejects the stronger claim that every utopia turns dystopian, pointing to many real communities where people join the group by consent and live in harmony without force."
+    }
+  ],
+  "tone": "Measured and scholarly; critical of utopian sameness yet careful to limit its own claim."
 }

@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which trait fits a utopian society as the passage presents it.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "Utopia gives safety at the price of privacy, variety and constant openness to view; later utopias curb power and keep people alike."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Hold the first paragraph's price of safety and look for it in a choice.",
+  "ways": [
+    "list the passage's marks of utopia, then match",
+    "strike out what the passage reverses"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Freedom sounds like what an ideal society offers."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Merit sounds fair and so ideal."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It uses the passage's word homogeneity."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "far"
     }
   }
 }

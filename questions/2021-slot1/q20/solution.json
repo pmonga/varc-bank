@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "turn the stem, then find the false difference",
+      "steps": [
+        "Three are real differences between the tests; find the one that is not.",
+        "The children's test linked waiting to later success; the cuttlefish test links waiting to nothing about survival.",
+        "So choice 2 is not a real difference: choice 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "tick off the true differences",
+      "steps": [
+        "Children against cuttlefish: true.",
+        "Words told to the children; shapes taught to the cuttlefish: true.",
+        "A wait of minutes and a follow-up over years against a wait of about two minutes: true.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Children took the first test and cuttlefish the second; that is a real difference."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The children were told the rule; the cuttlefish were trained on shapes, since they could not be told."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "A wait of a quarter hour and a long follow-up set against a wait of about two minutes is a real difference."
+    }
+  ],
+  "check": "Nothing in the second or third paragraph links the cuttlefish's waiting to their survival; the second half of choice 2 is not there.",
+  "sure": "sure",
   "doubt": null
 }

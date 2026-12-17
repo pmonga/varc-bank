@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which fact about the Maya would defeat what the phone example is meant to show.",
+  "kind": "strengthen-weaken",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The first paragraph asks whether a phone is a person because it is tied to its owner, and answers that for the Maya personhood was not drawn from a human."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Name what the phone example is for before reading the choices; then look for the choice that makes personhood come from people.",
+  "ways": [
+    "find the example's job, then the choice that breaks it",
+    "strike out what leaves the point standing"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It names a detail of the passage and changes it, so it looks like it disturbs the passage."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It denies a fact the phone aside mentions, so it seems to strike at the example itself."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Talking objects recall the phone that likes to talk to other phones."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

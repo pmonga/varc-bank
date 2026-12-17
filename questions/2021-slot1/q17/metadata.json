@@ -2,7 +2,7 @@
   "id": "2021-s1-q17",
   "section": "VARC",
   "area": "VA",
-  "kind": null,
+  "kind": "summary",
   "source": {
     "exam": "CAT",
     "year": 2021,
@@ -17,8 +17,15 @@
     "official": false,
     "agrees_with_ours": null
   },
-  "status": "draft",
-  "review": [],
+  "status": "solved",
+  "review": [
+    {
+      "by": "agent",
+      "note": "0029",
+      "what": "first blind solve",
+      "on": "2026-12-17"
+    }
+  ],
   "made": "taken as it is",
   "created": "2026-12-17",
   "updated": "2026-12-17",

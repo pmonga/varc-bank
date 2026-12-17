@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "In which setup the cuttlefish's waiting would show self-control.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "Foods ranked by preference; shapes mean now, later or never; waiting for the favourite when a lesser food is free is the test."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Fix the two parts of the test: something lesser now, the favourite later; find the setup with both.",
+  "ways": [
+    "say what self-control is in the test, then match",
+    "strike out the setups that test nothing"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It repeats the control setup of the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It has a triangle and a wait of a minute, as the test does."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It has a triangle and a wait under a minute."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

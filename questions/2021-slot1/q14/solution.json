@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "4",
+  "ways": [
+    {
+      "name": "turn the stem, then find the claim with no ground",
+      "steps": [
+        "Three can be drawn from the passage; find the one that cannot.",
+        "The passage speaks of utopian writing but also of thousands of real communities; it never says utopias are imagined people and customs in imagined worlds.",
+        "Choice 4 adds what the passage does not give."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "tick off the three with a ground",
+      "steps": [
+        "Choice 1: the third paragraph's working hypothesis, kinship like twins.",
+        "Choice 2: the first paragraph: bearable to people of More's day, dystopian to readers now.",
+        "Choice 3: the second paragraph's sameness in the tradition.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The third paragraph takes this as its starting hypothesis, so it can be drawn from the passage."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The first paragraph shows the same curbs bearable to More's readers and dystopian to us, a change of view."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The second paragraph says sameness of look and outlook marks much utopian writing."
+    }
+  ],
+  "check": "Search the passage for imagined worlds and imagined people: there is literary utopia, but nothing says utopias live only in writing, and the third paragraph speaks of real ones.",
+  "sure": "not sure",
+  "doubt": "The rival is 1. The passage offers kinship as a hypothesis and says the two might be twins; a strict reader may hold that a hedged hypothesis cannot be stated as a fact drawn from the text, and so pick 1. Our answer rests on 4 adding a whole new claim about imagined worlds, while 1 restates the author's own working position."
 }

@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which group the review does not name as a promoter of tea.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "The second paragraph lists the groups that pushed tea for their own ends."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Go straight to the list of interest groups and tick each choice off.",
+  "ways": [
+    "go to the list of groups",
+    "strike out the ones named"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Duty-free is not the passage's word, so it may seem new."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The word lobby is not used for the temperance movement."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The passage speaks of factory owners, not factories."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "far"
     }
   }
 }

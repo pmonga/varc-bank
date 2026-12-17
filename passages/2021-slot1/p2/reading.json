@@ -1,6 +1,37 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "A review of a history of tea that traces how the drink was sold as a moral good by many groups, not only by traders.",
+  "kind_of_writing": "A book review that summarises the book, praises its balance, and ends on the reviewer's own experience.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Names the book and its theme: tea's rise rested on joining what one buys with being good, done by many groups; the book follows the idea of tea more than its trade."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Lists the groups that pushed tea: the movement against drink, manufacturers wanting free trade, factory owners wanting sober workers, missionaries, and wartime service."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Turns to selling to the buyer, the part closest to trade debates now: fears over foreign tea and fake tea led to selling a supply line from Indian gardens, and buyers were told they joined a noble cause."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Praises the book as free of politics, notes that histories of goods and moral selling are now common, and sets tea apart: its sellers may truly have helped civilisation and community."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "The reviewer's own cups of tea in many lands, each an offer of friendship that became real; so tea's sellers did serve human dialogue."
+    }
+  ],
+  "tone": "Approving and warm; even-handed about markets and empire, personal at the close."
 }

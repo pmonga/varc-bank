@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which fact would leave the levelling force of the Maya view untouched.",
+  "kind": "strengthen-weaken",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      3
+    ],
+    "in_our_words": "Humans are not more important persons but one kind among many, and boundaries between kinds are porous."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Turn the stem around: three choices pull persons toward humans or shut beings out; find the one that does neither.",
+  "ways": [
+    "say what levelling needs, then test each",
+    "turn the stem, then strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Animals close to people sound like natural persons, so it seems to fit."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It still grants personhood to objects and plants, which looks like the Maya view."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The stone tool and the burner are the passage's own examples."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

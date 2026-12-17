@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "turn the stem, then find the overreach",
+      "steps": [
+        "Find the claim the experiment does not support.",
+        "The experiment shows a solitary animal with self-control; it cannot show that intelligence needs social life, and if anything it points the other way.",
+        "Choice 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "tick off what the experiment does show",
+      "steps": [
+        "Choice 1: cuttlefish waited, as children did: shown.",
+        "Choice 3: they ranked foods and chose: shown.",
+        "Choice 4: they turned away to distract themselves: shown.",
+        "Choice 2 is left, and its word impossible is too strong."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Cuttlefish held off for a better food, as the children held off."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The early trials ranked their foods, and in the test they chose to wait for the favourite."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "They sometimes turned away from the nearer food, as if to distract themselves."
+    }
+  ],
+  "check": "The last paragraph leaves the link to social life an open question; an absolute claim that intelligence needs it cannot be drawn from the experiment.",
+  "sure": "sure",
   "doubt": null
 }

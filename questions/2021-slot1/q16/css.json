@@ -1,19 +1,41 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of five sentences on fake academic journals does not belong.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences name the fake journals, list their claims, sum up their look, and reveal the truth; one turns to victims worldwide."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Chain the pointers they and thus from the opener; the sentence the chain does not need is the odd one.",
+  "ways": [
+    "build the paragraph the links allow",
+    "test each sentence for a place"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It names one country while the others do not."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It also opens with but, like 5."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Its thus can seem to lack a clear antecedent."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is a long list of claims that could stand anywhere."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

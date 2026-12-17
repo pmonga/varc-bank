@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "say the findings, then find the fit",
+      "steps": [
+        "The findings: cuttlefish waited for a better food, as the delay grew, up to a little over two minutes.",
+        "Waiting longer than a hundred seconds is in line with that and adds to it.",
+        "Choice 3."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out what clashes",
+      "steps": [
+        "Liking both foods the same would make the waiting mean nothing.",
+        "Living in large groups contradicts the passage's solitary cuttlefish.",
+        "Not telling shapes apart would undo the training the test needs.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "If both foods were liked the same, waiting would show no self-control; it undercuts the finding."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The passage says cuttlefish live alone; this contradicts it rather than adding to it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The test rests on the cuttlefish reading the shapes; this would void it."
+    }
+  ],
+  "check": "The third paragraph's longest wait was well past a hundred seconds; choice 3 agrees with the finding and adds to its weight.",
+  "sure": "sure",
   "doubt": null
 }

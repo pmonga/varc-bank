@@ -1,0 +1,52 @@
+{
+  "q05": {
+    "pairs": [
+      [
+        "4",
+        "3"
+      ],
+      [
+        "3",
+        "1"
+      ],
+      [
+        "1",
+        "2"
+      ]
+    ],
+    "first": "4",
+    "way": "opener, then the chain of pointers"
+  },
+  "q06": {
+    "pairs": [
+      [
+        "2",
+        "1"
+      ],
+      [
+        "1",
+        "4"
+      ],
+      [
+        "4",
+        "3"
+      ]
+    ],
+    "first": "2",
+    "way": "opener, then the chain of pointers"
+  },
+  "q15": {
+    "pairs": [
+      [
+        "2",
+        "3"
+      ],
+      [
+        "3",
+        "4"
+      ]
+    ],
+    "first": "2",
+    "way": "opener, then the chain of pointers"
+  }
+}
