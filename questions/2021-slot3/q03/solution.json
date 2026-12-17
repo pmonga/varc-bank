@@ -49,6 +49,6 @@
     }
   ],
   "check": "Only 3 asserts sameness; the passage's comparison runs one way and in fact implies the atomic clock is better.",
-  "sure": "sure",
-  "doubt": null
+  "sure": "not sure",
+  "doubt": "Listed for a person. Ours, choice 3: the third paragraph says only that a wasteful old clock is not more precise than an atomic one, and the fourth names atomic clocks as near the limits of accuracy; nowhere does the author argue the two are equal, so 3 is the claim not made. The key's, choice 2: the first paragraph makes the price of accuracy the ordered energy poured in and turned into entropy, with heat the way that entropy spreads; and its clock's accuracy is the regularity of its ticks, not of a measurement; so 2 misnames what is paid and for what. This is a choice that says a little other than the passage, a case to weigh."
 }

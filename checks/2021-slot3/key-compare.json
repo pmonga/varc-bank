@@ -21,7 +21,7 @@
     {
       "id": "2021-s3-q03",
       "ours": "3",
-      "sure": "sure",
+      "sure": "not sure",
       "key": "2",
       "result": "differ"
     },
@@ -179,15 +179,15 @@
     "differ": 1,
     "no_key": 0,
     "sure": {
-      "questions": 21,
+      "questions": 20,
       "agree": 20,
-      "differ": 1,
+      "differ": 0,
       "no_key": 0
     },
     "not_sure": {
-      "questions": 3,
+      "questions": 4,
       "agree": 3,
-      "differ": 0,
+      "differ": 1,
       "no_key": 0
     },
     "first_site": {
