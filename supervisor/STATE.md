@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 02:18 IST, round 70.
+
+- **Head of `main` last reviewed:** `caf4585` (0084, the 5 differs of 2017-1 read again with the key known). **Sound.**
+  - Diff from `ee50ed3`: the 5 folders 2017-1 q07 q08 q19 q20 q30 (metadata review line + version; solution; css only for q08, q20), `checks/2017-slot1/key-compare.json`, BANK_STATUS. No script, test, config, package, passages, study, raw, order-pairs or protected change. No request; no key page opened.
+  - Ran in my copy on `caf4585`: types 0; 227 tests; check.ts 0; check-copy 0 (trivially here); check-records --solved 0 for all 24 papers.
+  - My count: differ 34 (sure 3: 2017-2 q13 q18 q28; rest not sure), no key 7. Matches the report (36 - 2 persuaded).
+  - Answers: q07 2 (kept), q19 23145 (kept), q30 51423 (kept, sure -> not sure), q08 5 -> 1, q20 1 -> 2. Each persuaded one names what the first solve missed (q08: sentence 5 is the frame tying air to water; q20: paragraphs 2 and 4 correct a belief, not an explanation). Entry 5's guard met.
+  - **My read, answer first, all 5:** q07 I pick 2 (as ours; choice 3's causal chain is wrong): not persuaded right. q08 I reach 1: persuaded right. q19 I pick 23145 (as ours; 3 cannot open on "reconfirm"): right. q20 I reach 2: right. **q30 I lean the key, 54123** (4's seven of 101 positives -> 1's "did not spread with such intensity" is the tight link): not persuaded is allowed, listed for a person; a person's glance should know I lean the key. 0 to change.
+  - Low: q30 css still names the first solve's rivals (report says so; note asked css mended only where persuaded). Leave until a person settles it.
+- **Queue (round 70):** 0085 (running since 02:11 IST: 2017-2 differs), 0086 (the lists proposal), 0087 (`docs/For_the_reader.md`).
+- **On 0085:** as 0084, for 2017-2 q01 q11 q13 q18 q28; read the three sure ones (q13 q18 q28) with care, answer first with `~/scratch-varc/r48/showp.sh <bank> <paper> <q>`; if two careful readers would not agree on more than one in ten of the paper, stop and say so (handbook 9). Count with `node ~/scratch-varc/r33/count.js ~/dev/varc-bank`.
+- **On 0086:** diff only `scripts/bank/lists.ts`, tests, `study/` (3 new md + counts.json), BANK_STATUS; no questions/passages/checks/past_papers change; skills.md/knowledge.md unchanged; tests rise; `lists.ts --check` 0; counts.json numbers only (kinds sum 642: my count before 0084/0085 fact-stated 118, inference 112, summary 66, order 63, main-idea 49, odd 48, strengthen-weaken 41, purpose 40, meaning 37, author-agrees 34, place 27, tone 4, assumption 3; 0084 changed answers, not kinds); eight-words search over study/. Then the proposal to `for-owner.md` "Taken in" for the planning chat to decide (step 5 is theirs).
+- **On 0087:** diff only docs/For_the_reader.md, test(s), BANK_STATUS; page says "validated" may be shown as settled, "solved" not; key not official; re-solved records only a person validates; what a student sees and passages word for word are open (not decided); no site address; test fails before page.
+- **Next notes:** step 6 (learning-note sample) waits on the planning chat's decision of the lists (after 0086). After 0087 the agent may stand idle until then: say so in for-owner when 0086 lands. Also look at the 2025-1 summary question that holds its direction line in `text`. No-key left (7: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21) for a later look or a person. BANK_STATUS double 0039 line (low). Any future fetch note's gate names check-copy.
+- **For a person so far (30):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-1 q21, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key). Persuaded where I lean our old answer (a person's glance): 2018-1 q22, q28.
+- **Open with the owner:** none of mine.
+
+## Earlier rounds
+
+- **Round 69 (02:12 IST):**
 **Written:** Fri 18 Dec 2026, 02:12 IST, round 69.
 
 - **Head of `main` last reviewed:** `ee50ed3` (0083, the 2iim key of 2017-2 read into records and compared). **Sound.**
@@ -14,8 +34,6 @@
 - **Next notes:** step 6 (learning-note sample) waits on the planning chat's decision of the lists. Also look at the 2025-1 summary question that holds its direction line in `text`. No-key left (7: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21) for a later look or a person. BANK_STATUS double 0039 line (low). Any future fetch note's gate names check-copy.
 - **For a person so far (27):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-1 q21, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27. Persuaded where I lean our old answer (a person's glance): 2018-1 q22, q28.
 - **Open with the owner:** none of mine.
-
-## Earlier rounds
 
 - **Round 68 (02:05 IST):**
 **Written:** Fri 18 Dec 2026, 02:05 IST, round 68.

@@ -804,3 +804,14 @@ One short entry for each round, newest last.
 - 2017-2: 29 agree, 5 differ (q01, q11 not sure; q13, q18, q28 sure). Three sure answers differing in one paper is above our usual rate; 0085 reads them again, and I will read them with care.
 - No note sent: three queued behind the running one.
 - Queue: 0084 (running), 0085, 0086, 0087.
+
+## Round 70 — Fri 18 Dec 2026, 02:15–02:18 IST
+
+- New: report on 0084, merged as `caf4585`. Agent on 0085 (since 02:11). No new owner entry.
+- **Merge reviewed: `caf4585` (0084, the 5 differs of 2017-1 read again). Sound.** Only the 5 folders (q07 q08 q19 q20 q30), the 2017-1 compare file, BANK_STATUS. No script, test, config, package, passages, study, raw or protected change; no request; no key page or explanation opened (report).
+- Ran in my copy on `caf4585`: types pass; `npm test` 227 pass; `check.ts` 0; `check-copy.ts` 0 (trivially here); `check-records --solved` 0 for all 24 papers.
+- My count: 34 differ (3 sure, all 2017-2), 7 no key. Matches the report.
+- Outcome: q08 (5 -> 1) and q20 (1 -> 2) persuaded, each naming what the first solve missed; q07, q19, q30 not persuaded, "not sure", both cases written, listed for a person (q30 was "sure").
+- **My read, answer first, all 5 (rule: every question of the note):** I reach the record's answer on q07, q08, q19, q20. On q30 I lean the key's order; not persuaded is allowed and it goes to a person, noted. 0 to change.
+- No note sent: two queued behind the running one.
+- Queue: 0085 (running), 0086, 0087.

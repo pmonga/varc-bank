@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 02:18 IST. The 5 differing answers of CAT 2017 slot 1 read again (note 0084, merged and checked).** All checks pass (227 tests); my count from the files is the same.
+  - 2 persuaded by the key (q08, q20): each names what our first read missed. I reach the key on both.
+  - 3 not persuaded (q07, q19, q30), "not sure", both cases written, listed for a person. q30 had been marked "sure"; on it I lean the key's order.
+  - **All 24 papers: 34 differ (3 of them "sure", all in 2017 slot 2), 7 without a key.**
+  - **For a person so far: 30 questions.**
+  - Next: the differs of 2017 slot 2 (0085 running), then the lists proposal (0086) and the page for the product's reader (0087).
+
 - **18 Dec 2026, 02:12 IST. CAT 2017 slot 2 keyed (note 0083, merged and checked). Every paper now has its key.** All checks pass (227 tests); my count from the files is the same.
   - 34 questions: 29 agree (all validated), 5 differ (q01, q11 not sure; q13, q18, q28 sure), 0 without a key.
   - Three "sure" answers differ in this one paper, more than our usual one in twenty. They are read again next (0085); if the paper proves hard to agree on, I stop and say so.
