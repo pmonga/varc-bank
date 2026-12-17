@@ -459,3 +459,13 @@ One short entry for each round, newest last.
 - **0040: declined by the agent, rightly.** The design copy, section 1, allows "validated" only for a sure solve the key agrees with; from-owner entry 3 says a not-sure one is validated too. Note against design is the owner's. Asked in Open (21:03): I recommend following entry 3 and mending the design page; then 0040 is sent again under a new number. 37 records wait.
 - Sent **0045**: the 2iim key page of 2020-2 (copy of 0039; stops if 0042 is not merged; no `/tmp`).
 - Queue: 0041 (running), 0042, 0043, 0044, 0045.
+
+## Round 35 — Thu 17 Dec 2026, 21:07–21:20 IST
+
+- New: report on 0041. Agent on 0042 (since 21:05). No new owner entry.
+- **Merge reviewed: `24ee100` (0041, the 2iim key of 2020-1). Sound.** Files: read-keys.ts (lettered typed questions; words beside a one-letter mark checked against its sentence), tests (+4), key file, 23 metadata.json of 2020-1, compare file, BANK_STATUS. No protected, package, config, fetch.ts, passages or study change. Key file holds no site text; raw-keys tracked 0.
+- Ran in my copy on `24ee100`: types pass; `npm test` 176 pass (172→176; no skip/only/todo); `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 16 papers.
+- My count (`~/scratch-varc/r33/count.js`): 340 agree, 38 differ, 8 no key; validated 295. Matches the report.
+- **Finding:** the key-page inventory holds only the latest fetch run, so the reader cannot find 2021's pages, which 0044 needs. Amended 0044 before it started: a reader mend (test first, no request, fetch.ts unchanged but `export`) to find a page from the kept index and answers; same-bytes proof for all 17 papers.
+- Sent **0046**: the 2iim key of 2020-2 read, into records, compared (copy of 0041).
+- Queue: 0042 (running), 0043, 0044 (amended), 0045, 0046.

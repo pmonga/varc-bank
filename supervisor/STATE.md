@@ -1,8 +1,19 @@
 # The supervisor's state
 
-**Written:** Thu 17 Dec 2026, 21:05 IST, round 34.
+**Written:** Thu 17 Dec 2026, 21:20 IST, round 35.
 
-- **Head of `main` last reviewed:** `0c0330b` (unchanged this round; 0039's report now read: sound. 3 requests, one host, all 200, 24 of 80 across runs, raw-keys tracked 0, no page opened. Slip: `npm ci` output to `/tmp` (own file, deleted) — **the agent's third `/tmp` slip** (0016, 0026, 0039); 0045 says scratch never in `/tmp`; watch).
+- **Head of `main` last reviewed:** `24ee100` (0041, key of 2020-1). **Sound.** Files: read-keys.ts (mend: lettered sentences A., B. and a lettered typed mark, only on a question with no choices; words beside a one-letter mark must match the sentence it names, words beside an order → no key), tests (keys.test.ts +4, keys_made_up.ts), key file 2020-slot1, 23 metadata.json of 2020-1, compare file, BANK_STATUS. No protected, package, config, fetch.ts, .gitignore, passages or study change. Key file: 2iim, official false, only why_none strings >4 words. raw-keys tracked 0.
+  - Ran in my copy on `24ee100`: types; 176 tests; check.ts 0; check-copy 0; `check-records --paper <y>-<s> --solved` 0 for all 16 papers (form is `2020-1`, not `2020-slot1`).
+  - **My count** (`node ~/scratch-varc/r33/count.js ~/dev/varc-bank`): validated 295; not-sure agree 43; sure agree re-solved 2; differ 38 (17 sure, 21 not sure); no 2iim key 8 (2020-1 q21 weak, q23, q24 tied; the 5 tied of 2021). Matches the report.
+  - 2020-1 differs: q01 (ours 1, key 4, sure; first site 4 too), q12 (ours 3, key 4, not sure). My round-31 lean was to the key on q01.
+- **Finding (round 35): `raw-keys/inventory.json` holds only the latest fetch run's rows** (fetch.ts writes it whole each run). So read-keys can no longer find the pages of 0026/0034 runs. **0044 needs them** (the 5 tied are in 2021). **I amended 0044 before it started** ("Added in round 35"): reader mend, test first, finds a paper's page from the kept index + kept answers when the inventory has no row; no request; fetch.ts unchanged but for the word `export`; same-bytes proof for all 17 papers; report item 8. **On 0044 merge look for:** read-keys + tests only in code; fetch.ts diff at most `export`; every non-tied key entry same bytes; report item 8.
+- **Sent round 35: 0046** key of 2020-2 read + into records + compared (copy of 0041; stops if 0042 or 0045 not merged; `--note 0046`; scratch never /tmp). **On merge look for:** as 0041; only 2020-2's metadata; my count after.
+- **Queue (round 35):** 0042 (running since 21:05 IST), 0043, 0044 (amended), 0045, 0046.
+- **Next notes:** solve 2020-3 after I read 0042 (copy of 0042); resend of 0040 when the planning chat mends the design page; the 33 differs of 2021–2024 when the planning chat says yes; fetch 2020-3 key page after its solve.
+- **Open with the owner (unchanged):** 0040 vs design section 1 (21:03); the 33 differs re-read (20:58); explanations fetch (recommend no). from-owner.md unchanged since 19:33 IST.
+
+## Earlier rounds
+
 - **Round 34: 0040 NOT DONE, rightly.** The design copy, section 1 (line 24), says "validated" only when the key agrees with a SURE solve or a person settled it; from-owner entry 3 says not-sure + agree is "Validated". The agent obeys the design page. **Owner's (handbook 10: note vs design).** In `for-owner.md` Open, 21:03: I recommend entry 3 and the design page mended; then resend 0040 under a new number. 0040 is used up. 37 records wait (40 after 0041). **0041 rule:** "if 0040 is not merged, go on by the program on main, say so" — fine.
 - **Sent round 34: 0045** fetch 2iim page of 2020-2 (copy of 0039; stops if 0042 not merged; ≤ 3 requests; scratch never /tmp). **On merge look for:** only BANK_STATUS; raw-keys tracked 0; across runs ≤ 27 of 80.
 - **Queue (round 34):** 0041 (running), 0042, 0043, 0044, 0045.
