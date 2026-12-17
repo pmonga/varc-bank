@@ -424,8 +424,13 @@ describe("the assumption kind and the rule for validated (note 0007)", () => {
       const a = keyed(); mark(a, 2, status); fails(a, 2);
       const b = keyed(); mark(b, 5, status); fails(b, 5);
     });
-    it(`(d${status === "active" ? ", g" : ""}) ${status}: not sure, with a key that agrees, fails`, () => {
-      const root = keyed(); notSure(root, 1); mark(root, 1, status); fails(root, 1);
+    it(`(d${status === "active" ? ", g" : ""}) ${status}: not sure, with a key that agrees, passes, its doubt kept; not sure with no key, or a key that disagrees, fails (note 0053)`, () => {
+      const root = keyed(); notSure(root, 1); mark(root, 1, status);
+      const r = run(root, true);
+      expect(r.problems).toEqual([]);
+      expect(r.code).toBe(0);
+      const a = keyed(); notSure(a, 2); mark(a, 2, status); fails(a, 2);
+      const b = keyed(); notSure(b, 5); mark(b, 5, status); fails(b, 5);
     });
     it(`(e${status === "active" ? ", g" : ""}) ${status}: not sure, settled by a person, passes (with or without a key)`, () => {
       const root = keyed();
