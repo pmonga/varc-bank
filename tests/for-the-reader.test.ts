@@ -1,0 +1,109 @@
+/**
+ * The page for the build's reader, docs/For_the_reader.md, kept whole (the bank's note 0087). The test walks every record of every
+ * kind in the bank (questions/, passages/, checks/, past_papers/keys/), collects every field path that occurs, and fails if a path is
+ * not named, in backticks, in the page's section for that kind of file. It checks names only, not what the page says of them.
+ *
+ * A path: field names joined by ".", "[]" for the items of a list (`ways[].skills`, `[].id` for a file that is a list). Where an
+ * object's keys are ids, not field names, the key is written as a placeholder: `<id>` in a key file's `questions`, `<qNN>` at the top
+ * of order-pairs.json, `<n>` in key-compare.json's `spread.ours` and `spread.key`. No text of a past paper is in this file.
+ */
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import { join } from "node:path";
+import { describe, expect, it } from "vitest";
+
+const ROOT = join(import.meta.dirname, "..");
+const PAGE = join(ROOT, "docs", "For_the_reader.md");
+
+/** Each kind of file, by its name; the heading of its section on the page holds `heading`. `maps` names the paths whose keys are ids. */
+export const KINDS: Record<string, { heading: string; maps: Record<string, string> }> = {
+  "question.json": { heading: "`question.json`", maps: {} },
+  "solution.json": { heading: "`solution.json`", maps: {} },
+  "css.json": { heading: "`css.json`", maps: {} },
+  "metadata.json": { heading: "`metadata.json`", maps: {} },
+  "passage.json": { heading: "`passage.json`", maps: {} },
+  "reading.json": { heading: "`reading.json`", maps: {} },
+  "keys": { heading: "`past_papers/keys/<year>-slot<slot>.json`", maps: { questions: "<id>" } },
+  "compare.json": { heading: "`compare.json`", maps: {} },
+  "key-compare.json": { heading: "`key-compare.json`", maps: { "spread.ours": "<n>", "spread.key": "<n>" } },
+  "order-pairs.json": { heading: "`order-pairs.json`", maps: { "": "<qNN>" } },
+  "second-solve.json": { heading: "`second-solve.json`", maps: {} },
+};
+
+/** Every field path of a JSON value. */
+export function paths(v: unknown, maps: Record<string, string> = {}, at = "", out = new Set<string>()): Set<string> {
+  if (Array.isArray(v)) { for (const x of v) paths(x, maps, `${at}[]`, out); return out; }
+  if (v && typeof v === "object") {
+    const holder = maps[at];
+    for (const [k, x] of Object.entries(v)) {
+      const p = `${at ? `${at}.` : ""}${holder ?? k}`;
+      out.add(p);
+      paths(x, maps, p, out);
+    }
+  }
+  return out;
+}
+
+/** The kind of a file of the bank, or null for a file the test does not know. */
+function kindOf(rel: string): string | null {
+  if (/^past_papers\/keys\/\d{4}-slot\d\.json$/.test(rel)) return "keys";
+  const name = rel.split("/").pop()!;
+  return name in KINDS && !/^past_papers\//.test(rel) ? name : null;
+}
+
+/** Every file under the four folders of records, by its path from the root. */
+function files(): string[] {
+  const out: string[] = [];
+  const visit = (d: string, rel: string): void => {
+    if (!existsSync(d)) return;
+    for (const f of readdirSync(d).sort()) {
+      const x = join(d, f), r = `${rel}/${f}`;
+      if (statSync(x).isDirectory()) visit(x, r); else out.push(r);
+    }
+  };
+  for (const d of ["questions", "passages", "checks", "past_papers/keys"]) visit(join(ROOT, d), d);
+  return out;
+}
+
+/** The page's sections: each "### " heading with the backticked names in the lines under it, up to the next heading. */
+function sections(page: string): { heading: string; named: Set<string> }[] {
+  const out: { heading: string; named: Set<string> }[] = [];
+  for (const line of page.split("\n")) {
+    if (/^#{1,3} /.test(line)) { out.push({ heading: line, named: new Set() }); continue; }
+    if (!out.length) continue;
+    for (const m of line.matchAll(/`([^`]+)`/g)) out[out.length - 1].named.add(m[1]);
+  }
+  return out;
+}
+
+describe("the paths walker", () => {
+  it("names nested fields by path, list items by [], and id keys by their placeholder", () => {
+    const made = { a: 1, b: { c: null, d: [{ e: "x", f: [1] }] }, m: { "made-1": { key: "1" }, "made-2": { key: null } } };
+    expect([...paths(made, { m: "<id>" })].sort()).toEqual(["a", "b", "b.c", "b.d", "b.d[].e", "b.d[].f", "m", "m.<id>", "m.<id>.key"]);
+    expect([...paths([{ id: "x" }, { id: "y", why: "z" }])].sort()).toEqual(["[].id", "[].why"]);
+    expect([...paths({ q01: { pairs: [["1", "2"]] } }, { "": "<qNN>" })].sort()).toEqual(["<qNN>", "<qNN>.pairs"]);
+  });
+});
+
+describe("docs/For_the_reader.md names every field of every record", () => {
+  it("knows every file of the records, and every path of each kind is named in its section", () => {
+    const all = files();
+    const unknown = all.filter((f) => kindOf(f) === null);
+    expect(unknown, "files of a kind the test does not know (add the kind here and to the page)").toEqual([]);
+    const byKind = new Map<string, Set<string>>();
+    for (const f of all) {
+      const k = kindOf(f)!;
+      const set = byKind.get(k) ?? new Set<string>();
+      paths(JSON.parse(readFileSync(join(ROOT, f), "utf8")), KINDS[k].maps, "", set);
+      byKind.set(k, set);
+    }
+    expect(existsSync(PAGE), "docs/For_the_reader.md is not there").toBe(true);
+    const secs = sections(readFileSync(PAGE, "utf8"));
+    const missing: string[] = [];
+    for (const [k, set] of [...byKind].sort()) {
+      const sec = secs.find((s) => s.heading.includes(KINDS[k].heading));
+      if (!sec) { missing.push(`${k}: no section headed ${KINDS[k].heading}`); continue; }
+      for (const p of [...set].sort()) if (!sec.named.has(p)) missing.push(`${k}: ${p}`);
+    }
+    expect(missing).toEqual([]);
+  });
+});
