@@ -181,3 +181,97 @@ describe("the 2iim key into each record, and validated by code (note 0036)", () 
     expect(snapshot(root)).toEqual(before);
   });
 });
+
+/**
+ * The proofs of note 0043: after a re-solve, key.ts sets agrees_with_ours itself; the guard lets by only a stale agrees_with_ours.
+ * q03 is the order question: the made-up solve answers 2413. A re-solve here writes a new answer, adds the review entry
+ * "re-solved after the key was read", and raises version, as a person or an agent re-solving does; agrees_with_ours is left as it was.
+ */
+describe("the key follows a re-solved answer (note 0043)", () => {
+  const reSolve = (root: string, n: number, answer: string) => {
+    edit(Q(root, n, "solution.json"), (s) => { s.answer = answer; });
+    edit(Q(root, n, "metadata.json"), (m) => { m.review.push({ by: "agent", note: "0099", what: RESOLVED, on: "2099-06-01" }); m.updated = "2099-06-01"; m.version += 1; });
+  };
+  const rest = (x: any) => { const { key: _k, updated: _u, version: _v, ...o } = x; return o; };
+
+  it("(a) re-solved to the key's answer while agrees_with_ours is still false: the program sets it true, status stays solved, no review entry added", () => {
+    const root = paper();
+    expect(fill(root).code).toBe(0);
+    expect(meta(root, 3).key.agrees_with_ours).toBe(false);
+    reSolve(root, 3, "2431");
+    const before = meta(root, 3);
+    const r = fill(root);
+    expect(r.problems).toEqual([]);
+    expect(r.code).toBe(0);
+    const m = meta(root, 3);
+    expect(m.key).toEqual({ value: "2431", from: "2iim", official: false, agrees_with_ours: true });
+    expect(m.status).toBe("solved");
+    expect(m.review).toEqual(before.review);
+    expect(m.updated).toBe(DAY);
+    expect(m.version).toBe(before.version + 1);
+    expect(rest(m)).toEqual(rest(before));
+    expect(r.counts.re_solved).toBe(1);
+    expect(run(root, true).problems).toEqual([]);
+  });
+
+  it("(b) re-solved away from the key while agrees_with_ours is still true: the program sets it false, status stays solved, no review entry added", () => {
+    const root = paper({ 1: "2", 2: "2", 3: "2413", 4: null, 5: "3" });
+    edit(Q(root, 3, "solution.json"), (s) => { s.sure = "not sure"; s.doubt = "2431 could be read, if the rising comes last"; });
+    expect(fill(root).code).toBe(0);
+    expect(meta(root, 3).key.agrees_with_ours).toBe(true);
+    expect(meta(root, 3).status).toBe("solved");
+    reSolve(root, 3, "2431");
+    const before = meta(root, 3);
+    const r = fill(root);
+    expect(r.problems).toEqual([]);
+    expect(r.code).toBe(0);
+    const m = meta(root, 3);
+    expect(m.key).toEqual({ value: "2413", from: "2iim", official: false, agrees_with_ours: false });
+    expect(m.status).toBe("solved");
+    expect(m.review).toEqual(before.review);
+    expect(m.updated).toBe(DAY);
+    expect(m.version).toBe(before.version + 1);
+    expect(rest(m)).toEqual(rest(before));
+    expect(run(root, true).problems).toEqual([]);
+  });
+
+  it("(c) the command line check still fails a stale agrees_with_ours after a re-solve", () => {
+    const root = paper();
+    expect(fill(root).code).toBe(0);
+    reSolve(root, 3, "2431");
+    fails(root, /q03\/metadata\.json: key\.agrees_with_ours is not what code finds/);
+  });
+
+  it("(d) a key whose value is not what rule 4 makes still stops the program; the guard lets by only a stale agrees_with_ours", () => {
+    const root = paper();
+    expect(fill(root).code).toBe(0);
+    reSolve(root, 3, "2431");
+    edit(Q(root, 3, "metadata.json"), (m) => { m.key.value = "2143"; });
+    const before = snapshot(root);
+    const r = fill(root);
+    expect(r.code).toBe(1);
+    expect(r.problems.some((x) => /q03\/metadata\.json: key\.value/.test(x)), JSON.stringify(r.problems)).toBe(true);
+    expect(snapshot(root)).toEqual(before);
+    // and a from that is not rule 4's
+    const b = paper();
+    expect(fill(b).code).toBe(0);
+    reSolve(b, 3, "2431");
+    edit(Q(b, 3, "metadata.json"), (m) => { m.key.from = "somewhere else"; });
+    const bBefore = snapshot(b);
+    const rb = fill(b);
+    expect(rb.code).toBe(1);
+    expect(rb.problems.some((x) => /q03\/metadata\.json: key\.from/.test(x)), JSON.stringify(rb.problems)).toBe(true);
+    expect(snapshot(b)).toEqual(bBefore);
+  });
+
+  it("(e) after a re-solve, a second run writes the same bytes", () => {
+    const root = paper();
+    expect(fill(root).code).toBe(0);
+    reSolve(root, 3, "2431");
+    expect(fill(root).code).toBe(0);
+    const first = snapshot(root);
+    const r = fillKey({ root, year: YEAR, slot: SLOT, today: "2099-09-09" });
+    expect(r.code).toBe(0);
+    expect(snapshot(root)).toEqual(first);
+  });
+});

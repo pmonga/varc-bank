@@ -53,7 +53,9 @@ const FORBIDDEN_FIELD = /(^|_)(level|time)(_|$)/i;
 
 /** keyBeforeFill is for key.ts's guard only (note 0036), never the command line: a key as key.ts wrote it before note 0036 (the read
  *  file's, from the kept page, agrees_with_ours by code) also passes where a key file now keys the question, since that is what key.ts
- *  is about to mend. Every other check is the same. */
+ *  is about to mend. And (note 0043) a key whose value and from are what rule 4 makes, but whose agrees_with_ours is not what code
+ *  finds from the answer (as after a re-solve), is let by, since key.ts is about to set it; a value or from not rule 4's still fails.
+ *  Without keyBeforeFill (the command line) a stale agrees_with_ours fails. Every other check is the same. */
 export interface CheckOptions extends Paper { solved?: boolean; keyBeforeFill?: boolean }
 export interface CheckResult { code: 0 | 1; problems: string[]; counts: { questions: number; passages: number; tied: number; alone: number; typed: number; filled: number; empty: number } }
 
@@ -489,7 +491,8 @@ function checkMetadata(at: string, m: any, p: Paper, r: ReturnType<typeof readPa
   const w = rule4.key!;
   if (k.value !== w.value) problems.push(`${at}: key.value is not the key rule 4 makes (${w.from === null ? "no key" : `the key from "${w.from}"`})`);
   else if (k.from !== w.from) problems.push(`${at}: key.from is not "${w.from}"`);
-  if (k.agrees_with_ours !== by) problems.push(`${at}: key.agrees_with_ours is not what code finds`);
+  // note 0043: under keyBeforeFill only, a stale agrees_with_ours on rule 4's value and from is let by; key.ts sets it
+  if (k.agrees_with_ours !== by && !(keyBeforeFill && k.value === w.value && k.from === w.from)) problems.push(`${at}: key.agrees_with_ours is not what code finds`);
 }
 
 function main(): void {
