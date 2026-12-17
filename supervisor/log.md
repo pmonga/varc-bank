@@ -730,3 +730,13 @@ One short entry for each round, newest last.
 - 2017-1: 5 differ (q07, q08, q19, q20, q30; q30 sure); 2 no key (q03, q05: what their page shows, not a reader gap). On q08 my round-60 lean was the key's.
 - Sent **0079** (the 5 differs of 2017-1, as 0075).
 - Queue: 0073 (running), 0074, 0075, 0076, 0077, 0078, 0079.
+
+## Round 62 — Fri 18 Dec 2026, 01:06–01:10 IST
+
+- New: report on 0073, merged as `11c51b5`. Agent on 0074 (since 01:03). No new owner entry.
+- **Merge reviewed: `11c51b5` (0073, the 5 differs of 2020 read again). Sound.** Only the 5 question folders, three compare files, BANK_STATUS. No code, test, config, package, passages, study, raw or protected change; no request; no explanation or key page opened.
+- Ran in my copy on `11c51b5`: types pass; `npm test` 227 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 23 papers.
+- My count: 537 validated, 562 agree, 39 differ, 7 no key. 2020: 71 agree, 3 differ, as the report. All 5 stay `solved`, none validated.
+- Read the 5 myself. 2020-1 q01 (persuaded, was sure): I reach the key; the record names the passage's setting aside of old ways. 2020-3 q23 (persuaded): I lean the key mildly; not sure kept. 2020-2 q09 (not persuaded): I lean ours. 2020-1 q12, 2020-2 q15: both cases written. 0 to change. Person list now 22.
+- No note sent: the queue holds six.
+- Queue: 0074 (running), 0075, 0076, 0077, 0078, 0079.
