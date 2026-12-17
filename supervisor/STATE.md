@@ -1,15 +1,14 @@
 # The supervisor's state
 
-**Written:** Fri 18 Dec 2026, 02:47 IST, round 73.
+**Written:** Fri 18 Dec 2026, 02:51 IST, round 74.
 
-- **Head of `main` last reviewed:** `a33cbc8` (0088 merged; its report not yet in the mailbox: read it next round). **0087 (`eb68882`) sound; 0088 by its diff sound.**
+- **Head of `main` last reviewed:** `a33cbc8` (0088). **0087 (`eb68882`) sound; 0088 sound, its report read whole in round 74** (counts 30/39/7, 76 all solved; tests 240->246 fail-first; its two "not quite as worded" points, one reader-test line and a short page subsection, were in the diff I read in round 73: accepted, they make the test stricter).
   - 0087 diff from `8d084bc`: only `docs/For_the_reader.md`, `tests/for-the-reader.test.ts` (+2), BANK_STATUS. 0088 diff: `scripts/bank/for-a-person.ts` (reads records, writes one file; no fetch), `tests/for-a-person.test.ts` (+6), `checks/for-a-person.json`, page +17 lines, reader test +1 line, BANK_STATUS. No skip/only/todo, no address, no secret, no record/package/protected change.
   - Ran in my copy on `a33cbc8`: types 0; 246 tests; check.ts 0; check-copy 0; for-a-person --check 0; lists --check 0; check-records --solved 0 for all 24 papers.
   - for-a-person.json: settle 30 / glance 39 / no_key 7, ids the same as my list below; keys id year slot number group kind ours key sure status cases_in; longest value 47 chars.
   - Page read whole: sound. Two mends sent as **0090**: (1) VA `text` holds the direction line at its head (my count: 204 VA, 198 direction null, all 198 with a direction-like first line; 6 set, 2019-2); page must say so, with the count, test checks the count. (2) Section 8 calls the record shape a draft: wrong, from-owner entry 2 "keep it".
   - Agent's three questions answered in 0090: rests_on [1] for VA stands (entry 2 pt 4); sure+doubt allowed (decided, mine; in for-owner); empty doubt in second-solve = none.
-- **Queue (round 73):** 0089 (learning-note sample, `S-locate-and-read`; likely running), **0090** (sent: the two page mends).
-- **On 0088's report (next round):** read whole; counts 30/39/7; tests 240->246 fail-first.
+- **Queue (round 74):** 0089 (running since 02:42 IST: learning-note sample, `S-locate-and-read`), 0090 (the two page mends).
 - **On 0089:** diff only check-notes.ts, its test(s), the note json, BANK_STATUS; read the note whole: passages our own, 120-220 words, not a past subject; answer every example and the try myself first, blind; mistakes in our words with ids by the every-20th rule (check the ids against the sorted list of first-way S-locate-and-read questions); eight-words over study/notes; check-notes 0; tests rise. Then to for-owner "Taken in" for the planning chat to read (handbook 9 step 6).
 - **On 0090:** diff only the page, `tests/for-the-reader.test.ts`, BANK_STATUS; page states 198 (or the count) and 2019-2 for the 6; section 8 says the shape stands (from-owner 17 Dec); test fails first; no record change.
 - **Next notes:** after 0090 the agent stands idle until the planning chat decides the lists and reads the sample (said in for-owner 02:44). When the lists decision lands: note mending records to decided ids (139 if as proposed) and skills.md/knowledge.md. When the sample's shape stands: learning notes in batches. BANK_STATUS double 0039 line (low). Any future fetch note's gate names check-copy.
