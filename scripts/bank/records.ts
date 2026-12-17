@@ -73,11 +73,24 @@ export function readPaper(p: Paper): ReadPaper {
 export const paragraphsOf = (text: string): string[] => text.split("\n").filter((x) => x.trim() !== "");
 /** Words, by code: each run of letters or digits between spaces that holds a letter or a digit. */
 export const wordCount = (text: string): number => text.split(/\s+/).filter((x) => /[\p{L}\p{N}]/u.test(x)).length;
-/** The sentences of a typed question (to put in order, or the one that does not belong), as the paper gave them: lines that begin "N. ",
- *  or "N . " with a space before the full stop, as one page has it (note 0020). */
+/** The sentences of a typed question (to put in order, or the one that does not belong), as the paper gave them (notes 0020 and 0060).
+ *  A sentence is a line that begins, after any spaces, with a label and then has words: a label is a number of one or two digits, then
+ *  ".", ":" or ")", with or without a space after it (and, as one page has it, with spaces before the mark: "N . "). One case more, by
+ *  name: a line labelled with the lower-case letter l, then ".", ":" or ")", is read as sentence 1, only where no line is labelled 1 and
+ *  a line is labelled 2 (the source's slip for 1). Nothing else: no other letter, no guess by meaning. A label with nothing after it is
+ *  not a sentence. */
 export function sentencesOf(text: string): { number: number; text: string }[] {
+  const lines = text.split("\n");
+  const numbered = lines.map((line) => /^\s*(\d{1,2})\s*[.:)]\s*(.*\S)\s*$/.exec(line));
+  const labels = new Set(numbered.filter((m) => m !== null).map((m) => Number(m![1])));
+  const slip = !labels.has(1) && labels.has(2);
   const out: { number: number; text: string }[] = [];
-  for (const line of text.split("\n")) { const m = /^\s*(\d+)\s*\.\s+(.*\S)\s*$/.exec(line); if (m) out.push({ number: Number(m[1]), text: m[2] }); }
+  lines.forEach((line, i) => {
+    const m = numbered[i];
+    if (m) { out.push({ number: Number(m[1]), text: m[2] }); return; }
+    const l = slip ? /^\s*l[.:)]\s*(.*\S)\s*$/.exec(line) : null;
+    if (l) out.push({ number: 1, text: l[1] });
+  });
   return out;
 }
 
