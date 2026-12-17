@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "check each view against the passage",
+      "steps": [
+        "Turn the stem round: find the view the author would reject.",
+        "Paragraph 5 puts leaded fuel's harm in its waste, but never ties that fuel to carbon gas; the carbon build-up belongs to the industrial age as a whole (paragraph 4).",
+        "Choice 2 merges the two and draws a fine line the author never draws: choice 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "find support for the other three",
+      "steps": [
+        "Choice 3: paragraph 6 says it grows easier for small groups to make advances with global effects.",
+        "Choice 4: paragraph 5 says the fuel's health risk was visible early, so it could have been met sooner.",
+        "Choice 1: paragraph 1 grants harmless or good effects and paragraph 6 warns of global threats ahead.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage grants harmless past effects and warns of global threats to come, so the author could accept it."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 6 says this outright about individuals and small groups."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 5 says the danger was plain in the 1920s, which supports acting sooner."
+    }
+  ],
+  "check": "Choice 2 needs a link between leaded fuel and carbon gases; the passage gives one only for waste of some kind, and puts carbon with industry at large.",
+  "sure": "sure",
   "doubt": null
 }

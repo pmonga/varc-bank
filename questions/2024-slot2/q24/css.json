@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of five sentences on the biology of gender does not belong in the paragraph the rest make.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Sentence 4's pointing phrase ties it to sentence 1; sentences 3 and 5 give the source of the pushback; sentence 2 turns to sexism."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The pointing phrase that opens sentence 4.",
+  "ways": [
+    "build the paragraph by its links",
+    "find the thread and test each sentence"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "Its general statement of unease may seem loose."
+    },
+    {
+      "choice": "1",
+      "why_tempting": "Its blunt claim about all researchers may seem out of tone."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "It may seem to repeat sentence 3."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "far"
     }
   }
 }

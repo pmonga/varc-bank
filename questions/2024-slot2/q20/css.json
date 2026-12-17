@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of four conclusions the passage does not support.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2,
+      6
+    ],
+    "in_our_words": "The first two paragraphs link spice demand to empire and the voyages; the sixth compares spices with metals and new crops; India is a source and a place on maps only."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The turned stem, then each claim matched to a paragraph.",
+  "ways": [
+    "find the unsupported claim",
+    "strike out the supported"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It may look too strong to be supported."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "A reader may think the passage only compares allure, not trade."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Its wording, motivated by, may look stronger than helped to fuel."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "match to a named risk",
+      "steps": [
+        "Paragraph 5 names walking a dog off the lead as one of the two commonest risky acts, and most coyote attacks involve a dog.",
+        "Letting dogs loose where large carnivores are many is choice 4."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out what would lower conflict",
+      "steps": [
+        "Choice 1 manages food waste, which would cut the food link of paragraph 2.",
+        "Choice 2 deals with climate, which would ease scarcity.",
+        "Choice 3 photographs from safe areas, away from the animals.",
+        "Only choice 4 raises the risk."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Keeping waste from wild animals would reduce the food link that the passage blames."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Tackling climate effects would lessen, not raise, the contact the passage fears."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Photographs taken from secured areas keep people apart from the animals."
+    }
+  ],
+  "check": "Paragraph 5 makes the loose dog a leading risk, and the setting of choice 4 makes it worse.",
+  "sure": "sure",
   "doubt": null
 }

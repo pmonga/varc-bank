@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the line that needs it",
+      "steps": [
+        "The line after gap 3 opens on they, who changed and added to what had stood since the year 1000.",
+        "That they cannot be the travellers of 1000; it needs Europeans named just before.",
+        "The new sentence names Europeans and says they did not start the process: it goes in gap 3, which is choice 4."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    },
+    {
+      "name": "strike out the gaps",
+      "steps": [
+        "Gap 1 sits inside the account of Chinese demand and Southeast Asian supply; Europe has not come up.",
+        "Gap 2 is followed by a turn to how 1000 differed from 1492, so a claim about Europeans there leaves they at gap 3 with nothing to point to.",
+        "Gap 4 comes after the line that already needs Europeans named.",
+        "Gap 3 is left: choice 4."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Gap 1 comes within the Asian trade of 1000, before Europe enters, so the sentence would come too soon."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Gap 4 follows the line that already needs Europeans named, so the sentence would arrive too late."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Gap 2 is followed by the contrast of 1000 with 1492 and the travellers of 1000, so the later they would lose its tie to Europeans."
+    }
+  ],
+  "check": "With the sentence in gap 3, the next line's they points to Europeans, and changing what was there since 1000 follows from not having invented it.",
+  "sure": "sure",
   "doubt": null
 }

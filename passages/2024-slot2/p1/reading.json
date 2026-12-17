@@ -1,6 +1,43 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Opening up the data behind academic peer review",
+  "kind_of_writing": "Opinion piece on a practice in research publishing, arguing for a change of norm",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Sets the scene: refereeing takes huge unpaid effort, done for learning or for duty, and publishing rests on it."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Notes that some now post their reviews to win credit, then turns to the larger worth of review data against fraud, waste and bias."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Gives the evidence: a journal's data showed few women and few reviewers from poorer lands, and open data could also expose fake self-reviews."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "States the case of the opponents: secrecy keeps reviews frank, and openness may scare referees off or slow them."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Offers a middle path: share data with outside scholars, or release counts that keep reviewers unnamed."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Concludes: openness will not cure everything and some secrecy is fair, but secrecy should become the exception."
+    }
+  ],
+  "tone": "Measured and persuasive; it grants the other side its point and still presses for openness"
 }

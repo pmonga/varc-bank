@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "ask what the legend explains",
+      "steps": [
+        "Paragraph 5 ties the legend to beliefs about scarcity and high price, and to the black, shrivelled look of the corns.",
+        "Choices 2, 3 and 4 follow from danger and scarcity; heat of taste is never tied to it: choice 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the likely conclusions",
+      "steps": [
+        "Guarded trees make pepper scarce (4) and so dear (2), and make a trip to gather it unwise (3).",
+        "Nothing in the legend speaks of taste.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The paragraph ties the legend to beliefs about price, so hearers would think the cost fair."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Poison snakes on the trees would deter any hearer from going to gather it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The paragraph ties the legend to beliefs about scarcity, so hearers would expect little supply."
+    }
+  ],
+  "check": "The passage links the legend to scarcity, cost and colour, all of which back choices 2, 3 and 4; taste is not among them.",
+  "sure": "sure",
   "doubt": null
 }

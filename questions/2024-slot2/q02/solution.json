@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the reasons in the opening paragraph",
+      "steps": [
+        "Turn the stem round: find the motive for refereeing that the passage does not give.",
+        "Paragraph 1 gives two motives: staying up to date with the field, and duty to the discipline; these are choices 1 and 3.",
+        "Of the two left, posting one's reviews for credit is at least spoken of in paragraph 2, while widening one's sway is never spoken of: choice 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by the text",
+      "steps": [
+        "Choices 1 and 3 match the two motives of paragraph 1: struck.",
+        "Choice 2 matches the claim of credit by posting reviews online in paragraph 2: struck as mentioned.",
+        "Choice 4 has no line behind it: the answer."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 1 names keeping up with the field as one motive."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 2 speaks of scholars sharing their reviews online to get credit for the work."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 1 names a sense of duty to the discipline as one motive."
+    }
+  ],
+  "check": "Of the four, only the wish to widen one's influence has no sentence in the passage at all.",
+  "sure": "not sure",
+  "doubt": "Rival: choice 2. Paragraph 1 lists only two motives for refereeing, and the credit sought in paragraph 2 is a motive for posting reviews, not for doing them; a strict reader may say choice 2 is the motive not listed. Choice 4 is kept because it is mentioned nowhere, while choice 2 at least appears."
 }

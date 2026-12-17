@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which proposal the author would most likely back.",
+  "kind": "author-agrees",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      5,
+      6
+    ],
+    "in_our_words": "The last paragraph says the norm should move from secrecy everywhere to secrecy only where needed; paragraph 5 gives a fallback for hard cases."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The author's closing sentence on what the norm should become.",
+  "ways": [
+    "go to the close",
+    "test each choice against the stance"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It sounds like a sensible reform of reviewing in general."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Paragraph 6 grants that some secrecy is fair, which seems to back anonymity."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Paragraph 5 does suggest releasing figures while keeping reviews hidden."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

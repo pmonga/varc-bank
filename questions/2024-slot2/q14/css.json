@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of five sentences on cultivated meat does not belong in the paragraph the rest make.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The pointing word of sentence 5 ties it to sentence 1; sentences 3 and 4 both speak of approval for people; sentence 2 turns to funding."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The pointing word that opens sentence 5.",
+  "ways": [
+    "build the paragraph by its links",
+    "find the thread and test each sentence"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "It brings in a past government, which may seem a side note."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is a dry fact that may seem to break the speaker's voice."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "Its pointing word may seem to have no clear thing to point to."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

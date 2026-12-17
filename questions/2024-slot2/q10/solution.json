@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "tell the intended use from the side effect",
+      "steps": [
+        "An externality is an effect no one planned.",
+        "Cooling and drying factory air was what air-conditioning was made for (paragraph 2); its side effect was the great move to the hot cities.",
+        "So choice 2 is not listed as an externality."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the listed side effects",
+      "steps": [
+        "Choice 1: the gas build-up is a waste side effect in paragraphs 5 and 6.",
+        "Choice 3: toys leading on to the loom and computing is a side effect in paragraph 3.",
+        "Choice 4: music recording was an unplanned use of the phonograph in paragraph 3.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The build-up of the cooling gas is one of the harmful side effects of paragraphs 5 and 6."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The chain from toys to the loom to computing is given in paragraph 3 as an unplanned result."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Music recording is the larger, unplanned use of the phonograph in paragraph 3."
+    }
+  ],
+  "check": "Paragraph 2 says outright that factory cooling was the purpose, so it cannot be an unplanned effect.",
+  "sure": "sure",
   "doubt": null
 }

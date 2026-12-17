@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of four changes cannot be inferred as a cause of spices losing their allure.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      5
+    ],
+    "in_our_words": "The third paragraph gives spices roles in keeping meat and in medicine by humours; the fifth ties price to believed scarcity; nothing speaks of cooking changing."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The turned stem, then the reasons for demand in paragraph 3.",
+  "ways": [
+    "find a ground for each cause",
+    "strike out the grounded ones"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The passage plays down the spoiled-meat story, so cold storage may seem beside the point."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The passage does not speak of supply rising."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The medicine of humours is never said to have changed."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 5,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "very near"
     }
   }
 }

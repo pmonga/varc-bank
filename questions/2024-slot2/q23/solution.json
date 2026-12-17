@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the line that needs it",
+      "steps": [
+        "The line after gap 2 says it may be a little more complex than that; that needs a bold claim just before.",
+        "The new sentence is such a claim, a bold crowning of late risers: it goes in gap 2, which is choice 4."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out the gaps",
+      "steps": [
+        "Gap 1: after the good news, the paragraph turns to past mockery; the crowning would come before the story is set up, and the later hedge would have nothing just before it.",
+        "Gap 3: after the study is named, the next line asks if it is a stunt, which a crowning does not set up as well.",
+        "Gap 4: after the study is called sound, the next line gives the data; a crowning would interrupt.",
+        "Gap 2 is left: choice 4."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Gap 4 lies between calling the study sound and giving its data; the bold claim would cut that."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Gap 3 follows the study's modest claim, and the next line doubts the study itself, not a bold verdict."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Gap 1 follows the promise of news, but then the hedge after gap 2 would have no bold claim to soften."
+    }
+  ],
+  "check": "With the sentence in gap 2, the last laugh becomes a crowning by science, and the next line's hedge softens it.",
+  "sure": "sure",
   "doubt": null
 }

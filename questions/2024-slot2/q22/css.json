@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of four summaries best keeps the point of a short passage on comedy and freedom.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The speaker says creating needs freedom to build without checking; comedians now check themselves for fear of trouble, which kills creativity."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The closing claim about the death of creativity.",
+  "ways": [
+    "test each summary for its faults",
+    "find the core and match it"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It echoes the speaker's call to build without checking."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It picks up the speaker's point about not checking critically while building."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It ends on death, the speaker's own word."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

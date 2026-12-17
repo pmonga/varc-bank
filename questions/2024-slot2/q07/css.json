@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What follows from the last paragraph about mixed landscapes and conflict.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      7
+    ],
+    "in_our_words": "The last paragraph places conflict in poor rural lands where working land and wild habitat are interspersed, and gives chance as the reason."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The two researchers named in the stem, both in the last paragraph.",
+  "ways": [
+    "go to the last paragraph",
+    "strike out the reversals"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It sounds plausible that empty wilds see fewer people."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It uses the passage's own idea of mixed land."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It brings in farming, which the paragraph mentions."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "far"
     }
   }
 }

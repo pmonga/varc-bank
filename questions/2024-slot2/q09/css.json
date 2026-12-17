@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of four scenarios would most raise the rate of conflict.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "The fifth paragraph names loose dogs among the commonest risky acts and ties most coyote attacks to dogs."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The list of risky acts in the fifth paragraph.",
+  "ways": [
+    "match to a named risk",
+    "strike out what would lower conflict"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It names the food link the passage warns of."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It names climate change, a driver in the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It names photography, which the passage blames for some attacks."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

@@ -1,8 +1,57 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "build the paragraph by its links",
+      "steps": [
+        "Sentence 4 opens on this empirical truth, which needs a claim of fact before it: sentence 1, that no serious researcher holds all nature or all nurture.",
+        "Sentences 3 and 5 give the unease and the political wish behind the pushback in 4.",
+        "Sentence 2 turns to what the biology means for sexism, a separate point: odd one, 2."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    },
+    {
+      "name": "find the thread and test each sentence",
+      "steps": [
+        "The thread: people resist the idea that gender has a biological side, and researchers pay for it.",
+        "Sentences 1, 3, 4 and 5 each bear on that resistance or the fact it resists.",
+        "Sentence 2 is about how to respond to sexism: off the thread."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It is the truth that sentence 4's pointing phrase needs."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It names the discomfort that the political pushback rests on."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It ties the fact of sentence 1 to the pushback, the heart of the paragraph."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It names the political preference behind the discomfort and the pushback."
+    }
+  ],
+  "check": "Read 3, 5, 1, 4: unease, its political root, the fact, and the pushback against those who study it; sentence 2 is not needed.",
+  "sure": "sure",
   "doubt": null
 }

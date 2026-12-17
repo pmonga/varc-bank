@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of four summaries best keeps the point of a short passage on physicists working with other fields.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph moves from findings across fields, to the clash of habits, to the real wish and gains."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The turn on still near the end.",
+  "ways": [
+    "test each summary for its faults",
+    "find the core and match it"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It names mathematical models, which the text does mention."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It names the wish to do new work and to answer questions."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It sounds like a happy ending to the clash."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

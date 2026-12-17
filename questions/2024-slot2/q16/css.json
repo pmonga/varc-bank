@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Where a sentence about Europe and the start of globalization fits in a paragraph on trade around 1000.",
+  "kind": "place-sentence",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The line after gap 3 begins with a pronoun for people who added to an older system, and only the given sentence names them."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The pronoun that opens the line after gap 3.",
+  "ways": [
+    "find the line that needs it",
+    "strike out the gaps"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Gap 1 is at the turn from Asian trade to the routes later used after Columbus."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Gap 4 comes just before the closing claim that globalization had already begun, which the sentence seems to echo."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Gap 2 comes right after the routes still used after Columbus, which a claim about Europe could seem to round off."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

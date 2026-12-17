@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which outcome of a cargo of white peppercorns would be likely.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "The fifth paragraph ends by noting that the burning legend accounts for black corns only."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The last sentence of the fifth paragraph, on colours.",
+  "ways": [
+    "follow the legend's gap",
+    "strike out the unlikely"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Maps of the East are named in paragraph 4."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Price is a theme of paragraph 5."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Exotic is a word the passage uses of the East."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "far"
     }
   }
 }
