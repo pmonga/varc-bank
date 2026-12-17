@@ -527,3 +527,68 @@ describe("the assumption kind and the rule for validated (note 0007)", () => {
     });
   }
 });
+
+describe("each typed order against the pairs its own first way fixes (note 0016)", () => {
+  /** The made-up papers made in a test; each is removed after that test, passed or failed. */
+  const made: string[] = [];
+  afterEach(() => { for (const root of made.splice(0)) rmSync(root, { recursive: true, force: true }); });
+  const FILE = (root: string) => join(root, "checks", `${YEAR}-slot${SLOT}`, "order-pairs.json");
+  /** A solved made-up paper; q03 is the only typed order, with the answer 2413 and the first way "read then test". */
+  const paper = (pairs?: Record<string, unknown>): string => {
+    const root = solved();
+    made.push(root);
+    expect(run(root, true).problems).toEqual([]);
+    if (pairs) { mkdirSync(join(root, "checks", `${YEAR}-slot${SLOT}`), { recursive: true }); wr(FILE(root), pairs); }
+    return root;
+  };
+  const GOOD = { q03: { pairs: [["2", "4"], ["4", "1"], ["1", "3"]], first: "2", way: "read then test" } };
+  const fails = (pairs: Record<string, unknown>, want: RegExp) => {
+    const r = run(paper(pairs), true);
+    expect(r.code).toBe(1);
+    expect(r.problems).toEqual([expect.stringMatching(want)]);
+  };
+
+  it("(a) pairs that fit the answer pass, with and without first", () => {
+    for (const f of [GOOD, { q03: { pairs: [["4", "1"]], way: "read then test" } }]) {
+      const r = run(paper(f), true);
+      expect(r.problems).toEqual([]);
+      expect(r.code).toBe(0);
+    }
+  });
+  it("(b) a pair turned round fails, naming the question and the pair", () => {
+    fails({ q03: { ...GOOD.q03, pairs: [["2", "4"], ["1", "4"]] } }, /order-pairs\.json q03: pair 1-4 is turned round in the answer/);
+  });
+  it("(c) a pair not next to each other fails, naming the question and the pair", () => {
+    fails({ q03: { ...GOOD.q03, pairs: [["2", "1"]] } }, /order-pairs\.json q03: pair 2-1 is not next to each other in the answer/);
+  });
+  it("(d) first that is not the answer's first fails", () => {
+    fails({ q03: { ...GOOD.q03, first: "4" } }, /order-pairs\.json q03: first 4 is not the answer's first/);
+  });
+  it("(e) a typed order question left out of the file fails", () => {
+    fails({}, /order-pairs\.json: q03, a typed order, is not listed/);
+  });
+  it("(f) a listed question that is not an order fails (the odd one out, and a question with choices)", () => {
+    fails({ ...GOOD, q04: { pairs: [["1", "2"]], way: "read then test" } }, /order-pairs\.json q04: not of kind order-sentences \(odd-one-out\)/);
+    fails({ ...GOOD, q05: { pairs: [["1", "2"]], way: "read then test" } }, /order-pairs\.json q05: not of kind order-sentences \(summary\)/);
+  });
+  it("(g) no file: no new problem, even with the answer turned against the steps", () => {
+    const root = paper();
+    edit(Q(root, 3, "solution.json"), (s) => { s.answer = "3142"; s.wrong = [{ choice: "2413", why_wrong: "made-up" }]; });
+    edit(Q(root, 3, "css.json"), (c) => { c.traps = [{ choice: "2413", why_tempting: "made-up" }]; c.measures.best_wrong.choice = "2413"; });
+    expect(existsSync(FILE(root))).toBe(false);
+    const r = run(root, true);
+    expect(r.problems).toEqual([]);
+    expect(r.code).toBe(0);
+  });
+  it("(h) a listed question not in the paper, an order not solved, no pair, or a way that is not the first way's name, fails", () => {
+    fails({ ...GOOD, q09: { pairs: [["1", "2"]], way: "read then test" } }, /order-pairs\.json q09: no such question in the paper/);
+    fails({ q03: { ...GOOD.q03, pairs: [] } }, /order-pairs\.json q03: no pair/);
+    fails({ q03: { ...GOOD.q03, way: "another way" } }, /order-pairs\.json q03: way is not the name of its solution's first way/);
+    const root = paper(GOOD), empty = fresh();
+    made.push(empty);
+    wr(Q(root, 3, "solution.json"), rd(Q(empty, 3, "solution.json")));
+    const r = run(root, true);
+    expect(r.code).toBe(1);
+    expect(r.problems).toContainEqual(expect.stringMatching(/order-pairs\.json q03: not solved/));
+  });
+});

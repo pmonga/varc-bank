@@ -25,6 +25,12 @@
  *        (a) the solve is "sure", and the record has a key (key.value not null) and key.agrees_with_ours is true; or
  *        (b) review holds an entry by "person" (a person who settled it), with its note, what and on set.
  *      A "not sure" question may be "validated" (or "active") only by (b). Otherwise the check fails and names the question.
+ *  10. with --solved, when checks/<year>-slot<slot>/order-pairs.json exists (note 0016): each typed order against the pairs its own
+ *      first way fixes. The file is, by question id ("q06"), { pairs: [["a","b"], ...], first?: "a", way: "<the way's name>" }: numbers
+ *      and a name only, no text. Every question listed exists, is of kind order-sentences and is solved (its solution filled, with an
+ *      answer); every order-sentences question of the paper is listed, with at least one pair; way is the name of its solution's first
+ *      way; each pair sits next to each other, in that order, in the answer; first, when given, is the answer's first digit. A problem
+ *      names the question and the pair, never a text. No file: nothing more is checked.
  * Records left empty by the build pass without --solved.
  */
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
@@ -154,6 +160,7 @@ export function checkRecords(o: CheckOptions): CheckResult {
     try { return { ok: true, v: readJson(path) }; } catch { problems.push(`${rel(path)}: not readable`); return { ok: false, v: null }; }
   };
   const ours: { at: string; v: unknown }[] = [];
+  const typedOrders = new Map<string, { kind: string | null; solution: any | null }>();
   const allRecords: { at: string; v: unknown }[] = [];
 
   // 1. no folder beyond the read files
@@ -219,10 +226,14 @@ export function checkRecords(o: CheckOptions): CheckResult {
     // the sentence that does not belong: by the css's kind once it is set; before, by the answer's shape (one sentence number)
     const odd = q.kind === "typed" && (kind !== null ? kind === "odd-one-out" : sFilled && typeof s.answer === "string" && want.sentences.some((x) => String(x.number) === s.answer));
     const tq: TheQuestion = { q, want, kind, odd };
+    typedOrders.set(`q${two(q.number)}`, { kind, solution: sFilled && isStr(s.answer) ? s : null });
     if (sFilled) checkSolution(`${at}/solution.json`, s, tq, lists, problems);
     if (cFilled) checkCss(`${at}/css.json`, c, tq, sFilled ? s : null, q.passage === null ? null : paraCount.get(want.passage!) ?? null, problems);
     if (meta.ok) checkMetadata(`${at}/metadata.json`, meta.v, p, r, q, kind, sFilled ? s.answer : null, sFilled ? s.sure : null, !!o.solved, sFilled && cFilled, problems);
   }
+
+  // 10. each typed order against the pairs its own first way fixes (note 0016)
+  if (o.solved) checkOrderPairs(p, typedOrders, problems);
 
   // 3. no level and no time
   for (const { at, v } of allRecords) walk(v, (k, path) => { if (FORBIDDEN_FIELD.test(k)) problems.push(`${at}: a field ${path}: no level and no time in a record`); }, () => {});
@@ -241,6 +252,48 @@ export function checkRecords(o: CheckOptions): CheckResult {
   }
   for (const d of ["study", "checks"]) problems.push(...copiedInFolder(p.root, join(p.root, d), hits));
   return done();
+}
+
+/** The file of a paper's order pairs (note 0016). */
+export const orderPairsFile = (p: Paper): string => join(p.root, "checks", `${p.year}-slot${p.slot}`, "order-pairs.json");
+
+/** 10. Each typed order's answer against the pairs its own first way fixes; only when the paper has the file. */
+function checkOrderPairs(p: Paper, questions: Map<string, { kind: string | null; solution: any | null }>, problems: string[]): void {
+  const path = orderPairsFile(p);
+  if (!existsSync(path)) return;
+  const at = relative(p.root, path).split("\\").join("/");
+  let file: any;
+  try { file = readJson(path); } catch { problems.push(`${at}: not readable`); return; }
+  if (!isObj(file)) { problems.push(`${at}: not an object`); return; }
+  for (const [id, x] of questions) if (x.kind === "order-sentences" && !(id in file)) problems.push(`${at}: ${id}, a typed order, is not listed`);
+  for (const [id, e] of Object.entries(file)) {
+    const ea = `${at} ${id}`;
+    const q = questions.get(id);
+    if (!q) { problems.push(`${ea}: no such question in the paper`); continue; }
+    if (q.kind !== "order-sentences") { problems.push(`${ea}: not of kind order-sentences (${q.kind ?? "no kind"})`); continue; }
+    if (!q.solution) { problems.push(`${ea}: not solved`); continue; }
+    if (!isObj(e)) { problems.push(`${ea}: not an object`); continue; }
+    const extra = Object.keys(e).filter((k) => !["pairs", "first", "way"].includes(k));
+    if (extra.length) problems.push(`${ea}: fields beyond the shape: ${extra.join(", ")}`);
+    const answer: string = q.solution.answer;
+    const digit = (v: unknown): v is string => typeof v === "string" && v.length === 1 && answer.includes(v);
+    if (!isStr(e.way)) problems.push(`${ea}: way not set`);
+    else if (e.way !== q.solution.ways[0]?.name) problems.push(`${ea}: way is not the name of its solution's first way`);
+    if (!Array.isArray(e.pairs) || !e.pairs.length) { problems.push(`${ea}: no pair`); }
+    else e.pairs.forEach((pair: unknown, i: number) => {
+      if (!Array.isArray(pair) || pair.length !== 2 || !digit(pair[0]) || !digit(pair[1]) || pair[0] === pair[1]) { problems.push(`${ea} pairs[${i}]: not a pair of two of its sentence numbers`); return; }
+      const [a, b] = pair as string[];
+      const ia = answer.indexOf(a), ib = answer.indexOf(b);
+      if (ib === ia + 1) return;
+      problems.push(ib === ia - 1
+        ? `${ea}: pair ${a}-${b} is turned round in the answer (${b} comes right before ${a})`
+        : `${ea}: pair ${a}-${b} is not next to each other in the answer`);
+    });
+    if ("first" in e) {
+      if (!digit(e.first)) problems.push(`${ea}: first is not one of its sentence numbers`);
+      else if (answer[0] !== e.first) problems.push(`${ea}: first ${e.first} is not the answer's first`);
+    }
+  }
 }
 
 function checkSolutionShape(at: string, s: any, problems: string[]): boolean {
