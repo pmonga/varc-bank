@@ -1,1 +1,1 @@
-2026-12-17T20:14:14Z  finished 0079-the-2017-slot-1-questions-that-differ-from-the-key.md (exit 0); waiting for notes
+2026-12-17T20:14:16Z  working on 0080-the-2017-slot-2-questions-that-differ-from-the-key.md
