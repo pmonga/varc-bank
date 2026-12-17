@@ -1,0 +1,208 @@
+{
+  "paper": "2025-3",
+  "settled": false,
+  "questions": [
+    {
+      "id": "2025-s3-q01",
+      "first": "2134",
+      "second": "2143",
+      "agree": false,
+      "first_sure": "not sure",
+      "second_sure": "sure"
+    },
+    {
+      "id": "2025-s3-q02",
+      "first": "2",
+      "second": "2",
+      "agree": true,
+      "first_sure": "sure",
+      "second_sure": "sure"
+    },
+    {
+      "id": "2025-s3-q03",
+      "first": "4",
+      "second": "4",
+      "agree": true,
+      "first_sure": "sure",
+      "second_sure": "sure"
+    },
+    {
+      "id": "2025-s3-q04",
+      "first": "1",
+      "second": "1",
+      "agree": true,
+      "first_sure": "sure",
+      "second_sure": "sure"
+    },
+    {
+      "id": "2025-s3-q05",
+      "first": "4",
+      "second": "4",
+      "agree": true,
+      "first_sure": "sure",
+      "second_sure": "sure"
+    },
+    {
+      "id": "2025-s3-q06",
+      "first": "4312",
+      "second": "4312",
+      "agree": true,
+      "first_sure": "not sure",
+      "second_sure": "not sure"
+    },
+    {
+      "id": "2025-s3-q07",
+      "first": "1",
+      "second": "1",
+      "agree": true,
+      "first_sure": "sure",
+      "second_sure": "not sure"
+    },
+    {
+      "id": "2025-s3-q08",
+      "first": "2",
+      "second": "2",
+      "agree": true,
+      "first_sure": "sure",
+      "second_sure": "sure"
+    },
+    {
+      "id": "2025-s3-q09",
+      "first": "1",
+      "second": "1",
+      "agree": true,
+      "first_sure": "sure",
+      "second_sure": "sure"
+    },
+    {
+      "id": "2025-s3-q10",
+      "first": "3",
+      "second": "3",
+      "agree": true,
+      "first_sure": "not sure",
+      "second_sure": "sure"
+    },
+    {
+      "id": "2025-s3-q11",
+      "first": "3",
+      "second": "3",
+      "agree": true,
+      "first_sure": "sure",
+      "second_sure": "sure"
+    },
+    {
+      "id": "2025-s3-q12",
+      "first": "1",
+      "second": "1",
+      "agree": true,
+      "first_sure": "sure",
+      "second_sure": "sure"
+    },
+    {
+      "id": "2025-s3-q13",
+      "first": "4",
+      "second": "4",
+      "agree": true,
+      "first_sure": "sure",
+      "second_sure": "sure"
+    },
+    {
+      "id": "2025-s3-q14",
+      "first": "3",
+      "second": "1",
+      "agree": false,
+      "first_sure": "not sure",
+      "second_sure": "sure"
+    },
+    {
+      "id": "2025-s3-q15",
+      "first": "4",
+      "second": "4",
+      "agree": true,
+      "first_sure": "sure",
+      "second_sure": "sure"
+    },
+    {
+      "id": "2025-s3-q16",
+      "first": "1",
+      "second": "1",
+      "agree": true,
+      "first_sure": "not sure",
+      "second_sure": "not sure"
+    },
+    {
+      "id": "2025-s3-q17",
+      "first": "1",
+      "second": "1",
+      "agree": true,
+      "first_sure": "sure",
+      "second_sure": "sure"
+    },
+    {
+      "id": "2025-s3-q18",
+      "first": "4",
+      "second": "4",
+      "agree": true,
+      "first_sure": "sure",
+      "second_sure": "sure"
+    },
+    {
+      "id": "2025-s3-q19",
+      "first": "3",
+      "second": "3",
+      "agree": true,
+      "first_sure": "sure",
+      "second_sure": "sure"
+    },
+    {
+      "id": "2025-s3-q20",
+      "first": "4",
+      "second": "4",
+      "agree": true,
+      "first_sure": "sure",
+      "second_sure": "sure"
+    },
+    {
+      "id": "2025-s3-q21",
+      "first": "3",
+      "second": "4",
+      "agree": false,
+      "first_sure": "sure",
+      "second_sure": "not sure"
+    },
+    {
+      "id": "2025-s3-q22",
+      "first": "4",
+      "second": "4",
+      "agree": true,
+      "first_sure": "sure",
+      "second_sure": "sure"
+    },
+    {
+      "id": "2025-s3-q23",
+      "first": "1",
+      "second": "1",
+      "agree": true,
+      "first_sure": "sure",
+      "second_sure": "sure"
+    },
+    {
+      "id": "2025-s3-q24",
+      "first": "2",
+      "second": "2",
+      "agree": true,
+      "first_sure": "sure",
+      "second_sure": "sure"
+    }
+  ],
+  "totals": {
+    "questions": 24,
+    "agree": 21,
+    "disagree": 3,
+    "disagree_rc": 1,
+    "disagree_va": 2,
+    "first_not_sure": 5,
+    "second_not_sure": 4,
+    "either_not_sure": 7
+  }
+}
