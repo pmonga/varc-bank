@@ -1,0 +1,37 @@
+{
+  "asks": "For what the author faults Shiller's approach.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "The last paragraph says Shiller's account leaves out the parties, lobbies and media that once stood between perception, behaviour and society."
+  },
+  "entry_point": "The 'yet' in the last sentence of paragraph 5.",
+  "ways": [
+    "go to the last paragraph",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It names media and politics, the right players, with the wrong weight."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It gets the topic of institutions right and only overstates the fault."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Storytelling is the part of Shiller's account the passage dwells on."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

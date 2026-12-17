@@ -1,0 +1,54 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "untangle the stem, then match the close",
+      "steps": [
+        "Not inconsistent means consistent: find the choice the passage supports.",
+        "The last paragraph ends by saying craft workers do well only if they do not become too organised.",
+        "Choice 2 says creativity in crafts may be choked if things grow too organised: choice 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out what clashes",
+      "steps": [
+        "Choice 1 makes creativity part of craft by nature; paragraph 7 says the link is not automatic.",
+        "Choice 3 says the craft movement was inspired by standardised production; paragraph 3 says it was a reaction against it.",
+        "Choice 4 ties agile work to the guilds; paragraph 5 offers agile as fresh and creative, and paragraph 7 shows the guilds as closed. Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It makes creativity built into craft, which the last paragraph denies."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It turns a reaction against standard production into an inspiration by it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It links agile teams to the closed guilds, when the passage offers agile as a modern model of creative work."
+    }
+  ],
+  "check": "Choice 2 against paragraph 7: too much organisation is the danger named there, and creativity is what it costs.",
+  "sure": "sure",
+  "doubt": null
+}

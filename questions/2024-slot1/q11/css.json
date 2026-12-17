@@ -1,0 +1,40 @@
+{
+  "asks": "Which statement about art best sums up the passage's argument.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "in_our_words": "Each paragraph shows a way access to films is lost in the digital age: platforms, discs, locked files, decaying files, and studios themselves."
+  },
+  "entry_point": "The second paragraph's doubt about the usual cure, which shows the argument is about access failing on every side.",
+  "ways": [
+    "say the main point, then match",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It names streaming and the public's access, both in the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The altered episodes in paragraph 1 suggest revision of works."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The cultural commons is named in paragraph 1, and the passage's sympathy lies there."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

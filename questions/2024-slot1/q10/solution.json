@@ -1,0 +1,53 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read what follows each gap",
+      "steps": [
+        "The sentence says the brain is not laid out the way one tidies a home space.",
+        "Right after gap 1 comes a line saying you cannot place things wherever you like, which is the other side of the tidy-room image.",
+        "So the sentence opens the paragraph, in gap 1; gap 1 is choice 2."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "strike out the gaps",
+      "steps": [
+        "Gap 2 sits between the haphazard design and the point that evolution does not design.",
+        "Gap 3 sits before the old-house image, which already gives the comparison; gap 4 ends after it.",
+        "Only gap 1 has a following line that needs the home image: choice 2."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Gap 4 is the end, after the old-house image; a second home image there would come back to the start without need."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Gap 2 sits in the account of evolution, which the home image would break."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Gap 3 sits just before the house image; it could almost go there, but then the second line of the paragraph has nothing to answer."
+    }
+  ],
+  "check": "With the sentence first, the second line's 'you cannot put things anywhere' reads as the plain sense of the tidy-room image.",
+  "sure": "sure",
+  "doubt": null
+}

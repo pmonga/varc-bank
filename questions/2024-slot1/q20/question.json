@@ -1,0 +1,30 @@
+{
+  "id": "2024-s1-q20",
+  "year": 2024,
+  "slot": 1,
+  "number": 20,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the text, the western barred bandicoots now have a flattering name because they have",
+  "choices": [
+    {
+      "id": "1",
+      "text": "aided in altering an arid environment."
+    },
+    {
+      "id": "2",
+      "text": "led a revival in preserving the species."
+    },
+    {
+      "id": "3",
+      "text": "grown fivefold in terms of population"
+    },
+    {
+      "id": "4",
+      "text": "led to a surge and increase of rainfall"
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s1-p4",
+  "from": "past_papers/read/cracku/2024/slot1/varc/q020.json"
+}

@@ -1,0 +1,37 @@
+{
+  "asks": "Why the passage uses a word for fenced areas that keep animals out.",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      6
+    ],
+    "in_our_words": "The sixth paragraph says the fenced areas have been cleared of rabbits and cats."
+  },
+  "entry_point": "The quotation marks around the word, which flag a special sense.",
+  "ways": [
+    "read the word where it stands",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Restoring damaged land is in the passage."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Cats and bilbies are both in paragraph 6."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Excluding sounds like the word, and the islands were predator-free."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

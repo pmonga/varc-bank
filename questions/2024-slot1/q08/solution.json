@@ -1,0 +1,55 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find each stated cause, keep the one left",
+      "steps": [
+        "EXCEPT: three choices are stated causes of the newest craft interest; find the one that is not.",
+        "Paragraph 3 says the third movement comes from care for the environment: choice 2.",
+        "Paragraph 4 names buyers who pay for quality and buyers who back local makers: choices 3 and 4.",
+        "Choice 1, a preference for one-off objects over mass ones, is not given as a cause: choice 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "tie each choice to a line",
+      "steps": [
+        "Choice 2 ties to the end of paragraph 3; choices 3 and 4 to the two markets of paragraph 4.",
+        "Choice 1 ties to no line about the present revival; the human touch in paragraph 1 is a definition, not a cause.",
+        "So choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 3 names care for the environment as the spur of the newest movement."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 4 names buyers who pay a premium for quality."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 4 names buyers who want to support local workers."
+    }
+  ],
+  "check": "Choices 2, 3 and 4 each match a sentence of paragraphs 3 and 4; choice 1 matches none.",
+  "sure": "sure",
+  "doubt": null
+}

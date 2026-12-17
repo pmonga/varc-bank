@@ -1,0 +1,53 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "go to the guilds, then to mass work",
+      "steps": [
+        "Paragraph 7 says craft and creativity do not go together of course: the guilds kept out newcomers and drained the young of fresh ideas.",
+        "Paragraphs 2 and 5 cast mass production as built for efficiency and sameness, with dull repeated tasks that leave no room for workers' imagination.",
+        "So both, in the passage, fail to foster creativity as a rule: choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 2 holds for the guilds only; nothing says mass production barred entry.",
+        "Choice 3 holds for the guilds' ranks, but the passage says nothing of ranks in mass production.",
+        "Choice 4 fits neither: mass production aimed at sameness and cost, and the guilds are not faulted for quality. Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Only the guilds are said to bar newcomers; nothing in the passage says this of mass production."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The guilds' ranks are described, but mass production's are not, so the likeness is not supported."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Neither is faulted for too much care over quality; mass production is tied to efficiency instead."
+    }
+  ],
+  "check": "Choice 1 is the one trait the passage gives to both: the guilds in paragraph 7, and mass work by contrast with craft's room for choice in paragraph 5.",
+  "sure": "sure",
+  "doubt": null
+}

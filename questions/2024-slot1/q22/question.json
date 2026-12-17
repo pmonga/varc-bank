@@ -1,0 +1,30 @@
+{
+  "id": "2024-s1-q22",
+  "year": 2024,
+  "slot": 1,
+  "number": 22,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The text uses the word ‘exclosures’ because Wild Deserts has adopted a measure of",
+  "choices": [
+    {
+      "id": "1",
+      "text": "restoring cattle damaged deserts to green landscapes."
+    },
+    {
+      "id": "2",
+      "text": "ridding the main desert of feral cats and large bilbies"
+    },
+    {
+      "id": "3",
+      "text": "excluding animals to make the islands predator-free."
+    },
+    {
+      "id": "4",
+      "text": "barring the entry of invasive species."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s1-p4",
+  "from": "past_papers/read/cracku/2024/slot1/varc/q022.json"
+}

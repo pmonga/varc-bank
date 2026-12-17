@@ -1,0 +1,53 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the term where it stands",
+      "steps": [
+        "Paragraph 3 sets out the old view: people have wants that come first and drive choices.",
+        "Paragraph 4 contrasts the textbook maximiser with real people who act irrationally.",
+        "So the term means a rational chooser acting on his own wants: choice 3."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 adds something about others' wants, not in the passage.",
+        "Choice 2 describes the open economists of paragraph 2, not the figure.",
+        "Choice 4 ties the figure to nonmarket choices, which reverses Becker's use of market logic. Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage says nothing about this figure ignoring others' wants."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Borrowing from other fields is what the new economists do, not the figure."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The figure maximises by market logic; nonmarket choices are where Becker applied it, not what it is."
+    }
+  ],
+  "check": "Choice 3 fits both the preferences of paragraph 3 and the maximiser of paragraph 4.",
+  "sure": "sure",
+  "doubt": null
+}

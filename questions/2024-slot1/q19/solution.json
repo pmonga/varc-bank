@@ -1,0 +1,54 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find what the text builds to",
+      "steps": [
+        "The text: some codes are so widespread and learnt so early that they seem natural; they are still codes, deeply naturalised; this hides that coding is at work.",
+        "So the point: language and images are codes; some seem natural, and that hides the coding.",
+        "Choice 3 says this: choice 3."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-academic-vocabulary"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 says all codes seem natural and makes naturalisation the effect of ideology, a reversal: hiding is the ideological effect of naturalisation.",
+        "Choice 2 implies some codes are natural, and gives ideology an aim, which the text does not.",
+        "Choice 4 says all codes have a natural origin, against the text. Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Too strong (all codes), and it reverses cause and effect between naturalising and ideology."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It implies some codes are truly natural, and gives ideology a purpose the text does not."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It says codes have a natural origin, the very thing the text denies."
+    }
+  ],
+  "check": "Choice 3 keeps the three steps: signs are codes, some seem natural from spread and habit, and that hides the coding.",
+  "sure": "sure",
+  "doubt": null
+}

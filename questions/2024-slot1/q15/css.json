@@ -1,0 +1,39 @@
+{
+  "asks": "What a Latin-style name for the economic human means in the passage.",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      3,
+      4
+    ],
+    "in_our_words": "The middle paragraphs set out people with prior wants who choose to serve them, and call this figure a textbook maximiser."
+  },
+  "entry_point": "The phrase on the textbook maximiser in paragraph 4.",
+  "ways": [
+    "read the term where it stands",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It sounds like a self-interested person."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Borrowing and collaborating are prominent in paragraph 2."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Nonmarket life is named in paragraph 1 near the term."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "far"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "asks": "Which statement best gives the gist of the passage.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      5,
+      6,
+      7
+    ],
+    "in_our_words": "The passage moves from the animal's near loss to imported species to its return from an island remnant."
+  },
+  "entry_point": "The turn in paragraph 5 from loss to revival.",
+  "ways": [
+    "say the main point, then match",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It gives the cause in paragraph 3 rightly."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The scornful names open the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Colonial change and damaged plants are in paragraph 3."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

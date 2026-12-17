@@ -1,0 +1,53 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the sentence the example sits in",
+      "steps": [
+        "Paragraph 1 says the news seemed to bear out those who warned against streaming, as did reports (since denied) of altered episodes.",
+        "So the example is one more practice that seemed to prove the doubters right about platforms as keepers of films.",
+        "Choice 3 says this: choice 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 states as the author's own claim what the passage gives only as the doubters' view, and altering a show is not about access.",
+        "Choice 2 says such reports spread distrust; the passage does not say that.",
+        "Choice 4 makes a general claim about art changing to suit tastes, which the passage never draws. Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It turns the doubters' view into the author's settled claim, and editing a show is not a matter of access."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The passage does not say the reports raised distrust; it says they seemed to confirm an old warning."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage draws no general point about art being changed to suit tastes."
+    }
+  ],
+  "check": "The example sits in the sentence that speaks of the warnings seeming confirmed; choice 3 keeps both the practice and the fears it seemed to justify.",
+  "sure": "sure",
+  "doubt": null
+}

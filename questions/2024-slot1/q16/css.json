@@ -1,0 +1,38 @@
+{
+  "asks": "What attitude the author shows in a line about the field's change of fortune.",
+  "kind": "tone",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "The second paragraph's opening line mocks the field's former might, and the paragraph says economists now borrow from other fields."
+  },
+  "entry_point": "The phrase 'once almighty'.",
+  "ways": [
+    "read the tone of the line and its paragraph",
+    "strike out by content, then by tone"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "A fall from might might be read as a failure of prediction."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "A fall from might might be read as a failure in crises."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Its content matches the paragraph; only the attitude is wrong."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

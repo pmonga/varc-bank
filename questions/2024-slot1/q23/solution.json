@@ -1,0 +1,52 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "say the main point, then match",
+      "steps": [
+        "The passage: an Australian bandicoot was driven off the mainland by imported animals, survived on two islands, and is now being brought back from them.",
+        "Choice 4 holds the near loss and the hope in the island survivors: choice 4."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 says the animal went extinct; it survived on islands.",
+        "Choice 2 blames the names; the names show contempt but did not cause the decline.",
+        "Choice 3 widens to all marsupials and stops at the loss. Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It says the animal died out; it lived on in two islands, and the passage is mostly about its return."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It makes the scornful names a cause of the decline, which the passage does not."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It widens to all marsupials and leaves out the revival, which is most of the passage."
+    }
+  ],
+  "check": "Choice 4 covers the decline (paragraph 3) and the revival from island stock (paragraphs 5 to 8).",
+  "sure": "sure",
+  "doubt": null
+}

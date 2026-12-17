@@ -1,0 +1,53 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "say the main point, then match",
+      "steps": [
+        "The passage: platforms pull and change works; discs decay; bought files are locked; free files decay too; studios destroy their own stock.",
+        "The point: as works move to digital form and platforms, keeping access gets harder, not easier.",
+        "Choice 2 says this: choice 2."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 asks us to change our view of classics; the passage argues about access, not our view.",
+        "Choice 3 is about creators' effort, never discussed.",
+        "Choice 4 states a duty about the commons that the passage hints at but does not argue, and adds a point on who pays. Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage does not ask readers to rethink classics; it shows how access is being lost."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Creators' effort and revisions to save effort are not discussed."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It is a moral claim the passage does not argue, with an extra point about payment."
+    }
+  ],
+  "check": "Choice 2 covers paragraphs 1 to 3 (platforms, discs, files) and 5 (studios), and its word for the surprise fits the passage's irony.",
+  "sure": "sure",
+  "doubt": null
+}

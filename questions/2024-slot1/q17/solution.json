@@ -1,0 +1,51 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "go to the last paragraph",
+      "steps": [
+        "Paragraph 5 says Shiller's story leaves out the parties, lobbies and media, so only feeling and economic behaviour remain, with no politics standing between.",
+        "The fault is leaving out the institutions that stand between perception, behaviour and society.",
+        "Choice 3 names that: choice 3."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 calls the role of media and politics marginal; the passage calls it vital.",
+        "Choice 2 says Shiller belittles institutions; he leaves them out, which is not the same.",
+        "Choice 4 faults storytelling, which the passage credits him for. Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It reverses the passage, which calls the institutions' role vital, not marginal."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Too strong: Shiller omits institutions; he is not said to belittle them."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage credits Shiller for bringing in stories; it does not fault him for relying on them."
+    }
+  ],
+  "check": "Choice 3 matches the closing sentence: a bare dynamic of feeling and economics, without the mediating place of institutions.",
+  "sure": "sure",
+  "doubt": null
+}

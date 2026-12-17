@@ -1,0 +1,41 @@
+{
+  "asks": "Which of five sentences on city transport does not belong in the paragraph the other four make.",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences explain a fall in public transport use; one states a general rule about rising use."
+  },
+  "entry_point": "The phrase in 3 that points back to a trend, which only 5 names.",
+  "ways": [
+    "build the chain, find the spare",
+    "test the topic of each"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Its list of new ways to travel can look like a side topic."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is the view 4 sets aside, so it may look dropped."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Its talk of phones and online shopping can look like a new topic."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "It speaks of population and jobs, which none of the others mention."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "far"
+    }
+  }
+}

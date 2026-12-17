@@ -1,0 +1,30 @@
+{
+  "id": "2024-s1-q17",
+  "year": 2024,
+  "slot": 1,
+  "number": 17,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author critiques Schiller’s approach to behavioural economics for",
+  "choices": [
+    {
+      "id": "1",
+      "text": "ignoring the marginal role that media and politics play in influencing people’s behaviour."
+    },
+    {
+      "id": "2",
+      "text": "denigrating the role of institutions while creating a link between behavioural economics and perceptions"
+    },
+    {
+      "id": "3",
+      "text": "linking emotions and rational behaviour without considering the mediation of social institutions."
+    },
+    {
+      "id": "4",
+      "text": "relying excessively on storytelling as the main influence on the formation of perceptions."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s1-p3",
+  "from": "past_papers/read/cracku/2024/slot1/varc/q017.json"
+}

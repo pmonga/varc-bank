@@ -1,0 +1,37 @@
+{
+  "asks": "Where a given sentence about the value of understanding a region fits in a paragraph on the old trade routes.",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The closing line of the paragraph opens on a word that points back to an act of understanding, which only the given sentence supplies."
+  },
+  "entry_point": "The pointing word at the start of the last line, after gap 4.",
+  "ways": [
+    "read what follows each gap",
+    "strike out the gaps"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Gap 3 comes just before the region is called the centre of a network, which seems to invite a sentence on its role."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Gap 2 follows the wide web of routes, which a claim about far continents might seem to round off."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Gap 1 follows the claim that these lands are highly developed, which the sentence might seem to explain."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

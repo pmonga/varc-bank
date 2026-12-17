@@ -1,0 +1,30 @@
+{
+  "id": "2024-s1-q11",
+  "year": 2024,
+  "slot": 1,
+  "number": 11,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements about art best captures the arguments made in the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "In the age of online subscription services, it is time to change our understanding of classic works of art being primarily immutable and easily available to the public"
+    },
+    {
+      "id": "2",
+      "text": "As art is increasingly created, stored and distributed digitally, access to it is counterintuitively likely to be made more difficult by the rapid churn in technology and the whims of host platforms."
+    },
+    {
+      "id": "3",
+      "text": "Accepting retroactive changes to works of art is dangerous because it will encourage creators to not put enough effort into the original attempt, given that they can always edit or update their work later"
+    },
+    {
+      "id": "4",
+      "text": "Works of art belong to the cultural commons and hence must remain available in perpetuity, irrespective of who pays for access to them."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s1-p2",
+  "from": "past_papers/read/cracku/2024/slot1/varc/q011.json"
+}

@@ -1,0 +1,37 @@
+{
+  "asks": "Why the passage mentions reports of a platform altering old episodes.",
+  "kind": "purpose-of-part",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The first paragraph gives the pulled titles and the altered-episode reports as things that seemed to confirm long-held warnings about platforms."
+  },
+  "entry_point": "The phrase 'as did reports', which ties the example to the sense of vindication.",
+  "ways": [
+    "read the sentence the example sits in",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It repeats the warning named in the same sentence."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The passage notes the reports were denied."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Altering effects after release does suggest art being changed."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

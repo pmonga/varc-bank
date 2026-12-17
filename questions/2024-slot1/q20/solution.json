@@ -1,0 +1,50 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "go to the new nickname",
+      "steps": [
+        "Paragraph 8 gives the flattering name; paragraph 7 says why: their digging keeps moisture in and lets seeds sprout, so the damaged desert can heal.",
+        "That is a change to a dry land: choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 2 makes the animals lead the rescue; people lead it.",
+        "Choice 3 gives a fivefold growth the passage does not state as the reason.",
+        "Choice 4 makes the animals cause rain; rain caused their boom. Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The revival is the conservation group's work; the name is for what the animals do to the land."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Population growth is not why they are praised, and fivefold is not stated."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It reverses cause: rain brought the boom, the animals did not bring rain."
+    }
+  ],
+  "check": "Choice 1 matches the end of paragraph 7: digging traps water, seeds grow, the land recovers.",
+  "sure": "sure",
+  "doubt": null
+}

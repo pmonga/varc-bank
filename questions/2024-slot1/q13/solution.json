@@ -1,0 +1,53 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the line and the one after",
+      "steps": [
+        "The line says that in the early days a film was felt to be as good as lost once its cinema run ended.",
+        "So audiences of that time expected the loss and lived with it; the 'at least' sets this against today's anger at loss.",
+        "Choice 1 says people then were readier to accept losing access: choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 3 says preservation technology has made films last; the passage argues the opposite.",
+        "Choice 4 says studios have no reason to remove films; the passage gives their reason, next quarter's numbers.",
+        "Choice 2 speaks of today and adds a cause; choice 1 is what the line itself suggests."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It speaks of today and adds a cause the line does not give; the line is about the past's expectation."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage argues that digital forms are no safer, so better technology is not its point."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage names the studios' reason for removing films, so it does not suggest there is none."
+    }
+  ],
+  "check": "Choice 1 fits the line's sense of loss as normal then, and the 'at least', which grants the past an excuse the present lacks.",
+  "sure": "not sure",
+  "doubt": "The rival is 2. The words 'at least' set then against now, and the next sentence shows studios boasting of their catalogues, so a reader may take the line to suggest that today people expect films to last, as choice 2 says. Our answer rests on the line itself speaking of then: a film was felt to be gone once it left the cinema, so audiences expected and so accepted the loss; choice 2 also adds a reason (films are no longer tied to the cinema run) that the line does not give."
+}

@@ -1,0 +1,51 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "go to the paragraph of doubt",
+      "steps": [
+        "Paragraph 6 raises the doubt about jobs.",
+        "It gives two reasons: retraining displaced workers is hard, and rules favour big firms.",
+        "Choice 2 is the second reason: choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 speaks of the small scale of craft, which paragraph 6 does not give as the reason.",
+        "Choice 3 turns 'hard to retrain' into 'unwilling', a change of what is said.",
+        "Choice 4 brings the guilds of the past into a point about today. Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage does not say craft is too small to take in the jobless; it names retraining and rules."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage says retraining may be hard, not that workers would not want craft work."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The guilds' closed doors are history in the last paragraph, not the reason for today's doubt."
+    }
+  ],
+  "check": "Paragraph 6's last sentence: rules and their hoops give big companies the edge, which is choice 2.",
+  "sure": "sure",
+  "doubt": null
+}

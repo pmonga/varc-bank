@@ -1,0 +1,37 @@
+{
+  "asks": "What a quoted line contrasting early cinema with today suggests.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "The last paragraph says early films were felt to vanish after their run, and contrasts that with studios today who prize catalogues yet cut access."
+  },
+  "entry_point": "The words 'back then' and 'at least' in the quoted line.",
+  "ways": [
+    "read the line and the one after",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It draws on the contrast with today that the paragraph sets up."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It sounds like a sensible reading of 'no longer ephemeral'."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It matches the passage's sympathy with audiences."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "very near"
+    }
+  }
+}

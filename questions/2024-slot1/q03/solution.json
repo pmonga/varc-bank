@@ -1,0 +1,59 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "build the chain, find the spare",
+      "steps": [
+        "4 opens: it names the book that made the topic serious.",
+        "3 follows with a pronoun for Singer and his claim that animals have weighty interests.",
+        "1 names those interests and repeats the call for moral weight; 5 draws the result with a link word: equal weight and direct duties.",
+        "4, 3, 1, 5 run as one argument; 2, a label for the kind of theory, is not needed: the odd one is 2."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    },
+    {
+      "name": "test each sentence as the spare",
+      "steps": [
+        "Without 4 the pronoun in 3 has nothing to point to, so 4 stays.",
+        "Without 3 or 1 the step from interests to equal weight in 5 is thinner; 1 and 3 work as claim and detail.",
+        "Without 2 the paragraph loses nothing it needs: 2."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It gives the content of the interests that 3 only names, and sets up the link word that opens 5."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Its pronoun picks up Singer from 4 and it states the claim the rest builds on."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It is the opener: it names the book and the writer the others refer to."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It draws the conclusion of the chain, marked by its opening link word."
+    }
+  ],
+  "check": "Read 4, 3, 1, 5: book, its claim, the interests, the result; then 2 read in any place adds a label without a link to the steps around it.",
+  "sure": "not sure",
+  "doubt": "The rival is 1. Sentence 1 says much the same as 3 (animals have interests, so they deserve moral weight), so a reader may drop it as a repeat and keep 4, 2, 3, 5, where 2 places Singer among theories and 5's direct duties echo 2's direct theory. Our answer rests on 4, 3, 1, 5 being one chain of argument, each sentence leaning on the last, while 2 is a label for the theory that the chain does not need."
+}
