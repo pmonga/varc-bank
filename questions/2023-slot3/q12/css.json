@@ -5,11 +5,11 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "The sentence before gap 2 states mutual reinforcement and eroded governance; the sentence after gap 2 gives the reverse direction, crime funding conflict."
+    "in_our_words": "The sentence before gap 3 names armed groups outside the state, paid by crime; the sentence after it begins in this context and speaks of a peace given over to crime."
   },
-  "entry_point": "The words beyond and also in the sentence, which need a point about the state just before.",
+  "entry_point": "The words in this context after gap 3, which need a setting named just before, and the armed groups just before it.",
   "ways": [
-    "follow the two-way link",
+    "follow the pointing words",
     "test each gap"
   ],
   "traps": [
@@ -18,19 +18,19 @@
       "why_tempting": "The closing gap can look like a place for one more effect of conflict."
     },
     {
-      "choice": "2",
-      "why_tempting": "The words in this context after gap 3 can seem to need an environment named just before."
-    },
-    {
       "choice": "3",
       "why_tempting": "The sentence reads like a broad claim, so the opening looks possible."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The eroded governance just before gap 2 seems to match the weakened state; our first solve chose it."
     }
   ],
   "measures": {
     "steps": 4,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "2",
+      "choice": "4",
       "closeness": "near"
     }
   }

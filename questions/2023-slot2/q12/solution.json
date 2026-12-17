@@ -1,14 +1,14 @@
 {
-  "answer": "4",
+  "answer": "3",
   "ways": [
     {
       "name": "find what the passage builds to",
       "steps": [
         "Heatwaves are growing, and some groups are more at risk; adapting is a policy concern.",
-        "Even those at risk do not see themselves so, and warnings do not work as meant.",
-        "So how heat is told matters, and the news media are central to warning.",
-        "The passage builds to the media's role, given that warnings fall short.",
-        "4 holds both: news helps warn, and must work better. Choose 4."
+        "Even those at risk do not see themselves so, and early warnings do not work as meant.",
+        "So how heat is told matters, and the news media are central: they can help warn of the danger.",
+        "The failure lies with the warnings and with how people see their own risk; the media come in as the help, not as what failed.",
+        "3 holds the danger and the media's part in alerting people. Choose 3."
       ],
       "skills": [
         "S-judge-summary",
@@ -22,10 +22,10 @@
     {
       "name": "strike out the faults",
       "steps": [
-        "1 calls policies ineffective, which the passage does not, and leaves out the media.",
-        "2 keeps vulnerability and failure but drops the media, the point the passage ends on.",
-        "3 keeps the media but drops the failure of warnings and adds an enormous risk.",
-        "4 is left. Choose 4."
+        "1 calls reports and policies ineffective, which the passage does not, and leaves out the media.",
+        "2 keeps vulnerability but drops the media, the point the passage ends on.",
+        "4 lays the failure on news stories, while the passage lays it on early warnings and on people not seeing their risk, and turns to the media as the remedy.",
+        "3 is left. Choose 3."
       ],
       "skills": [
         "S-eliminate",
@@ -47,11 +47,11 @@
       "why_wrong": "It keeps vulnerability but drops the role of the media that the passage closes on."
     },
     {
-      "choice": "3",
-      "why_wrong": "It leaves out that warnings are not working, the reason the passage turns to the media."
+      "choice": "4",
+      "why_wrong": "Our first answer. It says news stories must work better, but the passage finds the shortfall in early warnings and in how people at risk see themselves; it brings in the media as the help, not as what fails."
     }
   ],
-  "check": "The passage moves from warnings that fail to how heat is told in the news; 4 keeps both steps.",
+  "check": "The passage moves from a growing danger, through warnings that fail, to the media as central to warning; 3 keeps the danger and the media's part, and 4 faults the wrong thing.",
   "sure": "not sure",
-  "doubt": "The rival is 3. It keeps the danger and the media's central role in warning, the passage's first and last points, and a reader may count the need to improve as implied rather than said. Our answer rests on the failure of warnings being the hinge that leads the passage to the media; 3 drops that, while 4 keeps it, though 4 says nothing of the risk itself."
+  "doubt": "Our first answer was 4. Its case: the failure of warnings is the hinge of the passage, and 4 keeps a need to do better, which 3 drops. It is weaker because 4 puts that need on news stories, which the passage never faults. Yet 3's enormous risk goes beyond the passage's words, and it leaves the hinge out."
 }

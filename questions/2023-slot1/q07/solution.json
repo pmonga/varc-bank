@@ -1,13 +1,13 @@
 {
-  "answer": "2413",
+  "answer": "4123",
   "ways": [
     {
       "name": "opener, then the pair, then the close",
       "steps": [
-        "Sentence 2 opens: it sets the term and says the bias lies in the data, a fresh start with no link back.",
-        "Sentence 4 follows: human bias stays local, but with AI the same bias spreads widely.",
-        "Sentence 1 explains why it spreads: many people use the same online models, so 4 then 1.",
-        "Sentence 3 closes: despite this wide reach, such bias is easier to fix than a human one; its opening needs 1 just before. So 2413."
+        "Sentence 4 opens: it sets local human bias against the wide reach AI gives it, and points back to nothing.",
+        "Sentence 1 explains the wide reach: many people use the same online models, whose biases touch far more people; so 4 then 1.",
+        "Sentence 2 answers 1's talk of algorithms and their biases at once: that is the popular term, but the root lies in the data, not the algorithm; so 1 then 2.",
+        "Sentence 3 closes: despite that reach, AI bias is easier to fix than a human one, because it is easier to find, which 2's point on data has just made plain. So 2 then 3: 4123."
       ],
       "skills": [
         "S-order-sentences",
@@ -15,15 +15,15 @@
       ],
       "knowledge": [
         "K-paragraph-roles",
-        "K-signal-words"
+        "K-reference-words"
       ]
     },
     {
-      "name": "fix the close and work back",
+      "name": "place the sentence that names the term",
       "steps": [
-        "Sentence 3 begins with despite their wide impact, so the sentence on wide impact, 1, comes just before it.",
-        "Sentence 1's larger impact answers 4's contrast of local and wide, so 4 comes before 1.",
-        "Sentence 2 is left to open: 2-4-1-3."
+        "Sentence 2 calls algorithmic bias the popular term and speaks of such bias: it labels a thing the reader already has, so it cannot open.",
+        "Sentence 4 points back to nothing and brings in both human and AI bias: it opens, and 1 explains its wide reach.",
+        "2 takes up 1's biased algorithms, and 3, the hopeful close, needs 2's point on data for its claim that AI bias is easier to find: 4123."
       ],
       "skills": [
         "S-order-sentences",
@@ -37,15 +37,15 @@
   ],
   "wrong": [
     {
-      "choice": "4132",
-      "why_wrong": "It ends on the point about data after the paragraph has reached its conclusion, so the close falls back to a definition."
+      "choice": "2413",
+      "why_wrong": "Our first answer. It opens on sentence 2, which names the popular term for a bias the paragraph has not yet raised, and it parts 2 from sentence 1, whose talk of biased algorithms is what 2 corrects."
     },
     {
-      "choice": "4213",
-      "why_wrong": "It cuts the pair 4 and 1 with the point about data, which leaves 1's larger impact far from the contrast it answers."
+      "choice": "4132",
+      "why_wrong": "It ends on the point about data after the paragraph has reached its conclusion, so 3's claim that AI bias is easier to find comes before the reason for it."
     }
   ],
-  "check": "Read 2413: what the bias really is, local against wide impact, why it is wide, and yet why it is easier to fix; each step uses the one before.",
-  "sure": "sure",
-  "doubt": null
+  "check": "Read 4123: local against wide, why wide, what the bias really rests on, and so why it is easier to fix. Each sentence uses the one before, and 2's term has a bias already named to label.",
+  "sure": "not sure",
+  "doubt": "Our first answer was 2413. Its case: sentence 2's such bias can point to the term in its own clause, so 2 can open as a definition, and 3's despite their widespread impact then sits just after 1. It is weaker because 2 calls the phrase the popular term for a thing the reader is taken to know, and it corrects 1's biased algorithms at once. In 4123, 3 stands two sentences from the wide impact it looks back to, which is why this stays not sure."
 }

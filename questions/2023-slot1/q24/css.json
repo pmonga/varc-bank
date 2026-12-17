@@ -5,17 +5,17 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "The four sentences: a wide question about lasting interest in some crimes, a vague answer about unsolved cases, a sharper question about what draws an audience, and an answer naming depravity and mystery."
+    "in_our_words": "The four sentences: a wide question about lasting interest in some crimes, a sharper question about what draws an audience, an answer naming depravity and, most often, mystery, and a claim that unsolved cases give what ordinary murder lacks."
   },
-  "entry_point": "Sentence 2's it might be, which can only answer the question in sentence 1.",
+  "entry_point": "Sentence 2's last word, mystery, which sentence 3's unsolved cases take up.",
   "ways": [
-    "opener, then the pair",
+    "opener, then the chain",
     "fix the pair and test the place of 3"
   ],
   "traps": [
     {
-      "choice": "4123",
-      "why_tempting": "Sentence 1 reads as a natural follow-up question to 4, and 3 sounds like a closing line."
+      "choice": "4312",
+      "why_tempting": "Sentence 1's precisely seems to need a vague answer before it, which 3 gives; our first solve chose it."
     },
     {
       "choice": "3412",
@@ -26,7 +26,7 @@
     "steps": 4,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "4123",
+      "choice": "4312",
       "closeness": "very near"
     }
   }

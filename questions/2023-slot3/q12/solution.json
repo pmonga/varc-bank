@@ -1,13 +1,13 @@
 {
-  "answer": "4",
+  "answer": "2",
   "ways": [
     {
-      "name": "follow the two-way link",
+      "name": "follow the pointing words",
       "steps": [
-        "The sentence says armed conflict, besides weakening the state's hold on force, helps organised crime grow: conflict feeds crime.",
-        "The sentence after gap 2 says gains from crime prolong conflict: crime feeds conflict.",
-        "The sentence before gap 2 says the two reinforce each other and erode governance, which the new sentence picks up as weakening the state.",
-        "So it goes in gap 2, which is choice 4."
+        "The sentence says armed conflict, besides weakening the state's hold on force, lets organised crime thrive.",
+        "The sentence before gap 3 names armed groups outside the state, paid by crime: such groups are what break the state's hold on force, so the new sentence's first half takes them up.",
+        "The sentence after gap 3 opens with in this context and speaks of a peace turned criminal; the setting it points to is the one the new sentence names, where crime thrives.",
+        "So it goes in gap 3, which is choice 2."
       ],
       "skills": [
         "S-place-sentence",
@@ -22,9 +22,9 @@
       "name": "test each gap",
       "steps": [
         "Gap 1: its words beyond and also need something said before; nothing is.",
-        "Gap 3: it would break the run from crime funding armed groups to what follows when fighting stops.",
+        "Gap 2: no sentence before it has touched the state's hold on force, and the in this context after gap 3 would be left with crime revenues, not a setting, to point to.",
         "Gap 4: after the close on peace-time it would step back to conflict with no link.",
-        "Gap 2 is left."
+        "Gap 3 is left."
       ],
       "skills": [
         "S-place-sentence",
@@ -42,15 +42,15 @@
       "why_wrong": "Gap 4 follows the point about peace after fighting, and stepping back to conflict there has no link."
     },
     {
-      "choice": "2",
-      "why_wrong": "Gap 3 would split crime funding armed groups from the following words in this context, which sum up the cycle."
-    },
-    {
       "choice": "3",
       "why_wrong": "Gap 1 opens the paragraph, but beyond and also need an earlier point about the harm of conflict."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Our first answer. Gap 2 follows the point on eroded governance, which seems to match a weakened state, but no armed group has yet been named to break the state's hold on force, and the in this context after gap 3 would then point back to crime paying for fighters, not to a setting where crime thrives."
     }
   ],
-  "check": "In gap 2 the paragraph runs: the three things reinforce each other and erode the state; conflict breeds crime; crime funds conflict; and after fighting, spare arms keep crime alive.",
+  "check": "In gap 3 the paragraph runs: the three things feed each other; crime pays for armed groups; such groups break the state's hold, and conflict makes a setting for crime; in that setting, even the peace is given over to crime.",
   "sure": "sure",
   "doubt": null
 }

@@ -5,28 +5,28 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "The four sentences: one says where the bias truly lies, one sets local human bias against wide AI bias, one explains the wide reach, and one says AI bias is still easier to fix."
+    "in_our_words": "The four sentences: one sets local human bias against wide AI bias, one explains the wide reach of biased algorithms, one says the bias lies in the data and not the algorithm, and one says AI bias is still easier to fix."
   },
-  "entry_point": "Sentence 3's opening, which looks back to a wide impact and so must follow 1.",
+  "entry_point": "Sentence 2 names the popular term for a bias already in play, so it cannot open; sentence 4 can.",
   "ways": [
     "opener, then the pair, then the close",
-    "fix the close and work back"
+    "place the sentence that names the term"
   ],
   "traps": [
     {
-      "choice": "4132",
-      "why_tempting": "Sentence 4 reads like an opener, and the point about data can seem a closing aside."
+      "choice": "2413",
+      "why_tempting": "Sentence 2 reads like a definition that opens a topic, and 3's despite looks back to 1; our first solve chose it."
     },
     {
-      "choice": "4213",
-      "why_tempting": "The point that bias sits in data can seem to explain sentence 4's AI bias at once."
+      "choice": "4132",
+      "why_tempting": "Sentence 3's despite their widespread impact looks back to 1, so it seems to belong just after it."
     }
   ],
   "measures": {
     "steps": 4,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "4132",
+      "choice": "2413",
       "closeness": "near"
     }
   }

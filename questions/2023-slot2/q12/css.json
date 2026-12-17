@@ -7,7 +7,7 @@
     ],
     "in_our_words": "The question's own paragraph: heatwaves grow and hit some groups harder; those at risk do not see their risk, so warnings fail; how heat is told therefore matters, and the media are central to warning."
   },
-  "entry_point": "Find the hinge: warnings fail, so the telling matters.",
+  "entry_point": "Ask what failed and what is offered as the help: the warnings failed, the media can help.",
   "ways": [
     "find what the passage builds to",
     "strike out the faults"
@@ -22,15 +22,15 @@
       "why_tempting": "Climate, vulnerability and failing measures are all in the passage."
     },
     {
-      "choice": "3",
-      "why_tempting": "It names the media's role in alerting, the passage's last point."
+      "choice": "4",
+      "why_tempting": "It keeps the failure and the media together, but lays the failure on the media; our first solve chose it."
     }
   ],
   "measures": {
     "steps": 5,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "3",
+      "choice": "4",
       "closeness": "very near"
     }
   }
