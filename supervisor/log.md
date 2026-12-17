@@ -676,3 +676,14 @@ One short entry for each round, newest last.
 - Read all 11 myself, my answer first. I reach the key on all 5 persuaded; each names a thing in the passage, not the key. The 6 not persuaded truly argue (I lean ours on 3, the key on 3). 0 to change. Person list now 17.
 - Sent **0069** (the 3 differs of 2021, as 0065).
 - Queue: 0066 (running), 0067, 0068, 0069.
+
+## Round 57 — Fri 18 Dec 2026, 00:18–00:22 IST
+
+- New: report on 0066, merged as `fa93238`. 0067 also merged (`836f8af`, BANK_STATUS only); its report is not in yet. Agent on 0068 next. No new owner entry.
+- **Merge reviewed: `fa93238` (0066, CAT 2018 slot 2 solved blind). Sound.** Only 2018-2's question and passage records, its order-pairs file, BANK_STATUS. No code, test, config, package, study, raw or protected change. Solve committed before the key run; no request.
+- Ran in my copy on `836f8af`: types pass; `npm test` 227 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 22 papers.
+- My count: 34 solved, 27 sure, 7 not sure. Matches the report.
+- Read 17 myself, my answer first (rule: q = 1 mod 4 outside the report's sample and the not-sure list, plus q02 q06; every not sure; the 2 sure orders). Same as the record on 15; on the other 2 (q01, q10) I lean to the rival the record already names. 0 to change.
+- Built 2017 slot 1 in a scratch clone for its numbers: 34 questions, 5 passages, 24 tied, 10 alone, 7 typed (all five sentences); check passes.
+- Sent **0070** (solve 2017-1), **0071** (its key page), **0072** (its key), **0073** (the 5 differs of 2020).
+- Queue: 0068, 0069, 0070, 0071, 0072, 0073.

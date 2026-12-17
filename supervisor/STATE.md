@@ -1,5 +1,27 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 00:22 IST, round 57.
+
+- **Head of `main` last reviewed:** `fa93238` (0066, CAT 2018 slot 2 solved blind). **Sound.** `main` is now at `836f8af` (0067 merged; its diff is BANK_STATUS only; report not yet in the mailbox: review next round).
+  - Files: 136 under `questions/2018-slot2/`, 10 under `passages/2018-slot2/`, `checks/2018-slot2/order-pairs.json`, BANK_STATUS. No code, test, config, package, study, raw, gitignore or protected change. Commits: build `5f415a0`, solve `1383507`, then key run (empty) `0360c65`: solve before key.
+  - Ran in my copy on `836f8af`: types 0; 227 tests; check.ts 0; check-copy 0; check-records --solved 0 for all 22 papers.
+  - My count: 2018-2 34 solved, 27 sure, 7 not sure (q01 q10 q17 q23 q27 q28 q30). Matches the report. Totals unchanged: validated 480; agree 502; differ 33; no key 5 (+34 of 2018-2 not yet keyed).
+  - Blind: agent opened only 2024-1 q01 for layout (allowed).
+  - **My read, answer first, 17 questions:** rule: q = 1 mod 4 not in the report's sample or not-sure list (q05 q09 q21 q25 q29 q33) + q02 q06; every not sure (7); the 2 sure orders (q24 q26). Same as the record on 15. q10: I lean rival 4, q01: I lean rival 2; both already "not sure" with that rival named. q25 I first had 3, on a second look agree with 1. **0 to change.**
+- **Sent round 57:** **0070** (solve 2017-1, copy of 0066; 7 typed, all 5 sentences: orders q19 q26 q27 q30, odd q08 q15 q29; 16 one-move rivals for an order of five; p2 para 5 no stop as read), **0071** (key page 2017-1), **0072** (key 2017-1), **0073** (2020 differs: 2020-1 q01 q12; 2020-2 q09 q15; 2020-3 q23; two odd-one-out; no-key 4 left out).
+- **Queue (round 57):** 0068 (next), 0069, 0070, 0071, 0072, 0073. (0067 merged, report pending.)
+- **On 0067 report:** as 0062: requests ≤3, one host, 200s; raw-keys tracked 0; only BANK_STATUS.
+- **On 0068 merge:** as 0063: only 2018-2 key file, metadata, compare, BANK_STATUS; other key files same bytes; my count (`node ~/scratch-varc/r33/count.js ~/dev/varc-bank`).
+- **On 0069 merge look for:** as 0065: only the 3 folders + compare + BANK_STATUS; none validated; read all 3, answer first (`~/scratch-varc/r48/showp.sh <bank> <paper> <q>`).
+- **On 0070 merge look for:** as 0066; 2017-1 typed 7 all 5 sentences; order pairs of 4 orders, 16 rivals each; read 8 + every not sure + every order, answer first (`~/scratch-varc/r41/show.sh <bank> 2017-slot1 qNN`); my scratch build gave the same numbers (clone deleted).
+- **On 0071, 0072:** as 0067/0068. **On 0073:** as 0069, 5 folders; odd-one-out link reasoning.
+- **Next notes:** then 2019 differs (5: 2019-1 q09 q20; 2019-2 q18 q30 q33), then 2018 differs (2018-1 q01 q04 q22 q28 + 2018-2's once keyed), then 2017-2 solve (+ page + key; build first in scratch for its numbers), then 2017 differs. Then step 5 (the lists proposal) once all 24 solved. No-key left (5) for a later look or a person. BANK_STATUS double 0039 line (low).
+- **For a person so far (17):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-1 q21, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22.
+- **Open with the owner:** none of mine.
+
+## Earlier rounds
+
+- **Round 56 (00:08 IST):**
 **Written:** Fri 18 Dec 2026, 00:08 IST, round 56.
 
 - **Head of `main` last reviewed:** `14256e4` (0065, the 11 differs of 2022 read again). **Sound.**
@@ -17,7 +39,6 @@
 - **For a person so far (17):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-1 q21, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22.
 - **Open with the owner:** none of mine.
 
-## Earlier rounds
 
 - **Round 55 (23:59 IST):**
 **Written:** Thu 17 Dec 2026, 23:59 IST, round 55.
