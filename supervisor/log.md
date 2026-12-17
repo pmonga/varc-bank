@@ -469,3 +469,13 @@ One short entry for each round, newest last.
 - **Finding:** the key-page inventory holds only the latest fetch run, so the reader cannot find 2021's pages, which 0044 needs. Amended 0044 before it started: a reader mend (test first, no request, fetch.ts unchanged but `export`) to find a page from the kept index and answers; same-bytes proof for all 17 papers.
 - Sent **0046**: the 2iim key of 2020-2 read, into records, compared (copy of 0041).
 - Queue: 0042 (running), 0043, 0044 (amended), 0045, 0046.
+
+## Round 36 — Thu 17 Dec 2026, 21:16–21:21 IST
+
+- New: report on 0042. Agent on 0043. No new owner entry.
+- **Merge reviewed: `3dd0da0` (0042, the solve of 2020 slot 2). Sound.** Files: only 2020-2's records (26 questions, 4 passages), its order pairs file, BANK_STATUS. No code, test, study or protected file change.
+- Ran in my copy on `3dd0da0`: types pass; `npm test` 176 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 17 papers. 8-word runs in study/ and checks/: 0.
+- My count: 26 solved, 21 sure, 5 not sure (under a quarter); spread 11/3/3/4 of 21; no page key. Matches the report.
+- My read, rule: q02, 05, 08, 11, 14, 17, 20, 23, plus the other not sure (q09, q16) and the other orders (q01, q10): 12, my answer first. Agree with all 12; my own doubts fell on the same four (q08, q16, q20, q23) with the same rivals. 0 to change.
+- Sent **0047** (solve of 2020-3, copy of 0042), **0048** (2iim page of 2020-3, stops until 0047 is merged), **0049** (2020-3 key read, into records, compared).
+- Queue: 0043 (running), 0044, 0045, 0046, 0047, 0048, 0049.

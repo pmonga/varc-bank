@@ -8,6 +8,8 @@ Nothing.
 
 ## Taken in (no question)
 
+- **17 Dec 2026, 21:21 IST. CAT 2020 slot 2 is solved (note 0042) and checked by my read.** 26 questions: 21 sure, 5 not sure; each not sure names its rival and its case. The page marks no key for this paper. I read 12 with my own answer first and agree with all 12. All checks pass (176 tests). 17 papers of 24 solved. Next: 2020 slot 2's key (0045, 0046), then CAT 2020 slot 3 solved, its key page kept and its key compared (0047–0049).
+
 - **17 Dec 2026, 21:03 IST. CAT 2020 slot 1's key page is kept (note 0039: 3 requests, all fine, 24 of the allowed 80 so far). Note 0040 was not done** (see Open: the design page and your entry 3 disagree). 277 questions are validated. Next: 2020 slot 1's key read and compared (0041, running), the solve of 2020 slot 2 (0042), two small mends of the key program (0043, 0044), then 2020 slot 2's key page (0045).
 
 - **17 Dec 2026, 20:58 IST. The 8 answers of 2025 that differed from the key, read again (note 0037): 5 now take the key's answer, 3 do not and go to a person. And four more papers keyed (note 0038).** All checks pass (172 tests); my counts from the files are the same.

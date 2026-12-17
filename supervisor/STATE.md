@@ -1,7 +1,26 @@
 # The supervisor's state
 
-**Written:** Thu 17 Dec 2026, 21:20 IST, round 35.
+**Written:** Thu 17 Dec 2026, 21:21 IST, round 36.
 
+- **Head of `main` last reviewed:** `3dd0da0` (0042, solve of 2020-2). **Sound.** Files: only `questions/2020-slot2/` (26 × 4), `passages/2020-slot2/` (4), `checks/2020-slot2/order-pairs.json`, BANK_STATUS. No code, test, study, protected, package or config change.
+  - Ran in my copy on `3dd0da0`: types; 176 tests; check.ts 0; check-copy 0; `check-records --paper <y>-<s> --solved` 0 for all 17 papers.
+  - My count: 26 solved, 5 not sure (q08, q09, q16, q20, q23); spread 11/3/3/4 of 21 (lean to 1 this paper, like 2021-1; the 2iim key will tell); typed q01 2143, q07 2, q08 2413, q09 5, q10 1342; key fields empty. 8-word runs (`~/scratch-varc/runs.js`) 0. Matches the report.
+  - **My read, answer first (12: q01,02,05,08,09,10,11,14,16,17,20,23):** agree all 12. My own doubts fell where theirs did (q08 rival 2134, q16 rival 4, q20 rival 4, q23 rival 3). Layout opened 2024-1 q05 only: within rule.
+- **Sent round 36:** **0047** solve 2020-3 (copy of 0042; typed q05, q06, q07, q23, q26 by read files with no choices; stops if 0042 not on main). **0048** fetch 2iim page of 2020-3 (copy of 0045; stops if 0047 not merged; ≤ 3 requests). **0049** key of 2020-3 read, into records, compared (copy of 0046; stops if 0047 or 0048 not merged; `--note 0049`).
+  - **On 0047 merge look for:** as 0042; read 8 (q02,05,08,11,14,17,20,23) + every not sure + the orders, answer first.
+  - **On 0048 merge look for:** only BANK_STATUS; raw-keys tracked 0; across runs ≤ 30 of 80.
+  - **On 0049 merge look for:** as 0041/0046; only 2020-3's metadata; my count after (`~/scratch-varc/r33/count.js`).
+- **On 0044 merge look for (round 35):** read-keys + tests only in code; fetch.ts diff at most `export`; every non-tied key entry same bytes; report item 8.
+- **On 0045 merge look for:** only BANK_STATUS; raw-keys tracked 0; ≤ 27 of 80.
+- **On 0046 merge look for:** as 0041; only 2020-2's metadata; my count after.
+- **On 0043 merge look for:** check-records + key.ts + tests + BANK_STATUS only; no record changed.
+- **Queue (round 36):** 0043 (running since 21:15), 0044 (amended), 0045, 0046, 0047, 0048, 0049.
+- **Next notes:** solve 2019-1 after I read 0047 (copy of 0047; 34 q, 5 passages, 7 typed by round-29 scratch build: find typed by read files with no choices); resend of 0040 when the planning chat mends the design page; the 33 differs of 2021–2024 when the planning chat says yes; 2017/2018 reader mend before their builds.
+- **Open with the owner (unchanged):** 0040 vs design section 1 (21:03); the 33 differs re-read (20:58); explanations fetch (recommend no). from-owner.md unchanged since 19:33 IST.
+
+## Earlier rounds
+
+- **Round 35:**
 - **Head of `main` last reviewed:** `24ee100` (0041, key of 2020-1). **Sound.** Files: read-keys.ts (mend: lettered sentences A., B. and a lettered typed mark, only on a question with no choices; words beside a one-letter mark must match the sentence it names, words beside an order → no key), tests (keys.test.ts +4, keys_made_up.ts), key file 2020-slot1, 23 metadata.json of 2020-1, compare file, BANK_STATUS. No protected, package, config, fetch.ts, .gitignore, passages or study change. Key file: 2iim, official false, only why_none strings >4 words. raw-keys tracked 0.
   - Ran in my copy on `24ee100`: types; 176 tests; check.ts 0; check-copy 0; `check-records --paper <y>-<s> --solved` 0 for all 16 papers (form is `2020-1`, not `2020-slot1`).
   - **My count** (`node ~/scratch-varc/r33/count.js ~/dev/varc-bank`): validated 295; not-sure agree 43; sure agree re-solved 2; differ 38 (17 sure, 21 not sure); no 2iim key 8 (2020-1 q21 weak, q23, q24 tied; the 5 tied of 2021). Matches the report.
@@ -12,7 +31,7 @@
 - **Next notes:** solve 2020-3 after I read 0042 (copy of 0042); resend of 0040 when the planning chat mends the design page; the 33 differs of 2021–2024 when the planning chat says yes; fetch 2020-3 key page after its solve.
 - **Open with the owner (unchanged):** 0040 vs design section 1 (21:03); the 33 differs re-read (20:58); explanations fetch (recommend no). from-owner.md unchanged since 19:33 IST.
 
-## Earlier rounds
+
 
 - **Round 34: 0040 NOT DONE, rightly.** The design copy, section 1 (line 24), says "validated" only when the key agrees with a SURE solve or a person settled it; from-owner entry 3 says not-sure + agree is "Validated". The agent obeys the design page. **Owner's (handbook 10: note vs design).** In `for-owner.md` Open, 21:03: I recommend entry 3 and the design page mended; then resend 0040 under a new number. 0040 is used up. 37 records wait (40 after 0041). **0041 rule:** "if 0040 is not merged, go on by the program on main, say so" — fine.
 - **Sent round 34: 0045** fetch 2iim page of 2020-2 (copy of 0039; stops if 0042 not merged; ≤ 3 requests; scratch never /tmp). **On merge look for:** only BANK_STATUS; raw-keys tracked 0; across runs ≤ 27 of 80.
