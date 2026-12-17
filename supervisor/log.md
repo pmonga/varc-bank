@@ -750,3 +750,14 @@ One short entry for each round, newest last.
 - Read the 5 myself, my answer first. 2019-2 q18, q30, q33 (persuaded): I reach the key in each; each record names the link or turn in the passage our first solve missed, and keeps the old answer in its doubt. 2019-1 q09 (not persuaded): I lean ours mildly. 2019-1 q20: both cases written; I cannot settle it. 0 to change. Person list now 24.
 - No note sent: the queue holds five.
 - Queue: 0075 (running), 0076, 0077, 0078, 0079.
+
+## Round 64 — Fri 18 Dec 2026, 01:21–01:25 IST
+
+- New: report on 0075, merged as `109b174`. Agent on 0076 (since 01:20). No new owner entry.
+- **Merge reviewed: `109b174` (0075, the 8 differs of 2018 read again). Sound.** Only the 8 question folders, the two 2018 order-pairs files (q28 of each only), two compare files, BANK_STATUS. No code, test, config, package, passages, study, raw or protected change; no request; no explanation or key page opened.
+- Ran in my copy on `109b174`: types pass; `npm test` 227 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 23 papers.
+- My count: 537 validated, 570 agree, 31 differ, 7 no key. 2018: 64 agree, 3 differ, as the report. All 8 stay `solved`, none validated.
+- Read the 8 myself, my answer first. Persuaded: 2018-2 q25, q28 I reach the key; 2018-1 q04 I lean the key mildly; 2018-1 q22, q28 I lean our old answer mildly, but each record names a real link, stays not sure and states our old case in its doubt: no change, listed for a person's glance. Not persuaded 2018-1 q01, 2018-2 q17, q27: both cases written. 0 to change. Person list now 27.
+- My slip: 0075 gave the records check under `scripts/pastpapers/`; it is `scripts/bank/`. The agent found it. New notes will name the right folder.
+- No note sent: the queue holds four.
+- Queue: 0076 (running), 0077, 0078, 0079.

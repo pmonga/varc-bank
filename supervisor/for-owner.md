@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 01:24 IST. The 8 differing answers of 2018 read again (note 0075, merged and checked).** All checks pass (227 tests); my count from the files is the same.
+  - 5 persuaded by the key (2018-1 q04, q22, q28; 2018-2 q25, q28): each names what our first read missed. I reach the key on 3; on 2018-1 q22 and q28 I lean our old answer mildly. Both stay "not sure" with our old case written: for a person's glance.
+  - 3 not persuaded (2018-1 q01, 2018-2 q17, q27), "not sure", both cases written, listed for a person.
+  - **All 23 keyed papers: 537 validated, 31 differ, 7 without a key.**
+  - **For a person so far: 27 questions.**
+  - Next: CAT 2017 slot 2, the last paper, solved and keyed (0076 running, 0077, 0078), then 2017-1's differs (0079).
+
 - **18 Dec 2026, 01:10 IST. The 5 differing answers of 2020 read again (note 0073, merged and checked).** All checks pass (227 tests); my count from the files is the same.
   - 2 persuaded by the key (2020-1 q01, 2020-3 q23): each names what our first read missed in the passage. I reach the key on both (mildly on q23, which stays "not sure").
   - 3 not persuaded (2020-1 q12, 2020-2 q09, 2020-2 q15), now "not sure", both cases written, listed for a person. q15 had been marked "sure".
