@@ -1,28 +1,30 @@
 {
-  "answer": "2",
+  "answer": "1",
   "ways": [
     {
-      "name": "keep all three parts",
+      "name": "find the turn, then match",
       "steps": [
-        "The passage: language is found only in our line; it is not one thing but a bundle of traits evolved over a long time; and it draws on old primate abilities such as memory.",
-        "Choice 2 keeps all three: a derived trait found only in humans, evolved over time, involving memory."
+        "The paragraph opens on what is granted: language is found in our line alone, with no proof of it in any other species.",
+        "Then however turns to the author's own point: language is not one thing but a bundle of traits that grew over a long time.",
+        "Moreover adds the second half of that point: the bundle leans on abilities old in the primate line, such as memory, so the whole faculty is more than its uniquely linguistic part.",
+        "The main line is how language came to be, its own features built on older cognition; choice 1 holds that, and it is choice 1."
       ],
       "skills": [
-        "S-judge-summary",
-        "S-main-point"
+        "S-main-point",
+        "S-judge-summary"
       ],
       "knowledge": [
         "K-summary-tests",
-        "K-academic-vocabulary"
+        "K-signal-words"
       ]
     },
     {
       "name": "strike out",
       "steps": [
-        "Choice 1 drops that language is ours alone.",
-        "Choice 3 drops the uniqueness and the old abilities, and calls it linguistic evolution only.",
-        "Choice 4 keeps only the opening claim.",
-        "Choice 2 is left."
+        "Choice 4 keeps only the granted opening and none of the turn.",
+        "Choice 3 keeps the not-one-thing point but calls the process linguistic alone, where the paragraph ends on parts that are not linguistic.",
+        "Choice 2 keeps the opening and lists memory as one more thing language involves, losing that memory is old and shared, the very fact that qualifies the opening.",
+        "Choice 1 is left: language grew, its linguistic features building on older abilities such as memory."
       ],
       "skills": [
         "S-eliminate",
@@ -36,19 +38,19 @@
   ],
   "wrong": [
     {
-      "choice": "1",
-      "why_wrong": "It drops that language is unique to humans, the passage's first claim."
+      "choice": "2",
+      "why_wrong": "Our first pick. It gives most weight to the opening the paragraph grants before its turn, and turns memory into a mere ingredient; the paragraph's point is that memory is an old primate ability the faculty draws on, so the faculty is not wholly ours alone. Each of its parts is in the text, but the relation that is the paragraph's point is lost."
     },
     {
       "choice": "3",
-      "why_wrong": "It drops uniqueness and memory, and calls the process linguistic only, though the passage says it draws on more than linguistic parts."
+      "why_wrong": "It keeps the bundle but makes the process linguistic only, where the paragraph says the faculty draws on more than linguistic parts."
     },
     {
       "choice": "4",
-      "why_wrong": "Only the opening claim; it misses the bundle and the old abilities."
+      "why_wrong": "It keeps only the opening, which the paragraph grants and then qualifies."
     }
   ],
-  "check": "Choice 2 is the only one that keeps each of the passage's three moves.",
-  "sure": "sure",
-  "doubt": null
+  "check": "Read choice 1 alone: language grew, its own features resting on older cognition such as memory; that is where the turn and the close of the paragraph lead.",
+  "sure": "not sure",
+  "doubt": "Our old answer was 2. Its case: it alone keeps the opening claim that language is ours alone, as well as change over time and memory, and choice 1 drops that claim. It is weaker because the paragraph grants that claim before its however, and spends its turn and close on the bundle built on old abilities; choice 2 lists memory without that link, and choice 1 keeps it."
 }

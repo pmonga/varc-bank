@@ -1,13 +1,13 @@
 {
-  "answer": "4231",
+  "answer": "2431",
   "ways": [
     {
-      "name": "fix the two pairs, then join them",
+      "name": "read each block as claim, then unpacking",
       "steps": [
-        "Sentence 2 glosses its economy as treating objects as alike, a restating of what 4 sets out as the meaning of categorizing: 4 then 2.",
-        "Sentence 1 is a case (living things) of the general claim of 3 (what the senses take in has structure): 3 then 1.",
-        "No link joins 2 to 3, so that pair is not fixed and the two blocks could swap.",
-        "Ours puts the definition first, then why we treat things as alike, then why the world lets us, with its case: 4, 2, 3, 1."
+        "Sentence 2 makes a claim and glosses its own new term at once: the economy it speaks of is the habit of taking objects as alike.",
+        "Sentence 4 takes up that sameness and names the act behind it, categorizing, and adds the half 2 did not say: things outside the class are held apart. So 2 comes before 4.",
+        "Sentence 3 makes a second claim, that what the senses take in is ordered, and 1 gives living things as a case of that order: 3 then 1.",
+        "Both blocks now run the same way, a claim and then its unpacking, and the second gives what the world must be like for the first to pay: 2, 4, 3, 1."
       ],
       "skills": [
         "S-order-sentences",
@@ -19,13 +19,11 @@
       ]
     },
     {
-      "name": "try the near orders",
+      "name": "test the direction of the 2-4 link",
       "steps": [
-        "Orders 2431, 2341 and 2314 fail: 2's restating gloss comes before what it restates.",
-        "Orders 4321 and 4312 fail: 2 is cut off from the definition it restates.",
-        "Order 3421 fails: the case of 1 is cut off from its claim in 3.",
-        "Orders 4213, 1423 and 4123 fail: the case of 1 comes before the claim it is a case of.",
-        "None of the nine survives; the swap of the two blocks, 3142, is not a one-move order and fails on no link."
+        "The pairs 2-4 and 3-1 are fixed by sense; the open question is which of 2 and 4 leads.",
+        "With 4 first, 2's gloss says over again what 4 has just set out, and 2's term arrives after its meaning; with 2 first, 4 adds the second half of the act and gives it its name.",
+        "So 2 leads; 3 cannot open, as it would leave 2 and 4 with nothing to follow from; 2431 stands."
       ],
       "skills": [
         "S-order-sentences",
@@ -33,30 +31,30 @@
       ],
       "knowledge": [
         "K-paragraph-roles",
-        "K-reference-words"
+        "K-signal-words"
       ]
     }
   ],
   "wrong": [
+    {
+      "choice": "4231",
+      "why_wrong": "Our first pick. It puts the definition of categorizing before the claim it unpacks, so 2's gloss of its own term repeats what 4 has said, and the first block runs the other way from the second. We had read 2's gloss as restating 4; it glosses its own word, and 4 builds on it."
+    },
     {
       "choice": "1423",
       "why_wrong": "It opens on a case before any claim it could be a case of."
     },
     {
       "choice": "2314",
-      "why_wrong": "The gloss comes before the definition, and the case is split from the definition's pair."
+      "why_wrong": "It splits 2 from the sentence that unpacks it, and puts the case of 1 before its claim's partner is done."
     },
     {
       "choice": "2341",
-      "why_wrong": "The gloss comes first, and the case of 1 is cut from its claim."
-    },
-    {
-      "choice": "2431",
-      "why_wrong": "The gloss in 2 comes before the definition it restates."
+      "why_wrong": "It splits 2 from 4 and 3 from 1, breaking both pairs."
     },
     {
       "choice": "3142",
-      "why_wrong": "No link fails; it only puts the structure of the world before the topic of categorizing is named."
+      "why_wrong": "It puts the world's order before the claim it is there to support, and leaves 4 to name the act after the paragraph has moved on."
     },
     {
       "choice": "3421",
@@ -72,14 +70,14 @@
     },
     {
       "choice": "4312",
-      "why_wrong": "Sentence 2 closes far from the definition it restates, after a case it has nothing to do with."
+      "why_wrong": "Sentence 2 is cut from 4 and closes after a case it has nothing to do with."
     },
     {
       "choice": "4321",
-      "why_wrong": "Sentence 3 cuts 2's gloss from the definition, and 1's case follows 2, not its claim."
+      "why_wrong": "Sentence 3 cuts 2 from 4, and 1's case follows 2, not its claim."
     }
   ],
-  "check": "Read 4, 2, 3, 1: definition, its restating gloss, the general claim of structure, and its case; both fixed pairs sit together.",
+  "check": "Read 2, 4, 3, 1: a claim about economy and what that act is, then a claim about the world's order and a case of it; each block is claim then unpacking.",
   "sure": "not sure",
-  "doubt": "Rival 3142: the two pairs (4 with 2, 3 with 1) are fixed, but nothing links 2 to 3, so the pairs may swap; a reader may open on the structured input of the senses and its case, then define categorizing and give the economy. The case for ours: the paragraph is about categorizing, and the definition leads into why we treat things as alike and why the world makes that work."
+  "doubt": "Our old answer was 4231. Its case: a definition is a natural opening, and 2 can follow it as the reason we bother to categorize. It is weaker because 2 already glosses its own term, so 4 before it makes 2 repeat, and the two blocks then run opposite ways. The swap of blocks, 3142, also breaks no link outright."
 }

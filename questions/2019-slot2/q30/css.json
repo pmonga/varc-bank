@@ -5,17 +5,17 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "Language is ours alone, yet it is no single thing but a bundle of traits evolved over a long time, drawing on old abilities such as memory."
+    "in_our_words": "The paragraph grants that language is ours alone, then turns: it is a bundle of traits grown over a long time, its own features resting on old primate abilities such as memory."
   },
-  "entry_point": "The three moves: unique, a bundle evolved over time, built on old abilities.",
+  "entry_point": "The however that turns from what is granted to the author's point, and the moreover that completes it.",
   "ways": [
-    "keep all three parts",
+    "find the turn, then match",
     "strike out"
   ],
   "traps": [
     {
-      "choice": "1",
-      "why_tempting": "It is the point of the last sentence."
+      "choice": "2",
+      "why_tempting": "It keeps a piece of each part, the uniqueness, the growth and memory; but it drops how memory bears on the point."
     },
     {
       "choice": "3",
@@ -27,11 +27,11 @@
     }
   ],
   "measures": {
-    "steps": 2,
+    "steps": 4,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "1",
-      "closeness": "near"
+      "choice": "2",
+      "closeness": "very near"
     }
   }
 }
