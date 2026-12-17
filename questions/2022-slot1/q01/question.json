@@ -1,0 +1,30 @@
+{
+  "id": "2022-s1-q01",
+  "year": 2022,
+  "slot": 1,
+  "number": 1,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (option 1, 2, 3, or 4) the following sentence would best fit.\nSentence: Easing the anxiety and pressure of having a “big day” is part of the appeal for many couples who marry in secret.\nParagraph: Wedding season is upon us and - after two years of Covid chaos that saw nuptials scaled back- you may think the temptation would be to go all out. ___(1)___. But instead of expanding the guest list, many couples are opting to have entirely secret ceremonies. With Covid case numbers remaining high and the cost of living crisis meaning that many couples are feeling the pinch, it’s no wonder that some are less than eager to send out invites. ___(2)___. Plus, it can’t hurt that in celebrity circles getting married in secret is all the rage. ___(3)___. “I would definitely say that secret weddings are becoming more common,” says Landis Bejar, the founder of a therapy practice, which specialises in helping brides and grooms manage wedding stress. “People are looking for ways to get out of the spotlight and avoid the pomp and circumstance of weddings. ___(4)___. They just want to get to the part where they are married.”",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Option 1"
+    },
+    {
+      "id": "2",
+      "text": "Option 2"
+    },
+    {
+      "id": "3",
+      "text": "Option 3"
+    },
+    {
+      "id": "4",
+      "text": "Option 4"
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2022/slot1/varc/q001.json"
+}

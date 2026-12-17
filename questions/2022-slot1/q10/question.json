@@ -1,0 +1,30 @@
+{
+  "id": "2022-s1-q10",
+  "year": 2022,
+  "slot": 1,
+  "number": 10,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nIt’s not that modern historians of medieval Africa have been ignorant about contacts between Ethiopia and Europe; they just had the power dynamic reversed. The traditional narrative stressed Ethiopia as weak and in trouble in the face of aggression from external forces, so Ethiopia sought military assistance from their fellow Christians to the north. But the real story, buried in plain sight in medieval diplomatic texts, simply had not yet been put together by modern scholars. Recent research pushes scholars of medieval Europe to imagine a much more richly connected medieval world: at the beginning of the so-called Age of Exploration, there is evidence that the kings of Ethiopia were sponsoring their own missions of diplomacy, faith and commerce.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Medieval texts have documented how strong connections between the Christian communities of Ethiopia and Europe were invaluable in establishing military and trade links between the two civilisations."
+    },
+    {
+      "id": "2",
+      "text": "Historians were under the illusion that Ethiopia needed military protection from their neighbours, but in fact the country had close commercial and religious connections with them."
+    },
+    {
+      "id": "3",
+      "text": "Medieval texts have been ‘cherry-picked’ to promote a view of Ethiopia as weak and in need of Europe’s military help with aggressive neighbours, but recent studies reveal it was a well-connected and outward-looking culture."
+    },
+    {
+      "id": "4",
+      "text": "Medieval historical sources selectively promoted the narrative that powerful European forces were called on to protect weak African civilisations such as Ethiopia, but this is far from reality."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2022/slot1/varc/q010.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2022-s1-q06",
+  "year": 2022,
+  "slot": 1,
+  "number": 6,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The value that the modern West assigns to “an unassailable original” has resulted in all of the following EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "it discourages them from simultaneous displays of multiple copies of a painting."
+    },
+    {
+      "id": "2",
+      "text": "it allows regular employment for certain craftsmen."
+    },
+    {
+      "id": "3",
+      "text": "it discourages them from making interventions in ancient art."
+    },
+    {
+      "id": "4",
+      "text": "it discourages them from carrying out human cloning."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s1-p1",
+  "from": "past_papers/read/cracku/2022/slot1/varc/q006.json"
+}

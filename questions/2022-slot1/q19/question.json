@@ -1,0 +1,30 @@
+{
+  "id": "2022-s1-q19",
+  "year": 2022,
+  "slot": 1,
+  "number": 19,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "On the basis of the passage, which one of the following statements can be regarded as true?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The Stoics valorised the pursuit of money, power, and sexual gratification."
+    },
+    {
+      "id": "2",
+      "text": "The Stoic influences can be seen in multiple religions."
+    },
+    {
+      "id": "3",
+      "text": "The Epicureans believed in controlling all emotions."
+    },
+    {
+      "id": "4",
+      "text": "There were no Stoics in India at the time of the Roman civilisation."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s1-p3",
+  "from": "past_papers/read/cracku/2022/slot1/varc/q019.json"
+}

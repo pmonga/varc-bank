@@ -1,0 +1,30 @@
+{
+  "id": "2022-s1-q09",
+  "year": 2022,
+  "slot": 1,
+  "number": 9,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nAll that we think we know about how life hangs together is really some kind of illusion that we have perpetrated on ourselves because of our limited vision. What appear to be inanimate objects such as stones turn out not only to be alive in the same way that we are, but also in many infinitesimal ways to be affected by stimuli just as humans are. The distinction between animate and inanimate simply cannot be made when you enter the world of quantum mechanics and try to determine how those apparent subatomic particles, of which you and everything else in our universe is composed, are all tied together. The point is that physics and metaphysics show there is a pattern to the universe that goes beyond our capacity to grasp it with our brains.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The effect of stimuli is similar in inanimate objects when compared to animate objects or living beings."
+    },
+    {
+      "id": "2",
+      "text": "Quantum physics indicates that an astigmatic view of reality results in erroneous assumptions about the universe."
+    },
+    {
+      "id": "3",
+      "text": "The inanimate world is both sentient and cognizant like its animate counterpart."
+    },
+    {
+      "id": "4",
+      "text": "Arbitrary distinctions between inanimate and animate objects disappear at the scale at which quantum mechanics works."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2022/slot1/varc/q009.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2022-s1-q13",
+  "year": 2022,
+  "slot": 1,
+  "number": 13,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following observations is a valid conclusion to draw from the statement, “From out of the primal darkness of Mankind’s earliest years, come whispers of eerie creatures, not quite alive (or alive in a way which we can understand), yet not quite dead either.”?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Mankind’s early years were marked by a belief in the existence of eerie creatures that were neither quite alive nor dead."
+    },
+    {
+      "id": "2",
+      "text": "Long ago, eerie creatures used to whisper in the primal darkness that they were not quite dead."
+    },
+    {
+      "id": "3",
+      "text": "Mankind’s primal years were marked by creatures alive with eerie whispers, but seen only in the darkness."
+    },
+    {
+      "id": "4",
+      "text": "We can understand the lives of the eerie creatures in Mankind’s early years through their whispers in the darkness."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s1-p2",
+  "from": "past_papers/read/cracku/2022/slot1/varc/q013.json"
+}

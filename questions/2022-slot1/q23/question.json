@@ -1,0 +1,30 @@
+{
+  "id": "2022-s1-q23",
+  "year": 2022,
+  "slot": 1,
+  "number": 23,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following claims can be inferred from the passage, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the significance of parental authority to children’s safety does not therefore imply that parental authority is a permanent aspect of human nature."
+    },
+    {
+      "id": "2",
+      "text": "the critical theory of technology argues that, as issues of human rights become more prominent, we lose sight of the ways in which the social order becomes more authoritarian."
+    },
+    {
+      "id": "3",
+      "text": "analyses of technologies must engage with their social histories to be able to reveal their implicit and explicit meanings for us."
+    },
+    {
+      "id": "4",
+      "text": "technologies seek to privilege certain dimensions of human nature at a high cost to lived nature."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s1-p4",
+  "from": "past_papers/read/cracku/2022/slot1/varc/q023.json"
+}
