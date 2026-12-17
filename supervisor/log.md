@@ -151,3 +151,19 @@ One short entry for each round, newest last.
 - Sent 0012 (q12 marked not sure; q01 slot 1 doubt adds 2143; `keyed()` temp folders). It waits for 0010 and 0011 to merge.
 - From 0013, every solve note: check each typed key against the solver's own pairs before committing.
 - Queue: 0010 (running), 0011, 0012.
+
+## Round 11 — Thu 17 Dec 2026, 17:40–17:45 IST
+
+- New: report on 0010. Agent now on 0011; 0012 queued.
+- **Merge reviewed: `fbb855f` (0010). Sound.**
+  - Files: only `questions/2025-slot3/`, `passages/2025-slot3/`, `study/knowledge.md`, `BANK_STATUS.md`. No protected file, no package file, no code, nothing in `past_papers/` or `checks/`.
+  - Order: build `f5eee1a` (empty records alone), solve `3253524` (solution, css, metadata, reading only; no `question.json` touched), status `61944ba`. No key commit: the page marks no key; `key.ts` changed nothing.
+  - Ran in my copy: `npm run types` passes; `npm test` 108 pass; `check.ts` 0; `check-records --solved` 0 for 2025-1, 2025-2, 2025-3. Tree clean. Secrets: none in the diff.
+  - Counts mine, by script: 19 sure, 5 not sure (q01, q06, q10, q14, q16), all 24 `solved` with one review entry, all with 2 ways; choice spread 6/3/4/7 as the report. Each doubt names a rival and its case.
+  - New entry `K-ethics-terms`: knowledge, fine; named by no skill yet. Noted for the lists.
+  - My read as a teacher, rule: as round 9 (q02, q05, q08, q11, q14, q17, q20, q23), q24 added to make 8 sure ones, plus every not-sure one; my answer first. 8 sure: agree with all 8. Not sure: agree with q06, q10, q16; torn on q14; lean to the rival 2143 on q01. 0 to change.
+  - Passages p1–p4 read whole: tied right, paragraphs as the source.
+- Not stopped: 5 of 24 not sure, under a quarter.
+- Decided, the owner's to overrule: typed orders checked by code against their own steps, pairs in `checks/` (no record-shape change). In `for-owner.md`.
+- Sent 0013 (order-pairs check, with tests; file for 2025-3 only) and 0014 (solve of 2024 slot 1, once, with the pairs before the commit).
+- Queue: 0011 (running), 0012, 0013, 0014.
