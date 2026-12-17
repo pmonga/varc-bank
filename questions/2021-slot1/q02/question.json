@@ -1,0 +1,30 @@
+{
+  "id": "2021-s1-q02",
+  "year": 2021,
+  "slot": 1,
+  "number": 2,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following best explains the “additional complexity” that the example of the incense burner illustrates regarding personhood for the Classic Maya?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The example adds a new layer to the nonbinary understanding of personhood by bringing in a third category that shares a similar relation with the previous two."
+    },
+    {
+      "id": "2",
+      "text": "The example provides an exception to the nonbinary understanding of personhood that the passage had hitherto established."
+    },
+    {
+      "id": "3",
+      "text": "The example adds a new layer to the nonbinary understanding of personhood by bringing in a third category that shares a dissimilar relation with the previous two."
+    },
+    {
+      "id": "4",
+      "text": "The example complicates the nonbinary understanding of personhood by bringing in the sacred, establishing the porosity of the divine and the profane."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s1-p1",
+  "from": "past_papers/read/cracku/2021/slot1/varc/q002.json"
+}

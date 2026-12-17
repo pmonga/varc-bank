@@ -1,0 +1,30 @@
+{
+  "id": "2021-s1-q24",
+  "year": 2021,
+  "slot": 1,
+  "number": 24,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nForeign peacekeepers often exist in a bubble in the poor countries in which they are deployed; they live in posh compounds, drive fancy vehicles, and distance themselves from locals. This may be partially justified as they are outsiders, living in constant fear, performing a job that is emotionally draining. But they are often despised by the locals, and many would like them to leave. A better solution would be bottom-up peacebuilding, which would involve their spending more time working with communities, understanding their grievances and earning their trust, rather than only meeting government officials.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Peacekeeping duties would be more effectively performed by local residents given their better understanding, knowledge and rapport with their own communities."
+    },
+    {
+      "id": "2",
+      "text": "The environment in poor countries has tended to make foreign peacekeeping forces live in enclaves, but it is time to change this scenario."
+    },
+    {
+      "id": "3",
+      "text": "Extravagant lifestyles and an aloof attitude among the foreigners working as peacekeepers in poor countries have justifiably made them the target of local anger."
+    },
+    {
+      "id": "4",
+      "text": "Peacekeeping forces in foreign countries have tended to be aloof for valid reasons but would be more effective if they worked more closely with local communities."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2021/slot1/varc/q024.json"
+}

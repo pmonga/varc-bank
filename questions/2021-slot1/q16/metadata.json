@@ -1,0 +1,26 @@
+{
+  "id": "2021-s1-q16",
+  "section": "VARC",
+  "area": "VA",
+  "kind": null,
+  "source": {
+    "exam": "CAT",
+    "year": 2021,
+    "slot": 1,
+    "number": 16,
+    "site": "cracku",
+    "read_file": "past_papers/read/cracku/2021/slot1/varc/q016.json"
+  },
+  "key": {
+    "value": null,
+    "from": null,
+    "official": false,
+    "agrees_with_ours": null
+  },
+  "status": "draft",
+  "review": [],
+  "made": "taken as it is",
+  "created": "2026-12-17",
+  "updated": "2026-12-17",
+  "version": 1
+}

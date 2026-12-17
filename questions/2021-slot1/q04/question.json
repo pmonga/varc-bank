@@ -1,0 +1,30 @@
+{
+  "id": "2021-s1-q04",
+  "year": 2021,
+  "slot": 1,
+  "number": 4,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following, if true, would not undermine the democratising potential of the Classic Maya worldview?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "They believed that animals like cats and dogs that live in proximity to humans have a more clearly articulated personhood."
+    },
+    {
+      "id": "2",
+      "text": "While they believed in the personhood of objects and plants, they did not believe in the personhood of rivers and animals."
+    },
+    {
+      "id": "3",
+      "text": "They understood the stone implement and the incense burner in a purely human form."
+    },
+    {
+      "id": "4",
+      "text": "They depicted their human healers with physical attributes of local medicinal plants."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s1-p1",
+  "from": "past_papers/read/cracku/2021/slot1/varc/q004.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2021-s1-q08",
+  "year": 2021,
+  "slot": 1,
+  "number": 8,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author of this book review is LEAST likely to support the view that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "tea drinking has become a social ritual worldwide."
+    },
+    {
+      "id": "2",
+      "text": "the ritual of drinking tea promotes congeniality and camaraderie."
+    },
+    {
+      "id": "3",
+      "text": "tea became the leading drink in Britain in the nineteenth century."
+    },
+    {
+      "id": "4",
+      "text": "tea drinking was sometimes promoted as a patriotic duty."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s1-p2",
+  "from": "past_papers/read/cracku/2021/slot1/varc/q008.json"
+}

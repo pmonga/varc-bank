@@ -1,0 +1,30 @@
+{
+  "id": "2021-s1-q10",
+  "year": 2021,
+  "slot": 1,
+  "number": 10,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "This book review argues that, according to Rappaport, tea is unlike other “morality” products because it:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "had an actual beneficial effect on social interaction and society in general."
+    },
+    {
+      "id": "2",
+      "text": "was actively encouraged by interest groups in the government."
+    },
+    {
+      "id": "3",
+      "text": "was marketed by a wide range of interest groups."
+    },
+    {
+      "id": "4",
+      "text": "appealed to a universal group and not just to a niche section of people."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s1-p2",
+  "from": "past_papers/read/cracku/2021/slot1/varc/q010.json"
+}

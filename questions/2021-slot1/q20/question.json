@@ -1,0 +1,30 @@
+{
+  "id": "2021-s1-q20",
+  "year": 2021,
+  "slot": 1,
+  "number": 20,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following constitute a point of difference between the “original” and “modified” versions of the marshmallow test EXCEPT that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the former had human subjects, while the latter had cuttlefish."
+    },
+    {
+      "id": "2",
+      "text": "the former correlated self-control and future success, while the latter correlated selfcontrol and survival advantages."
+    },
+    {
+      "id": "3",
+      "text": "the former used verbal communication with its subjects, while the latter had to develop a symbolic means of communication."
+    },
+    {
+      "id": "4",
+      "text": "the former was performed over a longer time span than the latter."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s1-p4",
+  "from": "past_papers/read/cracku/2021/slot1/varc/q020.json"
+}

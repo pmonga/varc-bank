@@ -1,0 +1,30 @@
+{
+  "id": "2021-s1-q21",
+  "year": 2021,
+  "slot": 1,
+  "number": 21,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following, if true, would best complement the passage’s findings?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Cuttlefish are equally fond of live grass shrimp and raw prawns."
+    },
+    {
+      "id": "2",
+      "text": "Cuttlefish live in big groups that exhibit sociability."
+    },
+    {
+      "id": "3",
+      "text": "Cuttlefish wait longer than 100 seconds for the shrimp drawer to open up."
+    },
+    {
+      "id": "4",
+      "text": "Cuttlefish cannot distinguish between geometrical shapes."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s1-p4",
+  "from": "past_papers/read/cracku/2021/slot1/varc/q021.json"
+}
