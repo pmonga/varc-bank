@@ -10,8 +10,11 @@
  *      so no key is in them; a typed question's numbered sentences, as read, are 1 to n in a row (note 0020);
  *   3. no field named level or time, in any record;
  *   4. metadata: its fields by code; a status past "draft" (solved, validated, active) only with solution.json and css.json filled and
- *      an entry in review; its kind is the css's kind once that is filled; its key is empty, or is the read file's key, from
- *      the kept page, not official, and agrees_with_ours is set by code;
+ *      an entry in review; its kind is the css's kind once that is filled; its key (note 0036) is empty (not yet filled), or is exactly
+ *      what keyOf in records.ts makes from the paper's key file and the read file: the 2iim key where past_papers/keys/<year>-slot<slot>.json
+ *      keys the question (from "2iim"), else the read file's key (from "the kept page"); never official; agrees_with_ours by code.
+ *      Where the first site's mark and the 2iim key both exist and differ, nothing is chosen (key.ts refuses the paper): the key may
+ *      then only be empty or the read file's, as before. A key file not in shape, or naming a question not of the paper, fails;
  *   5. a filled solution.json: the answer is one of the choices (for a typed order, a full order of the sentence numbers; for the
  *      sentence that does not belong, one of them); every wrong choice has a why_wrong; every way has steps; every skill and knowledge
  *      id is in study/skills.md and study/knowledge.md; sure is set;
@@ -25,6 +28,8 @@
  *        (a) the solve is "sure", and the record has a key (key.value not null) and key.agrees_with_ours is true; or
  *        (b) review holds an entry by "person" (a person who settled it), with its note, what and on set.
  *      A "not sure" question may be "validated" (or "active") only by (b). Otherwise the check fails and names the question.
+ *      (a) reads whichever key the record rightly holds (rule 4). A record whose review holds an entry with what exactly
+ *      "re-solved after the key was read" (note 0036: its solve was written after the key was seen) may be validated only by (b).
  *  10. with --solved, when checks/<year>-slot<slot>/order-pairs.json exists (note 0016): each typed order against the pairs its own
  *      first way fixes. The file is, by question id ("q06"), { pairs: [["a","b"], ...], first?: "a", way: "<the way's name>" }: numbers
  *      and a name only, no text. Every question listed exists, is of kind order-sentences and is solved (its solution filled, with an
@@ -39,14 +44,17 @@ import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { metadataCode, passageRecord, questionRecord } from "./build.js";
 import {
-  ALL_KINDS, CLOSENESS, KEY_FROM, KINDS, READING_NEEDED, STATUS, SURE, agrees, isEmpty, parsePaper, pDir, passagesDir, qDir, questionsDir,
-  readJson, readPaper, toJson, two, walk, type Paper, type ReadQuestion,
+  ALL_KINDS, CLOSENESS, KEY_FROM, KINDS, READING_NEEDED, RESOLVED_AFTER_KEY, STATUS, SURE, agrees, isEmpty, keyOf, parsePaper, pDir, passagesDir,
+  qDir, qid, questionsDir, readJson, readKeyFile, readPaper, toJson, two, walk, type KeyFile, type Paper, type ReadQuestion,
 } from "./records.js";
 
 export const SHINGLE = 8;
 const FORBIDDEN_FIELD = /(^|_)(level|time)(_|$)/i;
 
-export interface CheckOptions extends Paper { solved?: boolean }
+/** keyBeforeFill is for key.ts's guard only (note 0036), never the command line: a key as key.ts wrote it before note 0036 (the read
+ *  file's, from the kept page, agrees_with_ours by code) also passes where a key file now keys the question, since that is what key.ts
+ *  is about to mend. Every other check is the same. */
+export interface CheckOptions extends Paper { solved?: boolean; keyBeforeFill?: boolean }
 export interface CheckResult { code: 0 | 1; problems: string[]; counts: { questions: number; passages: number; tied: number; alone: number; typed: number; filled: number; empty: number } }
 
 const words = (s: string): string[] => s.toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
@@ -154,6 +162,10 @@ export function checkRecords(o: CheckOptions): CheckResult {
   counts.questions = r.questions.length; counts.passages = r.passages.length;
   const lists = readLists(p.root);
   problems.push(...lists.problems);
+  const kf = readKeyFile(p);
+  problems.push(...kf.problems);
+  const ids = new Set(r.questions.map((q) => qid(p.year, p.slot, q.number)));
+  for (const k of kf.keys.keys()) if (!ids.has(k)) problems.push(`past_papers/keys/${p.year}-slot${p.slot}.json: ${k} is not a question of the paper`);
   const rel = (x: string): string => relative(p.root, x).split("\\").join("/");
   const load = (path: string): { ok: boolean; v: any } => {
     if (!existsSync(path)) { problems.push(`${rel(path)}: not there`); return { ok: false, v: null }; }
@@ -231,7 +243,7 @@ export function checkRecords(o: CheckOptions): CheckResult {
     typedOrders.set(`q${two(q.number)}`, { kind, solution: sFilled && isStr(s.answer) ? s : null });
     if (sFilled) checkSolution(`${at}/solution.json`, s, tq, lists, problems);
     if (cFilled) checkCss(`${at}/css.json`, c, tq, sFilled ? s : null, q.passage === null ? null : paraCount.get(want.passage!) ?? null, problems);
-    if (meta.ok) checkMetadata(`${at}/metadata.json`, meta.v, p, r, q, kind, sFilled ? s.answer : null, sFilled ? s.sure : null, !!o.solved, sFilled && cFilled, problems);
+    if (meta.ok) checkMetadata(`${at}/metadata.json`, meta.v, p, r, q, kf, !!o.keyBeforeFill, kind, sFilled ? s.answer : null, sFilled ? s.sure : null, !!o.solved, sFilled && cFilled, problems);
   }
 
   // 10. each typed order against the pairs its own first way fixes (note 0016)
@@ -433,7 +445,7 @@ function checkCss(at: string, c: any, t: TheQuestion, s: any | null, paragraphs:
   if (!CLOSENESS.includes(m.best_wrong.closeness)) problems.push(`${at}: measures.best_wrong.closeness not set to one of ${CLOSENESS.join(", ")}`);
 }
 
-function checkMetadata(at: string, m: any, p: Paper, r: ReturnType<typeof readPaper>, q: ReadQuestion, kind: string | null, answer: unknown, sure: unknown, solved: boolean, filled: boolean, problems: string[]): void {
+function checkMetadata(at: string, m: any, p: Paper, r: ReturnType<typeof readPaper>, q: ReadQuestion, kf: KeyFile, keyBeforeFill: boolean, kind: string | null, answer: unknown, sure: unknown, solved: boolean, filled: boolean, problems: string[]): void {
   const want = ["id", "section", "area", "kind", "source", "key", "status", "review", "made", "created", "updated", "version"];
   if (!fields(at, m, want, problems)) return;
   const code = metadataCode(p, r, q.number, kind);
@@ -449,10 +461,12 @@ function checkMetadata(at: string, m: any, p: Paper, r: ReturnType<typeof readPa
     if (m.status === "validated" || m.status === "active") {
       // 9. (a) sure, and a key that agrees; or (b) settled by a person
       const k = m.key;
-      const byKey = sure === "sure" && !!k && typeof k === "object" && k.value !== null && k.value !== undefined && k.agrees_with_ours === true;
+      const resolved = m.review.some((e: any) => !!e && typeof e === "object" && e.what === RESOLVED_AFTER_KEY);
+      const byKey = !resolved && sure === "sure" && !!k && typeof k === "object" && k.value !== null && k.value !== undefined && k.agrees_with_ours === true;
       const byPerson = m.review.some((e: any) => !!e && typeof e === "object" && e.by === "person" && isStr(e.note) && isStr(e.what) && isStr(e.on));
       if (!byKey && !byPerson) problems.push(sure === "not sure"
         ? `${at}: status ${m.status}, but the solve is not sure and no person settled it (an entry by "person" with note, what and on)`
+        : resolved ? `${at}: status ${m.status}, but it was re-solved after the key was read and no person settled it (an entry by "person" with note, what and on)`
         : `${at}: status ${m.status}, but it has neither a sure solve with a key that agrees nor an entry by "person" with note, what and on`);
     }
   }
@@ -466,9 +480,15 @@ function checkMetadata(at: string, m: any, p: Paper, r: ReturnType<typeof readPa
     if (k.from !== null || k.agrees_with_ours !== null) problems.push(`${at}: an empty key with a from or an agrees_with_ours`);
     return;
   }
-  if (k.value !== q.key) problems.push(`${at}: key.value is not the key of the read file`);
-  if (k.from !== KEY_FROM) problems.push(`${at}: key.from is not "${KEY_FROM}"`);
+  const rule4 = keyOf(p, q, kf, answer);
   const by = typeof answer === "string" && answer ? agrees(answer, String(k.value)) : null;
+  // as before note 0036: the read file's key, from the kept page; allowed where rule 4 chooses nothing, and for key.ts's guard
+  const asBefore = { value: q.key, from: KEY_FROM, official: false, agrees_with_ours: q.key === null ? null : by };
+  if ((rule4.clash || keyBeforeFill) && toJson(k) === toJson(asBefore)) return;
+  if (rule4.clash) { problems.push(`${at}: the first site's mark and the 2iim key differ, so the key may only be empty or the read file's, from "${KEY_FROM}"`); return; }
+  const w = rule4.key!;
+  if (k.value !== w.value) problems.push(`${at}: key.value is not the key rule 4 makes (${w.from === null ? "no key" : `the key from "${w.from}"`})`);
+  else if (k.from !== w.from) problems.push(`${at}: key.from is not "${w.from}"`);
   if (k.agrees_with_ours !== by) problems.push(`${at}: key.agrees_with_ours is not what code finds`);
 }
 

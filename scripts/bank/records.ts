@@ -105,3 +105,42 @@ export function walk(v: unknown, onKey: (k: string, path: string) => void, onStr
   else if (Array.isArray(v)) v.forEach((x, i) => walk(x, onKey, onString, `${path}[${i}]`));
   else if (v && typeof v === "object") for (const [k, x] of Object.entries(v)) { onKey(k, `${path}.${k}`); walk(x, onKey, onString, `${path}.${k}`); }
 }
+
+/** The second site's key (note 0036): its key file, its name in metadata.key.from, and the review entry that bars validation by code. */
+export const KEY_FROM_2IIM = "2iim";
+export const RESOLVED_AFTER_KEY = "re-solved after the key was read";
+export const keyFilePath = (p: Paper): string => join(p.root, "past_papers", "keys", `${p.year}-slot${p.slot}.json`);
+export interface Key { value: string | null; from: string | null; official: false; agrees_with_ours: boolean | null }
+export interface KeyFile { present: boolean; keys: Map<string, string | null>; problems: string[] }
+
+/** The key file of a paper, if there is one: by question id, the 2iim key or null. A file not in shape is named in problems. */
+export function readKeyFile(p: Paper): KeyFile {
+  const out: KeyFile = { present: false, keys: new Map(), problems: [] };
+  const path = keyFilePath(p), at = `past_papers/keys/${p.year}-slot${p.slot}.json`;
+  if (!existsSync(path)) return out;
+  out.present = true;
+  let kf: any;
+  try { kf = readJson(path); } catch { out.problems.push(`${at} is not JSON`); return out; }
+  if (!kf || typeof kf !== "object" || kf.source !== KEY_FROM_2IIM || kf.official !== false || !kf.questions || typeof kf.questions !== "object" || Array.isArray(kf.questions)) {
+    out.problems.push(`${at}: not a key file of the second site (source 2iim, official false, questions by id)`); return out;
+  }
+  for (const [k, v] of Object.entries<any>(kf.questions)) {
+    if (!v || typeof v !== "object" || !(v.key === null || (typeof v.key === "string" && v.key.trim() !== ""))) out.problems.push(`${at}: ${k}: key is neither a value nor null`);
+    else out.keys.set(k, v.key);
+  }
+  return out;
+}
+
+/**
+ * Which key a record holds (note 0036, rule 4): the 2iim key where the key file keys the question; else the read file's key, from the
+ * kept page; else empty. agrees_with_ours by code (null while there is no answer). Where the first site's mark and the 2iim key both
+ * exist and differ, nothing is chosen: clash is true and key is null.
+ */
+export function keyOf(p: Paper, q: ReadQuestion, kf: KeyFile, answer: unknown): { key: Key | null; clash: boolean } {
+  const two = kf.keys.get(qid(p.year, p.slot, q.number)) ?? null, first = q.key;
+  const by = (v: string): boolean | null => (typeof answer === "string" && answer ? agrees(answer, v) : null);
+  if (two !== null && first !== null && !agrees(first, two)) return { key: null, clash: true };
+  if (two !== null) return { key: { value: two, from: KEY_FROM_2IIM, official: false, agrees_with_ours: by(two) }, clash: false };
+  if (first !== null) return { key: { value: first, from: KEY_FROM, official: false, agrees_with_ours: by(first) }, clash: false };
+  return { key: { value: null, from: null, official: false, agrees_with_ours: null }, clash: false };
+}

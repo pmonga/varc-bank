@@ -3,6 +3,7 @@
  * up (tests/bank_made_up.ts); no word of a real paper or key page is in this file.
  *
  * The made-up first solve answers 2, 2, 2413, 3, 3; the made-up read files mark the first site's key 2 for q01 and 3 for q05.
+ * From note 0036 the first site's mark is read from the read file, not from metadata.key (which now holds the 2iim key).
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync } from "node:fs";
 import { join } from "node:path";
@@ -25,14 +26,17 @@ function keyFile(root: string, keys: Record<number, string | null>): void {
   for (const [n, k] of Object.entries(keys)) questions[id(Number(n))] = { key: k, matched: null, why_none: k === null ? "made up: not found" : null };
   wr(KEYS(root), { source: "2iim", official: false, questions });
 }
-/** The made-up paper solved, the first site's key filled, q02 marked not sure; the 2iim key: q01 agree, q02 differ (a choice),
- * q03 differ (a typed order, the same digits in another order), q04 no key, q05 agree. */
-function paper(keys: Record<number, string | null> = { 1: "2", 2: "1", 3: "2431", 4: null, 5: "3" }): string {
+/** The made-up paper solved, q02 marked not sure, the key file written and the key filled by key.ts (note 0036: the 2iim key where
+ * it keys a question, else the first site's); the 2iim key: q01 agree, q02 differ (a choice), q03 differ (a typed order, the same digits
+ * in another order), q04 no key, q05 agree. Where the first site and 2iim differ (clash), key.ts refuses and the keys stay empty. */
+function paper(keys: Record<number, string | null> = { 1: "2", 2: "1", 3: "2431", 4: null, 5: "3" }, clash = false): string {
   const root = solved(); made.push(root);
   edit(Q(root, 2, "solution.json"), (s) => { s.sure = "not sure"; s.doubt = "choice 1 could be read in, if the museum is the point"; });
-  expect(fillKey({ root, year: YEAR, slot: SLOT, today: "2099-05-01" }).code).toBe(0);
-  expect(run(root, true).code).toBe(0);
   keyFile(root, keys);
+  const k = fillKey({ root, year: YEAR, slot: SLOT, today: "2099-05-01" });
+  expect(k.code).toBe(clash ? 1 : 0);
+  expect(k.clashes.length > 0).toBe(clash);
+  expect(run(root, true).code).toBe(0);
   return root;
 }
 const cmp = (root: string) => keyCompare({ root, year: YEAR, slot: SLOT });
@@ -91,7 +95,7 @@ describe("our answers and the key compared (note 0032)", () => {
   });
 
   it("(f) the first site's mark, and whether it agrees with the 2iim key; the second solve where there is one", () => {
-    const root = paper({ 1: "4", 2: "1", 3: "2431", 4: null, 5: "3" });
+    const root = paper({ 1: "4", 2: "1", 3: "2431", 4: null, 5: "3" }, true);
     mkdirSync(CHECKS(root), { recursive: true });
     wr(join(CHECKS(root), "second-solve.json"), [1, 2, 3, 4, 5].map((n) => ({ id: id(n), answer: n === 2 ? "1" : ["2", "2", "2413", "3", "3"][n - 1], why: "our own short reason", wrong: [], sure: "sure", doubt: null })));
     expect(cmp(root).code).toBe(0);

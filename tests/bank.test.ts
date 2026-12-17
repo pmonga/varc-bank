@@ -112,7 +112,7 @@ describe("the check of the records (c)", () => {
     ["passage.json's word count is wrong", (r) => edit(P(r, 1, "passage.json"), (p) => { p.word_count += 1; }), /p1\/passage\.json: its word_count is not/],
     ["passage.json's questions are not the ones that point to it", (r) => edit(P(r, 1, "passage.json"), (p) => { p.questions = ["2099-s1-q01"]; }), /p1\/passage\.json: its questions is not/],
     ["a key is in question.json", (r) => edit(Q(r, 1, "question.json"), (q) => { q.key = "2"; }), /q01\/question\.json: fields beyond the shape: key/],
-    ["metadata's key is filled and not the read file's", (r) => edit(Q(r, 1, "metadata.json"), (m) => { m.key = { value: "3", from: "the kept page", official: false, agrees_with_ours: null }; }), /q01\/metadata\.json: key\.value is not the key of the read file/],
+    ["metadata's key is filled and not the read file's", (r) => edit(Q(r, 1, "metadata.json"), (m) => { m.key = { value: "3", from: "the kept page", official: false, agrees_with_ours: null }; }), /q01\/metadata\.json: key\.value is not the key rule 4 makes/],
     ["metadata's key is marked official", (r) => edit(Q(r, 1, "metadata.json"), (m) => { m.key.official = true; }), /q01\/metadata\.json: key not marked not official/],
     ["a level field", (r) => edit(Q(r, 3, "question.json"), (q) => { q.level = "hard"; }), /q03\/question\.json: a field \.level: no level and no time/],
     ["a time field", (r) => edit(Q(r, 3, "metadata.json"), (m) => { m.time = 90; }), /q03\/metadata\.json: a field \.time: no level and no time/],
@@ -171,7 +171,9 @@ describe("the key (d)", () => {
     expect(rd(Q(root, 5, "metadata.json")).key).toEqual({ value: "3", from: "the kept page", official: false, agrees_with_ours: false });
     expect(rd(Q(root, 2, "metadata.json")).key).toEqual({ value: null, from: null, official: false, agrees_with_ours: null });
     expect(rd(Q(root, 1, "metadata.json")).updated).toBe("2099-05-01");
-    expect(r.counts).toEqual({ questions: 5, with_key: 2, agrees: 1, differs: 1 });
+    expect(r.counts).toEqual({ questions: 5, with_key: 2, from_2iim: 0, agrees: 1, differs: 1, validated: 0, validated_now: 0, not_sure_agrees: 0, re_solved: 0 });
+    // a key from the read file (no key file) validates nothing (note 0036)
+    for (let n = 1; n <= 5; n++) expect(rd(Q(root, n, "metadata.json")).status).not.toBe("validated");
     expect(run(root, true).code).toBe(0);
     // a build after it keeps the key
     build({ root, year: YEAR, slot: SLOT, today: "2099-06-01" });
