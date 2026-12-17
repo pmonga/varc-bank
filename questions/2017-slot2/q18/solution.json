@@ -1,11 +1,12 @@
 {
-  "answer": "1",
+  "answer": "4",
   "ways": [
     {
-      "name": "keep the core, test the extras",
+      "name": "find the line on what the two share",
       "steps": [
-        "The text opens on what the two shared: skill at asking useful questions, aimed at disproving; the Socratic method finds exceptions, and Bacon weighs disproof as much as proof.",
-        "Choice 1 holds that: questioning to disprove arguments and theories."
+        "The text names what the two had in common twice: good questions, and, in the line that opens on what Bacon shared with Socrates, an equal weight on disproving a theory and on proving it.",
+        "That equal weight is a test from both sides, for and against; the rest is each man's own (Socrates's exceptions, Bacon's observation and teamwork).",
+        "Choice 4 holds the shared stance: theories looked at from both sides; its to prove them reads as to settle whether they hold."
       ],
       "skills": [
         "S-judge-summary"
@@ -18,9 +19,9 @@
     {
       "name": "strike out by faults",
       "steps": [
+        "1 keeps only the disproving half and casts the other side as opponents, which suits Socrates's debates but not Bacon's science, where colleagues work together and test each other.",
         "2 gives Socrates the observation and experiment that are Bacon's alone.",
-        "3 makes exceptions a tool of confirming, the reverse of the text.",
-        "4 has them examine both sides in order to prove, where the shared stress is on disproving. 1 stands."
+        "3 makes exceptions a tool of confirming, the reverse of the text. 4 stands."
       ],
       "skills": [
         "S-eliminate"
@@ -32,19 +33,19 @@
   ],
   "wrong": [
     {
+      "choice": "1",
+      "why_wrong": "Our first answer: it keeps only disproving, where the line on what the two shared weighs proving equally, and its opponents fit Socrates but not Bacon's shared, collaborative science."
+    },
+    {
       "choice": "2",
       "why_wrong": "Observation and experiment are Bacon's; nothing gives them to Socrates."
     },
     {
       "choice": "3",
       "why_wrong": "Exceptions disprove in the text; they do not confirm."
-    },
-    {
-      "choice": "4",
-      "why_wrong": "It ends on proving, where what the two share is the weight on disproving."
     }
   ],
-  "check": "The first line and the Socratic method's use of exceptions both point to questioning that disproves: choice 1.",
-  "sure": "sure",
-  "doubt": null
+  "check": "The one line that says outright what Bacon had in common with Socrates puts disproof and proof on a level: choice 4.",
+  "sure": "not sure",
+  "doubt": "Our old answer, 1: the opening line makes good questions the shared gift, and the Socratic method, the core of Bacon's method, works by disproving; so questioning to disprove is a fair core. Against it: the line that names the shared stance gives proof and disproof equal weight, which 1 halves, and opponents does not fit Bacon. 4's to prove them is the loose end of the key's choice: read strictly, it too leans to one side, the proving one."
 }

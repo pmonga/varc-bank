@@ -7,19 +7,20 @@
       2,
       3,
       4,
-      5
+      5,
+      6
     ],
-    "in_our_words": "The passage introduces the subnivium, explains how it works and what keeps it stable, and shows how climate change threatens it."
+    "in_our_words": "After bringing in the subnivium and how it shelters life, the passage shows how a warming climate makes it colder and less steady, and what that does."
   },
-  "entry_point": "Paragraph 1's last line.",
+  "entry_point": "Paragraph 3's last line, the turn to climate change, and paragraph 5's first.",
   "ways": [
-    "the frame of the whole",
+    "follow where the passage is going",
     "strike out by faults"
   ],
   "traps": [
     {
-      "choice": "3",
-      "why_tempting": "Climate change runs through the second half."
+      "choice": "1",
+      "why_tempting": "Paragraph 1 ends by calling it an ecosystem you have never heard of, which reads like the frame of the whole."
     },
     {
       "choice": "2",
@@ -31,11 +32,11 @@
     }
   ],
   "measures": {
-    "steps": 2,
+    "steps": 4,
     "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": "3",
-      "closeness": "near"
+      "choice": "1",
+      "closeness": "very near"
     }
   }
 }

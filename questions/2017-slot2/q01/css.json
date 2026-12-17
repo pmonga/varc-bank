@@ -7,27 +7,27 @@
     ],
     "in_our_words": "Nitrogen is plentiful in the air but useless to plants until changed; lightning starts the change, so a harm does good."
   },
-  "entry_point": "Sentence 2's its, which must sit after nitrogen in the air is named.",
+  "entry_point": "Sentence 5's last word, lightning, and 3's first.",
   "ways": [
-    "the hook, then the nitrogen problem, then lightning's part",
-    "the sixteen one-move orders tried"
+    "lightning's good turn, then why nitrogen needs it",
+    "our first order weighed against it"
   ],
   "traps": [
     {
-      "choice": "42153",
-      "why_tempting": "It puts the plain facts about nitrogen first and lets 5 lead straight into 3, which reads smoothly."
+      "choice": "54213",
+      "why_tempting": "Setting out nitrogen's need before lightning's work looks like cause before cure, and 3 seems a fit close."
     },
     {
-      "choice": "54123",
-      "why_tempting": "1's mention of the atmosphere seems to follow 4's nitrogen in the air."
+      "choice": "42153",
+      "why_tempting": "It puts the plain facts about nitrogen first and lets 5 lead straight into 3."
     }
   ],
   "measures": {
-    "steps": 5,
+    "steps": 6,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "42153",
-      "closeness": "very near"
+      "choice": "54213",
+      "closeness": "near"
     }
   }
 }

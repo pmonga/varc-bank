@@ -5,14 +5,18 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "Both asked useful questions aimed at disproving claims; Socrates by exceptions, Bacon also by observation and experiment."
+    "in_our_words": "Both asked useful questions and held that disproving a theory matters as much as proving it; Socrates did it by exceptions, Bacon by observation and shared work."
   },
-  "entry_point": "The opening line on what the two shared.",
+  "entry_point": "The line that says what Bacon had in common with Socrates.",
   "ways": [
-    "keep the core, test the extras",
+    "find the line on what the two share",
     "strike out by faults"
   ],
   "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Questions and disproving are the first things the text says of both, and the Socratic method is about beating an opponent's case."
+    },
     {
       "choice": "2",
       "why_tempting": "Observation and experiment sit next to the phrase on what Bacon had in common with Socrates."
@@ -20,18 +24,14 @@
     {
       "choice": "3",
       "why_tempting": "Finding exceptions is the Socratic method's tool."
-    },
-    {
-      "choice": "4",
-      "why_tempting": "Proving and disproving are both named."
     }
   ],
   "measures": {
-    "steps": 2,
+    "steps": 3,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "2",
-      "closeness": "near"
+      "choice": "1",
+      "closeness": "very near"
     }
   }
 }

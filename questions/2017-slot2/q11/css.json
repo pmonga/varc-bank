@@ -5,28 +5,28 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "Johnson's plain, practical character shaped his work on the dictionary, which his age and empire needed."
+    "in_our_words": "An age and an empire needed a dictionary; Johnson, plain and practical, gave words a daily use, and the language he compiled was like him."
   },
-  "entry_point": "Sentence 2's his character and 5's same Johnson, which need a Johnson drawn before them.",
+  "entry_point": "Sentence 4's champion brought in with a, and 3's full name.",
   "ways": [
-    "the man, his work, the practical side, the need",
-    "the sixteen one-move orders tried"
+    "the need, the man, his practical bent, his work",
+    "our first order weighed against it"
   ],
   "traps": [
     {
-      "choice": "43251",
-      "why_tempting": "Opening on the age's need and then naming the man is a common way to begin."
+      "choice": "32514",
+      "why_tempting": "3 reads like an opening portrait and 2's his character seems to want it just before."
     },
     {
-      "choice": "35142",
-      "why_tempting": "5 and 1 sit well right after 3's plain common sense."
+      "choice": "43251",
+      "why_tempting": "It keeps the opening on the age's need and puts 2 next to the character it points to."
     }
   ],
   "measures": {
     "steps": 6,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "43251",
+      "choice": "32514",
       "closeness": "very near"
     }
   }

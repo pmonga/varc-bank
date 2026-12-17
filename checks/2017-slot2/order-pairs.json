@@ -2,29 +2,33 @@
   "q01": {
     "pairs": [
       [
+        "5",
+        "3"
+      ],
+      [
+        "3",
+        "4"
+      ],
+      [
         "4",
         "2"
       ],
       [
         "2",
         "1"
-      ],
-      [
-        "1",
-        "3"
       ]
     ],
     "first": "5",
-    "way": "the hook, then the nitrogen problem, then lightning's part"
+    "way": "lightning's good turn, then why nitrogen needs it"
   },
   "q11": {
     "pairs": [
       [
-        "3",
-        "2"
+        "4",
+        "3"
       ],
       [
-        "2",
+        "3",
         "5"
       ],
       [
@@ -33,11 +37,11 @@
       ],
       [
         "1",
-        "4"
+        "2"
       ]
     ],
-    "first": "3",
-    "way": "the man, his work, the practical side, the need"
+    "first": "4",
+    "way": "the need, the man, his practical bent, his work"
   },
   "q19": {
     "pairs": [
