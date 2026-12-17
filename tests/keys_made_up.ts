@@ -51,7 +51,7 @@ export const THEIR_Q5: MadeUpQuestion = { stem: ["Which summary best fits a shor
 /** The made-up bank's q3 (an order), their sentences in another order: their 1, 2, 3, 4 are our 3, 1, 4, 2. Our 2413 is their 4321. */
 export const THEIR_Q3: MadeUpQuestion = {
   stem: [
-    "The four sentences (labelled 1, 2, 3, and 4) below, when put in order, make a paragraph. Key in the order of the four numbers.",
+    "Once laid in order, the four sentences underneath (tagged 1, 2, 3 and 4) form a piece; key in the four digits of the order.",
     "1. Finally the loaves cool on wooden racks near the open window.",
     "2. Then the baker shapes the risen dough into round loaves for the oven.",
     "3. The mixture is left under a cloth until it has doubled in size.",
@@ -61,7 +61,7 @@ export const THEIR_Q3: MadeUpQuestion = {
 /** The made-up bank's q4 (the one that does not belong), their sentences in another order: their 1 is our 3. */
 export const THEIR_Q4: MadeUpQuestion = {
   stem: [
-    "Five sentences (labelled 1, 2, 3, 4, and 5) are given below. Four make a paragraph; key in the number of the one that does not belong.",
+    "Five sentences are listed underneath, tagged 1, 2, 3, 4 and 5; four form a piece. Key in the digit of the stray: one odd line out.",
     "1. Fishermen in the town prefer blue boats painted every spring.",
     "2. Mangrove roots trap mud that the tide carries in from the bay.",
     "3. Over years the trapped mud builds new land along the shore.",
