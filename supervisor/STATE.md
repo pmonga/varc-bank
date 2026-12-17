@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 02:29 IST, round 71.
+
+- **Head of `main` last reviewed:** `e133150` (0085, the 5 differs of 2017-2 read again with the key known). **Sound.**
+  - Diff from `caf4585`: the 5 folders 2017-2 q01 q11 q13 q18 q28 (metadata, solution; css for the 4 persuaded), `checks/2017-slot2/order-pairs.json` (q01, q11 pairs), `checks/2017-slot2/key-compare.json`, BANK_STATUS. No script, test, config, package, passages, study, raw or protected change. No request; no key page or explanation opened (report).
+  - Ran in my copy on `e133150`: types 0; 227 tests; check.ts 0; check-copy 0 (trivially here); check-records --solved 0 for all 24 papers.
+  - My count: 605 agree, differ 30 (all not sure), no key 7; validated 566; re-solved after key 69 (39 now agree, 30 differ). Matches the report.
+  - Answers: q01 53421 (persuaded, now sure), q11 43512 (persuaded), q18 4 (persuaded, sure -> not sure), q28 3 (persuaded, sure -> not sure), q13 3 kept (not persuaded, sure -> not sure). All 5: status solved, review 0085 entry, none validated.
+  - **My read, answer first, all 5:** q01 I reach 53421; q11 43512; q18 4 (choice 1's "opponents" and disproving-only miss Bacon); q28 I lean 3 but the passage bears 1 too (not sure right); q13 I lean ours, 3 (paragraph 6: jams end when cars become a utility; 4 is the "full circle" point): not persuaded right. 0 to change. Handbook 9 stop rule: 1 of 34 open after the re-read: not met.
+- **Queue (round 71):** 0086 (running since 02:17 IST: lists proposal), 0087 (`docs/For_the_reader.md`), **0088** (sent round 71: `scripts/bank/for-a-person.ts` + `checks/for-a-person.json`, groups settle / glance / no_key; stops if 0086 or 0087 not on main).
+- **On 0086:** diff only `scripts/bank/lists.ts`, tests, `study/` (3 new md + counts.json), BANK_STATUS; no questions/passages/checks/past_papers change; skills.md/knowledge.md unchanged; tests rise; `lists.ts --check` 0; counts.json numbers only (kinds sum 642: my count before 0084/0085 fact-stated 118, inference 112, summary 66, order 63, main-idea 49, odd 48, strengthen-weaken 41, purpose 40, meaning 37, author-agrees 34, place 27, tone 4, assumption 3; 0084/0085 changed answers, not kinds); eight-words search over study/. Then the proposal to `for-owner.md` "Taken in" for the planning chat to decide (step 5 is theirs).
+- **On 0087:** diff only docs/For_the_reader.md, test(s), BANK_STATUS; page says "validated" may be shown as settled, "solved" not; key not official; re-solved records only a person validates; what a student sees and passages word for word are open (not decided); no site address; test fails before page. **Look at how it describes `text` of a question that stands alone:** in every paper the direction line (and for summaries the short passage) sits inside `text`, with `direction` null, except 2019-2's 6 typed ones (page sets it apart). Round 5 decided direction out of the passage for passages only. If the page does not say this plainly, mend by note; moving it out is a record-shape change: propose to the planning chat, do not send. (This is the old "2025-1 summary question" item: it is all papers, not one.)
+- **On 0088:** diff only the program, test(s), `checks/for-a-person.json`, docs/For_the_reader.md, BANK_STATUS; counts 30 settle / 39 glance / 7 no_key; no text in the file (eight-words search); `--check` 0; tests rise, fail-first.
+- **Next notes:** after 0088 the agent stands idle until the planning chat decides the lists (step 6 learning-note sample is built on them). Said in for-owner 02:28. When the decision lands in from-owner: write the step-6 sample note (one skill's learning note, design copy section 5) and the note mending records to the decided list ids. BANK_STATUS double 0039 line (low). Any future fetch note's gate names check-copy.
+- **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Persuaded where I lean our old answer (a person's glance; in 0088's glance group): 2023-1 q21 (was in my old settle list by mistake: it agrees with the key now), 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
+- **Open with the owner:** none of mine.
+
+## Earlier rounds
+
+- **Round 70 (02:18 IST):**
 **Written:** Fri 18 Dec 2026, 02:18 IST, round 70.
 
 - **Head of `main` last reviewed:** `caf4585` (0084, the 5 differs of 2017-1 read again with the key known). **Sound.**
@@ -16,8 +35,6 @@
 - **Next notes:** step 6 (learning-note sample) waits on the planning chat's decision of the lists (after 0086). After 0087 the agent may stand idle until then: say so in for-owner when 0086 lands. Also look at the 2025-1 summary question that holds its direction line in `text`. No-key left (7: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21) for a later look or a person. BANK_STATUS double 0039 line (low). Any future fetch note's gate names check-copy.
 - **For a person so far (30):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-1 q21, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key). Persuaded where I lean our old answer (a person's glance): 2018-1 q22, q28.
 - **Open with the owner:** none of mine.
-
-## Earlier rounds
 
 - **Round 69 (02:12 IST):**
 **Written:** Fri 18 Dec 2026, 02:12 IST, round 69.

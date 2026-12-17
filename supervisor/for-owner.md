@@ -8,6 +8,14 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 02:28 IST. The 5 differing answers of CAT 2017 slot 2 read again (note 0085, merged and checked). Every differing answer of all 24 papers has now been read again.** All checks pass (227 tests); my count from the files is the same.
+  - 4 persuaded by the key (q01, q11, q18, q28): each names what our first read missed. I reach the key on all 4 (on q28 the passage bears our old reading too; it stays "not sure").
+  - 1 not persuaded (q13), "not sure", both cases written, listed for a person. I lean our answer on it.
+  - **All 24 papers (642 questions): 605 agree, 30 differ (all "not sure" now), 7 without a key; 566 validated.**
+  - **For a person: 30 to settle, 39 re-solved to glance at, 7 without a key.**
+  - Sent **0088**: that list made by code from the records, one file a teacher can work from (`checks/for-a-person.json`), checked so it cannot drift. No record changes.
+  - Next: the lists proposal (0086 running), the page for the product's reader (0087), then 0088. **After 0088 the agent waits for the lists to be decided:** the learning-note sample (step 6) is built on them.
+
 - **18 Dec 2026, 02:18 IST. The 5 differing answers of CAT 2017 slot 1 read again (note 0084, merged and checked).** All checks pass (227 tests); my count from the files is the same.
   - 2 persuaded by the key (q08, q20): each names what our first read missed. I reach the key on both.
   - 3 not persuaded (q07, q19, q30), "not sure", both cases written, listed for a person. q30 had been marked "sure"; on it I lean the key's order.

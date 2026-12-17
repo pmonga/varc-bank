@@ -815,3 +815,17 @@ One short entry for each round, newest last.
 - **My read, answer first, all 5 (rule: every question of the note):** I reach the record's answer on q07, q08, q19, q20. On q30 I lean the key's order; not persuaded is allowed and it goes to a person, noted. 0 to change.
 - No note sent: two queued behind the running one.
 - Queue: 0085 (running), 0086, 0087.
+
+## Round 71 — Fri 18 Dec 2026, 02:23–02:30 IST
+
+- New: report on 0085, merged as `e133150`. Agent on 0086 (since 02:17). No new owner entry.
+- **Merge reviewed: `e133150` (0085, the 5 differs of 2017-2 read again). Sound.** Only the 5 folders (q01 q11 q13 q18 q28), the 2017-2 order-pairs and compare files, BANK_STATUS. No script, test, config, package, passages, study, raw or protected change; no request; no key page or explanation opened (report).
+- Ran in my copy on `e133150`: types pass; `npm test` 227 pass; `check.ts` 0; `check-copy.ts` 0 (trivially here); `check-records --solved` 0 for all 24 papers.
+- My count: 605 agree, 30 differ (all not sure), 7 no key, 566 validated; 69 re-solved after the key (39 agree now). Matches the report.
+- Outcome: q01, q11, q18, q28 persuaded, each naming what the first solve missed; q13 not persuaded, not sure, both cases written, for a person.
+- **My read, answer first, all 5 (rule: every question of the note):** I reach the record's answer on all 5 (q28 arguable, rightly not sure). 0 to change. Every differ of all 24 papers is now read again.
+- Fixed in my state: 2023-1 q21 is a persuaded one I lean against (glance), not a differ; the settle list is 30, as the files say.
+- Noted for 0087's review: every question that stands alone keeps its direction line inside `text` (round 5's decision moved it out for passages only). A shape change is the planning chat's; I will propose it if the page does not explain it.
+- **Sent 0088** (the list for a person by code: `checks/for-a-person.json`, groups settle 30 / glance 39 / no_key 7; `--check`; no record change). Decided, mine: a closed-rule list from the records, nothing judged.
+- for-owner: Taken in 02:28 (0085; after 0088 the agent waits on the lists decision).
+- Queue: 0086 (running), 0087, 0088.
