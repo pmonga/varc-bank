@@ -772,3 +772,13 @@ One short entry for each round, newest last.
 - Low: after the solve commit the agent searched the read files for "key"; no key value was there. No harm; noted.
 - All 24 papers are now solved. Sent **0080** (the 2017-2 differs; list taken from the compare file) and **0081** (step 5: the lists proposed, counted by code; no record change; the planning chat decides).
 - Queue: 0077 (running), 0078, 0079, 0080, 0081. Next round: `docs/For_the_reader.md` as 0082.
+
+## Round 66 — Fri 18 Dec 2026, 01:45–01:53 IST
+
+- New: reports on 0077 (merged as `a467259`), 0078, 0079, 0080 (all three stopped at start, nothing changed). Agent on 0081 (will stop: 0080 not on main). No new owner entry.
+- **Merge reviewed: `a467259` (0077, the 2iim page of 2017-2 kept). Sound.** Diff: BANK_STATUS only. raw-keys tracked 0; report: 3 requests, one host, all 200, set-cookie 0; 48 of 80 across runs (matches 45 + 3).
+- Ran in my copy on `a467259`: types pass; `npm test` 227 pass; `check.ts` 0; `check-records --solved` 0 for all 24 papers. `check-copy.ts` 0 here only because the kept key pages are not on my box.
+- **Why 0078–0080 stopped:** with the new page kept, `check-copy.ts` ends 1 in the agent's copy: `tests/bank_made_up.ts` and `tests/keys_made_up.ts` share one 8-word run with it (our made-up stems use the CAT direction-line form; the page prints the same). Not section 11: our own words, nothing of the site's copied. The stops were right. My miss: 0077's gate did not name check-copy; a future fetch note's gate will.
+- **Decided, the owner's to overrule:** our made-up stems are reworded; the check is not touched. In `for-owner.md` under "Decided for you".
+- Sent **0082** (the mend), **0083–0086** (0078–0081 again, each behind 0082 and its own predecessor), **0087** (`docs/For_the_reader.md` and a test that every field path is named; no record change; what a student sees left open).
+- Queue: 0081 (running, will stop), 0082, 0083, 0084, 0085, 0086, 0087.

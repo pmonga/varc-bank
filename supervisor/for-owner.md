@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 01:50 IST. A short hold-up (about ten minutes of stopped notes), mended by note; nothing wrong in the bank.** The key page of CAT 2017 slot 2 came in (note 0077, merged and checked: 3 requests, one host, nothing opened; all checks pass, 227 tests). After it, our check that no eight words of a kept key page sit in our files flagged two of our own made-up test questions: their direction line is written in the usual CAT form, and the new page prints the same form. Nothing of the site's was copied.
+  - The agent rightly stopped the next three notes (0078 to 0080) at their start; 0081 will stop too.
+  - Sent **0082**: our made-up test lines reworded; the check stays exactly as it is. Then the four notes again as 0083 to 0086 (the 2017-2 key, the two 2017 differs, the lists proposal).
+  - Sent **0087**: `docs/For_the_reader.md`, the page for the product's reader (entry 2). It writes what each field means and the statuses as ruled, and says that what a student sees is still open with the owner.
+
 - **18 Dec 2026, 01:40 IST. CAT 2017 slot 2 solved blind (note 0076, merged and checked). All 24 papers are now solved.** All checks pass (227 tests); my count from the files is the same.
   - 34 questions: 27 sure, 7 not sure. I read 17 myself, my answer first: I agree with every one.
   - Its key is next (0077 running, 0078), then the differs of 2017-1 (0079) and 2017-2 (0080).
@@ -193,6 +198,8 @@ Nothing.
 Nothing. (Your answer of 22:02 closed the three; see Answered.)
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 01:50 IST. Our made-up test questions are reworded so the copy check passes again; the check itself is not touched.** Two test files held a CAT-style direction line of eight words that a newly kept key page also prints. The words were ours, in a common form. Rewording our own test data keeps every test proving what it did. Nothing waits on you.
 
 - **17 Dec 2026, 22:58 IST. The joins are done (note 0055, merged and checked); one place in CAT 2017 slot 1 is left as two paragraphs.** 9 cut paragraphs joined in 3 papers; our paragraph numbers mended (30 by code, 27 by hand); no answer or status changed; 209 tests and all checks pass; nothing fetched. The agent asked about one more place (2017 slot 1, passage 2, paragraphs 5 and 6): the first ends without a full stop, but the next begins a new sentence with a capital, on a new paragraph of the page. That is a paragraph end with its full stop lost, not a cut. It stays as read; the closed rule is not widened. Nothing waits on it.
 
