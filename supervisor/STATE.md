@@ -1,9 +1,9 @@
 # The supervisor's state
 
-**Written:** Thu 17 Dec 2026, 17:58 IST, round 13.
+**Written:** Thu 17 Dec 2026, 18:04 IST, round 14.
 
 - **Head of `main` last reviewed:** `85c0433` (merge of 0016). Sound. 0015 (`8f461de`) sound too.
-- **0016's report was not yet in the mailbox at round 13** (merged 12:2x UTC). Read it next round: tests (a)–(g) by letter, failed before; 8 tests added (108 → 116), one more than the 7 letters — see which.
+- **0016's report read (round 14):** matches my review. The 8th test is (h): bad entries (question not in paper, order not solved, empty pairs, wrong way name). (a) and (g) passed before by nature (they check nothing goes wrong). Fine.
 - **Lesson:** a note waits on another only where it truly needs it; and a gate check must not forbid what the note's own rules cause.
 - **The planning chat's read of the sample is in** (`from-owner.md`, 17 Dec entry 2). Rulings that bind:
   - Second blind solve for 2025 slots 2 and 3 only (done); then one solve a paper.
@@ -32,6 +32,8 @@
   - `checks/2025-slot1/second-solve.json` names paragraphs 3 times in the old numbering: left (decided).
   - `CLAUDE.md` says the user agent's contact is the company's name; the code takes it from `ATP_PASTPAPERS_CONTACT`. No fetch allowed for VARC; nothing waits on it.
   - 2020 slot 3 p3 ends without a full stop: the page's own.
+  - About 3,300 old test temp folders in `/tmp` from runs before 0012's afterEach mend (reported in 0016). Not the agent's to delete by CLAUDE.md; no harm. If ever mended: a note that has tests make their temp folders under a scratch folder of the repo's own. Low.
+  - 0016's agent typed one `cp` into `/tmp/x` by slip (a file of another's already there; nothing run from it; self-reported). Against CLAUDE.md's scratch rule; once, owned. Watch for a repeat.
 - **2025 slot 2:** solved twice; 3 of 24 differ (1 a slip). Over the 1-in-10 line of handbook 9 only by the slip; the two real readings (q06, q15) are 2 of 24. Not stopped: the planning chat's own stop line (a quarter not sure) is not crossed (6 of 24). Watch on slot 3.
 - **2025 slot 3 (0011):** 21 agree, 3 differ (q01, q14, q21), each one sure / one not sure. Three papers: 65 of 72 agree; 1 slip, 6 readings. My q21 read: 3 (first solve's).
 - **The sample's result:** 24 questions, 23 agree, 1 differs (q01, both not sure). Not sure in either: 5.
