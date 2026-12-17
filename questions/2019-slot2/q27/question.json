@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q27",
+  "year": 2019,
+  "slot": 2,
+  "number": 27,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following 5-word sequences best captures the flow of the arguments in the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Colonial policy—Enlightenment—external modernity—subjection — underdevelopment."
+    },
+    {
+      "id": "2",
+      "text": "Military power—colonialism—restructuring—feudalism—capitalism."
+    },
+    {
+      "id": "3",
+      "text": "Military power—arrogance—laboratory—modernity—capitalism."
+    },
+    {
+      "id": "4",
+      "text": "Colonial policy—arrogant rationality—resistance—independence—development."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s2-p5",
+  "from": "past_papers/read/cracku/2019/slot2/varc/q027.json"
+}

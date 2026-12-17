@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q26",
+  "year": 2019,
+  "slot": 2,
+  "number": 26,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following statements about British colonialism can be inferred from the first paragraph, EXCEPT that it:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "allowed some to consider the colonies as experimental sites."
+    },
+    {
+      "id": "2",
+      "text": "faced resistance from existing structural forms of Indian modernity."
+    },
+    {
+      "id": "3",
+      "text": "was at least partly an outcome of Enlightenment rationalism."
+    },
+    {
+      "id": "4",
+      "text": "was at least partly shaped by the project of European modernity."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s2-p5",
+  "from": "past_papers/read/cracku/2019/slot2/varc/q026.json"
+}

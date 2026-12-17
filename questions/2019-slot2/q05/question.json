@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q05",
+  "year": 2019,
+  "slot": 2,
+  "number": 5,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "From the passage it can be inferred that cities are good places to live in for all of the following reasons EXCEPT that they:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "help prevent destruction of the environment."
+    },
+    {
+      "id": "2",
+      "text": "contribute to the cultural transformation of residents."
+    },
+    {
+      "id": "3",
+      "text": "offer employment opportunities."
+    },
+    {
+      "id": "4",
+      "text": "have suburban areas as well as office areas."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s2-p1",
+  "from": "past_papers/read/cracku/2019/slot2/varc/q005.json"
+}

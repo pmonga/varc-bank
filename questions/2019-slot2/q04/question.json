@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q04",
+  "year": 2019,
+  "slot": 2,
+  "number": 4,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements would undermine the author’s stand regarding the greenness of cities?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Sorting through rubbish contributes to the rapid spread of diseases in the slums."
+    },
+    {
+      "id": "2",
+      "text": "The high density of cities leads to an increase in carbon dioxide and global warming."
+    },
+    {
+      "id": "3",
+      "text": "The compactness of big cities in the West increases the incidence of violent crime."
+    },
+    {
+      "id": "4",
+      "text": "Over the last decade the cost of utilities has been increasing for city dwellers."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s2-p1",
+  "from": "past_papers/read/cracku/2019/slot2/varc/q004.json"
+}

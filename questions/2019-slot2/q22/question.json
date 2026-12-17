@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q22",
+  "year": 2019,
+  "slot": 2,
+  "number": 22,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which of the following can be inferred from the author’s claim, “Which way is Oriental?”",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Globalisation has mitigated cultural hierarchies and barriers."
+    },
+    {
+      "id": "2",
+      "text": "Orientalism is a discourse of the past, from colonial times, rarely visible today."
+    },
+    {
+      "id": "3",
+      "text": "Goodwill alone mitigates cultural hierarchies and barriers."
+    },
+    {
+      "id": "4",
+      "text": "Learning another language can mitigate cultural hierarchies and barriers."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s2-p4",
+  "from": "past_papers/read/cracku/2019/slot2/varc/q022.json"
+}

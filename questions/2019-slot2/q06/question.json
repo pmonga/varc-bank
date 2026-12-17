@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q06",
+  "year": 2019,
+  "slot": 2,
+  "number": 6,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which of the following, if true, would most strongly invalidate Dr. Watrall’s objections?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Google takes down advertisements on its website hosting CyArk’s scanned images."
+    },
+    {
+      "id": "2",
+      "text": "There is a ban on CyArk scanning archeological sites located in other countries."
+    },
+    {
+      "id": "3",
+      "text": "CyArk uploads its scanned images of archaeological sites onto museum websites only."
+    },
+    {
+      "id": "4",
+      "text": "CyArk does not own the copyright on scanned images of archaeological sites."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s2-p2",
+  "from": "past_papers/read/cracku/2019/slot2/varc/q006.json"
+}

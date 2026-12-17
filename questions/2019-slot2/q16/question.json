@@ -1,0 +1,34 @@
+{
+  "id": "2019-s2-q16",
+  "year": 2019,
+  "slot": 2,
+  "number": 16,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and coherent short paragraph. Identify the odd one out.Choose its number as your answer and key it in.\n1. A particularly interesting example of inference occurs in many single panel comics.\n2. It’s the creator’s participation and imagination that makes the single-panel comic so engaging and so rewarding.\n3. Often, the humor requires you to imagine what happened in the instant immediately before or immediately after the panel you’re being shown.\n4. To get the joke, you actually have to figure out what some of these missing panels must be.\n5. It is as though the cartoonist devised a series of panels to tell the story and has chosen to show you only one - and typically not even the funniest.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "A particularly interesting example of inference occurs in many single panel comics."
+    },
+    {
+      "number": 2,
+      "text": "It’s the creator’s participation and imagination that makes the single-panel comic so engaging and so rewarding."
+    },
+    {
+      "number": 3,
+      "text": "Often, the humor requires you to imagine what happened in the instant immediately before or immediately after the panel you’re being shown."
+    },
+    {
+      "number": 4,
+      "text": "To get the joke, you actually have to figure out what some of these missing panels must be."
+    },
+    {
+      "number": 5,
+      "text": "It is as though the cartoonist devised a series of panels to tell the story and has chosen to show you only one - and typically not even the funniest."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2019/slot2/varc/q016.json"
+}

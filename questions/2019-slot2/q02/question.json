@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q02",
+  "year": 2019,
+  "slot": 2,
+  "number": 2,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In the context of the passage, the author refers to Manaus in order to:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "explain how urban areas help the environment."
+    },
+    {
+      "id": "2",
+      "text": "describe the infrastructure efficiencies of living in a city."
+    },
+    {
+      "id": "3",
+      "text": "promote cities as employment hubs for people."
+    },
+    {
+      "id": "4",
+      "text": "explain where cities source their labour for factories."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s2-p1",
+  "from": "past_papers/read/cracku/2019/slot2/varc/q002.json"
+}

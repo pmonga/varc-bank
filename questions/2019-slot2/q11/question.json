@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q11",
+  "year": 2019,
+  "slot": 2,
+  "number": 11,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the passage, colonial powers located their capitals:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "based on political expediency."
+    },
+    {
+      "id": "2",
+      "text": "to promote their trading interests."
+    },
+    {
+      "id": "3",
+      "text": "where they had the densest populations."
+    },
+    {
+      "id": "4",
+      "text": "to showcase their power and prestige."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s2-p3",
+  "from": "past_papers/read/cracku/2019/slot2/varc/q011.json"
+}

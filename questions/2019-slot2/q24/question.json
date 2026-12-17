@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q24",
+  "year": 2019,
+  "slot": 2,
+  "number": 24,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "“Consequently, the colonial state could not settle simply for eminence at the cost of its marginality; it began to take initiatives to introduce the logic of modernity into Indian society.” Which of the following best captures the sense of this statement?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The cost of the colonial state’s eminence was not settled; therefore, it took the initiative of introducing modernity into Indian society."
+    },
+    {
+      "id": "2",
+      "text": "The colonial enterprise was a costly one; so to justify the cost it began to take initiatives to introduce the logic of modernity into Indian society."
+    },
+    {
+      "id": "3",
+      "text": "The colonial state’s eminence was unsettled by its marginal position; therefore, it developed Indian society by modernising it."
+    },
+    {
+      "id": "4",
+      "text": "The colonial state felt marginalised from Indian society because of its own modernity; therefore, it sought to address that marginalisation by bringing its modernity to change Indian society."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s2-p5",
+  "from": "past_papers/read/cracku/2019/slot2/varc/q024.json"
+}

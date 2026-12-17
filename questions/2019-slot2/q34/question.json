@@ -1,0 +1,34 @@
+{
+  "id": "2019-s2-q34",
+  "year": 2019,
+  "slot": 2,
+  "number": 34,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and coherent short paragraph. Identify the odd one out. Choose its number as your answer and key it in.\n1. Ocean plastic is problematic for a number of reasons, but primarily because marine animals eat it.\n2. The largest numerical proportion of ocean plastic falls in small size fractions.\n3. Aside from clogging up the digestive tracts of marine life, plastic also tends to adsorb pollutants from the water column.\n4. Plastic in the oceans is arguably one of the most important and pervasive environmental problems today.\n5. Eating plastic has a number of negative consequences such as the retention of plastic particles in the gut for longer periods than normal food particles.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Ocean plastic is problematic for a number of reasons, but primarily because marine animals eat it."
+    },
+    {
+      "number": 2,
+      "text": "The largest numerical proportion of ocean plastic falls in small size fractions."
+    },
+    {
+      "number": 3,
+      "text": "Aside from clogging up the digestive tracts of marine life, plastic also tends to adsorb pollutants from the water column."
+    },
+    {
+      "number": 4,
+      "text": "Plastic in the oceans is arguably one of the most important and pervasive environmental problems today."
+    },
+    {
+      "number": 5,
+      "text": "Eating plastic has a number of negative consequences such as the retention of plastic particles in the gut for longer periods than normal food particles."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2019/slot2/varc/q034.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q03",
+  "year": 2019,
+  "slot": 2,
+  "number": 3,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the passage, squatter cities are environment-friendly for all of the following reasons EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "they recycle material."
+    },
+    {
+      "id": "2",
+      "text": "their transportation is energy efficient."
+    },
+    {
+      "id": "3",
+      "text": "their streets are kept clean."
+    },
+    {
+      "id": "4",
+      "text": "they sort out garbage."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s2-p1",
+  "from": "past_papers/read/cracku/2019/slot2/varc/q003.json"
+}

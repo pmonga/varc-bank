@@ -1,0 +1,26 @@
+{
+  "id": "2019-s2-q16",
+  "section": "VARC",
+  "area": "VA",
+  "kind": null,
+  "source": {
+    "exam": "CAT",
+    "year": 2019,
+    "slot": 2,
+    "number": 16,
+    "site": "cracku",
+    "read_file": "past_papers/read/cracku/2019/slot2/varc/q016.json"
+  },
+  "key": {
+    "value": null,
+    "from": null,
+    "official": false,
+    "agrees_with_ours": null
+  },
+  "status": "draft",
+  "review": [],
+  "made": "taken as it is",
+  "created": "2026-12-17",
+  "updated": "2026-12-17",
+  "version": 1
+}

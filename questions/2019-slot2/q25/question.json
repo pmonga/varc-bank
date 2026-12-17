@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q25",
+  "year": 2019,
+  "slot": 2,
+  "number": 25,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following statements, if true, could be seen as supporting the arguments in the passage, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "throughout the history of colonial conquest, natives have often been experimented on by the colonisers."
+    },
+    {
+      "id": "2",
+      "text": "modernity was imposed upon India by the British and, therefore, led to underdevelopment."
+    },
+    {
+      "id": "3",
+      "text": "the change in British colonial policy was induced by resistance to modernity in Indian society."
+    },
+    {
+      "id": "4",
+      "text": "the introduction of capitalism in India was not through the transformation of feudalism, as happened in Europe."
+    }
+  ],
+  "sentences": [],
+  "passage": "2019-s2-p5",
+  "from": "past_papers/read/cracku/2019/slot2/varc/q025.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2019-s2-q30",
+  "year": 2019,
+  "slot": 2,
+  "number": 30,
+  "answer_form": "choice",
+  "direction": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.",
+  "text": "Language is an autapomorphy found only in our lineage, and not shared with other branches of our group such as primates. We also have no definitive evidence that any species other than Homo sapiens ever had language. However, it must be noted straightaway that ‘language’ is not a monolithic entity, but rather a complex bundle of traits that must have evolved over a significant time frame…. Moreover, language crucially draws on aspects of cognition that are long established in the primate lineage, such as memory: the language faculty as a whole comprises more than just the uniquely linguistic features.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Language evolved with linguistic features building on features of cognition such as memory."
+    },
+    {
+      "id": "2",
+      "text": "Language, a derived trait found only in humans, has evolved over time and involves memory."
+    },
+    {
+      "id": "3",
+      "text": "Language is not a single, uniform entity but the end result of a long and complex process of linguistic evolution."
+    },
+    {
+      "id": "4",
+      "text": "Language is a distinctively human feature as there is no evidence of the existence of language in any other species."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2019/slot2/varc/q030.json"
+}
