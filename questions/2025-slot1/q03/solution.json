@@ -1,8 +1,50 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "go to the term",
+      "steps": [
+        "Find where the term appears: the third paragraph.",
+        "It is given there as another name for the doctors who studied madness and cared for the insane in that century.",
+        "Choice 2 says the same."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the word-play",
+      "steps": [
+        "Choices 3 and 4 play on the everyday sense of 'alien' and have no ground in the passage.",
+        "Choice 1 turns a later remark about what these doctors did into a definition of who they were.",
+        "Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It turns a later remark, that these doctors widened the idea of insanity, into a definition, and adds that whole fields became unrecognisable."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Immigrants are never mentioned; it trades on the everyday sense of the word."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Beings from other worlds have nothing to do with the passage; another play on the everyday sense."
+    }
+  ],
+  "check": "The third paragraph gives the term as another name for doctors of madness, forerunners of psychiatrists; choice 2 matches it point by point.",
+  "sure": "sure",
   "doubt": null
 }

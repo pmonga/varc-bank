@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What links the lawyers and doctors described in the last paragraph.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      5,
+      2
+    ],
+    "in_our_words": "The last paragraph lists what the two professions shared, then turns to their contest over where criminal responsibility ends; the second paragraph ties the ease of judging to likeness."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The question names the last paragraph: read its turn from what they shared to what they fought over.",
+  "ways": [
+    "go to the paragraph named",
+    "strike out by where each choice comes from"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It sits close to the talk of family in the last paragraph's list of ties."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is in the last paragraph, a few lines after the phrase."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Likeness between these men and those they judged is the theme of the second paragraph, and empathy sounds like a bond."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "very near"
     }
   }
 }

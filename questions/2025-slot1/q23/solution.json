@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "fill the gap in the chain",
+      "steps": [
+        "The suggestion: apps inform each of us, we each avoid the infected, and together we make the very contacts we meant to avoid.",
+        "For that to hold, people must change their movements in response to what they see and to one another, so small moves add up.",
+        "Choice 2 states that."
+      ],
+      "skills": [
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "deny each choice",
+      "steps": [
+        "Deny 2: people's moves do not respond to infections or to one another.",
+        "Then the apps cannot shift how the group moves, and the suggestion falls.",
+        "Deny 1, 3 or 4 and the suggestion is not hurt; each of them, if true, would rather work against it.",
+        "Choice 2 is the one it needs."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "If users drop the apps and no change in contacts follows, that undercuts the suggestion; it is not what it needs."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Perfect data is not needed; the effect comes from how people respond, accurate or not."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It says personal choices do not matter for movement, the opposite of what the suggestion needs."
+    }
+  ],
+  "check": "Deny choice 2 and the suggestion collapses; deny any other and it stands.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,8 +1,56 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read across the paragraph break",
+      "steps": [
+        "The first paragraph ends: with the newer idea of music, a listener comes closer to taking this music as music, though its forms stay foreign.",
+        "The next paragraph names the barrier that remains: new forms and terms in place of the old ones.",
+        "It ends by saying the barrier goes once the new methods are understood.",
+        "So the new terms may block seeing it as music, but this can be overcome: choice 1."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 2 makes the barrier final, against the paragraph's last line.",
+        "Choice 3 denies the link that the paragraph's opening words make.",
+        "Choice 4 says music must be hard, which nobody says.",
+        "Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The passage says the barrier lifts once the methods are understood; it does not say it bars the music for good."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The paragraph opens by saying a problem still remains, which ties it to the first opening question."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Nothing says music must be hard; the problem is a barrier, not a proof."
+    }
+  ],
+  "check": "The opening words of the paragraph tie it to the first question, and its last line says the barrier can be removed; choice 1 has both halves.",
+  "sure": "sure",
   "doubt": null
 }

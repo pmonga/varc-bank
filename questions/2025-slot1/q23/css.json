@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the warning about tracing apps must take for granted.",
+  "kind": "strengthen-weaken",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "At the end of the second paragraph the fish finding is carried over to apps: each person avoiding the infected may together raise risky contact."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "State the chain from one person's choice to the group's pattern; the missing link is that choices respond to signals and to each other.",
+  "ways": [
+    "fill the gap in the chain",
+    "deny each choice"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It speaks of bias and of contact patterns, the passage's own concerns."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Apps need data, so accuracy seems needed."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It talks of routing and of people depending on each other, in the passage's spirit."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "far"
     }
   }
 }

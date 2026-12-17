@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "trace the chain of cause",
+      "steps": [
+        "The text's chain: with age, the clearing of damaged non-dividing cells slows; they build up; they give off chemicals that inflame; long inflammation harms healthy cells and leads to chronic disease.",
+        "The essence is that chain.",
+        "Choice 3 alone carries it through to inflammation and disease.",
+        "Its 'speeds aging' adds a little, but no other choice keeps the chain: choose 3."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 1 only defines the cells.",
+        "Choice 2 says the cells resist removal, where the text says the removal grows weaker; and it stops before inflammation.",
+        "Choice 4 calls the cells dead and says inflammation weakens immunity; both are wrong.",
+        "Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Only a definition; it misses the build-up, the inflammation and the disease."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It puts the change in the cells, resisting removal, where the text puts it in the body's weaker clearing, and it leaves out inflammation."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The cells are alive but unable to divide, not dead, and the text does not say inflammation weakens the immune system."
+    }
+  ],
+  "check": "Choice 3 follows the text's chain from age to weaker clearing to build-up to inflammation to disease; its one addition, that aging speeds up, is small beside the faults of the others.",
+  "sure": "sure",
   "doubt": null
 }

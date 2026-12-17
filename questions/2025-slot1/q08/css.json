@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the three-part case in the first half is there to show.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "The first long paragraph gives three ways inequality may help growth, with studies finding a gain that fades or turns in the long run."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "List the three arguments and the time limit in the studies.",
+  "ways": [
+    "read what the three arguments share",
+    "strike out the overreach"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It states the arguments' direction strongly, as a hasty reader might take them."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It uses the stock-market idea from the first argument."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It names ownership and free riders, words from the third argument."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

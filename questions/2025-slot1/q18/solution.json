@@ -1,8 +1,60 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "build the thread, see what is left",
+      "steps": [
+        "Sentences 3, 5, 2 and 4 make one thread: how people of that age met art with body and senses, the hanging at eye level, hung in a square with viewers in the middle, an immersive space.",
+        "Order 3-5-2-4: the 'this' of 5 points to 3's way of meeting art; the 'so' of 2 builds on it; the 'that' of 4 points to 2's square.",
+        "Sentence 1 is about the work's political message, and its 'therefore' has no ground in the others: it is odd."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "check each sentence's links",
+      "steps": [
+        "The 'this' of 5 needs 3.",
+        "The 'that' of 4 needs 2.",
+        "Sentence 2 needs a reason to put viewers in the middle, which 3 and 5 give.",
+        "The 'therefore' of 1 points to no reason in the set: 1 is odd."
+      ],
+      "skills": [
+        "S-sentence-links",
+        "S-odd-sentence"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It gives the square hanging that the immersive space in 4 depends on."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It opens the thread: how viewers of that age engaged art with their bodies."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It is the point the thread builds to."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "Its 'this' carries 3's idea to the hanging itself."
+    }
+  ],
+  "check": "3-5-2-4 reads with each pointing word finding its referent; sentence 1 neither points into nor is pointed to by any of them.",
+  "sure": "sure",
   "doubt": null
 }

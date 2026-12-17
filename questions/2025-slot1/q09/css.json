@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which pay design fits the incentive argument for some inequality.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "In the first long paragraph, the second argument says pay blind to results draws weak effort, so some gaps in pay spur workers and founders."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Recall what the incentive argument needs: pay that follows results.",
+  "ways": [
+    "say the argument, then find its design",
+    "strike out the misfits"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It produces inequality at the top, which the question seems to want."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Its stated aim of fairness sounds principled."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is in the passage as a cause of growth, nearly in the passage's words."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

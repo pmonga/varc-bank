@@ -1,19 +1,41 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of five sentences does not belong in the paragraph.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences make a line from a caveat about freedom, to a claim about freedom over how we die, to how far it has come, to legal assisted dying as the next step; one sentence on public support stands aside."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Sentence 2 opens with 'But' and coins the term: find what must come before and after it.",
+  "ways": [
+    "find the sentence the rest do not need",
+    "drop each in turn"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is long and brings in technology, which seems a side line."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It reads like a thesis that could stand outside the paragraph."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Legal assisted dying looks narrower than the topic of freedom."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "It is general and philosophical, so it looks off the topic of dying."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "5",
+      "closeness": "near"
     }
   }
 }

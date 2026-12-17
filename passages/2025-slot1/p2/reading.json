@@ -1,6 +1,25 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Whether unequal incomes help or hurt economic growth.",
+  "kind_of_writing": "A review of economic research.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "The paper's directions for the questions; not part of the passage's argument."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Sets out three arguments that inequality aids growth (big up-front costs met by private wealth, pay that rewards effort, concentrated ownership), with studies finding a short-run gain that fades or turns later."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Reports that most studies find the opposite, gives the channels (schooling, birth rates, unrest, social trust), and ends on how a wider vote can press for redistribution unless the rich hold more sway."
+    }
+  ],
+  "tone": "Neutral and reportorial."
 }

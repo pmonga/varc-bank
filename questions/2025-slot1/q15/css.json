@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What a Latin phrase means where it stands.",
+  "kind": "meaning-in-context",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      4,
+      3
+    ],
+    "in_our_words": "The fourth paragraph contrasts reusing traditional patterns with exploring forms that belong to the new medium alone. (The paper's third paragraph is the record's fourth.)"
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The contrast within the sentence: traditional patterns against the new medium's own forms.",
+  "ways": [
+    "read the contrast in the sentence",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It looks like the phrase's second word."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Electronic sound is often thought cold."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Unfamiliar forms might seem hard to put into words."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one sentence",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

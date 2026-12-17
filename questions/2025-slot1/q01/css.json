@@ -1,19 +1,33 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences that makes one paragraph.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Sentence 3 names the mechanism and its claim; 1 lists its uses; 4 sums them up; 2 remarks on how simple the idea is."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Which sentence can stand first: only one names its subject instead of using a pronoun.",
+  "ways": [
+    "opener, then the fixed pairs",
+    "test the block both ways"
+  ],
+  "traps": [
+    {
+      "choice": "1423",
+      "why_tempting": "The pair 1-4 is right, and the short remark of 2 can feel like a lead-in to a grand closing line."
+    },
+    {
+      "choice": "1432",
+      "why_tempting": "Sentence 1 is long and full of matter, so it looks like the place to start, and 3 reads like a neat definition to end on."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1432",
+      "closeness": "near"
     }
   }
 }

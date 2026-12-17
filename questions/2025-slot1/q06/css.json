@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The best summary of the passage.",
+  "kind": "main-idea",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "The first long paragraph sets out three ways inequality may aid growth with mixed short- and long-run findings; the second reports that most work finds harm, and why."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Name the two halves of the passage and their stance before reading the choices.",
+  "ways": [
+    "map the two halves, then match",
+    "strike out claims the passage does not make"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It echoes the short-run and long-run contrast that the passage does draw."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It names the financing and ownership arguments rightly before going wrong."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It lists the concerns of the second half accurately, so it seems to cover both halves."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "very near"
     }
   }
 }

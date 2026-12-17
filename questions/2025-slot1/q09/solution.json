@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "say the argument, then find its design",
+      "steps": [
+        "The incentive argument: effort cannot be seen directly, so pay that ignores results draws less effort; some gaps in pay help growth by spurring effort.",
+        "The design that fits ties pay to results that can be checked.",
+        "Choice 1 does that."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the misfits",
+      "steps": [
+        "Choice 2 enlarges top pay without tying it to results, the opposite of the point.",
+        "Choice 3 pays by length of service, not output.",
+        "Choice 4 is the third argument, on ownership, not the incentive one.",
+        "Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Pay raised by market power and cut off from results gives no spur to effort; it is inequality without the incentive."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Pay by length of service ignores output, which the argument says fails to draw out effort."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "This is the separate argument about ownership and control of firms, not the incentive one."
+    }
+  ],
+  "check": "Choice 1 ties the gap in pay to results that can be checked, which is what the argument says draws out effort.",
+  "sure": "sure",
   "doubt": null
 }

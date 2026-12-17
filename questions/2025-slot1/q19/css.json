@@ -1,19 +1,33 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences that makes one paragraph.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Women are taught to hold anger in; as a coach the writer must push them; once free, they feel released; but for all of us, how we handle anger shapes life."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The 'But' that widens to everyone marks the last sentence.",
+  "ways": [
+    "close, then the fixed pairs",
+    "follow the story"
+  ],
+  "traps": [
+    {
+      "choice": "1342",
+      "why_tempting": "Sentence 1 states the broad theme, which can look like an opener."
+    },
+    {
+      "choice": "3241",
+      "why_tempting": "Sentence 2 also speaks of women and could seem to follow 3 straight away."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3241",
+      "closeness": "near"
     }
   }
 }

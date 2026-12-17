@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "say what the description does",
+      "steps": [
+        "In the first paragraph the description stands for the newer, objective view of music, set against the older idea of music as feeling sent from the composer.",
+        "So it answers an earlier view (2), changes what we think music carries (3), and, once accepted, brings listeners to this music (4).",
+        "Nothing in it sorts sounds into musical and not: choice 1 is the exception."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "test each choice against the text",
+      "steps": [
+        "Choice 2: yes, it replaces the older view.",
+        "Choice 3: yes, it moves music from feeling to thought about sound and time.",
+        "Choice 4: yes, accepting it brings the listener closer to this music.",
+        "Choice 1: no line supports it; it is the exception."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The description is set against the nineteenth-century idea, so it does respond to and widen it."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Moving music from feeling sent to sound and time weighed does change what it is taken to carry."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage says accepting this view brings the listener closer to this music, which answers whether it is music."
+    }
+  ],
+  "check": "Each of 2, 3 and 4 has a line in the first paragraph behind it; 1 has none, and a broad definition would if anything let in more sounds rather than sort them.",
+  "sure": "sure",
   "doubt": null
 }

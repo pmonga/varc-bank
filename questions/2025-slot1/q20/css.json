@@ -1,19 +1,40 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which inference the passage does not support.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      5,
+      3,
+      4,
+      2
+    ],
+    "in_our_words": "The fifth paragraph says only part of the market's swing may owe to former sports bettors; the other paragraphs support the other three choices."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "An EXCEPT question with an extreme word in one choice: test that choice against its paragraph first.",
+  "ways": [
+    "test the strong word first",
+    "check each choice against its paragraph"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It joins ideas from two paragraphs, which can look like a stretch."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It names second-order tail events, a term the passage coins, and seems too specific."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It adds forecasting and risk management, which the passage does not name."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

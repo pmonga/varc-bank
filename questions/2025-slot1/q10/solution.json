@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the point the text builds to",
+      "steps": [
+        "Run of the text: artists stand between taking from other cultures well and taking wrongly; respectful borrowing builds understanding; the line is thin; wrongful borrowing lacks understanding, respect or credit and does harm; and, stressed as essential, that harm reaches past art into society and power.",
+        "A good summary keeps the tension and the closing stress on the wider harm.",
+        "Choice 1 keeps both.",
+        "Choice 4 keeps the tension and the harms inside art but drops the wider harm the text ends on: choose 1."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out, then weigh the last two",
+      "steps": [
+        "Choice 2 makes it a choice between two acts, crediting and taking, and loses the thin line and the harm.",
+        "Choice 3 says artists must draw on all cultures and that this yields both outcomes, which adds a duty the text does not lay down.",
+        "Between 1 and 4, keep the one that holds the text's last, stressed point: 1."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It turns the line into a choice between crediting works and taking from them, and drops the harms."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It adds that artists must draw on many cultures and that this leads to both outcomes; the text says neither."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Accurate as far as it goes, but it stops at harms within art and leaves out the wider social harm the text stresses as its last point."
+    }
+  ],
+  "check": "The final sentence is marked as essential and carries the harm beyond art; choice 1 is the only one that keeps it while keeping the line between inspiration and appropriation.",
+  "sure": "not sure",
+  "doubt": "Choice 4 could be argued: it carries more of the middle (the thin line, understanding, symbols turned into goods, stereotypes). We prefer 1 for keeping the closing point the text stresses, but a reader who weighs coverage of detail may choose 4."
 }

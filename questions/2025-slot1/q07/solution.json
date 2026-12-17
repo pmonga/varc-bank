@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "say the process, then reverse it",
+      "steps": [
+        "In the passage, wider democracy means the vote reaching more people, giving poorer voters more say.",
+        "Its opposite: the vote and political contest narrowed, power held by a few.",
+        "Choice 1 shows a narrowed vote and banned opposition under a turn to one-man rule.",
+        "Choose 1."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the mislabels",
+      "steps": [
+        "Choices 2 and 3 describe steps that spread power or clean up funding and only call them rule by a few or total control; the label does not change the act.",
+        "Choice 4 joins steps that limit rulers with a stated aim of entrenching one; the acts do not fit the aim.",
+        "Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Capping company gifts and funding parties publicly spreads political power; calling it rule by a few is a label, not the act."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Citizen budgeting and recall votes widen people's say; the press release's word is not what happened."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Term limits and stronger courts check rulers; the stated aim of entrenching one ruler clashes with the acts."
+    }
+  ],
+  "check": "Choice 1 is the only one whose acts, not just its labels, shrink who votes and who may compete; that reverses the passage's sense of a wider vote.",
+  "sure": "sure",
   "doubt": null
 }

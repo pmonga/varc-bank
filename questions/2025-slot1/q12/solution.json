@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "follow the two objections",
+      "steps": [
+        "The opening sets two questions people ask of this music: is it music, and is it inhuman.",
+        "The middle answers the first: a newer idea of music lets it in, and its strangeness can be learned.",
+        "The last paragraph calls the second objection naive and answers it: a person makes every choice.",
+        "So the goal is to defend the music from these charges: choice 4."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out the part taken for the whole",
+      "steps": [
+        "Choice 1 takes one contrast in the first paragraph for the aim.",
+        "Choice 2 sets this music apart from others, which the passage does not do.",
+        "Choice 3 has the author defending composers from two men he cites in support.",
+        "Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The contrast of the older and newer views of music serves the defence; it is not the aim."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The passage brings this music under the heading of music; it does not set it apart."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The two men are cited as support, not attacked."
+    }
+  ],
+  "check": "Each paragraph after the first answers one of the two opening questions; the whole is a reply to charges.",
+  "sure": "sure",
   "doubt": null
 }

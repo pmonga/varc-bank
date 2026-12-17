@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "3142",
+  "ways": [
+    {
+      "name": "opener, then the fixed pairs",
+      "steps": [
+        "Look for the one sentence that names its subject in full: only 3 does; 1, 2 and 4 each lean on an 'it' that needs a noun before it.",
+        "Sentence 1's 'in fact' and its run of uses widen 3's claim that power works from inside a task: 3 then 1.",
+        "Sentence 4 opens with a summing-up mark and sums up the list in 1: 1 then 4.",
+        "Sentence 2 is a short remark on how simple the idea is; it closes once the argument is laid out: 3142."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "test the block both ways",
+      "steps": [
+        "Fix the pair 1-4: a list, then its summary.",
+        "Try the block before and after 3: after 3 the 'it' of 1 has its noun; before 3 the paragraph opens on a bare 'it'.",
+        "Try 2 at each end: first, its 'it' has nothing to point to; last, it comments on the whole. So 3142."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1423",
+      "why_wrong": "It also opens on a bare pronoun, and puts the closing remark of 2 between the summary and the restatement."
+    },
+    {
+      "choice": "1432",
+      "why_wrong": "It opens on a bare pronoun with no noun before it, and makes 3 restate what 4 has just summed up."
+    }
+  ],
+  "check": "Read as 3142: each 'it' has its noun before it, 'in fact' widens, 'in short' sums up, and the last line comments on the whole; no link breaks.",
+  "sure": "not sure",
+  "doubt": "An order opening with 1 (1432 or 1423) could be argued if the paragraph is read as picking up in mid-argument, with 3 as a restating line; we hold 3 first because it alone names its subject in full."
 }

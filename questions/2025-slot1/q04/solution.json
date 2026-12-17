@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "name the theme first",
+      "steps": [
+        "Before reading the sets, say what the passage is about: how courts judged a defendant's mind, where medicine and law met over madness and blame.",
+        "Look for the set whose every item sits inside that theme.",
+        "Set 4: judging, madness, punishment and responsibility are each central.",
+        "Each other set carries an item that is only a passing mention."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "find the stray item in each set",
+      "steps": [
+        "Set 1 holds business, one item in a list of ties between the men.",
+        "Set 2 holds patronage, from the same list, and belief, used loosely.",
+        "Set 3 holds patriotism, from the same list again.",
+        "Only set 4 has no such stray item."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Business is a passing item in a list of ties between the men, and the set leaves out madness itself."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Patronage is a passing item in a list, and belief and accounts are not concerns of the passage in their own right."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Patriotism is only one entry in the list of ties, and the set leaves out madness and blame."
+    }
+  ],
+  "check": "Each of the four items of set 4 is the subject of at least one paragraph or the frame of the whole; no other set can claim that.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The sense of one word in a quoted sentence.",
+  "kind": "meaning-in-context",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      5
+    ],
+    "in_our_words": "In the second paragraph the word is one of four ways an accused person might differ from those judging; the last paragraph lists a shared faith among the officials."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The list the word sits in: the other items are kinds of group a person belongs to.",
+  "ways": [
+    "read the list it sits in",
+    "strike out the misreadings"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It keeps the word's everyday link with stating something about oneself."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The old phrase is unfamiliar, so a reader may guess at it."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The sentence's verb can be misread as a blow."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "one sentence",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

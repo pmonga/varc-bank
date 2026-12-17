@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The summary that best keeps the essence of a short science text.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The text defines damaged non-dividing cells, says the body clears them less well with age, and traces their build-up to inflammation and chronic disease."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Trace the chain of cause the text lays out.",
+  "ways": [
+    "trace the chain of cause",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is wholly accurate as far as it goes."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Its first half matches the text on young and old immune systems."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It names inflammation and aging, the text's key words."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }
