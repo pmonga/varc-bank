@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which reason the author does not give for calling language the operating system of civilisation.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "Paragraph 1 coins the phrase; paragraph 2 explains that culture, rights and religion are built from language; paragraph 3 shows the pull of intimacy built with words."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The turned stem, then paragraph 2 right after the phrase.",
+  "ways": [
+    "find the reasons in paragraph 2",
+    "strike the ones tied to culture"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Its 'among people' is not what paragraph 3 says, which is a machine forming ties with people, so it can look unstated."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is so general that a reader may doubt it is a reason given."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Its wording of foundations and artefacts may seem a step beyond the text."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "very near"
     }
   }
 }

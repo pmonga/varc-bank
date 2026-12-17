@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which summary best keeps the point of a text about women who live out a 1950s home life.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The text says the tradwife, by living the dream literally, reminds us how much of our own lives is pretence, and so leaves others feeling cheated."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The line about our lives being made of artifice and play: it is the point the text builds to.",
+  "ways": [
+    "find the point it builds to",
+    "strike the additions"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Critique of superficiality is near the text's idea, and many readers take her as making a statement."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The troll line makes mockery seem stated, and its first half is right."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Her outrage of people looks like a challenge to norms."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "very near"
     }
   }
 }

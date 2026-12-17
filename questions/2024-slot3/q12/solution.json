@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read what the contrast shows",
+      "steps": [
+        "Paragraph 3: China's plant on the moon drew no protest from its own scientists; a smuggled animal on the Israeli probe set off a storm in the space community.",
+        "The point is that different scientific circles care differently about protecting other worlds.",
+        "Choice 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike the unsupported",
+      "steps": [
+        "Choice 1 compares harm from animals and plants: the passage never does.",
+        "Choice 2 praises China: the author uses it to show rules are ignored, not as a model.",
+        "Choice 4 talks of bias against countries: the passage speaks of scientists' reactions, not of a world's prejudice.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage says nothing on whether animals contaminate more than plants."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The author cites China to show rivals will ignore the rules, not to praise its approach."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The contrast is drawn between scientific communities, not between how the world regards two nations."
+    }
+  ],
+  "check": "The two reactions come from two different scientific circles, Chinese and the wider space community: a difference in sensitivity, as choice 3 says.",
+  "sure": "sure",
   "doubt": null
 }

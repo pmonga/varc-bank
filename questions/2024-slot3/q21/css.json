@@ -1,19 +1,40 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which bad outcome of machines mastering language the author does not name.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "The author warns of machines out-writing people, making new culture, faking politics, and using false intimacy to shift opinions."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The turned stem, then paragraph 3, the one on intimacy.",
+  "ways": [
+    "tick off the outcomes",
+    "strike the stated ones"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "A new culture sounds neutral or even good, so it may not seem a dire outcome."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The passage asks it as a question, so it may seem not asserted."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is the clearest danger, so a hurried reader may tick it twice."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

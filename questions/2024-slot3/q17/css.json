@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Where a sentence giving the date, place and meaning of a famous war photo fits.",
+  "kind": "place-sentence",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph names the photo, then describes the scene, then gives its title and nickname; the sentence is the overview that follows the naming."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The words 'the picture' in the sentence, which need the photo already named.",
+  "ways": [
+    "find what the sentence needs",
+    "test each gap"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The end of a paragraph often holds a summing-up line."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The soldiers just before it make war's violence seem a fit."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The faces of terror and pain just before it seem to lead into trauma."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

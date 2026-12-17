@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the point it builds to",
+      "steps": [
+        "The text's point: by taking the dream of an old-fashioned life literally, the tradwife shows how much of everyone's life is costume and pretence.",
+        "So a summary needs: her dress and roles, and what they reveal about modern life being artificial and shallow.",
+        "Choice 4 says just that, and adds no claim about her aims."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike the additions",
+      "steps": [
+        "Choice 1 says she critiques today's ideals: it gives her a purpose the text does not.",
+        "Choice 3 adds that she challenges norms: the text says she outrages, not that she changes norms.",
+        "Choice 2 adds that she mocks norms and is promoting the past: closer, but the text stresses that she is like the rest of us, not that she mocks.",
+        "Choice 4 is left, with nothing added."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It turns an unwitting reminder into a deliberate critique, a purpose the text does not give her."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Its second half, that she mocks society's norms, goes past the text, which says her play matches everyone's own."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It says she challenges current norms; the text is about what she reveals, not a challenge she mounts."
+    }
+  ],
+  "check": "Choice 4 holds the two things the text needs, her costume and roles and the artificial life they lay bare, with no claim on her intent.",
+  "sure": "not sure",
+  "doubt": "Rival: choice 2. The text calls her a troll who beats us at our own game, which a careful reader may take as mockery of norms, and its first half, that she lays bare the artifice of today's values, is as close as choice 4."
 }

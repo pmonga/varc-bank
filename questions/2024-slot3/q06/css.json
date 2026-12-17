@@ -1,19 +1,41 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of five sentences does not belong to the paragraph the others make.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences tell of the wiring of sight before birth, its excess and its pruning; one explains the make-up of a single nerve link."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The pointers in sentences 2, 5 and 3, which chain back to sentence 4.",
+  "ways": [
+    "build the chain",
+    "find the one with no link"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It has no word about synapses, so it may seem off the topic."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It speaks of a mystery and of pruning, which may look like a new subject."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is about eye and brain broadly, which may seem wider than the rest."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "It defines a synapse, as sentence 1 explains one, so the two may seem to pair against the rest."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "far"
     }
   }
 }

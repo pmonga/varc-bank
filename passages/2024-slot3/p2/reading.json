@@ -1,6 +1,37 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Whether fear of carrying Earth's germs to other worlds should hold back human travel to and settlement of Mars and beyond.",
+  "kind_of_writing": "An opinion piece, a polemic against a rival camp that ends in a proposal and a rhetorical question.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Paints the rival camp: those who want space kept clean as a reserve for a few scientists, at high cost to the space agency, to guard life that may not exist."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Argues Mars is barren and harsh to germs; any life is hidden and unproven, so human gains outweigh it."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Says the moon and asteroids kill almost anything, and rival nations ignore the rules anyway: one sent up a plant with no outcry at home, while a smuggled animal on another's probe raised a storm among space people."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Recalls that the moon landings left germ-laden waste with little fuss, and says making a Mars mission spotless would wreck the budget."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Offers a middle path of zones for science, living and mining, then frames the choice as shrinking at home or spreading life outward, and asks whether Earth's life counts for less than imagined microbes."
+    }
+  ],
+  "tone": "Combative and dismissive of the rival camp, sarcastic in places, ending on a sweeping appeal."
 }

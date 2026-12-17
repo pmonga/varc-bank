@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the loaded words",
+      "steps": [
+        "Paragraph 1 calls the guarded worlds a nature reserve for an elite, speaks of sanitary probes, great expense, and biospheres that are entirely theoretical.",
+        "Those words doubt and mock the effort to keep lifeless places clean.",
+        "Choice 1, sceptical of excessive cleaning where life is unproven, fits."
+      ],
+      "skills": [
+        "S-read-tone",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-tone-words",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike by attitude",
+      "steps": [
+        "Choice 4, approving of the spending, is the reverse: out.",
+        "Choice 3, indifferent, does not fit a writer who attacks: out.",
+        "Choice 2, equivocal, does not fit a writer who takes a clear side: out.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-read-tone"
+      ],
+      "knowledge": [
+        "K-tone-words",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The author is not in two minds; he plainly opposes the protection camp."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "He is not indifferent to the elite he describes; he holds it up to scorn."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "He mocks the expense of sterilising probes; he does not approve of it."
+    }
+  ],
+  "check": "Each loaded phrase of paragraph 1 casts doubt on the cleaning effort, as choice 1 says.",
+  "sure": "sure",
   "doubt": null
 }

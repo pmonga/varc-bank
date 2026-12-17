@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "hold the two halves",
+      "steps": [
+        "The text has two moves: today's rules for biotech are old and stiff, and it is an open question whether any rules can ever keep pace with living, changing things.",
+        "A summary must keep both: the rules are behind, and doubt that a fix can cover every risk.",
+        "Only choice 3 keeps the fault and the open doubt."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike the faults",
+      "steps": [
+        "Choice 1 brings in scientists writing the rules, which the text never proposes: out.",
+        "Choice 2 calls for a new frame and drops the doubt that one can work: out.",
+        "Choice 4 turns the open question into a flat impossibility: out.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The text never says who should write the rules, and does not put scientists in charge."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It keeps the call for new rules but loses the doubt that any rules can keep up, which is the text's point."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It makes the text's open question into a certainty that the risks cannot be foreseen."
+    }
+  ],
+  "check": "Read choice 3 back against the text: old rules, a question whether a flexible frame could ever cover every risk; nothing added, nothing dropped.",
+  "sure": "sure",
   "doubt": null
 }

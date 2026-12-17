@@ -1,8 +1,58 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "build the chain",
+      "steps": [
+        "Sentence 1 opens: forecasting appeals because it works and needs no expert.",
+        "Sentence 5 states the claim behind it: non-experts together beat experts; sentence 4 gives the study; sentence 3 adds that the losers had secret data, its 'the latter' pointing to the intelligence people of sentence 4.",
+        "The chain 1, 5, 4, 3 is about amateurs beating experts; sentence 2, on why spies first took an interest, is the odd one: 2."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    },
+    {
+      "name": "find the one with no link",
+      "steps": [
+        "Sentence 3 needs a pair to point back to: sentence 4's forecasters and the intelligence people.",
+        "Sentence 4 is evidence for sentence 5, which explains sentence 1.",
+        "Sentence 2 brings in a link with modelling the world that no other sentence names: odd one."
+      ],
+      "skills": [
+        "S-sentence-links",
+        "S-odd-sentence"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It sets up the topic, that no expertise is needed, which the rest bear out."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Its 'the latter' needs the intelligence people of sentence 4, so it sits after it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It is the study that proves sentence 5's claim."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It states the finding that explains sentence 1's appeal and that sentence 4 backs."
+    }
+  ],
+  "check": "Read 1, 5, 4, 3: one idea, amateurs beating experts, with each link found; sentence 2 would need a talk of world-models that none of them gives.",
+  "sure": "sure",
   "doubt": null
 }

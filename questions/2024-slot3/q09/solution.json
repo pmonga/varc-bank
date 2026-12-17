@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find the view he fights",
+      "steps": [
+        "The stem asks for the one statement the author would disagree with.",
+        "His whole piece fights holding back exploration to guard life not yet found.",
+        "Choice 3 is that very stance, keep contamination down until life is ruled out: he would disagree. Choice 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike what he holds",
+      "steps": [
+        "Choice 1: the zones are his own reasonable compromise: he agrees, out.",
+        "Choice 2: he says the old missions were not sterile and little came of it: agrees, out.",
+        "Choice 4: he says cleaning up a Mars mission would ruin the budget: agrees, out.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The author backs the zones on Mars as a fair middle way in paragraph 5."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 4 says the earlier missions made no real try at sterility and drew little notice, so he would agree."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 4 says the cost of a spotless mission would wreck the budget, so he would agree."
+    }
+  ],
+  "check": "Choice 3 is the planetary-protection view of paragraph 1, which the author scorns throughout.",
+  "sure": "sure",
   "doubt": null
 }

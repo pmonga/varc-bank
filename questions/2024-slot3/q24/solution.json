@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "match tone and reason",
+      "steps": [
+        "The author lists dangers of unregulated machines and asks for rules now: a warning.",
+        "Choice 1 names that tone and the right reason.",
+        "Choice 1."
+      ],
+      "skills": [
+        "S-read-tone",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-tone-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike by tone and reason",
+      "steps": [
+        "Choice 4, quizzical: the questions are rhetorical, and the piece is not puzzled: out.",
+        "Choice 2, prescient: that judges whether he foresaw truly, not his tone: out.",
+        "Choice 3, alarmist: it calls his fears overblown, and its reason, that he discusses scenarios, does not make a writer alarmist: out.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-read-tone"
+      ],
+      "knowledge": [
+        "K-tone-words",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Prescient is a verdict on whether the forecast comes true, not the tone of the writing."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Alarmist means raising needless alarm; the writer argues his case and proposes a remedy, and the reason given would fit any analysis."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The questions are rhetorical; the writer is sure of his view, not puzzled."
+    }
+  ],
+  "check": "The whole passage warns of harms and ends with a first rule to curb them: cautionary, for the reason choice 1 gives.",
+  "sure": "sure",
   "doubt": null
 }

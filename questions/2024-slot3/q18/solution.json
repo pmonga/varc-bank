@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "hold the turn",
+      "steps": [
+        "The text's move: lyric poetry is private, so it seems unfit for a creed of social change; however, one strand sees in it visions against oppression, critical and even utopian.",
+        "A summary must keep the seeming clash and the 'however'.",
+        "Choice 3 keeps both."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike the faults",
+      "steps": [
+        "Choice 1 says poetry will stay utopian unless a clash is resolved: an invented condition.",
+        "Choice 2 makes it about contradictions in Marxism and says one strand sees no merit: too strong, and off the point.",
+        "Choice 4 says Marxism ignores poetry's merits: the text says a strand of it values them.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It invents a condition for poetry staying utopian; the text treats utopian as a strength of poetry."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The text does not say a strand sees no merit in poetry; it says the call for change seems to ask what lyric cannot give."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It says Marxism ignores poetry's merits, when the text says a strand of Marxism finds them."
+    }
+  ],
+  "check": "Choice 3 keeps the apparent clash and the strand that reads lyric as resistance, the text's two halves, adding nothing.",
+  "sure": "sure",
   "doubt": null
 }

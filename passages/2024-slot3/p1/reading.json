@@ -1,6 +1,43 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Why languages die out, what the world loses with each one, and how a broad education in the humanities can help keep them alive.",
+  "kind_of_writing": "An argued essay by teachers of the humanities, moving from causes to a case for their own kind of schooling.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Names the harshest cause: whole speaking communities destroyed, then laws and boarding schools that banned native tongues in the north of the Americas; survival was a little better further south."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Adds a quieter cause: the young turn to the language of power because schooling and work come with it; a few world languages crowd out the small ones."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Says what is lost: a people's view of the world, their knowledge of their own land and plants, their beliefs and their art, a loss to everyone."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Turns to the writers' own field: a broad education pays, and a few graduates go on to record the last speakers of a tongue."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Grants that most graduates will not do that, and claims the education still matters: learning other tongues makes them aware of their own bias, more open, able to talk across cultures, and willing to back preservation."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Closes on proof that revival can work: some native peoples teach in their own tongue in their own schools, and speakers have grown."
+    }
+  ],
+  "tone": "Earnest and concerned, regretful about the past, hopeful and a little promotional about education."
 }

@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "tick off the outcomes",
+      "steps": [
+        "Paragraph 2: a machine better than most at stories, music and laws (choice 2), and mass fake politics in an election (choice 3).",
+        "Paragraph 4: new ideas and a new culture made by the machine (choice 1).",
+        "Paragraph 3 says intimacy could change views, but never says it would drive people further apart: choice 4."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike the stated ones",
+      "steps": [
+        "Choice 1 is paragraph 4: out.",
+        "Choice 2 is paragraph 2's question: out.",
+        "Choice 3 is paragraphs 2 and 5: out.",
+        "Choice 4 is left: polarization is not in the passage."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 4 says the machine can make wholly new ideas and culture, and treats that as the danger of a machine taking over culture."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 2 asks what happens once a machine beats most people at stories, music and laws."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraphs 2 and 5 warn of mass fake politics and of the end of democracy."
+    }
+  ],
+  "check": "Paragraph 3 has intimacy used to change opinions; no paragraph speaks of views growing more extreme or sides moving apart.",
+  "sure": "sure",
   "doubt": null
 }

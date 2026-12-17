@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which gain the author does not claim for students of a broad education.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      5,
+      6
+    ],
+    "in_our_words": "Paragraph 5 lists the gains to students; paragraph 6 tells of schools set up by native peoples themselves."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The turned stem, then the list in paragraph 5.",
+  "ways": [
+    "tick off the gains",
+    "strike the stated ones"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is worded as a barrier overcome, not as the passage words it, so it may seem new."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It is so basic that a reader may think the author takes it for granted and does not claim it."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Bias in one's own culture is not quite the same as understanding it, so it may look unstated."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

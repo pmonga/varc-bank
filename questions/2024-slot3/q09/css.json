@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which statement the author would disagree with.",
+  "kind": "author-agrees",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      4,
+      5
+    ],
+    "in_our_words": "The author mocks keeping other worlds clean for life no one has found, admits past missions were not clean, calls the cost ruinous, and backs a plan of zones."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The double-turned stem, read as: which would he reject?",
+  "ways": [
+    "find the view he fights",
+    "strike what he holds"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Zones that limit use may seem like the protectionists' idea, which he opposes."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Calling the old missions not ideal may seem like a criticism he would not make."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Its strong word for the costs may seem to go beyond him."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

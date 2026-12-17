@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "match the loss named",
+      "steps": [
+        "Paragraph 3 names the loss: a people's view of the world, knowledge of their land and nature, beliefs, and art.",
+        "Test each case: is what is lost of that kind?",
+        "Choices 1, 4 and 3 lose knowledge of the sea, of snow, or a concept and its feeling; choice 2 loses only a line on an official list of tribes: choice 2."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike the examples",
+      "steps": [
+        "Choice 4, a fine knowledge of snow, is knowledge of nature: an example, out.",
+        "Choice 1, many words for the sea's moods, is the same: out.",
+        "Choice 3, a word for a kind of grief, is a piece of worldview: out.",
+        "Choice 2 is left: a count in a register is not knowledge or culture."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Losing words for the sea's moods is losing knowledge of the environment, the very loss of paragraph 3."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Losing a word for a feeling and its concept is losing part of a worldview and culture."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Losing a fine sense of snow is losing knowledge of nature, as paragraph 3 says."
+    }
+  ],
+  "check": "Choice 2 names an administrative fact, not a piece of knowledge or culture, while each of the other three names one.",
+  "sure": "sure",
   "doubt": null
 }

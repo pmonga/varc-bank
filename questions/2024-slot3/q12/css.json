@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the two opposite reactions to contamination of the moon show.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "Paragraph 3 sets China's own scientists' silence about its plant against the outcry among space people over the smuggled tiny animals."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The words 'its own scientific community' against 'within the space community'.",
+  "ways": [
+    "read what the contrast shows",
+    "strike the unsupported"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It names the plant and the animal, the passage's own details."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "China's act passed without protest, which can look like approval."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Two nations treated differently can look like bias, a ready-made idea."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

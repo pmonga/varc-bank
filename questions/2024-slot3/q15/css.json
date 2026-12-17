@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why the writer calls the firm's three strategies an unholy set.",
+  "kind": "meaning-in-context",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      6
+    ],
+    "in_our_words": "Paragraph 2 says the firm flouts Western marketing rules; paragraph 6 names its three strategies as an unholy trio that made it succeed."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Paragraph 2's Western mantras, which set up what counts as unholy.",
+  "ways": [
+    "read the name against its frame",
+    "strike the misfits"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The word 'unholy' and the product, drink, seem to fit a moral point."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Nationalism is the first of the three and the most charged."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The next words in paragraph 6 turn to risks, so the two may seem tied."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

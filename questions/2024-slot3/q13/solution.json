@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "test it literally",
+      "steps": [
+        "Paragraph 3 says the drink claims to spare drinkers a hangover, and ranks that claim with a famous Chinese weapon of old.",
+        "Taken literally, a liquor is not a weapon and no one ranks the two; the writer is joking by grand comparison.",
+        "A sense beyond the words is figurative: of the choices, metaphorical, choice 3."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-read-tone"
+      ],
+      "knowledge": [
+        "K-figurative-language",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike the misfits",
+      "steps": [
+        "Choice 1, literal, fails: the claim is not meant as fact.",
+        "Choice 4, synonymical, is not a kind of use; the phrase is not a synonym of anything here.",
+        "Choice 2, substantive, would mean the phrase carries real weight in the argument; it is a joke.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-figurative-language",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "No one claims seriously that a cure for hangovers matches gunpowder; it is meant as a joke."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The phrase is a passing joke, not a point of substance in the argument."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The phrase is not used as a synonym for anything; the word names no way a phrase is used here."
+    }
+  ],
+  "check": "The comparison is hyperbole meant to amuse, a figurative use; metaphorical is the only figurative choice.",
+  "sure": "sure",
   "doubt": null
 }

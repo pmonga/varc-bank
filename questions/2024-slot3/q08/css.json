@@ -1,19 +1,41 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of five sentences does not belong to the paragraph the others make.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences say forecasting needs no experts and give the study where pooled amateurs beat intelligence analysts; one is about why spies first took to forecasting."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The pointer in sentence 3, which ties it to sentence 4.",
+  "ways": [
+    "build the chain",
+    "find the one with no link"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is general and could open many paragraphs, so it may seem loose."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is short and depends on another sentence, so it may look like the orphan."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It names the intelligence community, as sentence 2 does, which may make a reader pair 2 with 4 instead."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "It restates sentence 1 in other terms, so a reader may think one of the two is extra."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

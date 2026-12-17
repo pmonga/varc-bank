@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which summary keeps the text's point about rules for engineered living things.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The text says the rules are out of date and then asks whether rules can ever match fast, unpredictable biology and its risks."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The closing question: it carries the doubt a summary must keep.",
+  "ways": [
+    "hold the two halves",
+    "strike the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It sounds expert and active, and the text does speak of change in the field."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It repeats the outdated-rules half closely, so it feels faithful."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It catches the worry about unknown risks, only stated too strongly."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

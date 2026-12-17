@@ -1,6 +1,49 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "How a Chinese liquor maker grew hugely by breaking the usual Western rules of marketing, and what may threaten it.",
+  "kind_of_writing": "A business column: a case study with three reasons and then risks, written with wordplay.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Sets out the success: the bottle's price and the shares have climbed steeply."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Notes the twist: the firm ignores what Western marketers preach, being local, weak online, not aimed at the young, and poor on green and social scores."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "First reason: national pride; the drink has a place in the country's revolutionary and diplomatic past and its old craft; a joke about its claimed lack of hangover."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Second reason: it sells to the very rich, a large and less crowded market, instead of fighting for the middle class where many firms have failed."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Third reason: it sells to older buyers; men in their thirties, often only children, and their parents who pay for feasts and weddings."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Sums the three up as an ironic set of vices and turns to risk: the state owner wants steady prices, to the anger of outside investors, and plans its own sales route."
+    },
+    {
+      "paragraphs": [
+        7
+      ],
+      "what_it_does": "Names the long-run risk: the young may drink less as they age, eroding the toasting habit that drives demand; for now sales go on."
+    }
+  ],
+  "tone": "Wry and amused, with puns on drink, admiring of the results but ironic about the means."
 }

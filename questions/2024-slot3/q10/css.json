@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which reason for dismissing the worry about contaminating Mars the author does not give.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "Paragraphs 2 to 4 give a barren Mars, rivals who will not obey, and past landings that left waste; none claims the moon was little affected."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The turned stem, then the reasons in paragraphs 2, 3 and 4.",
+  "ways": [
+    "tick off the reasons given",
+    "strike the stated ones"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Its words, 'a moot point', are not the passage's, so it may seem unstated."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The passage speaks of rival nations ignoring demands, not of efforts being derailed, so the link may be missed."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The author does not frame the Apollo waste as harm to a pristine place, so it may seem not offered as a reason."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

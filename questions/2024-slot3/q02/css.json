@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which made-up case is not the kind of loss the passage says a dead language brings.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "Paragraph 3 says a dying language takes with it a worldview, knowledge of the land and its plants, beliefs and art."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The turned stem, then the list of losses in paragraph 3.",
+  "ways": [
+    "match the loss named",
+    "strike the examples"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It blames schooling, which a reader may take as a cause rather than a loss, and so think it is off the point."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Grief for a step-sister seems personal and small, so a reader may doubt it counts."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is so familiar a case that a reader may think it too obvious to be the answer and look elsewhere."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "far"
     }
   }
 }
