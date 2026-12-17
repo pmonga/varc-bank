@@ -1,0 +1,37 @@
+{
+  "asks": "Where a sentence on people forced from their homes by drought fits.",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph moves from the drought to hunger, deaths, and lost farms and herds, and ends with some who may never return."
+  },
+  "entry_point": "The words 'go back' in the last sentence.",
+  "ways": [
+    "follow the pointer back",
+    "test each gap"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Hunger and deaths are other human tolls, and a toll in numbers may seem to belong with them."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The line on far-reaching damage may seem to call for a first example of it."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The first line sets out the catastrophe, so a line on its scale may seem to follow."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

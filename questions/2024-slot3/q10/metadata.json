@@ -1,0 +1,33 @@
+{
+  "id": "2024-s3-q10",
+  "section": "VARC",
+  "area": "RC",
+  "kind": "fact-stated",
+  "source": {
+    "exam": "CAT",
+    "year": 2024,
+    "slot": 3,
+    "number": 10,
+    "site": "cracku",
+    "read_file": "past_papers/read/cracku/2024/slot3/varc/q010.json"
+  },
+  "key": {
+    "value": null,
+    "from": null,
+    "official": false,
+    "agrees_with_ours": null
+  },
+  "status": "solved",
+  "review": [
+    {
+      "by": "agent",
+      "note": "0019",
+      "what": "first blind solve",
+      "on": "2026-12-17"
+    }
+  ],
+  "made": "taken as it is",
+  "created": "2026-12-17",
+  "updated": "2026-12-17",
+  "version": 1
+}

@@ -1,0 +1,37 @@
+{
+  "asks": "Where a sentence on the costs of going back to the office fits.",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph moves from rising prices and costs to wages that lag, then to the sting for those who saved at home, then a worker's example."
+  },
+  "entry_point": "The pointers 'this reality' in the sentence and 'these expenditures' after gap 3.",
+  "ways": [
+    "follow both links",
+    "test each gap"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The example of a lecturer follows gap 4, and a line on costs may seem to set it up."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Gap 2 follows the rise in costs, which 'this reality' could point to."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A broad statement of strain can look like an opener."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

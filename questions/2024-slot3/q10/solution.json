@@ -1,0 +1,55 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "tick off the reasons given",
+      "steps": [
+        "Paragraph 2: no sign of life on Mars, so there is little to harm (choice 1).",
+        "Paragraph 3: rival nations will ignore the rules (choice 2). Paragraph 4: the moon landings already left germ-laden waste (choice 4).",
+        "Nowhere does he say probes on the moon have done little to its environment: choice 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike the stated ones",
+      "steps": [
+        "Choice 1 is paragraph 2's bleak Mars: out.",
+        "Choice 2 is paragraph 3's competitors: out.",
+        "Choice 4 is paragraph 4's Apollo waste: out.",
+        "Choice 3 is left: the moon is called deadly to germs, not shown to be unharmed by probes."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 2 says Mars looks lifeless and that any life is speculative, so harm to it matters little."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 3 says many competitor nations will ignore the protectionists' demands anyway."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 4 says the moon landings left bacteria-laden waste behind with no care for sterility."
+    }
+  ],
+  "check": "The passage speaks of the moon as a place that kills nearly anything and of the notice the landings drew, never of the effect probes had on it.",
+  "sure": "sure",
+  "doubt": null
+}

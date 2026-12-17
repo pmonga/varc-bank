@@ -1,0 +1,38 @@
+{
+  "asks": "Which factor a firm in the Chinese liquor market need not take into account, by the passage.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      4,
+      6
+    ],
+    "in_our_words": "Paragraph 4 says many firms died fighting for middle-class buyers while the rich market is large and less crowded; paragraph 6 says the state wants stable prices."
+  },
+  "entry_point": "The turned stem, then the contrast of markets in paragraph 4.",
+  "ways": [
+    "find the one the passage opposes",
+    "strike the supported"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The state's role is about this firm, so it may seem not general to the industry."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "'Few competitors' is stronger than 'less crowded', so it may seem overstated."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is close to choice 1 in subject, so a reader may confuse which side the passage takes."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

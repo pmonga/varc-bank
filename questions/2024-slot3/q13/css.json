@@ -1,0 +1,37 @@
+{
+  "asks": "In what sense a playful comparison of the drink with a famous invention is used.",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "Paragraph 3, after the drink's place in national pride, jokes that its claim to prevent hangovers would rank it with China's famous inventions."
+  },
+  "entry_point": "The word 'claims' and the wry tone around the phrase.",
+  "ways": [
+    "test it literally",
+    "strike the misfits"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The phrase compares two real inventions, which may seem factual."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The paragraph is about real sources of national pride, so the phrase may seem part of the argument."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is an unfamiliar word, which some readers pick when the others seem wrong."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one sentence",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "far"
+    }
+  }
+}

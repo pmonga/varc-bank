@@ -1,0 +1,55 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find the claim the case breaks",
+      "steps": [
+        "The passage ends on its proof that saving a language can work: schools teaching in the native tongue raised speakers.",
+        "A case that breaks that proof breaks the hope the whole piece rests on.",
+        "Choice 3 says such schools save a language for one generation only: it cuts the last support away."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike the harmless cases",
+      "steps": [
+        "Choice 1: the author already grants most graduates will not become linguists: no harm.",
+        "Choice 2: a rule on which tongues students learn does not touch the claims: no harm.",
+        "Choice 4: a record that stops changing is still a record of the knowledge: little harm.",
+        "Choice 3 is left, and it strikes at paragraph 6."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 5 already grants that most students will not do such work, and says the education helps them anyway."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Learning two big world tongues still means learning other tongues, which the author says widens a student's view."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage values recording to keep the knowledge; it never claims the record keeps the tongue growing."
+    }
+  ],
+  "check": "Deny choice 3 and the closing proof stands; grant it and the piece's hope that preservation works loses its evidence.",
+  "sure": "sure",
+  "doubt": null
+}

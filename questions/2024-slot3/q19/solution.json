@@ -1,0 +1,55 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "follow the pointer back",
+      "steps": [
+        "The last sentence says some, like herders, may never be able to go back: it needs people who have left.",
+        "The sentence to place says many left their homes, over a million displaced.",
+        "It fits at gap 4, after the herders' losses and before the 'go back' sentence: gap 4 is choice 1 (labelled Option 4)."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "test each gap",
+      "steps": [
+        "Gap 1 would put displacement before the failed rains that cause the crisis.",
+        "Gap 2 would split the hunger from the deaths that follow from it.",
+        "Gap 3 would come before the losses of farmers and herders that drive people out.",
+        "Gap 4 holds: losses, then leaving, then never returning."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Gap 2 sits between hunger and deaths, where leaving home breaks the run, and nothing after it picks up the displaced."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Gap 3 comes before the losses of income and herds that would make people leave."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Gap 1 comes before the failed rains are even told, too early for a result."
+    }
+  ],
+  "check": "With the sentence at gap 4 the 'some' who may never go back are the displaced, and the pastoralists named just before are among them.",
+  "sure": "sure",
+  "doubt": null
+}

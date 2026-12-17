@@ -1,0 +1,38 @@
+{
+  "asks": "Which reason would not explain the better survival of tongues further south.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "Paragraph 1 names killing, bans and boarding schools in the north; paragraph 2 says the jobs and schooling of the dominant tongue draw the young away."
+  },
+  "entry_point": "The turned stem, then the causes in paragraph 1.",
+  "ways": [
+    "turn the north's causes round",
+    "strike what fits"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It sounds like a detail the passage never gave for the south, so it may look unsupported."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Its wording is vague, so a reader unsure what it means may pick it."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It speaks of colonists in a kind light, so it may seem against the tone."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

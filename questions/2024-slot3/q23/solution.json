@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "go to the closing claim",
+      "steps": [
+        "Paragraph 5: unregulated machines would bring chaos that helps autocrats and ruins democracies; democracy is talk, and hacking language could destroy it.",
+        "Choice 4, democracy as one of the biggest casualties, says that.",
+        "Choice 4."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike the unsupported",
+      "steps": [
+        "Choice 1: he says the essay worry misses the big picture, not that it is unfounded.",
+        "Choice 2: he warns of a threat to civilisation's survival; he does not call fatal fears unfounded.",
+        "Choice 3: he leaves the good uses to others and says nothing of industry.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 2 says the essay worry misses the bigger danger; it does not call it groundless."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The author says the machines threaten civilisation's survival from a new direction; he does not dismiss fears of harm."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 4 sets the good uses aside, and nothing is said of industrial gains."
+    }
+  ],
+  "check": "Paragraph 5 ends on democracy destroyed when language is hacked, and calls unregulated use ruinous to democracies.",
+  "sure": "sure",
+  "doubt": null
+}

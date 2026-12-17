@@ -1,0 +1,30 @@
+{
+  "id": "2024-s3-q23",
+  "year": 2024,
+  "slot": 3,
+  "number": 23,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "We can infer that the author is most likely to agree with which of the following statements?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "People’s fears of the dangers of students using ChatGPT and other new AI tools are unfounded."
+    },
+    {
+      "id": "2",
+      "text": "The commonly expressed fear that future AI developments will fatally harm humans is unfounded."
+    },
+    {
+      "id": "3",
+      "text": "Apart from its drawbacks, AI tools have been beneficial in boosting technological and industrial advance worldwide."
+    },
+    {
+      "id": "4",
+      "text": "One of the biggest casualties from the spread of unregulated AI is likely to be the democratic process."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s3-p4",
+  "from": "past_papers/read/cracku/2024/slot3/varc/q023.json"
+}

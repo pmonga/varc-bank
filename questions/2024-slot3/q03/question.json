@@ -1,0 +1,30 @@
+{
+  "id": "2024-s3-q03",
+  "year": 2024,
+  "slot": 3,
+  "number": 3,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following hypothetical scenarios, if true, would most strongly undermine the central ideas of the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Most liberal arts students will pursue jobs in publishing and human resource management rather than doctorates in linguistics."
+    },
+    {
+      "id": "2",
+      "text": "A liberal arts education requires that, in addition to being fluent in English, students gain fluency in two of the top five most spoken languages globally."
+    },
+    {
+      "id": "3",
+      "text": "Schools that teach endangered languages can preserve the language only for a generation."
+    },
+    {
+      "id": "4",
+      "text": "Recording a dying language that has only a few remaining speakers freezes it in time: it stops evolving further."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s3-p1",
+  "from": "past_papers/read/cracku/2024/slot3/varc/q003.json"
+}

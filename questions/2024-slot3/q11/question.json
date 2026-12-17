@@ -1,0 +1,30 @@
+{
+  "id": "2024-s3-q11",
+  "year": 2024,
+  "slot": 3,
+  "number": 11,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author’s overall tone in the first paragraph can be described as",
+  "choices": [
+    {
+      "id": "1",
+      "text": "sceptical about the excessive efforts to sanitise planets where life has not yet been proven to exist."
+    },
+    {
+      "id": "2",
+      "text": "equivocal about the reasons extended by the group of scientists seeking to limit space exploration."
+    },
+    {
+      "id": "3",
+      "text": "indifferent to the elitism of a few scientists aiming to corner space exploration."
+    },
+    {
+      "id": "4",
+      "text": "approving of the amount of money NASA spends to restrict the spread of contamination in space."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s3-p2",
+  "from": "past_papers/read/cracku/2024/slot3/varc/q011.json"
+}

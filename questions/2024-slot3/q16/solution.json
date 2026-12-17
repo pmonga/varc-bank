@@ -1,0 +1,55 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the one the passage opposes",
+      "steps": [
+        "Paragraph 4: the middle-class market has killed many firms in a fierce fight (choice 4); the rich market is big and still less crowded (choice 3).",
+        "Paragraph 6: the state wants stable prices (choice 2).",
+        "Choice 1, that the middle class is a source of money, is what the passage warns against: the exception."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike the supported",
+      "steps": [
+        "Choice 2 matches the state's wish to hold prices: out.",
+        "Choice 3 matches the less crowded top end: out.",
+        "Choice 4 matches the cut-throat battle for the middle: out.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 6 says the state owner wants prices kept stable, so pricing may be in its hands."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 4 says the top end is less crowded with prestige brands."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 4 says firms die in the fight for middle-class buyers."
+    }
+  ],
+  "check": "Nothing says the middle class pays well; paragraph 4 says it is where firms fail, so a firm would not count on it.",
+  "sure": "sure",
+  "doubt": null
+}

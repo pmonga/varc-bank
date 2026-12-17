@@ -1,0 +1,55 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the name against its frame",
+      "steps": [
+        "Paragraph 2 says the firm ignores every Western marketing rule, in a business world the writer calls goody-goody.",
+        "Paragraph 6 names the three causes nationalism, elitism and ageism, an 'unholy' set: unholy by the measure of those Western rules.",
+        "Choice 3."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike the misfits",
+      "steps": [
+        "Choice 1 is a flat truism about drink; the passage does not judge liquor marketing as such.",
+        "Choice 2 names only one of the three.",
+        "Choice 4 names the risks, which come after the phrase and are not what makes the set unholy.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-context-clues"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage does not say liquor marketing is unholy in itself; the word answers the Western rules of paragraph 2."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Nationalism is only one of the three, so it cannot explain a name for all three."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The risks follow in the next sentence and are separate; the three are causes of success, not the source of risk."
+    }
+  ],
+  "check": "The three are just what Western marketing scorns (paragraph 2), and the writer says the firm thrives because of them, not in spite: unholy to the Western eye.",
+  "sure": "sure",
+  "doubt": null
+}

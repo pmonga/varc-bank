@@ -1,0 +1,54 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find what both ends rest on",
+      "steps": [
+        "Reasons for success: national pride, the rich, older buyers who host feasts and weddings; paragraph 7 adds that demand rests on the toasting culture.",
+        "Threats: a meddling state, and the young, whose wish for healthier lives may curb that toasting culture.",
+        "Only the habit of drink-filled celebration appears on both sides: choice 1."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "test each on both sides",
+      "steps": [
+        "Choice 2: the state is a threat in paragraph 6 but not given as a reason for success: out.",
+        "Choice 3: the rich are a reason in paragraph 4 but not named as a threat: out.",
+        "Choice 4: older buyers are a reason in paragraph 5; the threat named is the young, not the old: out.",
+        "Choice 1 is left: feasts and toasts drive demand and may fade."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The state is shown only as a meddling owner and a risk, never as a cause of success."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Selling to the rich is a cause of success; no paragraph names it as a threat."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Older buyers are a cause of success; the risk lies with the young, not with the appeal to the old."
+    }
+  ],
+  "check": "Paragraph 7 says demand rests on the toasting culture and that the young may curb it, and paragraph 5 has the drink at feasts: both sides, choice 1 only.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,55 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "tick off the gains",
+      "steps": [
+        "Paragraph 5 lists what the education gives: learning other tongues, seeing one's own bias, empathy, talking across cultures, backing preservation.",
+        "Choices 2, 1 and 4 are on that list.",
+        "Setting up schools in native tongues is what native peoples did in paragraph 6, not something said of students: choice 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike the stated ones",
+      "steps": [
+        "Choice 2: studying tongues not their own is in paragraph 5: out.",
+        "Choice 1: talking well across cultural lines is in paragraph 5: out.",
+        "Choice 4: insight into their own cultural bias is in paragraph 5: out.",
+        "Choice 3 is left: the schools belong to the native peoples."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 5 says such students can talk across lines of language and culture."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 5 says these students study tongues other than their own."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 5 says they see their own cultural bias, a better grasp of their own culture."
+    }
+  ],
+  "check": "The schools of paragraph 6 are set up by native communities; nowhere are students said to found schools.",
+  "sure": "sure",
+  "doubt": null
+}

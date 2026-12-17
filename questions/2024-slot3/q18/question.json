@@ -1,0 +1,30 @@
+{
+  "id": "2024-s3-q18",
+  "year": 2024,
+  "slot": 3,
+  "number": 18,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nLyric poetry is a genre of private meditation rather than public commitment. The impulse in Marxism toward changing a society deemed unacceptable in its basic design would seem to place demands on lyric poetry that such poetry, with its tendency toward the personal, the small scale, and the idiosyncratic, could never answer. There is within Marxism, however, also a strand of thought that would locate in lyric poetry alternative modes of perception and description that call forth a vision of worlds at odds with a repressive reality or that draw attention to the workings of ideology within the hegemonic culture. The poetic imagination may indeed deflect larger social concerns, but it may also be implicitly critical and utopian.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The focus of lyric poetry is largely personal while that of Marxism is bringing change in society. Unless the difference is resolved, poetry will remain largely utopian."
+    },
+    {
+      "id": "2",
+      "text": "Marxism has internal contradictions due to which one strand of Marxism sees no merit in lyric poetry while another appreciates the alternative modes of perception in poetry."
+    },
+    {
+      "id": "3",
+      "text": "The focus of lyric poetry as personal may not seem compatible with Marxism. However, it is possible to envisage lyric poetry as a symbol of resistance against an oppressive culture."
+    },
+    {
+      "id": "4",
+      "text": "Marxism makes unreasonable demands on lyric poetry. However, lyric poetry has its own merits that are largely ignored by Marxism due to its personal nature."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2024/slot3/varc/q018.json"
+}

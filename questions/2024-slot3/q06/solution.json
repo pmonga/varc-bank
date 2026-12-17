@@ -1,0 +1,58 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "build the chain",
+      "steps": [
+        "Sentence 4 opens: links from eye to brain form before birth.",
+        "Sentence 2 names that as a warm-up before the eyes work; sentence 5 says in that rehearsal links are made in excess and later cut; sentence 3 asks why they are cut.",
+        "The chain 4, 2, 5, 3 is about the growth of sight; sentence 1, how a single link is built, is not needed: 1."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    },
+    {
+      "name": "find the one with no link",
+      "steps": [
+        "Sentences 2, 5 and 3 each open with a pointer back (this warm-up, this rehearsal, this cutting back), so each needs the one before.",
+        "Sentence 4 is what they point back to.",
+        "Sentence 1 points to nothing and nothing points to it: it is the odd one."
+      ],
+      "skills": [
+        "S-sentence-links",
+        "S-odd-sentence"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It names the prenatal wiring of sentence 4 as a warm-up, so it is in the chain."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It asks why the excess links of sentence 5 are cut, so it closes the chain."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It is the opener the other three point back to."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "Its 'this rehearsal period' takes up the warm-up of sentence 2 and leads to the pruning of sentence 3."
+    }
+  ],
+  "check": "Read 4, 2, 5, 3 aloud: each pointer finds its object and the topic stays the early wiring of sight; sentence 1 would break off into how a link is made.",
+  "sure": "sure",
+  "doubt": null
+}

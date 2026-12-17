@@ -14,7 +14,7 @@ One entry a line, in the form the check reads (`scripts/bank/check-records.ts`):
 - `S-map-argument` — Map an argument — follow an argument across paragraphs and name what each part does for the whole — rests on: `K-paragraph-roles`, `K-signal-words`
 - `S-judge-summary` — Judge a summary — test a summary against the whole text for coverage, additions and twists — rests on: `K-summary-tests`, `K-choice-faults`
 - `S-locate-and-read` — Locate and read closely — go to the lines a question points to, read around them, and match a choice to what they say — rests on: `K-question-stems`, `K-choice-faults`
-- `S-word-in-context` — Read a word in context — tell the sense a word or phrase has where it stands — rests on: `K-context-clues`, `K-academic-vocabulary`
+- `S-word-in-context` — Read a word in context — tell the sense a word or phrase has where it stands — rests on: `K-context-clues`, `K-academic-vocabulary`, `K-figurative-language`
 - `S-supported-or-not` — Tell supported from unsupported — tell what a text supports from what it overstates, twists or never says — rests on: `K-choice-faults`, `K-question-stems`
 - `S-apply-idea` — Apply an idea to a new case — carry an idea of a text to a case it does not name, or to that idea's opposite — rests on: `K-question-stems`, `K-choice-faults`
 - `S-test-argument` — Test an argument — judge what evidence would strengthen a claim and what a claim must take for granted — rests on: `K-argument-support`, `K-question-stems`

@@ -1,0 +1,38 @@
+{
+  "asks": "Which case would most weaken the passage's main claims.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      5,
+      6
+    ],
+    "in_our_words": "The passage builds to the claim that preservation can work, with schools in native tongues as its proof, and that educated people will back such work."
+  },
+  "entry_point": "The last paragraph, the evidence the argument stands on.",
+  "ways": [
+    "find the claim the case breaks",
+    "strike the harmless cases"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It speaks of the liberal arts, the passage's own subject, and seems to deflate it."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Big world tongues are the killers of paragraph 2, so pushing them looks like a contradiction."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It seems to show that recording, praised in paragraph 4, fails."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

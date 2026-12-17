@@ -1,0 +1,38 @@
+{
+  "asks": "The tone of the whole passage.",
+  "kind": "tone",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      5
+    ],
+    "in_our_words": "The author warns, part by part, of harms from machines that master language, and ends by urging quick regulation."
+  },
+  "entry_point": "The call to act quickly in paragraph 5.",
+  "ways": [
+    "match tone and reason",
+    "strike by tone and reason"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The writer does look ahead to the future's culture and politics."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Phrases like the end of democracy sound alarmed, so the label seems to fit."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The passage asks many questions and ends on a teasing one."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2024-s3-q21",
+  "year": 2024,
+  "slot": 3,
+  "number": 21,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author identifies all of the following as dire outcomes of the capture of language by AI EXCEPT that it could",
+  "choices": [
+    {
+      "id": "1",
+      "text": "spawn a completely new culture through its ability to create new ideas and opinions."
+    },
+    {
+      "id": "2",
+      "text": "out-strip human creativity and endeavours in the spheres such as art and music and,in the formulation of laws."
+    },
+    {
+      "id": "3",
+      "text": "eventually subvert democratic processes through the mass creation and spread offake political content and news."
+    },
+    {
+      "id": "4",
+      "text": "apply its mastery of language to create strong emotional ties which could exacerbate the polarization of political views."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s3-p4",
+  "from": "past_papers/read/cracku/2024/slot3/varc/q021.json"
+}

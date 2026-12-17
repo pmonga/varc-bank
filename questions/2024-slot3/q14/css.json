@@ -1,0 +1,39 @@
+{
+  "asks": "Which factor the passage shows both as a cause of the firm's success and as a risk to it.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      5,
+      6,
+      7
+    ],
+    "in_our_words": "The success comes from pride, wealth and older drinkers who hold banquets; paragraph 7 says the toasting culture under the demand may fade as the young age."
+  },
+  "entry_point": "The last paragraph, where a cause of demand is named as the long-run risk.",
+  "ways": [
+    "find what both ends rest on",
+    "test each on both sides"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The state ties to national pride, a reason, and is plainly a risk."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "High prices for the rich clash with the state's ideals, which can look like a threat."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The risk is about age, the young growing older, so the appeal to age may seem to be at stake."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

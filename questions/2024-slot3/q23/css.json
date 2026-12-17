@@ -1,0 +1,39 @@
+{
+  "asks": "Which statement the author would most likely agree with.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 5 says unregulated machines would wreck democracy, which depends on talk; the essay worry is set aside as small, and good uses are left unspoken."
+  },
+  "entry_point": "Paragraph 5, the author's closing claim.",
+  "ways": [
+    "go to the closing claim",
+    "strike the unsupported"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The author does wave the essay worry aside, which looks like calling it unfounded."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "He says old fears of machines killing people were the earlier focus, which can read as dismissing them."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "He grants the tool could serve good ends, which can seem to admit such benefits."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

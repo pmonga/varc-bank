@@ -1,0 +1,55 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find the reasons in paragraph 2",
+      "steps": [
+        "The phrase closes paragraph 1; paragraph 2 gives why: culture is made of language, and rights and gods are stories and texts we made.",
+        "Choices 3 and 4 say that, and choice 1, language moving views through closeness, follows paragraph 3's point about intimacy.",
+        "Choice 2 makes language the base of the machines, a point about the tools, and essays are the very example the author waves aside: choice 2."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike the ones tied to culture",
+      "steps": [
+        "Choice 4, stories building cultural artefacts, is paragraph 2: out.",
+        "Choice 3, values and culture spread by language, is paragraph 2: out.",
+        "Choice 1, language shaping views through close ties, is the power the machine borrows in paragraph 3: out.",
+        "Choice 2 is left: it is about what the machines are made of and what they produce."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 3 shows language's power to form close ties and shift opinions, part of why seizing it is seizing a civilisation's controls."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 2 says culture and its values are made of language."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 2 says rights and gods are artefacts we made by telling stories and writing texts."
+    }
+  ],
+  "check": "The metaphor is about what our civilisation runs on; choice 2 is about what a machine runs on, and the essay example it uses is the one the author calls beside the point.",
+  "sure": "not sure",
+  "doubt": "Rival: choice 1. The passage gives close ties as something the machine builds with people, not something language builds among people, and never ties it to the phrase; a careful reader may hold that choice 1, not choice 2, is the reason the author does not give, since choice 2 at least rests on language."
+}

@@ -1,0 +1,55 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "turn the north's causes round",
+      "steps": [
+        "Paragraph 1 gives the north's causes: killing, laws against the tongues, and children taken to boarding schools.",
+        "Fewer killings (3), children left at home (1) and a state that could not fold people in (2) are those causes turned round: each could explain better survival.",
+        "Paragraph 2 says jobs tied to the dominant tongue pull people away from their own: choice 4 would lower survival, so it is the exception."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike what fits",
+      "steps": [
+        "Choice 3 is the reverse of mass killing: fits, out.",
+        "Choice 1 is the reverse of the boarding schools: fits, out.",
+        "Choice 2 is the reverse of the bans and forced mixing: fits, out.",
+        "Choice 4 is left, and it works against survival."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Children kept at home is the reverse of the boarding schools of paragraph 1, so it would help survival."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "A rule that failed to absorb the people is the reverse of the bans and removals, so it would help survival."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Fewer deaths is the reverse of the killing paragraph 1 names first, so it would help survival."
+    }
+  ],
+  "check": "Choice 4 matches the pull of paragraph 2 that drives languages out; the other three are the north's harms undone.",
+  "sure": "sure",
+  "doubt": null
+}

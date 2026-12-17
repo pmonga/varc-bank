@@ -1,0 +1,34 @@
+{
+  "id": "2024-s3-q06",
+  "year": 2024,
+  "slot": 3,
+  "number": 6,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five jumbled-up sentences (labelled 1, 2, 3, 4 and 5) related to a topic are given below. Four of them can be put together to form a coherent paragraph. Identify the odd sentence and key in the number of that sentence as your answer.\n1. To create a synapse, the neuron has specialized structures, often seen as tiny swellings, at its terminal end of the axon where it stores the chemicals that are emitted to transmit a signal to the next neuron.\n2. This fetal warm-up act—the soldering of neural connections before the eyes actually function—is crucial to the performance of the visual system.\n3. The reasons for this paring back of synapses is a mystery, but synaptic pruning is thought to sharpen and reinforce the “correct” synapses, while removing the weak and unnecessary ones.\n4. Neural connections between the eyes and the brain are formed long before birth, establishing the wiring and the circuitry that allow a child to begin visualizing the world the minute she emerges from the womb.\n5. During this rehearsal period, synapses—points of chemical connection—between nerve cells are generated in great excess, only to be pruned back during later development.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "To create a synapse, the neuron has specialized structures, often seen as tiny swellings, at its terminal end of the axon where it stores the chemicals that are emitted to transmit a signal to the next neuron."
+    },
+    {
+      "number": 2,
+      "text": "This fetal warm-up act—the soldering of neural connections before the eyes actually function—is crucial to the performance of the visual system."
+    },
+    {
+      "number": 3,
+      "text": "The reasons for this paring back of synapses is a mystery, but synaptic pruning is thought to sharpen and reinforce the “correct” synapses, while removing the weak and unnecessary ones."
+    },
+    {
+      "number": 4,
+      "text": "Neural connections between the eyes and the brain are formed long before birth, establishing the wiring and the circuitry that allow a child to begin visualizing the world the minute she emerges from the womb."
+    },
+    {
+      "number": 5,
+      "text": "During this rehearsal period, synapses—points of chemical connection—between nerve cells are generated in great excess, only to be pruned back during later development."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2024/slot3/varc/q006.json"
+}
