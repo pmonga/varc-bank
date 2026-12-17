@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q07",
+  "year": 2022,
+  "slot": 3,
+  "number": 7,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author claims that, “Part of this bionic convergence is a matter of words”. Which one of the following statements best expresses the point being made by the author?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "“Bios” and “Technos” are both convergent forms of logic, but they generate meanings about the world that are mutually exclusive."
+    },
+    {
+      "id": "2",
+      "text": "“Mechanical” and “life” are words from different logical systems and are, therefore,fundamentally incompatible in meaning."
+    },
+    {
+      "id": "3",
+      "text": "A bionic convergence indicates the meeting ground of genetic engineering and artificial intelligence."
+    },
+    {
+      "id": "4",
+      "text": "“Mechanical” and “life” were earlier seen as opposite in meaning, but the difference between the two is increasingly blurred."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s3-p2",
+  "from": "past_papers/read/cracku/2022/slot3/varc/q007.json"
+}

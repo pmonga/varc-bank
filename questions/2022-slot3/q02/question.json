@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q02",
+  "year": 2022,
+  "slot": 3,
+  "number": 2,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following sets of words/phrases best encapsulates the issues discussed in the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Chicago School; Native-born Whites; European immigrants; Poverty"
+    },
+    {
+      "id": "2",
+      "text": "Chicago School; Social organisation; Migration; Crime"
+    },
+    {
+      "id": "3",
+      "text": "Durkheim; Marx; Toennies; Shaw"
+    },
+    {
+      "id": "4",
+      "text": "Rapid population growth; Heavy industry; Segregation; Crime"
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s3-p1",
+  "from": "past_papers/read/cracku/2022/slot3/varc/q002.json"
+}

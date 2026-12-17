@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q16",
+  "year": 2022,
+  "slot": 3,
+  "number": 16,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following styles of research is most similar to the Orientalist scholars’ method of understanding Indian history and culture?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Studying artefacts excavated at a palace to understand the lifestyle of those who lived there."
+    },
+    {
+      "id": "2",
+      "text": "Reading 18th century accounts by travellers to India to see how they viewed Indian life and culture of the time."
+    },
+    {
+      "id": "3",
+      "text": "Reading about the life of early American settlers and later waves of migration to understand the evolution of American culture."
+    },
+    {
+      "id": "4",
+      "text": "Analysing Hollywood action movies that depict violence and sex to understand contemporary America."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s3-p3",
+  "from": "past_papers/read/cracku/2022/slot3/varc/q016.json"
+}

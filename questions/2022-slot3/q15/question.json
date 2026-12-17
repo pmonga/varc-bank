@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q15",
+  "year": 2022,
+  "slot": 3,
+  "number": 15,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In the context of the passage, all of the following statements are true EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Indian texts influenced Orientalist scholars."
+    },
+    {
+      "id": "2",
+      "text": "Orientalist scholarship influenced Indians."
+    },
+    {
+      "id": "3",
+      "text": "India’s spiritualism served as a salve for European colonisers."
+    },
+    {
+      "id": "4",
+      "text": "Orientalists’ understanding of Indian history was linked to colonial concerns."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s3-p3",
+  "from": "past_papers/read/cracku/2022/slot3/varc/q015.json"
+}

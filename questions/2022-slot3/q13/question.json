@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q13",
+  "year": 2022,
+  "slot": 3,
+  "number": 13,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "It can be inferred from the passage that to gain a more accurate view of a nation’s history and culture, scholars should do all of the following EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "develop an oppositional framework to grasp cultural differences."
+    },
+    {
+      "id": "2",
+      "text": "examine their own beliefs and biases."
+    },
+    {
+      "id": "3",
+      "text": "read widely in the country’s literature."
+    },
+    {
+      "id": "4",
+      "text": "examine the complex reality of that nation’s society."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s3-p3",
+  "from": "past_papers/read/cracku/2022/slot3/varc/q013.json"
+}

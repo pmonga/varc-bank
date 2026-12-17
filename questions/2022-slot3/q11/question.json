@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q11",
+  "year": 2022,
+  "slot": 3,
+  "number": 11,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (option 1, 2, 3, or 4) the following sentence would best fit.\nSentence: When people socially learn from each other, they often learn without understanding why what they’re copying—the beliefs and behaviours and technologies and know-how—works.\nParagraph: ___(1)___. The dual-inheritance theory ….says....that inheritance is itself an evolutionary system. It has variation. What makes us a new kind of animal, and so different and successful as a species, is we rely heavily on social learning, to the point where socially acquired information is effectively a second line of inheritance, the first being our genes…. ___(2)___. People tend to home in on who seems to be the smartest or most successful person around, as well as what everybody seems to be doing—the majority of people have something worth learning. ___(3)___. When you repeat this process over time, you can get, around the world, cultural packages—beliefs or behaviours or technology or other solutions—that are adapted to the local conditions. People have different psychologies, effectively. ___(4)___.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Option 1"
+    },
+    {
+      "id": "2",
+      "text": "Option 2"
+    },
+    {
+      "id": "3",
+      "text": "Option 3"
+    },
+    {
+      "id": "4",
+      "text": "Option 4"
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2022/slot3/varc/q011.json"
+}

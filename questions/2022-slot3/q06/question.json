@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q06",
+  "year": 2022,
+  "slot": 3,
+  "number": 6,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following sets of words/phrases best serves as keywords to thepassage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Complex systems; Carrots; Milk cows; Convergence; Technos-logic"
+    },
+    {
+      "id": "2",
+      "text": "Nature; Computers; Carrots; Milk cows; Genetic engineering"
+    },
+    {
+      "id": "3",
+      "text": "Nature; Bios; Technos; Self-repair; Holsteins"
+    },
+    {
+      "id": "4",
+      "text": "Complex systems; Bio-logic; Bioengineering; Technos-logic; Convergence"
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s3-p2",
+  "from": "past_papers/read/cracku/2022/slot3/varc/q006.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q22",
+  "year": 2022,
+  "slot": 3,
+  "number": 22,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. If I wanted to sit indoors and read, or play Sonic the Hedgehog on a red-hot SegaMega Drive, I would often be made to feel guilty about not going outside to “enjoy it while it lasts”.\n2. My mum, quite reasonably, wanted me and my sister out of the house, in the sun.\n3. Tales of my mum’s idyllic-sounding childhood in the Sussex countryside, where trees were climbed by 8 am and streams navigated by lunchtime, were passed down to us like folklore.\n4. To an introverted kid, that felt like a threat - and the feeling has stayed with me.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "If I wanted to sit indoors and read, or play Sonic the Hedgehog on a red-hot SegaMega Drive, I would often be made to feel guilty about not going outside to “enjoy it while it lasts”."
+    },
+    {
+      "number": 2,
+      "text": "My mum, quite reasonably, wanted me and my sister out of the house, in the sun."
+    },
+    {
+      "number": 3,
+      "text": "Tales of my mum’s idyllic-sounding childhood in the Sussex countryside, where trees were climbed by 8 am and streams navigated by lunchtime, were passed down to us like folklore."
+    },
+    {
+      "number": 4,
+      "text": "To an introverted kid, that felt like a threat - and the feeling has stayed with me."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2022/slot3/varc/q022.json"
+}

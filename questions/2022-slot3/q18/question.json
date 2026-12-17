@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q18",
+  "year": 2022,
+  "slot": 3,
+  "number": 18,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In the context of the passage, all of the following can be considered examples of human-centered automation EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "medical software that provides optional feedback on the doctor’s analysis of the medical situation."
+    },
+    {
+      "id": "2",
+      "text": "a smart-home system that changes the temperature as instructed by the resident."
+    },
+    {
+      "id": "3",
+      "text": "software that auto-completes text when the user writes an email."
+    },
+    {
+      "id": "4",
+      "text": "software that offers interpretations when requested by the human operator."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s3-p4",
+  "from": "past_papers/read/cracku/2022/slot3/varc/q018.json"
+}

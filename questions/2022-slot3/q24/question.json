@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q24",
+  "year": 2022,
+  "slot": 3,
+  "number": 24,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (option 1, 2, 3, or 4) the following sentence would best fit.\nSentence: This has meant a lot of uncertainty around what a wide-scale return to office might look like in practice.\nParagraph: Bringing workers back to their desks has been a rocky road for employers and employees alike. The evolution of the pandemic has meant that best-laid plans have often not materialised. ___(1)___ The flow of workers back into offices has been more of a trickle than a steady stream. ___(2)___ Yet while plenty of companies are still working through their new policies, some employees across the globe are now back at their desks, whether on a full-time or hybrid basis. ___(3)___ That means we’re beginning to get some clarity on what return-to-office means - what’s working, as well as what has yet to be settled. ___(4)___",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Option 1"
+    },
+    {
+      "id": "2",
+      "text": "Option 2"
+    },
+    {
+      "id": "3",
+      "text": "Option 3"
+    },
+    {
+      "id": "4",
+      "text": "Option 4"
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2022/slot3/varc/q024.json"
+}

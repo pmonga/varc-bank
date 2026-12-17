@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q21",
+  "year": 2022,
+  "slot": 3,
+  "number": 21,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. The more we are able to accept that our achievements are largely out of our control, the easier it becomes to understand that our failures, and those of others, are too.\n2. But the raft of recent books about the limits of merit is an important correction to the arrogance of contemporary entitlement and an opportunity to reassert the importance of luck, or grace, in our thinking.\n3. Meritocracy as an organising principle is an inevitable function of a free society, as we are designed to see our achievements as worthy of reward.\n4. And that in turn should increase our humility and the respect with which we treat our fellow citizens, helping ultimately to build a more compassionate society.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "The more we are able to accept that our achievements are largely out of our control, the easier it becomes to understand that our failures, and those of others, are too."
+    },
+    {
+      "number": 2,
+      "text": "But the raft of recent books about the limits of merit is an important correction to the arrogance of contemporary entitlement and an opportunity to reassert the importance of luck, or grace, in our thinking."
+    },
+    {
+      "number": 3,
+      "text": "Meritocracy as an organising principle is an inevitable function of a free society, as we are designed to see our achievements as worthy of reward."
+    },
+    {
+      "number": 4,
+      "text": "And that in turn should increase our humility and the respect with which we treat our fellow citizens, helping ultimately to build a more compassionate society."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2022/slot3/varc/q021.json"
+}

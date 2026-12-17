@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q01",
+  "year": 2022,
+  "slot": 3,
+  "number": 1,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. Various industrial sectors including retail, transit systems, enterprises, educational institutions, event organizing, finance, travel etc. have now started leveraging these beacons solutions to track and communicate with their customers.\n2. A beacon fixed on to a shop wall enables the retailer to assess the proximity of the customer, and come up with a much targeted or personalized communication like offers, discounts and combos on products in each shelf.\n3. Smartphones or other mobile devices can capture the beacon signals, and distance can be estimated by measuring received signal strength.\n4. Beacons are tiny and inexpensive, micro-location-based technology devices that can send radio frequency signals and notify nearby Bluetooth devices of their presence and transmit information.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Various industrial sectors including retail, transit systems, enterprises, educational institutions, event organizing, finance, travel etc. have now started leveraging these beacons solutions to track and communicate with their customers."
+    },
+    {
+      "number": 2,
+      "text": "A beacon fixed on to a shop wall enables the retailer to assess the proximity of the customer, and come up with a much targeted or personalized communication like offers, discounts and combos on products in each shelf."
+    },
+    {
+      "number": 3,
+      "text": "Smartphones or other mobile devices can capture the beacon signals, and distance can be estimated by measuring received signal strength."
+    },
+    {
+      "number": 4,
+      "text": "Beacons are tiny and inexpensive, micro-location-based technology devices that can send radio frequency signals and notify nearby Bluetooth devices of their presence and transmit information."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2022/slot3/varc/q001.json"
+}
