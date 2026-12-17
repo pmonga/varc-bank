@@ -1,0 +1,30 @@
+{
+  "id": "2023-s3-q19",
+  "year": 2023,
+  "slot": 3,
+  "number": 19,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author refers to the ancient Greek philosophers to:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "show how dreams and visions have for centuries influenced subconscious behaviour and pathbreaking inventions."
+    },
+    {
+      "id": "2",
+      "text": "indicate the various similarities between their thinking and Pinker’s conclusions."
+    },
+    {
+      "id": "3",
+      "text": "reveal gaps in Pinker’s discussion of the importance of ethical considerations in rational behaviour."
+    },
+    {
+      "id": "4",
+      "text": "highlight the influence of their thinking on the development of Pinker’s arguments."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s3-p3",
+  "from": "past_papers/read/cracku/2023/slot3/varc/q019.json"
+}

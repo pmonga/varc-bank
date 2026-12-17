@@ -1,0 +1,30 @@
+{
+  "id": "2023-s3-q21",
+  "year": 2023,
+  "slot": 3,
+  "number": 21,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "On the basis of information in the passage, which one of the following is NOT a reason for the failure of policies seeking to address climate change?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The greed of organisations benefiting from non-renewable energy resources."
+    },
+    {
+      "id": "2",
+      "text": "The global dominance of oil economies and international politics built around it."
+    },
+    {
+      "id": "3",
+      "text": "The marginalised status of non-European ways of looking at nature and the environment."
+    },
+    {
+      "id": "4",
+      "text": "The decentralised characteristic of renewable energy resources like solar power."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s3-p4",
+  "from": "past_papers/read/cracku/2023/slot3/varc/q021.json"
+}

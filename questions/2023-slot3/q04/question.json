@@ -1,0 +1,30 @@
+{
+  "id": "2023-s3-q04",
+  "year": 2023,
+  "slot": 3,
+  "number": 4,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements is NOT supported by the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Characterising romantic aesthetics is both possible and desirable, despite the challenges involved."
+    },
+    {
+      "id": "2",
+      "text": "Recent studies on romanticism seek to refute the differences between national romanticisms."
+    },
+    {
+      "id": "3",
+      "text": "Romantic aesthetics are primarily expressed through fragments, aphorisms, and poems."
+    },
+    {
+      "id": "4",
+      "text": "Many romantics rejected the idea of aesthetics as a domain separate from other aspects of life."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s3-p1",
+  "from": "past_papers/read/cracku/2023/slot3/varc/q004.json"
+}

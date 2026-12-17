@@ -1,0 +1,30 @@
+{
+  "id": "2023-s3-q23",
+  "year": 2023,
+  "slot": 3,
+  "number": 23,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following can be inferred from the reviewer’s discussion of “The Nutmeg’s Curse”, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the history of climate change is deeply intertwined with the history of colonialism."
+    },
+    {
+      "id": "2",
+      "text": "the contemporary dominant perception of nature and the environment was put in place by processes of colonialism."
+    },
+    {
+      "id": "3",
+      "text": "environmental preservation policy makers can learn a lot from non-European and/or pre-colonial societies."
+    },
+    {
+      "id": "4",
+      "text": "academic discourses have always served the function of raising awareness about environmental preservation."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s3-p4",
+  "from": "past_papers/read/cracku/2023/slot3/varc/q023.json"
+}

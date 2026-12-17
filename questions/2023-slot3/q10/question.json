@@ -1,0 +1,30 @@
+{
+  "id": "2023-s3-q10",
+  "year": 2023,
+  "slot": 3,
+  "number": 10,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements, if true, would undermine the central idea of the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Affluent archaeologically-rich source countries can afford to carry out their own excavations."
+    },
+    {
+      "id": "2",
+      "text": "Museums established in economically deprived archaeologically-rich source countries can display the antiques discovered there."
+    },
+    {
+      "id": "3",
+      "text": "UNESCO finances archaeological research in poor, but archaeologically-rich source countries."
+    },
+    {
+      "id": "4",
+      "text": "Western countries will have to apologise to countries for looting their cultural property in the past century."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s3-p2",
+  "from": "past_papers/read/cracku/2023/slot3/varc/q010.json"
+}

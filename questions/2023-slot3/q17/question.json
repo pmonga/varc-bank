@@ -1,0 +1,30 @@
+{
+  "id": "2023-s3-q17",
+  "year": 2023,
+  "slot": 3,
+  "number": 17,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author endorses Pinker’s views on the importance of logical reasoning as it:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "provides a moral compass for resolving important ethical dilemmas."
+    },
+    {
+      "id": "2",
+      "text": "focuses public attention on real issues like development rather than sensational events."
+    },
+    {
+      "id": "3",
+      "text": "equips people with the ability to tackle challenging practical problems."
+    },
+    {
+      "id": "4",
+      "text": "helps people to gain expertise in statistics and other scientific disciplines."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s3-p3",
+  "from": "past_papers/read/cracku/2023/slot3/varc/q017.json"
+}
