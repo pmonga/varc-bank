@@ -1,8 +1,56 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "follow the link words",
+      "steps": [
+        "The sentence calls something a philosophical cut at one's beliefs and says it is hard enough.",
+        "Hard enough calls for a next sentence that says what is worse; the sentence after gap 2 begins with what is worse and speaks of staying unstitched, the same image as the cut.",
+        "Before gap 2, old beliefs are made doubtful and new ones may be needed: that is the cut.",
+        "So the sentence goes at gap 2, which is choice 4."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-figurative-language"
+      ]
+    },
+    {
+      "name": "try the gaps",
+      "steps": [
+        "Gap 1: the sentence after it does not build on a cut being hard.",
+        "Gap 3 and gap 4: what follows does not take up the cut, and gap 4 ends the paragraph with nothing to answer enough.",
+        "Gap 2 is the only place where the next line raises the stakes and keeps the wound image.",
+        "Choose gap 2: choice 4."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "At gap 1 the sentence would come before the paragraph says new beliefs may be needed, and its enough would not be taken up next."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "At gap 4 the sentence would end the paragraph, so its difficult enough leads to nothing worse."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "At gap 3 it would follow purely critical writing and sit before advice to the reader, breaking the line of worse and worse."
+    }
+  ],
+  "check": "Read with the sentence at gap 2: beliefs undone, this cut is hard enough, and worse, one is told to stay unstitched; the image and the stepping up hold.",
+  "sure": "sure",
   "doubt": null
 }

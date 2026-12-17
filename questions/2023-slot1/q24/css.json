@@ -1,19 +1,33 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on why some crimes keep drawing attention.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The four sentences: a wide question about lasting interest in some crimes, a vague answer about unsolved cases, a sharper question about what draws an audience, and an answer naming depravity and mystery."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Sentence 2's it might be, which can only answer the question in sentence 1.",
+  "ways": [
+    "opener, then the pair",
+    "fix the pair and test the place of 3"
+  ],
+  "traps": [
+    {
+      "choice": "4123",
+      "why_tempting": "Sentence 1 reads as a natural follow-up question to 4, and 3 sounds like a closing line."
+    },
+    {
+      "choice": "3412",
+      "why_tempting": "Sentence 3 makes a strong claim that could open a paragraph."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4123",
+      "closeness": "very near"
     }
   }
 }

@@ -1,8 +1,60 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "5",
+  "ways": [
+    {
+      "name": "build the chain and find the spare",
+      "steps": [
+        "Sentence 1 opens: English names its numbers by no system, and it names the words past ten.",
+        "Sentence 4 adds the other irregular set, the tens; sentence 2 then adds an even more confusing twist, the reversed teen names.",
+        "Sentence 3 closes: children take time to learn these words and to tell a teen from a ten, which needs both 2 and 4.",
+        "Sentence 5, a guess at what a learner might coin, is a side illustration the chain 1-4-2-3 does not need: 5 is the odd one."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test each sentence for a link it needs",
+      "steps": [
+        "Sentence 3's these words and its pair of examples need sentences 2 and 4 before it.",
+        "Sentence 2's even more confusingly needs an earlier irregularity, which 1 or 4 gives.",
+        "Sentence 5 is tied to nothing that follows it and nothing needs it; it is also the only one in a hypothetical second person.",
+        "Leave 5 out."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It names the topic and the first irregular words; without it nothing opens the paragraph."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Its reversed teen name is one of the two words sentence 3 sets side by side."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It draws the consequence for learners that the other sentences build to."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It brings in the tens, which sentence 3 needs for its contrast."
+    }
+  ],
+  "check": "Read 1-4-2-3: no system, the tens too, the reversed teens, so children are slow to learn them; each sentence leans on the one before, and 5 is not missed.",
+  "sure": "not sure",
+  "doubt": "The rival is sentence 3, with 5 kept after 1. The order 1-5-4-2 stays on how the words themselves are formed (no rule past ten, an unguessable eleven, the tens, the reversed teens), and 3 moves away to children learning them. Our choice rests on 3's pair of examples, which ties it to both 2 and 4, while 5 is tied forward to nothing."
 }

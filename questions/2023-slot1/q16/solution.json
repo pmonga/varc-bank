@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "2",
+  "ways": [
+    {
+      "name": "place the examples in the argument",
+      "steps": [
+        "Paragraph 2 sets cases at two ends: one gap explained by policy alone, and these cases explained by geography alone.",
+        "The author says outright that the explanation here is geographic, not cultural or a quirk of history.",
+        "So the examples show that physical setting can decide what people do and how they live: choice 2."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the choices that miss the point",
+      "steps": [
+        "Choice 1 praises human resourcefulness; the point is the cause, not the skill.",
+        "Choice 3 speaks of isolation and self-reliance, never raised.",
+        "Choice 4 speaks of divergent paths and of development; the passage does not compare levels of development.",
+        "Choice 2 is the closest fit to the author's stated reading."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The examples are about what caused the outcome, not about how clever people were."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Isolation and self-sufficiency are not discussed."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The Arctic and equatorial pair does diverge, but the passage does not speak of paths of development, and the continent's case is about a missing resource, not a comparison."
+    }
+  ],
+  "check": "The author's own line after each example says the explanation is geographic; choice 2 states that environment shaped the behaviour.",
+  "sure": "not sure",
+  "doubt": "The rival is choice 4. The Arctic people and the equatorial peoples took different routes, clothing against farming, and one continent never farmed, so a reader can say the examples show the environment sending peoples down different paths of livelihood. Our choice rests on the author's stated purpose, that the cause is geography rather than culture, and on 4's word development, which the passage does not weigh."
 }

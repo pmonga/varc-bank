@@ -1,19 +1,33 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on bias in AI.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The four sentences: one says where the bias truly lies, one sets local human bias against wide AI bias, one explains the wide reach, and one says AI bias is still easier to fix."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Sentence 3's opening, which looks back to a wide impact and so must follow 1.",
+  "ways": [
+    "opener, then the pair, then the close",
+    "fix the close and work back"
+  ],
+  "traps": [
+    {
+      "choice": "4132",
+      "why_tempting": "Sentence 4 reads like an opener, and the point about data can seem a closing aside."
+    },
+    {
+      "choice": "4213",
+      "why_tempting": "The point that bias sits in data can seem to explain sentence 4's AI bias at once."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4132",
+      "closeness": "near"
     }
   }
 }

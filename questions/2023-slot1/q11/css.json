@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why the passage mentions the economist's earlier book.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "Paragraph 4: the essay's title echoes the book, a sceptical study of postwar wealth, and the essay turns the same critique on the present."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The phrase in paragraph 4 saying the essay brought this critical view to the present.",
+  "ways": [
+    "read the sentence that names the book",
+    "strike out the opposites and the extras"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Naming two thinkers invites the idea of a debate between them."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The passage does contrast consumer growth with foragers, so the contrast seems right though its target is wrong."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The book is called sceptical, which matches the choice's word cynical, and influence seems a fair guess."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

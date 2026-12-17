@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the author faults in the essay.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      5
+    ],
+    "in_our_words": "Paragraph 5 names two faults: too little stress on colonial violence and racism, and the use of living foragers as stand-ins for ancient ones; paragraph 3 sets aside the data."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The opening line of paragraph 5, which says some things have not aged well.",
+  "ways": [
+    "go to the paragraph of faults",
+    "strike out the rest"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It echoes the second fault, present-day against ancient foragers, and the idea of not ageing well."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The essay's rebuke of other anthropologists is named in the same paragraph as the faults."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Weak data is a usual criticism of such work, and the passage does mention the data."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

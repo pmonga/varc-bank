@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "match each choice to a reason",
+      "steps": [
+        "Paragraphs 4, 5 and 6 give three reasons for the reflex: a racist past, historians' stress on chance and personal choice, and missing technical training.",
+        "Choice 1 is the first, choice 2 the second, choice 3 the third.",
+        "Choice 4 only restates the reflex itself, the thing to be explained, not a reason for it.",
+        "So 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "spot the circular choice",
+      "steps": [
+        "Ask of each choice: does it say why, or only what they do?",
+        "Choice 4 says they dismiss geographic causes, which is what they do.",
+        "A reason cannot be the behaviour itself; 4 is the exception."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 4's first reason: old racist geographic theories tainted the whole field."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 5's second reason: historians stress personal decisions and chance over surroundings."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 6's third reason: they lack the technical knowledge these explanations need."
+    }
+  ],
+  "check": "The three reasons of paragraphs 4 to 6 map onto choices 1, 2 and 3; choice 4 is the effect they explain.",
+  "sure": "sure",
   "doubt": null
 }

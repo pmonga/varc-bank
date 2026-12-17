@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "4312",
+  "ways": [
+    {
+      "name": "opener, then the pair",
+      "steps": [
+        "Sentence 4 opens with the large question: why some crimes are re-examined forever and others forgotten.",
+        "Sentence 3 gives a first, vague answer: unsolved cases offer something an ordinary murder lacks.",
+        "Sentence 1 asks what precisely that something is, the unusual elements, so it follows 3's vague word.",
+        "Sentence 2 answers 1: depravity, or most often mystery; so 1 then 2. Order 4312."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "fix the pair and test the place of 3",
+      "steps": [
+        "Sentence 2's it might be answers sentence 1's question, so 1 then 2.",
+        "Sentence 4 is the widest question and opens.",
+        "Try 3 after 2: it would restate mystery after the answer is given. Try 3 after 4: it gives a vague answer that 1's precisely sharpens.",
+        "Keep 4312."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4123",
+      "why_wrong": "It puts the narrower question straight after the wide one with nothing vague for precisely to sharpen, and leaves 3 as a weaker restatement after the answer."
+    },
+    {
+      "choice": "3412",
+      "why_wrong": "It opens on a claim before the question that it answers."
+    }
+  ],
+  "check": "Read 4312: the question, a first vague answer, the call to say exactly what, and the answer; each step uses the one before.",
+  "sure": "not sure",
+  "doubt": "The rival is 4123. Sentence 1 can follow 4 at once, as a narrower form of the same question, 2 answers it with mystery, and 3 then closes by saying that unsolved cases are the ones that offer what ordinary murder does not. Our order rests on 1's precisely needing a vague claim before it, which 3 supplies; both orders keep 4 first and 1 just before 2."
 }

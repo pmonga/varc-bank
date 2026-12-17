@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Whose opposed interests the author's economic answer weighs.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      5
+    ],
+    "in_our_words": "Paragraph 5: clashes ahead between farmers and those who celebrate the wolves, with tourism income as a gain; paragraph 3 names environmentalists as those pleased."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The clash named in the first sentence of paragraph 5.",
+  "ways": [
+    "find the solution and its two sides",
+    "track the conflict through the passage"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "A politician is quoted promising action against the wolf, so politicians seem involved."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Green activists and politics are mentioned together in the farmers' grumble in paragraph 3."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Tourists are named in the solution itself, so they seem a side."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

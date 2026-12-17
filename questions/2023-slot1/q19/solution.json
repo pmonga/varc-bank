@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "list the causes and match",
+      "steps": [
+        "Paragraph 4 gives the causes of the return: fewer rural people, more forest, less hunting, legal protection and conservation groups.",
+        "Choices 1, 2 and 4 are on that list.",
+        "Choice 3 is the wolf-catchers' office, which paragraph 3 tells of as the force that wiped wolves out; its end is not given as a cause of the return.",
+        "So 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the stated causes",
+      "steps": [
+        "Find each choice in paragraph 4 and strike it if found.",
+        "Depopulation, woodland and protection are struck.",
+        "The office of wolf-catchers is left: 3."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 4 names rural depopulation as part of the story."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 4 says forest cover has spread as people left."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 4 names the protected status as a cause of recovery."
+    }
+  ],
+  "check": "Three choices are in the list of causes in paragraph 4; the wolf-catchers' office appears only in the history of paragraph 3, and never as ended to allow the return.",
+  "sure": "sure",
   "doubt": null
 }

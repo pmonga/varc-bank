@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "sort each choice as weaken or not",
+      "steps": [
+        "State the claim: usual English fiction centres the West, whiteness and Christianity, while the ocean novels centre a southern, Muslim, non-white world, without romance.",
+        "Choices 1 and 2 say the novels' Africa rests on nostalgia or on a Western view of crudeness; either undoes the contrast, so both weaken.",
+        "Choice 3 says few mainstream novels were set in Western cities, which cuts against the description of mainstream fiction, so it weakens.",
+        "Choice 4 says mainstream fiction favoured a white, Christian, male view, which agrees with the claim: the exception is 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "look for the one that agrees",
+      "steps": [
+        "In an all-but-one weaken question, the answer often supports or is neutral.",
+        "Only choice 4 repeats the passage's picture of mainstream fiction.",
+        "Check that 1, 2 and 3 each clash with paragraph 4 or 5, and keep 4."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Nostalgia for an idyllic past would mean the novels romanticise Africa, which paragraph 5 denies: it weakens."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "An Orientalist view of crudeness would make the ocean novels share the Western gaze they are said to leave: it weakens."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "If few mainstream novels were set in Western cities, the passage's account of that fiction falls: it weakens."
+    }
+  ],
+  "check": "Choice 4 agrees with paragraph 4's account of mainstream fiction, so it is the only one that does not weaken.",
+  "sure": "sure",
   "doubt": null
 }

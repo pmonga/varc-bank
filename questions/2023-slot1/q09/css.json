@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the essayist chiefly meant to do.",
+  "kind": "main-idea",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      4
+    ],
+    "in_our_words": "Paragraph 3 puts the essay's aim in its challenge to present economic life; paragraph 4 says it did this by showing real people who chose to want less."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The turn word at the start of paragraph 3 that says what the point is not, and then what it is.",
+  "ways": [
+    "from the point of the essay",
+    "strike out the part and the twist"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It uses the essay's own claim about inequality after farming, so it sounds like the thesis."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Contented and egalitarian beginnings echo the essay's picture of foragers."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The earlier economist is named in the passage, so a contest between them seems likely."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

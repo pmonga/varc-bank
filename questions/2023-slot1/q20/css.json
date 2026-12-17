@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which choice is NOT a problem the region's people face, by the passage.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      3,
+      4
+    ],
+    "in_our_words": "Paragraph 1 lists the residents' complaints; paragraph 3 the herders' losses; paragraph 4 gives hunting's decline as a cause of the wolves' return."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The complaints listed in paragraph 1.",
+  "ways": [
+    "go to the list of local complaints",
+    "tell a cause from a complaint"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Schools is a general word for educational facilities, easy to match but also easy to doubt."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Communication infrastructure is a wider name for the phone and internet complaint."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Livestock losses are the farmers' worry, which some may not count as every resident's."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "far"
     }
   }
 }

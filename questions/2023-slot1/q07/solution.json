@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2413",
+  "ways": [
+    {
+      "name": "opener, then the pair, then the close",
+      "steps": [
+        "Sentence 2 opens: it sets the term and says the bias lies in the data, a fresh start with no link back.",
+        "Sentence 4 follows: human bias stays local, but with AI the same bias spreads widely.",
+        "Sentence 1 explains why it spreads: many people use the same online models, so 4 then 1.",
+        "Sentence 3 closes: despite this wide reach, such bias is easier to fix than a human one; its opening needs 1 just before. So 2413."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "fix the close and work back",
+      "steps": [
+        "Sentence 3 begins with despite their wide impact, so the sentence on wide impact, 1, comes just before it.",
+        "Sentence 1's larger impact answers 4's contrast of local and wide, so 4 comes before 1.",
+        "Sentence 2 is left to open: 2-4-1-3."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4132",
+      "why_wrong": "It ends on the point about data after the paragraph has reached its conclusion, so the close falls back to a definition."
+    },
+    {
+      "choice": "4213",
+      "why_wrong": "It cuts the pair 4 and 1 with the point about data, which leaves 1's larger impact far from the contrast it answers."
+    }
+  ],
+  "check": "Read 2413: what the bias really is, local against wide impact, why it is wide, and yet why it is easier to fix; each step uses the one before.",
+  "sure": "sure",
   "doubt": null
 }

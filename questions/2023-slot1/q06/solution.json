@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "state the core, then match",
+      "steps": [
+        "The paragraph says colonising is old, but in the sixteenth century sea technology changed it, letting Europe move people across oceans and rule far lands.",
+        "Choice 3 says exactly this: navigation changed colonialism and let Europeans settle and rule far regions.",
+        "Keep 3."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 2 says colonialism was conceived in the sixteenth century, against the paragraph's first claim.",
+        "Choice 4 narrows Europe to Britain, which the paragraph never names.",
+        "Choice 1 puts the results of colonialism in the sixteenth century and leaves out the change from an old practice.",
+        "Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It makes technology cause the displacement and global change within the century, and drops the shift from older colonising."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It calls colonialism a sixteenth-century idea, but the paragraph says it is not modern."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It names British settlement only; the paragraph speaks of Europe."
+    }
+  ],
+  "check": "Choice 3 holds the turning point, its cause and what it allowed, and adds nothing the paragraph lacks.",
+  "sure": "sure",
   "doubt": null
 }

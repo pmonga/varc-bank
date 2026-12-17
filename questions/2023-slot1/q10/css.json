@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why the passage brings in the Tanzanian foragers.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "Paragraph 2: the group knew farming from its neighbours and refused it, which the essayist reads as proof that cultures choose."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The sentence right after the example, which says what it showed.",
+  "ways": [
+    "read the lines around the example",
+    "strike out what the example does not show"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Surviving to this day seems implied by a group still living, so it feels supported."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Farmers around them are mentioned, which makes a claim about farming neighbours seem near."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Two ways of life side by side is a true detail of the example."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

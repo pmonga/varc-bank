@@ -1,19 +1,33 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of five sentences on English number words does not belong with the other four.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The five sentences: one says English number names follow no system, two describe irregular sets, one gives a learner's likely wrong guess, and one draws the effect on children."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Sentence 3's pair of words, which ties it to the two sentences that name them.",
+  "ways": [
+    "build the chain and find the spare",
+    "test each sentence for a link it needs"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "It shifts to children and learning, so it can look like the one off the topic of word formation."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The tens are a different set from the teens the others discuss, so it may seem a side point."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "very near"
     }
   }
 }

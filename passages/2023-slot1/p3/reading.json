@@ -1,6 +1,43 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Why many scholars wrongly brush aside explanations of human affairs that give a role to geography.",
+  "kind_of_writing": "An argument by a scholar: a case made with examples, then a diagnosis of the opposing view.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Lays out the terms: human outcomes come from both geographic causes (climate, species, soil, terrain) and non-geographic ones (culture, history, personal choice)."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Gives cases at both ends: a split country whose gap is all policy, and cold-climate clothing, warm-climate farming and a continent without native farming, which geography explains."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Points to a double standard: scholars accept cultural or historical causes calmly but cry determinism at any geographic one."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "First reason for the reflex: some old geographic theories were racist, though so were old theories in other fields that are now accepted in new forms."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Second reason: historians' habit of stressing chance and individual decisions, often right but not always, as the clothing case shows with a mocking counter-example."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Third reason: geographic explanations need technical knowledge that historians and economists are not trained in."
+    }
+  ],
+  "tone": "Assertive and impatient with the critics, at times scornful, yet reasoned."
 }

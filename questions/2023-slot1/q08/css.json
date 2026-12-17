@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Where a given sentence on the pain of philosophy best fits in a paragraph with four gaps.",
+  "kind": "place-sentence",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph: reading philosophy unsettles one's values; they may need replacing; worse, one is urged to stay open until a new answer is found; some writing only tears down."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The pairing of difficult enough with the next line's what is worse, and the cut with the stitching image.",
+  "ways": [
+    "follow the link words",
+    "try the gaps"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Gap 1 follows the line on values coming to look wrong, which is a cut of a kind."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Gap 4 comes after doubt that is hard to live with, which sounds like the sentence's difficulty."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Gap 3 follows the tearing down of a belief system, a violent image like the cut."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

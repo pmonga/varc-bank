@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "test each choice for support",
+      "steps": [
+        "Choice 1: paragraph 5 mocks the idea that one leader's whim made the cold-region people wear fur; supported.",
+        "Choice 2: paragraph 2 says the continent had no native farming and now exports colonists' crops and stock; supported.",
+        "Choice 4: paragraph 4 says many old explanations in several fields were racist; supported.",
+        "Choice 3 says most human outcomes come from culture and choice, a ranking the passage never makes; it says both kinds of cause act. So 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "hunt the overstatement",
+      "steps": [
+        "In an all-but-one infer question, look for a choice that adds a degree the text lacks.",
+        "Most in choice 3 ranks culture over geography; paragraph 1 gives no such weight.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 5's mock example makes plain that no individual order explains the fur clothing."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "From no native farming to farming with imported species is a drastic change after colonists came."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 4 says many past explanations, geographic and others, were racist."
+    }
+  ],
+  "check": "Choices 1, 2 and 4 each rest on a paragraph; choice 3's most is an added ranking.",
+  "sure": "sure",
   "doubt": null
 }

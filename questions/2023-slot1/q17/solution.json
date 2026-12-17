@@ -1,8 +1,56 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "3",
+  "ways": [
+    {
+      "name": "state the core, then match",
+      "steps": [
+        "The paragraph: twisting information to gain power is ancient, as a Roman case shows; today technology and social media have made it a weapon on a new scale.",
+        "Choice 3 keeps the old practice, its use for power and its present fuel in technology.",
+        "Choice 1 keeps old and new too, but its main clause stresses only that it is not new.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 2 adds advice to readers and a claim about corruption, neither in the paragraph.",
+        "Choice 4 makes the Roman case the subject, a part for the whole.",
+        "Between 1 and 3, 3 gives the present a main clause of its own, as the paragraph's but does.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Its main claim is that disinformation is old; today's technology sits in a side clause, so the paragraph's turn to the present is played down."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It adds a call to be critical and a link to corruption that the paragraph does not make."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It is built on the Roman example, one part, and only likens it to today."
+    }
+  ],
+  "check": "Choice 3 holds both halves, the old practice and its present fuel, and the paragraph's purpose of power; it adds nothing.",
+  "sure": "not sure",
+  "doubt": "The rival is choice 1. It also holds both halves, old and now mediated by technology, and does not limit the practice to the aim of power, while the paragraph also names dishonest firms. Our choice rests on 3 giving the present turn a main clause and on the power aim running through both the Roman case and the states and politicians of today; neither choice says unprecedented scale."
 }

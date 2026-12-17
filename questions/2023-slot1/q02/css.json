@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which pair's relation differs from the other three, judged by the passage.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2,
+      5
+    ],
+    "in_our_words": "Paragraph 1 makes the national novel inward and land-bound; paragraph 2 gives the ocean novels movement across borders; paragraph 5 names slavery in the ocean world."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The contrast between the two kinds of novel set up in paragraphs 1 and 2.",
+  "ways": [
+    "name each pair's relation",
+    "find the pair the passage reverses"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is the pair most plainly drawn from the text, so a reader may wonder whether the odd one is the obvious one."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Slavery is a harsh feature beside praised ones, so it looks odd by mood though its relation is the same."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The passage says nationalism could also be limiting, so this pair may seem mixed."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

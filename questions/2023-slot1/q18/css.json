@@ -1,19 +1,33 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of five sentences on understanding other minds does not belong with the other four.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The five sentences: one introduces the ability to read minds, two say it matters for thinking, one traces its growth in a person, one its rise in the species."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The two sentences that do the same job, saying why the ability matters.",
+  "ways": [
+    "build the chain and find the spare",
+    "look for the sentence that repeats"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "With 2 kept, 1 looks like the repeat."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Evolution over millions of years seems a jump away from a person's growth."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "very near"
     }
   }
 }

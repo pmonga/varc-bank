@@ -1,8 +1,56 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "from the point of the essay",
+      "steps": [
+        "Paragraph 3 says the essay's point lay not in its data but in its challenge to present-day economic life.",
+        "Paragraph 4 says it did this by showing real societies that chose to want less.",
+        "Choice 3 joins both: a mirror held to an acquiring society, with examples of groups that chose otherwise.",
+        "Keep 3."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out the part and the twist",
+      "steps": [
+        "Choice 1 is one claim from paragraph 1, not the goal.",
+        "Choice 2 adds a decline into materialism over history, which the essay does not trace.",
+        "Choice 4 sets the essay against the earlier critic, whom it in fact echoes; strike it.",
+        "Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Growing inequality after farming is one point of paragraph 1, a part taken for the whole goal."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The story of a steady fall into materialism is not in the passage; it adds a claim."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The essay shares the earlier critic's sceptical view (paragraph 4); it does not counter it."
+    }
+  ],
+  "check": "Paragraphs 3 and 4 both say the essay used real foragers to challenge consumer society; choice 3 says that and nothing more.",
+  "sure": "sure",
   "doubt": null
 }
