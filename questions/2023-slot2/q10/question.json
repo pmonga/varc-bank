@@ -1,0 +1,30 @@
+{
+  "id": "2023-s2-q10",
+  "year": 2023,
+  "slot": 2,
+  "number": 10,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Based on the passage, we can infer that the opposite of fast fashion, ‘slow fashion’, would most likely refer to clothes that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "are of high quality and long lasting."
+    },
+    {
+      "id": "2",
+      "text": "do not bleed toxins and dyes."
+    },
+    {
+      "id": "3",
+      "text": "are sold by genuine vintage stores."
+    },
+    {
+      "id": "4",
+      "text": "do not shed microfibres."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s2-p2",
+  "from": "past_papers/read/cracku/2023/slot2/varc/q010.json"
+}

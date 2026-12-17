@@ -1,0 +1,30 @@
+{
+  "id": "2023-s2-q01",
+  "year": 2023,
+  "slot": 2,
+  "number": 1,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to this passage, which one of the following statements best describes the significance of archaeology for historians?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Archaeology helps historians to locate the oldest civilisations in history."
+    },
+    {
+      "id": "2",
+      "text": "Archaeology helps historians to ascertain factual accuracy."
+    },
+    {
+      "id": "3",
+      "text": "Archaeology helps historians to carry out their primary duty."
+    },
+    {
+      "id": "4",
+      "text": "Archaeology helps historians to interpret historical facts."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s2-p1",
+  "from": "past_papers/read/cracku/2023/slot2/varc/q001.json"
+}

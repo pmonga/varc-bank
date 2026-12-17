@@ -1,0 +1,30 @@
+{
+  "id": "2023-s2-q02",
+  "year": 2023,
+  "slot": 2,
+  "number": 2,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following, if true, can weaken the passage’s claim that facts do not speak for themselves, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the truth value of a fact is independent of the historian who expresses it."
+    },
+    {
+      "id": "2",
+      "text": "a fact, by its very nature, is objective and universal, irrespective of the context in which it is placed."
+    },
+    {
+      "id": "3",
+      "text": "facts, like truth, can be relative: what is fact for person X may not be so for person Y."
+    },
+    {
+      "id": "4",
+      "text": "the order in which a series of facts is presented does not have any bearing on the production of meaning."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s2-p1",
+  "from": "past_papers/read/cracku/2023/slot2/varc/q002.json"
+}

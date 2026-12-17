@@ -1,0 +1,30 @@
+{
+  "id": "2023-s2-q22",
+  "year": 2023,
+  "slot": 2,
+  "number": 22,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author of the passage is likely to disagree with all of the following statements, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "claims about liberalism’s disintegration are exaggerated and misunderstand its core features."
+    },
+    {
+      "id": "2",
+      "text": "if we accept that liberalism is a dying ideal, we must work to find a viable substitute."
+    },
+    {
+      "id": "3",
+      "text": "liberalism was the dominant ideal in the past century, but it had to reform itself to remain so."
+    },
+    {
+      "id": "4",
+      "text": "the essence of liberalism lies in greater individual self-expression and freedoms."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s2-p4",
+  "from": "past_papers/read/cracku/2023/slot2/varc/q022.json"
+}

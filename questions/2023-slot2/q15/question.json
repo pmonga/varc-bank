@@ -1,0 +1,30 @@
+{
+  "id": "2023-s2-q15",
+  "year": 2023,
+  "slot": 2,
+  "number": 15,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Based only on information provided in the passage, which one of the following hypothetical Netflix shows would be most successful with audiences across the EU?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "An Italian comedy show hosted by an international star."
+    },
+    {
+      "id": "2",
+      "text": "An original German TV science fiction production."
+    },
+    {
+      "id": "3",
+      "text": "A murder mystery drama set in North Africa and France."
+    },
+    {
+      "id": "4",
+      "text": "A trans-Atlantic romantic drama set in Europe and America."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s2-p3",
+  "from": "past_papers/read/cracku/2023/slot2/varc/q015.json"
+}

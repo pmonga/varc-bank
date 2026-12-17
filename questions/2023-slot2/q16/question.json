@@ -1,0 +1,30 @@
+{
+  "id": "2023-s2-q16",
+  "year": 2023,
+  "slot": 2,
+  "number": 16,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following research findings would weaken the author’s conclusion in the final paragraph?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Research shows there is a wide variance in the popularity and viewing of Netflix shows across different EU countries."
+    },
+    {
+      "id": "2",
+      "text": "Research shows that Netflix has been gradually losing market share to other streaming television service providers."
+    },
+    {
+      "id": "3",
+      "text": "Research shows that Netflix hits produced in France are very popular with North American audiences."
+    },
+    {
+      "id": "4",
+      "text": "Research shows that older women across the EU enjoy watching romantic comedies on Netflix, whereas younger women prefer historical fiction dramas."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s2-p3",
+  "from": "past_papers/read/cracku/2023/slot2/varc/q016.json"
+}

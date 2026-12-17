@@ -1,0 +1,30 @@
+{
+  "id": "2023-s2-q03",
+  "year": 2023,
+  "slot": 2,
+  "number": 3,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "If the author of the passage were to write a book on the Battle of Hastings along the lines of his/her own reasoning, the focus of the historical account would be on:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "exploring the socio-political and economic factors that led to the Battle."
+    },
+    {
+      "id": "2",
+      "text": "producing a detailed timeline of the various events that led to the Battle."
+    },
+    {
+      "id": "3",
+      "text": "deriving historical facts from the relevant documents and inscriptions."
+    },
+    {
+      "id": "4",
+      "text": "providing a nuanced interpretation by relying on the auxiliary sciences."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s2-p1",
+  "from": "past_papers/read/cracku/2023/slot2/varc/q003.json"
+}

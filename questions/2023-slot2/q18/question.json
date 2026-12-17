@@ -1,0 +1,30 @@
+{
+  "id": "2023-s2-q18",
+  "year": 2023,
+  "slot": 2,
+  "number": 18,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3 and 4) given below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer.\n1. Contemporary African writing like ‘The Bottled Leopard’ voices this theme using two children and two backgrounds to juxtapose two varying cultures.\n2. Chukwuemeka Ike explores the conflict, and casts the Western tradition as condescending, enveloping and unaccommodating towards local African practice.\n3. However, their views contradict the reality, for a rich and sustaining local African cultural ethos exists for all who care, to see and experience.\n4. Western Christian concepts tend to deny or feign ignorance about the existence of a genuine and enduring indigenous African tradition.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Contemporary African writing like ‘The Bottled Leopard’ voices this theme using two children and two backgrounds to juxtapose two varying cultures."
+    },
+    {
+      "number": 2,
+      "text": "Chukwuemeka Ike explores the conflict, and casts the Western tradition as condescending, enveloping and unaccommodating towards local African practice."
+    },
+    {
+      "number": 3,
+      "text": "However, their views contradict the reality, for a rich and sustaining local African cultural ethos exists for all who care, to see and experience."
+    },
+    {
+      "number": 4,
+      "text": "Western Christian concepts tend to deny or feign ignorance about the existence of a genuine and enduring indigenous African tradition."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2023/slot2/varc/q018.json"
+}
