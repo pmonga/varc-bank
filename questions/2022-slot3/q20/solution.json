@@ -1,0 +1,54 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the study's conclusion",
+      "steps": [
+        "The second paragraph says the bare-software group built better strategies and deeper aptitude.",
+        "It ends that the helpful software short-circuited the other group's thinking and learning.",
+        "So, faced with a hard problem, they lacked the skill to tackle it, and clicked about: choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 3: nothing says they knew how the other group was doing.",
+        "Choice 4: avoiding mistakes is a motive the passage never mentions, and they in fact made more.",
+        "Choice 2: a motive that could be, but the passage explains the behaviour by a lack of learning, not by hope.",
+        "Choice 1 stays."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It names a hope the passage never states; the study explains the clicking by what they failed to learn."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The groups worked apart; nothing says one reacted to the other."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Avoiding mistakes is never given as a motive, and this group made more of them."
+    }
+  ],
+  "check": "Choice 1 is the reverse of what the other group gained, aptitude and strategies, which is the contrast the study draws.",
+  "sure": "not sure",
+  "doubt": "The rival is choice 2. Clicking about without aim can be read as people looking to the software for a way out, so that hope of help from it is the cause. We keep choice 1 because the study's point, and the line that ends the paragraph, is that the helpful software kept them from building the strategies and aptitude the other group built, so when a hard problem came they lacked the means to solve it; choice 2 names a motive the passage does not give."
+}

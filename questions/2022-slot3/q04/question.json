@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q04",
+  "year": 2022,
+  "slot": 3,
+  "number": 4,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following is not a valid inference from the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The failure to integrate in-migrants, along with social problems like poverty, was a significant reason for the rise in crime in American cities."
+    },
+    {
+      "id": "2",
+      "text": "According to social disorganisation theory, the social integration of African American migrants into Chicago was slower because they were less organised."
+    },
+    {
+      "id": "3",
+      "text": "The differences between urban and rural lifestyles were crucial factors in the disruption experienced by migrants to American cities."
+    },
+    {
+      "id": "4",
+      "text": "According to social disorganisation theory, fast-paced social change provides fertile ground for the rapid growth of crime."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s3-p1",
+  "from": "past_papers/read/cracku/2022/slot3/varc/q004.json"
+}

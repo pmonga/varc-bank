@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "name the method, then match",
+      "steps": [
+        "The scholars' method: drew a whole culture's nature from a narrow, chosen body of texts, and took that picture as the whole, with no check against real life.",
+        "Choice 4 does the same: reads a whole society from one narrow kind of film.",
+        "The others study a source for what it can fairly show."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the sound methods",
+      "steps": [
+        "Choice 1 studies remains of one place for the life of that place: a fair source.",
+        "Choice 2 reads travellers to see how they saw India: the study of a view, not a claim about India.",
+        "Choice 3 follows a culture over time through many waves, the reverse of an unchanging picture.",
+        "Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Remains of a palace are used for the life of that palace only: no leap from a narrow source to a whole culture."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It studies how travellers saw the country, which is what such accounts can show; it does not take them as the country's nature."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It traces change over time across many groups, the opposite of a uniform and unchanging picture."
+    }
+  ],
+  "check": "In choice 4, as with the scholars, a selected kind of text is taken as the key to a whole people's character.",
+  "sure": "sure",
+  "doubt": null
+}

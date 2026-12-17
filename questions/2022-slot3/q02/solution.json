@@ -1,0 +1,55 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "match to the run of the passage",
+      "steps": [
+        "Say the passage in a line: a school of sociology ties crime to disorder caused by fast growth and newcomers.",
+        "Its four pillars are the school, the state of social order, the movement of people, and crime.",
+        "Choice 2 names just these four.",
+        "The others hold details or names that the passage only touches on."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out the narrow sets",
+      "steps": [
+        "Choice 3 is only a list of thinkers named in passing.",
+        "Choice 1 leaves out crime's cause and keeps one group and one side issue.",
+        "Choice 4 keeps crime but puts heavy industry, a one-line detail, among the main issues and drops the school and its theory.",
+        "Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It leaves out crime and the theory, and keeps one group of migrants and poverty, which are parts only."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "A list of names cited once in the opening, not the issues the passage discusses."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Heavy industry is only a passing reason people moved, and the set drops the school and its idea of disorder."
+    }
+  ],
+  "check": "The passage's own last line sums it up as growth plus diverse newcomers making disorder, which the school links to crime: choice 2's four terms.",
+  "sure": "sure",
+  "doubt": null
+}

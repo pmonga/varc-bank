@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q08",
+  "year": 2022,
+  "slot": 3,
+  "number": 8,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author claims that, “The apparent veil between the organic and the manufactured has crumpled to reveal that the two really are, and have always been, of one being.”Which one of the following statements best expresses the point being made by the author here?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Organic reality has crumpled under the veil of manufacturing, rendering the apparent and the real as the same being."
+    },
+    {
+      "id": "2",
+      "text": "The crumpling of the organic veil between apparent and manufactured reality reveals them to have the same being."
+    },
+    {
+      "id": "3",
+      "text": "Scientific advances are making it increasingly difficult to distinguish between organic reality and manufactured reality."
+    },
+    {
+      "id": "4",
+      "text": "Apparent reality and organic reality are distinguished by the fact that the former is manufactured."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s3-p2",
+  "from": "past_papers/read/cracku/2022/slot3/varc/q008.json"
+}

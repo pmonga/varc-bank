@@ -1,0 +1,33 @@
+{
+  "asks": "The order of four sentences on merit and luck.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The four sentences: one states the merit principle, one turns to luck, one draws a lesson about failures, one draws the social result."
+  },
+  "entry_point": "The sentence with But and the one with that in turn cannot open; the plain general claim opens.",
+  "ways": [
+    "claim, turn, chain",
+    "fix the pairs"
+  ],
+  "traps": [
+    {
+      "choice": "2314",
+      "why_tempting": "The turn to luck reads like a thesis."
+    },
+    {
+      "choice": "3142",
+      "why_tempting": "1 can seem to follow 3 directly, as a reply to the claim about rewards."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "3142",
+      "closeness": "far"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "asks": "Which statement does not follow from the passage.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "The end of the second paragraph says white newcomers blended in fast because they looked and in time spoke like the natives; the third says Black migrants were kept apart and not taken in."
+  },
+  "entry_point": "The turned stem: look for the choice whose reason the passage does not give.",
+  "ways": [
+    "find the cause the passage gives",
+    "tick off the three that hold"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It bundles several causes, which can look like an overreach."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The word crucial may seem stronger than the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The phrase about fast growth of crime may seem stronger than the passage's milder wording."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "far"
+    }
+  }
+}

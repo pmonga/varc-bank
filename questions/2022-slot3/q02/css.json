@@ -1,0 +1,40 @@
+{
+  "asks": "Which set of terms best sums up what the passage is about.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "The opening gives the school and its claim that disorder breeds crime; the middle traces the inflow of people; the close names the cause of the disorder."
+  },
+  "entry_point": "State the passage's subject first, then look for the set that covers each part of it without extras.",
+  "ways": [
+    "match to the run of the passage",
+    "strike out the narrow sets"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Every term in it is in the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "These thinkers are named at the very start, where the theory is set up."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Segregation and crime are strong themes of the third paragraph."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "asks": "Which step a scholar should not take, by the passage, to see a nation's past more truly.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      3,
+      4
+    ],
+    "in_our_words": "The first paragraph names bias; the third the narrow choice of texts and the uniform image; the fourth the split of values into opposites with no check against real life."
+  },
+  "entry_point": "List the faults the author finds; their opposites are the advice, and the one fault left in the choices is the answer.",
+  "ways": [
+    "turn the faults into advice",
+    "strike out the three advised"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Self-examination is not named outright in the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Reading literature is what the scholars already did, so it may seem part of the fault."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is advice, but its wording may seem vague."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

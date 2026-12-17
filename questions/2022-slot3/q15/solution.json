@@ -1,0 +1,54 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "check who the comfort was for",
+      "steps": [
+        "Turn the stem: three choices are true by the passage; find the false one.",
+        "The fifth paragraph says the spiritual image comforted the Indian thinkers, colonised and behind in technique.",
+        "Choice 3 gives that comfort to the colonisers: it is false."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "tick off the three true",
+      "steps": [
+        "Choice 1: the scholars built their picture from Sanskrit texts.",
+        "Choice 2: a section of Indian opinion took up the spiritual image.",
+        "Choice 4: the first paragraph ties the readings to colonial interests.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "True: the picture of India was drawn mainly from chosen Sanskrit texts."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "True: the fourth paragraph says Indian opinion took up the image later."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "True: the first paragraph says colonial concerns shaped the readings."
+    }
+  ],
+  "check": "Choice 3 swaps the ruled for the rulers: the fifth paragraph's comfort is for those colonised.",
+  "sure": "sure",
+  "doubt": null
+}

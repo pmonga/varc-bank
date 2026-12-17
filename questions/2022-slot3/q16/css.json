@@ -1,0 +1,38 @@
+{
+  "asks": "Which method of research is most like the Orientalist way of studying India.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      3
+    ],
+    "in_our_words": "The third paragraph says the picture of India came mainly from a chosen set of Sanskrit texts and made the culture seem uniform and unchanging; the first adds that the scholars did not grasp their teachers' outlook."
+  },
+  "entry_point": "Name the fault in the method first: a narrow, chosen source read as the whole.",
+  "ways": [
+    "name the method, then match",
+    "strike out the sound methods"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "A palace is the life of an elite, which may seem like a narrow source."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Outsiders' accounts of India sound like the scholars themselves."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is about a culture as a whole, as the scholars' aim was."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

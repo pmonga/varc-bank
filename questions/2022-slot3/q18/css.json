@@ -1,0 +1,38 @@
+{
+  "asks": "Which example is not human-centred automation as the passage describes it.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      6
+    ],
+    "in_our_words": "The sixth paragraph says in the human-centred model the person comes first, and software takes routine work already mastered, warns, informs and checks bias; the first faults programs that prompt too much."
+  },
+  "entry_point": "Hold each choice against the roles the last paragraph gives software, and ask who leads.",
+  "ways": [
+    "test each against the model",
+    "ask who leads"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Medical software is the passage's main warning case."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "A system that changes things on its own may seem to take over."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Offering interpretations may seem to do the thinking for the user."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

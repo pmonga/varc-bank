@@ -1,0 +1,39 @@
+{
+  "asks": "Which view the author would most likely not support.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3,
+      5
+    ],
+    "in_our_words": "The third paragraph criticises the image of a static, otherworldly India; the second shows poets drawn to the East; the fifth speaks of a felt lag behind the West's techniques."
+  },
+  "entry_point": "Each choice is either an error the author exposes (so the author holds its opposite) or a claim beyond the text.",
+  "ways": [
+    "find what the author would deny",
+    "tick off the three the author backs"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It may look like a mere claim beyond the text, since no change is shown."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The poets' interest may seem a side detail rather than a view."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The passage reports the claim that India ignored worldly things."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

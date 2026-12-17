@@ -1,0 +1,54 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find the worry not raised",
+      "steps": [
+        "The author's worries: users' skill does not grow, thinking is cut short, doctors may miss signs.",
+        "Choices 1, 4 and 2 match these.",
+        "Choice 3, that computers might replace people, is not the worry; the author's concern is that people stop learning, and the close offers a partner model."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "tick off the three",
+      "steps": [
+        "Choice 1: the opening and the Dutch study say helpful software stunts skill.",
+        "Choice 4: the study says such software short-circuited thinking.",
+        "Choice 2: the Ebola case shows templates leading doctors astray.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Raised: the first paragraph and the study say users of helpful software learn less."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Raised: the medical cases show software narrowing judgment and leading to a missed diagnosis."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Raised: the study says the helpful software cut short users' thinking."
+    }
+  ],
+  "check": "Nowhere does the author fear people being replaced; the word appears only in the closing contrast of a better model.",
+  "sure": "sure",
+  "doubt": null
+}

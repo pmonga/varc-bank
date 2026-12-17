@@ -1,0 +1,53 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read the next sentence",
+      "steps": [
+        "The line quoted is explained at once by the sentence after it.",
+        "That sentence says the senses of the two words are widening, so complex things count as machines and self-running machines count as alive.",
+        "So two words once set apart now blur into each other: choice 4."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choices 1 and 2 say the meanings stay apart or clash, the reverse of the point.",
+        "Choice 3 names fields the paragraph does not speak of here.",
+        "Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The point is that the words now overlap; mutually exclusive meanings say the reverse."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It calls the two words incompatible, when the paragraph says their senses are stretching to meet."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It brings in machine intelligence and says nothing about words, which is the point here."
+    }
+  ],
+  "check": "Read choice 4 back into the sixth paragraph: two words once opposed, now stretched until they cover each other's ground.",
+  "sure": "sure",
+  "doubt": null
+}

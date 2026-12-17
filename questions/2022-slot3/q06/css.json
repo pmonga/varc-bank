@@ -1,0 +1,40 @@
+{
+  "asks": "Which set of terms best serves as keywords for the passage.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      4,
+      5,
+      6
+    ],
+    "in_our_words": "The second paragraph sets the need for life's logic; the fourth and fifth give the reverse flow into living things; the sixth names the meeting of the two."
+  },
+  "entry_point": "Sort the terms into the argument's ideas and its examples.",
+  "ways": [
+    "the terms of the argument",
+    "strike out examples"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Three of its five terms are right."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Nature opens the passage and gene work is discussed at length."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It holds the passage's coined words for the two logics."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

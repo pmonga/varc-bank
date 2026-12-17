@@ -1,0 +1,37 @@
+{
+  "asks": "Which statement, taken as true, leaves the claim about country and town living untouched.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "The second paragraph says that over the first half of the century the country's people moved from mostly rural to mostly urban."
+  },
+  "entry_point": "Turn the stem: three of the choices clash with the claim; find the one that fits it.",
+  "ways": [
+    "test each against the claim",
+    "strike out the ones that clash"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It speaks of workers, not of all the people, so it may seem to leave the claim alone."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The year is after mid-century, so it can seem to speak of a different time."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is about income, so it can look as if it has nothing to do with where people live."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "one sentence",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

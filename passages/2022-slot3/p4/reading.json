@@ -1,0 +1,43 @@
+{
+  "subject": "How software that does too much for its users weakens their skill, with medicine as the main case, and a better way to share work between people and machines.",
+  "kind_of_writing": "An argumentative essay on technology, built on studies and expert opinion.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "States the claim: the better and more helpful the software, the less its users grow their own skill."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Gives a Dutch study: users of bare software learnt more and erred less, while users of rich software floundered on hard problems."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Gives the reason, through a philosopher: skill grows only by struggle, which is just what software makers want to remove, so the aims of automators and workers clash."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Carries the claim into medicine: record templates guide doctors, but make care routine, put a screen between doctor and patient, and can narrow their thinking."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Gives a case: a fatal Ebola misdiagnosis in which the hospital's templates likely narrowed the clinicians' view."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Offers the remedy: automation centred on people, where software handles mastered routine, warns, informs and checks bias, as a partner and not a substitute."
+    }
+  ],
+  "tone": "Concerned and critical of careless automation, but not hostile to technology; it ends on a hopeful alternative."
+}

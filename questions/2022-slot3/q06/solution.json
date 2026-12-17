@@ -1,0 +1,52 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "the terms of the argument",
+      "steps": [
+        "Keywords are the terms the argument is built on, not its examples.",
+        "The argument: complex systems need life's logic; machines take it; life takes engineering's logic through bioengineering; the two converge.",
+        "Choice 4 holds just those five terms."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out examples",
+      "steps": [
+        "Carrots, milk cows and a breed of cattle are examples, not keywords.",
+        "Choice 1 has two examples, choice 2 two, choice 3 a breed and a single listed trait.",
+        "Choice 4 has none of these and stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Carrots and milk cows are only illustrations of one paragraph."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Computers, carrots and cows are passing examples, and the set leaves out the convergence the passage ends on."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Self-repair is one item of a list and the breed is a passing name; the set misses the convergence."
+    }
+  ],
+  "check": "Each term of choice 4 names a step of the argument: what complex systems need, the logic of life, its reverse, and where both meet.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,56 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "the sentence after the gap",
+      "steps": [
+        "The sentence to place says people copy what works without knowing why.",
+        "After gap 3 comes the claim that repeating this process over time yields cultural packages fitted to local needs.",
+        "Blind copying, repeated, giving fitted habits is the evolutionary point: the sentence explains how fit arises with no one understanding it.",
+        "Gap 3 holds on both sides: before it, whom people copy; after it, what repeated copying makes."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    },
+    {
+      "name": "test each gap",
+      "steps": [
+        "Gap 1 opens the paragraph, before the theory is named: the sentence presumes social learning is known.",
+        "Gap 4 closes on different psychologies; the sentence would step back.",
+        "Gap 2 sits between the claim of a second inheritance and whom people copy; possible, but it breaks the run from the second inheritance to how we pick whom to copy.",
+        "Gap 3 joins the copying and its repetition best."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The sentence takes social learning as already named, so it cannot open before the theory is set out."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It would come between the claim of a second inheritance and the account of whom people copy, and leave the repeated process after gap 3 with less to point to."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "At the end it would step back from the outcome, different psychologies, to the act of copying."
+    }
+  ],
+  "check": "Read the paragraph with the sentence at gap 3: whom we copy, that we copy without knowing why, and that this repeated gives local fit.",
+  "sure": "not sure",
+  "doubt": "The rival is blank 2. There the sentence would come right after social learning is named as a second line of inheritance, and would introduce how people copy, before the detail of whom they choose to copy. Our blank 3 rests on the next sentence's talk of repeating this process over time, which reads best when the process just named is copying without understanding, so that fitted packages come about with nobody knowing why they work."
+}

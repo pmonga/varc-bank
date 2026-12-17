@@ -1,0 +1,37 @@
+{
+  "asks": "Which summary best captures the passage on the history of alphabetical order.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The passage says alphabetical order came long after the alphabet: medieval scholars avoided it out of respect for a God-given order, and later the classics and state paperwork made it spread."
+  },
+  "entry_point": "Hold the delay and its cause together: the summary must keep both.",
+  "ways": [
+    "state the core and match",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It speaks of usefulness and spread, which the passage ends on."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It names the religious cause and the delay."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It keeps the contrast between the alphabet and its order."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

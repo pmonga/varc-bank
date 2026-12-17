@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q05",
+  "year": 2022,
+  "slot": 3,
+  "number": 5,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author notes that, “At the start of the twentieth century, Americans were predominately a rural population, but by the century’s mid-point most lived in urban areas.” Which one of the following statements, if true, does not contradict this statement?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Economists have found that throughout the twentieth century, the size of the labour force in America has always been largest in rural areas."
+    },
+    {
+      "id": "2",
+      "text": "A population census conducted in 1952 showed that more Americans lived in rural areas than in urban ones."
+    },
+    {
+      "id": "3",
+      "text": "The estimation of per capita income in America in the mid-twentieth century primarily required data from rural areas."
+    },
+    {
+      "id": "4",
+      "text": "Demographic transition in America in the twentieth century is strongly marked by an out-migration from rural areas."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s3-p1",
+  "from": "past_papers/read/cracku/2022/slot3/varc/q005.json"
+}

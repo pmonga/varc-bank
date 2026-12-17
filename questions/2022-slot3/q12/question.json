@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q12",
+  "year": 2022,
+  "slot": 3,
+  "number": 12,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\n“It does seem to me that the job of comedy is to offend, or have the potential to offend, and it cannot be drained of that potential,” Rowan Atkinson said of cancel culture.“Every joke has a victim. That’s the definition of a joke. Someone or something or an idea is made to look ridiculous.” The Netflix star continued, “I think you’ve got to be very, very careful about saying what you’re allowed to make jokes about. You’ve always got to kick up? Really?” He added, “There are lots of extremely smug and self-satisfied people in what would be deemed lower down in society, who also deserve to be pulled up. In a proper free society, you should be allowed to make jokes about absolutely anything.”",
+  "choices": [
+    {
+      "id": "1",
+      "text": "All jokes target someone and one should be able to joke about anyone in the society, which is inconsistent with cancel culture."
+    },
+    {
+      "id": "2",
+      "text": "Every joke needs a victim and one needs to include people from lower down the society and not just the upper class."
+    },
+    {
+      "id": "3",
+      "text": "Victims of jokes must not only be politicians and royalty, but also arrogant people from lower classes should be mentioned by comedians."
+    },
+    {
+      "id": "4",
+      "text": "Cancel culture does not understand the role and duty of comedians, which is to deride and mock everyone."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2022/slot3/varc/q012.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q09",
+  "year": 2022,
+  "slot": 3,
+  "number": 9,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "None of the following statements is implied by the arguments of the passage, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "historically, philosophers have known that the laws of life can be abstracted and applied elsewhere."
+    },
+    {
+      "id": "2",
+      "text": "genetic engineers and bioengineers are the same insofar as they both seek to force evolution in an artificial way."
+    },
+    {
+      "id": "3",
+      "text": "the biological realm is as complex as the mechanical one; which is why the logic of Bios is being imported into machines."
+    },
+    {
+      "id": "4",
+      "text": "purposeful design represents the pinnacle of scientific expertise in the service of human betterment and civilisational progress."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s3-p2",
+  "from": "past_papers/read/cracku/2022/slot3/varc/q009.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q20",
+  "year": 2022,
+  "slot": 3,
+  "number": 20,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "It can be inferred that in the Utrecht University experiment, one group of people was“aimlessly clicking around” because:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "they did not have the skill-set to address complicated tasks."
+    },
+    {
+      "id": "2",
+      "text": "they were hoping that the software would help carry out the tasks."
+    },
+    {
+      "id": "3",
+      "text": "the other group was carrying out the tasks more efficiently."
+    },
+    {
+      "id": "4",
+      "text": "they wanted to avoid making mistakes."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s3-p4",
+  "from": "past_papers/read/cracku/2022/slot3/varc/q020.json"
+}

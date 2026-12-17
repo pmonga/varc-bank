@@ -1,0 +1,55 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find what the author would deny",
+      "steps": [
+        "The fifth paragraph speaks of the West's lead in technique, which Indian thinkers felt they could not match.",
+        "Choice 3 says India matched the West's technical knowledge yet was colonised; the passage gives no ground for that and leans the other way.",
+        "So the author would not back choice 3."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "tick off the three the author backs",
+      "steps": [
+        "Choice 1: the author faults the idea of an unchanging India, so would say its culture changed.",
+        "Choice 2: the second paragraph says the East fired Romantic poets.",
+        "Choice 4: the author faults the view that India ignored worldly matters.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The author criticises the picture of a culture unchanged for millennia, so would agree that it changed."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The second paragraph says poets of the time turned to fancies of the East."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The author faults the claim that India cared little for the tangible, so would hold that it did care."
+    }
+  ],
+  "check": "Choice 3 claims a technical match that the fifth paragraph's account of a felt inability goes against; the other three each answer a criticism the author makes.",
+  "sure": "sure",
+  "doubt": null
+}

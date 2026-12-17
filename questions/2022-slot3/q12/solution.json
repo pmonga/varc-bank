@@ -1,0 +1,54 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "state the core and match",
+      "steps": [
+        "The core: every joke has a target, and in a free society one should be free to joke about anyone; that is said against the urge to cancel.",
+        "Choice 1 keeps both parts and the setting.",
+        "The others keep a part or add a duty."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choices 2 and 3 make the point about the smug lower down the whole, a part for the whole.",
+        "Choice 3 also names targets the passage does not.",
+        "Choice 4 makes mocking everyone a duty, which is more than the speaker says.",
+        "Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It turns one example, the smug lower down, into the main claim, and loses freedom to joke about anything."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It names politicians and royalty, which the speaker does not, and keeps only one part."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The speaker says one should be allowed to joke about anything, not that comics must mock everyone."
+    }
+  ],
+  "check": "Choice 1 holds the definition of a joke, the freedom to joke about all, and the stance against cancel culture.",
+  "sure": "sure",
+  "doubt": null
+}

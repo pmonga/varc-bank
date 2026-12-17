@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q03",
+  "year": 2022,
+  "slot": 3,
+  "number": 3,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "A fundamental conclusion by the author is that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "according to European sociologists, crime in America is mainly in Chicago."
+    },
+    {
+      "id": "2",
+      "text": "the best circumstances for crime to flourish are when there are severe racial disparities."
+    },
+    {
+      "id": "3",
+      "text": "to prevent crime, it is important to maintain social order through maintaining social segregation."
+    },
+    {
+      "id": "4",
+      "text": "rapid population growth and demographic diversity give rise to social disorganization that can feed the growth of crime."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s3-p1",
+  "from": "past_papers/read/cracku/2022/slot3/varc/q003.json"
+}

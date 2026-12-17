@@ -1,0 +1,54 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "state the core and match",
+      "steps": [
+        "The core: alphabetical order did not follow at once from the alphabet; religious deference held it back, and practical needs later spread it.",
+        "Choice 2 holds the slow spread, the religious cause, and the late grasp of its use."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 3 calls the reluctance a ban, which is too strong.",
+        "Choice 4 says the alphabet itself was easily adopted, which the passage does not say.",
+        "Choice 1 says nothing of the delay or its cause and makes an odd contrast.",
+        "Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It skips the delay and its religious cause, the heart of the passage, and adds a contrast the passage does not draw."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage speaks of reluctance out of deference, not a ban."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Nothing is said about how easily the alphabet was adopted; and the delay's religious cause is lost."
+    }
+  ],
+  "check": "Choice 2 covers the delay, its cause, and the later need-driven spread, and adds nothing the passage denies.",
+  "sure": "sure",
+  "doubt": null
+}

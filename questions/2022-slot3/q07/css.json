@@ -1,0 +1,37 @@
+{
+  "asks": "What the author means by saying part of the convergence lies in words.",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      6
+    ],
+    "in_our_words": "The sixth paragraph says the two words are each widening their sense until any complex thing seems a machine and any self-sustaining machine seems alive."
+  },
+  "entry_point": "Go to the sentence right after the quoted one.",
+  "ways": [
+    "read the next sentence",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It uses the passage's coined names for the two logics."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It names the two right words."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It uses the term convergence and names real fields of the passage's subject."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "far"
+    }
+  }
+}

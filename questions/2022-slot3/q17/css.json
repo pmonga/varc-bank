@@ -1,0 +1,38 @@
+{
+  "asks": "Why the doctors in the Ebola case probably missed the whole picture.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      4,
+      5
+    ],
+    "in_our_words": "The fifth paragraph says the hospital's templates, built to gather data and not to aid diagnosis, probably helped narrow the clinicians' view; the fourth says screen-led doctors think more narrowly."
+  },
+  "entry_point": "Go to the account of the case and note how strongly the cause is stated.",
+  "ways": [
+    "read the lines on the case",
+    "weigh the strength of each"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The quoted researchers speak of triage, a word this choice uses."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It repeats the passage's image of tunnel vision."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It sounds like a reasonable cause of a medical error."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "very near"
+    }
+  }
+}

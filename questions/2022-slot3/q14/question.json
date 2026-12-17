@@ -1,0 +1,30 @@
+{
+  "id": "2022-s3-q14",
+  "year": 2022,
+  "slot": 3,
+  "number": 14,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "It can be inferred from the passage that the author is not likely to support the view that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "India’s culture has evolved over the centuries."
+    },
+    {
+      "id": "2",
+      "text": "the Orientalist view of Asia fired the imagination of some Western poets."
+    },
+    {
+      "id": "3",
+      "text": "India became a colony although it matched the technical knowledge of the West."
+    },
+    {
+      "id": "4",
+      "text": "Indian culture acknowledges the material aspects of life."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s3-p3",
+  "from": "past_papers/read/cracku/2022/slot3/varc/q014.json"
+}

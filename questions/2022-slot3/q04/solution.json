@@ -1,0 +1,56 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find the cause the passage gives",
+      "steps": [
+        "Turn the stem: three choices follow from the text; find the one that does not.",
+        "Choice 2 says Black migrants were taken in more slowly because they were less organised.",
+        "The passage gives other causes: they looked different and were kept apart in segregated areas.",
+        "Nothing says they were less organised; the theory speaks of the disorder of places, not of a group. Choice 2 is the one."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "tick off the three that hold",
+      "steps": [
+        "Choice 1: the third paragraph names failure to integrate, with poverty and crowding, as a cause of rising crime.",
+        "Choice 3: the second paragraph says the gap between town and country life unsettled the newcomers.",
+        "Choice 4: the theory calls fast change a cause of crime until the place adapts.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It follows: the third paragraph gives just this joint cause of rising crime."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It follows: the second paragraph says the contrast between rural and urban life upset the newcomers."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It follows: the theory holds that fast change breeds crime until the place adjusts."
+    }
+  ],
+  "check": "Check the reason in choice 2 against the second and third paragraphs: the slower blending is put down to looks and segregation, never to the group being less organised.",
+  "sure": "sure",
+  "doubt": null
+}

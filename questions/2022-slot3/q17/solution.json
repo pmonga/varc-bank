@@ -1,0 +1,54 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the lines on the case",
+      "steps": [
+        "The fifth paragraph says the templates, built to capture data at the cost of triage and diagnosis, likely narrowed the clinicians' view.",
+        "The fourth adds that doctors who follow the screen's prompts rather than the patient's story think more narrowly.",
+        "So they were steered by what the templates gathered and showed: choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "weigh the strength of each",
+      "steps": [
+        "Choice 3 says forced; the text says probably helped to induce: too strong.",
+        "Choice 2 blames too little data; the tools were good at gathering data.",
+        "Choice 4 blames the wrong kind of template; the passage faults the kind as such.",
+        "Choice 1 is left and matches the hedged claim."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The tools were built to capture data; the fault was not too little data but too little room for judgment."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Forced overstates a claim the researchers make only as probable and partial."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage faults such templates in general, not a wrong choice of template for this case."
+    }
+  ],
+  "check": "Read choice 1 into the fifth paragraph: tools built for capturing data led the clinicians' attention, and the whole picture was missed.",
+  "sure": "not sure",
+  "doubt": "The rival is choice 3. It uses the researchers' own image of tunnel vision, and some readers take that as the plain cause. We keep choice 1 because the passage says the templates probably helped bring on that narrowing, not that they forced it, and because the stem's own image of missing the whole for details is explained by tools built for data capture, which led the clinicians; forced is stronger than the text, but a reader who ignores that word may choose 3."
+}
