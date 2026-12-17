@@ -1,9 +1,20 @@
 # The supervisor's state
 
-**Written:** Thu 17 Dec 2026, 18:32 IST, round 17.
+**Written:** Thu 17 Dec 2026, 18:36 IST, round 18.
 
-- **Head of `main` last reviewed:** `41c85f4` (merge of 0019, CAT 2024 slot 3). Sound (round 17). After it, `0b3d0ca` is the planning chat's own (CLAUDE.md and the design copy v1.01), read, not a fault.
-- **The key is coming (planning chat's commit `0b3d0ca`, 18:22 IST):** CLAUDE.md and the design copy now allow the key from the second site (its list of papers and the VARC page of a paper only; pages kept in `past_papers/raw-keys/`, git-ignored; only answers committed in `past_papers/keys/`; a paper's key only after its solve is committed). Its explanation may be read only where our answer and the key differ; our solution then written afresh. Both name **`from-owner.md` entry 3**, which is **not in the mailbox yet** (round 17), and `decisions.md` section 3 still says no source. **Write no key note until entry 3 is in.** When it is: read it whole, then plan the key notes (the program for the second site, with its manners and tests, a sample first; then papers solved, one a note), and keep the solves going beside them.
+- **Head of `main` last reviewed:** `4658b6a` (merge of 0020, CAT 2023 slot 1). Sound (round 18).
+- **The key: `from-owner.md` entry 3 is in (read whole, round 18).** Source `online.2iim.com`: robots.txt, the list `/CAT-question-paper/`, the VARC page(s) of each paper only. Pages in `past_papers/raw-keys/` (git-ignored); only `past_papers/keys/<year>-slot<s>.json` committed (our ids, how matched, source name, `official: false`). A paper's key only after its solve is committed. Matching by words; no sure match → no key, listed. Compare by code in a note of its own. Differ → the explanation of that one question may be read; persuaded (rewrite afresh, `settled_by`, listed for a glance; validated only after my read) or not (both cases, listed, stays solved). Check by code: no 8 words in a row of a kept key page in any committed file. After the first three papers' keys: counts under "Taken in" (agree/differ/no key; of not-sure ones, how many agree; each differ's case).
+  - **Plan:** 0023 program fit + tests + dry run (sent) → I read the dry run → **0025: fetch the solved papers' pages** (`--papers`, only those solved and committed) → **then a note: the key reader/matcher writing `past_papers/keys/` for 2025 slot 1 first (sample), with the 8-word check** → a note: compare by code + the differ cases → on, paper by paper. Solves go on beside (0024 and after).
+  - **0023** (sent round 18): `key_sources.2iim` in config; `most_requests` 80; `pages_a_paper_most` 2; `--papers` refusing a paper not solved+committed; tests (a)–(j) on the made-up site (there were none for `--keys` in this repo); dry run ≤3 runs, ≤4 requests, no paper page. **On merge look for:** read `runKeys` diff whole (manners!); `past_papers/raw-keys/` untracked; host only 2iim; requests count in `raw-keys/index.jsonl` ≤4; tests added, which failed first; the host not outside `config/`; per-paper link counts (24 papers).
+- **The agent:** on 0021 (since 18:29).
+- **Queue:** 0021 (running), 0022, 0023, 0024.
+  - **0021** — solve of 2023 slot 2. **On merge look for:** as 0020.
+  - **0022** — solve of 2023 slot 3; round 18 added to rule 3: no file of `past_papers/raw-keys/` or `keys/` opened. **On merge look for:** as 0020.
+  - **0023** — above.
+  - **0024** — solve of 2022 slot 1 (copy of 0022; start/gate run --solved for 2023-1/2/3 too; two-line directions in all 4 passages: see the build puts both lines in `direction`). **On merge look for:** as 0020, plus the directions.
+  - **How I review a solve merge:** files only that paper's questions/passages/checks, study/, BANK_STATUS; commits build→solve→key→status; run types, test, check.ts, check-records --solved for every solved paper; counts by script; `~/scratch-varc/runs.js <repo> <year-slotN>` for 8-word runs in study/; read 8 (q02,05,08,11,14,17,20,23) + every not sure, my answer first.
+- **Next notes:** 2022 slot 2 (0026 or so) when 0024 starts; the key fetch note (0025) after 0023's report. Every solve note from now carries the no-raw-keys rule.
+- **2023 slot 1 (0020):** 19 sure, 5 not sure (q05, q16, q17, q18, q24). Page key q01 only; agrees. Typed 4 (q07, q24 orders, pairs fit; q05, q18 odd-one-out). Code mend: `sentencesOf` reads "N . " and check-records fails a typed question with a sentence gap (+2 tests, 118). Agent says 9 typed questions of 2017/2018 read with gaps or none: **the build of those papers will fail by this check; their notes must mend the reader first.** p4 para 2 is ". ." only: the source's ". . . ." split by a line break in the reading (para 1 ends ". ."); harmless, left (decided). My read: 11 (8 + q16, q18, q24); agree all; q16 close (rival 4), q17 agree. Loose fit q02 (odd pair) as fact-stated. Spread 3/4/8/5 of 20.
 - **2024 slot 3 (0019):** 22 sure, 2 not sure (q07, q22). Page key for q01 only; agrees. Typed: 2, both odd-one-out; pairs `{}`. My read: 10 (q02,05,08,11,14,17,20,23 + q07,q22). Agree with 8 at first sight; q20 my first answer was the gap before (blank 2), their case (the next line's "these expenditures" needs the list) persuades me; q07 torn, lean to the rival 2; q22 agree, doubt honest. 0 to change. Loose fits (agent's): q13, q15 as meaning-in-context. Added `K-figurative-language`. Choice spread 5/4/9/4 of 22.
 - **The agent's choices in 0019, decided (not for the owner):** `rests_on` [1] for a question that stands alone: already ruled fine (from-owner entry 2, point 4). A scratch folder inside the repo, never committed, deleted: within CLAUDE.md's scratch rule.
 - **2024 slot 2 (0018):** 20 sure, 4 not sure (q02, q14, q17, q18). Page key for q01 only; agrees. No typed order (pairs `{}`). My read: 13 questions, all agree (8 sure + 4 not sure + q01). Not sure ones listed, not settled. Loose fits (agent's): q08 as fact-stated, q11 as main-idea (one paragraph's point). Choice spread 2/8/1/11 of 22: a lean to 4 this paper; watch.
@@ -18,13 +29,6 @@
   - **Stop and say so** if more than a quarter of a paper is "not sure", or passages read wrongly.
   - When all are solved: `docs/For_the_reader.md` in the bank.
   - 2025 slot 1 q02: left as it is.
-- **The agent:** on 0020 (since 18:20).
-- **Queue:** 0020, 0021, 0022.
-  - **0020** — solve of 2023 slot 1 (copy of 0019); needs 0016 only. **On merge look for:** as 0017; does build.ts fit a 2023 paper (any mend with a test).
-  - **0021** — solve of 2023 slot 2 (copy of 0020); needs 0016 only; layout from 2025/2024 only, not 2023. **On merge look for:** as 0020.
-  - **0022** — solve of 2023 slot 3 (copy of 0021 by sed; start runs --solved for 2025 and 2024, all six); needs 0016 only. **On merge look for:** as 0020.
-  - **How I review a solve merge:** files only that paper's questions/passages/checks, study/, BANK_STATUS; commits build→solve→key→status; run types, test, check.ts, check-records --solved for every solved paper; counts by script; `~/scratch-varc/runs.js <repo> <year-slotN>` for 8-word runs in study/; read 8 sure (q02,05,08,11,14,17,20,23) + every not sure, my answer first.
-- **Next notes (keep one paper queued ahead):** 2022 slot 1 (0023) when 0021 starts, then on, one solve a paper (copy 0022). Note the 2022 slot 1 passages have two-line directions (decided 15:44); build.ts may need a look.
 - **Small gap:** none open (0018's agent ran --solved for 2024-1 too; so did I). Papers: 24 in all (2017–2025), 642 questions. Keep one paper queued ahead.
 - **Findings for later notes:**
   - For the lists (step 5): `K-ethics-terms` (added 0010) is named by no skill; 2025 slot 3 q10 (opposite of a defined theory) filed under meaning-in-context, a loose fit.
@@ -44,4 +48,4 @@
 - **2025 slot 2:** solved twice; 3 of 24 differ (1 a slip). Over the 1-in-10 line of handbook 9 only by the slip; the two real readings (q06, q15) are 2 of 24. Not stopped: the planning chat's own stop line (a quarter not sure) is not crossed (6 of 24). Watch on slot 3.
 - **2025 slot 3 (0011):** 21 agree, 3 differ (q01, q14, q21), each one sure / one not sure. Three papers: 65 of 72 agree; 1 slip, 6 readings. My q21 read: 3 (first solve's).
 - **The sample's result:** 24 questions, 23 agree, 1 differs (q01, both not sure). Not sure in either: 5.
-- **Open with the owner:** `decisions.md` section 5 (the VARC key's source — the planning chat is asking him today; a lawyer's look; who the teacher is). Nothing new from me.
+- **Open with the owner:** `decisions.md` section 5 (a lawyer's look; who the teacher is; sources for made passages). The key's source is settled (entry 3). Nothing new from me.

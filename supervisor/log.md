@@ -239,3 +239,19 @@ One short entry for each round, newest last.
 - Not stopped: 2 of 24 not sure.
 - Key: `from-owner.md` entry 3, named by `0b3d0ca`, is not in the mailbox yet; `decisions.md` still says no source. No key note written. Waits on entry 3.
 - Queue: 0020 (running), 0021, 0022.
+
+## Round 18 — Thu 17 Dec 2026, 18:30–18:37 IST
+
+- New: report on 0020; `from-owner.md` entry 3 (the key from the second site) is in. Agent on 0021; 0022 queued.
+- Read entry 3 whole. Sent **0023**: the key program (`--keys`) made fit for VARC (settings `key_sources.2iim`, section from the settings, up to 2 pages a paper, `--papers` that refuses a paper not solved and committed, `most_requests` 80), every manner proved on the made-up site (this repo had no test of `--keys`), then the dry run only (robots.txt and the list; at most 4 requests). No paper's page, no key.
+- Sent **0024**: solve of 2022 slot 1 (copy of 0022; two-line directions to be seen in `direction`; no file of `raw-keys/` or `keys/` opened). Added that same rule to queued 0022 (not started).
+- **Merge reviewed: `4658b6a` (0020, CAT 2023 slot 1). Sound.**
+  - Files: only `questions/2023-slot1/`, `passages/2023-slot1/`, `checks/2023-slot1/order-pairs.json`, `scripts/bank/records.ts` and `check-records.ts` (a mend: "N . " read; a typed question with a sentence gap fails; stricter), `tests/bank.test.ts` (+2), `BANK_STATUS.md`. `CLAUDE.md` and the design copy changed only in `0b3d0ca`, the planning chat's. No package file, nothing in `past_papers/`.
+  - Order: build `07f5d14`, mend `d79fbdc`, solve `6f81273`, key `6508977` (q01 only, agrees), status `0c11e2b`.
+  - Ran in my copy on `4658b6a`: types pass; `npm test` 118 pass (was 116); `check.ts` 0; `check-records --solved` 0 for 2025-1/2/3, 2024-1/2/3, 2023-1. Tree clean.
+  - Counts mine, by script: 24 solved, two ways each; 19 sure, 5 not sure (q05, q16, q17, q18, q24); 20 choice questions 3/4/8/5, as the report. Eight-word runs in `study/`, `BANK_STATUS.md`, the pairs file: 0. Secrets: none.
+  - My read, rule as round 15 (q02, q05, q08, q11, q14, q17, q20, q23) plus q16, q18, q24; my answer first. Agree with all 11. q16 close (rival 4 has a case). 0 to change.
+  - p4's paragraph 2 holds only ". .": the source's ". . . ." split over a line in the reading (paragraph 1 ends ". ."). Harmless; no question mis-tied. Left (decided, the owner's to overrule).
+  - Agent's warning: 9 typed questions of 2017/2018 read with sentence gaps; the check will stop those builds. Kept in STATE for those notes.
+- Not stopped: 5 of 24 not sure.
+- Queue: 0021 (running), 0022, 0023, 0024.

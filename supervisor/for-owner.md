@@ -12,6 +12,10 @@ Nothing yet.
 
 ## Decided for you (yours to overrule)
 
+- **17 Dec 2026, 18:36 IST. How the key is fetched, held to your rule by code.** Note 0023 sets up the second site for VARC and proves its manners by tests first. Then a dry run only: its robots.txt and its list of papers, at most 4 requests, no paper's page. My additions inside your rule: the program itself refuses to fetch a paper's page unless that paper's solve passes its check and is committed; at most 2 pages a paper; at most 80 requests to that site in all runs together. The pages of the papers already solved come in the next note, after I read the dry run.
+
+- **17 Dec 2026, 18:36 IST. An empty paragraph in CAT 2023 slot 1, passage 4, is left as it is.** It holds only the dots of a mark of omitted text, split over two lines when the page was read. No question is tied wrongly and no answer depends on it.
+
 - **17 Dec 2026, 17:50 IST. A compare file follows its records.** When a record's "sure" changes, the compare file of two solves is written again by code to match. My note 0012 asked that it stay unchanged; that was my mistake, and it held up three notes for about half an hour. The agent was right not to merge. Note 0015 merges that work as it is.
 
 - **17 Dec 2026, 17:42 IST. Each typed order is checked by code against its own steps.** After the slip in 2025 slot 2 q12, note 0013 adds a check: for each sentence order the solver writes, in `checks/`, the pairs its own steps fix (numbers only), and the check fails if the answer keyed does not hold them. It runs from CAT 2024 slot 1 on, before the solve is committed. It adds no field to a question's records.
@@ -32,6 +36,11 @@ Nothing yet.
 - **17 Dec 2026, 15:05 IST. The shape of a question's records, for the sample.** Note 0002 builds it as I proposed from the design copy, section 4: one folder for each question (question, solution, structure, metadata) and one for each passage (its text as it was, by code; and our reading of it, in our words). The page's key is kept out of every record until our solve is committed, then filled by code and compared. It is a proposal: the planning chat reads it with the sample paper (CAT 2025 slot 1) and may change it.
 
 ## Taken in (no question)
+
+- **17 Dec 2026, 18:36 IST. CAT 2023 slot 1 is solved (note 0020) and checked by my read.** 24 questions: 19 sure, 5 not sure; each not sure names its rival and its case. The page marks a key for 1 question; it agrees.
+  - I read 11 of the 24 myself, my answer first: I agree with all 11. 0 to change.
+  - One small mend to the reader of numbered sentences, with 2 tests (118 tests, all pass). Nothing fetched.
+  - **Your key ruling is taken in** (entry 3). Next: 2023 slots 2 and 3 (0021, 0022), the key program and its dry run (0023), 2022 slot 1 (0024).
 
 - **17 Dec 2026, 18:32 IST. The three papers of 2024 are solved (notes 0017–0019), one solve each, and checked by my read.** 72 questions: 63 sure, 9 not sure (slot 1: 3, slot 2: 4, slot 3: 2); each not sure names its rival and its case. The page marks a key for 1 question a paper; all 3 agree with ours.
   - I read 34 of the 72 myself, my answer first. 0 to change. Where I lean to the rival (2024 slot 1 q13; 2024 slot 3 q07), it stays listed for a person.
