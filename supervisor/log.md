@@ -105,3 +105,18 @@ One short entry for each round, newest last.
 - Sent 0007 (assumption kind, q23; validated rule with tests; read of not-sure doubts, no change; q13/q15 brackets; `BANK_STATUS.md` counts-only), 0008 (build and solve 2025 slot 2; counts only in `BANK_STATUS.md`), 0009 (second blind solve of 2025 slot 2, compare).
 - Ran nothing: no merge to check.
 - Queue: 0007, 0008, 0009.
+
+## Round 8 — Thu 17 Dec 2026, 17:13–17:15 IST
+
+- New: report on 0007. Agent now on 0008; 0009 queued.
+- **Merge reviewed: `bd9ba3d` (0007). Sound.**
+  - Files: only `BANK_STATUS.md`, `scripts/bank/{check-records,records}.ts`, `tests/bank.test.ts`, and in `questions/` only q23's kind (css + metadata) and q13/q15's leftover bracket. No protected file, no package file, nothing in `past_papers/`, `passages/` or `checks/`.
+  - Rule 9 read whole: stricter only (validated/active need sure + key that agrees, or a person's entry with note, what, on). No status set; 0 records validated or active.
+  - q23 stem read: it asks for a necessary assumption. "assumption" is right.
+  - Tests: 97 → 108, (a)–(g) present, no `.skip`/`.only`/`.todo`.
+  - Ran in my copy: `npm run types` passes; `npm test` 108 pass; `check.ts` 0; `check-records.ts --paper 2025-1 --solved` 0 (its eight-words test over `study/` and `checks/` included).
+  - Read the 5 not-sure doubts myself: all 5 name a rival and its case. q01 names orders opening with 1, not 2143 (the second solve's). In STATE for a later small note.
+  - `BANK_STATUS.md`: counts only, rule 7 line present. Secrets: none in the diff.
+  - The report owns a slip (a check's output aimed at a loose `/tmp` file; refused, nothing written). Noted; no harm.
+- Sent nothing: 0008 running, 0009 queued.
+- Queue: 0008, 0009.
