@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The best summary of a short text on how historians saw medieval Ethiopia's ties with Europe.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Historians had seen Ethiopia as weak and seeking help from European Christians; the medieval record, read anew, shows its kings reaching out with their own missions."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The opening sentence states the reversal; a sound summary must keep it.",
+  "ways": [
+    "the reversal, then match",
+    "strike the twists"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It names texts, Christians and links between the two, all found in the text."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It uses the illusion of the old view, which is close to the text."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It names a false narrative, like the text."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

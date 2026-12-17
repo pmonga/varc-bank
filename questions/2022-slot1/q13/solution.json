@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the figure",
+      "steps": [
+        "The line says tales of half-alive beings reach us from humanity's earliest days; the whispers are stories, not sounds the beings made.",
+        "So early people believed in such beings.",
+        "Choice 1 says that."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-figurative-language",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike the literal readings",
+      "steps": [
+        "Choice 2 makes the beings whisper about themselves: a literal misreading.",
+        "Choice 3 has creatures that whisper and are seen only in the dark: added detail.",
+        "Choice 4 says we understand their lives through whispers: not claimed.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-figurative-language",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It takes the whispers as the creatures' own speech, a literal reading of a figure."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It adds that the creatures were seen only in darkness, which the line does not say."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It claims we can understand their lives, which the line does not support."
+    }
+  ],
+  "check": "The whispers are the faint stories passed down; the sound conclusion is only that people then believed in such beings.",
+  "sure": "sure",
   "doubt": null
 }

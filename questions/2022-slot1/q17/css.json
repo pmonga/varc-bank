@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which inference the example of the Roman emperor supports.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "An imagined accusation by a general before other officers shows the two stages; the emperor's options include carrying on leading the Romans."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Notice that the example is hypothetical; only its frame is fact.",
+  "ways": [
+    "what the example takes for granted",
+    "strike the hypotheticals"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Anger at an insult before others suggests humiliation."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The Roman era and Stoicism are both in paragraph 1."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Revenge is named as a possible response."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

@@ -1,19 +1,33 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on the creative industry, design and trade.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "One sentence introduces the creative industry's growth, one adds that its true size is greater, one makes design the key to competing, one draws the trade consequence."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The sentence that begins with for this reason, and the one that presses a size claim further: each needs its partner just before it.",
+  "ways": [
+    "opener, then the pairs",
+    "fix 4's reason"
+  ],
+  "traps": [
+    {
+      "choice": "3142",
+      "why_tempting": "1 and 4 can follow 3 as a run of claims, leaving 2 to look like a closing aside."
+    },
+    {
+      "choice": "1432",
+      "why_tempting": "1 reads like a strong general opener."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 5,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3142",
+      "closeness": "near"
     }
   }
 }

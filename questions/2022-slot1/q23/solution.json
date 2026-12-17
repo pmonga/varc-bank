@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the added claim",
+      "steps": [
+        "The passage says technologies represent people by favouring some sides of their nature.",
+        "Choice 4 adds that they seek this and that it costs lived nature dearly; the passage gives technology no aim and names no such cost.",
+        "So choice 4 cannot be inferred."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    },
+    {
+      "name": "test each",
+      "steps": [
+        "Choice 1: paragraph 5 says this kind of representation does not mean a fixed human nature. Inferable.",
+        "Choice 2: paragraph 1 sets rights in the spotlight while control grows in the background. Inferable.",
+        "Choice 3: paragraph 3 asks a method to bring out meanings, built on social histories of devices. Inferable.",
+        "Choice 4 is the exception."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It follows from paragraph 5: representing an interest does not make it eternal human nature."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It follows from paragraph 1: rights take the stage while authority grows behind it."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It follows from paragraph 3: the method rests on social histories of devices to make meanings explicit."
+    }
+  ],
+  "check": "The passage treats technology's favouring as a fact of how institutions work, with no intent and no stated cost; choice 4 adds both.",
+  "sure": "sure",
   "doubt": null
 }

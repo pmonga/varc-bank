@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3214",
+  "ways": [
+    {
+      "name": "opener, then the pairs",
+      "steps": [
+        "3 opens: it names the creative industry and why it draws notice, with no word pointing back.",
+        "2 opens on a word that presses further and says the share would be larger still: it must follow the claim of size in 3.",
+        "2's closing example, design in other industries, leads to 1's claim that design is now vital for competing.",
+        "4 begins with for this reason: the reason is 1's competitive edge, which is why trade talks turn to intellectual property.",
+        "So 3214."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "fix 4's reason",
+      "steps": [
+        "4 needs a reason before it; only 1 gives one that fits protecting revenues from ideas.",
+        "So 1 then 4 close the paragraph.",
+        "Of 3 and 2, 2 presses further on a size claim, so 3 comes first.",
+        "3214."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3142",
+      "why_wrong": "It puts the call to add other industries after the trade point, where it no longer presses on the size claim it needs."
+    },
+    {
+      "choice": "1432",
+      "why_wrong": "1 cannot open: the creative element in design needs the industry to be introduced first."
+    }
+  ],
+  "check": "Read 3214: the industry's growth, its value larger still with design counted, design as the edge over rivals, hence trade fights over ideas.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The main argument of the fourth paragraph.",
+  "kind": "main-idea",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "Technologies, like laws and customs, shape and stand for those who live under them by favouring certain sides of their nature."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Find the general claim the three examples serve.",
+  "ways": [
+    "find the paragraph's claim",
+    "strike the parts"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It uses the word comparable from the paragraph."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is stated in the paragraph."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is the likeness the paragraph opens with, stated without addition."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "very near"
     }
   }
 }

@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "match the exact copy",
+      "steps": [
+        "Paragraph 1: the second Chinese idea of a copy is an exact reproduction, held as worth as much as the source.",
+        "So the museum would rate a copy equal only if it matches the source in every way.",
+        "Choice 2 is a painting identical in every respect: an exact reproduction."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike the visible differences",
+      "steps": [
+        "The first Chinese idea is a copy whose difference from the source is plain, and it is worth less.",
+        "Choice 1 adds another painter's signature: a plain difference.",
+        "Choice 3 is a photograph: another medium, a plain difference.",
+        "Choice 4 is smaller: like a museum-shop model, the first kind.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "A different signature makes the copy differ visibly from the source, so it is the lesser kind."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "A photo is another medium, however true its scale, so the difference is plain."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "A reduced copy is the small model of the lesser kind, faithful though it is."
+    }
+  ],
+  "check": "The stem's double turn (unlikely, less value) asks for a copy rated equal; only the identical one is an exact reproduction.",
+  "sure": "sure",
   "doubt": null
 }

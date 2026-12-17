@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which imagined case does not follow from the passage.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      4,
+      5
+    ],
+    "in_our_words": "The ideal of an untouchable original came later in the West; in the 1600s old works were altered; Japanese pilgrims accept a rebuilt shrine; Christians opposed cloning."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Look for the scenario that sets a date the passage speaks of against what it says was done then.",
+  "ways": [
+    "check the 17th-century case",
+    "test each scenario"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Adding personal touches sounds disrespectful, so it seems unlikely."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "A 20th-century monk is not named in the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A Christian scientist might be thought to favour science over faith."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "far"
     }
   }
 }

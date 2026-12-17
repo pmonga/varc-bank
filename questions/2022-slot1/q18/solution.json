@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "turn the stem",
+      "steps": [
+        "A statement whose falsity contradicts the passage is one the passage affirms. Find the true one.",
+        "Paragraph 2: the Epicureans liked simple pleasures but did not want people indulging in them.",
+        "Choice 3 says that school did not want people to overdo even modest pleasures: affirmed."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike the false ones",
+      "steps": [
+        "Choice 1: the passage holds emotions can be managed through distance and reasoned response. False.",
+        "Choice 2: it was Stoicism, not Zeno, that lasted to about AD 300. False.",
+        "Choice 4: the reasoned response is the second stage, not the first. False.",
+        "Choice 3 is the true one."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage holds feelings can be kept in check, so this is false and its falsity fits."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The founder did not live to AD 300; his school did. False, and its falsity fits."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The reasoned response belongs to the second stage. False, and its falsity fits."
+    }
+  ],
+  "check": "Three choices swap a detail (school for founder, second for first stage, can for cannot); choice 3 matches the Epicurean limit on indulgence.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which is not a possible implication of a quoted line on the Buddhist approach to emotion.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      3
+    ],
+    "in_our_words": "In the Buddha's teaching, one lets feelings arise, observes them without acting, and from a mental distance judges what matters; the Stoics had a first and second stage of emotion."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Look for the choice that takes the word distance literally.",
+  "ways": [
+    "find what is added",
+    "test each"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Passive and all experiences sound too sweeping."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It links two parts of the passage, which can look like a stretch."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is not said in so many words."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

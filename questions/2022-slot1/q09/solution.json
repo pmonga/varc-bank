@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find the thesis",
+      "steps": [
+        "The text opens by saying what we think we know is an illusion born of narrow sight, and closes by saying the world's pattern is beyond our minds.",
+        "The middle (living stones, no line between living and lifeless at the quantum level) is the evidence.",
+        "Choice 2: a narrow view of reality leads to false beliefs about the universe, as quantum physics shows. It carries the thesis and its evidence."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-academic-vocabulary"
+      ]
+    },
+    {
+      "name": "strike out the parts and the overstatements",
+      "steps": [
+        "Choice 1 keeps one detail, on how things respond to stimuli.",
+        "Choice 3 says lifeless things feel and know: more than the text says.",
+        "Choice 4 keeps the quantum point but drops the claim about our limited vision.",
+        "Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It is one supporting detail, not the point."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It overstates the text: it claims thought and feeling for lifeless things."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It keeps the middle example and leaves out the thesis that our narrow vision misleads us."
+    }
+  ],
+  "check": "The first and last sentences frame the text: our limited sight gives us a false picture; choice 2 says that.",
+  "sure": "sure",
   "doubt": null
 }

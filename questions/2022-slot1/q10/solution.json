@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "the reversal, then match",
+      "steps": [
+        "The text says historians had the power relation upside down: they saw a weak Ethiopia asking for help.",
+        "New research shows Ethiopian kings sending their own missions of diplomacy, faith and trade.",
+        "Choice 3 has both halves: an older picture of weakness, and newer study showing an outward-reaching culture."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike the twists",
+      "steps": [
+        "Choice 1 says old texts showed strong ties used for war and trade: the reversal is lost.",
+        "Choice 2 makes the ties with the neighbours and leaves out that Ethiopia took the lead.",
+        "Choice 4 blames the medieval sources, while the text says the true story lay in those very sources.",
+        "Choice 3 is left, despite its loose word on how texts were chosen."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It drops the reversal of the power relation, which is the text's point."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It ties Ethiopia to its neighbours rather than Europe and misses that Ethiopia sent its own missions."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It blames the medieval sources, while the text says those sources held the real story all along."
+    }
+  ],
+  "check": "The text turns on old view against new finding; choice 3 alone keeps that turn and Ethiopia's active role.",
+  "sure": "sure",
   "doubt": null
 }

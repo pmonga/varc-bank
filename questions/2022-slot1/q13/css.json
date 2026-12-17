@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which conclusion is valid from a quoted opening line of the passage.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Stories of beings between life and death go back to humanity's first days."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Read the whispers as a figure for old tales.",
+  "ways": [
+    "read the figure",
+    "strike the literal readings"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It keeps the line's words, darkness and whispers, literally."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Paragraph 1 does mention half-seen shapes at dusk."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It uses the line's word understand."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one sentence",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "far"
     }
   }
 }

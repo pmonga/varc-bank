@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "turn the stem",
+      "steps": [
+        "If a statement's falsity agrees with the passage, the statement is one the passage denies. The exception is the one the passage affirms.",
+        "Paragraph 5 says theories kept growing from the Middle Ages into the Enlightenment: choice 2 is affirmed.",
+        "So choice 2 is the exception."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "test each against the text",
+      "steps": [
+        "Choice 1: paragraph 2 says the beings took firmer shapes and came into the light; only some stayed vague. Denied overall.",
+        "Choice 3: the beings went with people into settled life; belief did not stop. Denied.",
+        "Choice 4: paragraph 4 calls the tie shaky and unsure. Denied.",
+        "Choice 2 alone is affirmed: the exception."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage says the beings mostly took firmer shape, so this is false and its falsity fits the text."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage says belief went on with growing culture, so this is false and its falsity fits."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 4 calls the tie shaky, so this is false and its falsity fits."
+    }
+  ],
+  "check": "Turned twice, the stem asks for the true statement; only choice 2 matches paragraph 5.",
+  "sure": "sure",
   "doubt": null
 }

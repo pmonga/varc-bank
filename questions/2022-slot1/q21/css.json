@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which statement supports the passage's arguments.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "Technology is an environment that shapes those in it; institutions stand for parts of human nature; nature is what lies beyond society's control; a less romantic view is proposed."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The passage's thesis that technology is an environment, not a tool kit.",
+  "ways": [
+    "match the core claim",
+    "strike the twists"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Laws and customs sound like culture."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It uses the passage's words on nature, limit and control."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It repeats romantic and legitimacy from the last sentence."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

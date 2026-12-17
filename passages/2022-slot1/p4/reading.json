@@ -1,6 +1,37 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "The critical theory of technology: technology seen as a shaping environment that carries a social order, and the idea of human nature that goes with it.",
+  "kind_of_writing": "Dense academic philosophy of technology, in the Frankfurt School tradition.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Defines the theory as a political and normative view of modernity, in a line of thinkers who see rights gaining in form while powerful bodies quietly impose an authoritarian order."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Traces that path to the capitalist ordering of work, says the same pattern now runs through all organised mass settings and political systems, and makes freeing technology from it a democratic task."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Treats technology as a setting we live within, loaded with social meanings that an interpretive method must bring out, drawing on social histories of particular devices."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Likens technologies to laws and customs: each shapes and stands for those under it by favouring some sides of their nature, with property, parental care and the car as examples."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Denies that this implies a fixed human nature; borrows the Frankfurt idea of nature as what escapes society's control, and closes by proposing a less romantic version that also gives standing to the sides of nature society recognises."
+    }
+  ],
+  "tone": "Abstract, scholarly and quietly critical of the established order."
 }

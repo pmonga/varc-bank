@@ -1,19 +1,33 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on collagen from fish skin for wound care.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "A general line on collagen, a problem with animal sources, fish as the answer, and fish collagen's strengths."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The sentence that brings fish skin onto the scene marks the turn from problem to answer.",
+  "ways": [
+    "problem, then the fix",
+    "first mention"
+  ],
+  "traps": [
+    {
+      "choice": "2143",
+      "why_tempting": "Fish collagen's strengths seem to follow straight from collagen's healing role."
+    },
+    {
+      "choice": "2413",
+      "why_tempting": "The strengths of fish collagen can look like part of the answer to 4."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 5,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2413",
+      "closeness": "near"
     }
   }
 }

@@ -1,8 +1,56 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find the point, then match",
+      "steps": [
+        "The text praises petitions as a steady channel to government and lists what they do for democracy.",
+        "It then lists the limits of elections: few candidates, no say on single policies, only now and then.",
+        "So the point is that petitions fill gaps that elections leave, by keeping the public voice in play all the time.",
+        "Choice 3 says this: important, and a supplement to voting through ongoing contact."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the faults",
+      "steps": [
+        "Choice 1 calls petitions the ideal form of representative democracy: too strong.",
+        "Choice 2 says citizens are turning away from petitions: not in the text.",
+        "Choice 4 wants petitions instead of elections: the text compares, it does not call for replacing them.",
+        "Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It overstates: the text never makes petitions the ideal of representative democracy."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It invents a decline in petitioning and a call to reverse it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It proposes swapping elections for petitions, which the text does not urge."
+    }
+  ],
+  "check": "The text has two halves, the good of petitions and the limits of elections; choice 3 holds both halves and adds nothing.",
+  "sure": "sure",
   "doubt": null
 }

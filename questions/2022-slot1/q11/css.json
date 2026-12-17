@@ -1,19 +1,33 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on commuting, offices and new ideas.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "A finding on commutes and inventors, why short commutes help, a reading of it in favour of home working, and a reply that office contact matters."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The sentence that opens by denying a claim needs the home-working claim just before it.",
+  "ways": [
+    "finding, cause, counter-view, reply",
+    "fix the firm pair"
+  ],
+  "traps": [
+    {
+      "choice": "1432",
+      "why_tempting": "2 reads well as a closing line that sums up the case for the office."
+    },
+    {
+      "choice": "2143",
+      "why_tempting": "2 is a general claim and looks like an opener."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 5,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1432",
+      "closeness": "very near"
     }
   }
 }

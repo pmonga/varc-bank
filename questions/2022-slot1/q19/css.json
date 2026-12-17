@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which statement is true on the basis of the passage.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "The Stoics rejected chasing wealth, power and sex; their idea of virtue fed three monotheistic faiths."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Scan for a claim of influence on later beliefs in paragraph 3.",
+  "ways": [
+    "locate the claim",
+    "strike the false and unsupported"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It uses the three desires named in paragraph 2."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The passage ends paragraph 2 with control of emotions."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The Indian Buddha is compared with the Stoics."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }
