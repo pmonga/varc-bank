@@ -12,14 +12,15 @@ export const EXPLANATION_WORDS = ["zephyrine", "quokkas", "obsidian", "marmalade
 /** A made-up heading, only on the page (in no read file): eight words and more in a row of the page that the paper does not hold. */
 export const HEADING = "Saffron tortoise almanac question listing for the imaginary examination hall";
 
-export interface MadeUpQuestion { stem: string[]; choices: string[]; mark: string }
+/** `tip`, when given, is the inner HTML of the mark as it stands (note 0041: a typed mark in letters, in a `b`, with or without words). */
+export interface MadeUpQuestion { stem: string[]; choices: string[]; mark: string; tip?: string }
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 /** One question block, as found: heading, stem, choices, the "Correct Answer" tooltip, two links, and a second tooltip. */
 function block(q: MadeUpQuestion, i: number): string {
   const letter = /^[A-Z]$/.test(q.mark) ? q.mark : null;
-  const markInner = letter ? `<b>Choice ${letter}</b><br>${esc(q.choices[letter.charCodeAt(0) - 65] ?? "")}` : esc(q.mark);
+  const markInner = q.tip !== undefined ? q.tip : letter ? `<b>Choice ${letter}</b><br>${esc(q.choices[letter.charCodeAt(0) - 65] ?? "")}` : esc(q.mark);
   return `<li><h4>${esc(HEADING.split(" ").slice(0, 5).join(" "))} ${i}</h4><p>${q.stem.map(esc).join("<br>")}</p>
 <div class="group section"><div class="col span_3_of_4"><ol class="choice choice1">${q.choices.map((c) => `<li>${esc(c)}</li>`).join("")}</ol></div>
 <div class="col span_1_of_4"><div class="btn-group">
@@ -71,3 +72,14 @@ export const THEIR_Q4: MadeUpQuestion = {
 
 /** The made-up page as found: the passage, its questions in another order, then the questions that stand alone in another order. */
 export const SOUND_PAGE = page([{ passage: PARAS, questions: [THEIR_Q2, THEIR_Q1, THEIR_Q5, THEIR_Q4, THEIR_Q3] }]);
+
+/** Note 0041: the made-up bank's q3 and q4 with their sentences lettered (A., B., ...), the mark in letters in a `b`, as the second site
+ *  set a paper of 2020. Their A, B, C, D of q3 are our 3, 1, 4, 2 (our 2413 is their DCBA); their A of q4 is our 3. */
+export const LETTERED_Q3: MadeUpQuestion = {
+  stem: [THEIR_Q3.stem[0], "", ...THEIR_Q3.stem.slice(1).map((l, i) => l.replace(/^\d\./, `${"ABCD"[i]}.`))],
+  choices: [], mark: "DCBA", tip: "<b>DCBA</b>",
+};
+export const LETTERED_Q4: MadeUpQuestion = {
+  stem: [THEIR_Q4.stem[0], "", ...THEIR_Q4.stem.slice(1).map((l, i) => l.replace(/^\d\./, `${"ABCDE"[i]}.`))],
+  choices: [], mark: "A", tip: "<b>A</b><br>Fishermen in the town prefer blue boats painted every spring.",
+};
