@@ -5,17 +5,17 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "Four sentences form one argument from animal interests to human duties; one sentence classes the theory instead."
+    "in_our_words": "Four sentences report one writer's view: the book, the kind of theory, its ground, and its result in direct duties. One sentence repeats the ground in a voice of its own."
   },
-  "entry_point": "The pronoun at the start of 3, which needs the name given in 4.",
+  "entry_point": "The word direct in 2 and again in 5: the theory named early is the duty concluded.",
   "ways": [
     "build the chain, find the spare",
     "test each sentence as the spare"
   ],
   "traps": [
     {
-      "choice": "1",
-      "why_tempting": "It seems to repeat 3, so it looks spare."
+      "choice": "2",
+      "why_tempting": "It looks like a mere label for the theory, so a reader drops it and keeps a chain without it; our first solve did."
     },
     {
       "choice": "3",
@@ -27,14 +27,14 @@
     },
     {
       "choice": "5",
-      "why_tempting": "Its talk of direct duties might seem to belong with 2 rather than the chain."
+      "why_tempting": "Its talk of direct duties might seem to belong with 2 rather than with the chain."
     }
   ],
   "measures": {
-    "steps": 4,
+    "steps": 5,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "1",
+      "choice": "2",
       "closeness": "very near"
     }
   }

@@ -1,12 +1,13 @@
 {
-  "answer": "2",
+  "answer": "3",
   "ways": [
     {
       "name": "find what the sentence needs",
       "steps": [
-        "The sentence gives the place and date of 'the picture' and the war's toll: it needs the photo already named, and it is an overview, not a detail of the scene.",
-        "Gap 1 sits right after the opening names the photo and before the scene is described: smoke, faces, soldiers, the title.",
-        "Gap 1 is choice 2 (it is labelled Option 1)."
+        "The sentence sums up the picture: where and when it was taken, and the trauma and violence it caught. It is a verdict on a scene, so it wants the scene described first.",
+        "Gap 1 would cut between the fleeing children of the opening and the next sentence, whose them needs those children; gap 2 would break the scene itself.",
+        "Gap 3 comes after the scene ends with the soldiers, and before the title, The Terror of War, which its trauma and violence lead into.",
+        "Gap 3 is choice 3 (labelled Option 3)."
       ],
       "skills": [
         "S-place-sentence",
@@ -20,10 +21,10 @@
     {
       "name": "test each gap",
       "steps": [
+        "Gap 1 would leave the them of the next sentence pointing past the inserted sentence to the children of the opening.",
         "Gap 2 would break the scene between the faces and the soldiers behind them.",
-        "Gap 3 would put the overview between the soldiers and the title, out of order.",
-        "Gap 4 would end on date and toll after the nickname, a weak close that sits apart from the opening it belongs with.",
-        "Gap 1 holds."
+        "Gap 4 would end on date and toll after the nickname, cut off from the scene it sums up.",
+        "Gap 3 holds."
       ],
       "skills": [
         "S-place-sentence",
@@ -38,18 +39,18 @@
   "wrong": [
     {
       "choice": "1",
-      "why_wrong": "Gap 4 puts the date and the war's toll after the nickname, cut off from the opening it explains."
+      "why_wrong": "Gap 4 puts the date and the war's toll after the nickname, cut off from the scene it sums up."
     },
     {
-      "choice": "3",
-      "why_wrong": "Gap 3 drops a general overview between two details of the image."
+      "choice": "2",
+      "why_wrong": "Our first answer, gap 1. It puts the summing-up before the scene it sums up, and cuts the pronoun of the next sentence off from the children it points to."
     },
     {
       "choice": "4",
       "why_wrong": "Gap 2 breaks the description of the scene, the children's faces and the soldiers behind them."
     }
   ],
-  "check": "With the sentence at gap 1 the paragraph runs: the photo and its fame, when and where and what it showed, then the scene in detail, then its title and nickname.",
+  "check": "With the sentence at gap 3 the paragraph runs: the photo and its fame, the scene in detail, what the picture caught and where and when, then its title and nickname.",
   "sure": "sure",
-  "doubt": null
+  "doubt": "Our first answer was gap 1 (choice 2), as an overview straight after the photo is named. No case for it is left: the pronoun of the sentence after gap 1 needs the children of the opening next to it."
 }

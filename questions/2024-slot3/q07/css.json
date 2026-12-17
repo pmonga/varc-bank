@@ -5,12 +5,12 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "The text says the tradwife, by living the dream literally, reminds us how much of our own lives is pretence, and so leaves others feeling cheated."
+    "in_our_words": "The text says the tradwife, by living the dream literally, reminds us how much of our lives is pretence, and by doing it on purpose she outrages others and leaves them feeling cheated."
   },
-  "entry_point": "The line about our lives being made of artifice and play: it is the point the text builds to.",
+  "entry_point": "The two turns of the text: the reminder of artifice, then the trollish game that outrages.",
   "ways": [
     "find the point it builds to",
-    "strike the additions"
+    "strike the gaps and the additions"
   ],
   "traps": [
     {
@@ -22,15 +22,15 @@
       "why_tempting": "The troll line makes mockery seem stated, and its first half is right."
     },
     {
-      "choice": "3",
-      "why_tempting": "Her outrage of people looks like a challenge to norms."
+      "choice": "4",
+      "why_tempting": "It holds the reveal, the line the text builds to, and makes no claim on her aims; our first solve chose it."
     }
   ],
   "measures": {
     "steps": 3,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "2",
+      "choice": "4",
       "closeness": "very near"
     }
   }

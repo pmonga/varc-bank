@@ -1,12 +1,12 @@
 {
-  "answer": "1",
+  "answer": "2",
   "ways": [
     {
-      "name": "read the line and the one after",
+      "name": "read the line against what follows",
       "steps": [
-        "The line says that in the early days a film was felt to be as good as lost once its cinema run ended.",
-        "So audiences of that time expected the loss and lived with it; the 'at least' sets this against today's anger at loss.",
-        "Choice 1 says people then were readier to accept losing access: choice 1."
+        "The line says that, in the early days, a film was felt to be gone once its run at the local cinema ended.",
+        "Its words back then set that past against now, and the next sentence gives now: studios that stress the depth of their catalogues.",
+        "So the line suggests that films are now expected to outlast the cinema run; choice 2 says this, and its reason is only the line's own definition turned round: choice 2."
       ],
       "skills": [
         "S-locate-and-read",
@@ -20,9 +20,10 @@
     {
       "name": "strike out by faults",
       "steps": [
-        "Choice 3 says preservation technology has made films last; the passage argues the opposite.",
-        "Choice 4 says studios have no reason to remove films; the passage gives their reason, next quarter's numbers.",
-        "Choice 2 speaks of today and adds a cause; choice 1 is what the line itself suggests."
+        "Choice 3 says better technology for making and keeping films has made them last; the passage argues that digital forms are no safer.",
+        "Choice 4 says studios have no reason to cut access; the passage gives their reason, next quarter's numbers.",
+        "Choice 1 says people then were more accepting; the line tells what the medium was, not how patient people were, and draws no comparison of moods.",
+        "Choice 2 is left."
       ],
       "skills": [
         "S-eliminate",
@@ -35,8 +36,8 @@
   ],
   "wrong": [
     {
-      "choice": "2",
-      "why_wrong": "It speaks of today and adds a cause the line does not give; the line is about the past's expectation."
+      "choice": "1",
+      "why_wrong": "Our first answer. It turns the line's account of what cinema was into a claim about people's patience, and compares moods across a century; the line does neither."
     },
     {
       "choice": "3",
@@ -47,7 +48,7 @@
       "why_wrong": "The passage names the studios' reason for removing films, so it does not suggest there is none."
     }
   ],
-  "check": "Choice 1 fits the line's sense of loss as normal then, and the 'at least', which grants the past an excuse the present lacks.",
+  "check": "Choice 2 holds the turn that back then makes toward today, which the next sentence fills in, and its reason is the line's definition of ephemerality reversed.",
   "sure": "not sure",
-  "doubt": "The rival is 2. The words 'at least' set then against now, and the next sentence shows studios boasting of their catalogues, so a reader may take the line to suggest that today people expect films to last, as choice 2 says. Our answer rests on the line itself speaking of then: a film was felt to be gone once it left the cinema, so audiences expected and so accepted the loss; choice 2 also adds a reason (films are no longer tied to the cinema run) that the line does not give."
+  "doubt": "Our first answer was 1. Its case: the line speaks of how people felt then (the sense that a film was gone), and at least grants the past an excuse, so audiences of that time expected the loss and so lived with it. It is weaker because the line describes the medium, not a degree of acceptance, while its back then points to a today that the next sentence describes."
 }

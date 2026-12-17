@@ -3,12 +3,14 @@
   "kind": "inference",
   "rests_on": {
     "paragraphs": [
+      2,
       3,
-      5
+      5,
+      6
     ],
-    "in_our_words": "The third paragraph gives spices roles in keeping meat and in medicine by humours; the fifth ties price to believed scarcity; nothing speaks of cooking changing."
+    "in_our_words": "Paragraph 3 gives three uses behind the demand: keeping meat, medicine and cooking. Paragraphs 2 and 5 keep supply and price apart from that demand; paragraph 6 shows the taste lasting."
   },
-  "entry_point": "The turned stem, then the reasons for demand in paragraph 3.",
+  "entry_point": "The turned stem, then the uses for spices in paragraph 3.",
   "ways": [
     "find a ground for each cause",
     "strike out the grounded ones"
@@ -19,20 +21,20 @@
       "why_tempting": "The passage plays down the spoiled-meat story, so cold storage may seem beside the point."
     },
     {
-      "choice": "2",
-      "why_tempting": "The passage does not speak of supply rising."
-    },
-    {
       "choice": "3",
       "why_tempting": "The medicine of humours is never said to have changed."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A change in cooking seems not to be raised until the line on recipes and sauces in paragraph 3 is read; our first solve chose it."
     }
   ],
   "measures": {
-    "steps": 5,
+    "steps": 3,
     "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": "1",
-      "closeness": "very near"
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

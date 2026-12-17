@@ -5,9 +5,9 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "The paragraph names the photo, then describes the scene, then gives its title and nickname; the sentence is the overview that follows the naming."
+    "in_our_words": "The paragraph names the photo, describes the scene, then gives its title and nickname; the sentence sums up what the picture caught, so it closes the scene before the title."
   },
-  "entry_point": "The words 'the picture' in the sentence, which need the photo already named.",
+  "entry_point": "The pronoun them in the sentence after gap 1, which needs the children of the opening next to it.",
   "ways": [
     "find what the sentence needs",
     "test each gap"
@@ -18,8 +18,8 @@
       "why_tempting": "The end of a paragraph often holds a summing-up line."
     },
     {
-      "choice": "3",
-      "why_tempting": "The soldiers just before it make war's violence seem a fit."
+      "choice": "2",
+      "why_tempting": "Right after the photo is named, an overview of date and place seems to fit; our first solve chose it."
     },
     {
       "choice": "4",
@@ -27,10 +27,10 @@
     }
   ],
   "measures": {
-    "steps": 3,
+    "steps": 4,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "1",
+      "choice": "2",
       "closeness": "near"
     }
   }

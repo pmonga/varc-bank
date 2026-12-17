@@ -5,17 +5,17 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "The pointing word of sentence 5 ties it to sentence 1; sentences 3 and 4 both speak of approval for people; sentence 2 turns to funding."
+    "in_our_words": "The pointing word of 5 ties it to 1; 2 takes up the promise 5 ends on; 3 gives where approval stands; 4 alone turns to a former government's plan."
   },
-  "entry_point": "The pointing word that opens sentence 5.",
+  "entry_point": "The pointing word that opens 5, then the promise it ends on.",
   "ways": [
     "build the paragraph by its links",
     "find the thread and test each sentence"
   ],
   "traps": [
     {
-      "choice": "4",
-      "why_tempting": "It brings in a past government, which may seem a side note."
+      "choice": "2",
+      "why_tempting": "It alone turns from approval to funding, so it looks off the thread; our first solve chose it."
     },
     {
       "choice": "3",
@@ -27,10 +27,10 @@
     }
   ],
   "measures": {
-    "steps": 3,
+    "steps": 4,
     "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": "4",
+      "choice": "2",
       "closeness": "near"
     }
   }

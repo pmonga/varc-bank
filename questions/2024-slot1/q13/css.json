@@ -5,21 +5,21 @@
     "paragraphs": [
       5
     ],
-    "in_our_words": "The last paragraph says early films were felt to vanish after their run, and contrasts that with studios today who prize catalogues yet cut access."
+    "in_our_words": "The last paragraph says early films were felt to vanish after their run, and sets that against today's studios, who prize their catalogues; the line's turn points to what is expected now."
   },
-  "entry_point": "The words 'back then' and 'at least' in the quoted line.",
+  "entry_point": "The words back then: they set the past against a present the line implies.",
   "ways": [
-    "read the line and the one after",
+    "read the line against what follows",
     "strike out by faults"
   ],
   "traps": [
     {
-      "choice": "2",
-      "why_tempting": "It draws on the contrast with today that the paragraph sets up."
+      "choice": "1",
+      "why_tempting": "It stays with the past the line speaks of, and expecting a loss seems close to accepting it; our first solve chose it."
     },
     {
       "choice": "3",
-      "why_tempting": "It sounds like a sensible reading of 'no longer ephemeral'."
+      "why_tempting": "It sounds like a sensible reading of no longer ephemeral."
     },
     {
       "choice": "4",
@@ -30,7 +30,7 @@
     "steps": 3,
     "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": "2",
+      "choice": "1",
       "closeness": "very near"
     }
   }
