@@ -58,8 +58,8 @@ How paths are written: fields joined by `.`; `[]` for each item of a list (`ways
 - `slot`: whole number. The slot (1, 2 or 3).
 - `number`: whole number. The question's number in its paper's VARC section, from 1.
 - `answer_form`: string, closed: `choice` (531) or `typed` (111). A typed question has no choices: the student types digits.
-- `direction`: string or null. A line of the paper's directions set apart from the question's words (6 set, 636 null).
-- `text`: string. The question's words, as the paper gave them; for a typed question, with its numbered sentences in it. Never empty.
+- `direction`: string or null. A line of the paper's directions set apart from the question's words (6 set, 636 null). Of the 204 questions that stand alone, only 6 have it set, all in 2019 slot 2 (`2019-s2-q17` to `q19`, orders; `2019-s2-q30` to `q32`, summaries); the other 198 have it null, and their direction line is inside `text` (below). A question tied to a passage has it null too: its direction line, where the paper gave one, is the passage's `direction` (section 5). So a reader never looks for a lone question's direction anywhere else.
+- `text`: string. The question's words, as the paper gave them; for a typed question, with its numbered sentences in it. Never empty. **What a reader meets in it:** in all 198 questions that stand alone with `direction` null, the paper's direction line sits at the head of `text`, inside it, not set apart (by kind: 63 summaries, 27 where a sentence is placed, 60 orders, 48 where a sentence does not belong). The rest of the question's matter is in `text` too: for a summary, the short passage to be summed up; for placing a sentence, the sentence and the paragraph; for a typed question, its sentences. So `text` is shown whole, as it is. In the 6 with `direction` set, `text` starts after the line. Moving the line out of `text` would change the record's shape, which is the planning chat's to decide; it is not done.
 - `choices`: list. Empty for a typed question; four for every choice question in the bank.
 - `choices[].id`: string. The choice's number by its place: `"1"`, `"2"`, `"3"`, `"4"`, in that order. Our answer and the key name a choice by this id.
 - `choices[].text`: string. The choice's words, as the paper gave them.
@@ -91,7 +91,7 @@ How paths are written: fields joined by `.`; `[]` for each item of a list (`ways
 - `asks`: string. What the question asks, in our words.
 - `kind`: string, closed: one of the kinds in `records.ts` (counts in section 6). An RC kind for RC, a VA kind for VA.
 - `rests_on`: object. Where the answer rests.
-- `rests_on.paragraphs`: list of whole numbers. The passage's paragraph numbers, from 1, as in `passage.json`'s `paragraphs` (paragraph 1 is that list's first item; the direction line is not a paragraph). Never empty. For a question that stands alone, all 204 hold `[1]`: the question's own words taken as one.
+- `rests_on.paragraphs`: list of whole numbers. The passage's paragraph numbers, from 1, as in `passage.json`'s `paragraphs` (paragraph 1 is that list's first item; the direction line is not a paragraph). Never empty. For a question that stands alone, all 204 hold `[1]`: the question's own words taken as one. This stands: the planning chat ruled it on 17 Dec (a question that stands alone pointing at paragraph 1 of its own text is fine).
 - `rests_on.in_our_words`: string. Where and what, said in our words, never copied.
 - `entry_point`: string. Where a reader should start.
 - `ways`: list of strings. The names of `solution.json`'s ways, the same, in the same order.
@@ -260,6 +260,6 @@ The first and second blind solves compared, on the day it was written. Not kept 
 ## 8. What is not settled yet
 
 - **The lists** (kinds, skills, knowledge, modules) are a proposal until the planning chat decides (note 0086: `study/kinds.md`, `study/modules.md`, `study/lists-proposal.md`). Their ids may change: the proposal drops `complete-paragraph`, turns one skill into a habit, merges three skills into one and drops one knowledge entry. The records will be mended to match in a later note; a reader should take the ids from the files, not from this page.
-- **The shape of the records** is the supervisor's proposal (`records.ts`); a draft until the planning chat decides.
+- **The shape of the records** (`records.ts`) is not open: it stands. The planning chat decided it on the owner's behalf on 17 Dec, after the sample paper ("the shape of the records: keep it"); the owner may change it. The lists above are still a proposal, as said.
 - **What a student is shown,** and **whether a passage may be shown word for word**: open (section 1).
 - **76 records are "solved", not settled:** 7 with no key, 30 where the key differs, 39 re-solved after the key that now agree. Each waits for a person.
