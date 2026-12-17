@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "the core, nothing added",
+      "steps": [
+        "The passage: intuition is the brain's quick pattern finding, signalled by body chemistry, drawing on a store of past experience; so it rests on data.",
+        "4 says this: neurochemical signals from pattern finding that draw on a rich store of experience.",
+        "Choose 4."
+      ],
+      "skills": [
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "1 overstates with infinitely and makes big data rational thought.",
+        "2 adds that decisions on intuition are better.",
+        "3 says intuition may not be tied to data, against the passage.",
+        "Choose 4."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It overstates and twists: big data is not called rational thought, and no infinite gap is claimed."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It adds a verdict that intuitive decisions are better, which is not said."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It says intuition may not rest on data, the opposite of the passage's point."
+    }
+  ],
+  "check": "4 keeps pattern finding, the body signals and the store of experience, and adds nothing.",
+  "sure": "sure",
   "doubt": null
 }

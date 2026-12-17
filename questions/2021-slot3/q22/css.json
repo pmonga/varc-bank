@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The one statement that is not a valid inference.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "The second paragraph on language and the gathering of fields; the third on the dates of the new topics; the fourth on the term giving a feeling of progress."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Turn the stem; look for a cause the passage never names.",
+  "ways": [
+    "turn the stem, test each",
+    "look for the outside cause"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is a strong counterfactual."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "First is a strong word and the passage hedges."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It sounds like a restatement, which a reader of EXCEPT may doubt."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 5,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "very near"
     }
   }
 }

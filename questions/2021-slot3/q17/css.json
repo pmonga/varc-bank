@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The most direct extension of the passage's argument.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      5
+    ],
+    "in_our_words": "The second and fifth paragraphs hope tiny soft robots will one day move through our bodies to heal."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The writer's stated hope about robots in the body.",
+  "ways": [
+    "carry the stated hope forward",
+    "strike out the comic and the unsupported"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Sentinels and mutation echo the opening."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Magnetic fields are used to steer tiny robots in the last paragraph."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "One-centimetre blobs are in the passage."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "far"
     }
   }
 }

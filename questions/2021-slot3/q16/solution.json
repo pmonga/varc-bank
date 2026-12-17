@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "turn the stem, find the clash",
+      "steps": [
+        "Restate: a statement whose falseness backs the passage is one the passage denies.",
+        "1, 2 and 3 agree with the passage, so their being false would cut against it.",
+        "4 says such robots will turn people into machines; the passage says they will not. Choose 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "go to the denial",
+      "steps": [
+        "The second paragraph denies that the new robots will invade and convert us.",
+        "4 is that very claim. If it is false, the passage stands. Choose 4."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage looks forward to such robots; if it were false, the passage would weaken."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The third paragraph says this of the gel drop; its falseness would go against the passage."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The fourth paragraph says this; its falseness would go against the passage."
+    }
+  ],
+  "check": "Of the four, only 4 is a claim the passage rejects; so only its denial agrees with the passage.",
+  "sure": "sure",
   "doubt": null
 }

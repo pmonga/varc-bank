@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The argument the passage does not make.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      3,
+      4
+    ],
+    "in_our_words": "The third paragraph says a wasteful old clock is not more precise than an atomic one; the other claims are in the first and fourth."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Each choice names a paragraph; check the one that compares two clocks.",
+  "ways": [
+    "check each against the text",
+    "spot the overstatement"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is hedged, and a reader may not recall the untested clocks."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Price sounds like a metaphor the reader may doubt is the author's."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It comes in a quote late in the passage and may be missed."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 5,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "far"
     }
   }
 }

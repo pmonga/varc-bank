@@ -1,0 +1,5 @@
+{
+  "q01": {"pairs": [["2", "3"], ["3", "1"]], "first": "2", "way": "pairs by pointing words"},
+  "q14": {"pairs": [["3", "2"], ["1", "4"]], "first": "3", "way": "opener and two pairs"},
+  "q24": {"pairs": [["3", "4"], ["1", "2"], ["4", "1"]], "first": "3", "way": "two blocks, then the opener"}
+}

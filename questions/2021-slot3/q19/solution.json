@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "frame and body",
+      "steps": [
+        "The passage says the idea of the unconscious grew in the period and gathered many fields under one term, and closes on how a new term pulls loose thoughts together.",
+        "3 names this gathering under one term.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out the parts",
+      "steps": [
+        "1 makes it a discovery about the mind; the passage treats it as a notion that formed.",
+        "2 is the second paragraph's first point only.",
+        "4 narrows it to one of the many fields listed.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage tracks how a concept was formed and named, not a finding about the mind."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The growth of vocabulary is one step, not the whole."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Psychical research is one of many fields drawn in."
+    }
+  ],
+  "check": "The second and fourth paragraphs both say new terms drew scattered matters together; 3 is that.",
+  "sure": "sure",
   "doubt": null
 }

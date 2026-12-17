@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the passage is about.",
+  "kind": "main-idea",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      4
+    ],
+    "in_our_words": "The second paragraph says the new idea drew many fields together; the fourth gives the pattern of a term gathering loose thoughts, with Hartmann's case."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The fourth paragraph's general claim about a novel term.",
+  "ways": [
+    "frame and body",
+    "strike out the parts"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The unconscious is the topic word, and discovery sounds like history."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It restates a line of the second paragraph."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Psychical research is named twice."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

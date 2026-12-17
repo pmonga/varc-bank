@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The reviewer's own stance on the book.",
+  "kind": "author-agrees",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "The last paragraph: a worry about determinism and racism is answered by the deep sameness of all languages."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The last paragraph, where the reviewer speaks for the book.",
+  "ways": [
+    "go to the close",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It echoes a view the passage names."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The voice apparatus is mentioned."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Racism and determinism are named in the passage."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "far"
     }
   }
 }

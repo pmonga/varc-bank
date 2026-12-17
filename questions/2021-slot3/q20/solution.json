@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find cause and effect",
+      "steps": [
+        "In the sentence the cause is richer literary and intellectual language; the effect is a changed sense of old phrases.",
+        "4 keeps that cause and that effect.",
+        "Choose 4."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "2 says the old phrases were enriched; the sentence says their sense changed.",
+        "3 turns the cause round.",
+        "So all-of-these fails too. Choose 4."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Choices 2 and 3 do not keep the sense, so not all hold."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It says the phrases were enriched; the sentence says the understanding of them was altered."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It reverses the cause: the old phrases did not alter the new language."
+    }
+  ],
+  "check": "Only 4 keeps who acts on whom and what changed.",
+  "sure": "sure",
   "doubt": null
 }

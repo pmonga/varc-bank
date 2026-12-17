@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "turn the stem, test each",
+      "steps": [
+        "Restate: find the one claim about the book that the passage does not support.",
+        "1 holds: the book carries Chomsky's findings to lay readers.",
+        "2 holds: it says where it differs.",
+        "4 holds: Chomsky is hard to read, the book witty.",
+        "3 fails: the listed fields are brain science, child psychology and speech therapy; behavioural scholars are set as likely critics. Choose 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "look for the near name",
+      "steps": [
+        "The fields drawn on are named in the first paragraph.",
+        "Behavioural psychology appears only later, among those who may object.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The first paragraph says the book brings Chomsky's findings to everyone."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The first paragraph says the book marks where it disagrees."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Chomsky's prose is called opaque and the book witty, so the styles differ."
+    }
+  ],
+  "check": "Behavioural psychology is named only on the side of the critics; the listed sources are other fields.",
+  "sure": "sure",
   "doubt": null
 }

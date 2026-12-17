@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "3",
+  "ways": [
+    {
+      "name": "turn the stem, test each",
+      "steps": [
+        "Restate: find the one claim the passage does not support.",
+        "1 fits: the second paragraph links growing vocabulary to changed understanding.",
+        "4 fits: the second paragraph says the idea drew unrelated practices together.",
+        "2 has some ground: the third paragraph puts the start of medical talk of genius and madness near the end of the eighteenth century.",
+        "3 invents a field of anaesthesiology as the cause of knowledge; anaesthesia is only a puzzle in a list, and the last paragraph calls the gain a feeling. Choose 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "look for the outside cause",
+      "steps": [
+        "A choice that gives a cause the passage never names is the likely odd one.",
+        "3 credits a new field with the new knowledge; nothing says so.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The second paragraph says richer language changed the sense of old terms about the mind."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The third paragraph dates such talk to just before 1790, at the close of the eighteenth century."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The second paragraph says the new idea gathered unrelated practices together."
+    }
+  ],
+  "check": "3 rests on a field the passage never says was founded and a gain the last paragraph doubts; the others have a line behind them.",
+  "sure": "not sure",
+  "doubt": "Rival: choice 2. The case for it: the third paragraph says only that few if any spoke of this link in medical terms before 1790; it does not say who first saw it, and first and thinkers in general go beyond medical talk."
 }

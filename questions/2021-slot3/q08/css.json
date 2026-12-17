@@ -1,19 +1,41 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The sentence that does not belong with the other four.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences show elite Chinese business schools becoming distinct in teaching and careers; one is about Western schools' double degrees."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The opener's two promised points: what is taught and the career lift.",
+  "ways": [
+    "build the paragraph, find the spare",
+    "whose subject is it"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It opens on they, which may seem to lack a referent."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It is the most general and may look like a stray comment."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is short and about students, not schools."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "It turns to firms and hiring, which looks like a new topic."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

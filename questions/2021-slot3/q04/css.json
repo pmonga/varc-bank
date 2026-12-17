@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why the researcher uses the car and fuel comparison.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "The third paragraph: the finding is a ceiling, so heaping on entropy does not raise accuracy; the fuel comparison illustrates that."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The sentence just before the example, which states the limit.",
+  "ways": [
+    "read the lines around the example",
+    "strike out the off-point choices"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It uses the car and time, words close to the topic."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It names both kinds of clock from the same paragraph."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It chains fuel, heat and entropy, sounding scientific."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

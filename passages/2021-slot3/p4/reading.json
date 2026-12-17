@@ -1,6 +1,31 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "How the idea of the unconscious took shape between the eighteenth and nineteenth centuries by drawing many lines of thought under one term.",
+  "kind_of_writing": "History of ideas, academic and dense.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "States the thesis: the unconscious was a new idea of the period, growing out of loose language until it was fixed in medical psychology and psychoanalysis."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Says the vocabulary of mind grew and old words shifted, and that the new idea pulled in many unrelated fields and practices, listed at length."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Dates most of those practices and fields to the turn of the eighteenth and nineteenth centuries, with an example of a topic that was new then."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Gives the general pattern, a new term gathers scattered thoughts and seems a step forward, and applies it to Hartmann's term, which failed by being stretched to cover everything."
+    }
+  ],
+  "tone": "Scholarly and neutral, with a critical close on Hartmann."
 }

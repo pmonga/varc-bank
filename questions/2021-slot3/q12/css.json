@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The one claim about the book that cannot be inferred.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      4
+    ],
+    "in_our_words": "The first paragraph lists the fields the book draws on and its style; the last puts behavioural psychologists among likely critics."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Match each choice to the first paragraph's account of the book.",
+  "ways": [
+    "turn the stem, test each",
+    "look for the near name"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Extensively may seem too strong."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Certain grounds is not spelled out at that point."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Style is not compared in so many words."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 5,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "far"
     }
   }
 }

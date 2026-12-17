@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the lines around the example",
+      "steps": [
+        "The example follows the point that the link is a limit, so more entropy does not mean more accuracy.",
+        "Fuel maps to entropy, speed to accuracy: more fuel need not mean more speed.",
+        "1 says exactly this, one direction holding and not the other. Choose 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-figurative-language"
+      ]
+    },
+    {
+      "name": "strike out the off-point choices",
+      "steps": [
+        "2 is about time saved, not entropy.",
+        "3 is about measuring a car's speed with clocks, which the example never does.",
+        "4 makes speed and fuel grow together, the very reading the example warns against.",
+        "Choose 1."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It talks of saving time, which has nothing to do with the limit the example shows."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It turns the comparison into a measuring task that the passage never sets."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It says more of one brings more of the other, the reverse of the point."
+    }
+  ],
+  "check": "The paragraph's own lead-in says a clock with the most entropy is not the most accurate; 1 is that point in the car's terms.",
+  "sure": "sure",
   "doubt": null
 }

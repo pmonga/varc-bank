@@ -1,19 +1,33 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on museums returning colonial objects.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Sentence 3 sets the problem; 2 explains it with this; 1 names the legal obstacle; 4 overrides it."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The pointing word that opens sentence 2 and the hurdle phrase that opens 4.",
+  "ways": [
+    "opener and two pairs",
+    "issue, cause, obstacle, outcome"
+  ],
+  "traps": [
+    {
+      "choice": "3241",
+      "why_tempting": "The policy move of 4 can seem a direct reply to pressure in 2."
+    },
+    {
+      "choice": "1432",
+      "why_tempting": "Sentence 1 sounds like a general statement that could open."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3241",
+      "closeness": "far"
     }
   }
 }

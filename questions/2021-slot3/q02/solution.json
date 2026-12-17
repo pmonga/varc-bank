@@ -1,8 +1,56 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "turn the stem, then test each",
+      "steps": [
+        "Restate: find the one choice the passage does support.",
+        "1 swaps the tested link: what is untested for atomic clocks is the tie of accuracy to entropy, not the direction of time.",
+        "3 runs the limit backwards: the passage says less entropy is not tied to less accuracy, and calls the grandfather clock wasteful.",
+        "4 reverses cause: the current drives the membrane; the membrane makes no current.",
+        "2 follows: clocks in quantum machines must be very accurate, and more accuracy costs more heat. Choose 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "carry the finding to a new case",
+      "steps": [
+        "The finding: higher accuracy has a floor of heat and entropy.",
+        "The last paragraph names quantum computers as places where accuracy matters most.",
+        "So their clocks should cost more heat. Only 2 says this. Choose 2."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The untested matter for atomic clocks is the accuracy and entropy link, not the arrow of time."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It reads the limit backwards; the passage denies that entropy and accuracy move together both ways, and calls the old clock inefficient."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The current drives the membrane; nothing says the membrane makes current."
+    }
+  ],
+  "check": "Choice 2 needs only the main finding plus the stated use in quantum devices; each other choice misstates a detail.",
+  "sure": "sure",
   "doubt": null
 }

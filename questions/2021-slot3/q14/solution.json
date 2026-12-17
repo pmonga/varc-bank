@@ -1,8 +1,50 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3214",
+  "ways": [
+    {
+      "name": "opener and two pairs",
+      "steps": [
+        "Sentence 3 opens: European museums wrestle with their colonial past and some begin returning objects.",
+        "Sentence 2 begins with this, pointing to the returns in 3, and gives the cause, pressure from countries like Nigeria: pair 3-2.",
+        "Sentence 4 begins by setting aside legal hurdles, which 1 names: pair 1-4.",
+        "With 3 first and 3-2 together, the block 1-4 follows. The order is 3214."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "issue, cause, obstacle, outcome",
+      "steps": [
+        "Set the story: the problem, why it arises, what stands in the way, what is done anyway.",
+        "Problem is 3, cause is 2, obstacle is 1, outcome is 4.",
+        "The order is 3214."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-order-sentences"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1432",
+      "why_wrong": "Sentence 2's this would point to the museums of 3 coming after it, not before."
+    },
+    {
+      "choice": "3241",
+      "why_wrong": "Sentence 4 sets aside legal hurdles before 1 has named any."
+    }
+  ],
+  "check": "Both pointing links hold and the story runs from problem to resolution.",
+  "sure": "sure",
   "doubt": null
 }

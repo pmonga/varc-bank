@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "name the core in three words",
+      "steps": [
+        "Say what the passage is about: the cost in entropy of keeping time accurately.",
+        "The three ideas are time-keeping, accuracy and entropy.",
+        "3 names those three. Choose 3."
+      ],
+      "skills": [
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out sets with details",
+      "steps": [
+        "1 has current and quantum effects, side details.",
+        "2 has the membrane's material and the old clock, details.",
+        "4 has the membrane and the arrow of time, details beside one key word.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Current and quantum effects are parts of the set-up and a closing aside, not the topic."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The material and the old clock are details; energy is only near the core."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Only entropy is central; the membrane and the arrow of time are a detail and a side link."
+    }
+  ],
+  "check": "Every paragraph turns on accuracy against entropy in timekeeping; each other set gets two of three words from details.",
+  "sure": "sure",
   "doubt": null
 }

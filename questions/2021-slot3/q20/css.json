@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The closest restatement of a sentence of the second paragraph.",
+  "kind": "meaning-in-context",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "The second paragraph's second sentence: richer language changed how old phrases were understood."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Name the cause and the effect in the sentence.",
+  "ways": [
+    "find cause and effect",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "All-of-these lures a reader who finds something in each."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It keeps the words enriched and the old phrases."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It uses every term, with the direction flipped."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one sentence",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

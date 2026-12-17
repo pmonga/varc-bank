@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "two sides, both kept",
+      "steps": [
+        "The passage gives two views: prizing work has led to empty busy jobs; hard work has brought wealth, health, schooling and labour-saving tools.",
+        "A summary must keep both sides without adding.",
+        "4 keeps both: empty work and endless activity, and benefits from wealth and invention. Choose 4."
+      ],
+      "skills": [
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "1 keeps only the positive side.",
+        "2 adds advice about leisure the passage does not give.",
+        "3 says work led to more idleness, a reversal.",
+        "Choose 4."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It keeps one side and drops the critique of meaningless work."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It adds a call to keep idle time, which the passage never makes."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It says hard work brought more idleness, the opposite of what is said."
+    }
+  ],
+  "check": "Only 4 holds both the cost and the gain in the passage's own balance.",
+  "sure": "sure",
   "doubt": null
 }

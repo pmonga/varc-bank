@@ -1,8 +1,58 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "build the paragraph, find the spare",
+      "steps": [
+        "Sentence 3 opens: gender imbalance in tech matters because tools carry their makers' values.",
+        "Sentence 5 follows: tools that reflect one male view will not fit varied users.",
+        "Sentence 1 gives an example, an online encyclopaedia written mostly by men; 2 closes on the wider harm of a narrow view.",
+        "Sentence 4 turns to the structure of work and employment and the limits of fixing workplace numbers; none of the others needs it. Choose 4."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "name the topic, test each",
+      "steps": [
+        "The common topic: men's views built into technology and what that costs society.",
+        "Sentences 1, 2, 3 and 5 each speak of design, content or views.",
+        "Sentence 4 speaks of jobs and the labour system. Choose 4."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-odd-sentence"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It is the example the paragraph needs of a tool skewed by who builds it."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It closes the line on why diversity of views matters."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It opens the paragraph and sets its topic."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It carries the claim of 3 forward to new technologies."
+    }
+  ],
+  "check": "Sentences 3, 5, 1, 2 read as one line on biased design; 4 is about employment structure and has no link to them.",
+  "sure": "sure",
   "doubt": null
 }

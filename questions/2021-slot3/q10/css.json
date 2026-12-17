@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The statement about the instinct that the passage does not support.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "The third paragraph denies chimps any capacity for language; the second and third give the brain finding and the reproductive edge."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Two choices contradict each other; settle which.",
+  "ways": [
+    "turn the stem, test each",
+    "spot the clash of two choices"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Acceptance is not said in so many words."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Evolution is Pinker's addition and may seem not about the instinct."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A careless reader of EXCEPT may take the true one."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 5,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

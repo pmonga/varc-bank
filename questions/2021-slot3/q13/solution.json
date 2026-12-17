@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "two halves, both kept",
+      "steps": [
+        "The passage: most Brazilians feel better off, with rising incomes and less inequality; yet the poor pay most in tax and get least back.",
+        "3 keeps both: people feel they gained; the poor are still treated unfairly by the state.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "1 says inequality is rising; the passage says it is falling.",
+        "2 forecasts collapse; the passage forecasts nothing.",
+        "4 says people are misled; the passage says incomes really rose.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It speaks of rising inequality and coming trouble, against the passage's falling inequality."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It adds a forecast that the economy will be shaken, which the passage does not make."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It calls the people's view a delusion, though the passage backs their gains."
+    }
+  ],
+  "check": "Only 3 keeps the felt gains and the unfair tax and service gap without adding a forecast.",
+  "sure": "sure",
   "doubt": null
 }
