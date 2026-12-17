@@ -1,0 +1,30 @@
+{
+  "id": "2022-s2-q24",
+  "year": 2022,
+  "slot": 2,
+  "number": 24,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements, if true, would weaken the author’s claim that humans are musicking creatures?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Nonmusical capacities are of far greater consequence to human survival than the capacity for music."
+    },
+    {
+      "id": "2",
+      "text": "From a cognitive and psychological vantage, musicking arises from unconscious dispositions, not conscious ones."
+    },
+    {
+      "id": "3",
+      "text": "As musicking is neither language-like nor symbol-like, it is a much older form of expression."
+    },
+    {
+      "id": "4",
+      "text": "Musical capacities are primarily socio-cultural, which explains the wide diversity of musical forms."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s2-p4",
+  "from": "past_papers/read/cracku/2022/slot2/varc/q024.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2022-s2-q22",
+  "year": 2022,
+  "slot": 2,
+  "number": 22,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "“Think beyond all the qualifications that might trail after this bald statement . . .” In the context of the passage, what is the author trying to communicate in this quoted extract?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "A bald statement is one that is trailed by a series of qualifying clarifications and caveats."
+    },
+    {
+      "id": "2",
+      "text": "A bald statement is one that requires no qualifications to infer its meaning."
+    },
+    {
+      "id": "3",
+      "text": "Although there may be many caveats and other considerations, the statement is essentially true."
+    },
+    {
+      "id": "4",
+      "text": "Thinking beyond qualifications allows us to give free reign to musical expressions."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s2-p4",
+  "from": "past_papers/read/cracku/2022/slot2/varc/q022.json"
+}

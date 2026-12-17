@@ -1,0 +1,52 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "pick the set that covers each paragraph",
+      "steps": [
+        "The passage runs: humans make music (musicking), it marks modern humans, it overlaps with language, humans make symbols too, and modernity emerged slowly.",
+        "Choice 3 names humans, musicking, language capacities, symbol-making and modern humanity, one for each part.",
+        "Choose 3."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out sets with stray or missing terms",
+      "steps": [
+        "1 holds 'antique', a passing word, and the narrow 'cognitive psychology'.",
+        "2 leaves out musicking, the passage's key word.",
+        "4 holds a passing phrase and a name used once.",
+        "3 stands. Choose 3."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It holds a passing word and a narrow field name, so it is not the passage's key terms."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It leaves out musicking, the one term the whole passage is about."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It holds a phrase and a name each used only once."
+    }
+  ],
+  "check": "Each term of choice 3 maps to a paragraph's main point; each other set has a stray term or misses musicking.",
+  "sure": "sure",
+  "doubt": null
+}

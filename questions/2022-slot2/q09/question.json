@@ -1,0 +1,30 @@
+{
+  "id": "2022-s2-q09",
+  "year": 2022,
+  "slot": 2,
+  "number": 9,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nToday, many of the debates about behavioural control in the age of big data echo Cold War-era anxieties about brainwashing, insidious manipulation and repression in the ‘technological society’. In his book Psychopolitics, Han warns of the sophisticated use of targeted online content, enabling ‘influence to take place on a pre-reflexive level’. On our current trajectory, “freedom will prove to have been merely an interlude.” The fear is that the digital age has not liberated us but exposed us, by offering up our private lives to machine-learning algorithms that can process masses of personal and behavioural data. In a world of influencers and digital entrepreneurs, it’s not easy to imagine the resurgence of a culture engendered through disconnect and disaffiliation, but concerns over the threat of online targeting, polarisation and big data have inspired recent polemics about the need to rediscover solitude and disconnect.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Rather than freeing us, digital technology is enslaving us by collecting personal information and influencing our online behaviour."
+    },
+    {
+      "id": "2",
+      "text": "With big data making personal information freely available, the debate on the nature of freedom and the need for privacy has resurfaced."
+    },
+    {
+      "id": "3",
+      "text": "The role of technology in influencing public behaviour is reminiscent of the manner in which behaviour was manipulated during the Cold War."
+    },
+    {
+      "id": "4",
+      "text": "The notion of freedom and privacy is at stake in a world where artificial intelligence is capable of influencing behaviour through data gathered online."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2022/slot2/varc/q009.json"
+}

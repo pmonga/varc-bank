@@ -1,0 +1,52 @@
+{
+  "answer": "2143",
+  "ways": [
+    {
+      "name": "opener, then the pairs",
+      "steps": [
+        "2 opens: it sets the common talk of cutting emissions against the many causes of loss of species.",
+        "1 lists those many causes and says no single technical fix will do.",
+        "4 draws the result with 'clearly': the answer must be political, and offers a steady-state economy.",
+        "3 says this would need new law, its 'this' pointing to the path of 4. Order 2143."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "fix the ending first",
+      "steps": [
+        "3 opens on 'this would require', so it must follow a proposal; only 4 makes one.",
+        "4 opens on 'clearly', a conclusion, so it follows the case of 1 and 2.",
+        "1 gives the instances of the diverse causes that 2 names, so 2 then 1.",
+        "Order 2143."
+      ],
+      "skills": [
+        "S-order-sentences"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2134",
+      "why_wrong": "It ends on the conclusion and leaves the law with nothing for its 'this' to point to."
+    },
+    {
+      "choice": "1243",
+      "why_wrong": "It opens on the list of instances before the claim they illustrate."
+    }
+  ],
+  "check": "Read 2143 through: claim, its instances, the conclusion and a proposal, what the proposal needs.",
+  "sure": "sure",
+  "doubt": null
+}

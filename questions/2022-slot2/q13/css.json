@@ -1,0 +1,37 @@
+{
+  "asks": "Which two descriptions the opening paragraph says overlap without matching.",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The opening sentence gives the field two descriptions, as a body of ideas and as social bodies; the next sentence says these overlap without matching, and the one after explains the overlap."
+  },
+  "entry_point": "The phrase 'the two' points back: read the sentence just before it.",
+  "ways": [
+    "read the sentence before",
+    "strike out the ones from elsewhere"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It holds the arena of thought, which really is one of the two descriptions."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "These are two terms of the paragraph that the author links."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "These two do overlap without matching, as the next sentence shows."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "very near"
+    }
+  }
+}

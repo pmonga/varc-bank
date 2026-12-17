@@ -1,0 +1,30 @@
+{
+  "id": "2022-s2-q12",
+  "year": 2022,
+  "slot": 2,
+  "number": 12,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following inferences from the passage are false, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "as concepts, “culture” and “tradition” have no analytical, explanatory or expository power, especially when they are treated in isolation."
+    },
+    {
+      "id": "2",
+      "text": "the institution of friendship cannot be found in the institution of joint-stock companies because the first is an informal institution, while the second is a formal one."
+    },
+    {
+      "id": "3",
+      "text": "institutions like the family, rituals, governance, economy, and the military are natural and cannot be consciously modified."
+    },
+    {
+      "id": "4",
+      "text": "“natural language” refers to that stage of language development where no conscious human intent is evident in the formation of language."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s2-p2",
+  "from": "past_papers/read/cracku/2022/slot2/varc/q012.json"
+}

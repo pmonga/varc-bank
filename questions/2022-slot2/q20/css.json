@@ -1,0 +1,37 @@
+{
+  "asks": "Where the sentence on a trend sped up in the pandemic fits in the paragraph on ghee.",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph tells how ghee fell from favour and is returning, gives a man's view that this is a return to basics, ties that to slow food, and then defines ghee."
+  },
+  "entry_point": "The 'he' at the end of the sentence: find where a man is first named.",
+  "ways": [
+    "find what 'this' and 'he' need",
+    "test each gap"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It follows the fall of ghee, and the pandemic could seem to begin the return."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It follows the return to ghee, which could be what 'this' means."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It follows the slow food line, which could also be what 'this' means."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

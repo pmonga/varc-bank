@@ -1,0 +1,30 @@
+{
+  "id": "2022-s2-q04",
+  "year": 2022,
+  "slot": 2,
+  "number": 4,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In this passage, the author is making the claim that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the objective of best solutions in engineering has shifted the focus of pedagogy from humanism and social obligations to technological perfection."
+    },
+    {
+      "id": "2",
+      "text": "engineering students today are taught to focus on objective technical outcomes, independent of the social dimensions of their work."
+    },
+    {
+      "id": "3",
+      "text": "engineering students today are trained to be non-subjective in their reasoning as this best enables them to develop much-needed universal solutions."
+    },
+    {
+      "id": "4",
+      "text": "technical-social dualism has emerged as a technique for engineering students to incorporate social considerations into their technical problem-solving processes."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s2-p1",
+  "from": "past_papers/read/cracku/2022/slot2/varc/q004.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2022-s2-q08",
+  "year": 2022,
+  "slot": 2,
+  "number": 8,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. From chemical pollutants in the environment to the damming of rivers to invasive species transported through global trade and travel, every environmental issue is different and there is no single tech solution that can solve this crisis.\n2. Discourse on the threat of environmental collapse revolves around cutting down emissions, but biodiversity loss and ecosystem collapse are caused by myriad and diverse reasons.\n3. This would require legislation that recognises the rights of future generations and other species that allows the judiciary to uphold a much higher standard of environmental protection than currently possible.\n4. Clearly, our environmental crisis requires large political solutions, not minor technological ones, so, instead of focusing on infinite growth, we could consider a path of stable-state economies, while preserving markets and healthy competition.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "From chemical pollutants in the environment to the damming of rivers to invasive species transported through global trade and travel, every environmental issue is different and there is no single tech solution that can solve this crisis."
+    },
+    {
+      "number": 2,
+      "text": "Discourse on the threat of environmental collapse revolves around cutting down emissions, but biodiversity loss and ecosystem collapse are caused by myriad and diverse reasons."
+    },
+    {
+      "number": 3,
+      "text": "This would require legislation that recognises the rights of future generations and other species that allows the judiciary to uphold a much higher standard of environmental protection than currently possible."
+    },
+    {
+      "number": 4,
+      "text": "Clearly, our environmental crisis requires large political solutions, not minor technological ones, so, instead of focusing on infinite growth, we could consider a path of stable-state economies, while preserving markets and healthy competition."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2022/slot2/varc/q008.json"
+}

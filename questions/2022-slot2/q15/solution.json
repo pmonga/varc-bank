@@ -1,0 +1,53 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "sort the animals by how they hide",
+      "steps": [
+        "Squids and cuttlefish are cephalopods and hide by the same cells, so they are close.",
+        "Polar bears are cited because their fur looks white the way leucophores do, a like means.",
+        "Sea snails are shelled molluscs; the passage gives them a shell, not a changing skin.",
+        "So they are the most unlike. Choose 1."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out those the passage likens",
+      "steps": [
+        "2 and 4: the passage gives cuttlefish and squids the same skin tricks.",
+        "3: the passage likens the white of leucophores to the white of a polar bear's fur.",
+        "1 is left. Choose 1."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Cuttlefish share the skin cells and the reflecting cells the passage describes."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage uses the polar bear's fur to show how leucophores look white, so the means is likened."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Squids are cephalopods and are named as mimicking reefs with their skin."
+    }
+  ],
+  "check": "The passage sets octopuses against shelled molluscs and likens them to the polar bear on one point; sea snails alone share none of the means.",
+  "sure": "sure",
+  "doubt": null
+}

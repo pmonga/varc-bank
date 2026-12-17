@@ -1,0 +1,39 @@
+{
+  "asks": "Which inference about institutions and language the passage supports.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "The first paragraph: grown institutions are now shaped by design, and mixtures of formal and informal are the norm; the second: culture and tradition are parts of institutions; the third: natural languages grow from action without a design."
+  },
+  "entry_point": "Turn the stem: three are false, one true; then check each against its paragraph.",
+  "ways": [
+    "turn the stem, then test each",
+    "find the one the passage backs"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The passage does say culture and tradition are isolated, a word the choice echoes."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The passage does contrast friendship with joint-stock companies as informal and formal."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The passage calls these institutions grown, which may sound like natural and fixed."
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

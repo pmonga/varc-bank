@@ -1,0 +1,33 @@
+{
+  "asks": "The order of four sentences on the history of the word cheer.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Sentence 3 states that a cheerful face changes the inner self; 1 links this to the word's root; 4 and 2 trace the word from a face to an inner quality."
+  },
+  "entry_point": "The definite 'trajectory through the self' that opens 1, and the run of dates in 1, 4 and 2.",
+  "ways": [
+    "opener by its definite term, then the history",
+    "fix the run of time"
+  ],
+  "traps": [
+    {
+      "choice": "1423",
+      "why_tempting": "Sentence 1 reads like a topic sentence, and 3 can read like a closing point drawn from the history."
+    },
+    {
+      "choice": "1342",
+      "why_tempting": "Sentence 3 speaks of a cheerful expression, close to the face of sentence 1."
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1423",
+      "closeness": "very near"
+    }
+  }
+}

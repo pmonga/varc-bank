@@ -1,0 +1,53 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find what makes them odd",
+      "steps": [
+        "Restate: three choices are why octopuses stand apart from other molluscs; find the one that is not.",
+        "They stand apart by having no shell, by being all arms, and by large brains for their kind.",
+        "Being eaten by many is given as the reason they need cover, not as what makes them odd. Choose 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "test each against the first two paragraphs",
+      "steps": [
+        "2: other molluscs mostly have shells; cephalopods have none. A reason.",
+        "3: their brains are large for an invertebrate, and they have higher cognition. A reason.",
+        "4: they are all arms, unlike their cousins. A reason.",
+        "1: being prey sets them apart from nothing in the passage. Choose 1."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The first paragraph sets their lack of a shell against the shells of their cousins."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The first paragraph notes brains large for an invertebrate, which sets them apart."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The first paragraph says they are all arms, unlike their cousins."
+    }
+  ],
+  "check": "Choices 2, 3 and 4 are marks of difference from other molluscs; choice 1 is a fact about predators that explains the need for disguise.",
+  "sure": "sure",
+  "doubt": null
+}

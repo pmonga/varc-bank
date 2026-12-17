@@ -1,0 +1,39 @@
+{
+  "asks": "Which statement best gives the core of the passage on institutions.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "The first paragraph sorts institutions and says the grown and the designed are mixed; the second widens the term and defines it by its work of coordination; the third gives language as the model case."
+  },
+  "entry_point": "Find the definition the author offers and see whether the ending returns to it.",
+  "ways": [
+    "find the line the passage builds on",
+    "strike out the parts and the twists"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is a sentence the passage uses, close to its own words."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It names language, the topic of the last paragraph."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is a vivid example that sticks in mind."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

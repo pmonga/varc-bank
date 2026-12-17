@@ -1,0 +1,30 @@
+{
+  "id": "2022-s2-q06",
+  "year": 2022,
+  "slot": 2,
+  "number": 6,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. Women may prioritize cooking because they feel they alone are responsible for mediating a toxic and unhealthy food system.\n2. Food is commonly framed through the lens of individual choice: you can choose to eat healthily.\n3. This is particularly so in a neoliberal context where the state has transferred the responsibility for food onto individual consumers.\n4. The individualized framing of choice appeals to a popular desire to experience agency, but draws away from the structural obstacles that stratify individual food choices.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Women may prioritize cooking because they feel they alone are responsible for mediating a toxic and unhealthy food system."
+    },
+    {
+      "number": 2,
+      "text": "Food is commonly framed through the lens of individual choice: you can choose to eat healthily."
+    },
+    {
+      "number": 3,
+      "text": "This is particularly so in a neoliberal context where the state has transferred the responsibility for food onto individual consumers."
+    },
+    {
+      "number": 4,
+      "text": "The individualized framing of choice appeals to a popular desire to experience agency, but draws away from the structural obstacles that stratify individual food choices."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2022/slot2/varc/q006.json"
+}

@@ -1,0 +1,40 @@
+{
+  "asks": "Which statement about the emergence of music the passage supports.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "The fourth paragraph says that twenty thousand years back musical capacities were much like ours, and that farther back the likeness fades by degrees."
+  },
+  "entry_point": "Note the stem's 'emergence': look to the paragraph on the deep past.",
+  "ways": [
+    "find the claim about emergence that the passage gives",
+    "strike out the faulty ones"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is close to the first paragraph's claim about perceiving what is made."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Music and language are both treated in the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The overlap with language is stated in the second paragraph."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

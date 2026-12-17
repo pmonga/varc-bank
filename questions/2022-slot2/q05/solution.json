@@ -1,0 +1,54 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "turn the stem, then find the one off the topic",
+      "steps": [
+        "Restate: three lines give reasons why the marginalised fare badly in technology; find the line that gives none.",
+        "Choice 2 is about whether devices are built sustainably and the waste that follows.",
+        "That is a harm to the planet, not a cause of unfair treatment of a group. Choose 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "test each line",
+      "steps": [
+        "1: ideals set by a culture serving the privileged, a reason for unfair outcomes.",
+        "3: corrections rooted in the work of eugenicists, a reason for unfair outcomes.",
+        "4: beliefs of decision makers treated as fact, a reason for unfair outcomes.",
+        "2: waste and emissions, no group named. Choose 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It traces the ideals to a culture that serves the privileged, which is a reason for the bias."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It roots the race-based settings in racist research, a reason for the bias."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It says the unproved beliefs of those in charge can build in inequity, a reason for the bias."
+    }
+  ],
+  "check": "Of the four lines, only choice 2 names no group and no cause of unfairness; it is about the environment.",
+  "sure": "sure",
+  "doubt": null
+}

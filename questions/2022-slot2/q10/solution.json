@@ -1,0 +1,52 @@
+{
+  "answer": "3142",
+  "ways": [
+    {
+      "name": "opener by its definite term, then the history",
+      "steps": [
+        "1 opens on the path of cheerfulness through the self as if already known, so something must come before it.",
+        "3 sets that up: taking on a cheerful face moves cheer into the self.",
+        "1 then ties this to the root of the word, a French word for face.",
+        "4 gives the medieval use, where cheer is still a face and a feeling.",
+        "2 gives the later step, Bible translations making it an abstract quality of the self. Order 3142."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "fix the run of time",
+      "steps": [
+        "The history runs in time: the old root of the word (1), medieval use (4), the later translations (2).",
+        "So 1, 4 and 2 sit together in that order.",
+        "3, a general claim about the self, goes before or after them; the definite opening of 1 needs it before.",
+        "Order 3142."
+      ],
+      "skills": [
+        "S-order-sentences"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1423",
+      "why_wrong": "It ends on the claim about the self, which leaves 1's talk of a path through the self with nothing before it."
+    },
+    {
+      "choice": "1342",
+      "why_wrong": "It breaks the run of history by putting the general claim between the root and the medieval use."
+    }
+  ],
+  "check": "Read 3142 through: the claim about the self, its link to the word's history, then that history in time order. 1 takes up the self of 3.",
+  "sure": "not sure",
+  "doubt": "The rival order is 1423: 1 can open as a topic sentence, the history runs 1, 4, 2, and 3 closes by saying where that history ends, in the self. The case for 3142 is that 1 speaks of the path through the self as already named, which 3 does."
+}

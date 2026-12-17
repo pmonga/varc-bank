@@ -1,0 +1,54 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the sentence before",
+      "steps": [
+        "The first sentence speaks of the field emerging in two guises: as thought and as social bodies.",
+        "The next says the two overlap but do not match: these are the field as thought and the field as a set of institutions.",
+        "Choice 3 names the field and the set of institutions. Choose 3."
+      ],
+      "skills": [
+        "S-sentence-links",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the ones from elsewhere",
+      "steps": [
+        "2 comes from a later sentence on what institutions do.",
+        "4 comes from the sentence after, which explains the overlap; it is not one of the two.",
+        "1 joins one of the two to the term of the next sentence.",
+        "3 is left, the field and its institutions. Choose 3."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Academic disciplines come from the next sentence, which explains why the two overlap; they are not one of the two."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "These terms come from a later sentence on what institutions link."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The next sentence relates these two to show the overlap; they are not the two named before."
+    }
+  ],
+  "check": "The pointing phrase looks back to the sentence before, which gives the field two descriptions; 3 holds the field and its second description.",
+  "sure": "not sure",
+  "doubt": "Choice 1 is the rival: the arena of thought is in fact one of the two descriptions, and academic disciplines stand for the thinking side made into an institution. The case for 3 is that it holds the set of institutions, the other description, and names the field whose two descriptions they are; neither choice names both descriptions exactly."
+}

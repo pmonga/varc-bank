@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the ground of the claim, then attack it",
+      "steps": [
+        "The claim rests on capacities that almost all humans share, set in innate dispositions: musicking is a mark of the species.",
+        "If musical capacities were chiefly social and cultural, they would mark cultures, not humans as such.",
+        "Choice 4 says that. Choose 4."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "strike out those that leave the claim standing",
+      "steps": [
+        "1: other capacities mattering more for survival does not deny that humans musick.",
+        "2: unconscious dispositions fit the author's innate ones; no harm.",
+        "3: being older than language does not deny it either.",
+        "4 is left. Choose 4."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "A ranking by survival value leaves the claim that humans musick untouched."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Unconscious dispositions fit the innate dispositions the author names."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "An older form of expression is still one all humans share."
+    }
+  ],
+  "check": "The claim is that musicking is a shared human capacity; only 4 moves its ground from the species to culture.",
+  "sure": "not sure",
+  "doubt": "Choice 1 is the rival: if other capacities matter far more, the author's case that musicking is a main marker of modern humans loses force. The case for 4 is that the claim is that humans as a kind musick, and only 4 moves the capacity from the species to culture; 1 ranks it but leaves it standing. The author also grants a social side, which softens 4."
+}

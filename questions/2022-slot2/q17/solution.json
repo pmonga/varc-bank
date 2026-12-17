@@ -1,0 +1,53 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "test each against the passage",
+      "steps": [
+        "Restate: find the claim about cephalopod disguise the passage does not support.",
+        "1: leucophores reflect the water's colour, so they blend. Supported.",
+        "2: papillae change the skin's texture. Supported.",
+        "3: chromatophores change colour. Supported.",
+        "4: nothing says they copy the colour of a predator. Choose 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "spot the one outside the text",
+      "steps": [
+        "The passage speaks of matching the water, the rock and the reef, never an animal that hunts them.",
+        "Choice 4 brings in a predator's colour. Choose 4."
+      ],
+      "skills": [
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The last paragraph shows them taking the colour of the water around them."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The papillae paragraph shows them making the skin bumpy to match rock or reef."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The chromatophore paragraph shows them changing colour at will."
+    }
+  ],
+  "check": "Three choices each match a paragraph on one kind of cell; choice 4 matches none.",
+  "sure": "sure",
+  "doubt": null
+}

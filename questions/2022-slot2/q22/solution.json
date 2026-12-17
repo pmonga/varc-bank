@@ -1,0 +1,53 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the line in its place",
+      "steps": [
+        "The author grants many limits to the plain claim that humans make music, then says they do not matter against a larger truth.",
+        "So the line asks us to look past the caveats; the claim holds.",
+        "Choice 3 says that. Choose 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ]
+    },
+    {
+      "name": "strike out the faulty ones",
+      "steps": [
+        "1 defines a bald statement as one with caveats, the reverse of its sense.",
+        "2 says it needs no caveats, but the author grants there are some.",
+        "4 brings in free musical expression, which is not the point.",
+        "3 stands. Choose 3."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It turns the sense of bald, which means plain and without caveats."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It defines the word rather than saying what the author means, and the author grants caveats exist."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It brings in an idea of musical freedom the line does not speak of."
+    }
+  ],
+  "check": "The next sentence says the caveats are moot against the larger truth; choice 3 is that move.",
+  "sure": "sure",
+  "doubt": null
+}

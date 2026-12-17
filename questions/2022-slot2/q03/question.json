@@ -1,0 +1,30 @@
+{
+  "id": "2022-s2-q03",
+  "year": 2022,
+  "slot": 2,
+  "number": 3,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following are examples of the negative outcomes of focusing on technical ideals in the medical sphere EXCEPT the:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "neglect of research and development of medical technologies for the diagnosis and treatment of diseases that typically afflict marginalised communities."
+    },
+    {
+      "id": "2",
+      "text": "continuing calibration of medical devices based on past racial biases that have remained unadjusted for changes."
+    },
+    {
+      "id": "3",
+      "text": "exclusion of non-privileged groups in clinical trials which leads to incorrect drug dosages."
+    },
+    {
+      "id": "4",
+      "text": "incorrect assignment of people as female at birth which has resulted in faulty drug interventions."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s2-p1",
+  "from": "past_papers/read/cracku/2022/slot2/varc/q003.json"
+}

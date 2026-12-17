@@ -1,0 +1,39 @@
+{
+  "asks": "Which choice is not a harm the passage gives of technical ideals in medicine.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "The third paragraph: drugs dosed wrongly for those left out of trials; the fourth: race-based settings in lung meters; the fifth: tools never built for diseases of the marginalised, and waste."
+  },
+  "entry_point": "Check each choice against the three medical paragraphs; the one with a twisted word is the exception.",
+  "ways": [
+    "test each against the medical examples",
+    "spot the twist"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It speaks of whole fields of research, wider than the one disease named."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Its last words, on changes left unmade, go a little past the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Its 'non-privileged groups' is broader than the group the passage names."
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find what the pronoun needs",
+      "steps": [
+        "The new sentence opens on a bare 'most', so it needs a group of people named just before it.",
+        "The only group counted in the paragraph is the rural women of the trial run, named just before gap 4.",
+        "Gap 4 also leads into the line on the interest the tool stirred. Choose 4."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test each gap",
+      "steps": [
+        "Gap 1 sits between research and the screen design: no people have been counted yet.",
+        "Gap 2 sits between the screen design and who the content suits: no group to point to.",
+        "Gap 3 sits inside the list of possible users: a report of first use breaks the list.",
+        "Gap 4 follows the pilot with its women. Choose 4."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "No set of people has been counted before it, so 'most' has nothing to point to."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It would cut between the design for new users and the range of users, and still lack a counted group."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It would break the run of likely users with a report of a trial not yet told."
+    }
+  ],
+  "check": "Read back with the sentence at gap 4: the women of the trial, most of them new to tablets, then the stir it caused; the chain holds.",
+  "sure": "sure",
+  "doubt": null
+}

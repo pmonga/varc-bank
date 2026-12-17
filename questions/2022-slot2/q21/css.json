@@ -1,0 +1,40 @@
+{
+  "asks": "Which set of terms best serves as keywords for the passage.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "The first paragraph gives humans as musicking; the second makes it a marker of modern humans, close to language; the third adds symbol-making; the fourth ties its emergence to modernity."
+  },
+  "entry_point": "Check each set for the key coined term and for stray words.",
+  "ways": [
+    "pick the set that covers each paragraph",
+    "strike out sets with stray or missing terms"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It holds musicking and modernity, and the other words do appear."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It is tidy and general, and holds language and symbols."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It holds musicking and emergence, both central."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

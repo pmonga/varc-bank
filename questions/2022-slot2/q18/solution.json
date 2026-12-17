@@ -1,0 +1,55 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "turn the stem, then test each",
+      "steps": [
+        "Restate: three facts would hurt their skill at hiding; find the one that would not.",
+        "2: colour change needs a nerve signal from the brain; hard signals would hurt it.",
+        "3: their pigments match the colours that reach their depths; if the light gave green, not brown, they would mismatch.",
+        "4: the pigment sacs open by muscles; stiff muscles would hurt it.",
+        "1: the passage says nothing about how many of each cell is needed. Choose 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "find the one with no tie to a mechanism",
+      "steps": [
+        "Each weakening fact must break a step of how the cells work.",
+        "Choices 2, 3 and 4 each break a step named in the third paragraph.",
+        "Choice 1 is a count with no step it breaks. Choose 1."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It would block the nerve signal that sets colour change going."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It would put a colour at their depth that their pigments do not hold, so they could not match it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It would stop the muscles that open the pigment sacs."
+    }
+  ],
+  "check": "The third paragraph gives three links for colour change: the colours at depth, the nerve, the muscles; choices 2 to 4 break one each; choice 1 breaks none.",
+  "sure": "sure",
+  "doubt": null
+}

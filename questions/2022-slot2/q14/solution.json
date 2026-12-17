@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the line the passage builds on",
+      "steps": [
+        "Each paragraph is about institutions: what they are, what they include, and language as a prime case.",
+        "The author's own general statement is that institutions are structures that coordinate people's actions.",
+        "Language closes as a tool that coordinates. Choice 4 is that thread. Choose 4."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the parts and the twists",
+      "steps": [
+        "1 is a view the author sets aside, not his own.",
+        "2 calls language a formal institution; he says it is formal and informal.",
+        "3 is one example.",
+        "4 stands. Choose 4."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It is the usual view the author rejects in the second paragraph."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It says formal, where the author says language is both formal and informal."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It is one example of the first paragraph, a part for the whole."
+    }
+  ],
+  "check": "The definition in the second paragraph is taken up again at the very end, where language is called a tool of coordination: it is the passage's thread.",
+  "sure": "sure",
+  "doubt": null
+}

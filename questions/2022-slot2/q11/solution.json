@@ -1,0 +1,53 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the line in its place",
+      "steps": [
+        "The line comes where the author says some institutions have formal and informal forms, and mixes.",
+        "So the two markets are cited as one field holding both kinds.",
+        "Choice 3 says that. Choose 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out the faulty ones",
+      "steps": [
+        "1 talks of trading instruments, not institutions.",
+        "2 says both run by rules; the point is that one is formal and one is not.",
+        "4 says both depend on the market, a point the author does not make.",
+        "3 stands. Choose 3."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It is about what is traded, not about the kinds of institution the author is sorting."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It erases the contrast of formal and informal that the line is there to show."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It is outside the text: dependence on the market is never at issue."
+    }
+  ],
+  "check": "The sentence before the line says institutions come in formal, informal and mixed forms; choice 3 is the reading that fits that frame.",
+  "sure": "sure",
+  "doubt": null
+}
