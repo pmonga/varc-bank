@@ -1,0 +1,30 @@
+{
+  "id": "2024-s2-q10",
+  "year": 2024,
+  "slot": 2,
+  "number": 10,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author lists all of the following examples as “externalities” of major technical advances EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "build-up of chlorofluorocarbons in the atmosphere"
+    },
+    {
+      "id": "2",
+      "text": "cooling and de-humidifying of factories through air-conditioning"
+    },
+    {
+      "id": "3",
+      "text": "application of the Jacquard loom to modern IT programming"
+    },
+    {
+      "id": "4",
+      "text": "extension of the phonograph to large-scale recording of music"
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s2-p3",
+  "from": "past_papers/read/cracku/2024/slot2/varc/q010.json"
+}

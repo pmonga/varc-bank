@@ -1,0 +1,30 @@
+{
+  "id": "2024-s2-q04",
+  "year": 2024,
+  "slot": 2,
+  "number": 4,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the passage, some are opposed to making peer reviews public for all the following reasons EXCEPT that it",
+  "choices": [
+    {
+      "id": "1",
+      "text": "makes reviewers reluctant to review manuscripts, especially if these are critical of the submitted work."
+    },
+    {
+      "id": "2",
+      "text": "leaves the reviewers unexposed to unwarranted and unjustified criticism or comments from others."
+    },
+    {
+      "id": "3",
+      "text": "deters reviewers from producing honest, if critical, reviews that are vital to the sound publishing process."
+    },
+    {
+      "id": "4",
+      "text": "delays the manuscript evaluation process as reviewers would take longer to write their reviews."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s2-p1",
+  "from": "past_papers/read/cracku/2024/slot2/varc/q004.json"
+}

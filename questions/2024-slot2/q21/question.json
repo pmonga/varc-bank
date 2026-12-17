@@ -1,0 +1,30 @@
+{
+  "id": "2024-s2-q21",
+  "year": 2024,
+  "slot": 2,
+  "number": 21,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "If a trader brought white peppercorns from India to medieval Europe, all of the following are unlikely to happen, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "medieval maps would be used as navigational aids."
+    },
+    {
+      "id": "2",
+      "text": "Europeans would doubt the story of pepper harvesting."
+    },
+    {
+      "id": "3",
+      "text": "the price of spices would decrease."
+    },
+    {
+      "id": "4",
+      "text": "pepper would no longer be considered exotic."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s2-p4",
+  "from": "past_papers/read/cracku/2024/slot2/varc/q021.json"
+}

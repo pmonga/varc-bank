@@ -1,0 +1,30 @@
+{
+  "id": "2024-s2-q12",
+  "year": 2024,
+  "slot": 2,
+  "number": 12,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Carrier, Babbage, and Edison are mentioned in the passage to illustrate the author’s point that",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the secondary effect of past inventions mostly resulted in the creation of new inventions."
+    },
+    {
+      "id": "2",
+      "text": "these inventors could not have visualised the eventual impact of their inventions on society."
+    },
+    {
+      "id": "3",
+      "text": "despite the original intention, the unintended consequences of their inventions were largely beneficial."
+    },
+    {
+      "id": "4",
+      "text": "inventions typically end up being used for entirely different purposes than the intended ones."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s2-p3",
+  "from": "past_papers/read/cracku/2024/slot2/varc/q012.json"
+}

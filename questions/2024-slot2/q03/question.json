@@ -1,0 +1,30 @@
+{
+  "id": "2024-s2-q03",
+  "year": 2024,
+  "slot": 2,
+  "number": 3,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Based on the passage we can infer that the author would most probably support",
+  "choices": [
+    {
+      "id": "1",
+      "text": "more careful screening to ensure the recruitment of content-familiar peer reviewers."
+    },
+    {
+      "id": "2",
+      "text": "preserving the anonymity of reviewers to protect them from criticism."
+    },
+    {
+      "id": "3",
+      "text": "publicising peer review data rather than the publication of actual reviews."
+    },
+    {
+      "id": "4",
+      "text": "greater transparency across the peer review process in academic publishing."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s2-p1",
+  "from": "past_papers/read/cracku/2024/slot2/varc/q003.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2024-s2-q18",
+  "year": 2024,
+  "slot": 2,
+  "number": 18,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "It can be inferred that all of the following contributed to a decline in the allure of spices, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the development of refrigeration techniques."
+    },
+    {
+      "id": "2",
+      "text": "increase in the availability of spices."
+    },
+    {
+      "id": "3",
+      "text": "changes in the system of medical treatment."
+    },
+    {
+      "id": "4",
+      "text": "changes in European cuisine."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s2-p4",
+  "from": "past_papers/read/cracku/2024/slot2/varc/q018.json"
+}

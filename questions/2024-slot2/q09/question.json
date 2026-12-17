@@ -1,0 +1,30 @@
+{
+  "id": "2024-s2-q09",
+  "year": 2024,
+  "slot": 2,
+  "number": 9,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the passage, which of the following scenarios would MOST likely exacerbate the frequency of carnivore-human conflicts?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Implementing 'food waste' management strategies to prevent wild animals being attracted to human food sources."
+    },
+    {
+      "id": "2",
+      "text": "Addressing the impact of climate change on the availability of resources for wildlife."
+    },
+    {
+      "id": "3",
+      "text": "Attempting to photograph wild animals from within secured viewing areas in national parks and protected zones."
+    },
+    {
+      "id": "4",
+      "text": "Unleashing dogs by pet owners in areas with known high concentrations of large carnivores."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s2-p2",
+  "from": "past_papers/read/cracku/2024/slot2/varc/q009.json"
+}

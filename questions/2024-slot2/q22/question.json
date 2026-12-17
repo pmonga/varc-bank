@@ -1,0 +1,30 @@
+{
+  "id": "2024-s2-q22",
+  "year": 2024,
+  "slot": 2,
+  "number": 22,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nJohn Cleese told Fox News Digital that comedians do not have the freedom to be funny in 2022. “There’s always been limitations on what they’re allowed to say,” Cleese said. “I think it’s particularly worrying at the moment because you can only create in an atmosphere of freedom, where you’re not checking everything you say critically before you move on. What you have to be able to do is to build without knowing where you’re going because you’ve never been there before. That’s what creativity is — you have to be allowed to build. And a lot of comedians now are sitting there and when they think of something, they say something like, ‘Can I get away with it? I don’t think so. So and so got into trouble, and he said that, oh, she said that.’ You see what I mean? And that’s the death of creativity.”",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Comedians must not check what they think and say. They must go where no one has gone before."
+    },
+    {
+      "id": "2",
+      "text": "Creativity and critical thinking cannot work together. Comedians must first be creative, and later be critical."
+    },
+    {
+      "id": "3",
+      "text": "Comedians are being prevented from saying what they want and that is the death of this art form."
+    },
+    {
+      "id": "4",
+      "text": "Freedom and creativity are essential for comedy. Fear about offending people hinders originality."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2024/slot2/varc/q022.json"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2024-s2-q14",
+  "year": 2024,
+  "slot": 2,
+  "number": 14,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five jumbled up sentences (labelled 1, 2, 3, 4 and 5), related to a topic, are given below. Four of them can be put together to form a coherent paragraph. Identify the odd sentence and key in the number of that sentence as your answer.\n1. The UK is a world leader in developing cultivated meat and the approval of a cultivated pet food is an important milestone.\n2. If we’re to realise the full potential benefits of cultivated meat the government must invest in research and infrastructure.\n3. The first UK applications for cultivated meat produced for humans remain under assessment with the Food Standards Agency.\n4. The previous UK government had been looking at fast-tracking the approval of cultivated meat for human consumption.\n5. It underscores the potential for new innovation to help reduce the negative impacts of intensive animal agriculture.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "The UK is a world leader in developing cultivated meat and the approval of a cultivated pet food is an important milestone."
+    },
+    {
+      "number": 2,
+      "text": "If we’re to realise the full potential benefits of cultivated meat the government must invest in research and infrastructure."
+    },
+    {
+      "number": 3,
+      "text": "The first UK applications for cultivated meat produced for humans remain under assessment with the Food Standards Agency."
+    },
+    {
+      "number": 4,
+      "text": "The previous UK government had been looking at fast-tracking the approval of cultivated meat for human consumption."
+    },
+    {
+      "number": 5,
+      "text": "It underscores the potential for new innovation to help reduce the negative impacts of intensive animal agriculture."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2024/slot2/varc/q014.json"
+}

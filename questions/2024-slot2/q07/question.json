@@ -1,0 +1,30 @@
+{
+  "id": "2024-s2-q07",
+  "year": 2024,
+  "slot": 2,
+  "number": 7,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Given the insights provided by Penteriani’s research and Wilkinson’s statement, which of the following conclusions can be drawn about the relationship between landscape heterogeneity and human-carnivore conflicts?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Low-income countries with vast, contiguous wilderness areas are less prone to human-carnivore conflicts because these areas lack the human presence necessary for such encounters."
+    },
+    {
+      "id": "2",
+      "text": "Landscape heterogeneity, characterized by a mix of farmland and natural habitats, inherently reduces the chances of human-carnivore conflicts by providing more refuge for wildlife away from human activity."
+    },
+    {
+      "id": "3",
+      "text": "Homogeneous landscapes with uniform agricultural practices are more likely to experience high rates of human-carnivore conflicts due to the predictability of resources."
+    },
+    {
+      "id": "4",
+      "text": "The diversity and interspersion of working landscapes with carnivore habitats in rural areas increase the statistical probability of encounters between humans and carnivores."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s2-p2",
+  "from": "past_papers/read/cracku/2024/slot2/varc/q007.json"
+}

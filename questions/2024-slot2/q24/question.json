@@ -1,0 +1,34 @@
+{
+  "id": "2024-s2-q24",
+  "year": 2024,
+  "slot": 2,
+  "number": 24,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five jumbled up sentences (labelled 1, 2, 3, 4 and 5), related to a topic, are given below. Four of them can be put together to form a coherent paragraph. Identify the odd sentence and key in the number of that sentence as your answer.\n1. No known real researcher of human behaviour would say that gender is all nature or all nurture.\n2. The evidence for a biological basis for gender certainly doesn’t mean we should be complacent in the face of sexism.\n3. Many people are uncomfortable with the idea that gender is not purely a social construct.\n4. Despite this empirical truth, researchers who study the biological basis of gender often face political pushback.\n5. There’s a political preference for gender to be only a reflection of social factors and so entirely malleable.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "No known real researcher of human behaviour would say that gender is all nature or all nurture."
+    },
+    {
+      "number": 2,
+      "text": "The evidence for a biological basis for gender certainly doesn’t mean we should be complacent in the face of sexism."
+    },
+    {
+      "number": 3,
+      "text": "Many people are uncomfortable with the idea that gender is not purely a social construct."
+    },
+    {
+      "number": 4,
+      "text": "Despite this empirical truth, researchers who study the biological basis of gender often face political pushback."
+    },
+    {
+      "number": 5,
+      "text": "There’s a political preference for gender to be only a reflection of social factors and so entirely malleable."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2024/slot2/varc/q024.json"
+}
