@@ -1,0 +1,30 @@
+{
+  "id": "2023-s1-q15",
+  "year": 2023,
+  "slot": 1,
+  "number": 15,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following can be inferred from the passage EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "individual dictat and contingency were not the causal factors for the use of fur clothing in some very cold climates."
+    },
+    {
+      "id": "2",
+      "text": "agricultural practices changed drastically in the Australian continent after it was colonised."
+    },
+    {
+      "id": "3",
+      "text": "while most human phenomena result from culture and individual choice, some have bio-geographic origins."
+    },
+    {
+      "id": "4",
+      "text": "several academic studies of human phenomena in the past involved racist interpretations."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s1-p3",
+  "from": "past_papers/read/cracku/2023/slot1/varc/q015.json"
+}

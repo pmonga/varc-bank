@@ -1,0 +1,30 @@
+{
+  "id": "2023-s1-q10",
+  "year": 2023,
+  "slot": 1,
+  "number": 10,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author mentions Tanzania’s Hadza community to illustrate:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "that hunter-gatherer communities’ subsistence-level techniques equipped them to survive well into contemporary times."
+    },
+    {
+      "id": "2",
+      "text": "how pre-agrarian societies did not hamper the emergence of more advanced agrarian practices in contiguous communities."
+    },
+    {
+      "id": "3",
+      "text": "that forager communities’ lifestyles derived not from ignorance about alternatives, but from their own choice."
+    },
+    {
+      "id": "4",
+      "text": "how two vastly different ways of living and working were able to coexist in proximity for centuries."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s1-p2",
+  "from": "past_papers/read/cracku/2023/slot1/varc/q010.json"
+}

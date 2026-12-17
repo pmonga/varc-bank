@@ -1,0 +1,30 @@
+{
+  "id": "2023-s1-q14",
+  "year": 2023,
+  "slot": 1,
+  "number": 14,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author criticises scholars who are not geographers for all of the following reasons EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "their rejection of the role of biogeographic factors in social and cultural phenomena."
+    },
+    {
+      "id": "2",
+      "text": "their outdated interpretations of past cultural and historical phenomena."
+    },
+    {
+      "id": "3",
+      "text": "the importance they place on the role of individual decisions when studying human phenomena"
+    },
+    {
+      "id": "4",
+      "text": "their labelling of geographic explanations as deterministic."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s1-p3",
+  "from": "past_papers/read/cracku/2023/slot1/varc/q014.json"
+}

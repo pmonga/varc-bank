@@ -1,0 +1,30 @@
+{
+  "id": "2023-s1-q23",
+  "year": 2023,
+  "slot": 1,
+  "number": 23,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit.\nSentence: The discovery helps to explain archeological similarities between the Paleolithic peoples of China, Japan, and the Americas.\nParagraph: The researchers also uncovered an unexpected genetic link between Native Americans and Japanese people. ___(1)___. During the deglaciation period, another group branched out from northern coastal China and travelled to Japan. ___(2)___. \"We were surprised to find that this ancestral source also contributed to the Japanese gene pool, especially the indigenous Ainus,\" says Li. ___(3)___. They shared similarities in how they crafted stemmed projectile points for arrowheads and spears. ___(4)___. \"This suggests that the Pleistocene connection among the Americas, China, and Japan was not confined to culture but also to genetics,\" says senior author Qing-Peng Kong, an evolutionary geneticist at the Chinese Academy of Sciences.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Option 2"
+    },
+    {
+      "id": "2",
+      "text": "Option 3"
+    },
+    {
+      "id": "3",
+      "text": "Option 1"
+    },
+    {
+      "id": "4",
+      "text": "Option 4"
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2023/slot1/varc/q023.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2023-s1-q01",
+  "year": 2023,
+  "slot": 1,
+  "number": 1,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements is not true about migration in the Indian Ocean world?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The Indian Ocean world’s migration networks connected the global north with the global south."
+    },
+    {
+      "id": "2",
+      "text": "Geographical location rather than geographical proximity determined the choice of destination for migrants."
+    },
+    {
+      "id": "3",
+      "text": "The Indian Ocean world’s migration networks were shaped by religious and commercial histories of the region."
+    },
+    {
+      "id": "4",
+      "text": "Migration in the Indian Ocean world was an ambivalent experience."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s1-p1",
+  "from": "past_papers/read/cracku/2023/slot1/varc/q001.json"
+}

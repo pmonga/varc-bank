@@ -1,0 +1,30 @@
+{
+  "id": "2023-s1-q11",
+  "year": 2023,
+  "slot": 1,
+  "number": 11,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author of the passage mentions Galbraith’s “The Affluent Society” to:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "show how Galbraith’s theories refute Sahlins’s thesis on the contentment of pre-hunter-gatherer communities."
+    },
+    {
+      "id": "2",
+      "text": "contrast the materialist nature of contemporary growth paths with the pacifist content ways of living among the foragers."
+    },
+    {
+      "id": "3",
+      "text": "document the influence of Galbraith’s cynical views on modern consumerism on Sahlins’s analysis of pre-historic societies."
+    },
+    {
+      "id": "4",
+      "text": "show how Sahlins’s views complemented Galbraith’s criticism of the consumerism and inequality of contemporary society."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s1-p2",
+  "from": "past_papers/read/cracku/2023/slot1/varc/q011.json"
+}

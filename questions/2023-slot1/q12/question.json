@@ -1,0 +1,30 @@
+{
+  "id": "2023-s1-q12",
+  "year": 2023,
+  "slot": 1,
+  "number": 12,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author of the passage criticises Sahlins’s essay for its:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "cursory treatment of the effects of racism and colonialism on societies."
+    },
+    {
+      "id": "2",
+      "text": "outdated values regarding present-day foragers versus ancient foraging communities."
+    },
+    {
+      "id": "3",
+      "text": "critique of anthropologists who disparage the choices of foragers in today’s society"
+    },
+    {
+      "id": "4",
+      "text": "failure to supplement its thesis with robust empirical data."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s1-p2",
+  "from": "past_papers/read/cracku/2023/slot1/varc/q012.json"
+}

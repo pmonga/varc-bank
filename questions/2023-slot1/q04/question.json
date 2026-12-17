@@ -1,0 +1,30 @@
+{
+  "id": "2023-s1-q04",
+  "year": 2023,
+  "slot": 1,
+  "number": 4,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following claims contribute to the “remapping” discussed by the passage,\nEXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Indian Ocean novels have gone beyond the specifics of national concerns to explore rich regional pasts."
+    },
+    {
+      "id": "2",
+      "text": "the world of early international trade and commerce was not the sole domain of white Europeans."
+    },
+    {
+      "id": "3",
+      "text": "cosmopolitanism originated in the West and travelled to the East through globalisation."
+    },
+    {
+      "id": "4",
+      "text": "the global south, as opposed to the global north, was the first centre of globalisation."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s1-p1",
+  "from": "past_papers/read/cracku/2023/slot1/varc/q004.json"
+}
