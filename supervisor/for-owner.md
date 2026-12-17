@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **17 Dec 2026, 20:45 IST. 201 questions are now "validated" (note 0036). And a mistake of mine, put right: 29 more should be.**
+  - Note 0036 put the second site's key into every record of the 11 keyed papers, and marked "validated" the 201 where our sure solve and the key agree. All checks pass (172 tests); my own count from the files is the same: 201 validated, 29 not sure that agree, 34 differ.
+  - **My mistake:** I told the agent to keep the 29 "not sure" questions that the key agrees with as "solved". Your entry 3 says they are "validated", keeping their doubt and the rival choice. Note 0040 does that by code. Then **230 of 264** keyed questions are validated (more as 0038 keys four more papers).
+  - The 34 that differ wait: the 2025 eight (note 0037, running now) come to you as the sample first.
+
 - **17 Dec 2026, 20:38 IST. Two more papers solved (CAT 2021 slot 3, CAT 2020 slot 1), and the second site's key pages kept for four papers.** All checks pass (161 tests).
   - **2021 slot 3 (note 0033):** 24 questions, 21 sure, 3 not sure. No key on the page. I read 11 with my own answer first: I agree with all 11.
   - **2020 slot 1 (note 0035):** 26 questions, 21 sure, 5 not sure. The first site's page keys 1 question (q01) and it differs from ours. I read 14 with my own answer first: I agree with 12. On q01 I lean to the page's key; on q21 (an order, marked not sure) I lean to our rival order. Both are listed for a person; the second site's key will be compared first.

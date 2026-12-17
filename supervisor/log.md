@@ -430,3 +430,12 @@ One short entry for each round, newest last.
 - Sent **0038**: 2iim key read, put into records and compared for 2022-3, 2021-1..3. Sent **0039**: 2020-1 key page fetched (≤ 3 requests).
 - Hold stands: no new solve until 0037 is read.
 - Queue: 0036 (running), 0037, 0038, 0039.
+
+## Round 32 — Thu 17 Dec 2026, 20:43–20:48 IST
+
+- New: report on 0036 (0034, 0035 already read in round 31). Agent on 0037; 0038, 0039 queued. No new owner entry.
+- **Merge reviewed: `cab8f59` (0036, the 2iim key into the records). Sound.** Files: key.ts (mended, --all), records.ts (readKeyFile, keyOf), check-records.ts (key must be what rule 4 makes; re-solved after key never validated by code), key-compare.ts (first-site mark from read file), tests (+11 new file; 2 old files mended, read), 264 metadata.json only in questions/, BANK_STATUS. No protected file, fetch, config or package change; no skip/only/todo.
+- Ran in my copy on `cab8f59`: types pass; `npm test` 172 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 16 papers.
+- My count (`~/scratch-varc/r32/count.js`): 201 validated, each sure + 2iim agrees + one review entry by code 0036; 29 not sure that agree; 34 differ (14 sure, 20 not sure). Matches the report. Two diffs read whole (one validated, one differ): only key, status, review, version as the note said.
+- **Finding, mine:** from-owner entry 3 makes a not-sure solve that the key agrees with "Validated", doubt kept. My note 0036 (and check rule 9 since 0007) held them "solved". Sent **0040** to put it right; told the owner under Taken in.
+- Queue: 0037 (running), 0038, 0039, 0040. Hold on new solves stands until 0037 is read.
