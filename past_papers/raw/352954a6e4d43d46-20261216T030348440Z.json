@@ -1,0 +1,24 @@
+{
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "at": "2026-12-16T03:03:48.440Z",
+ "status": 200,
+ "location": null,
+ "type": "text/html; charset=utf-8",
+ "file": null,
+ "bytes": 1345149,
+ "sha256": "97a36d97e4f4809d41f1727b8df44f089506da5f7e5b50ed0c15894bc8950925",
+ "error": null,
+ "headers": {
+  "content-encoding": "gzip",
+  "content-length": "112630",
+  "content-type": "text/html; charset=utf-8",
+  "date": "Wed, 16 Dec 2026 03:03:49 GMT",
+  "permissions-policy": "microphone=(self), camera=(self)",
+  "referrer-policy": "no-referrer-when-downgrade",
+  "server": "nginx/1.24.0 (Ubuntu)",
+  "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+  "vary": "Accept-Encoding, Cookie",
+  "x-content-type-options": "nosniff",
+  "x-frame-options": "SAMEORIGIN"
+ }
+}

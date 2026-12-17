@@ -1,0 +1,24 @@
+{
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "at": "2026-12-16T03:03:32.434Z",
+ "status": 200,
+ "location": null,
+ "type": "text/html; charset=utf-8",
+ "file": null,
+ "bytes": 1343950,
+ "sha256": "8a6f95be55e005d1948e15cbac4b47f6e86c8b6bfb98dbf96ca059e8985347b5",
+ "error": null,
+ "headers": {
+  "content-encoding": "gzip",
+  "content-length": "113677",
+  "content-type": "text/html; charset=utf-8",
+  "date": "Wed, 16 Dec 2026 03:03:33 GMT",
+  "permissions-policy": "microphone=(self), camera=(self)",
+  "referrer-policy": "no-referrer-when-downgrade",
+  "server": "nginx/1.24.0 (Ubuntu)",
+  "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+  "vary": "Accept-Encoding, Cookie",
+  "x-content-type-options": "nosniff",
+  "x-frame-options": "SAMEORIGIN"
+ }
+}

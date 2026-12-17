@@ -1,0 +1,20 @@
+{
+  "name": "varc-bank",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The bank for CAT Verbal Ability and Reading Comprehension: past papers as they were, their study, and our own questions. Data and its tools.",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "types": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "node-html-parser": "9.0.17"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.0"
+  }
+}

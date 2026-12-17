@@ -1,0 +1,73 @@
+{
+  "_about": "The program that reads past CAT papers (scripts/pastpapers/fetch.ts). Read by that program alone. The contact in the user agent is never here: it is given on the box, ATP_PASTPAPERS_CONTACT. This bank has no key source set: none is fetched until the owner allows one.",
+  "wait_seconds": 5,
+  "user_agent": "ATP-pastpapers/1.0 (CAT test-prep research, one page at a time; contact: {contact})",
+  "forbidden_in_a_row": 3,
+  "redirects_most": 5,
+  "sources": {
+    "cracku": {
+      "base": "https://cracku.in",
+      "paper": "/cat-{year}-{slot_word}-{slot}-question-paper-solved",
+      "slot_word": {
+        "2017": "shift",
+        "default": "slot"
+      },
+      "slots": {
+        "2017": 2,
+        "2018": 2,
+        "2019": 2,
+        "default": 3
+      },
+      "sections": {
+        "qa": [
+          "Quant",
+          "QA",
+          "Quantitative Aptitude"
+        ],
+        "varc": [
+          "VARC",
+          "Verbal Ability"
+        ],
+        "dilr": [
+          "DILR",
+          "LRDI"
+        ]
+      },
+      "key_official": false,
+      "read": {
+        "question": "article[data-question-index]",
+        "number": "@data-question-index",
+        "text": ".question-text",
+        "choice": ".options-box [data-option]",
+        "choice_id": "@data-option",
+        "choice_text": ".option-content",
+        "typed": ".answer-box",
+        "key": ".options-box@data-answer",
+        "passage": ".instructions-body",
+        "section": ".palette-accordion > div",
+        "section_label": "label span",
+        "section_numbers": "[data-question-target]@data-question-target",
+        "picture": "img@src"
+      },
+      "not_open": {
+        "status": [
+          401,
+          402,
+          407
+        ],
+        "paths": [
+          "/login",
+          "/users/login",
+          "/signin",
+          "/payment",
+          "/pay/"
+        ],
+        "marks": [
+          "form[action*='login']",
+          "form[action*='signin']",
+          ".paywall"
+        ]
+      }
+    }
+  }
+}

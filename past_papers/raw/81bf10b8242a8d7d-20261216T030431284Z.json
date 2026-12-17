@@ -1,0 +1,24 @@
+{
+ "address": "https://cracku.in/cat-2020-slot-3-question-paper-solved",
+ "at": "2026-12-16T03:04:31.284Z",
+ "status": 200,
+ "location": null,
+ "type": "text/html; charset=utf-8",
+ "file": null,
+ "bytes": 1108232,
+ "sha256": "049452b9c36d2f747c1b7f8e4391f5b8d0d5a0fd5ad2211737af30d5badbd828",
+ "error": null,
+ "headers": {
+  "content-encoding": "gzip",
+  "content-length": "101813",
+  "content-type": "text/html; charset=utf-8",
+  "date": "Wed, 16 Dec 2026 03:04:32 GMT",
+  "permissions-policy": "microphone=(self), camera=(self)",
+  "referrer-policy": "no-referrer-when-downgrade",
+  "server": "nginx/1.24.0 (Ubuntu)",
+  "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+  "vary": "Accept-Encoding, Cookie",
+  "x-content-type-options": "nosniff",
+  "x-frame-options": "SAMEORIGIN"
+ }
+}

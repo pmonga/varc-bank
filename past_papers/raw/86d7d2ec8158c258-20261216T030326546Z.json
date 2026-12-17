@@ -1,0 +1,24 @@
+{
+ "address": "https://cracku.in/robots.txt",
+ "at": "2026-12-16T03:03:26.546Z",
+ "status": 200,
+ "location": null,
+ "type": "text/plain",
+ "file": null,
+ "bytes": 2637,
+ "sha256": "fed7a3b52ecfe90218559ddf30ae0011a349a6df8441089cd7a1b21c1af70fe1",
+ "error": null,
+ "headers": {
+  "content-encoding": "gzip",
+  "content-length": "693",
+  "content-type": "text/plain",
+  "date": "Wed, 16 Dec 2026 03:03:27 GMT",
+  "permissions-policy": "microphone=(self), camera=(self)",
+  "referrer-policy": "no-referrer-when-downgrade",
+  "server": "nginx/1.24.0 (Ubuntu)",
+  "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+  "vary": "Accept-Encoding, Cookie",
+  "x-content-type-options": "nosniff",
+  "x-frame-options": "SAMEORIGIN"
+ }
+}
