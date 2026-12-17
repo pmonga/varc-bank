@@ -406,3 +406,16 @@ One short entry for each round, newest last.
 - Sent **0034**: key pages fetched for 2022-3, 2021-1, 2021-2 (+2021-3 if merged); copy of 0026; ≤ 2+N requests; nothing opened, no key file.
 - Sent **0035**: the solve of 2020 slot 1 (copy of 0033; 26 questions).
 - Queue: 0031 (running), 0032, 0033, 0034, 0035.
+
+## Round 30 — Thu 17 Dec 2026, 20:09–20:15 IST
+
+- New: reports on 0031 and 0032. Agent on 0033 (since 20:08); 0034, 0035 queued. No new owner entry.
+- **Merge reviewed: `5a26e13` (0031, keys of ten papers). Sound.** Files: read-keys.ts (mend: sentence over lines; typed question set as choices, keyed only one-to-one sure), tests/keys.test.ts (+4), 10 key files, BANK_STATUS. No fetch.ts, config, .gitignore, package, protected, record or study change. Key files: source 2iim, official false, no string over 4 words (no site text). raw-keys tracked 0.
+- **Merge reviewed: `d288eda` (0032, compare by code). Sound.** Files: scripts/bank/key-compare.ts (read whole: reads keys + solution + metadata + second-solve, writes only key-compare.json, refuses unsolved), tests/key-compare.test.ts (+9), 11 key-compare.json, BANK_STATUS. questions/, passages/ unchanged.
+- Ran in my copy on `d288eda`: types pass; `npm test` 161 pass (148→152→161; no skip/only/todo); `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 14 solved papers.
+- My own count (`~/scratch-varc/r30/count.js`, from solution.json vs keys/*.json): 230 agree, 34 differ, 0 no key; sure 201/14, not sure 29/20; the 34 ids the same as the report. Spread: lean is the paper's.
+- **Finding:** 34 of 264 differ (13%); 7 of 11 papers over one in ten. ~17 differs were in my samples; I had agreed with ours on all but one. My read is a weak gate. Told the owner.
+- Decided, the owner's to overrule: (1) no new solve note after 0035 until the 2025 differs (0037) are read; (2) 2iim key into metadata.key (no new field); a solve re-written after the key was seen is never validated by code. Asked (Open): fetch the site's explanations behind its solution links? I recommend no.
+- Sent **0036**: 2iim key into records; "validated" by code for sure+agree (expect 201).
+- Sent **0037**: the 8 differs of 2025 re-read with the key known (sample of this kind).
+- Queue: 0033 (running), 0034, 0035, 0036, 0037.

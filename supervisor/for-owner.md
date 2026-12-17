@@ -6,42 +6,17 @@ Written by the supervisor of the VARC bank, newest first. The planning chat read
 
 Nothing.
 
-## Open
-
-Nothing yet.
-
-## Decided for you (yours to overrule)
-
-- **17 Dec 2026, 19:50 IST. The key: the reader works; the other ten papers next, then the count, and nothing settled in that count.** The program read CAT 2025 slot 1 from the second site's page and keyed all 24 of our questions, every match clear (no near miss). No explanation was read; nothing of that site is in our files. Note 0031 runs it for the other ten solved papers. Note 0032 then compares our answers with the key by code and lists the counts you asked for (2025 first, then all; split by "sure" and "not sure"; the spread of choices, ours beside the key's). It changes no record and marks nothing "validated": I read the count first, and the questions that differ are settled one by one in the note after. My slip: I told the agent the first site marked a key for 2025 slot 1 q01, to cross-check; it marks none. The agent said so; nothing was harmed.
-
-- **17 Dec 2026, 19:26 IST. The key is read from the second site's pages one paper first.** The 11 solved papers' key pages are now on the box (note 0026: 13 requests, all fine, nothing opened). Note 0028 writes a program that takes only the marked answers out of a page and matches them to our questions by their words, with no guess; it is proved on a made-up page first, and run on CAT 2025 slot 1 alone. Nobody reads the site's explanations in it. A check by code makes sure no run of eight words of those pages is in any file we commit. I read that one paper's result before the other ten are run; then the compare with our answers, in a note of its own.
-
-- **17 Dec 2026, 18:54 IST. A paragraph of CAT 2023 slot 3, passage 1, split in mid-sentence, is left as it is.** The page itself puts a line break inside that sentence, so the reading made two paragraphs of one. No question is tied wrongly and no answer depends on it. A person reading the passage will see the break; the reader page for the product (`For_the_reader.md`) will say such breaks are the page's.
-
-- **17 Dec 2026, 18:36 IST. How the key is fetched, held to your rule by code.** Note 0023 sets up the second site for VARC and proves its manners by tests first. Then a dry run only: its robots.txt and its list of papers, at most 4 requests, no paper's page. My additions inside your rule: the program itself refuses to fetch a paper's page unless that paper's solve passes its check and is committed; at most 2 pages a paper; at most 80 requests to that site in all runs together. The pages of the papers already solved come in the next note, after I read the dry run.
-
-- **17 Dec 2026, 18:36 IST. An empty paragraph in CAT 2023 slot 1, passage 4, is left as it is.** It holds only the dots of a mark of omitted text, split over two lines when the page was read. No question is tied wrongly and no answer depends on it.
-
-- **17 Dec 2026, 17:50 IST. A compare file follows its records.** When a record's "sure" changes, the compare file of two solves is written again by code to match. My note 0012 asked that it stay unchanged; that was my mistake, and it held up three notes for about half an hour. The agent was right not to merge. Note 0015 merges that work as it is.
-
-- **17 Dec 2026, 17:42 IST. Each typed order is checked by code against its own steps.** After the slip in 2025 slot 2 q12, note 0013 adds a check: for each sentence order the solver writes, in `checks/`, the pairs its own steps fix (numbers only), and the check fails if the answer keyed does not hold them. It runs from CAT 2024 slot 1 on, before the solve is committed. It adds no field to a question's records.
-
-- **17 Dec 2026, 17:34 IST. A record whose own steps disagree with its answer is marked "not sure".** In CAT 2025 slot 2 q12 (a sentence order) the first solve's two ways both lead to 1423, but it keyed 1432 and marked it sure. The second solve gave 1423. I did not have the answer changed: a disagreement is settled by a person. Note 0012 marks it "not sure", names 1423 and why, and leaves it for a person. It is the plainest of the three for a person to look at.
-
-- **17 Dec 2026, 17:26 IST. A solver may look at one filled record of the sample, for its layout.** The solver of 2025 slot 2 opened one filled question of the sample to see how a record is laid out, not to solve; that question is on another passage. From note 0010 a solver may open the four files of one question of 2025 slot 1 for that, nothing more of another paper, and says which. A second blind solver still opens nothing of the first.
-
-- **17 Dec 2026, 17:10 IST. Who may mark a question "validated".** Note 0007 puts the planning chat's rule of 17 Dec into the check: "validated" only when the solve is sure and a key agrees, or when a person has settled it (a review entry marked "person"). A not-sure question only by a person. Today nothing is validated.
-
-- **17 Dec 2026, 15:44 IST. A passage's direction may be two lines.** In 5 of 102 passages (2022 slot 1 p1–p4, 2023 slot 3 p4) the page puts a second short heading line under the usual one. Both go into the passage's direction, each on its line, so the passage's text is its own. I let it stand.
-- **17 Dec 2026, 15:44 IST. The second blind solve is left as it was written.** It names paragraphs 3 times in the old numbering (the direction line counted as paragraph 1). It is the record of a blind solve, and only its answers are compared, so I did not have it rewritten.
-
-- **17 Dec 2026, 15:25 IST. A record our solve has filled is marked "solved".** The check knew only draft, validated and active. Note 0003 added "solved", allowed only when the solve and its structure record are both filled and a review entry names who solved it. It makes the check stricter, not looser. I let it stand.
-
-- **17 Dec 2026, 15:18 IST. The paper's direction line is not part of a passage.** Most passages, as read from the pages, begin with the line telling the student a passage and its questions follow. I ruled it out of the passage: paragraphs and word counts are the passage's own, and the line is kept apart, as found. Note 0005 makes the change and mends the sample's paragraph numbers; no answer changes.
-- **17 Dec 2026, 15:05 IST. How the two solves of the sample are compared.** Note 0004: the second solve goes in a file of its own, blind to the first; code compares the two answers and changes no record. Where they differ, both stand and the question is listed for a person.
-- **17 Dec 2026, 15:05 IST. The shape of a question's records, for the sample.** Note 0002 builds it as I proposed from the design copy, section 4: one folder for each question (question, solution, structure, metadata) and one for each passage (its text as it was, by code; and our reading of it, in our words). The page's key is kept out of every record until our solve is committed, then filled by code and compared. It is a proposal: the planning chat reads it with the sample paper (CAT 2025 slot 1) and may change it.
-
 ## Taken in (no question)
+
+- **17 Dec 2026, 20:13 IST. Our answers against the second site's key: 230 of 264 agree (87%). 34 differ.** (Asked for in entry 3 and entry 4.)
+  - **2025, three papers:** 72 questions, 64 agree, 8 differ.
+  - **All 11 keyed papers (2022 slots 1–2, 2023, 2024, 2025):** 264 questions, 230 agree, 34 differ, 0 without a key.
+  - **Where our solve was "sure":** 201 agree, 14 differ (7%). **Where it was "not sure":** 29 agree, 20 differ (41%). So "not sure" means something.
+  - **What can be shown first:** by your rule (a sure solve and the key agree), **201 questions** can be marked "validated" now. Note 0036 does that by code. (Shown to a student is "active", which still needs your word.) The other 63 wait: 29 not-sure that agree, and 34 that differ.
+  - **The lean to choice 4 is the paper's, not the solver's.** Over 228 four-choice questions, ours fall 49/54/62/63 by position, the key's 48/55/62/63. Paper by paper, the key leans where we lean.
+  - **The 9 marks of the first site all agree with the second site's key.**
+  - **My own read, plainly:** of the 34 that differ, about 17 were in my samples of 2022–2024, and I sided with our solve on all but one. My read is not a strong check against the solver: it tends to see what the solver saw. The key is the stronger check. So I hold new solves after CAT 2020 slot 1 (already queued) until the 2025 sample of these differs is read (below).
+  - I checked all of this by my own count from the files: the same numbers.
 
 - **17 Dec 2026, 20:03 IST. CAT 2021 slot 2 is solved (note 0030) and checked by my read.** 24 questions: 22 sure, 2 not sure; each not sure names its rival and its case. The page marks no key for this paper. I read 10 with my own answer first and agree with all 10. All checks pass (148 tests). 14 papers of 24 solved. Next: the second site's key pages for the four newest solved papers (note 0034, fetch only), and CAT 2020 slot 1 (note 0035).
 
@@ -100,6 +75,47 @@ Nothing yet.
   - **What waited on the read:** the next paper. The read came in at 17:02 IST (`from-owner.md`, entry 2); notes 0007–0009 went out at 17:10 IST.
 
 - **17 Dec 2026, 15:05 IST. The VARC section is read out (note 0001), with no request made.** 642 questions in 24 papers: 102 passages with 438 questions, 204 that stand alone, 111 typed. 15 carry a key from the page, marked not official. I checked it: my own counts match; every passage is tied to the right questions in the three papers I read; no protected file and no fetch manner touched; the tests pass.
+
+## Open
+
+- **17 Dec 2026, 20:13 IST. The second site's explanations: fetch them, for the questions that differ only?**
+  - What raised it: you allowed its explanations (6:21 pm), but its paper page does not hold them. Each sits behind a solution link of its own, and our rules forbid fetching a site's solution address, ever.
+  - What I would do: **not fetch them.** Re-read each differing question with the key known, from the passage alone (note 0037, the 2025 eight first). Where we are still not persuaded, both cases go to a person. 34 questions is a small list for a teacher.
+  - What waits on it: nothing. The work goes on without the explanations.
+
+## Decided for you (yours to overrule)
+
+- **17 Dec 2026, 20:13 IST. No new paper is solved until the 2025 differs are read.** 34 of 264 answers differ from the key, more than one in ten in seven of the eleven papers. Before more papers are solved the same way, note 0037 re-reads the 8 differing questions of 2025 with the key known (persuaded: rewritten in our own words; not: both cases kept, for a person). I read all 8; the planning chat sees them as the sample. Then the other 26, and the solves go on, mended if the 8 show a repeated slip. The solve of CAT 2021 slot 3 is running and 2020 slot 1 is queued: they go on, since every paper is checked against its key anyway.
+- **17 Dec 2026, 20:13 IST. The second site's key goes into each question's record.** It takes the key's place in the record that held the first site's mark (no new field); the first site's mark stays in its read file. Where the two sites differ, the program stops and lists it (none so far). A solve rewritten after its key was seen is never "validated" by code: only a person can do that.
+
+- **17 Dec 2026, 19:50 IST. The key: the reader works; the other ten papers next, then the count, and nothing settled in that count.** The program read CAT 2025 slot 1 from the second site's page and keyed all 24 of our questions, every match clear (no near miss). No explanation was read; nothing of that site is in our files. Note 0031 runs it for the other ten solved papers. Note 0032 then compares our answers with the key by code and lists the counts you asked for (2025 first, then all; split by "sure" and "not sure"; the spread of choices, ours beside the key's). It changes no record and marks nothing "validated": I read the count first, and the questions that differ are settled one by one in the note after. My slip: I told the agent the first site marked a key for 2025 slot 1 q01, to cross-check; it marks none. The agent said so; nothing was harmed.
+
+- **17 Dec 2026, 19:26 IST. The key is read from the second site's pages one paper first.** The 11 solved papers' key pages are now on the box (note 0026: 13 requests, all fine, nothing opened). Note 0028 writes a program that takes only the marked answers out of a page and matches them to our questions by their words, with no guess; it is proved on a made-up page first, and run on CAT 2025 slot 1 alone. Nobody reads the site's explanations in it. A check by code makes sure no run of eight words of those pages is in any file we commit. I read that one paper's result before the other ten are run; then the compare with our answers, in a note of its own.
+
+- **17 Dec 2026, 18:54 IST. A paragraph of CAT 2023 slot 3, passage 1, split in mid-sentence, is left as it is.** The page itself puts a line break inside that sentence, so the reading made two paragraphs of one. No question is tied wrongly and no answer depends on it. A person reading the passage will see the break; the reader page for the product (`For_the_reader.md`) will say such breaks are the page's.
+
+- **17 Dec 2026, 18:36 IST. How the key is fetched, held to your rule by code.** Note 0023 sets up the second site for VARC and proves its manners by tests first. Then a dry run only: its robots.txt and its list of papers, at most 4 requests, no paper's page. My additions inside your rule: the program itself refuses to fetch a paper's page unless that paper's solve passes its check and is committed; at most 2 pages a paper; at most 80 requests to that site in all runs together. The pages of the papers already solved come in the next note, after I read the dry run.
+
+- **17 Dec 2026, 18:36 IST. An empty paragraph in CAT 2023 slot 1, passage 4, is left as it is.** It holds only the dots of a mark of omitted text, split over two lines when the page was read. No question is tied wrongly and no answer depends on it.
+
+- **17 Dec 2026, 17:50 IST. A compare file follows its records.** When a record's "sure" changes, the compare file of two solves is written again by code to match. My note 0012 asked that it stay unchanged; that was my mistake, and it held up three notes for about half an hour. The agent was right not to merge. Note 0015 merges that work as it is.
+
+- **17 Dec 2026, 17:42 IST. Each typed order is checked by code against its own steps.** After the slip in 2025 slot 2 q12, note 0013 adds a check: for each sentence order the solver writes, in `checks/`, the pairs its own steps fix (numbers only), and the check fails if the answer keyed does not hold them. It runs from CAT 2024 slot 1 on, before the solve is committed. It adds no field to a question's records.
+
+- **17 Dec 2026, 17:34 IST. A record whose own steps disagree with its answer is marked "not sure".** In CAT 2025 slot 2 q12 (a sentence order) the first solve's two ways both lead to 1423, but it keyed 1432 and marked it sure. The second solve gave 1423. I did not have the answer changed: a disagreement is settled by a person. Note 0012 marks it "not sure", names 1423 and why, and leaves it for a person. It is the plainest of the three for a person to look at.
+
+- **17 Dec 2026, 17:26 IST. A solver may look at one filled record of the sample, for its layout.** The solver of 2025 slot 2 opened one filled question of the sample to see how a record is laid out, not to solve; that question is on another passage. From note 0010 a solver may open the four files of one question of 2025 slot 1 for that, nothing more of another paper, and says which. A second blind solver still opens nothing of the first.
+
+- **17 Dec 2026, 17:10 IST. Who may mark a question "validated".** Note 0007 puts the planning chat's rule of 17 Dec into the check: "validated" only when the solve is sure and a key agrees, or when a person has settled it (a review entry marked "person"). A not-sure question only by a person. Today nothing is validated.
+
+- **17 Dec 2026, 15:44 IST. A passage's direction may be two lines.** In 5 of 102 passages (2022 slot 1 p1–p4, 2023 slot 3 p4) the page puts a second short heading line under the usual one. Both go into the passage's direction, each on its line, so the passage's text is its own. I let it stand.
+- **17 Dec 2026, 15:44 IST. The second blind solve is left as it was written.** It names paragraphs 3 times in the old numbering (the direction line counted as paragraph 1). It is the record of a blind solve, and only its answers are compared, so I did not have it rewritten.
+
+- **17 Dec 2026, 15:25 IST. A record our solve has filled is marked "solved".** The check knew only draft, validated and active. Note 0003 added "solved", allowed only when the solve and its structure record are both filled and a review entry names who solved it. It makes the check stricter, not looser. I let it stand.
+
+- **17 Dec 2026, 15:18 IST. The paper's direction line is not part of a passage.** Most passages, as read from the pages, begin with the line telling the student a passage and its questions follow. I ruled it out of the passage: paragraphs and word counts are the passage's own, and the line is kept apart, as found. Note 0005 makes the change and mends the sample's paragraph numbers; no answer changes.
+- **17 Dec 2026, 15:05 IST. How the two solves of the sample are compared.** Note 0004: the second solve goes in a file of its own, blind to the first; code compares the two answers and changes no record. Where they differ, both stand and the question is listed for a person.
+- **17 Dec 2026, 15:05 IST. The shape of a question's records, for the sample.** Note 0002 builds it as I proposed from the design copy, section 4: one folder for each question (question, solution, structure, metadata) and one for each passage (its text as it was, by code; and our reading of it, in our words). The page's key is kept out of every record until our solve is committed, then filled by code and compared. It is a proposal: the planning chat reads it with the sample paper (CAT 2025 slot 1) and may change it.
 
 ## Answered
 
