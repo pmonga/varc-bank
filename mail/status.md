@@ -1,1 +1,1 @@
-2026-12-17T09:33:28Z  finished 0001-the-varc-section-read-out-of-the-kept-pages.md (exit 0); waiting for notes
+2026-12-17T09:33:31Z  working on 0002-the-records-of-a-question-and-a-passage.md
