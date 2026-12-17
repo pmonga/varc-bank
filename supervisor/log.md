@@ -527,3 +527,13 @@ One short entry for each round, newest last.
 - My slip: 0047 rule 1 named "2020-3" for "2020-2"; the agent read it rightly.
 - Sent **0050** (solve of 2019-1, copy of 0047; 34 questions, 7 typed), **0051** (2iim page of 2019-1, stops until 0050 is merged), **0052** (2019-1 key read, into records, compared).
 - Queue: 0048 (running), 0049, 0050, 0051, 0052.
+
+## Round 42 — Thu 17 Dec 2026, 22:00–22:04 IST
+
+- New: reports on 0048 and 0049. Agent on 0050 (since 22:00). No new owner entry.
+- **Merges reviewed: `42e230f` (0048, 2iim page of 2020-3; only BANK_STATUS) and `2aa5370` (0049, 2020-3 key read, into records, compared). Sound.** 0049 files: key file, 24 metadata.json of 2020-3, compare file, BANK_STATUS. No code, test, config, package, study, raw or protected change. raw-keys tracked 0. Key file holds no site text.
+- Ran in my copy on `2aa5370`: types pass; `npm test` 190 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 18 papers; 8-word runs 2020-3: 0.
+- My count: 393 agree, 41 differ (18 sure, 23 not sure), 4 no key; validated 339. Matches the report.
+- Decided, the owner's to overrule: 2020-3 q05 and q21 stay without a key (page's mark broken; no hand keying). In `for-owner.md` under "Decided for you".
+- No note sent: the queue holds three (0050–0052); 2019-2's solve waits on my read of 0050.
+- Queue: 0050 (running), 0051, 0052.
