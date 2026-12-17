@@ -10,7 +10,8 @@
  *   3. no passage is empty: each has words (at least MIN_PASSAGE_WORDS: a shorter block is a direction, not a reading passage), and
  *      at least one question; a typed question (a VARC question that stands alone) has none; each passage has its `direction` (the
  *      paper's line before it, a string on the source's `passage_direction` list, or null), and its text does not begin with a line on
- *      that list (note 0005);
+ *      that list (note 0005); and its text holds no two paragraphs in a row that the reader's rule joins (`isCut`: the first ends with no
+ *      sentence end, the next begins lower-case; note 0055);
  *   4. no read file holds a word of the site's solution fields. The kept page's solution fields (the source's `site_solution`) are
  *      looked at here by code only, never printed: no run of SHINGLE words from them, that is not also in the paper's own words on
  *      the same page, is in a read file; no read file has a field named for them, or the marks of their place on the page.
@@ -22,7 +23,7 @@ import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
 import { parse, type HTMLElement } from "node-html-parser";
 import { loadConfig, numbers, papers, type Config, type Section } from "./fetch.js";
-import { textOf } from "./read.js";
+import { cutPairs, textOf } from "./read.js";
 
 /** The questions each paper's section should hold, by year ("default" for the rest). VARC as the note 0001 expected it, and as read. */
 export const EXPECTED: Record<string, Record<string, number>> = {
@@ -151,6 +152,8 @@ export function check(o: CheckOptions, config: Config = loadConfig()): Result {
       if (!("direction" in v) || (v.direction !== null && typeof v.direction !== "string")) problems.push(`${at}: its direction is neither null nor a string`);
       else if (typeof v.direction === "string" && !v.direction.split("\n").every(onList)) problems.push(`${at}: its direction is not lines on the direction list`);
       if (typeof v.text === "string" && onList(v.text.split("\n")[0])) problems.push(`${at}: its text begins with a line on the direction list`);
+      const cuts = typeof v.text === "string" ? cutPairs(v.text) : [];
+      if (cuts.length) problems.push(`${at}: its text holds a paragraph cut mid-sentence, not joined: paragraphs ${cuts.map((k) => `${k}/${k + 1}`).join(", ")}`);
       const listed = Array.isArray(v.questions) ? [...v.questions].sort((a: number, b: number) => a - b) : null;
       if (!listed || listed.join(",") !== mine.join(",")) problems.push(`${at}: its list of questions is not the questions that name it`);
     }

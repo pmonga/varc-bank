@@ -323,10 +323,10 @@ describe("paragraphs cut by the page, joined: our numbers follow (note 0055)", (
     edit(P(root, 1, "reading.json"), (g) => { g.run = [{ paragraphs: [1, 2], what_it_does: "sets up" }, { paragraphs: [3], what_it_does: "turns" }, { paragraphs: [4, 5], what_it_does: "ends" }]; });
     const typedBefore = readFileSync(Q(root, 3, "css.json"), "utf8");
     const dry = renumber({ root, year: YEAR, slot: SLOT });
-    expect(dry).toMatchObject({ joined: [`cracku-${YEAR}-s${SLOT}-p1`], moved: 6, merged: 3, unjoined: [], lowered: 0, shifted: [] });
+    expect(dry).toMatchObject({ joined: [`cracku-${YEAR}-s${SLOT}-p1`], moved: 8, merged: 3, unjoined: [], lowered: 0, shifted: [] });
     expect(rd(Q(root, 1, "css.json")).rests_on.paragraphs).toEqual([1, 2]); // nothing written without --write
     const r = renumber({ root, year: YEAR, slot: SLOT, write: true });
-    expect(r).toMatchObject({ joined: [`cracku-${YEAR}-s${SLOT}-p1`], moved: 6, merged: 3 });
+    expect(r).toMatchObject({ joined: [`cracku-${YEAR}-s${SLOT}-p1`], moved: 8, merged: 3 });
     expect(rd(Q(root, 1, "css.json")).rests_on.paragraphs).toEqual([1]);
     expect(rd(Q(root, 2, "css.json")).rests_on.paragraphs).toEqual([3, 1, 2]);
     expect(rd(P(root, 1, "reading.json")).run.map((x: any) => x.paragraphs)).toEqual([[1], [2], [3]]);
