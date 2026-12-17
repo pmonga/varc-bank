@@ -26,3 +26,19 @@ One short entry for each round, newest last.
 - Found: `question.json` (0002) has no `direction`; older papers need it. Contact in `CLAUDE.md` vs the env var: nothing waits on it. Both in STATE.
 - Sent 0004: the second blind solve of 2025 slot 1, blind to the first, and a compare by code that changes no record.
 - Queue: 0002 (running), 0003, 0004. Then stop for the planning chat's read of the sample.
+
+## Round 3 — Thu 17 Dec 2026, 15:16–15:18 IST
+
+- New: report on 0002. Agent now on 0003.
+- **Merge reviewed: `0a80ba9` (0002). Sound.**
+  - Files: no protected file, no package file, nothing in `past_papers/`. Only `scripts/bank/{records,build,key,check-records}.ts`, `tests/bank.test.ts`, `study/{skills,knowledge}.md` (headers, empty lists), `BANK_STATUS.md`, and the built records (24 question folders, 4 passage folders).
+  - Code read whole: the build never copies the key and seeds our records only when absent; `key.ts` refuses unless `--solved` passes and the records are committed; the check holds every point of 0002 rule 5. No fetch code touched.
+  - Tests: 26 → 71, no `.skip`/`.only`/`.todo`.
+  - Ran in my copy: `npm run types` passes; `npm test` 71 pass; `check.ts` 0; `check-records.ts --paper 2025-1` 0. Build re-run on a scratch copy: 0 written, 104 left. No `key` field in any `question.json`.
+  - Counts mine: 24 questions, 4 passages (q2–5, q6–9, q12–15, q20–23), 16 tied, 8 alone, 4 typed, 0 page keys. Same as the report.
+  - Secrets: none in the diff.
+- **My miss in round 2:** 97 of 102 passage read files begin with the paper's direction line, inside `text`. I did not see it. 0002's report did.
+- Decided, the owner's to overrule: the direction line is not part of the passage; paragraphs and counts are the passage's own; the line kept in a `direction` field. Also yes to 0002's `sentences` field and its odd-one-out handling.
+- Found: 0003 rule 11 asks for status `solved`, which the check does not allow. The agent will meet it; I look when 0003 merges.
+- Sent 0005: the direction line out of the passage (reader, kept-only), `direction` in `passage.json` and `question.json`, 2025 slot 1's paragraph numbers mended, no answer changed.
+- Queue: 0003 (running), 0004, 0005. Then stop for the planning chat's read of the sample.

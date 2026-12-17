@@ -12,6 +12,7 @@ Nothing yet.
 
 ## Decided for you (yours to overrule)
 
+- **17 Dec 2026, 15:18 IST. The paper's direction line is not part of a passage.** Most passages, as read from the pages, begin with the line telling the student a passage and its questions follow. I ruled it out of the passage: paragraphs and word counts are the passage's own, and the line is kept apart, as found. Note 0005 makes the change and mends the sample's paragraph numbers; no answer changes.
 - **17 Dec 2026, 15:05 IST. How the two solves of the sample are compared.** Note 0004: the second solve goes in a file of its own, blind to the first; code compares the two answers and changes no record. Where they differ, both stand and the question is listed for a person.
 - **17 Dec 2026, 15:05 IST. The shape of a question's records, for the sample.** Note 0002 builds it as I proposed from the design copy, section 4: one folder for each question (question, solution, structure, metadata) and one for each passage (its text as it was, by code; and our reading of it, in our words). The page's key is kept out of every record until our solve is committed, then filled by code and compared. It is a proposal: the planning chat reads it with the sample paper (CAT 2025 slot 1) and may change it.
 
