@@ -12,6 +12,8 @@ Nothing yet.
 
 ## Decided for you (yours to overrule)
 
+- **17 Dec 2026, 17:50 IST. A compare file follows its records.** When a record's "sure" changes, the compare file of two solves is written again by code to match. My note 0012 asked that it stay unchanged; that was my mistake, and it held up three notes for about half an hour. The agent was right not to merge. Note 0015 merges that work as it is.
+
 - **17 Dec 2026, 17:42 IST. Each typed order is checked by code against its own steps.** After the slip in 2025 slot 2 q12, note 0013 adds a check: for each sentence order the solver writes, in `checks/`, the pairs its own steps fix (numbers only), and the check fails if the answer keyed does not hold them. It runs from CAT 2024 slot 1 on, before the solve is committed. It adds no field to a question's records.
 
 - **17 Dec 2026, 17:34 IST. A record whose own steps disagree with its answer is marked "not sure".** In CAT 2025 slot 2 q12 (a sentence order) the first solve's two ways both lead to 1423, but it keyed 1432 and marked it sure. The second solve gave 1423. I did not have the answer changed: a disagreement is settled by a person. Note 0012 marks it "not sure", names 1423 and why, and leaves it for a person. It is the plainest of the three for a person to look at.
@@ -30,6 +32,15 @@ Nothing yet.
 - **17 Dec 2026, 15:05 IST. The shape of a question's records, for the sample.** Note 0002 builds it as I proposed from the design copy, section 4: one folder for each question (question, solution, structure, metadata) and one for each passage (its text as it was, by code; and our reading of it, in our words). The page's key is kept out of every record until our solve is committed, then filled by code and compared. It is a proposal: the planning chat reads it with the sample paper (CAT 2025 slot 1) and may change it.
 
 ## Taken in (no question)
+
+- **17 Dec 2026, 17:50 IST. The rate on three papers solved twice (CAT 2025 slots 1, 2, 3).** 72 questions.
+  - The two solves agree on 65 and differ on 7.
+  - Of the 7, one is a slip of keying (2025 slot 2 q12: its own steps give another order), now marked not sure. The real readings that differ: 6 of 72, one in twelve.
+  - Per paper: slot 1, 1 differs; slot 2, 3; slot 3, 3 (q01, q14, q21). All 7 are listed for a person, none settled.
+  - Not sure in either solve: slot 2, 10 of 24; slot 3, 7 of 24.
+  - My read of slot 3's three: q01 I lean to 2143 (the second solve's); q14 torn; q21 I lean to the first solve's choice.
+  - From here, one solve a paper, as you ruled. Typed orders get a check by code (note 0016) first.
+  - Next: 0015 (merge of the small mends), 0016 (the check), 0017 (CAT 2024 slot 1), 0018 (CAT 2024 slot 2).
 
 - **17 Dec 2026, 17:42 IST. CAT 2025 slot 3 is solved (note 0010) and checked by my read.** 24 questions: 19 sure, 5 not sure (q01, q06, q10, q14, q16); each names its rival and the case for it. The page marks no key for this paper. Answers spread 6, 3, 4, 7 over choices 1 to 4.
   - I solved 8 sure questions myself first: I agree with all 8.

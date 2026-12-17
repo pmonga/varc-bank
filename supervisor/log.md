@@ -167,3 +167,14 @@ One short entry for each round, newest last.
 - Decided, the owner's to overrule: typed orders checked by code against their own steps, pairs in `checks/` (no record-shape change). In `for-owner.md`.
 - Sent 0013 (order-pairs check, with tests; file for 2025-3 only) and 0014 (solve of 2024 slot 1, once, with the pairs before the commit).
 - Queue: 0011 (running), 0012, 0013, 0014.
+
+## Round 12 — Thu 17 Dec 2026, 17:48–17:51 IST
+
+- New: reports on 0011, 0012, 0013, 0014. Agent idle since 17:47 (0013, 0014 stopped at start).
+- **Merge reviewed: `b8972c2` (0011). Sound.** Files: only `checks/2025-slot3/{second-solve,compare}.json` and `BANK_STATUS.md`. Second solve committed alone before the compare. compare.json totals mine: 21 agree, 3 differ (1 RC, 2 VA), not sure 5/4/7, as the report. Blindness account read: fine. My read of q21, my answer first: 3 (the first solve's); q01 2143; q14 torn. Listed, not settled.
+- **0012: not merged, rightly.** My gate asked every compare.json unchanged, but its own rule 3 changes slot 2's. My mistake. Branch reviewed: 3 commits, the 6 files the report names; q12 sure → not sure with 1423 named, one review entry, answer unchanged; q01 doubt adds 2143; afterEach removes keyed() folders. Ran on the branch in a worktree in ~/scratch-varc (removed after): types pass; 108 tests; check.ts 0; check-records --solved 0 for 2025-1/2/3; compare 0 for the three, tree clean. Sound.
+- Decided, the owner's to overrule: a compare file follows its records; slot 2's new compare.json accepted. In `for-owner.md`.
+- 0013 and 0014 did nothing (each waited on the note before). Resent as 0016 (no wait on 0012) and 0017.
+- Three-paper rate put under "Taken in": 65 of 72 agree; 1 slip, 6 readings.
+- Sent 0015 (merge the 0012 branch as it is), 0016 (order-pairs check), 0017 (2024 slot 1), 0018 (2024 slot 2).
+- Queue: 0015, 0016, 0017, 0018.
