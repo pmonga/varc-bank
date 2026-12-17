@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:07.944Z",
+ "year": 2025,
+ "slot": 1,
+ "section": "varc",
+ "number": 3,
+ "kind": "choices",
+ "text": "According to the passage, who or what was an “alienist”?",
+ "html": "\n            \n                <div><p>According to the passage, who or what was an “alienist”?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Professionals who pushed the boundaries of their fields till they became unrecognisable in the nineteenth century.",
+   "html": "<p>Professionals who pushed the boundaries of their fields till they became unrecognisable in the nineteenth century.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Physicians who specialised in the study of madness and the care of the insane in the nineteenth century.",
+   "html": "<p>Physicians who specialised in the study of madness and the care of the insane in the nineteenth century.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Physicians and lawyers who were responsible for the condition of immigrants or 'aliens' in the nineteenth century.",
+   "html": "<p>Physicians and lawyers who were responsible for the condition of immigrants or 'aliens' in the nineteenth century.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Physicians and lawyers who were responsible for examining accounts of extraterrestrials or 'aliens' in the nineteenth century.",
+   "html": "<p>Physicians and lawyers who were responsible for examining accounts of extraterrestrials or 'aliens' in the nineteenth century.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s1-p1",
+ "direction": null,
+ "pictures": []
+}

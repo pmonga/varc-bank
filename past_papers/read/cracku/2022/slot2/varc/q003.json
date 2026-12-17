@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:11.044Z",
+ "year": 2022,
+ "slot": 2,
+ "section": "varc",
+ "number": 3,
+ "kind": "choices",
+ "text": "All of the following are examples of the negative outcomes of focusing on technical ideals in the medical sphere EXCEPT the:",
+ "html": "\n            \n                <div><p>All of the following are examples of the negative outcomes of focusing on technical ideals in the medical sphere EXCEPT the:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "neglect of research and development of medical technologies for the diagnosis and treatment of diseases that typically afflict marginalised communities.",
+   "html": "<p>neglect of research and development of medical technologies for the diagnosis and treatment of diseases that typically afflict marginalised communities.</p>"
+  },
+  {
+   "id": "2",
+   "text": "continuing calibration of medical devices based on past racial biases that have remained unadjusted for changes.",
+   "html": "<p>continuing calibration of medical devices based on past racial biases that have remained unadjusted for changes.</p>"
+  },
+  {
+   "id": "3",
+   "text": "exclusion of non-privileged groups in clinical trials which leads to incorrect drug dosages.",
+   "html": "<p>exclusion of non-privileged groups in clinical trials which leads to incorrect drug dosages.</p>"
+  },
+  {
+   "id": "4",
+   "text": "incorrect assignment of people as female at birth which has resulted in faulty drug interventions.",
+   "html": "<p>incorrect assignment of people as female at birth which has resulted in faulty drug interventions.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s2-p1",
+ "direction": null,
+ "pictures": []
+}

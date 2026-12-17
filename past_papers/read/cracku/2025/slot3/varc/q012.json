@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:21.614Z",
+ "year": 2025,
+ "slot": 3,
+ "section": "varc",
+ "number": 12,
+ "kind": "choices",
+ "text": "The passage compares ethics to physics, where different theories apply to different aspects of a domain and says AI can reason from fixed starting points in complex cases. Which one of the assumptions below must hold for that comparison to guide practice?",
+ "html": "\n            \n                <div><p>The passage compares ethics to physics, where different theories apply to different aspects of a domain and says AI can reason from fixed starting points in complex cases. Which one of the assumptions below must hold for that comparison to guide practice?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "There is a principled way to decide which ethical framework applies to which class of cases, so the system can select the relevant starting points before deriving a recommendation.",
+   "html": "<p>There is a principled way to decide which ethical framework applies to which class of cases, so the system can select the relevant starting points before deriving a recommendation.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Real cases never straddle different areas, so a case always fits exactly one framework without any overlap whatsoever.",
+   "html": "<p>Real cases never straddle different areas, so a case always fits exactly one framework without any overlap whatsoever.</p>"
+  },
+  {
+   "id": "3",
+   "text": "A single master framework replaces all others after translation into one code, so domain boundaries disappear in application.",
+   "html": "<p>A single master framework replaces all others after translation into one code, so domain boundaries disappear in application.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Once formalised, all ethical frameworks yield the same recommendation in every case, so selection among them is unnecessary.",
+   "html": "<p>Once formalised, all ethical frameworks yield the same recommendation in every case, so selection among them is unnecessary.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s3-p2",
+ "direction": null,
+ "pictures": []
+}

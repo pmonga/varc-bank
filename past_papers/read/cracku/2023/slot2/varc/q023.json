@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:31.247Z",
+ "year": 2023,
+ "slot": 2,
+ "section": "varc",
+ "number": 23,
+ "kind": "choices",
+ "text": "The author of the passage faults Deneen’s conclusions for all of the following reasons, EXCEPT:",
+ "html": "\n            \n                <div><p>The author of the passage faults Deneen’s conclusions for all of the following reasons, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "its repeated harking back to premodern notions of liberty.",
+   "html": "<p>its repeated harking back to premodern notions of liberty.</p>"
+  },
+  {
+   "id": "2",
+   "text": "its failure to note historical instances in which the process of declining liberalism has managed to reverse itself.",
+   "html": "<p>its failure to note historical instances in which the process of declining liberalism has managed to reverse itself.</p>"
+  },
+  {
+   "id": "3",
+   "text": "its extreme pessimism about the future of liberalism today and predictions of an ultimate decline.",
+   "html": "<p>its extreme pessimism about the future of liberalism today and predictions of an ultimate decline.</p>"
+  },
+  {
+   "id": "4",
+   "text": "its very narrow definition of liberalism limited to individual freedoms.",
+   "html": "<p>its very narrow definition of liberalism limited to individual freedoms.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s2-p4",
+ "direction": null,
+ "pictures": []
+}

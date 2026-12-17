@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:44.800Z",
+ "year": 2024,
+ "slot": 1,
+ "section": "varc",
+ "number": 20,
+ "kind": "choices",
+ "text": "According to the text, the western barred bandicoots now have a flattering name because they have",
+ "html": "\n            \n                <div><p>According to the text, the western barred bandicoots now have a flattering name because they have</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "aided in altering an arid environment.",
+   "html": "<p>aided in altering an arid environment.</p>"
+  },
+  {
+   "id": "2",
+   "text": "led a revival in preserving the species.",
+   "html": "<p>led a revival in preserving the species.</p>"
+  },
+  {
+   "id": "3",
+   "text": "grown fivefold in terms of population",
+   "html": "<p>grown fivefold in terms of population</p>"
+  },
+  {
+   "id": "4",
+   "text": "led to a surge and increase of rainfall",
+   "html": "<p>led to a surge and increase of rainfall</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s1-p4",
+ "direction": null,
+ "pictures": []
+}

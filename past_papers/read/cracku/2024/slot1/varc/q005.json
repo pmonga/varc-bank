@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:44.800Z",
+ "year": 2024,
+ "slot": 1,
+ "section": "varc",
+ "number": 5,
+ "kind": "choices",
+ "text": "We can infer from the passage that medieval crafts guilds resembled mass production in that both",
+ "html": "\n            \n                <div><p>We can infer from the passage that medieval crafts guilds resembled mass production in that both</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "did not necessarily promote creativity.",
+   "html": "<p>did not necessarily promote creativity.</p>"
+  },
+  {
+   "id": "2",
+   "text": "discouraged innovation by restricting entry through strict rules",
+   "html": "<p>discouraged innovation by restricting entry through strict rules</p>"
+  },
+  {
+   "id": "3",
+   "text": "did not always employ egalitarian production processes.",
+   "html": "<p>did not always employ egalitarian production processes.</p>"
+  },
+  {
+   "id": "4",
+   "text": "focused excessively on product quality",
+   "html": "<p>focused excessively on product quality</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s1-p1",
+ "direction": null,
+ "pictures": []
+}

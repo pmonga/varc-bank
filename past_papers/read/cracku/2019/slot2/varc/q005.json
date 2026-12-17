@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:09.531Z",
+ "year": 2019,
+ "slot": 2,
+ "section": "varc",
+ "number": 5,
+ "kind": "choices",
+ "text": "From the passage it can be inferred that cities are good places to live in for all of the following reasons EXCEPT that they:",
+ "html": "\n            \n                <div><p>From the passage it can be inferred that cities are good places to live in for all of the following reasons EXCEPT that they:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "help prevent destruction of the environment.",
+   "html": "<p>help prevent destruction of the environment.</p>"
+  },
+  {
+   "id": "2",
+   "text": "contribute to the cultural transformation of residents.",
+   "html": "<p>contribute to the cultural transformation of residents.</p>"
+  },
+  {
+   "id": "3",
+   "text": "offer employment opportunities.",
+   "html": "<p>offer employment opportunities.</p>"
+  },
+  {
+   "id": "4",
+   "text": "have suburban areas as well as office areas.",
+   "html": "<p>have suburban areas as well as office areas.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s2-p1",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:24.468Z",
+ "year": 2023,
+ "slot": 1,
+ "section": "varc",
+ "number": 17,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nManipulating information was a feature of history long before modern journalism established rules of integrity. A record dates back to ancient Rome, when Antony met Cleopatra and his political enemy Octavian launched a smear campaign against him with “short, sharp slogans written upon coins.” The perpetrator became the first Roman Emperor and “fake news had allowed Octavian to hack the republican system once and for all”. But the 21st century has seen the weaponization of information on an unprecedented scale. Powerful new technology makes the fabrication of content simple, and social networks amplify falsehoods peddled by States, populist politicians, and dishonest corporate entities. The platforms have become fertile ground for computational propaganda, ‘trolling’ and ‘troll armies’.",
+ "html": "\n            \n                <div><p>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</p>\n<p>Manipulating information was a feature of history long before modern journalism established rules of integrity. A record dates back to ancient Rome, when Antony met Cleopatra and his political enemy Octavian launched a smear campaign against him with “short, sharp slogans written upon coins.” The perpetrator became the first Roman Emperor and “fake news had allowed Octavian to hack the republican system once and for all”. But the 21st century has seen the weaponization of information on an unprecedented scale. Powerful new technology makes the fabrication of content simple, and social networks amplify falsehoods peddled by States, populist politicians, and dishonest corporate entities. The platforms have become fertile ground for computational propaganda, ‘trolling’ and ‘troll armies’.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Disinformation, which is mediated by technology today, is not new and has existed since ancient times.",
+   "html": "<p>Disinformation, which is mediated by technology today, is not new and has existed since ancient times.</p>"
+  },
+  {
+   "id": "2",
+   "text": "People need to become critical of what they read, since historically, weaponization of information has led to corruption.",
+   "html": "<p>People need to become critical of what they read, since historically, weaponization of information has led to corruption.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Use of misinformation for attaining power, a practice that is as old as the Octavian era, is currently fueled by technology.",
+   "html": "<p>Use of misinformation for attaining power, a practice that is as old as the Octavian era, is currently fueled by technology.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Octavian used fake news to manipulate people and attain power and influence, just as people do today",
+   "html": "<p>Octavian used fake news to manipulate people and attain power and influence, just as people do today</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

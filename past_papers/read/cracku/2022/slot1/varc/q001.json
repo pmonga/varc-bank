@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:04.644Z",
+ "year": 2022,
+ "slot": 1,
+ "section": "varc",
+ "number": 1,
+ "kind": "choices",
+ "text": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (option 1, 2, 3, or 4) the following sentence would best fit.\nSentence: Easing the anxiety and pressure of having a “big day” is part of the appeal for many couples who marry in secret.\nParagraph: Wedding season is upon us and - after two years of Covid chaos that saw nuptials scaled back- you may think the temptation would be to go all out. ___(1)___. But instead of expanding the guest list, many couples are opting to have entirely secret ceremonies. With Covid case numbers remaining high and the cost of living crisis meaning that many couples are feeling the pinch, it’s no wonder that some are less than eager to send out invites. ___(2)___. Plus, it can’t hurt that in celebrity circles getting married in secret is all the rage. ___(3)___. “I would definitely say that secret weddings are becoming more common,” says Landis Bejar, the founder of a therapy practice, which specialises in helping brides and grooms manage wedding stress. “People are looking for ways to get out of the spotlight and avoid the pomp and circumstance of weddings. ___(4)___. They just want to get to the part where they are married.”",
+ "html": "\n            \n                <div><p><strong>There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (option 1, 2, 3, or 4) the following sentence would best fit.</strong></p>\n<p><strong>Sentence</strong>: Easing the anxiety and pressure of having a “big day” is part of the appeal for many couples who marry in secret.</p>\n<p><strong>Paragraph</strong>: Wedding season is upon us and - after two years of Covid chaos that saw nuptials scaled back- you may think the temptation would be to go all out. ___(1)___. But instead of expanding the guest list, many couples are opting to have entirely secret ceremonies. With Covid case numbers remaining high and the cost of living crisis meaning that many couples are feeling the pinch, it’s no wonder that some are less than eager to send out invites. ___(2)___. Plus, it can’t hurt that in celebrity circles getting married in secret is all the rage. ___(3)___. “I would definitely say that secret weddings are becoming more common,” says Landis Bejar, the founder of a therapy practice, which specialises in helping brides and grooms manage wedding stress. “People are looking for ways to get out of the spotlight and avoid the pomp and circumstance of weddings. ___(4)___. They just want to get to the part where they are married.”</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Option 1",
+   "html": "<p>Option 1</p>"
+  },
+  {
+   "id": "2",
+   "text": "Option 2",
+   "html": "<p>Option 2</p>"
+  },
+  {
+   "id": "3",
+   "text": "Option 3",
+   "html": "<p>Option 3</p>"
+  },
+  {
+   "id": "4",
+   "text": "Option 4",
+   "html": "<p>Option 4</p>"
+  }
+ ],
+ "key": "2",
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

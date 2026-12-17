@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:38.147Z",
+ "year": 2023,
+ "slot": 3,
+ "section": "varc",
+ "number": 9,
+ "kind": "choices",
+ "text": "It can be inferred from the passage that archaeological sites are considered important by some source countries because they:",
+ "html": "\n            \n                <div><p>It can be inferred from the passage that archaeological sites are considered important by some source countries because they:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "are a symbol of Western imperialism.",
+   "html": "<p>are a symbol of Western imperialism.</p>"
+  },
+  {
+   "id": "2",
+   "text": "are subject to strict patrimony laws.",
+   "html": "<p>are subject to strict patrimony laws.</p>"
+  },
+  {
+   "id": "3",
+   "text": "generate funds for future discoveries.",
+   "html": "<p>generate funds for future discoveries.</p>"
+  },
+  {
+   "id": "4",
+   "text": "give a boost to the tourism sector.",
+   "html": "<p>give a boost to the tourism sector.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s3-p2",
+ "direction": null,
+ "pictures": []
+}

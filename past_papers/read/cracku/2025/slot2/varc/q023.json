@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:14.514Z",
+ "year": 2025,
+ "slot": 2,
+ "section": "varc",
+ "number": 23,
+ "kind": "choices",
+ "text": "The given sentence is missing in the paragraph below. Decide where it best fits among the options 1, 2, 3, or 4 indicated in the paragraph.\nSentence: While taste is related to judgment, with thinkers at the time often writing, for example, about “judgments of taste” or using the two terms interchangeably, taste retains a vital link to pleasure, embodiment, and personal specificity that is too often elided in post-Kantian ideas about judgment—a link that Arendt herself was working to restore.\nParagraph: ____(1) ____. Denneny focused on taste rather than judgment in order to highlight what he believed was a crucial but neglected historical change. ____(2) ____. Over the course of the seventeenth century and early eighteenth century, across Western Europe, the word taste took on a new extension of meaning, no longer referring specifically to gustatory sensation and the delights of the palate but becoming, for a time, one of the central categories for aesthetic—and ethical—thinking. ____(3) ____. Tracing the history of taste in Spanish, French, and British aesthetic theory, as Denneny did, also provides a means to recover the compelling and relevant writing of a set of thinkers who have been largely neglected by professional philosophy. ____(4) ____.",
+ "html": "\n            \n                <div><p><strong>The given sentence is missing in the paragraph below. Decide where it best fits among the options 1, 2, 3, or 4 indicated in the paragraph.</strong></p>\n<p>Sentence: While taste is related to judgment, with thinkers at the time often writing, for example, about “judgments of taste” or using the two terms interchangeably, taste retains a vital link to pleasure, embodiment, and personal specificity that is too often elided in post-Kantian ideas about judgment—a link that Arendt herself was working to restore.</p>\n<p>Paragraph: ____(1) ____. Denneny focused on taste rather than judgment in order to highlight what he believed was a crucial but neglected historical change. ____(2) ____. Over the course of the seventeenth century and early eighteenth century, across Western Europe, the word taste took on a new extension of meaning, no longer referring specifically to gustatory sensation and the delights of the palate but becoming, for a time, one of the central categories for aesthetic—and ethical—thinking. ____(3) ____. Tracing the history of taste in Spanish, French, and British aesthetic theory, as Denneny did, also provides a means to recover the compelling and relevant writing of a set of thinkers who have been largely neglected by professional philosophy. ____(4) ____.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Option 3",
+   "html": "<p>Option 3</p>"
+  },
+  {
+   "id": "2",
+   "text": "Option 1",
+   "html": "<p>Option 1</p>"
+  },
+  {
+   "id": "3",
+   "text": "Option 2",
+   "html": "<p>Option 2</p>"
+  },
+  {
+   "id": "4",
+   "text": "Option 4",
+   "html": "<p>Option 4</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

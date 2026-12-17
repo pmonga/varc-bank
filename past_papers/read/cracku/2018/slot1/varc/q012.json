@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 12,
+ "kind": "choices",
+ "text": "The author lists all of the following as outcomes of the Second World War EXCEPT:",
+ "html": "\n            \n                <div><p>The author lists all of the following as outcomes of the Second World War EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "US recognition of India’s strategic location and role in the War.",
+   "html": "<p>US recognition of India’s strategic location and role in the War.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the large financial debt India owed to Britain after the War.",
+   "html": "<p>the large financial debt India owed to Britain after the War.</p>"
+  },
+  {
+   "id": "3",
+   "text": "large-scale deaths in Bengal as a result of deprivation and famine.",
+   "html": "<p>large-scale deaths in Bengal as a result of deprivation and famine.</p>"
+  },
+  {
+   "id": "4",
+   "text": "independence of the subcontinent and its partition into two countries.",
+   "html": "<p>independence of the subcontinent and its partition into two countries.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s1-p2",
+ "direction": null,
+ "pictures": []
+}

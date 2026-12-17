@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:38.147Z",
+ "year": 2023,
+ "slot": 3,
+ "section": "varc",
+ "number": 17,
+ "kind": "choices",
+ "text": "The author endorses Pinker’s views on the importance of logical reasoning as it:",
+ "html": "\n            \n                <div><p>The author endorses Pinker’s views on the importance of logical reasoning as it:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "provides a moral compass for resolving important ethical dilemmas.",
+   "html": "<p>provides a moral compass for resolving important ethical dilemmas.</p>"
+  },
+  {
+   "id": "2",
+   "text": "focuses public attention on real issues like development rather than sensational events.",
+   "html": "<p>focuses public attention on real issues like development rather than sensational events.</p>"
+  },
+  {
+   "id": "3",
+   "text": "equips people with the ability to tackle challenging practical problems.",
+   "html": "<p>equips people with the ability to tackle challenging practical problems.</p>"
+  },
+  {
+   "id": "4",
+   "text": "helps people to gain expertise in statistics and other scientific disciplines.",
+   "html": "<p>helps people to gain expertise in statistics and other scientific disciplines.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s3-p3",
+ "direction": null,
+ "pictures": []
+}

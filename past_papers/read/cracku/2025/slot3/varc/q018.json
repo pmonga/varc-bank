@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:21.614Z",
+ "year": 2025,
+ "slot": 3,
+ "section": "varc",
+ "number": 18,
+ "kind": "choices",
+ "text": "All of the following, if true, would weaken the narrative presented in the passage EXCEPT that:",
+ "html": "\n            \n                <div><p>All of the following, if true, would weaken the narrative presented in the passage EXCEPT that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "certain tribal groups in India are responsible for climate change because their sustenance has historically depended on mass scale deforestation.",
+   "html": "<p>certain tribal groups in India are responsible for climate change because their sustenance has historically depended on mass scale deforestation.</p>"
+  },
+  {
+   "id": "2",
+   "text": "before British rule, peasants and tribal groups were denied access to forest resources by Indian rulers and their administrations.",
+   "html": "<p>before British rule, peasants and tribal groups were denied access to forest resources by Indian rulers and their administrations.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the timber requirement for railway works in nineteenth century India was met through import from China, in exchange for spices.",
+   "html": "<p>the timber requirement for railway works in nineteenth century India was met through import from China, in exchange for spices.</p>"
+  },
+  {
+   "id": "4",
+   "text": "nineteenth century German forestry experts were infamous for violating the rights of indigenous communities that lived in forest regions.",
+   "html": "<p>nineteenth century German forestry experts were infamous for violating the rights of indigenous communities that lived in forest regions.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s3-p3",
+ "direction": null,
+ "pictures": []
+}

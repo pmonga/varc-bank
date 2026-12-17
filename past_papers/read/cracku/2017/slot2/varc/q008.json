@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 8,
+ "kind": "choices",
+ "text": "The writer praises typewriters for all the following reasons EXCEPT",
+ "html": "\n            \n                <div><p>The writer praises typewriters for all the following reasons EXCEPT</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Unlike computers, they can only be used for typing.",
+   "html": "<p>Unlike computers, they can only be used for typing.</p>"
+  },
+  {
+   "id": "2",
+   "text": "You cannot revise what you have typed on a typewriter.",
+   "html": "<p>You cannot revise what you have typed on a typewriter.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Typewriters are noisier than computers.",
+   "html": "<p>Typewriters are noisier than computers.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Typewriters are messier to use than computers.",
+   "html": "<p>Typewriters are messier to use than computers.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p2",
+ "direction": null,
+ "pictures": []
+}

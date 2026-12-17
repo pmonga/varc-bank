@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:55.634Z",
+ "year": 2018,
+ "slot": 2,
+ "section": "varc",
+ "number": 6,
+ "kind": "choices",
+ "text": "The main objective of the passage is to:",
+ "html": "\n            \n                <div><p>The main objective of the passage is to:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "highlight the beauty, finer structures and celestial drama of Saturn’s rings and moons.",
+   "html": "<p>highlight the beauty, finer structures and celestial drama of Saturn’s rings and moons.</p>"
+  },
+  {
+   "id": "2",
+   "text": "establish that Saturn’s rings and inner moons have been around since the beginning of time.",
+   "html": "<p>establish that Saturn’s rings and inner moons have been around since the beginning of time.</p>"
+  },
+  {
+   "id": "3",
+   "text": "provide evidence that Saturn’s rings and moons are recent creations.",
+   "html": "<p>provide evidence that Saturn’s rings and moons are recent creations.</p>"
+  },
+  {
+   "id": "4",
+   "text": "demonstrate how the orbital patterns of Saturn’s rings and moons change over time.",
+   "html": "<p>demonstrate how the orbital patterns of Saturn’s rings and moons change over time.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s2-p1",
+ "direction": null,
+ "pictures": []
+}

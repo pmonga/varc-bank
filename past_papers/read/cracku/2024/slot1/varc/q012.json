@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:44.800Z",
+ "year": 2024,
+ "slot": 1,
+ "section": "varc",
+ "number": 12,
+ "kind": "choices",
+ "text": "Which one of the following statements, if true, would best invalidate the main argument of the passage?",
+ "html": "\n            \n                <div><p>Which one of the following statements, if true, would best invalidate the main argument of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Recent research has irrefutably proven that Blu-Ray discs have a shelf life of at least 100 years.",
+   "html": "<p>Recent research has irrefutably proven that Blu-Ray discs have a shelf life of at least 100 years.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Studios and streaming services have committed to giving customers perpetual and platform independent access to the original digital content they have paid for.",
+   "html": "<p>Studios and streaming services have committed to giving customers perpetual and platform independent access to the original digital content they have paid for.</p>"
+  },
+  {
+   "id": "3",
+   "text": "When moving to a different geographical location, customers can easily use Virtual Private Networks (VPNs) to bypass geo-blocking and regain access to their content on any streaming service.",
+   "html": "<p>When moving to a different geographical location, customers can easily use Virtual Private Networks (VPNs) to bypass geo-blocking and regain access to their content on any streaming service.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Improved cloud storage services have made it possible for movie collections to now be preserved in perpetuity, without the need to keep migrating the files.",
+   "html": "<p>Improved cloud storage services have made it possible for movie collections to now be preserved in perpetuity, without the need to keep migrating the files.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s1-p2",
+ "direction": null,
+ "pictures": []
+}

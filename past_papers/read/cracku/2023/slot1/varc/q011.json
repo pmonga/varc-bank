@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:24.468Z",
+ "year": 2023,
+ "slot": 1,
+ "section": "varc",
+ "number": 11,
+ "kind": "choices",
+ "text": "The author of the passage mentions Galbraith’s “The Affluent Society” to:",
+ "html": "\n            \n                <div><p>The author of the passage mentions Galbraith’s “The Affluent Society” to:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "show how Galbraith’s theories refute Sahlins’s thesis on the contentment of pre-hunter-gatherer communities.",
+   "html": "<p>show how Galbraith’s theories refute Sahlins’s thesis on the contentment of pre-hunter-gatherer communities.</p>"
+  },
+  {
+   "id": "2",
+   "text": "contrast the materialist nature of contemporary growth paths with the pacifist content ways of living among the foragers.",
+   "html": "<p>contrast the materialist nature of contemporary growth paths with the pacifist content ways of living among the foragers.</p>"
+  },
+  {
+   "id": "3",
+   "text": "document the influence of Galbraith’s cynical views on modern consumerism on Sahlins’s analysis of pre-historic societies.",
+   "html": "<p>document the influence of Galbraith’s cynical views on modern consumerism on Sahlins’s analysis of pre-historic societies.</p>"
+  },
+  {
+   "id": "4",
+   "text": "show how Sahlins’s views complemented Galbraith’s criticism of the consumerism and inequality of contemporary society.",
+   "html": "<p>show how Sahlins’s views complemented Galbraith’s criticism of the consumerism and inequality of contemporary society.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s1-p2",
+ "direction": null,
+ "pictures": []
+}

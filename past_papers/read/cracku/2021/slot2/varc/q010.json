@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:49.120Z",
+ "year": 2021,
+ "slot": 2,
+ "section": "varc",
+ "number": 10,
+ "kind": "choices",
+ "text": "The author mentions the Welsh language to show that:",
+ "html": "\n            \n                <div><p>The author mentions the Welsh language to show that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "efforts to integrate Welsh speakers in the English-speaking fold have been fruitless.",
+   "html": "<p>efforts to integrate Welsh speakers in the English-speaking fold have been fruitless.</p>"
+  },
+  {
+   "id": "2",
+   "text": "languages can revive even after their speakers have gone through a “language shift”.",
+   "html": "<p>languages can revive even after their speakers have gone through a “language shift”.</p>"
+  },
+  {
+   "id": "3",
+   "text": "vulnerable languages can rebound with state effort.",
+   "html": "<p>vulnerable languages can rebound with state effort.</p>"
+  },
+  {
+   "id": "4",
+   "text": "while often pilloried, globalisation can, in fact, support linguistic revival.",
+   "html": "<p>while often pilloried, globalisation can, in fact, support linguistic revival.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s2-p2",
+ "direction": null,
+ "pictures": []
+}

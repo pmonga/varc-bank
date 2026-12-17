@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 31,
+ "kind": "choices",
+ "text": "Which one of the following best captures the meaning of the statement, “Topophilia is difficult to design for and impossible to quantify . . .”?",
+ "html": "\n            \n                <div><p>Which one of the following best captures the meaning of the statement, “Topophilia is difficult to design for and impossible to quantify . . .”?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The deep anomie of modern urbanisation led to new urbanism’s intricate sense of place.",
+   "html": "<p>The deep anomie of modern urbanisation led to new urbanism’s intricate sense of place.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Architects have to objectively quantify spaces and hence cannot be topophilic.",
+   "html": "<p>Architects have to objectively quantify spaces and hence cannot be topophilic.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Philosopher-architects are uniquely suited to develop topophilic design",
+   "html": "<p>Philosopher-architects are uniquely suited to develop topophilic design</p>"
+  },
+  {
+   "id": "4",
+   "text": "People’s responses to their environment are usually subjective and so cannot be rendered in design.",
+   "html": "<p>People’s responses to their environment are usually subjective and so cannot be rendered in design.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p5",
+ "direction": null,
+ "pictures": []
+}

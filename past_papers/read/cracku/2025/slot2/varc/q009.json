@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:14.514Z",
+ "year": 2025,
+ "slot": 2,
+ "section": "varc",
+ "number": 9,
+ "kind": "choices",
+ "text": "All of the following statements from the passage affirm the disjunct between the claims about AI made by tech companies and what AI actually does EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following statements from the passage affirm the disjunct between the claims about AI made by tech companies and what AI actually does EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "“When I prompted Microsoft’s Bing Image Creator to produce a picture of engineers and space explorers, it gave me an entirely male cast of characters . . .”",
+   "html": "<p>“When I prompted Microsoft’s Bing Image Creator to produce a picture of engineers and space explorers, it gave me an entirely male cast of characters . . .”</p>"
+  },
+  {
+   "id": "2",
+   "text": "“In my own ChatGPT dialogues, I wanted to enact how the product’s veneer of collegial neutrality could lull us into absorbing false or biased responses without much critical engagement.”",
+   "html": "<p>“In my own ChatGPT dialogues, I wanted to enact how the product’s veneer of collegial neutrality could lull us into absorbing false or biased responses without much critical engagement.”</p>"
+  },
+  {
+   "id": "3",
+   "text": "“I’m not aware of research on whether ChatGPT tends to favor big tech, OpenAI or Altman, and I can only guess why it seemed that way in our conversation.”",
+   "html": "<p>“I’m not aware of research on whether ChatGPT tends to favor big tech, OpenAI or Altman, and I can only guess why it seemed that way in our conversation.”</p>"
+  },
+  {
+   "id": "4",
+   "text": "“It’s a dynamic that makes us complicit in big tech’s accumulation of wealth and power: we’re both victims and beneficiaries.”",
+   "html": "<p>“It’s a dynamic that makes us complicit in big tech’s accumulation of wealth and power: we’re both victims and beneficiaries.”</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s2-p2",
+ "direction": null,
+ "pictures": []
+}

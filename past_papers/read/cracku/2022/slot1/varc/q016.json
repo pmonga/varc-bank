@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:04.644Z",
+ "year": 2022,
+ "slot": 1,
+ "section": "varc",
+ "number": 16,
+ "kind": "choices",
+ "text": "“Through meditation and the right attitude, one allows emotions to happen to oneself (it is impossible to prevent this), but one is advised to observe the emotions without necessarily acting on them; one achieves some distance and decides what has value and what does not have value.”\nIn the context of the passage, which one of the following is not a possible implication of the quoted statement?",
+ "html": "\n            \n                <div><p>“Through meditation and the right attitude, one allows emotions to happen to oneself (it is impossible to prevent this), but one is advised to observe the emotions without necessarily acting on them; one achieves some distance and decides what has value and what does not have value.” </p>\n<p>In the context of the passage, which one of the following is not a possible implication of the quoted statement?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "“Meditation and the right attitude”, in this instance, implies an initially passive reception of all experiences.",
+   "html": "<p>“Meditation and the right attitude”, in this instance, implies an initially passive reception of all experiences.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Meditation allows certain out-of-body experiences that permit us to gain the distance necessary to control our emotions.",
+   "html": "<p>Meditation allows certain out-of-body experiences that permit us to gain the distance necessary to control our emotions.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The observation of emotions in a distant manner corresponds to the second movement referred to earlier in the passage.",
+   "html": "<p>The observation of emotions in a distant manner corresponds to the second movement referred to earlier in the passage.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Emotional responses can make it difficult to distinguish valuable experiences from valueless experiences.",
+   "html": "<p>Emotional responses can make it difficult to distinguish valuable experiences from valueless experiences.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s1-p3",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:31.247Z",
+ "year": 2023,
+ "slot": 2,
+ "section": "varc",
+ "number": 20,
+ "kind": "choices",
+ "text": "The author of the passage refers to “the Davos elite” to illustrate his views on:",
+ "html": "\n            \n                <div><p>The author of the passage refers to “the Davos elite” to illustrate his views on:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the unlikelihood of a return to the liberalism of the past as long as the rich continue to benefit from the decline in liberal values.",
+   "html": "<p>the unlikelihood of a return to the liberalism of the past as long as the rich continue to benefit from the decline in liberal values.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the way the debate around liberalism has been captured by the rich who have managed to insulate themselves from economic hardships.",
+   "html": "<p>the way the debate around liberalism has been captured by the rich who have managed to insulate themselves from economic hardships.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the hypocrisy of the liberal rich, who profess to subscribe to liberal values while cornering most of the wealth.",
+   "html": "<p>the hypocrisy of the liberal rich, who profess to subscribe to liberal values while cornering most of the wealth.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the fact that the rise in liberalism had led to a greater interest in shared futures from unlikely social classes.",
+   "html": "<p>the fact that the rise in liberalism had led to a greater interest in shared futures from unlikely social classes.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s2-p4",
+ "direction": null,
+ "pictures": []
+}

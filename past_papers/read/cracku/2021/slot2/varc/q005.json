@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:49.120Z",
+ "year": 2021,
+ "slot": 2,
+ "section": "varc",
+ "number": 5,
+ "kind": "choices",
+ "text": "The author of the passage is most likely to support which one of the following statements?",
+ "html": "\n            \n                <div><p>The author of the passage is most likely to support which one of the following statements?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The confidence with which we maintain something to be true is usually independent of the source of the alleged truth.",
+   "html": "<p>The confidence with which we maintain something to be true is usually independent of the source of the alleged truth.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The scandal of philosophy is that we might not know anything at all about reality if we think of reality as independent of our perceptions, ideas or descriptions.",
+   "html": "<p>The scandal of philosophy is that we might not know anything at all about reality if we think of reality as independent of our perceptions, ideas or descriptions.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The actions taken on the basis of presumed knowledge are rational and justifiable if we are confident that that knowledge is widely held.",
+   "html": "<p>The actions taken on the basis of presumed knowledge are rational and justifiable if we are confident that that knowledge is widely held.</p>"
+  },
+  {
+   "id": "4",
+   "text": "For the sceptic, if we think of reality as independent of our perceptions, ideas or descriptions, we should aim to know that reality independently too.",
+   "html": "<p>For the sceptic, if we think of reality as independent of our perceptions, ideas or descriptions, we should aim to know that reality independently too.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s2-p1",
+ "direction": null,
+ "pictures": []
+}

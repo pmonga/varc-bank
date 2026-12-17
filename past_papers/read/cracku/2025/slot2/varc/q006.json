@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:14.514Z",
+ "year": 2025,
+ "slot": 2,
+ "section": "varc",
+ "number": 6,
+ "kind": "choices",
+ "text": "The passage given below is followed by four summaries. Choose the option that best captures the essence of the passage.\nIn 1903, left-wing feminist Elizabeth Magie invented The Landlord’s Game, the original version of what became Monopoly. It was designed as a powerful teaching tool to illustrate the dangers of monopolies and how wealth could concentrate in the hands of a few. The game featured a circular path, properties, and a “Go to Jail” space. Magie created two rule sets: one “monopolist” version where players crushed opponents through accumulation, and another, more radical “Prosperity” version, where everyone shared in the wealth, promoting fairness and equity. Years later, unemployed Charles Darrow sold a simplified version to Parker Brothers. They paid Magie only $500 for her patent—without royalties—and credited Darrow as the sole inventor. For decades, his tale of inventing the game in his basement remained the official story, while Magie’s name and her original, anti-capitalist message were left in the shadows.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four summaries. Choose the option that best captures the essence of the passage.</strong></p>\n<p>In 1903, left-wing feminist Elizabeth Magie invented The Landlord’s Game, the original version of what became Monopoly. It was designed as a powerful teaching tool to illustrate the dangers of monopolies and how wealth could concentrate in the hands of a few. The game featured a circular path, properties, and a “Go to Jail” space. Magie created two rule sets: one “monopolist” version where players crushed opponents through accumulation, and another, more radical “Prosperity” version, where everyone shared in the wealth, promoting fairness and equity. Years later, unemployed Charles Darrow sold a simplified version to Parker Brothers. They paid Magie only $500 for her patent—without royalties—and credited Darrow as the sole inventor. For decades, his tale of inventing the game in his basement remained the official story, while Magie’s name and her original, anti-capitalist message were left in the shadows.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "It is ironical that a left-wing feminist lost credit for the Landlord’s Game to an unemployed man, who plagiarised and sold one version of the twin game to Parker Brothers for a meagre sum, denying her royalties.",
+   "html": "<p>It is ironical that a left-wing feminist lost credit for the Landlord’s Game to an unemployed man, who plagiarised and sold one version of the twin game to Parker Brothers for a meagre sum, denying her royalties.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Celebrated icons of the gaming industry, Charles Darrow and Parker Brothers, snatched the feminist icon Elizabeth Magie’s original design and transformed Monopoly into a worldwide phenomenon, while barely acknowledging her.",
+   "html": "<p>Celebrated icons of the gaming industry, Charles Darrow and Parker Brothers, snatched the feminist icon Elizabeth Magie’s original design and transformed Monopoly into a worldwide phenomenon, while barely acknowledging her.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Only one version of Monopoly became famous because of Charles Darrow’s relentless basement work, carefully refining Elizabeth Magie’s original idea into an engaging and entertaining pastime that he successfully patented and sold, symbolizing what many regarded as the ultimate triumph of individual ingenuity.",
+   "html": "<p>Only one version of Monopoly became famous because of Charles Darrow’s relentless basement work, carefully refining Elizabeth Magie’s original idea into an engaging and entertaining pastime that he successfully patented and sold, symbolizing what many regarded as the ultimate triumph of individual ingenuity.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Parker Brothers’ capitalist intent led to them acquiring from Charles Darrow a simplified version of Elizabeth Magie’s original game, transforming it into a widespread commercial success while providing her only minimal financial compensation and granting scant public recognition.",
+   "html": "<p>Parker Brothers’ capitalist intent led to them acquiring from Charles Darrow a simplified version of Elizabeth Magie’s original game, transforming it into a widespread commercial success while providing her only minimal financial compensation and granting scant public recognition.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

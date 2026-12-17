@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:11.044Z",
+ "year": 2022,
+ "slot": 2,
+ "section": "varc",
+ "number": 14,
+ "kind": "choices",
+ "text": "Which of the following statements best represents the essence of the passage?",
+ "html": "\n            \n                <div><p>Which of the following statements best represents the essence of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "It is usual in social thought to treat culture and tradition as different from institutions.",
+   "html": "<p>It is usual in social thought to treat culture and tradition as different from institutions.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Language is the fundamental formal institution for social life and for science.",
+   "html": "<p>Language is the fundamental formal institution for social life and for science.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The stock exchange and the black market are both market institutions.",
+   "html": "<p>The stock exchange and the black market are both market institutions.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Institutions are structures that serve to coordinate the actions of individuals.",
+   "html": "<p>Institutions are structures that serve to coordinate the actions of individuals.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s2-p2",
+ "direction": null,
+ "pictures": []
+}

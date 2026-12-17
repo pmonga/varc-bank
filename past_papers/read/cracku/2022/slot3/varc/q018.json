@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:18.088Z",
+ "year": 2022,
+ "slot": 3,
+ "section": "varc",
+ "number": 18,
+ "kind": "choices",
+ "text": "In the context of the passage, all of the following can be considered examples of human-centered automation EXCEPT:",
+ "html": "\n            \n                <div><p>In the context of the passage, all of the following can be considered examples of human-centered automation EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "medical software that provides optional feedback on the doctor’s analysis of the medical situation.",
+   "html": "<p>medical software that provides optional feedback on the doctor’s analysis of the medical situation.</p>"
+  },
+  {
+   "id": "2",
+   "text": "a smart-home system that changes the temperature as instructed by the resident.",
+   "html": "<p>a smart-home system that changes the temperature as instructed by the resident.</p>"
+  },
+  {
+   "id": "3",
+   "text": "software that auto-completes text when the user writes an email.",
+   "html": "<p>software that auto-completes text when the user writes an email.</p>"
+  },
+  {
+   "id": "4",
+   "text": "software that offers interpretations when requested by the human operator.",
+   "html": "<p>software that offers interpretations when requested by the human operator.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s3-p4",
+ "direction": null,
+ "pictures": []
+}

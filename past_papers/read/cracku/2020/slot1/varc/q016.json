@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:16.602Z",
+ "year": 2020,
+ "slot": 1,
+ "section": "varc",
+ "number": 16,
+ "kind": "choices",
+ "text": "The author makes all of the following arguments in the passage, EXCEPT:",
+ "html": "\n            \n                <div><p>The author makes all of the following arguments in the passage, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The failure of the French Revolution was because of its betrayal by the new class of politicians who emerged from it.",
+   "html": "<p>The failure of the French Revolution was because of its betrayal by the new class of politicians who emerged from it.</p>"
+  },
+  {
+   "id": "2",
+   "text": "For anarchists, the state is the enemy because all states apply violence and terror to maintain their control.",
+   "html": "<p>For anarchists, the state is the enemy because all states apply violence and terror to maintain their control.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Individualist anarchism is actually constituted of many streams, all of which focus on the autonomy of the individual.",
+   "html": "<p>Individualist anarchism is actually constituted of many streams, all of which focus on the autonomy of the individual.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The popular perception of anarchism as espousing lawlessness and violence comes from a mainstream mistrust of collectivism.",
+   "html": "<p>The popular perception of anarchism as espousing lawlessness and violence comes from a mainstream mistrust of collectivism.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s1-p3",
+ "direction": null,
+ "pictures": []
+}

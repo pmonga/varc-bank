@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 32,
+ "kind": "choices",
+ "text": "Which one of the following statements can be inferred from the passage?",
+ "html": "\n            \n                <div><p>Which one of the following statements can be inferred from the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "In an ecosystem, altering any one element has a ripple effect on all others.",
+   "html": "<p>In an ecosystem, altering any one element has a ripple effect on all others.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Climate change affects temperate and Artie regions more than equatorial or arid ones.",
+   "html": "<p>Climate change affects temperate and Artie regions more than equatorial or arid ones.</p>"
+  },
+  {
+   "id": "3",
+   "text": "A compact layer of wool is warmer than a similarly compact layer of goose down.",
+   "html": "<p>A compact layer of wool is warmer than a similarly compact layer of goose down.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The loss of the subnivium, while tragic, will affect only temperate and Artic regions.",
+   "html": "<p>The loss of the subnivium, while tragic, will affect only temperate and Artic regions.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p5",
+ "direction": null,
+ "pictures": []
+}

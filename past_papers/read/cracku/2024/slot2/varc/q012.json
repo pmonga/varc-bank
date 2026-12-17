@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:51.562Z",
+ "year": 2024,
+ "slot": 2,
+ "section": "varc",
+ "number": 12,
+ "kind": "choices",
+ "text": "Carrier, Babbage, and Edison are mentioned in the passage to illustrate the author’s point that",
+ "html": "\n            \n                <div><p>Carrier, Babbage, and Edison are mentioned in the passage to illustrate the author’s point that</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the secondary effect of past inventions mostly resulted in the creation of new inventions.",
+   "html": "<p>the secondary effect of past inventions mostly resulted in the creation of new inventions.</p>"
+  },
+  {
+   "id": "2",
+   "text": "these inventors could not have visualised the eventual impact of their inventions on society.",
+   "html": "<p>these inventors could not have visualised the eventual impact of their inventions on society.</p>"
+  },
+  {
+   "id": "3",
+   "text": "despite the original intention, the unintended consequences of their inventions were largely beneficial.",
+   "html": "<p>despite the original intention, the unintended consequences of their inventions were largely beneficial.</p>"
+  },
+  {
+   "id": "4",
+   "text": "inventions typically end up being used for entirely different purposes than the intended ones.",
+   "html": "<p>inventions typically end up being used for entirely different purposes than the intended ones.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s2-p3",
+ "direction": null,
+ "pictures": []
+}

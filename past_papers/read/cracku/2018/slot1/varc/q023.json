@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 23,
+ "kind": "choices",
+ "text": "The passage uses the metaphor of a dog walker to argue that evolutionary adaptation is most comprehensively understood as being determined by:",
+ "html": "\n            \n                <div><p>The passage uses the metaphor of a dog walker to argue that evolutionary adaptation is most comprehensively understood as being determined by:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "ecological, hormonal, extra genetic and genetic legacies.",
+   "html": "<p>ecological, hormonal, extra genetic and genetic legacies.</p>"
+  },
+  {
+   "id": "2",
+   "text": "genetic, epigenetic, developmental factors, and ecological legacies.",
+   "html": "<p>genetic, epigenetic, developmental factors, and ecological legacies.</p>"
+  },
+  {
+   "id": "3",
+   "text": "extra genetic, genetic, epigenetic and genomic legacies.",
+   "html": "<p>extra genetic, genetic, epigenetic and genomic legacies.</p>"
+  },
+  {
+   "id": "4",
+   "text": "socio-cultural, genetic, epigenetic, and genomic legacies.",
+   "html": "<p>socio-cultural, genetic, epigenetic, and genomic legacies.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s1-p4",
+ "direction": null,
+ "pictures": []
+}

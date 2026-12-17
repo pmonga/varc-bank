@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 9,
+ "kind": "choices",
+ "text": "Which of the following measures is Bradshaw most likely to support to address the problem of elephant aggression?",
+ "html": "\n            \n                <div><p>Which of the following measures is Bradshaw most likely to support to address the problem of elephant aggression?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The development of treatment programmes for elephants drawing on insights gained from treating post-traumatic stress disorder in humans.",
+   "html": "<p>The development of treatment programmes for elephants drawing on insights gained from treating post-traumatic stress disorder in humans.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Increased funding for research into the similarity of humans and other animals drawing on insights gained from human-elephant similarities.",
+   "html": "<p>Increased funding for research into the similarity of humans and other animals drawing on insights gained from human-elephant similarities.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Studying the impact of isolating elephant calves on their early brain development, behaviour and aggression.",
+   "html": "<p>Studying the impact of isolating elephant calves on their early brain development, behaviour and aggression.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Funding of more studies to better understand the impact of testosterone on male elephant aggression.",
+   "html": "<p>Funding of more studies to better understand the impact of testosterone on male elephant aggression.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s1-p1",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:07.944Z",
+ "year": 2025,
+ "slot": 1,
+ "section": "varc",
+ "number": 14,
+ "kind": "choices",
+ "text": "The mention of Stravinsky's description of music in the first paragraph does all the following EXCEPT:",
+ "html": "\n            \n                <div><p>The mention of Stravinsky's description of music in the first paragraph does all the following EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "help us determine which sounds are musical and which are not.",
+   "html": "<p>help us determine which sounds are musical and which are not.</p>"
+  },
+  {
+   "id": "2",
+   "text": "respond to and expand upon earlier understandings of music.",
+   "html": "<p>respond to and expand upon earlier understandings of music.</p>"
+  },
+  {
+   "id": "3",
+   "text": "complicate our notion of what is communicated through music.",
+   "html": "<p>complicate our notion of what is communicated through music.</p>"
+  },
+  {
+   "id": "4",
+   "text": "allow us to classify electronic music as music.",
+   "html": "<p>allow us to classify electronic music as music.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s1-p3",
+ "direction": null,
+ "pictures": []
+}

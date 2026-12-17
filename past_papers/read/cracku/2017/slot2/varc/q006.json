@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 6,
+ "kind": "choices",
+ "text": "Which one of the following best describes what the passage is trying to do?",
+ "html": "\n            \n                <div><p>Which one of the following best describes what the passage is trying to do?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "It describes why people continue to use typewriters even in the digital age.",
+   "html": "<p>It describes why people continue to use typewriters even in the digital age.</p>"
+  },
+  {
+   "id": "2",
+   "text": "It argues that typewriters will continue to be used even though they are an obsolete technology.",
+   "html": "<p>It argues that typewriters will continue to be used even though they are an obsolete technology.</p>"
+  },
+  {
+   "id": "3",
+   "text": "It highlights the personal benefits of using typewriters.",
+   "html": "<p>It highlights the personal benefits of using typewriters.</p>"
+  },
+  {
+   "id": "4",
+   "text": "It shows that computers offer fewer options than typewriters.",
+   "html": "<p>It shows that computers offer fewer options than typewriters.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p2",
+ "direction": null,
+ "pictures": []
+}

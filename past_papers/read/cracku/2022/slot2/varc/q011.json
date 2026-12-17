@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:11.044Z",
+ "year": 2022,
+ "slot": 2,
+ "section": "varc",
+ "number": 11,
+ "kind": "choices",
+ "text": "“Consider the fact that the stock exchange and the black market are both market institutions, one formal one not.” Which one of the following statements best explains this quote, in the context of the passage?",
+ "html": "\n            \n                <div><p>“Consider the fact that the stock exchange and the black market are both market institutions, one formal one not.” Which one of the following statements best explains this quote, in the context of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Market instruments can be formally traded in the stock exchange and informally traded in the black market.",
+   "html": "<p>Market instruments can be formally traded in the stock exchange and informally traded in the black market.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The stock exchange and the black market are both organised to function by rules.",
+   "html": "<p>The stock exchange and the black market are both organised to function by rules.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The stock exchange and the black market are examples of how, even within the same domain, different kinds of institutions can co-exist.",
+   "html": "<p>The stock exchange and the black market are examples of how, even within the same domain, different kinds of institutions can co-exist.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The stock exchange and the black market are both dependent on the market to survive.",
+   "html": "<p>The stock exchange and the black market are both dependent on the market to survive.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s2-p2",
+ "direction": null,
+ "pictures": []
+}

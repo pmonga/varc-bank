@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:31.284Z",
+ "year": 2020,
+ "slot": 3,
+ "section": "varc",
+ "number": 13,
+ "kind": "choices",
+ "text": "Which one of the following, if false, could be seen as supporting the author’s claims?",
+ "html": "\n            \n                <div><p>Which one of the following, if false, could be seen as supporting the author’s claims?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The huge gap between science and the arts has steadily narrowed over time.",
+   "html": "<p>The huge gap between science and the arts has steadily narrowed over time.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The economic crisis was not a failure of collective action to rectify economic problems.",
+   "html": "<p>The economic crisis was not a failure of collective action to rectify economic problems.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Most people are yet to gain any real understanding of the workings of the financial world.",
+   "html": "<p>Most people are yet to gain any real understanding of the workings of the financial world.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The global economic crisis lasted for more than two years.",
+   "html": "<p>The global economic crisis lasted for more than two years.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s3-p2",
+ "direction": null,
+ "pictures": []
+}

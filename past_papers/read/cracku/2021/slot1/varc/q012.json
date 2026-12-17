@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:40.895Z",
+ "year": 2021,
+ "slot": 1,
+ "section": "varc",
+ "number": 12,
+ "kind": "choices",
+ "text": "All of the following arguments are made in the passage EXCEPT that:",
+ "html": "\n            \n                <div><p>All of the following arguments are made in the passage EXCEPT that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "in More’s time, there was plenty and security, so people did not need restraints that could appear unreasonable.",
+   "html": "<p>in More’s time, there was plenty and security, so people did not need restraints that could appear unreasonable.</p>"
+  },
+  {
+   "id": "2",
+   "text": "there have been thousands of communities where homogeneity and stability have been achieved through choice, rather than by force.",
+   "html": "<p>there have been thousands of communities where homogeneity and stability have been achieved through choice, rather than by force.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the tradition of utopian literature has often shown societies in which it would be nearly impossible for anyone to be sinful or criminal.",
+   "html": "<p>the tradition of utopian literature has often shown societies in which it would be nearly impossible for anyone to be sinful or criminal.</p>"
+  },
+  {
+   "id": "4",
+   "text": "in early modern utopianism, the stability of utopian societies was seen to be achieved only with individuals surrendering their sense of self.",
+   "html": "<p>in early modern utopianism, the stability of utopian societies was seen to be achieved only with individuals surrendering their sense of self.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s1-p3",
+ "direction": null,
+ "pictures": []
+}

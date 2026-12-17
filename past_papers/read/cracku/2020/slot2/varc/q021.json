@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:23.368Z",
+ "year": 2020,
+ "slot": 2,
+ "section": "varc",
+ "number": 21,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nThe rural-urban continuum and the heterogeneity of urban settings pose an obvious challenge to identifying urban areas and measuring urbanization rates in a consistent way within and across countries. An objective methodology for distinguishing between urban and rural areas that is based on one or two metrics with fixed thresholds may not adequately capture the wide diversity of places. A richer combination of criteria would better describe the multifaceted nature of a city’s function and its environment, but the joint interpretation of these criteria may require an element of human judgment.",
+ "html": "\n            \n                <div><p>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</p>\n<p>The rural-urban continuum and the heterogeneity of urban settings pose an obvious challenge to identifying urban areas and measuring urbanization rates in a consistent way within and across countries. An objective methodology for distinguishing between urban and rural areas that is based on one or two metrics with fixed thresholds may not adequately capture the wide diversity of places. A richer combination of criteria would better describe the multifaceted nature of a city’s function and its environment, but the joint interpretation of these criteria may require an element of human judgment.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "With the diversity of urban landscapes, measurable criteria for defining urban areas may need to be supplemented with human judgement.",
+   "html": "<p>With the diversity of urban landscapes, measurable criteria for defining urban areas may need to be supplemented with human judgement.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Current methodologies used to define urban and rural areas are no longer relevant to our being able to study trends in urbanisation.",
+   "html": "<p>Current methodologies used to define urban and rural areas are no longer relevant to our being able to study trends in urbanisation.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The difficulty of accurately identifying urban areas means that we need to create a rich combination of criteria that can be applied to all urban areas.",
+   "html": "<p>The difficulty of accurately identifying urban areas means that we need to create a rich combination of criteria that can be applied to all urban areas.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Distinguishing between urban and rural areas might call for some judgement on the objective methodology being used to define a city’s functions.",
+   "html": "<p>Distinguishing between urban and rural areas might call for some judgement on the objective methodology being used to define a city’s functions.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

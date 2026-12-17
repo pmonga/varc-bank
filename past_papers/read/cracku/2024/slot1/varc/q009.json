@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:44.800Z",
+ "year": 2024,
+ "slot": 1,
+ "section": "varc",
+ "number": 9,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nCartographers design and create maps to communicate information about phenomena located somewhere on our planet. In the past, cartographers did not worry too much about who was going to read their maps. Although some simple “usability” research was done—like comparing whether circle or bar symbols worked best—cartographers knew how to make maps. This has changed now, however, due to all kinds of societal and technological developments. Today, map readers are more demanding—mostly because of the tools they use to read maps. Cartographers, who are also influenced by these trends, are now more interested in seeing if their products are efficient, effective, and appreciated.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</strong></p>\n<p>Cartographers design and create maps to communicate information about phenomena located somewhere on our planet. In the past, cartographers did not worry too much about who was going to read their maps. Although some simple “usability” research was done—like comparing whether circle or bar symbols worked best—cartographers knew how to make maps. This has changed now, however, due to all kinds of societal and technological developments. Today, map readers are more demanding—mostly because of the tools they use to read maps. Cartographers, who are also influenced by these trends, are now more interested in seeing if their products are efficient, effective, and appreciated.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Today, cartographers also need to look into the usability of maps because of the new technological developments.",
+   "html": "<p>Today, cartographers also need to look into the usability of maps because of the new technological developments.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Modern mapmakers evaluate a map’s effectiveness efficiency and satisfaction of the user through a series of experiments",
+   "html": "<p>Modern mapmakers evaluate a map’s effectiveness efficiency and satisfaction of the user through a series of experiments</p>"
+  },
+  {
+   "id": "3",
+   "text": "Maps are being used for a variety of reasons and therefore map readers have become more demanding",
+   "html": "<p>Maps are being used for a variety of reasons and therefore map readers have become more demanding</p>"
+  },
+  {
+   "id": "4",
+   "text": "New technological developments have prompted cartographers to experiment with their maps by applying these new innovations.",
+   "html": "<p>New technological developments have prompted cartographers to experiment with their maps by applying these new innovations.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:09.531Z",
+ "year": 2019,
+ "slot": 2,
+ "section": "varc",
+ "number": 2,
+ "kind": "choices",
+ "text": "In the context of the passage, the author refers to Manaus in order to:",
+ "html": "\n            \n                <div><p>In the context of the passage, the author refers to Manaus in order to:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "explain how urban areas help the environment.",
+   "html": "<p>explain how urban areas help the environment.</p>"
+  },
+  {
+   "id": "2",
+   "text": "describe the infrastructure efficiencies of living in a city.",
+   "html": "<p>describe the infrastructure efficiencies of living in a city.</p>"
+  },
+  {
+   "id": "3",
+   "text": "promote cities as employment hubs for people.",
+   "html": "<p>promote cities as employment hubs for people.</p>"
+  },
+  {
+   "id": "4",
+   "text": "explain where cities source their labour for factories.",
+   "html": "<p>explain where cities source their labour for factories.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s2-p1",
+ "direction": null,
+ "pictures": []
+}

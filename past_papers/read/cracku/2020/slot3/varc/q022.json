@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:31.284Z",
+ "year": 2020,
+ "slot": 3,
+ "section": "varc",
+ "number": 22,
+ "kind": "choices",
+ "text": "The author has differing views from Bregman regarding:",
+ "html": "\n            \n                <div><p>The author has differing views from Bregman regarding:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the role of agriculture in the advancement of knowledge.",
+   "html": "<p>the role of agriculture in the advancement of knowledge.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the role of pathogens in the spread of infectious diseases.",
+   "html": "<p>the role of pathogens in the spread of infectious diseases.</p>"
+  },
+  {
+   "id": "3",
+   "text": "a property-less mode of living being socially harmonious.",
+   "html": "<p>a property-less mode of living being socially harmonious.</p>"
+  },
+  {
+   "id": "4",
+   "text": "a civilised society being coercive and unjust.",
+   "html": "<p>a civilised society being coercive and unjust.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s3-p4",
+ "direction": null,
+ "pictures": []
+}

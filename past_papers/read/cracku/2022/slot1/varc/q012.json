@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:04.644Z",
+ "year": 2022,
+ "slot": 1,
+ "section": "varc",
+ "number": 12,
+ "kind": "choices",
+ "text": "“In order to confirm their abnormal status, many of the Undead were often accorded attributes, which defied the natural order of things . . .”\nWhich one of the following best expresses the claim made in this statement?",
+ "html": "\n            \n                <div><p>“In order to confirm their abnormal status, many of the Undead were often accorded attributes, which defied the natural order of things . . .”</p>\n<p>Which one of the following best expresses the claim made in this statement?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Human beings conceptualise the Undead as possessing abnormal features.",
+   "html": "<p>Human beings conceptualise the Undead as possessing abnormal features.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The Undead are deified in nature’s order by giving them divine attributes.",
+   "html": "<p>The Undead are deified in nature’s order by giving them divine attributes.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The natural attributes of the Undead are rendered abnormal by changing their status.",
+   "html": "<p>The natural attributes of the Undead are rendered abnormal by changing their status.</p>"
+  },
+  {
+   "id": "4",
+   "text": "According the Undead an abnormal status is to reject the natural order of things.",
+   "html": "<p>According the Undead an abnormal status is to reject the natural order of things.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s1-p2",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:18.088Z",
+ "year": 2022,
+ "slot": 3,
+ "section": "varc",
+ "number": 16,
+ "kind": "choices",
+ "text": "Which one of the following styles of research is most similar to the Orientalist scholars’ method of understanding Indian history and culture?",
+ "html": "\n            \n                <div><p>Which one of the following styles of research is most similar to the Orientalist scholars’ method of understanding Indian history and culture?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Studying artefacts excavated at a palace to understand the lifestyle of those who lived there.",
+   "html": "<p>Studying artefacts excavated at a palace to understand the lifestyle of those who lived there.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Reading 18th century accounts by travellers to India to see how they viewed Indian life and culture of the time.",
+   "html": "<p>Reading 18th century accounts by travellers to India to see how they viewed Indian life and culture of the time.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Reading about the life of early American settlers and later waves of migration to understand the evolution of American culture.",
+   "html": "<p>Reading about the life of early American settlers and later waves of migration to understand the evolution of American culture.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Analysing Hollywood action movies that depict violence and sex to understand contemporary America.",
+   "html": "<p>Analysing Hollywood action movies that depict violence and sex to understand contemporary America.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s3-p3",
+ "direction": null,
+ "pictures": []
+}

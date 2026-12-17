@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 5,
+ "kind": "choices",
+ "text": "Which of the following statements best expresses the overall argument of this passage?",
+ "html": "\n            \n                <div><p>Which of the following statements best expresses the overall argument of this passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The brain organisation and early development of elephants and humans are extremely similar.",
+   "html": "<p>The brain organisation and early development of elephants and humans are extremely similar.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Recent elephant behaviour could be understood as a form of species-wide trauma related response.",
+   "html": "<p>Recent elephant behaviour could be understood as a form of species-wide trauma related response.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The relationship between elephants and humans has changed from one of coexistence to one of hostility.",
+   "html": "<p>The relationship between elephants and humans has changed from one of coexistence to one of hostility.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Elephants, like the humans they are in conflict with, are profoundly social creatures.",
+   "html": "<p>Elephants, like the humans they are in conflict with, are profoundly social creatures.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s1-p1",
+ "direction": null,
+ "pictures": []
+}

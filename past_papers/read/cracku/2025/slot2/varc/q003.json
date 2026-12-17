@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:14.514Z",
+ "year": 2025,
+ "slot": 2,
+ "section": "varc",
+ "number": 3,
+ "kind": "choices",
+ "text": "Which one of the following results for the cross between surface fish (with eyes) and cavefish (without eyes) would invalidate Riddle’s inference from the experiment?",
+ "html": "\n            \n                <div><p>Which one of the following results for the cross between surface fish (with eyes) and cavefish (without eyes) would invalidate Riddle’s inference from the experiment?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Some offspring with eyes had white fat.",
+   "html": "<p>Some offspring with eyes had white fat.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Some offspring with eyes had yellow fat.",
+   "html": "<p>Some offspring with eyes had yellow fat.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Only eyeless offspring had yellow fat.",
+   "html": "<p>Only eyeless offspring had yellow fat.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Some eyeless offspring had white fat.",
+   "html": "<p>Some eyeless offspring had white fat.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s2-p1",
+ "direction": null,
+ "pictures": []
+}

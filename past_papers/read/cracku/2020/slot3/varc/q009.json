@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:31.284Z",
+ "year": 2020,
+ "slot": 3,
+ "section": "varc",
+ "number": 9,
+ "kind": "choices",
+ "text": "Which one of the following, if true, would be an accurate inference from the first\nsentence of the passage?",
+ "html": "\n            \n                <div><p>Which one of the following, if true, would be an accurate inference from the first<br>sentence of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The author’s preoccupation with the economic crisis is not less than two years old.",
+   "html": "<p>The author’s preoccupation with the economic crisis is not less than two years old.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The author is preoccupied with the economic crisis because he is being followed.",
+   "html": "<p>The author is preoccupied with the economic crisis because he is being followed.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The economic crisis outlasted the author’s preoccupation with it.",
+   "html": "<p>The economic crisis outlasted the author’s preoccupation with it.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The author has witnessed many economic crises by travelling a lot for two years",
+   "html": "<p>The author has witnessed many economic crises by travelling a lot for two years</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s3-p2",
+ "direction": null,
+ "pictures": []
+}

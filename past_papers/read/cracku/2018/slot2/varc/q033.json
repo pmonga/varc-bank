@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:55.634Z",
+ "year": 2018,
+ "slot": 2,
+ "section": "varc",
+ "number": 33,
+ "kind": "choices",
+ "text": "The main purpose of the passage is to:",
+ "html": "\n            \n                <div><p>The main purpose of the passage is to:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "argue that some types of services can be improved by providing independence and requiring accountability.",
+   "html": "<p>argue that some types of services can be improved by providing independence and requiring accountability.</p>"
+  },
+  {
+   "id": "2",
+   "text": "analyse the shortcomings of government-appointed nurses and their management through technology.",
+   "html": "<p>analyse the shortcomings of government-appointed nurses and their management through technology.</p>"
+  },
+  {
+   "id": "3",
+   "text": "critique the government’s involvement in educational activities and other implementation-intensive services.",
+   "html": "<p>critique the government’s involvement in educational activities and other implementation-intensive services.</p>"
+  },
+  {
+   "id": "4",
+   "text": "find a solution to the problem of poor service delivery in education by examining different strategies.",
+   "html": "<p>find a solution to the problem of poor service delivery in education by examining different strategies.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s2-p5",
+ "direction": null,
+ "pictures": []
+}

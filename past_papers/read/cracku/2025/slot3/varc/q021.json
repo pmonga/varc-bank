@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:21.614Z",
+ "year": 2025,
+ "slot": 3,
+ "section": "varc",
+ "number": 21,
+ "kind": "choices",
+ "text": "Which one of the following sets of terms is closest to mapping the key arguments of the passage?",
+ "html": "\n            \n                <div><p>Which one of the following sets of terms is closest to mapping the key arguments of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Partisan act - Threatened livelihoods - Toxic algae - Quarter century",
+   "html": "<p>Partisan act - Threatened livelihoods - Toxic algae - Quarter century</p>"
+  },
+  {
+   "id": "2",
+   "text": "Lucrative contracts - Sacrifice zone - Expected lives - Global balance",
+   "html": "<p>Lucrative contracts - Sacrifice zone - Expected lives - Global balance</p>"
+  },
+  {
+   "id": "3",
+   "text": "Mega-infrastructure - Sacrifice zone - Worshipping modernity - Water impoundment",
+   "html": "<p>Mega-infrastructure - Sacrifice zone - Worshipping modernity - Water impoundment</p>"
+  },
+  {
+   "id": "4",
+   "text": "Physical instantiation - Partisan act - Decided democratically - Alternative energy",
+   "html": "<p>Physical instantiation - Partisan act - Decided democratically - Alternative energy</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s3-p4",
+ "direction": null,
+ "pictures": []
+}

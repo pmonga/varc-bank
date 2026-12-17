@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:31.247Z",
+ "year": 2023,
+ "slot": 2,
+ "section": "varc",
+ "number": 2,
+ "kind": "choices",
+ "text": "All of the following, if true, can weaken the passage’s claim that facts do not speak for themselves, EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following, if true, can weaken the passage’s claim that facts do not speak for themselves, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the truth value of a fact is independent of the historian who expresses it.",
+   "html": "<p>the truth value of a fact is independent of the historian who expresses it.</p>"
+  },
+  {
+   "id": "2",
+   "text": "a fact, by its very nature, is objective and universal, irrespective of the context in which it is placed.",
+   "html": "<p>a fact, by its very nature, is objective and universal, irrespective of the context in which it is placed.</p>"
+  },
+  {
+   "id": "3",
+   "text": "facts, like truth, can be relative: what is fact for person X may not be so for person Y.",
+   "html": "<p>facts, like truth, can be relative: what is fact for person X may not be so for person Y.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the order in which a series of facts is presented does not have any bearing on the production of meaning.",
+   "html": "<p>the order in which a series of facts is presented does not have any bearing on the production of meaning.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s2-p1",
+ "direction": null,
+ "pictures": []
+}

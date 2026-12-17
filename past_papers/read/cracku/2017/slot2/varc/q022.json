@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 22,
+ "kind": "choices",
+ "text": "The author uses 'ironic' in the third paragraph to point out that",
+ "html": "\n            \n                <div><p>The author uses 'ironic' in the third paragraph to point out that</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "people need social contact rather than isolation to nurture their creativity.",
+   "html": "<p>people need social contact rather than isolation to nurture their creativity.</p>"
+  },
+  {
+   "id": "2",
+   "text": "institutions created to promote creativity eventually stifle it.",
+   "html": "<p>institutions created to promote creativity eventually stifle it.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the larger the creative population in a city, the more likely it is to be stifled.",
+   "html": "<p>the larger the creative population in a city, the more likely it is to be stifled.</p>"
+  },
+  {
+   "id": "4",
+   "text": "large bureaucracies and institutions are the inevitable outcome of successful cities.",
+   "html": "<p>large bureaucracies and institutions are the inevitable outcome of successful cities.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p4",
+ "direction": null,
+ "pictures": []
+}

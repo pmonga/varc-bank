@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:55.634Z",
+ "year": 2018,
+ "slot": 2,
+ "section": "varc",
+ "number": 14,
+ "kind": "choices",
+ "text": "Which of the following is NOT a consequence of the 'metric fixation' phenomenon mentioned in the passage?",
+ "html": "\n            \n                <div><p>Which of the following is NOT a consequence of the 'metric fixation' phenomenon mentioned in the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Finding a way to show better results without actually improving performance.",
+   "html": "<p>Finding a way to show better results without actually improving performance.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Improving cooperation among employees leading to increased organisational effectiveness in the long run.",
+   "html": "<p>Improving cooperation among employees leading to increased organisational effectiveness in the long run.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Deviating from organisationally important objectives to measurable yet less important objectives.",
+   "html": "<p>Deviating from organisationally important objectives to measurable yet less important objectives.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Short-term orientation induced by frequent measurement of performance.",
+   "html": "<p>Short-term orientation induced by frequent measurement of performance.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s2-p3",
+ "direction": null,
+ "pictures": []
+}

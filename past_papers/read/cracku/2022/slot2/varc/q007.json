@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:11.044Z",
+ "year": 2022,
+ "slot": 2,
+ "section": "varc",
+ "number": 7,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nThere's a common idea that museum artworks are somehow timeless objects available to admire for generations to come. But many are objects of decay. Even the most venerable Old Master paintings don't escape: pigments discolour, varnishes crack, canvases warp. This challenging fact of art-world life is down to something that sounds more like a thread from a morality tale: inherent vice. Damien Hirst's iconic shark floating in a tank - entitled The Physical Impossibility of Death in the Mind of Someone Living - is a work that put a spotlight on inherent vice. When he made it in 1991, Hirst got himself in a pickle by not using the right kind of pickle to preserve the giant fish. The result was that the shark began to decompose quite quickly - its preserving liquid clouding, the skin wrinkling, and an unpleasant smell wafting from the tank.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</strong></p>\n<p>There's a common idea that museum artworks are somehow timeless objects available to admire for generations to come. But many are objects of decay. Even the most venerable Old Master paintings don't escape: pigments discolour, varnishes crack, canvases warp. This challenging fact of art-world life is down to something that sounds more like a thread from a morality tale: inherent vice. Damien Hirst's iconic shark floating in a tank - entitled The Physical Impossibility of Death in the Mind of Someone Living - is a work that put a spotlight on inherent vice. When he made it in 1991, Hirst got himself in a pickle by not using the right kind of pickle to preserve the giant fish. The result was that the shark began to decompose quite quickly - its preserving liquid clouding, the skin wrinkling, and an unpleasant smell wafting from the tank.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Museums are left with the moral responsibility of restoring and preserving the artworks since artists cannot preserve their works beyond their life.",
+   "html": "<p>Museums are left with the moral responsibility of restoring and preserving the artworks since artists cannot preserve their works beyond their life.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Museums have to guard timeless art treasures from intrinsic defects such as the deterioration of paint, polish and canvas.",
+   "html": "<p>Museums have to guard timeless art treasures from intrinsic defects such as the deterioration of paint, polish and canvas.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The role of museums has evolved to ensure that the artworks are preserved forever in addition to guarding and displaying them.",
+   "html": "<p>The role of museums has evolved to ensure that the artworks are preserved forever in addition to guarding and displaying them.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Artworks may not last forever; they may deteriorate with time, and the challenge is to slow down their degeneration.",
+   "html": "<p>Artworks may not last forever; they may deteriorate with time, and the challenge is to slow down their degeneration.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

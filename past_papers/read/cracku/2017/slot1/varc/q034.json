@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 34,
+ "kind": "choices",
+ "text": "The passage given below is followed by four summaries. Choose the option that best captures the author' s position.\nTo me, a \"classic\" means precisely the opposite of what my predecessors understood: a work is classical by reason of its resistance to contemporaneity and supposed universality, by reason of its capacity to indicate human particularity and difference in that past epoch. The classic is not what tells me about shared humanity — or, more truthfully put, what lets me recognize myself as already present in the past, what nourishes in me the illusion that everything has been like me and has existed only to prepare the way for me. Instead, the classic is what gives access to radically different forms of human consciousness for any given generation of readers, and thereby expands for them the range of possibilities of what it means to be a human being.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four summaries. Choose the option that best captures the author' s position.</strong><br>To me, a \"classic\" means precisely the opposite of what my predecessors understood: a work is classical by reason of its resistance to contemporaneity and supposed universality, by reason of its capacity to indicate human particularity and difference in that past epoch. The classic is not what tells me about shared humanity — or, more truthfully put, what lets me recognize myself as already present in the past, what nourishes in me the illusion that everything has been like me and has existed only to prepare the way for me. Instead, the classic is what gives access to radically different forms of human consciousness for any given generation of readers, and thereby expands for them the range of possibilities of what it means to be a human being.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "A classic is able to focus on the contemporary human condition and a unified experience of human consciousness.",
+   "html": "<p>A classic is able to focus on the contemporary human condition and a unified experience of human consciousness.</p>"
+  },
+  {
+   "id": "2",
+   "text": "A classical work seeks to resist particularity and temporal difference even as it focuses on a common humanity.",
+   "html": "<p>A classical work seeks to resist particularity and temporal difference even as it focuses on a common humanity.</p>"
+  },
+  {
+   "id": "3",
+   "text": "A classic is a work exploring the new, going beyond the universal, the contemporary, and the notion of a unified human consciousness.",
+   "html": "<p>A classic is a work exploring the new, going beyond the universal, the contemporary, and the notion of a unified human consciousness.</p>"
+  },
+  {
+   "id": "4",
+   "text": "A classic is a work that provides access to a universal experience of the human race as opposed to radically different forms of human consciousness.",
+   "html": "<p>A classic is a work that provides access to a universal experience of the human race as opposed to radically different forms of human consciousness.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

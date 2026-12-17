@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:57.843Z",
+ "year": 2021,
+ "slot": 3,
+ "section": "varc",
+ "number": 16,
+ "kind": "choices",
+ "text": "Which one of the following scenarios, if false, could be seen as supporting the passage?",
+ "html": "\n            \n                <div><p>Which one of the following scenarios, if false, could be seen as supporting the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Robots made from smart materials are likely to become part of our everyday lives in the future.",
+   "html": "<p>Robots made from smart materials are likely to become part of our everyday lives in the future.</p>"
+  },
+  {
+   "id": "2",
+   "text": "There are two kinds of molecules used to make some nano-robots: one that reacts positively to water and the other negatively.",
+   "html": "<p>There are two kinds of molecules used to make some nano-robots: one that reacts positively to water and the other negatively.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Some hydrogels turn sticky when an electric current is passed through them; this potentially has very useful applications.",
+   "html": "<p>Some hydrogels turn sticky when an electric current is passed through them; this potentially has very useful applications.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Nano-Sentinel-like robots are likely to be used to inject people to convert them into robots, cell by cell.",
+   "html": "<p>Nano-Sentinel-like robots are likely to be used to inject people to convert them into robots, cell by cell.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s3-p3",
+ "direction": null,
+ "pictures": []
+}

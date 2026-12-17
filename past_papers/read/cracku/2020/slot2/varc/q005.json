@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:23.368Z",
+ "year": 2020,
+ "slot": 2,
+ "section": "varc",
+ "number": 5,
+ "kind": "choices",
+ "text": "“No amount of social analysis can account fully for the existence of Michelangelo or Leonardo.” In light of the passage, which one of the following interpretations of this sentence is the most accurate?",
+ "html": "\n            \n                <div><p>“No amount of social analysis can account fully for the existence of Michelangelo or Leonardo.” In light of the passage, which one of the following interpretations of this sentence is the most accurate?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Socially existing beings cannot be analysed, unlike the art of Michelangelo or Leonardo which can.",
+   "html": "<p>Socially existing beings cannot be analysed, unlike the art of Michelangelo or Leonardo which can.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Social analytical accounts of people like Michelangelo or Leonardo cannot explain their genius.",
+   "html": "<p>Social analytical accounts of people like Michelangelo or Leonardo cannot explain their genius.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Michelangelo or Leonardo cannot be subjected to social analysis because of their genius.",
+   "html": "<p>Michelangelo or Leonardo cannot be subjected to social analysis because of their genius.</p>"
+  },
+  {
+   "id": "4",
+   "text": "No analyses exist of Michelangelo’s or Leonardo’s social accounts.",
+   "html": "<p>No analyses exist of Michelangelo’s or Leonardo’s social accounts.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s2-p1",
+ "direction": null,
+ "pictures": []
+}

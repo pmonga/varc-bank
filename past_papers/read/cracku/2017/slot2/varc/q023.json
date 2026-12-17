@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 23,
+ "kind": "choices",
+ "text": "The central idea of this passage is that",
+ "html": "\n            \n                <div><p>The central idea of this passage is that</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "social interaction is necessary to nurture creativity.",
+   "html": "<p>social interaction is necessary to nurture creativity.</p>"
+  },
+  {
+   "id": "2",
+   "text": "creativity and ideas are gradually declining in all societies.",
+   "html": "<p>creativity and ideas are gradually declining in all societies.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the creativity divide is widening in societies in line with socio-economic trends.",
+   "html": "<p>the creativity divide is widening in societies in line with socio-economic trends.</p>"
+  },
+  {
+   "id": "4",
+   "text": "more people should work in jobs that engage their creative faculties.",
+   "html": "<p>more people should work in jobs that engage their creative faculties.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p4",
+ "direction": null,
+ "pictures": []
+}

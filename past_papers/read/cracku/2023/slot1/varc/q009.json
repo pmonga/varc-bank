@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:24.468Z",
+ "year": 2023,
+ "slot": 1,
+ "section": "varc",
+ "number": 9,
+ "kind": "choices",
+ "text": "We can infer that Sahlins's main goal in writing his essay was to:",
+ "html": "\n            \n                <div><p>We can infer that Sahlins's main goal in writing his essay was to:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "put forth the view that, despite egalitarian origins, economic progress brings greater inequality and social hierarchies.",
+   "html": "<p>put forth the view that, despite egalitarian origins, economic progress brings greater inequality and social hierarchies.</p>"
+  },
+  {
+   "id": "2",
+   "text": "highlight the fact that while we started off as a fairly contented egalitarian people, we have progressively degenerated into materialism.",
+   "html": "<p>highlight the fact that while we started off as a fairly contented egalitarian people, we have progressively degenerated into materialism.</p>"
+  },
+  {
+   "id": "3",
+   "text": "hold a mirror to an acquisitive society, with examples of other communities that have chosen successfully to be non-materialistic",
+   "html": "<p>hold a mirror to an acquisitive society, with examples of other communities that have chosen successfully to be non-materialistic</p>"
+  },
+  {
+   "id": "4",
+   "text": "counter Galbraith’s pessimistic view of the inevitability of a capitalist trajectory for economic growth.",
+   "html": "<p>counter Galbraith’s pessimistic view of the inevitability of a capitalist trajectory for economic growth.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s1-p2",
+ "direction": null,
+ "pictures": []
+}

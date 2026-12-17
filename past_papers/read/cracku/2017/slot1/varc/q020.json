@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 20,
+ "kind": "choices",
+ "text": "Which one of the following best describes what the passage is trying to do?",
+ "html": "\n            \n                <div><p>Which one of the following best describes what the passage is trying to do?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "It questions an explanation about how maps are designed.",
+   "html": "<p>It questions an explanation about how maps are designed.</p>"
+  },
+  {
+   "id": "2",
+   "text": "It corrects the misconception about the way maps are designed.",
+   "html": "<p>It corrects the misconception about the way maps are designed.</p>"
+  },
+  {
+   "id": "3",
+   "text": "It critiques a methodology used to create maps.",
+   "html": "<p>It critiques a methodology used to create maps.</p>"
+  },
+  {
+   "id": "4",
+   "text": "It explores some myths about maps.",
+   "html": "<p>It explores some myths about maps.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p4",
+ "direction": null,
+ "pictures": []
+}

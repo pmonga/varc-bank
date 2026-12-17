@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:11.044Z",
+ "year": 2022,
+ "slot": 2,
+ "section": "varc",
+ "number": 19,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nSeveral of the world’s earliest cities were organised along egalitarian lines. In some regions, urban populations governed themselves for centuries without any indication of the temples and palaces that would later emerge; in others, temples and palaces never emerged at all, and there is simply no evidence of a class of administrators or any other sort of ruling stratum. It would seem that the mere fact of urban life does not, necessarily, imply any particular form of political organization, and never did. Far from resigning us to inequality, the picture that is now emerging of humanity’s past may open our eyes to egalitarian possibilities we otherwise would have never considered.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</strong></p>\n<p>Several of the world’s earliest cities were organised along egalitarian lines. In some regions, urban populations governed themselves for centuries without any indication of the temples and palaces that would later emerge; in others, temples and palaces never emerged at all, and there is simply no evidence of a class of administrators or any other sort of ruling stratum. It would seem that the mere fact of urban life does not, necessarily, imply any particular form of political organization, and never did. Far from resigning us to inequality, the picture that is now emerging of humanity’s past may open our eyes to egalitarian possibilities we otherwise would have never considered.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The lack of hierarchical administration in ancient cities can be deduced by the absence of religious and regal structures such as temples and palaces.",
+   "html": "<p>The lack of hierarchical administration in ancient cities can be deduced by the absence of religious and regal structures such as temples and palaces.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Contrary to our assumption that urban settlements have always involved hierarchical political and administrative structures, ancient cities were not organised in this way.",
+   "html": "<p>Contrary to our assumption that urban settlements have always involved hierarchical political and administrative structures, ancient cities were not organised in this way.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The emergence of a class of administrators and ruling stratum transformed the egalitarian urban life of ancient cities to the hierarchical civic organisations of today.",
+   "html": "<p>The emergence of a class of administrators and ruling stratum transformed the egalitarian urban life of ancient cities to the hierarchical civic organisations of today.</p>"
+  },
+  {
+   "id": "4",
+   "text": "We now have the evidence in support of the existence of an egalitarian urban life in some ancient cities, where political and civic organisation was far less hierarchical.",
+   "html": "<p>We now have the evidence in support of the existence of an egalitarian urban life in some ancient cities, where political and civic organisation was far less hierarchical.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

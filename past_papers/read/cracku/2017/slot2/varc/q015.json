@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 15,
+ "kind": "choices",
+ "text": "The author comes to the conclusion that",
+ "html": "\n            \n                <div><p>The author comes to the conclusion that</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "car drivers will no longer own cars but will have to use public transport.",
+   "html": "<p>car drivers will no longer own cars but will have to use public transport.</p>"
+  },
+  {
+   "id": "2",
+   "text": "cars will be controlled by technology that is more efficient than car drivers.",
+   "html": "<p>cars will be controlled by technology that is more efficient than car drivers.</p>"
+  },
+  {
+   "id": "3",
+   "text": "car drivers dream of autonomy but the future may be public transport.",
+   "html": "<p>car drivers dream of autonomy but the future may be public transport.</p>"
+  },
+  {
+   "id": "4",
+   "text": "electrically powered bicycles are the only way to achieve autonomy in transportation.",
+   "html": "<p>electrically powered bicycles are the only way to achieve autonomy in transportation.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p3",
+ "direction": null,
+ "pictures": []
+}

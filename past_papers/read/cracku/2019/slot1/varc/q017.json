@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 17,
+ "kind": "choices",
+ "text": "The author says that folk “may often appear a cosy, fossilised form” because:",
+ "html": "\n            \n                <div><p>The author says that folk “may often appear a cosy, fossilised form” because:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "folk is a sonic “shabby chic” with an antique veneer.",
+   "html": "<p>folk is a sonic “shabby chic” with an antique veneer.</p>"
+  },
+  {
+   "id": "2",
+   "text": "of its nostalgic association with a pre-industrial past.",
+   "html": "<p>of its nostalgic association with a pre-industrial past.</p>"
+  },
+  {
+   "id": "3",
+   "text": "it has been arrogated for various political and cultural purposes.",
+   "html": "<p>it has been arrogated for various political and cultural purposes.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the notion of folk has led to several debates and disagreements.",
+   "html": "<p>the notion of folk has led to several debates and disagreements.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p3",
+ "direction": null,
+ "pictures": []
+}

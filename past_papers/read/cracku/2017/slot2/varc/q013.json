@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 13,
+ "kind": "choices",
+ "text": "The author points out all of the following about electric cars EXCEPT",
+ "html": "\n            \n                <div><p>The author points out all of the following about electric cars EXCEPT</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Their reliance on rare materials for batteries will support despotic rule.",
+   "html": "<p>Their reliance on rare materials for batteries will support despotic rule.</p>"
+  },
+  {
+   "id": "2",
+   "text": "They will reduce air and noise pollution.",
+   "html": "<p>They will reduce air and noise pollution.</p>"
+  },
+  {
+   "id": "3",
+   "text": "They will not decrease the number of traffic jams.",
+   "html": "<p>They will not decrease the number of traffic jams.</p>"
+  },
+  {
+   "id": "4",
+   "text": "They will ultimately undermine rather than further driver autonomy.",
+   "html": "<p>They will ultimately undermine rather than further driver autonomy.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p3",
+ "direction": null,
+ "pictures": []
+}

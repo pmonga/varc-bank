@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:57.843Z",
+ "year": 2021,
+ "slot": 3,
+ "section": "varc",
+ "number": 21,
+ "kind": "choices",
+ "text": "Which one of the following sets of words is closest to mapping the main arguments of the passage?",
+ "html": "\n            \n                <div><p>Which one of the following sets of words is closest to mapping the main arguments of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Unconscious; Latent conception; Dreams.",
+   "html": "<p>Unconscious; Latent conception; Dreams.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Literary language; Unconscious; Insanity.",
+   "html": "<p>Literary language; Unconscious; Insanity.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Language; Unconscious; Psychoanalysis.",
+   "html": "<p>Language; Unconscious; Psychoanalysis.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Imagination; Magnetism; Psychiatry.",
+   "html": "<p>Imagination; Magnetism; Psychiatry.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s3-p4",
+ "direction": null,
+ "pictures": []
+}

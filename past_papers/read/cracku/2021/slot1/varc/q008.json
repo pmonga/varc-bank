@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:40.895Z",
+ "year": 2021,
+ "slot": 1,
+ "section": "varc",
+ "number": 8,
+ "kind": "choices",
+ "text": "The author of this book review is LEAST likely to support the view that:",
+ "html": "\n            \n                <div><p>The author of this book review is LEAST likely to support the view that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "tea drinking has become a social ritual worldwide.",
+   "html": "<p>tea drinking has become a social ritual worldwide.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the ritual of drinking tea promotes congeniality and camaraderie.",
+   "html": "<p>the ritual of drinking tea promotes congeniality and camaraderie.</p>"
+  },
+  {
+   "id": "3",
+   "text": "tea became the leading drink in Britain in the nineteenth century.",
+   "html": "<p>tea became the leading drink in Britain in the nineteenth century.</p>"
+  },
+  {
+   "id": "4",
+   "text": "tea drinking was sometimes promoted as a patriotic duty.",
+   "html": "<p>tea drinking was sometimes promoted as a patriotic duty.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s1-p2",
+ "direction": null,
+ "pictures": []
+}

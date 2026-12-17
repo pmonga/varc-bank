@@ -4,8 +4,9 @@
  * section it is in, and the addresses of its pictures. Nothing else on the page is read: not the site's solution, explanation, video,
  * hints, or its own words around the question. A path is a CSS selector; `selector@attr` reads an attribute, `@attr` one of the node
  * itself.
+ * Text is read with its paragraphs kept apart (`textOf`): each block, and each <br>, is a line of its own (the bank's note 0001).
  */
-import { parse, type HTMLElement } from "node-html-parser";
+import { parse, type HTMLElement, type Node } from "node-html-parser";
 
 export interface ReadPaths {
   /** Each question's node. */ question: string;
@@ -14,9 +15,14 @@ export interface ReadPaths {
   /** Each choice, inside the question's node; `choice_id` and `choice_text` inside a choice. */ choice: string; choice_id: string; choice_text: string;
   /** The box for a typed answer, inside the question's node. */ typed: string;
   /** The key, where the page marks it, inside the question's node. */ key: string;
-  /** A passage, or a set's shared words: it belongs to the questions after it, up to the next. */ passage: string;
+  /** A passage, or a set's shared words: it belongs to the questions after it, up to the next block, and never past the end of
+   * the section its first question is in (note 0001). See `alone` and `direction` for blocks that are not passages. */ passage: string;
   /** Each section's block in the page's own list of questions; `section_label` and `section_numbers` inside a block. */ section: string; section_label: string; section_numbers: string;
   /** A picture inside a text, a choice or a passage: its address. */ picture: string;
+  /** A `passage` block whose words match one of these (a regular expression, any case) is not a passage: it only says that the
+   * questions after it, up to the next block, stand alone. Nothing of it is kept. */ alone?: string[];
+  /** A `passage` block whose words match one of these is the paper's direction for the questions after it, up to the next block:
+   * they stand alone, and each keeps the direction's words as found. */ direction?: string[];
 }
 /** What a page asks that is not open to us: a mark on the page (a sign-in form, a pay wall). */
 export interface Gate { marks: string[] }
@@ -24,7 +30,7 @@ export interface Gate { marks: string[] }
 export interface Choice { id: string; text: string; html: string; pictures: string[] }
 export interface ReadQuestion {
   number: number; sectionLabel: string | null; kind: "choices" | "typed" | null;
-  text: string; html: string; pictures: string[]; choices: Choice[]; key: string | null; passage: number | null;
+  text: string; html: string; pictures: string[]; choices: Choice[]; key: string | null; passage: number | null; direction: string | null;
 }
 export interface ReadPassage { index: number; text: string; html: string; pictures: string[] }
 export interface ReadPage { questions: ReadQuestion[]; passages: ReadPassage[]; gated: boolean }
@@ -40,7 +46,29 @@ const all = (root: HTMLElement, path: string): (HTMLElement | string)[] => {
   return attr ? nodes.map((n) => n.getAttribute(attr)).filter((v): v is string => v !== undefined && v !== "") : nodes;
 };
 const one = (root: HTMLElement, path: string): HTMLElement | string | null => all(root, path)[0] ?? null;
-const str = (v: HTMLElement | string | null): string | null => v === null ? null : typeof v === "string" ? v : v.text.trim();
+/** A block's tags: each starts a new line in the text. */
+const BLOCK = new Set(["P", "DIV", "LI", "UL", "OL", "BLOCKQUOTE", "H1", "H2", "H3", "H4", "H5", "H6", "TABLE", "TR", "SECTION", "ARTICLE", "PRE"]);
+/** A node's words, its paragraphs kept apart: each block (and each <br>) is a line of its own, however the page's source is laid out;
+ * the spaces inside a line are made one. */
+export function textOf(n: HTMLElement): string {
+  const lines: string[] = [];
+  let cur = "";
+  const end = (): void => { const t = cur.replace(/\s+/g, " ").trim(); if (t) lines.push(t); cur = ""; };
+  const walk = (x: Node): void => {
+    if (x.nodeType === 3) { cur += x.text; return; }
+    if (x.nodeType !== 1) return;
+    const tag = (x as HTMLElement).tagName;
+    if (tag === "BR") { end(); return; }
+    if (tag === "SCRIPT" || tag === "STYLE") return;
+    const block = BLOCK.has(tag);
+    if (block) end();
+    for (const c of x.childNodes) walk(c);
+    if (block) end();
+  };
+  walk(n); end();
+  return lines.join("\n");
+}
+const str = (v: HTMLElement | string | null): string | null => v === null ? null : typeof v === "string" ? v : textOf(v);
 const pics = (n: HTMLElement | null, path: string): string[] => n ? all(n, path).map((v) => typeof v === "string" ? v : "").filter(Boolean) : [];
 
 export function readPage(html: string, p: ReadPaths, gate: Gate): ReadPage {
@@ -58,9 +86,18 @@ export function readPage(html: string, p: ReadPaths, gate: Gate): ReadPage {
   const questions: ReadQuestion[] = [], passages: ReadPassage[] = [];
   const qSel = split(p.question)[0], pSel = split(p.passage)[0];
   const passageNodes = new Set(d.querySelectorAll(pSel));
+  const matches = (list: string[] | undefined, t: string): boolean => (list ?? []).some((rx) => new RegExp(rx, "i").test(t));
+  /** What the questions after the last block belong to: a passage, a direction, or nothing; and the section of the first of them. */
+  let current: { passage: number | null; direction: string | null; section: string | null | undefined } = { passage: null, direction: null, section: undefined };
   for (const n of d.querySelectorAll(`${qSel}, ${pSel}`)) {
     if (passageNodes.has(n)) {
-      passages.push({ index: passages.length + 1, text: n.text.trim(), html: n.innerHTML, pictures: pics(n, p.picture) });
+      const text = textOf(n);
+      if (matches(p.alone, text)) current = { passage: null, direction: null, section: undefined };
+      else if (matches(p.direction, text)) current = { passage: null, direction: text, section: undefined };
+      else {
+        passages.push({ index: passages.length + 1, text, html: n.innerHTML, pictures: pics(n, p.picture) });
+        current = { passage: passages.length, direction: null, section: undefined };
+      }
       continue;
     }
     const number = Number(str(one(n, p.number)));
@@ -68,14 +105,18 @@ export function readPage(html: string, p: ReadPaths, gate: Gate): ReadPage {
     const t = typeof textNode === "string" || textNode === null ? null : textNode;
     const choices: Choice[] = all(n, p.choice).filter((c): c is HTMLElement => typeof c !== "string").map((c) => {
       const body = one(c, p.choice_text), b = typeof body === "string" || body === null ? null : body;
-      return { id: str(one(c, p.choice_id)) ?? "", text: b?.text.trim() ?? "", html: b?.innerHTML ?? "", pictures: pics(b, p.picture) };
+      return { id: str(one(c, p.choice_id)) ?? "", text: b ? textOf(b) : "", html: b?.innerHTML ?? "", pictures: pics(b, p.picture) };
     });
     const typed = all(n, p.typed).length > 0;
+    const sectionLabel = sectionOf.get(number) ?? null;
+    // a block belongs to the questions after it in its own section only: a question past a section's end is given nothing of it
+    if (current.section === undefined) current.section = sectionLabel;
+    else if (current.section !== sectionLabel) current = { passage: null, direction: null, section: sectionLabel };
     questions.push({
-      number: Number.isInteger(number) ? number : NaN, sectionLabel: sectionOf.get(number) ?? null,
+      number: Number.isInteger(number) ? number : NaN, sectionLabel,
       kind: choices.length ? "choices" : typed ? "typed" : null,
-      text: t?.text.trim() ?? "", html: t?.innerHTML ?? "", pictures: pics(t, p.picture), choices,
-      key: str(one(n, p.key)), passage: passages.length ? passages.length : null,
+      text: t ? textOf(t) : "", html: t?.innerHTML ?? "", pictures: pics(t, p.picture), choices,
+      key: str(one(n, p.key)), passage: current.passage, direction: current.direction,
     });
   }
   return { questions, passages, gated };

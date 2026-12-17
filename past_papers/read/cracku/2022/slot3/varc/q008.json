@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:18.088Z",
+ "year": 2022,
+ "slot": 3,
+ "section": "varc",
+ "number": 8,
+ "kind": "choices",
+ "text": "The author claims that, “The apparent veil between the organic and the manufactured has crumpled to reveal that the two really are, and have always been, of one being.”Which one of the following statements best expresses the point being made by the author here?",
+ "html": "\n            \n                <div><p>The author claims that, “The apparent veil between the organic and the manufactured has crumpled to reveal that the two really are, and have always been, of one being.”Which one of the following statements best expresses the point being made by the author here?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Organic reality has crumpled under the veil of manufacturing, rendering the apparent and the real as the same being.",
+   "html": "<p>Organic reality has crumpled under the veil of manufacturing, rendering the apparent and the real as the same being.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The crumpling of the organic veil between apparent and manufactured reality reveals them to have the same being.",
+   "html": "<p>The crumpling of the organic veil between apparent and manufactured reality reveals them to have the same being.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Scientific advances are making it increasingly difficult to distinguish between organic reality and manufactured reality.",
+   "html": "<p>Scientific advances are making it increasingly difficult to distinguish between organic reality and manufactured reality.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Apparent reality and organic reality are distinguished by the fact that the former is manufactured.",
+   "html": "<p>Apparent reality and organic reality are distinguished by the fact that the former is manufactured.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s3-p2",
+ "direction": null,
+ "pictures": []
+}

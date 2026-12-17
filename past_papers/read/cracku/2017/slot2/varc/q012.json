@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 12,
+ "kind": "choices",
+ "text": "Which of the following statements best reflects the author's argument?",
+ "html": "\n            \n                <div><p>Which of the following statements best reflects the author's argument?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Hybrid and electric vehicles signal the end of the age of internal combustion engines.",
+   "html": "<p>Hybrid and electric vehicles signal the end of the age of internal combustion engines.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Elon Musk is a remarkably gifted salesman.",
+   "html": "<p>Elon Musk is a remarkably gifted salesman.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The private car represents an unattainable myth of independence.",
+   "html": "<p>The private car represents an unattainable myth of independence.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The future Uber car will be environmentally friendlier than even the Tesla.",
+   "html": "<p>The future Uber car will be environmentally friendlier than even the Tesla.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p3",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:44.800Z",
+ "year": 2024,
+ "slot": 1,
+ "section": "varc",
+ "number": 2,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nScientific research shows that many animals are very intelligent and have sensory and motor abilities that dwarf ours. Dogs are able to detect diseases such as cancer and diabetes and warn humans of impending heart attacks and strokes. Elephants, whales, hippopotamuses, giraffes, and alligators use low-frequency sounds to communicate over long distances, often miles. Many animals also display wide-ranging emotions, including joy, happiness, empathy, compassion, grief, and even resentment and embarrassment. It’s not surprising that animals share many emotions with us because we also share brain structures, located in the limbic system, that are the seat of our emotions.",
+ "html": "\n            \n                <div><p>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</p>\n<p>Scientific research shows that many animals are very intelligent and have sensory and motor abilities that dwarf ours. Dogs are able to detect diseases such as cancer and diabetes and warn humans of impending heart attacks and strokes. Elephants, whales, hippopotamuses, giraffes, and alligators use low-frequency sounds to communicate over long distances, often miles. Many animals also display wide-ranging emotions, including joy, happiness, empathy, compassion, grief, and even resentment and embarrassment. It’s not surprising that animals share many emotions with us because we also share brain structures, located in the limbic system, that are the seat of our emotions.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The advanced sensory and motor abilities of animals is the reason why they can display wide-ranging emotions",
+   "html": "<p>The advanced sensory and motor abilities of animals is the reason why they can display wide-ranging emotions</p>"
+  },
+  {
+   "id": "2",
+   "text": "The similarity in brain structure explains why animals show emotions typically associated with humans",
+   "html": "<p>The similarity in brain structure explains why animals show emotions typically associated with humans</p>"
+  },
+  {
+   "id": "3",
+   "text": "Animals can show emotions which are typically associated with humans.",
+   "html": "<p>Animals can show emotions which are typically associated with humans.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Animals are more intelligent than us in sensing danger and detecting diseases.",
+   "html": "<p>Animals are more intelligent than us in sensing danger and detecting diseases.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

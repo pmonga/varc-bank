@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:24.468Z",
+ "year": 2023,
+ "slot": 1,
+ "section": "varc",
+ "number": 21,
+ "kind": "choices",
+ "text": "Which one of the following statements, if true, would weaken the author’s claims?",
+ "html": "\n            \n                <div><p>Which one of the following statements, if true, would weaken the author’s claims?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Having migrated out in the last century, wolves are now returning to Lozère.",
+   "html": "<p>Having migrated out in the last century, wolves are now returning to Lozère.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Unemployment concerns the residents of Lozère.",
+   "html": "<p>Unemployment concerns the residents of Lozère.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Wolf attacks on tourists in Lozère are on the rise.",
+   "html": "<p>Wolf attacks on tourists in Lozère are on the rise.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The old mining sites of Lozère are now being used as grazing pastures for sheep.",
+   "html": "<p>The old mining sites of Lozère are now being used as grazing pastures for sheep.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s1-p4",
+ "direction": null,
+ "pictures": []
+}

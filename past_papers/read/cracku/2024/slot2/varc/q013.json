@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:51.562Z",
+ "year": 2024,
+ "slot": 2,
+ "section": "varc",
+ "number": 13,
+ "kind": "choices",
+ "text": "We can assume that the author would support all of the following views EXCEPT:",
+ "html": "\n            \n                <div><p>We can assume that the author would support all of the following views EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "While technological advances in the past have had innocuous or beneficial outcomes, more recent advances have the potential to be more threatening globally.",
+   "html": "<p>While technological advances in the past have had innocuous or beneficial outcomes, more recent advances have the potential to be more threatening globally.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The by-products of leaded fuel, rather than the fuel itself, were responsible for the build-up of carbon-related gases in the atmosphere.",
+   "html": "<p>The by-products of leaded fuel, rather than the fuel itself, were responsible for the build-up of carbon-related gases in the atmosphere.</p>"
+  },
+  {
+   "id": "3",
+   "text": "It has become far easier for people today to bring out innovations with dire worldwide consequences than it was earlier.",
+   "html": "<p>It has become far easier for people today to bring out innovations with dire worldwide consequences than it was earlier.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The emissions caused by the large-scale use of leaded fuel ought to have been addressed earlier than they were.",
+   "html": "<p>The emissions caused by the large-scale use of leaded fuel ought to have been addressed earlier than they were.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s2-p3",
+ "direction": null,
+ "pictures": []
+}

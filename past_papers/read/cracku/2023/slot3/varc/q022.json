@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:38.147Z",
+ "year": 2023,
+ "slot": 3,
+ "section": "varc",
+ "number": 22,
+ "kind": "choices",
+ "text": "Which one of the following, if true, would make the reviewer’s choice of the pronoun “who” for Gaia inappropriate?",
+ "html": "\n            \n                <div><p>Which one of the following, if true, would make the reviewer’s choice of the pronoun “who” for Gaia inappropriate?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Modern western science discovers new evidence for the Earth being an inanimate object.",
+   "html": "<p>Modern western science discovers new evidence for the Earth being an inanimate object.</p>"
+  },
+  {
+   "id": "2",
+   "text": "There is a direct cause-effect relationship between human activities and global climate change.",
+   "html": "<p>There is a direct cause-effect relationship between human activities and global climate change.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Ghosh’s book has a different title: “The Nutmeg’s Revenge”.",
+   "html": "<p>Ghosh’s book has a different title: “The Nutmeg’s Revenge”.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Non-European societies have perceived the Earth as a non-living source of all resources.",
+   "html": "<p>Non-European societies have perceived the Earth as a non-living source of all resources.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s3-p4",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:16.602Z",
+ "year": 2020,
+ "slot": 1,
+ "section": "varc",
+ "number": 18,
+ "kind": "choices",
+ "text": "Which one of the following best expresses the similarity between American individualist anarchists and free-market liberals as well as the difference between the former and the latter?",
+ "html": "\n            \n                <div><p>Which one of the following best expresses the similarity between American individualist anarchists and free-market liberals as well as the difference between the former and the latter?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Both prioritise individual autonomy; but the former also emphasise mutual dependence, while the latter do not do so.",
+   "html": "<p>Both prioritise individual autonomy; but the former also emphasise mutual dependence, while the latter do not do so.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Both reject the regulatory power of the state; but the former favour a people’s state, while the latter favour state intervention in markets.",
+   "html": "<p>Both reject the regulatory power of the state; but the former favour a people’s state, while the latter favour state intervention in markets.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Both have sophisticated arguments for capitalism; but the former argue for a morally upright capitalism, while the latter argue that the market is the only morality",
+   "html": "<p>Both have sophisticated arguments for capitalism; but the former argue for a morally upright capitalism, while the latter argue that the market is the only morality</p>"
+  },
+  {
+   "id": "4",
+   "text": "Both are founded on the moral principles of altruism; but the latter conceive of the market as a force too mystical for the former to comprehend.",
+   "html": "<p>Both are founded on the moral principles of altruism; but the latter conceive of the market as a force too mystical for the former to comprehend.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s1-p3",
+ "direction": null,
+ "pictures": []
+}

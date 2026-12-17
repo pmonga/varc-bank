@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:07.944Z",
+ "year": 2025,
+ "slot": 1,
+ "section": "varc",
+ "number": 4,
+ "kind": "choices",
+ "text": "Study the following sets of concepts and identify the set that is conceptually closest to the concerns and arguments of the passage.",
+ "html": "\n            \n                <div><p>Study the following sets of concepts and identify the set that is conceptually closest to the concerns and arguments of the passage.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Empathy, Prosecution, Knowledge, Business.",
+   "html": "<p>Empathy, Prosecution, Knowledge, Business.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Judgement, Belief, Accounts, Patronage.",
+   "html": "<p>Judgement, Belief, Accounts, Patronage.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Assessment, Empathy, Prosecution, Patriotism.",
+   "html": "<p>Assessment, Empathy, Prosecution, Patriotism.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Judgement, Insanity, Punishment, Responsibility.",
+   "html": "<p>Judgement, Insanity, Punishment, Responsibility.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s1-p1",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:57.843Z",
+ "year": 2021,
+ "slot": 3,
+ "section": "varc",
+ "number": 13,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nBrazil’s growth rate has been low, yet most Brazilians say their financial situation has improved, and they expect it to get even better. This is because most incomes are rising fast, with higher minimum wages and very low unemployment. The result is falling inequality and a growing middle class — the result of economic stabilization, improved social security and universal primary education. But despite recent improvements the Brazilian economy is still painfully unequal, with poor Brazilians paying the biggest share of their income in taxes and getting the least back in government services.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</strong></p>\n<p>Brazil’s growth rate has been low, yet most Brazilians say their financial situation has improved, and they expect it to get even better. This is because most incomes are rising fast, with higher minimum wages and very low unemployment. The result is falling inequality and a growing middle class — the result of economic stabilization, improved social security and universal primary education. But despite recent improvements the Brazilian economy is still painfully unequal, with poor Brazilians paying the biggest share of their income in taxes and getting the least back in government services.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Economic reforms have benefitted many Brazilians, but they are unaware of the impending problems from rising inequalities in their society.",
+   "html": "<p>Economic reforms have benefitted many Brazilians, but they are unaware of the impending problems from rising inequalities in their society.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Good economic indicators have masked the unfair taxation of the poor that is likely to destabilise the Brazilian economy in the next few years.",
+   "html": "<p>Good economic indicators have masked the unfair taxation of the poor that is likely to destabilise the Brazilian economy in the next few years.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Most Brazilians feel they have benefitted from recent economic events, but the poor continue to be dealt unfairly by the state.",
+   "html": "<p>Most Brazilians feel they have benefitted from recent economic events, but the poor continue to be dealt unfairly by the state.</p>"
+  },
+  {
+   "id": "4",
+   "text": "With rising incomes and falling unemployment, most Brazilians are being misled into thinking that their economy is doing well.",
+   "html": "<p>With rising incomes and falling unemployment, most Brazilians are being misled into thinking that their economy is doing well.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

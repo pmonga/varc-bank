@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:40.895Z",
+ "year": 2021,
+ "slot": 1,
+ "section": "varc",
+ "number": 24,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nForeign peacekeepers often exist in a bubble in the poor countries in which they are deployed; they live in posh compounds, drive fancy vehicles, and distance themselves from locals. This may be partially justified as they are outsiders, living in constant fear, performing a job that is emotionally draining. But they are often despised by the locals, and many would like them to leave. A better solution would be bottom-up peacebuilding, which would involve their spending more time working with communities, understanding their grievances and earning their trust, rather than only meeting government officials.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</strong><br>Foreign peacekeepers often exist in a bubble in the poor countries in which they are deployed; they live in posh compounds, drive fancy vehicles, and distance themselves from locals. This may be partially justified as they are outsiders, living in constant fear, performing a job that is emotionally draining. But they are often despised by the locals, and many would like them to leave. A better solution would be bottom-up peacebuilding, which would involve their spending more time working with communities, understanding their grievances and earning their trust, rather than only meeting government officials.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Peacekeeping duties would be more effectively performed by local residents given their better understanding, knowledge and rapport with their own communities.",
+   "html": "<p>Peacekeeping duties would be more effectively performed by local residents given their better understanding, knowledge and rapport with their own communities.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The environment in poor countries has tended to make foreign peacekeeping forces live in enclaves, but it is time to change this scenario.",
+   "html": "<p>The environment in poor countries has tended to make foreign peacekeeping forces live in enclaves, but it is time to change this scenario.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Extravagant lifestyles and an aloof attitude among the foreigners working as peacekeepers in poor countries have justifiably made them the target of local anger.",
+   "html": "<p>Extravagant lifestyles and an aloof attitude among the foreigners working as peacekeepers in poor countries have justifiably made them the target of local anger.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Peacekeeping forces in foreign countries have tended to be aloof for valid reasons but would be more effective if they worked more closely with local communities.",
+   "html": "<p>Peacekeeping forces in foreign countries have tended to be aloof for valid reasons but would be more effective if they worked more closely with local communities.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

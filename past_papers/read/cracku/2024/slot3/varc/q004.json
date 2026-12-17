@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:01.077Z",
+ "year": 2024,
+ "slot": 3,
+ "section": "varc",
+ "number": 4,
+ "kind": "choices",
+ "text": "It can be inferred from the passage that it is likely South America had a slightly better language survival rate than North America for all of the following reasons EXCEPT:",
+ "html": "\n            \n                <div><p>It can be inferred from the passage that it is likely South America had a slightly better language survival rate than North America for all of the following reasons EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "European colonists allowed children of native speakers to stay at home with their families.",
+   "html": "<p>European colonists allowed children of native speakers to stay at home with their families.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the colonial government was unable to mainstream the locals.",
+   "html": "<p>the colonial government was unable to mainstream the locals.</p>"
+  },
+  {
+   "id": "3",
+   "text": "not many native speakers were killed by European colonists.",
+   "html": "<p>not many native speakers were killed by European colonists.</p>"
+  },
+  {
+   "id": "4",
+   "text": "locals were provided job opportunities in the colonial administration.",
+   "html": "<p>locals were provided job opportunities in the colonial administration.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s3-p1",
+ "direction": null,
+ "pictures": []
+}

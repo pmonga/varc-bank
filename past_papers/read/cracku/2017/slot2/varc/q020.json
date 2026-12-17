@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 20,
+ "kind": "choices",
+ "text": "The passage given below is followed by four summaries. Choose the option that best captures the author' s position.\nA fundamental property of language is that it is slippery and messy and more liquid than solid, a gelatinous mass that changes shape to fit. As Wittgenstein would remind us, \"usage has no sharp boundary.\" Oftentimes, the only way to determine the meaning of a word is to examine how it is used. This insight is often described as the \"meaning is use\" doctrine. There are differences between the \"meaning is use\" doctrine and a dictionary-first theory of meaning. \"The dictionary's careful fixing of words to definitions, like butterflies pinned under glass, can suggest that this is how language works. The definitions can seem to ensure and fix the meaning of words, just as the gold standard can back a country's currency.\" What Wittgenstein found in the circulation of ordinary language, however, was a free-floating currency of meaning. The value of each word arises out of the exchange. The lexicographer abstracts a meaning from that exchange, which is then set within the conventions of the dictionary definition.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four summaries. Choose the option that best captures the author' s position.</strong><br>A fundamental property of language is that it is slippery and messy and more liquid than solid, a gelatinous mass that changes shape to fit. As Wittgenstein would remind us, \"usage has no sharp boundary.\" Oftentimes, the only way to determine the meaning of a word is to examine how it is used. This insight is often described as the \"meaning is use\" doctrine. There are differences between the \"meaning is use\" doctrine and a dictionary-first theory of meaning. \"The dictionary's careful fixing of words to definitions, like butterflies pinned under glass, can suggest that this is how language works. The definitions can seem to ensure and fix the meaning of words, just as the gold standard can back a country's currency.\" What Wittgenstein found in the circulation of ordinary language, however, was a free-floating currency of meaning. The value of each word arises out of the exchange. The lexicographer abstracts a meaning from that exchange, which is then set within the conventions of the dictionary definition.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Dictionary definitions are like 'gold standards' — artificial, theoretical and dogmatic. Actual meaning of words is their free-exchange value.",
+   "html": "<p>Dictionary definitions are like 'gold standards' — artificial, theoretical and dogmatic. Actual meaning of words is their free-exchange value.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Language is already slippery; given this, accounting for 'meaning in use' will only exasperate the problem. That is why lexicographers 'fix' meanings.",
+   "html": "<p>Language is already slippery; given this, accounting for 'meaning in use' will only exasperate the problem. That is why lexicographers 'fix' meanings.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Meaning is dynamic; definitions are static. The 'meaning in use' theory helps us understand that definitions of words are culled from their meaning in exchange and use and not vice versa.",
+   "html": "<p>Meaning is dynamic; definitions are static. The 'meaning in use' theory helps us understand that definitions of words are culled from their meaning in exchange and use and not vice versa.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The meaning of words in dictionaries is clear, fixed and less dangerous and ambiguous than the meaning that arises when words are exchanged between people.",
+   "html": "<p>The meaning of words in dictionaries is clear, fixed and less dangerous and ambiguous than the meaning that arises when words are exchanged between people.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:23.368Z",
+ "year": 2020,
+ "slot": 2,
+ "section": "varc",
+ "number": 22,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nWith the Treaty of Westphalia, the papacy had been confined to ecclesiastical functions, and the doctrine of sovereign equality reigned. What political theory could then explain the origin and justify the functions of secular political order? In his Leviathan, published in 1651, three years after the Peace of Westphalia, Thomas Hobbes provided such a theory. He imagined a “state of nature” in the past when the absence of authority produced a “war of all against all.” To escape such intolerable insecurity, he theorized, people delivered their rights to a sovereign power in return for the sovereign’s provision of security for all within the state’s border. The sovereign state’s monopoly on power was established as the only way to overcome the perpetual fear of violent death and war.",
+ "html": "\n            \n                <div><p>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.<br><br>With the Treaty of Westphalia, the papacy had been confined to ecclesiastical functions, and the doctrine of sovereign equality reigned. What political theory could then explain the origin and justify the functions of secular political order? In his Leviathan, published in 1651, three years after the Peace of Westphalia, Thomas Hobbes provided such a theory. He imagined a “state of nature” in the past when the absence of authority produced a “war of all against all.” To escape such intolerable insecurity, he theorized, people delivered their rights to a sovereign power in return for the sovereign’s provision of security for all within the state’s border. The sovereign state’s monopoly on power was established as the only way to overcome the perpetual fear of violent death and war.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Thomas Hobbes theorized the voluntary surrender of rights by people as essential for emergence of sovereign states.",
+   "html": "<p>Thomas Hobbes theorized the voluntary surrender of rights by people as essential for emergence of sovereign states.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Thomas Hobbes theorized the emergence of sovereign states as a form of transactional governance to limit the power of the papacy.",
+   "html": "<p>Thomas Hobbes theorized the emergence of sovereign states as a form of transactional governance to limit the power of the papacy.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Thomas Hobbes theorized that sovereign states emerged out of people’s voluntary desire to overcome the sense of insecurity and establish the doctrine of sovereign equality.",
+   "html": "<p>Thomas Hobbes theorized that sovereign states emerged out of people’s voluntary desire to overcome the sense of insecurity and establish the doctrine of sovereign equality.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Thomas Hobbes theorized the emergence of sovereign states based on a transactional relationship between people and sovereign state that was necessitated by a sense of insecurity of the people.",
+   "html": "<p>Thomas Hobbes theorized the emergence of sovereign states based on a transactional relationship between people and sovereign state that was necessitated by a sense of insecurity of the people.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

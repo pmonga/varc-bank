@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:04.644Z",
+ "year": 2022,
+ "slot": 1,
+ "section": "varc",
+ "number": 23,
+ "kind": "choices",
+ "text": "All of the following claims can be inferred from the passage, EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following claims can be inferred from the passage, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the significance of parental authority to children’s safety does not therefore imply that parental authority is a permanent aspect of human nature.",
+   "html": "<p>the significance of parental authority to children’s safety does not therefore imply that parental authority is a permanent aspect of human nature.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the critical theory of technology argues that, as issues of human rights become more prominent, we lose sight of the ways in which the social order becomes more authoritarian.",
+   "html": "<p>the critical theory of technology argues that, as issues of human rights become more prominent, we lose sight of the ways in which the social order becomes more authoritarian.</p>"
+  },
+  {
+   "id": "3",
+   "text": "analyses of technologies must engage with their social histories to be able to reveal their implicit and explicit meanings for us.",
+   "html": "<p>analyses of technologies must engage with their social histories to be able to reveal their implicit and explicit meanings for us.</p>"
+  },
+  {
+   "id": "4",
+   "text": "technologies seek to privilege certain dimensions of human nature at a high cost to lived nature.",
+   "html": "<p>technologies seek to privilege certain dimensions of human nature at a high cost to lived nature.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s1-p4",
+ "direction": null,
+ "pictures": []
+}

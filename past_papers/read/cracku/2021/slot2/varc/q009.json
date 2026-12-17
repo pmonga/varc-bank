@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:49.120Z",
+ "year": 2021,
+ "slot": 2,
+ "section": "varc",
+ "number": 9,
+ "kind": "choices",
+ "text": "From the passage, we can infer that the author is in favour of:",
+ "html": "\n            \n                <div><p>From the passage, we can infer that the author is in favour of:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "greater multilingualism.",
+   "html": "<p>greater multilingualism.</p>"
+  },
+  {
+   "id": "2",
+   "text": "“language shifts” across languages.",
+   "html": "<p>“language shifts” across languages.</p>"
+  },
+  {
+   "id": "3",
+   "text": "cultural homogenisation.",
+   "html": "<p>cultural homogenisation.</p>"
+  },
+  {
+   "id": "4",
+   "text": "an expanded state role in the preservation of languages.",
+   "html": "<p>an expanded state role in the preservation of languages.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s2-p2",
+ "direction": null,
+ "pictures": []
+}

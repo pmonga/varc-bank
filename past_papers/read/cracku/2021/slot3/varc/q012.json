@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:57.843Z",
+ "year": 2021,
+ "slot": 3,
+ "section": "varc",
+ "number": 12,
+ "kind": "choices",
+ "text": "From the passage, it can be inferred that all of the following are true about Pinker’s book, “The Language Instinct”, EXCEPT that Pinker:",
+ "html": "\n            \n                <div><p>From the passage, it can be inferred that all of the following are true about Pinker’s book, “The Language Instinct”, EXCEPT that Pinker:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "draws extensively from Chomsky’s propositions.",
+   "html": "<p>draws extensively from Chomsky’s propositions.</p>"
+  },
+  {
+   "id": "2",
+   "text": "disagrees with Chomsky on certain grounds.",
+   "html": "<p>disagrees with Chomsky on certain grounds.</p>"
+  },
+  {
+   "id": "3",
+   "text": "draws from behavioural psychology theories.",
+   "html": "<p>draws from behavioural psychology theories.</p>"
+  },
+  {
+   "id": "4",
+   "text": "writes in a different style from Chomsky.",
+   "html": "<p>writes in a different style from Chomsky.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s3-p2",
+ "direction": null,
+ "pictures": []
+}

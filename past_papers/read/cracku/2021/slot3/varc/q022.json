@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:57.843Z",
+ "year": 2021,
+ "slot": 3,
+ "section": "varc",
+ "number": 22,
+ "kind": "choices",
+ "text": "All of the following statements may be considered valid inferences from the passage, EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following statements may be considered valid inferences from the passage, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Without the linguistic developments of the nineteenth century, the growth of understanding of the soul and the mind may not have happened.",
+   "html": "<p>Without the linguistic developments of the nineteenth century, the growth of understanding of the soul and the mind may not have happened.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Eighteenth century thinkers were the first to perceive a connection between creative genius and insanity.",
+   "html": "<p>Eighteenth century thinkers were the first to perceive a connection between creative genius and insanity.</p>"
+  },
+  {
+   "id": "3",
+   "text": "New conceptions in the nineteenth century could provide new knowledge because of the establishment of fields such as anaesthesiology.",
+   "html": "<p>New conceptions in the nineteenth century could provide new knowledge because of the establishment of fields such as anaesthesiology.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Unrelated practices began to be treated as related to each other, as knowledge of the mind grew in the nineteenth century.",
+   "html": "<p>Unrelated practices began to be treated as related to each other, as knowledge of the mind grew in the nineteenth century.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s3-p4",
+ "direction": null,
+ "pictures": []
+}

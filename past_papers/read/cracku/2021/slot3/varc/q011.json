@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:57.843Z",
+ "year": 2021,
+ "slot": 3,
+ "section": "varc",
+ "number": 11,
+ "kind": "choices",
+ "text": "On the basis of the information in the passage, Pinker and Chomsky may disagree with each other on which one of the following points?",
+ "html": "\n            \n                <div><p>On the basis of the information in the passage, Pinker and Chomsky may disagree with each other on which one of the following points?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The language instinct.",
+   "html": "<p>The language instinct.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The inborn language acquisition skills of humans.",
+   "html": "<p>The inborn language acquisition skills of humans.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The Darwinian explanatory paradigm for language.",
+   "html": "<p>The Darwinian explanatory paradigm for language.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The possibility of a universal grammar.",
+   "html": "<p>The possibility of a universal grammar.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s3-p2",
+ "direction": null,
+ "pictures": []
+}

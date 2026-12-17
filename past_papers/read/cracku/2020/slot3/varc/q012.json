@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:31.284Z",
+ "year": 2020,
+ "slot": 3,
+ "section": "varc",
+ "number": 12,
+ "kind": "choices",
+ "text": "All of the following, if true, could be seen as supporting the arguments in the passage, EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following, if true, could be seen as supporting the arguments in the passage, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The failure of economic systems does not necessarily mean the failure of their ideologies.",
+   "html": "<p>The failure of economic systems does not necessarily mean the failure of their ideologies.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The difficulty with understanding financial matters is that they have become so arcane.",
+   "html": "<p>The difficulty with understanding financial matters is that they have become so arcane.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The story of the economic crisis is also one about international relations, global financial security, and mass psychology.",
+   "html": "<p>The story of the economic crisis is also one about international relations, global financial security, and mass psychology.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Economic crises could be averted by changing prevailing ideologies and beliefs.",
+   "html": "<p>Economic crises could be averted by changing prevailing ideologies and beliefs.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s3-p2",
+ "direction": null,
+ "pictures": []
+}

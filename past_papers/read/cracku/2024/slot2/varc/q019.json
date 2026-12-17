@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:51.562Z",
+ "year": 2024,
+ "slot": 2,
+ "section": "varc",
+ "number": 19,
+ "kind": "choices",
+ "text": "In the context of the passage, the people who heard the story of pepper trees being guarded by snakes would be least likely to arrive at the conclusion that",
+ "html": "\n            \n                <div><p>In the context of the passage, the people who heard the story of pepper trees being guarded by snakes would be least likely to arrive at the conclusion that</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "this is why pepper is so hot.",
+   "html": "<p>this is why pepper is so hot.</p>"
+  },
+  {
+   "id": "2",
+   "text": "pepper is costly for good reason.",
+   "html": "<p>pepper is costly for good reason.</p>"
+  },
+  {
+   "id": "3",
+   "text": "it is not advisable to go to India to harvest the pepper themselves.",
+   "html": "<p>it is not advisable to go to India to harvest the pepper themselves.</p>"
+  },
+  {
+   "id": "4",
+   "text": "it is no surprise that the pepper supply is so limited.",
+   "html": "<p>it is no surprise that the pepper supply is so limited.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s2-p4",
+ "direction": null,
+ "pictures": []
+}

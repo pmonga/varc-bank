@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:24.468Z",
+ "year": 2023,
+ "slot": 1,
+ "section": "varc",
+ "number": 22,
+ "kind": "choices",
+ "text": "The author presents a possible economic solution to an existing issue facing Lozère that takes into account the divergent and competing interests of:",
+ "html": "\n            \n                <div><p>The author presents a possible economic solution to an existing issue facing Lozère that takes into account the divergent and competing interests of:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "politicians and farmers.",
+   "html": "<p>politicians and farmers.</p>"
+  },
+  {
+   "id": "2",
+   "text": "environmentalists and politicians.",
+   "html": "<p>environmentalists and politicians.</p>"
+  },
+  {
+   "id": "3",
+   "text": "farmers and environmentalists.",
+   "html": "<p>farmers and environmentalists.</p>"
+  },
+  {
+   "id": "4",
+   "text": "tourists and environmentalists.",
+   "html": "<p>tourists and environmentalists.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s1-p4",
+ "direction": null,
+ "pictures": []
+}

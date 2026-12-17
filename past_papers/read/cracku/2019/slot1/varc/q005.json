@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 5,
+ "kind": "choices",
+ "text": "All of the following, IF TRUE, would weaken the author’s claims EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following, IF TRUE, would weaken the author’s claims EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the annual sale of companies that hired lifestyle influencers on Instagram for marketing their products were 40% less than those that did not.",
+   "html": "<p>the annual sale of companies that hired lifestyle influencers on Instagram for marketing their products were 40% less than those that did not.</p>"
+  },
+  {
+   "id": "2",
+   "text": "product options increased market competition, bringing down the prices of commodities, which, in turn, increased purchasing power of the poor.",
+   "html": "<p>product options increased market competition, bringing down the prices of commodities, which, in turn, increased purchasing power of the poor.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the empowerment felt by purchasers in buying a commodity were directly proportional to the number of options they could choose from.",
+   "html": "<p>the empowerment felt by purchasers in buying a commodity were directly proportional to the number of options they could choose from.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the annual sales growth of companies with fewer product options were higher than that of companies which curated their products for target consumers.",
+   "html": "<p>the annual sales growth of companies with fewer product options were higher than that of companies which curated their products for target consumers.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p1",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:40.895Z",
+ "year": 2021,
+ "slot": 1,
+ "section": "varc",
+ "number": 21,
+ "kind": "choices",
+ "text": "Which one of the following, if true, would best complement the passage’s findings?",
+ "html": "\n            \n                <div><p>Which one of the following, if true, would best complement the passage’s findings?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Cuttlefish are equally fond of live grass shrimp and raw prawns.",
+   "html": "<p>Cuttlefish are equally fond of live grass shrimp and raw prawns.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Cuttlefish live in big groups that exhibit sociability.",
+   "html": "<p>Cuttlefish live in big groups that exhibit sociability.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Cuttlefish wait longer than 100 seconds for the shrimp drawer to open up.",
+   "html": "<p>Cuttlefish wait longer than 100 seconds for the shrimp drawer to open up.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Cuttlefish cannot distinguish between geometrical shapes.",
+   "html": "<p>Cuttlefish cannot distinguish between geometrical shapes.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s1-p4",
+ "direction": null,
+ "pictures": []
+}

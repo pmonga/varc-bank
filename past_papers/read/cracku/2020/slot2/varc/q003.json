@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:23.368Z",
+ "year": 2020,
+ "slot": 2,
+ "section": "varc",
+ "number": 3,
+ "kind": "choices",
+ "text": "All of the following statements may be considered valid inferences from the passage, EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following statements may be considered valid inferences from the passage, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "visual culture is not just about how we see, but also about how our visual practices can impact and change the world.",
+   "html": "<p>visual culture is not just about how we see, but also about how our visual practices can impact and change the world.</p>"
+  },
+  {
+   "id": "2",
+   "text": "artifacts are meaningful precisely because they help to construct the meanings of the world for us.",
+   "html": "<p>artifacts are meaningful precisely because they help to construct the meanings of the world for us.</p>"
+  },
+  {
+   "id": "3",
+   "text": "understanding the structures of perception is an important part of understanding how visual cultures work.",
+   "html": "<p>understanding the structures of perception is an important part of understanding how visual cultures work.</p>"
+  },
+  {
+   "id": "4",
+   "text": "studying visual culture requires institutional structures without which the structures of perception cannot be analysed.",
+   "html": "<p>studying visual culture requires institutional structures without which the structures of perception cannot be analysed.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s2-p1",
+ "direction": null,
+ "pictures": []
+}

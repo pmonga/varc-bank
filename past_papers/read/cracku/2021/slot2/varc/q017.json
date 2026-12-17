@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:49.120Z",
+ "year": 2021,
+ "slot": 2,
+ "section": "varc",
+ "number": 17,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nCreativity is now viewed as the engine of economic progress. Various organizations are devoted to its study and promotion; there are encyclopedias and handbooks surveying creativity research. But this proliferating success has tended to erode creativity’s stable identity: it has become so invested with value that it has become impossible to police its meaning and the practices that supposedly identify and encourage it. Many people and organizations committed to producing original thoughts now feel that undue obsession with the idea of creativity gets in the way of real creativity.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</strong></p>\n<p>Creativity is now viewed as the engine of economic progress. Various organizations are devoted to its study and promotion; there are encyclopedias and handbooks surveying creativity research. But this proliferating success has tended to erode creativity’s stable identity: it has become so invested with value that it has become impossible to police its meaning and the practices that supposedly identify and encourage it. Many people and organizations committed to producing original thoughts now feel that undue obsession with the idea of creativity gets in the way of real creativity.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The obsession with original thought, how it can be promoted and researched, has made it impossible for people and organizations to define the concept anymore.",
+   "html": "<p>The obsession with original thought, how it can be promoted and researched, has made it impossible for people and organizations to define the concept anymore.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The industry that has built up around researching what comprises and encourages creativity has destroyed the creative process itself.",
+   "html": "<p>The industry that has built up around researching what comprises and encourages creativity has destroyed the creative process itself.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Creativity has proliferated to the extent that is no longer a stable process, and its mutating identity has stifled the creative process.",
+   "html": "<p>Creativity has proliferated to the extent that is no longer a stable process, and its mutating identity has stifled the creative process.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The value assigned to creativity today has assumed such proportions that the concept itself has lost its real meaning and this is hampering the engendering of real creativity.",
+   "html": "<p>The value assigned to creativity today has assumed such proportions that the concept itself has lost its real meaning and this is hampering the engendering of real creativity.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:55.634Z",
+ "year": 2018,
+ "slot": 2,
+ "section": "varc",
+ "number": 2,
+ "kind": "choices",
+ "text": "Based on information provided in the passage, we can infer that, in addition to water ice, Saturn’s rings might also have small amounts of:",
+ "html": "\n            \n                <div><p>Based on information provided in the passage, we can infer that, in addition to water ice, Saturn’s rings might also have small amounts of:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "methane and rock particles.",
+   "html": "<p>methane and rock particles.</p>"
+  },
+  {
+   "id": "2",
+   "text": "helium and methane.",
+   "html": "<p>helium and methane.</p>"
+  },
+  {
+   "id": "3",
+   "text": "helium and comet dust.",
+   "html": "<p>helium and comet dust.</p>"
+  },
+  {
+   "id": "4",
+   "text": "rock particles and comet dust.",
+   "html": "<p>rock particles and comet dust.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s2-p1",
+ "direction": null,
+ "pictures": []
+}

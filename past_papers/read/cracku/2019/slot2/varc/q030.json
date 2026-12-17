@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:09.531Z",
+ "year": 2019,
+ "slot": 2,
+ "section": "varc",
+ "number": 30,
+ "kind": "choices",
+ "text": "Language is an autapomorphy found only in our lineage, and not shared with other branches of our group such as primates. We also have no definitive evidence that any species other than Homo sapiens ever had language. However, it must be noted straightaway that ‘language’ is not a monolithic entity, but rather a complex bundle of traits that must have evolved over a significant time frame…. Moreover, language crucially draws on aspects of cognition that are long established in the primate lineage, such as memory: the language faculty as a whole comprises more than just the uniquely linguistic features.",
+ "html": "\n            \n                <div><p>Language is an autapomorphy found only in our lineage, and not shared with other branches of our group such as primates. We also have no definitive evidence that any species other than Homo sapiens ever had language. However, it must be noted straightaway that ‘language’ is not a monolithic entity, but rather a complex bundle of traits that must have evolved over a significant time frame…. Moreover, language crucially draws on aspects of cognition that are long established in the primate lineage, such as memory: the language faculty as a whole comprises more than just the uniquely linguistic features.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Language evolved with linguistic features building on features of cognition such as memory.",
+   "html": "<p>Language evolved with linguistic features building on features of cognition such as memory.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Language, a derived trait found only in humans, has evolved over time and involves memory.",
+   "html": "<p>Language, a derived trait found only in humans, has evolved over time and involves memory.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Language is not a single, uniform entity but the end result of a long and complex process of linguistic evolution.",
+   "html": "<p>Language is not a single, uniform entity but the end result of a long and complex process of linguistic evolution.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Language is a distinctively human feature as there is no evidence of the existence of language in any other species.",
+   "html": "<p>Language is a distinctively human feature as there is no evidence of the existence of language in any other species.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.",
+ "pictures": []
+}

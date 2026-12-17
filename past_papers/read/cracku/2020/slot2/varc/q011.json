@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:23.368Z",
+ "year": 2020,
+ "slot": 2,
+ "section": "varc",
+ "number": 11,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nAll humans make decisions based on one or a combination of two factors. This is either intuition or information. Decisions made through intuition are usually fast, people don’t even think about the problem. It is quite philosophical, meaning that someone who made a decision based on intuition will have difficulty explaining the reasoning behind it. The decision-maker would often utilize her senses in drawing conclusions, which again is based on some experience in the field of study. On the other side of the spectrum, we have decisions made based on information. These decisions are rational — it is based on facts and figures, which unfortunately also means that it can be quite slow. The decision-maker would frequently use reports, analyses, and indicators to form her conclusion. This methodology results in accurate, quantifiable decisions, meaning that a person can clearly explain the rationale behind it.",
+ "html": "\n            \n                <div><p>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</p>\n<p>All humans make decisions based on one or a combination of two factors. This is either intuition or information. Decisions made through intuition are usually fast, people don’t even think about the problem. It is quite philosophical, meaning that someone who made a decision based on intuition will have difficulty explaining the reasoning behind it. The decision-maker would often utilize her senses in drawing conclusions, which again is based on some experience in the field of study. On the other side of the spectrum, we have decisions made based on information. These decisions are rational — it is based on facts and figures, which unfortunately also means that it can be quite slow. The decision-maker would frequently use reports, analyses, and indicators to form her conclusion. This methodology results in accurate, quantifiable decisions, meaning that a person can clearly explain the rationale behind it.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "It is better to make decisions based on information because it is more accurate, and the rationale behind it can be explained.",
+   "html": "<p>It is better to make decisions based on information because it is more accurate, and the rationale behind it can be explained.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Decisions based on intuition and information result in differential speed and ability to provide a rationale.",
+   "html": "<p>Decisions based on intuition and information result in differential speed and ability to provide a rationale.</p>"
+  },
+  {
+   "id": "3",
+   "text": "While decisions based on intuition can be made fast, the reasons that led to these cannot be spelt out.",
+   "html": "<p>While decisions based on intuition can be made fast, the reasons that led to these cannot be spelt out.</p>"
+  },
+  {
+   "id": "4",
+   "text": "We make decisions based on intuition or information on the basis of the time available.",
+   "html": "<p>We make decisions based on intuition or information on the basis of the time available.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

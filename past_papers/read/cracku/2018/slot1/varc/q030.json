@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 30,
+ "kind": "choices",
+ "text": "It can be inferred that the author considers the Keep America Beautiful organisation:",
+ "html": "\n            \n                <div><p>It can be inferred that the author considers the Keep America Beautiful organisation:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "an innovative example of a collaborative corporate social responsibility initiative.",
+   "html": "<p>an innovative example of a collaborative corporate social responsibility initiative.</p>"
+  },
+  {
+   "id": "2",
+   "text": "a sham as it diverted attention away from the role of corporates in plastics pollution.",
+   "html": "<p>a sham as it diverted attention away from the role of corporates in plastics pollution.</p>"
+  },
+  {
+   "id": "3",
+   "text": "an important step in sensitising producers to the need to tackle plastics pollution.",
+   "html": "<p>an important step in sensitising producers to the need to tackle plastics pollution.</p>"
+  },
+  {
+   "id": "4",
+   "text": "a \"greenwash\" because it was a benevolent attempt to improve public recycling habits.",
+   "html": "<p>a \"greenwash\" because it was a benevolent attempt to improve public recycling habits.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s1-p5",
+ "direction": null,
+ "pictures": []
+}

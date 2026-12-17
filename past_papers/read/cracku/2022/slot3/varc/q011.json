@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:18.088Z",
+ "year": 2022,
+ "slot": 3,
+ "section": "varc",
+ "number": 11,
+ "kind": "choices",
+ "text": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (option 1, 2, 3, or 4) the following sentence would best fit.\nSentence: When people socially learn from each other, they often learn without understanding why what they’re copying—the beliefs and behaviours and technologies and know-how—works.\nParagraph: ___(1)___. The dual-inheritance theory ….says....that inheritance is itself an evolutionary system. It has variation. What makes us a new kind of animal, and so different and successful as a species, is we rely heavily on social learning, to the point where socially acquired information is effectively a second line of inheritance, the first being our genes…. ___(2)___. People tend to home in on who seems to be the smartest or most successful person around, as well as what everybody seems to be doing—the majority of people have something worth learning. ___(3)___. When you repeat this process over time, you can get, around the world, cultural packages—beliefs or behaviours or technology or other solutions—that are adapted to the local conditions. People have different psychologies, effectively. ___(4)___.",
+ "html": "\n            \n                <div><p>There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (option 1, 2, 3, or 4) the following sentence would best fit.</p>\n<p>Sentence: When people socially learn from each other, they often learn without understanding why what they’re copying—the beliefs and behaviours and technologies and know-how—works.</p>\n<p>Paragraph: ___(1)___. The dual-inheritance theory ….says....that inheritance is itself an evolutionary system. It has variation. What makes us a new kind of animal, and so different and successful as a species, is we rely heavily on social learning, to the point where socially acquired information is effectively a second line of inheritance, the first being our genes…. ___(2)___. People tend to home in on who seems to be the smartest or most successful person around, as well as what everybody seems to be doing—the majority of people have something worth learning. ___(3)___. When you repeat this process over time, you can get, around the world, cultural packages—beliefs or behaviours or technology or other solutions—that are adapted to the local conditions. People have different psychologies, effectively. ___(4)___.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Option 1",
+   "html": "<p>Option 1</p>"
+  },
+  {
+   "id": "2",
+   "text": "Option 2",
+   "html": "<p>Option 2</p>"
+  },
+  {
+   "id": "3",
+   "text": "Option 3",
+   "html": "<p>Option 3</p>"
+  },
+  {
+   "id": "4",
+   "text": "Option 4",
+   "html": "<p>Option 4</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:11.044Z",
+ "year": 2022,
+ "slot": 2,
+ "section": "varc",
+ "number": 18,
+ "kind": "choices",
+ "text": "Based on the passage, we can infer that all of the following statements, if true, would weaken the camouflaging adeptness of Cephalopods EXCEPT:",
+ "html": "\n            \n                <div><p>Based on the passage, we can infer that all of the following statements, if true, would weaken the camouflaging adeptness of Cephalopods EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the number of chromatophores in Cephalopods is half the number of iridophores and leucophores.",
+   "html": "<p>the number of chromatophores in Cephalopods is half the number of iridophores and leucophores.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the temperature of water at the depths at which Cephalopods reside renders the transmission of neural signals difficult.",
+   "html": "<p>the temperature of water at the depths at which Cephalopods reside renders the transmission of neural signals difficult.</p>"
+  },
+  {
+   "id": "3",
+   "text": "light reflects the colours red, green, and yellow at the depths at which Cephalopods reside.",
+   "html": "<p>light reflects the colours red, green, and yellow at the depths at which Cephalopods reside.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the hydrostatic pressure at the depths at which Cephalopods reside renders radial muscle movements difficult.",
+   "html": "<p>the hydrostatic pressure at the depths at which Cephalopods reside renders radial muscle movements difficult.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s2-p3",
+ "direction": null,
+ "pictures": []
+}

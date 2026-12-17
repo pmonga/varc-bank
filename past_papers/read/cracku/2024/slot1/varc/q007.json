@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:44.800Z",
+ "year": 2024,
+ "slot": 1,
+ "section": "varc",
+ "number": 7,
+ "kind": "choices",
+ "text": "The author questions the ability of crafts to create substantial employment opportunities presently because",
+ "html": "\n            \n                <div><p>The author questions the ability of crafts to create substantial employment opportunities presently because</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the low scale of crafts production will not be able to absorb the mass of redundant labour.",
+   "html": "<p>the low scale of crafts production will not be able to absorb the mass of redundant labour.</p>"
+  },
+  {
+   "id": "2",
+   "text": "regulatory requirements could make it difficult for small crafts outfits to compete.",
+   "html": "<p>regulatory requirements could make it difficult for small crafts outfits to compete.</p>"
+  },
+  {
+   "id": "3",
+   "text": "workers made redundant by automation are unlikely to opt for crafts-related work.",
+   "html": "<p>workers made redundant by automation are unlikely to opt for crafts-related work.</p>"
+  },
+  {
+   "id": "4",
+   "text": "crafts guilds tend to resist new entrants and are unlikely to accept large numbers of trainees.",
+   "html": "<p>crafts guilds tend to resist new entrants and are unlikely to accept large numbers of trainees.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s1-p1",
+ "direction": null,
+ "pictures": []
+}

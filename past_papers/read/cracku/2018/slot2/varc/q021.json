@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:55.634Z",
+ "year": 2018,
+ "slot": 2,
+ "section": "varc",
+ "number": 21,
+ "kind": "choices",
+ "text": "The author critiques meritocracy for all the following reasons EXCEPT that:",
+ "html": "\n            \n                <div><p>The author critiques meritocracy for all the following reasons EXCEPT that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "an ideal team comprises of best individuals from diverse fields of knowledge.",
+   "html": "<p>an ideal team comprises of best individuals from diverse fields of knowledge.</p>"
+  },
+  {
+   "id": "2",
+   "text": "diversity and context-specificity are important for making major advances in any field.",
+   "html": "<p>diversity and context-specificity are important for making major advances in any field.</p>"
+  },
+  {
+   "id": "3",
+   "text": "modern problems are multifaceted and require varied skill-sets to be solved.",
+   "html": "<p>modern problems are multifaceted and require varied skill-sets to be solved.</p>"
+  },
+  {
+   "id": "4",
+   "text": "criteria designed to assess merit are insufficient to test expertise in any field of knowledge.",
+   "html": "<p>criteria designed to assess merit are insufficient to test expertise in any field of knowledge.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s2-p4",
+ "direction": null,
+ "pictures": []
+}

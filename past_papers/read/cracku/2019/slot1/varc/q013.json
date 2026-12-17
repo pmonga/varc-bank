@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 13,
+ "kind": "choices",
+ "text": "In the last sentence of paragraph 3, “slightly warmer air” and “at a slightly colder temperature” refer to ______ AND ______ respectively:",
+ "html": "\n            \n                <div><p>In the last sentence of paragraph 3, “slightly warmer air” and “at a slightly colder temperature” refer to ______ AND ______ respectively:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the cold Antarctic air whose temperature is higher than that of the plumage AND the fall in temperature of the Antarctic air after it has transmitted some heat to the plumage.",
+   "html": "<p>the cold Antarctic air whose temperature is higher than that of the plumage AND the fall in temperature of the Antarctic air after it has transmitted some heat to the plumage.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the cold Antarctic air which becomes warmer because of the heat radiated out from penguins’ bodies AND the fall in temperature of the surrounding air after thermal convection.",
+   "html": "<p>the cold Antarctic air which becomes warmer because of the heat radiated out from penguins’ bodies AND the fall in temperature of the surrounding air after thermal convection.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the air trapped in the plumage which is warmer than the Antarctic air AND the fall in temperature of the trapped plumage air after it radiates out some heat.",
+   "html": "<p>the air trapped in the plumage which is warmer than the Antarctic air AND the fall in temperature of the trapped plumage air after it radiates out some heat.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the air inside penguins’ bodies kept warm because of metabolism of food AND the fall in temperature of the body air after it transfers some heat to the plumage.",
+   "html": "<p>the air inside penguins’ bodies kept warm because of metabolism of food AND the fall in temperature of the body air after it transfers some heat to the plumage.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p2",
+ "direction": null,
+ "pictures": []
+}

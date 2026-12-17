@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:01.077Z",
+ "year": 2024,
+ "slot": 3,
+ "section": "varc",
+ "number": 11,
+ "kind": "choices",
+ "text": "The author’s overall tone in the first paragraph can be described as",
+ "html": "\n            \n                <div><p>The author’s overall tone in the first paragraph can be described as</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "sceptical about the excessive efforts to sanitise planets where life has not yet been proven to exist.",
+   "html": "<p>sceptical about the excessive efforts to sanitise planets where life has not yet been proven to exist.</p>"
+  },
+  {
+   "id": "2",
+   "text": "equivocal about the reasons extended by the group of scientists seeking to limit space exploration.",
+   "html": "<p>equivocal about the reasons extended by the group of scientists seeking to limit space exploration.</p>"
+  },
+  {
+   "id": "3",
+   "text": "indifferent to the elitism of a few scientists aiming to corner space exploration.",
+   "html": "<p>indifferent to the elitism of a few scientists aiming to corner space exploration.</p>"
+  },
+  {
+   "id": "4",
+   "text": "approving of the amount of money NASA spends to restrict the spread of contamination in space.",
+   "html": "<p>approving of the amount of money NASA spends to restrict the spread of contamination in space.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s3-p2",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:31.284Z",
+ "year": 2020,
+ "slot": 3,
+ "section": "varc",
+ "number": 2,
+ "kind": "choices",
+ "text": "The statement “The richer you are, the more you spend to be off-screen” is supported by which other line from the passage?",
+ "html": "\n            \n                <div><p>The statement “The richer you are, the more you spend to be off-screen” is supported by which other line from the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "“Gmail is the same Gmail. And it’s all free.”",
+   "html": "<p>“Gmail is the same Gmail. And it’s all free.”</p>"
+  },
+  {
+   "id": "2",
+   "text": "“How comfortable someone is with human engagement could become a new class marker.”",
+   "html": "<p>“How comfortable someone is with human engagement could become a new class marker.”</p>"
+  },
+  {
+   "id": "3",
+   "text": "“. . . screens are filling a crucial void.”",
+   "html": "<p>“. . . screens are filling a crucial void.”</p>"
+  },
+  {
+   "id": "4",
+   "text": "“. . . studies show that time on these advertisement-support platforms is unhealthy .",
+   "html": "<p>“. . . studies show that time on these advertisement-support platforms is unhealthy .</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s3-p1",
+ "direction": null,
+ "pictures": []
+}

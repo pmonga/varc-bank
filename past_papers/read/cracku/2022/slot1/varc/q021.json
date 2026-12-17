@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:04.644Z",
+ "year": 2022,
+ "slot": 1,
+ "section": "varc",
+ "number": 21,
+ "kind": "choices",
+ "text": "Which one of the following statements could be inferred as supporting the arguments of the passage?",
+ "html": "\n            \n                <div><p>Which one of the following statements could be inferred as supporting the arguments of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "It is not human nature, but human culture that is represented by institutions such as law and custom.",
+   "html": "<p>It is not human nature, but human culture that is represented by institutions such as law and custom.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Technologies form the environmental context and shape the contours of human society.",
+   "html": "<p>Technologies form the environmental context and shape the contours of human society.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Nature decides the point at which society loses its capacity to control history.",
+   "html": "<p>Nature decides the point at which society loses its capacity to control history.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The romantic conception of nature referred to by the passage is the one that requires theoretical legitimacy.",
+   "html": "<p>The romantic conception of nature referred to by the passage is the one that requires theoretical legitimacy.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s1-p4",
+ "direction": null,
+ "pictures": []
+}

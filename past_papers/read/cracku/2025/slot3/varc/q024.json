@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:21.614Z",
+ "year": 2025,
+ "slot": 3,
+ "section": "varc",
+ "number": 24,
+ "kind": "choices",
+ "text": "All of the following statements may be considered valid inferences from the passage EXCEPT that:",
+ "html": "\n            \n                <div><p>All of the following statements may be considered valid inferences from the passage EXCEPT that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "despite increasing evidence of opposition to dams as well as alternatives to them, they continue to be built.",
+   "html": "<p>despite increasing evidence of opposition to dams as well as alternatives to them, they continue to be built.</p>"
+  },
+  {
+   "id": "2",
+   "text": "smaller, though not inconsequential, dams are safer than large dam projects.",
+   "html": "<p>smaller, though not inconsequential, dams are safer than large dam projects.</p>"
+  },
+  {
+   "id": "3",
+   "text": "processes of colonisation have used dam-building to make people vacate their territories.",
+   "html": "<p>processes of colonisation have used dam-building to make people vacate their territories.</p>"
+  },
+  {
+   "id": "4",
+   "text": "dam-building has proved to be an extremely costly enterprise that may not be justifiable.",
+   "html": "<p>dam-building has proved to be an extremely costly enterprise that may not be justifiable.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s3-p4",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 26,
+ "kind": "choices",
+ "text": "Which of the following, if true, would invalidate the inversion that the phrase “flips the script” refers to?",
+ "html": "\n            \n                <div><p>Which of the following, if true, would invalidate the inversion that the phrase “flips the script” refers to?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Diyab’s travelogue described the affluence of the French city of Bordeaux, instead of Versailles.",
+   "html": "<p>Diyab’s travelogue described the affluence of the French city of Bordeaux, instead of Versailles.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The French fairy tales of the eighteenth century did not have rags-to-riches plot lines like that of the tale of Aladdin.",
+   "html": "<p>The French fairy tales of the eighteenth century did not have rags-to-riches plot lines like that of the tale of Aladdin.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The description of opulence in Hanna Diyab’s and Antoine Galland’s narratives bore no resemblance to each other.",
+   "html": "<p>The description of opulence in Hanna Diyab’s and Antoine Galland’s narratives bore no resemblance to each other.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Galland acknowledged in the published translations of Arabian Nights that he heard the story of Aladdin from Diyab.",
+   "html": "<p>Galland acknowledged in the published translations of Arabian Nights that he heard the story of Aladdin from Diyab.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p4",
+ "direction": null,
+ "pictures": []
+}

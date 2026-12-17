@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:11.044Z",
+ "year": 2022,
+ "slot": 2,
+ "section": "varc",
+ "number": 2,
+ "kind": "choices",
+ "text": "We can infer that the author would approve of a more evolved engineering pedagogy that includes all of the following EXCEPT:",
+ "html": "\n            \n                <div><p>We can infer that the author would approve of a more evolved engineering pedagogy that includes all of the following EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "making considerations of environmental sustainability intrinsic to the development of technological solutions.",
+   "html": "<p>making considerations of environmental sustainability intrinsic to the development of technological solutions.</p>"
+  },
+  {
+   "id": "2",
+   "text": "a more responsible approach to technical design and problem-solving than a focus on speed in developing and bringing to scale.",
+   "html": "<p>a more responsible approach to technical design and problem-solving than a focus on speed in developing and bringing to scale.</p>"
+  },
+  {
+   "id": "3",
+   "text": "design that is based on the needs of communities using local knowledge and responding to local priorities.",
+   "html": "<p>design that is based on the needs of communities using local knowledge and responding to local priorities.</p>"
+  },
+  {
+   "id": "4",
+   "text": "moving towards technical-social dualism where social community needs are incorporated in problem-definition and solutions.",
+   "html": "<p>moving towards technical-social dualism where social community needs are incorporated in problem-definition and solutions.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s2-p1",
+ "direction": null,
+ "pictures": []
+}

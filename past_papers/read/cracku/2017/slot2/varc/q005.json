@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 5,
+ "kind": "choices",
+ "text": "All of the following hold true for Vikings EXCEPT",
+ "html": "\n            \n                <div><p>All of the following hold true for Vikings EXCEPT</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Vikings brought reindeer from Norway to Denmark for trade purposes.",
+   "html": "<p>Vikings brought reindeer from Norway to Denmark for trade purposes.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Before becoming the raiders of northern Europe, Vikings had trade relations with European nations.",
+   "html": "<p>Before becoming the raiders of northern Europe, Vikings had trade relations with European nations.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Antler combs, regarded by the Vikings as a symbol of good health, were part of the Viking culture.",
+   "html": "<p>Antler combs, regarded by the Vikings as a symbol of good health, were part of the Viking culture.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Vikings, once upon a time, had trade relations with Denmark and Scandinavia.",
+   "html": "<p>Vikings, once upon a time, had trade relations with Denmark and Scandinavia.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p1",
+ "direction": null,
+ "pictures": []
+}

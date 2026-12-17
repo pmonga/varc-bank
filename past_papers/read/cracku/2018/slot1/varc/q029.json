@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 29,
+ "kind": "choices",
+ "text": "The passage given below is followed by four summaries. Choose the option that best captures the author’s position.\nProduction and legitimation of scientific knowledge can be approached from a number of perspectives. To study knowledge production from the sociology of professions perspective would mean a focus on the institutionalization of a body of knowledge. The professions-approach informed earlier research on managerial occupation, business schools and management knowledge. It however tends to reify institutional power structures in its understanding of the links between knowledge and authority. Knowledge production is restricted in the perspective to the selected members of the professional community, most notably to the university faculties and professional colleges. Power is understood as a negative mechanism, which prevents the non-professional actors from offering their ideas and information as legitimate knowledge.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four summaries. Choose the option that best captures the author’s position.<br></strong>Production and legitimation of scientific knowledge can be approached from a number of perspectives. To study knowledge production from the sociology of professions perspective would mean a focus on the institutionalization of a body of knowledge. The professions-approach informed earlier research on managerial occupation, business schools and management knowledge. It however tends to reify institutional power structures in its understanding of the links between knowledge and authority. Knowledge production is restricted in the perspective to the selected members of the professional community, most notably to the university faculties and professional colleges. Power is understood as a negative mechanism, which prevents the non-professional actors from offering their ideas and information as legitimate knowledge.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Professions-approach focuses on the creation of institutions of higher education and disciplines to promote knowledge production",
+   "html": "<p>Professions-approach focuses on the creation of institutions of higher education and disciplines to promote knowledge production</p>"
+  },
+  {
+   "id": "2",
+   "text": "The study of knowledge production can be done through many perspectives.",
+   "html": "<p>The study of knowledge production can be done through many perspectives.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The professions-approach has been one of the most relied upon perspective in the study of management knowledge production.",
+   "html": "<p>The professions-approach has been one of the most relied upon perspective in the study of management knowledge production.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Professions-approach aims at the institutionalization of knowledge but restricts knowledge production as a function of a select few.",
+   "html": "<p>Professions-approach aims at the institutionalization of knowledge but restricts knowledge production as a function of a select few.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

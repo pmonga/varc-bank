@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:07.944Z",
+ "year": 2025,
+ "slot": 1,
+ "section": "varc",
+ "number": 15,
+ "kind": "choices",
+ "text": "From the context in which it is placed, the phrase “sui generis” in paragraph 3 suggests which one of the following?",
+ "html": "\n            \n                <div><p>From the context in which it is placed, the phrase “sui generis” in paragraph 3 suggests which one of the following?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Particular",
+   "html": "<p>Particular</p>"
+  },
+  {
+   "id": "2",
+   "text": "Generic",
+   "html": "<p>Generic</p>"
+  },
+  {
+   "id": "3",
+   "text": "Unaesthetic",
+   "html": "<p>Unaesthetic</p>"
+  },
+  {
+   "id": "4",
+   "text": "Indescribable",
+   "html": "<p>Indescribable</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s1-p3",
+ "direction": null,
+ "pictures": []
+}

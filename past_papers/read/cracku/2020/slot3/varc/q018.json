@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:31.284Z",
+ "year": 2020,
+ "slot": 3,
+ "section": "varc",
+ "number": 18,
+ "kind": "choices",
+ "text": "From the passage, we can infer that travel writing is most similar to:",
+ "html": "\n            \n                <div><p>From the passage, we can infer that travel writing is most similar to:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "political journalism",
+   "html": "<p>political journalism</p>"
+  },
+  {
+   "id": "2",
+   "text": "feminist writing",
+   "html": "<p>feminist writing</p>"
+  },
+  {
+   "id": "3",
+   "text": "autobiographical writing.",
+   "html": "<p>autobiographical writing.</p>"
+  },
+  {
+   "id": "4",
+   "text": "historical fiction.",
+   "html": "<p>historical fiction.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s3-p3",
+ "direction": null,
+ "pictures": []
+}

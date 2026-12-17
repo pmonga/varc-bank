@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:23.368Z",
+ "year": 2020,
+ "slot": 2,
+ "section": "varc",
+ "number": 26,
+ "kind": "choices",
+ "text": "The author discusses all of the following arguments in the passage EXCEPT that:",
+ "html": "\n            \n                <div><p>The author discusses all of the following arguments in the passage EXCEPT that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "men in general are believed to be more hormonally driven to exhibit violence than women.",
+   "html": "<p>men in general are believed to be more hormonally driven to exhibit violence than women.</p>"
+  },
+  {
+   "id": "2",
+   "text": "several studies indicate that aggression may have roots in the biological condition of humanity.",
+   "html": "<p>several studies indicate that aggression may have roots in the biological condition of humanity.</p>"
+  },
+  {
+   "id": "3",
+   "text": "aggression in most societies is kept under control through moderating the death instinct identified by Freud.",
+   "html": "<p>aggression in most societies is kept under control through moderating the death instinct identified by Freud.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the nature of aggression can vary depending on several factors, including intent.",
+   "html": "<p>the nature of aggression can vary depending on several factors, including intent.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s2-p4",
+ "direction": null,
+ "pictures": []
+}

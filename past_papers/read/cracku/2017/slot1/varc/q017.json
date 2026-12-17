@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 17,
+ "kind": "choices",
+ "text": "All of the following statements are true according to the passage EXCEPT",
+ "html": "\n            \n                <div><p>All of the following statements are true according to the passage EXCEPT</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Gene flow contributes to evolutionary divergence.",
+   "html": "<p>Gene flow contributes to evolutionary divergence.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The Population Bomb questioned dominant ideas about species diversity.",
+   "html": "<p>The Population Bomb questioned dominant ideas about species diversity.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Evolutionary changes unfold imperceptibly over time.",
+   "html": "<p>Evolutionary changes unfold imperceptibly over time.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Checkerspot butterflies are known to exhibit speciation while living in close proximity.",
+   "html": "<p>Checkerspot butterflies are known to exhibit speciation while living in close proximity.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p3",
+ "direction": null,
+ "pictures": []
+}

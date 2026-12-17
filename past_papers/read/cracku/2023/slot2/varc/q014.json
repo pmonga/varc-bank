@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:31.247Z",
+ "year": 2023,
+ "slot": 2,
+ "section": "varc",
+ "number": 14,
+ "kind": "choices",
+ "text": "The author sees the rise of Netflix in Europe as:",
+ "html": "\n            \n                <div><p>The author sees the rise of Netflix in Europe as:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "a unifying force.",
+   "html": "<p>a unifying force.</p>"
+  },
+  {
+   "id": "2",
+   "text": "filling an entertainment gap.",
+   "html": "<p>filling an entertainment gap.</p>"
+  },
+  {
+   "id": "3",
+   "text": "a looming cultural threat.",
+   "html": "<p>a looming cultural threat.</p>"
+  },
+  {
+   "id": "4",
+   "text": "an economic threat.",
+   "html": "<p>an economic threat.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s2-p3",
+ "direction": null,
+ "pictures": []
+}

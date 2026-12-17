@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:31.284Z",
+ "year": 2020,
+ "slot": 3,
+ "section": "varc",
+ "number": 11,
+ "kind": "choices",
+ "text": "According to the passage, the author is likely to be supportive of which one of the\nfollowing programmes?",
+ "html": "\n            \n                <div><p>According to the passage, the author is likely to be supportive of which one of the<br>following programmes?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Economic policies that are more sensitively calibrated to the fluctuations of the\nmarket.",
+   "html": "<p>Economic policies that are more sensitively calibrated to the fluctuations of the<br>market.</p>"
+  },
+  {
+   "id": "2",
+   "text": "An educational curriculum that promotes economic research",
+   "html": "<p>An educational curriculum that promotes economic research</p>"
+  },
+  {
+   "id": "3",
+   "text": "An educational curriculum that promotes developing financial literacy in the masses.",
+   "html": "<p>An educational curriculum that promotes developing financial literacy in the masses.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The complete nationalisation of all financial institutions",
+   "html": "<p>The complete nationalisation of all financial institutions</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s3-p2",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:18.088Z",
+ "year": 2022,
+ "slot": 3,
+ "section": "varc",
+ "number": 2,
+ "kind": "choices",
+ "text": "Which one of the following sets of words/phrases best encapsulates the issues discussed in the passage?",
+ "html": "\n            \n                <div><p>Which one of the following sets of words/phrases best encapsulates the issues discussed in the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Chicago School; Native-born Whites; European immigrants; Poverty",
+   "html": "<p>Chicago School; Native-born Whites; European immigrants; Poverty</p>"
+  },
+  {
+   "id": "2",
+   "text": "Chicago School; Social organisation; Migration; Crime",
+   "html": "<p>Chicago School; Social organisation; Migration; Crime</p>"
+  },
+  {
+   "id": "3",
+   "text": "Durkheim; Marx; Toennies; Shaw",
+   "html": "<p>Durkheim; Marx; Toennies; Shaw</p>"
+  },
+  {
+   "id": "4",
+   "text": "Rapid population growth; Heavy industry; Segregation; Crime",
+   "html": "<p>Rapid population growth; Heavy industry; Segregation; Crime</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s3-p1",
+ "direction": null,
+ "pictures": []
+}

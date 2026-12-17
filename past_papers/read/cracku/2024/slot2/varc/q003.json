@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:51.562Z",
+ "year": 2024,
+ "slot": 2,
+ "section": "varc",
+ "number": 3,
+ "kind": "choices",
+ "text": "Based on the passage we can infer that the author would most probably support",
+ "html": "\n            \n                <div><p>Based on the passage we can infer that the author would most probably support</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "more careful screening to ensure the recruitment of content-familiar peer reviewers.",
+   "html": "<p>more careful screening to ensure the recruitment of content-familiar peer reviewers.</p>"
+  },
+  {
+   "id": "2",
+   "text": "preserving the anonymity of reviewers to protect them from criticism.",
+   "html": "<p>preserving the anonymity of reviewers to protect them from criticism.</p>"
+  },
+  {
+   "id": "3",
+   "text": "publicising peer review data rather than the publication of actual reviews.",
+   "html": "<p>publicising peer review data rather than the publication of actual reviews.</p>"
+  },
+  {
+   "id": "4",
+   "text": "greater transparency across the peer review process in academic publishing.",
+   "html": "<p>greater transparency across the peer review process in academic publishing.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s2-p1",
+ "direction": null,
+ "pictures": []
+}

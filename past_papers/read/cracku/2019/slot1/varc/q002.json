@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 2,
+ "kind": "choices",
+ "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nVance Packard’s The Hidden Persuaders alerted the public to the psychoanalytical techniques used by the advertising industry. Its premise was that advertising agencies were using depth interviews to identify hidden consumer motivations, which were then used to entice consumers to buy goods. Critics and reporters often wrongly assumed that Packard was writing mainly about subliminal advertising. Packard never mentioned the word subliminal, however, and devoted very little space to discussions of “subthreshold” effects. Instead, his views largely aligned with the notion that individuals do not always have access to their conscious thoughts and can be persuaded by supraliminal messages without their knowledge.",
+ "html": "\n            \n                <div><p>The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.</p>\n<p>Vance Packard’s The Hidden Persuaders alerted the public to the psychoanalytical techniques used by the advertising industry. Its premise was that advertising agencies were using depth interviews to identify hidden consumer motivations, which were then used to entice consumers to buy goods. Critics and reporters often wrongly assumed that Packard was writing mainly about subliminal advertising. Packard never mentioned the word subliminal, however, and devoted very little space to discussions of “subthreshold” effects. Instead, his views largely aligned with the notion that individuals do not always have access to their conscious thoughts and can be persuaded by supraliminal messages without their knowledge.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Packard held that advertising as a ‘hidden persuasion’ understands the hidden motivations of consumers and works at the supraliminal level, though the people targeted have no awareness of being persuaded.",
+   "html": "<p>Packard held that advertising as a ‘hidden persuasion’ understands the hidden motivations of consumers and works at the supraliminal level, though the people targeted have no awareness of being persuaded.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Packard held that advertising as a ‘hidden persuasion’ builds on peoples’ conscious thoughts and awareness, by understanding the hidden motivations of consumers and works at the subliminal level.",
+   "html": "<p>Packard held that advertising as a ‘hidden persuasion’ builds on peoples’ conscious thoughts and awareness, by understanding the hidden motivations of consumers and works at the subliminal level.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Packard argued that advertising as a ‘hidden persuasion’ works at the supraliminal level, wherein the people targeted are aware of being persuaded, after understanding the hidden motivations of consumers and works.",
+   "html": "<p>Packard argued that advertising as a ‘hidden persuasion’ works at the supraliminal level, wherein the people targeted are aware of being persuaded, after understanding the hidden motivations of consumers and works.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Packard argued that advertising as a ‘hidden persuasion’ understands the hidden motivations of consumers and works at the subliminal level, on the subconscious level of the awareness of the people targeted.",
+   "html": "<p>Packard argued that advertising as a ‘hidden persuasion’ understands the hidden motivations of consumers and works at the subliminal level, on the subconscious level of the awareness of the people targeted.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

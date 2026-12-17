@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:11.044Z",
+ "year": 2022,
+ "slot": 2,
+ "section": "varc",
+ "number": 13,
+ "kind": "choices",
+ "text": "In the first paragraph of the passage, what are the two “characterisations” that are seen as overlapping but not congruent?",
+ "html": "\n            \n                <div><p>In the first paragraph of the passage, what are the two “characterisations” that are seen as overlapping but not congruent?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "“an arena of thought” and “academic disciplines\".",
+   "html": "<p>“an arena of thought” and “academic disciplines\".</p>"
+  },
+  {
+   "id": "2",
+   "text": "“individuals” and “social structures”.",
+   "html": "<p>“individuals” and “social structures”.</p>"
+  },
+  {
+   "id": "3",
+   "text": "“the philosophy of the social sciences” and “a set of social institutions”.",
+   "html": "<p>“the philosophy of the social sciences” and “a set of social institutions”.</p>"
+  },
+  {
+   "id": "4",
+   "text": "“academic disciplines” and “institutions”.",
+   "html": "<p>“academic disciplines” and “institutions”.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s2-p2",
+ "direction": null,
+ "pictures": []
+}

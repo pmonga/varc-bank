@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:21.614Z",
+ "year": 2025,
+ "slot": 3,
+ "section": "varc",
+ "number": 22,
+ "kind": "choices",
+ "text": "What does the author wish to communicate by referring to the Hoover and Aswan dams in the first paragraph?",
+ "html": "\n            \n                <div><p>What does the author wish to communicate by referring to the Hoover and Aswan dams in the first paragraph?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The Colorado and Nile rivers may be seen as thin blue lines on a map.",
+   "html": "<p>The Colorado and Nile rivers may be seen as thin blue lines on a map.</p>"
+  },
+  {
+   "id": "2",
+   "text": "By building dams like the Hoover and Aswan dams, large-scale employers became messianic figures.",
+   "html": "<p>By building dams like the Hoover and Aswan dams, large-scale employers became messianic figures.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The designers and builders of these mega-structures were highly charismatic individuals.",
+   "html": "<p>The designers and builders of these mega-structures were highly charismatic individuals.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The drive to control nature is evident not only in mega-infrastructures like the Hoover and Aswan dams, but in smaller dams as well.",
+   "html": "<p>The drive to control nature is evident not only in mega-infrastructures like the Hoover and Aswan dams, but in smaller dams as well.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s3-p4",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:18.088Z",
+ "year": 2022,
+ "slot": 3,
+ "section": "varc",
+ "number": 3,
+ "kind": "choices",
+ "text": "A fundamental conclusion by the author is that:",
+ "html": "\n            \n                <div><p>A fundamental conclusion by the author is that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "according to European sociologists, crime in America is mainly in Chicago.",
+   "html": "<p>according to European sociologists, crime in America is mainly in Chicago.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the best circumstances for crime to flourish are when there are severe racial disparities.",
+   "html": "<p>the best circumstances for crime to flourish are when there are severe racial disparities.</p>"
+  },
+  {
+   "id": "3",
+   "text": "to prevent crime, it is important to maintain social order through maintaining social segregation.",
+   "html": "<p>to prevent crime, it is important to maintain social order through maintaining social segregation.</p>"
+  },
+  {
+   "id": "4",
+   "text": "rapid population growth and demographic diversity give rise to social disorganization that can feed the growth of crime.",
+   "html": "<p>rapid population growth and demographic diversity give rise to social disorganization that can feed the growth of crime.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s3-p1",
+ "direction": null,
+ "pictures": []
+}

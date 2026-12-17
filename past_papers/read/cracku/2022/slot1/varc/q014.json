@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:04.644Z",
+ "year": 2022,
+ "slot": 1,
+ "section": "varc",
+ "number": 14,
+ "kind": "choices",
+ "text": "Which one of the following statements best describes what the passage is about?",
+ "html": "\n            \n                <div><p>Which one of the following statements best describes what the passage is about?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The writer discusses the transition from primitive thinking to the Age of Enlightenment.",
+   "html": "<p>The writer discusses the transition from primitive thinking to the Age of Enlightenment.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The passage discusses the evolution of theories of the Undead from primitive thinking to the Age of Enlightenment.",
+   "html": "<p>The passage discusses the evolution of theories of the Undead from primitive thinking to the Age of Enlightenment.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The passage describes the failure of human beings to fully comprehend their environment.",
+   "html": "<p>The passage describes the failure of human beings to fully comprehend their environment.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The writer describes the ways in which the Undead come to be associated with Shamans and the practice of magic.",
+   "html": "<p>The writer describes the ways in which the Undead come to be associated with Shamans and the practice of magic.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s1-p2",
+ "direction": null,
+ "pictures": []
+}

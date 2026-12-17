@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:44.800Z",
+ "year": 2024,
+ "slot": 1,
+ "section": "varc",
+ "number": 14,
+ "kind": "choices",
+ "text": "“Netflix had begun editing old episodes of Stranger Things to retroactively improve their visual effects.” What is the purpose of this example used in the passage?",
+ "html": "\n            \n                <div><p>“Netflix had begun editing old episodes of Stranger Things to retroactively improve their visual effects.” What is the purpose of this example used in the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "To show that streaming services are controlling access to the cultural commons rather than expanding it.",
+   "html": "<p>To show that streaming services are controlling access to the cultural commons rather than expanding it.</p>"
+  },
+  {
+   "id": "2",
+   "text": "To show how unsubstantiated reports are leading to an increase in the level of distrust towards streaming services",
+   "html": "<p>To show how unsubstantiated reports are leading to an increase in the level of distrust towards streaming services</p>"
+  },
+  {
+   "id": "3",
+   "text": "To show a practice that justifies the fears of people who feel streaming services cannot be trusted to be custodians of cultural artefacts like film.",
+   "html": "<p>To show a practice that justifies the fears of people who feel streaming services cannot be trusted to be custodians of cultural artefacts like film.</p>"
+  },
+  {
+   "id": "4",
+   "text": "To show that art in the digital age, specifically film, is no longer sacrosanct, and may be changed to suit changing tastes or technology",
+   "html": "<p>To show that art in the digital age, specifically film, is no longer sacrosanct, and may be changed to suit changing tastes or technology</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s1-p2",
+ "direction": null,
+ "pictures": []
+}

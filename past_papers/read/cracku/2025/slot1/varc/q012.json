@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:07.944Z",
+ "year": 2025,
+ "slot": 1,
+ "section": "varc",
+ "number": 12,
+ "kind": "choices",
+ "text": "The goal of the author over the course of this passage is to:",
+ "html": "\n            \n                <div><p>The goal of the author over the course of this passage is to:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "differentiate the modern composer from the nineteenth century composer",
+   "html": "<p>differentiate the modern composer from the nineteenth century composer</p>"
+  },
+  {
+   "id": "2",
+   "text": "differentiate between electronic music and other forms of music.",
+   "html": "<p>differentiate between electronic music and other forms of music.</p>"
+  },
+  {
+   "id": "3",
+   "text": "defend the “serious-minded composer” from Lejaren Hill and Stravinsky.",
+   "html": "<p>defend the “serious-minded composer” from Lejaren Hill and Stravinsky.</p>"
+  },
+  {
+   "id": "4",
+   "text": "defend electronic music from certain common charges.",
+   "html": "<p>defend electronic music from certain common charges.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s1-p3",
+ "direction": null,
+ "pictures": []
+}

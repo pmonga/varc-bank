@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 4,
+ "kind": "choices",
+ "text": "The evidence - \"Most of the artifacts also date to the 780s, but some are as old as 725\" — has been used in the passage to argue that:",
+ "html": "\n            \n                <div><p>The evidence - \"Most of the artifacts also date to the 780s, but some are as old as 725\" — has been used in the passage to argue that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the beginning date of the Viking Age should be changed from 793 to 725.",
+   "html": "<p>the beginning date of the Viking Age should be changed from 793 to 725.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the Viking raids started as early as 725.",
+   "html": "<p>the Viking raids started as early as 725.</p>"
+  },
+  {
+   "id": "3",
+   "text": "some of the antler artifacts found in Denmark and Great Britain could have come from Scandinavia.",
+   "html": "<p>some of the antler artifacts found in Denmark and Great Britain could have come from Scandinavia.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the Vikings' trade relations with Europe pre-dates the Viking raids.",
+   "html": "<p>the Vikings' trade relations with Europe pre-dates the Viking raids.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p1",
+ "direction": null,
+ "pictures": []
+}

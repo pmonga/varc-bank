@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:14.514Z",
+ "year": 2025,
+ "slot": 2,
+ "section": "varc",
+ "number": 14,
+ "kind": "choices",
+ "text": "All of the following statements may be rejected as valid inferences from the passage EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following statements may be rejected as valid inferences from the passage EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "interventionist instruments, or instruments that intervene directly in scientific inquiry, are different from embodied instruments, or instruments that embody scientific inquiry.",
+   "html": "<p>interventionist instruments, or instruments that intervene directly in scientific inquiry, are different from embodied instruments, or instruments that embody scientific inquiry.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the advances in telescopy made by Newton with reflecting telescopes allowed early modern astronomers to observe the phases of Venus and the satellites of Jupiter.",
+   "html": "<p>the advances in telescopy made by Newton with reflecting telescopes allowed early modern astronomers to observe the phases of Venus and the satellites of Jupiter.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the author distinguishes between the receptive and interventionist uses of instruments in the sciences by comparing astronomy and biology, respectively.",
+   "html": "<p>the author distinguishes between the receptive and interventionist uses of instruments in the sciences by comparing astronomy and biology, respectively.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Isaac Newton’s experiments with reflecting telescopes were the earliest versions of the “new astronomy” referred to in the passage.",
+   "html": "<p>Isaac Newton’s experiments with reflecting telescopes were the earliest versions of the “new astronomy” referred to in the passage.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s2-p3",
+ "direction": null,
+ "pictures": []
+}

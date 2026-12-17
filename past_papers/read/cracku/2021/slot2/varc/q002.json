@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:49.120Z",
+ "year": 2021,
+ "slot": 2,
+ "section": "varc",
+ "number": 2,
+ "kind": "choices",
+ "text": "The author discusses all of the following arguments in the passage, EXCEPT:",
+ "html": "\n            \n                <div><p>The author discusses all of the following arguments in the passage, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "sceptics believe that we can never fully know anything, if by “knowing” we mean knowledge of a reality that is independent of the knower.",
+   "html": "<p>sceptics believe that we can never fully know anything, if by “knowing” we mean knowledge of a reality that is independent of the knower.</p>"
+  },
+  {
+   "id": "2",
+   "text": "if we cannot distinguish knowledge from opinion or delusion, we will not be able to justify our actions.",
+   "html": "<p>if we cannot distinguish knowledge from opinion or delusion, we will not be able to justify our actions.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the best way to deal with scepticism about the veracity of knowledge is to ignore it.",
+   "html": "<p>the best way to deal with scepticism about the veracity of knowledge is to ignore it.</p>"
+  },
+  {
+   "id": "4",
+   "text": "philosophers maintain that the scandal of philosophy should be of concern to everyone.",
+   "html": "<p>philosophers maintain that the scandal of philosophy should be of concern to everyone.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s2-p1",
+ "direction": null,
+ "pictures": []
+}

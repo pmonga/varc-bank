@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 10,
+ "kind": "choices",
+ "text": "The author suggests that a major reason why India has not so far acknowledged its role in the Second World War is that it:",
+ "html": "\n            \n                <div><p>The author suggests that a major reason why India has not so far acknowledged its role in the Second World War is that it:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "wants to forget the human and financial toll of the War on the country.",
+   "html": "<p>wants to forget the human and financial toll of the War on the country.</p>"
+  },
+  {
+   "id": "2",
+   "text": "has been focused on building an independent, non-colonial political identity.",
+   "html": "<p>has been focused on building an independent, non-colonial political identity.</p>"
+  },
+  {
+   "id": "3",
+   "text": "views the War as a predominantly Allied effort, with India playing only a supporting role.",
+   "html": "<p>views the War as a predominantly Allied effort, with India playing only a supporting role.</p>"
+  },
+  {
+   "id": "4",
+   "text": "blames the War for leading to the momentous partition of the country.",
+   "html": "<p>blames the War for leading to the momentous partition of the country.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s1-p2",
+ "direction": null,
+ "pictures": []
+}

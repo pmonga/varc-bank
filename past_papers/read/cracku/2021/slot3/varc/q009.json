@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:57.843Z",
+ "year": 2021,
+ "slot": 3,
+ "section": "varc",
+ "number": 9,
+ "kind": "choices",
+ "text": "Which one of the following statements best summarises the author’s position about Pinker’s book?",
+ "html": "\n            \n                <div><p>Which one of the following statements best summarises the author’s position about Pinker’s book?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Culture and environment play a key role in shaping our acquisition of language.",
+   "html": "<p>Culture and environment play a key role in shaping our acquisition of language.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Anatomical developments like the voice box play a key role in determining language acquisition skills.",
+   "html": "<p>Anatomical developments like the voice box play a key role in determining language acquisition skills.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The evolutionary and deterministic framework of Pinker’s book makes it racist.",
+   "html": "<p>The evolutionary and deterministic framework of Pinker’s book makes it racist.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The universality of the “language instinct” counters claims that Pinker’s book is racist.",
+   "html": "<p>The universality of the “language instinct” counters claims that Pinker’s book is racist.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s3-p2",
+ "direction": null,
+ "pictures": []
+}

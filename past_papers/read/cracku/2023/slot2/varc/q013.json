@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:31.247Z",
+ "year": 2023,
+ "slot": 2,
+ "section": "varc",
+ "number": 13,
+ "kind": "choices",
+ "text": "Based on information provided in the passage, all of the following are true, EXCEPT:",
+ "html": "\n            \n                <div><p>Based on information provided in the passage, all of the following are true, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "European television productions have the potential to become global hits.",
+   "html": "<p>European television productions have the potential to become global hits.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Netflix has been able to transform itself into a truly European entity.",
+   "html": "<p>Netflix has been able to transform itself into a truly European entity.</p>"
+  },
+  {
+   "id": "3",
+   "text": "only half of Netflix’s original programming in the EU is now produced in America.",
+   "html": "<p>only half of Netflix’s original programming in the EU is now produced in America.</p>"
+  },
+  {
+   "id": "4",
+   "text": "national broadcasters dominate in the EU in terms of total television viewing hours.",
+   "html": "<p>national broadcasters dominate in the EU in terms of total television viewing hours.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s2-p3",
+ "direction": null,
+ "pictures": []
+}

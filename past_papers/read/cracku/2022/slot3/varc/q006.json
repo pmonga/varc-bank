@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:18.088Z",
+ "year": 2022,
+ "slot": 3,
+ "section": "varc",
+ "number": 6,
+ "kind": "choices",
+ "text": "Which one of the following sets of words/phrases best serves as keywords to thepassage?",
+ "html": "\n            \n                <div><p>Which one of the following sets of words/phrases best serves as keywords to thepassage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Complex systems; Carrots; Milk cows; Convergence; Technos-logic",
+   "html": "<p>Complex systems; Carrots; Milk cows; Convergence; Technos-logic</p>"
+  },
+  {
+   "id": "2",
+   "text": "Nature; Computers; Carrots; Milk cows; Genetic engineering",
+   "html": "<p>Nature; Computers; Carrots; Milk cows; Genetic engineering</p>"
+  },
+  {
+   "id": "3",
+   "text": "Nature; Bios; Technos; Self-repair; Holsteins",
+   "html": "<p>Nature; Bios; Technos; Self-repair; Holsteins</p>"
+  },
+  {
+   "id": "4",
+   "text": "Complex systems; Bio-logic; Bioengineering; Technos-logic; Convergence",
+   "html": "<p>Complex systems; Bio-logic; Bioengineering; Technos-logic; Convergence</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s3-p2",
+ "direction": null,
+ "pictures": []
+}

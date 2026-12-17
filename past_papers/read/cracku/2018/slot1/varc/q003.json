@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 3,
+ "kind": "choices",
+ "text": "The passage given below is followed by four summaries. Choose the option that best captures the author’s position.\nArtificial embryo twinning is a relatively low-tech way to make clones. As the name suggests, this technique mimics the natural process that creates identical twins. In nature, twins form very early in development when the embryo splits in two. Twinning happens in the first days after egg and sperm join, while the embryo is made of just a small number of unspecialized cells. Each half of the embryo continues dividing on its own, ultimately developing into separate, complete individuals. Since they developed from the same fertilized egg, the resulting individuals are genetically identical.",
+ "html": "\n            \n                <div><p><strong>The passage given below is followed by four summaries. Choose the option that best captures the author’s position.<br><br></strong>Artificial embryo twinning is a relatively low-tech way to make clones. As the name suggests, this technique mimics the natural process that creates identical twins. In nature, twins form very early in development when the embryo splits in two. Twinning happens in the first days after egg and sperm join, while the embryo is made of just a small number of unspecialized cells. Each half of the embryo continues dividing on its own, ultimately developing into separate, complete individuals. Since they developed from the same fertilized egg, the resulting individuals are genetically identical.<br></p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Artificial embryo twinning is low-tech and mimetic of the natural development of genetically identical twins from the embryo after fertilization.",
+   "html": "<p>Artificial embryo twinning is low-tech and mimetic of the natural development of genetically identical twins from the embryo after fertilization.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Artificial embryo twinning is low-tech and is close to the natural development of twins where the embryo splits into two identical twins.",
+   "html": "<p>Artificial embryo twinning is low-tech and is close to the natural development of twins where the embryo splits into two identical twins.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Artificial embryo twinning is low-tech unlike the natural development of identical twins from the embryo after fertilization.",
+   "html": "<p>Artificial embryo twinning is low-tech unlike the natural development of identical twins from the embryo after fertilization.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Artificial embryo twinning is just like the natural development of twins, where during fertilization twins are formed.",
+   "html": "<p>Artificial embryo twinning is just like the natural development of twins, where during fertilization twins are formed.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

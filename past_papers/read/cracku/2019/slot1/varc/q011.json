@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 11,
+ "kind": "choices",
+ "text": "All of the following, if true, would negate the findings of the study reported in the passage EXCEPT:",
+ "html": "\n            \n                <div><p>All of the following, if true, would negate the findings of the study reported in the passage EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the penguins’ plumage were made of a material that did not allow any heat transfer through convection or radiation.",
+   "html": "<p>the penguins’ plumage were made of a material that did not allow any heat transfer through convection or radiation.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the average temperature of the feet of penguins in the month of June 2008 were found to be 2.76 degrees Fahrenheit.",
+   "html": "<p>the average temperature of the feet of penguins in the month of June 2008 were found to be 2.76 degrees Fahrenheit.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the average air temperature recorded during the month of June 2008 in the area of study were -10 degrees Fahrenheit.",
+   "html": "<p>the average air temperature recorded during the month of June 2008 in the area of study were -10 degrees Fahrenheit.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the temperature of the plumage on the penguins’ heads, chests and backs were found to be 1.84, 7.24 and 9.76 degrees Fahrenheit respectively.",
+   "html": "<p>the temperature of the plumage on the penguins’ heads, chests and backs were found to be 1.84, 7.24 and 9.76 degrees Fahrenheit respectively.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p2",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:31.247Z",
+ "year": 2023,
+ "slot": 2,
+ "section": "varc",
+ "number": 1,
+ "kind": "choices",
+ "text": "According to this passage, which one of the following statements best describes the significance of archaeology for historians?",
+ "html": "\n            \n                <div><p>According to this passage, which one of the following statements best describes the significance of archaeology for historians?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Archaeology helps historians to locate the oldest civilisations in history.",
+   "html": "<p>Archaeology helps historians to locate the oldest civilisations in history.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Archaeology helps historians to ascertain factual accuracy.",
+   "html": "<p>Archaeology helps historians to ascertain factual accuracy.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Archaeology helps historians to carry out their primary duty.",
+   "html": "<p>Archaeology helps historians to carry out their primary duty.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Archaeology helps historians to interpret historical facts.",
+   "html": "<p>Archaeology helps historians to interpret historical facts.</p>"
+  }
+ ],
+ "key": "2",
+ "key_official": false,
+ "passage": "cracku-2023-s2-p1",
+ "direction": null,
+ "pictures": []
+}

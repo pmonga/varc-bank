@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:16.602Z",
+ "year": 2020,
+ "slot": 1,
+ "section": "varc",
+ "number": 22,
+ "kind": "choices",
+ "text": "All of the following can be inferred from Le Boeuf’s study as described in the passage EXCEPT that:",
+ "html": "\n            \n                <div><p>All of the following can be inferred from Le Boeuf’s study as described in the passage EXCEPT that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "male northern elephant seals might not have exhibited dialects had they not become nearly extinct in the nineteenth century.",
+   "html": "<p>male northern elephant seals might not have exhibited dialects had they not become nearly extinct in the nineteenth century.</p>"
+  },
+  {
+   "id": "2",
+   "text": "changes in population and migration had no effect on the call pulse rate of individual male northern elephant seals.",
+   "html": "<p>changes in population and migration had no effect on the call pulse rate of individual male northern elephant seals.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the influx of new northern elephant seals into Año Nuevo Island would have soon made the call pulse rate of its male seals exceed that of those at Isla Guadalupe.",
+   "html": "<p>the influx of new northern elephant seals into Año Nuevo Island would have soon made the call pulse rate of its male seals exceed that of those at Isla Guadalupe.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the average call pulse rate of male northern elephant seals at Año Nuevo Island increased from the early 1970s till the disappearance of dialects.",
+   "html": "<p>the average call pulse rate of male northern elephant seals at Año Nuevo Island increased from the early 1970s till the disappearance of dialects.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s1-p4",
+ "direction": null,
+ "pictures": []
+}

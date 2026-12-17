@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:57.843Z",
+ "year": 2021,
+ "slot": 3,
+ "section": "varc",
+ "number": 3,
+ "kind": "choices",
+ "text": "The author makes all of the following arguments in the passage, EXCEPT that:",
+ "html": "\n            \n                <div><p>The author makes all of the following arguments in the passage, EXCEPT that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The relationship between accuracy and entropy may not apply to all clocks.",
+   "html": "<p>The relationship between accuracy and entropy may not apply to all clocks.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Researchers found that the heat produced in a system is the price paid for increased accuracy of measurement.",
+   "html": "<p>Researchers found that the heat produced in a system is the price paid for increased accuracy of measurement.</p>"
+  },
+  {
+   "id": "3",
+   "text": "There is no difference in accuracy between an inefficient grandfather clock and an atomic clock.",
+   "html": "<p>There is no difference in accuracy between an inefficient grandfather clock and an atomic clock.</p>"
+  },
+  {
+   "id": "4",
+   "text": "In designing clocks for quantum computers, both precision and heat have to be taken into account.",
+   "html": "<p>In designing clocks for quantum computers, both precision and heat have to be taken into account.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s3-p1",
+ "direction": null,
+ "pictures": []
+}

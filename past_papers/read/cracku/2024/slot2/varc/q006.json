@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:51.562Z",
+ "year": 2024,
+ "slot": 2,
+ "section": "varc",
+ "number": 6,
+ "kind": "choices",
+ "text": "According to the passage, what is a significant factor that contributes to the habituation of carnivores to human presence?",
+ "html": "\n            \n                <div><p>According to the passage, what is a significant factor that contributes to the habituation of carnivores to human presence?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The natural aggression exhibited by carnivores, exacerbated by human interference, particularly when they are safeguarding their offspring or food sources.",
+   "html": "<p>The natural aggression exhibited by carnivores, exacerbated by human interference, particularly when they are safeguarding their offspring or food sources.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The increased scarcity of resources due to climate change, forcing carnivores to venture outside their natural habitats in search of sustenance.",
+   "html": "<p>The increased scarcity of resources due to climate change, forcing carnivores to venture outside their natural habitats in search of sustenance.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The predatory perception of humans as potential prey within the carnivores’ food chain.",
+   "html": "<p>The predatory perception of humans as potential prey within the carnivores’ food chain.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The reduction in carnivores’ instinctive fear response, resulting from their reliance upon human-provided food.",
+   "html": "<p>The reduction in carnivores’ instinctive fear response, resulting from their reliance upon human-provided food.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s2-p2",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:49.120Z",
+ "year": 2021,
+ "slot": 2,
+ "section": "varc",
+ "number": 3,
+ "kind": "choices",
+ "text": "“. . . we cannot catch a glimpse of things-in-themselves around the corner of our own eyes; we cannot form an idea of reality that floats above the processes of our conceiving it . . .” Which one of the following statements best reflects the argument being made in this sentence?",
+ "html": "\n            \n                <div><p>“. . . we cannot catch a glimpse of things-in-themselves around the corner of our own eyes; we cannot form an idea of reality that floats above the processes of our conceiving it . . .” Which one of the following statements best reflects the argument being made in this sentence?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Our knowledge of reality floats above our subjective perception of it.",
+   "html": "<p>Our knowledge of reality floats above our subjective perception of it.</p>"
+  },
+  {
+   "id": "2",
+   "text": "If the reality of things is independent of our eyesight, logically we cannot perceive our perception.",
+   "html": "<p>If the reality of things is independent of our eyesight, logically we cannot perceive our perception.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Our knowledge of reality cannot be merged with our process of conceiving it.",
+   "html": "<p>Our knowledge of reality cannot be merged with our process of conceiving it.</p>"
+  },
+  {
+   "id": "4",
+   "text": "If the reality of things is independent of our perception, logically we cannot perceive that reality.",
+   "html": "<p>If the reality of things is independent of our perception, logically we cannot perceive that reality.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s2-p1",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 11,
+ "kind": "choices",
+ "text": "Steve Jobs predicted which one of the following with the introduction of the iPhone?",
+ "html": "\n            \n                <div><p>Steve Jobs predicted which one of the following with the introduction of the iPhone?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "People would switch from reading on the Internet to reading on their iPhones.",
+   "html": "<p>People would switch from reading on the Internet to reading on their iPhones.</p>"
+  },
+  {
+   "id": "2",
+   "text": "People would lose interest in historical and traditional classics.",
+   "html": "<p>People would lose interest in historical and traditional classics.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Reading printed books would become a thing of the past.",
+   "html": "<p>Reading printed books would become a thing of the past.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The production of e-books would eventually fall.",
+   "html": "<p>The production of e-books would eventually fall.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p2",
+ "direction": null,
+ "pictures": []
+}

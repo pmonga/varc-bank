@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 5,
+ "kind": "choices",
+ "text": "Why does the author say that the mall has been America's public square?",
+ "html": "\n            \n                <div><p>Why does the author say that the mall has been America's public square?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Malls did not bar anybody from entering the space.",
+   "html": "<p>Malls did not bar anybody from entering the space.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Malls were a great place to shop for a huge section of the middle class.",
+   "html": "<p>Malls were a great place to shop for a huge section of the middle class.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Malls were a hangout place where families grew close to each other.",
+   "html": "<p>Malls were a hangout place where families grew close to each other.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Malls were a great place for everyone to gather and interact.",
+   "html": "<p>Malls were a great place for everyone to gather and interact.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p1",
+ "direction": null,
+ "pictures": []
+}

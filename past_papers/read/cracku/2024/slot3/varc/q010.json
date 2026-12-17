@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:01.077Z",
+ "year": 2024,
+ "slot": 3,
+ "section": "varc",
+ "number": 10,
+ "kind": "choices",
+ "text": "The author mentions all of the following reasons to dismiss concerns about contaminating Mars EXCEPT:",
+ "html": "\n            \n                <div><p>The author mentions all of the following reasons to dismiss concerns about contaminating Mars EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the lack of evidence of living organisms on Mars makes possible contamination from earthly microbes a moot point.",
+   "html": "<p>the lack of evidence of living organisms on Mars makes possible contamination from earthly microbes a moot point.</p>"
+  },
+  {
+   "id": "2",
+   "text": "efforts to contain contamination on Mars are likely to be derailed as competitor countries may not follow similar restrictions.",
+   "html": "<p>efforts to contain contamination on Mars are likely to be derailed as competitor countries may not follow similar restrictions.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the use of similar probes on astronomical bodies like the moon have had little effect on the environment.",
+   "html": "<p>the use of similar probes on astronomical bodies like the moon have had little effect on the environment.</p>"
+  },
+  {
+   "id": "4",
+   "text": "earlier explorations have already contaminated pristine space environments.",
+   "html": "<p>earlier explorations have already contaminated pristine space environments.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s3-p2",
+ "direction": null,
+ "pictures": []
+}

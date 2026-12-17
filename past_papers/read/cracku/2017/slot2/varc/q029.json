@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 29,
+ "kind": "choices",
+ "text": "All of the following statements are true EXCEPT",
+ "html": "\n            \n                <div><p>All of the following statements are true EXCEPT</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Snow depth and Snow density both influence the stability of the subnivium.",
+   "html": "<p>Snow depth and Snow density both influence the stability of the subnivium.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Climate change has some positive effects on the subnivium.",
+   "html": "<p>Climate change has some positive effects on the subnivium.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The subnivium maintains a steady temperature that can be 30 to 40 degrees warmer than the winter air temperature.",
+   "html": "<p>The subnivium maintains a steady temperature that can be 30 to 40 degrees warmer than the winter air temperature.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Researchers have established the adverse effects of dwindling snow cover on the subnivium.",
+   "html": "<p>Researchers have established the adverse effects of dwindling snow cover on the subnivium.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p5",
+ "direction": null,
+ "pictures": []
+}

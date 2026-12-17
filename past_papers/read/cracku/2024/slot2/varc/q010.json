@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:51.562Z",
+ "year": 2024,
+ "slot": 2,
+ "section": "varc",
+ "number": 10,
+ "kind": "choices",
+ "text": "The author lists all of the following examples as “externalities” of major technical advances EXCEPT:",
+ "html": "\n            \n                <div><p>The author lists all of the following examples as “externalities” of major technical advances EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "build-up of chlorofluorocarbons in the atmosphere",
+   "html": "<p>build-up of chlorofluorocarbons in the atmosphere</p>"
+  },
+  {
+   "id": "2",
+   "text": "cooling and de-humidifying of factories through air-conditioning",
+   "html": "<p>cooling and de-humidifying of factories through air-conditioning</p>"
+  },
+  {
+   "id": "3",
+   "text": "application of the Jacquard loom to modern IT programming",
+   "html": "<p>application of the Jacquard loom to modern IT programming</p>"
+  },
+  {
+   "id": "4",
+   "text": "extension of the phonograph to large-scale recording of music",
+   "html": "<p>extension of the phonograph to large-scale recording of music</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s2-p3",
+ "direction": null,
+ "pictures": []
+}

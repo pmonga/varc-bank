@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:01.077Z",
+ "year": 2024,
+ "slot": 3,
+ "section": "varc",
+ "number": 17,
+ "kind": "choices",
+ "text": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit.\nSentence: Taken outside the village of Trang Bang on June 8, 1972, the picture captured the trauma and indiscriminate violence of a conflict that claimed, by some estimates, a million or more civilian lives.\nParagraph: The horrifying photograph of children fleeing a deadly napalm attack has become a defining image not only of the Vietnam War but the 20th century. ___(1)___. Dark smoke billowing behind them, the young subjects’ faces are painted with a mixture of terror, pain and confusion. ___(2)___. Soldiers from the South Vietnamese Army’s 25th Division follow helplessly behind. ___(3)___. The picture was officially titled “The Terror of War,” but the photo is better known by the nickname given to the naked 9-year-old at its centre: “Napalm Girl”. ___(4)___.",
+ "html": "\n            \n                <div><p><strong>There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit.</strong></p>\n<p><strong>Sentence</strong>: Taken outside the village of Trang Bang on June 8, 1972, the picture captured the trauma and indiscriminate violence of a conflict that claimed, by some estimates, a million or more civilian lives.</p>\n<p><strong>Paragraph</strong>: The horrifying photograph of children fleeing a deadly napalm attack has become a defining image not only of the Vietnam War but the 20th century. ___(1)___. Dark smoke billowing behind them, the young subjects’ faces are painted with a mixture of terror, pain and confusion. ___(2)___. Soldiers from the South Vietnamese Army’s 25th Division follow helplessly behind. ___(3)___. The picture was officially titled “The Terror of War,” but the photo is better known by the nickname given to the naked 9-year-old at its centre: “Napalm Girl”. ___(4)___.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Option 4",
+   "html": "<p>Option 4</p>"
+  },
+  {
+   "id": "2",
+   "text": "Option 1",
+   "html": "<p>Option 1</p>"
+  },
+  {
+   "id": "3",
+   "text": "Option 3",
+   "html": "<p>Option 3</p>"
+  },
+  {
+   "id": "4",
+   "text": "Option 2",
+   "html": "<p>Option 2</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

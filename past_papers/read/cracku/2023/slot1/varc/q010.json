@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:24.468Z",
+ "year": 2023,
+ "slot": 1,
+ "section": "varc",
+ "number": 10,
+ "kind": "choices",
+ "text": "The author mentions Tanzania’s Hadza community to illustrate:",
+ "html": "\n            \n                <div><p>The author mentions Tanzania’s Hadza community to illustrate:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "that hunter-gatherer communities’ subsistence-level techniques equipped them to survive well into contemporary times.",
+   "html": "<p>that hunter-gatherer communities’ subsistence-level techniques equipped them to survive well into contemporary times.</p>"
+  },
+  {
+   "id": "2",
+   "text": "how pre-agrarian societies did not hamper the emergence of more advanced agrarian practices in contiguous communities.",
+   "html": "<p>how pre-agrarian societies did not hamper the emergence of more advanced agrarian practices in contiguous communities.</p>"
+  },
+  {
+   "id": "3",
+   "text": "that forager communities’ lifestyles derived not from ignorance about alternatives, but from their own choice.",
+   "html": "<p>that forager communities’ lifestyles derived not from ignorance about alternatives, but from their own choice.</p>"
+  },
+  {
+   "id": "4",
+   "text": "how two vastly different ways of living and working were able to coexist in proximity for centuries.",
+   "html": "<p>how two vastly different ways of living and working were able to coexist in proximity for centuries.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s1-p2",
+ "direction": null,
+ "pictures": []
+}

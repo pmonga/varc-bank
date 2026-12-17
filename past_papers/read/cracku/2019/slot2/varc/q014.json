@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:09.531Z",
+ "year": 2019,
+ "slot": 2,
+ "section": "varc",
+ "number": 14,
+ "kind": "choices",
+ "text": "Based on the passage, people who support decentralising central government functions are LEAST likely to cite which of the following reasons for their view?",
+ "html": "\n            \n                <div><p>Based on the passage, people who support decentralising central government functions are LEAST likely to cite which of the following reasons for their view?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "It could weaken the nexus between bureaucrats and media in the capital.",
+   "html": "<p>It could weaken the nexus between bureaucrats and media in the capital.</p>"
+  },
+  {
+   "id": "2",
+   "text": "More independence could be enjoyed by regulatory bodies located away from political centres.",
+   "html": "<p>More independence could be enjoyed by regulatory bodies located away from political centres.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Policy makers may benefit from fresh thinking in a new environment.",
+   "html": "<p>Policy makers may benefit from fresh thinking in a new environment.</p>"
+  },
+  {
+   "id": "4",
+   "text": "It reduces expenses as infrastructure costs and salaries are lower in smaller cities.",
+   "html": "<p>It reduces expenses as infrastructure costs and salaries are lower in smaller cities.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s2-p3",
+ "direction": null,
+ "pictures": []
+}

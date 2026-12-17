@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:01.077Z",
+ "year": 2024,
+ "slot": 3,
+ "section": "varc",
+ "number": 5,
+ "kind": "choices",
+ "text": "The author believes that a liberal arts education combined with participation in language preservation empower students in all of the following ways EXCEPT that they will",
+ "html": "\n            \n                <div><p>The author believes that a liberal arts education combined with participation in language preservation empower students in all of the following ways EXCEPT that they will</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "overcome cultural barriers to communication.",
+   "html": "<p>overcome cultural barriers to communication.</p>"
+  },
+  {
+   "id": "2",
+   "text": "learn different languages.",
+   "html": "<p>learn different languages.</p>"
+  },
+  {
+   "id": "3",
+   "text": "establish schools to preserve languages spiralling towards extinction.",
+   "html": "<p>establish schools to preserve languages spiralling towards extinction.</p>"
+  },
+  {
+   "id": "4",
+   "text": "develop a better understanding of their own culture.",
+   "html": "<p>develop a better understanding of their own culture.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s3-p1",
+ "direction": null,
+ "pictures": []
+}

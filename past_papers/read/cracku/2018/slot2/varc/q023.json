@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:55.634Z",
+ "year": 2018,
+ "slot": 2,
+ "section": "varc",
+ "number": 23,
+ "kind": "choices",
+ "text": "On the basis of the passage, which of the following teams is likely to be most effective in solving the problem of rising obesity levels?",
+ "html": "\n            \n                <div><p>On the basis of the passage, which of the following teams is likely to be most effective in solving the problem of rising obesity levels?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "A specialised team of nutritionists from various countries, who are also trained in the machine-learning algorithm of random decision forest.",
+   "html": "<p>A specialised team of nutritionists from various countries, who are also trained in the machine-learning algorithm of random decision forest.</p>"
+  },
+  {
+   "id": "2",
+   "text": "A team comprised of nutritionists, psychologists, urban planners and media personnel, who have each scored a distinction in their respective subject tests.",
+   "html": "<p>A team comprised of nutritionists, psychologists, urban planners and media personnel, who have each scored a distinction in their respective subject tests.</p>"
+  },
+  {
+   "id": "3",
+   "text": "A specialised team of top nutritionists from various countries, who also possess some knowledge of psychology.",
+   "html": "<p>A specialised team of top nutritionists from various countries, who also possess some knowledge of psychology.</p>"
+  },
+  {
+   "id": "4",
+   "text": "A team comprised of nutritionists, psychologists, urban planners and media personnel, who have each performed well in their respective subject tests.",
+   "html": "<p>A team comprised of nutritionists, psychologists, urban planners and media personnel, who have each performed well in their respective subject tests.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s2-p4",
+ "direction": null,
+ "pictures": []
+}

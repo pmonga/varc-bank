@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:31.247Z",
+ "year": 2023,
+ "slot": 2,
+ "section": "varc",
+ "number": 8,
+ "kind": "choices",
+ "text": "The central idea of the passage would be undermined if:",
+ "html": "\n            \n                <div><p>The central idea of the passage would be undermined if:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "customers bought all their clothes online.",
+   "html": "<p>customers bought all their clothes online.</p>"
+  },
+  {
+   "id": "2",
+   "text": "clothes were not thrown and burnt in landfills",
+   "html": "<p>clothes were not thrown and burnt in landfills</p>"
+  },
+  {
+   "id": "3",
+   "text": "second-hand stores sold only high-quality clothes.",
+   "html": "<p>second-hand stores sold only high-quality clothes.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Primark and Boohoo recycled their clothes for vintage stores",
+   "html": "<p>Primark and Boohoo recycled their clothes for vintage stores</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s2-p2",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:11.044Z",
+ "year": 2022,
+ "slot": 2,
+ "section": "varc",
+ "number": 17,
+ "kind": "choices",
+ "text": "Which one of the following statements is not true about the camouflaging ability of Cephalopods?",
+ "html": "\n            \n                <div><p>Which one of the following statements is not true about the camouflaging ability of Cephalopods?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Cephalopods can blend into the colour of their surroundings.",
+   "html": "<p>Cephalopods can blend into the colour of their surroundings.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Cephalopods can change their texture.",
+   "html": "<p>Cephalopods can change their texture.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Cephalopods can change their colour.",
+   "html": "<p>Cephalopods can change their colour.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Cephalopods can take on the colour of their predator.",
+   "html": "<p>Cephalopods can take on the colour of their predator.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s2-p3",
+ "direction": null,
+ "pictures": []
+}

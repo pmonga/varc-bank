@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:51.562Z",
+ "year": 2024,
+ "slot": 2,
+ "section": "varc",
+ "number": 21,
+ "kind": "choices",
+ "text": "If a trader brought white peppercorns from India to medieval Europe, all of the following are unlikely to happen, EXCEPT:",
+ "html": "\n            \n                <div><p>If a trader brought white peppercorns from India to medieval Europe, all of the following are unlikely to happen, EXCEPT:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "medieval maps would be used as navigational aids.",
+   "html": "<p>medieval maps would be used as navigational aids.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Europeans would doubt the story of pepper harvesting.",
+   "html": "<p>Europeans would doubt the story of pepper harvesting.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the price of spices would decrease.",
+   "html": "<p>the price of spices would decrease.</p>"
+  },
+  {
+   "id": "4",
+   "text": "pepper would no longer be considered exotic.",
+   "html": "<p>pepper would no longer be considered exotic.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s2-p4",
+ "direction": null,
+ "pictures": []
+}

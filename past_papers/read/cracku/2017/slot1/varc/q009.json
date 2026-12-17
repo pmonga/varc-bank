@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 9,
+ "kind": "choices",
+ "text": "The printing press has been likened to the Internet for which one of the following reasons?",
+ "html": "\n            \n                <div><p>The printing press has been likened to the Internet for which one of the following reasons?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "It enabled rapid access to new information and the sharing of new ideas.",
+   "html": "<p>It enabled rapid access to new information and the sharing of new ideas.</p>"
+  },
+  {
+   "id": "2",
+   "text": "It represented new and revolutionary technology compared to the past.",
+   "html": "<p>It represented new and revolutionary technology compared to the past.</p>"
+  },
+  {
+   "id": "3",
+   "text": "It encouraged reading among people by giving them access to thousands of books.",
+   "html": "<p>It encouraged reading among people by giving them access to thousands of books.</p>"
+  },
+  {
+   "id": "4",
+   "text": "It gave people access to pamphlets and literature in several languages.",
+   "html": "<p>It gave people access to pamphlets and literature in several languages.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p2",
+ "direction": null,
+ "pictures": []
+}

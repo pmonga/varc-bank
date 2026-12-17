@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:11.044Z",
+ "year": 2022,
+ "slot": 2,
+ "section": "varc",
+ "number": 23,
+ "kind": "choices",
+ "text": "Based on the passage, which one of the following statements is a valid argument about the emergence of music/musicking?",
+ "html": "\n            \n                <div><p>Based on the passage, which one of the following statements is a valid argument about the emergence of music/musicking?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Anyone who can perceive and experience music must be considered capable of musicking.",
+   "html": "<p>Anyone who can perceive and experience music must be considered capable of musicking.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Although musicking is not language-like, it shares the quality of being a form of expression.",
+   "html": "<p>Although musicking is not language-like, it shares the quality of being a form of expression.</p>"
+  },
+  {
+   "id": "3",
+   "text": "20,000 years ago, human musical capacities were not very different from what they are today.",
+   "html": "<p>20,000 years ago, human musical capacities were not very different from what they are today.</p>"
+  },
+  {
+   "id": "4",
+   "text": "All musical work is located in the overlap between linguistic capacity and music production.",
+   "html": "<p>All musical work is located in the overlap between linguistic capacity and music production.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s2-p4",
+ "direction": null,
+ "pictures": []
+}

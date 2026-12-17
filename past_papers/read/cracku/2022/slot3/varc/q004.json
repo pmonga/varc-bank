@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:18.088Z",
+ "year": 2022,
+ "slot": 3,
+ "section": "varc",
+ "number": 4,
+ "kind": "choices",
+ "text": "Which one of the following is not a valid inference from the passage?",
+ "html": "\n            \n                <div><p>Which one of the following is not a valid inference from the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The failure to integrate in-migrants, along with social problems like poverty, was a significant reason for the rise in crime in American cities.",
+   "html": "<p>The failure to integrate in-migrants, along with social problems like poverty, was a significant reason for the rise in crime in American cities.</p>"
+  },
+  {
+   "id": "2",
+   "text": "According to social disorganisation theory, the social integration of African American migrants into Chicago was slower because they were less organised.",
+   "html": "<p>According to social disorganisation theory, the social integration of African American migrants into Chicago was slower because they were less organised.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The differences between urban and rural lifestyles were crucial factors in the disruption experienced by migrants to American cities.",
+   "html": "<p>The differences between urban and rural lifestyles were crucial factors in the disruption experienced by migrants to American cities.</p>"
+  },
+  {
+   "id": "4",
+   "text": "According to social disorganisation theory, fast-paced social change provides fertile ground for the rapid growth of crime.",
+   "html": "<p>According to social disorganisation theory, fast-paced social change provides fertile ground for the rapid growth of crime.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s3-p1",
+ "direction": null,
+ "pictures": []
+}

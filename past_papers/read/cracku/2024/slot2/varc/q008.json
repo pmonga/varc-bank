@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:51.562Z",
+ "year": 2024,
+ "slot": 2,
+ "section": "varc",
+ "number": 8,
+ "kind": "choices",
+ "text": "Which of the following statements, if false, would be inconsistent with the concerns raised in the passage regarding the drivers of carnivore-human conflicts?",
+ "html": "\n            \n                <div><p>Which of the following statements, if false, would be inconsistent with the concerns raised in the passage regarding the drivers of carnivore-human conflicts?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Climate change has had negligible effects on the frequency of carnivore-human interactions in affected regions.",
+   "html": "<p>Climate change has had negligible effects on the frequency of carnivore-human interactions in affected regions.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Predatory attacks by carnivores are a common occurrence and have steadily increased over the past few decades.",
+   "html": "<p>Predatory attacks by carnivores are a common occurrence and have steadily increased over the past few decades.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Carnivores lose their instinctive fear of humans, when consistently exposed to human food sources",
+   "html": "<p>Carnivores lose their instinctive fear of humans, when consistently exposed to human food sources<br></p>"
+  },
+  {
+   "id": "4",
+   "text": "Human efforts to avoid risky behaviours around large carnivores have proven effective in reducing conflict incidents.",
+   "html": "<p>Human efforts to avoid risky behaviours around large carnivores have proven effective in reducing conflict incidents.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s2-p2",
+ "direction": null,
+ "pictures": []
+}

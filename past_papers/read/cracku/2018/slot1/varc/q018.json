@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 18,
+ "kind": "choices",
+ "text": "The author’s view would be undermined by which of the following research findings?",
+ "html": "\n            \n                <div><p>The author’s view would be undermined by which of the following research findings?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Stakeholders globally are moving away from collecting data on the well-being of individuals.",
+   "html": "<p>Stakeholders globally are moving away from collecting data on the well-being of individuals.</p>"
+  },
+  {
+   "id": "2",
+   "text": "There is a definitive move towards the adoption of wearable technology that taps into emotions.",
+   "html": "<p>There is a definitive move towards the adoption of wearable technology that taps into emotions.</p>"
+  },
+  {
+   "id": "3",
+   "text": "A proliferation of gyms that are collecting data on customer well-being.",
+   "html": "<p>A proliferation of gyms that are collecting data on customer well-being.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Individuals worldwide are utilising technologies to monitor and increase their well-being.",
+   "html": "<p>Individuals worldwide are utilising technologies to monitor and increase their well-being.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s1-p3",
+ "direction": null,
+ "pictures": []
+}

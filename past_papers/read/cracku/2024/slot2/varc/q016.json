@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:51.562Z",
+ "year": 2024,
+ "slot": 2,
+ "section": "varc",
+ "number": 16,
+ "kind": "choices",
+ "text": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit.\nSentence: [T]he Europeans did not invent globalization.\nParagraph: The first phase of globalization occurred long before the introduction of either steam or electric power…Chinese consumers at all social levels consumed vast quantities of spices, fragrant woods and unusual plants. The peoples of Southeast Asia who lived in forests gave up their traditional livelihoods and completely reoriented their economies to supply Chinese consumers….___(1)___. These exchanges of the year 1000 opened some of the routes through which goods and peoples continued to travel after Columbus traversed the mid- Atlantic. ___(2)___. Yet the world of 1000 differed from that of 1492 in important ways….the travellers who encountered one another in the year 1000 were much closer technologically. ___(3)___. They changed and augmented what was already there since 1000. ___(4)___. If globalization hadn’t yet begun, Europeans wouldn’t have been able to penetrate the markets in so many places as quickly as they did after 1492.",
+ "html": "\n            \n                <div><p><strong>There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit.</strong></p>\n<p><strong>Sentence</strong>: [T]he Europeans did not invent globalization.</p>\n<p><strong>Paragraph</strong>: The first phase of globalization occurred long before the introduction of either steam or electric power…Chinese consumers at all social levels consumed vast quantities of spices, fragrant woods and unusual plants. The peoples of Southeast Asia who lived in forests gave up their traditional livelihoods and completely reoriented their economies to supply Chinese consumers….___(1)___. These exchanges of the year 1000 opened some of the routes through which goods and peoples continued to travel after Columbus traversed the mid- Atlantic. ___(2)___. Yet the world of 1000 differed from that of 1492 in important ways….the travellers who encountered one another in the year 1000 were much closer technologically. ___(3)___. They changed and augmented what was already there since 1000. ___(4)___. If globalization hadn’t yet begun, Europeans wouldn’t have been able to penetrate the markets in so many places as quickly as they did after 1492.</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Option 1",
+   "html": "<p>Option 1</p>"
+  },
+  {
+   "id": "2",
+   "text": "Option 4",
+   "html": "<p>Option 4</p>"
+  },
+  {
+   "id": "3",
+   "text": "Option 2",
+   "html": "<p>Option 2</p>"
+  },
+  {
+   "id": "4",
+   "text": "Option 3",
+   "html": "<p>Option 3</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

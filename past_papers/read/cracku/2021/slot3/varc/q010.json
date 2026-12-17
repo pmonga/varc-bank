@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:57.843Z",
+ "year": 2021,
+ "slot": 3,
+ "section": "varc",
+ "number": 10,
+ "kind": "choices",
+ "text": "According to the passage, all of the following are true about the language instinct EXCEPT that:",
+ "html": "\n            \n                <div><p>According to the passage, all of the following are true about the language instinct EXCEPT that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "all intelligent primates are gifted with it.",
+   "html": "<p>all intelligent primates are gifted with it.</p>"
+  },
+  {
+   "id": "2",
+   "text": "developments in neuroscience have increased its acceptance.",
+   "html": "<p>developments in neuroscience have increased its acceptance.</p>"
+  },
+  {
+   "id": "3",
+   "text": "it confers an evolutionary reproductive advantage.",
+   "html": "<p>it confers an evolutionary reproductive advantage.</p>"
+  },
+  {
+   "id": "4",
+   "text": "not all intelligent primates are gifted with it.",
+   "html": "<p>not all intelligent primates are gifted with it.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s3-p2",
+ "direction": null,
+ "pictures": []
+}

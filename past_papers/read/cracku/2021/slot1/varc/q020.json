@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:40.895Z",
+ "year": 2021,
+ "slot": 1,
+ "section": "varc",
+ "number": 20,
+ "kind": "choices",
+ "text": "All of the following constitute a point of difference between the “original” and “modified” versions of the marshmallow test EXCEPT that:",
+ "html": "\n            \n                <div><p>All of the following constitute a point of difference between the “original” and “modified” versions of the marshmallow test EXCEPT that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "the former had human subjects, while the latter had cuttlefish.",
+   "html": "<p>the former had human subjects, while the latter had cuttlefish.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the former correlated self-control and future success, while the latter correlated selfcontrol and survival advantages.",
+   "html": "<p>the former correlated self-control and future success, while the latter correlated selfcontrol and survival advantages.</p>"
+  },
+  {
+   "id": "3",
+   "text": "the former used verbal communication with its subjects, while the latter had to develop a symbolic means of communication.",
+   "html": "<p>the former used verbal communication with its subjects, while the latter had to develop a symbolic means of communication.</p>"
+  },
+  {
+   "id": "4",
+   "text": "the former was performed over a longer time span than the latter.",
+   "html": "<p>the former was performed over a longer time span than the latter.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s1-p4",
+ "direction": null,
+ "pictures": []
+}

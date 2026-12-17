@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 4,
+ "kind": "choices",
+ "text": "Which one of the following best sums up the overall purpose of the examples of Casper and Glossier in the passage?",
+ "html": "\n            \n                <div><p>Which one of the following best sums up the overall purpose of the examples of Casper and Glossier in the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "They are exceptions to a dominant trend in consumer markets.",
+   "html": "<p>They are exceptions to a dominant trend in consumer markets.</p>"
+  },
+  {
+   "id": "2",
+   "text": "They are increasing the purchasing power of poor Americans.",
+   "html": "<p>They are increasing the purchasing power of poor Americans.</p>"
+  },
+  {
+   "id": "3",
+   "text": "They might transform into what they were exceptions to.",
+   "html": "<p>They might transform into what they were exceptions to.</p>"
+  },
+  {
+   "id": "4",
+   "text": "They are facilitating a uniform distribution of commodities in the market.",
+   "html": "<p>They are facilitating a uniform distribution of commodities in the market.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p1",
+ "direction": null,
+ "pictures": []
+}

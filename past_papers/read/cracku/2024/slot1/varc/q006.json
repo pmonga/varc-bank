@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:44.800Z",
+ "year": 2024,
+ "slot": 1,
+ "section": "varc",
+ "number": 6,
+ "kind": "choices",
+ "text": "Which one of the following statements is NOT inconsistent with the views stated in the passage?",
+ "html": "\n            \n                <div><p>Which one of the following statements is NOT inconsistent with the views stated in the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "We need to support the crafts; only then can we retain the creativity intrinsic to their production.",
+   "html": "<p>We need to support the crafts; only then can we retain the creativity intrinsic to their production.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Creativity in the crafts could be stifled if the market for artisan goods becomes too organised.",
+   "html": "<p>Creativity in the crafts could be stifled if the market for artisan goods becomes too organised.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The Arts and Crafts movement was initially inspired by the “American system” of production.",
+   "html": "<p>The Arts and Crafts movement was initially inspired by the “American system” of production.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The agile movement in software is a throwback to the tenets of the medieval crafts guilds",
+   "html": "<p>The agile movement in software is a throwback to the tenets of the medieval crafts guilds</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s1-p1",
+ "direction": null,
+ "pictures": []
+}

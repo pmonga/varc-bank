@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 31,
+ "kind": "choices",
+ "text": "The central point in the first paragraph is that the economic benefits of the Olympic Games",
+ "html": "\n            \n                <div><p>The central point in the first paragraph is that the economic benefits of the Olympic Games</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "are shared equally among the three organising committees.",
+   "html": "<p>are shared equally among the three organising committees.</p>"
+  },
+  {
+   "id": "2",
+   "text": "accrue mostly through revenue from advertisements and ticket sales.",
+   "html": "<p>accrue mostly through revenue from advertisements and ticket sales.</p>"
+  },
+  {
+   "id": "3",
+   "text": "accrue to host cities, if at all, only in the long term.",
+   "html": "<p>accrue to host cities, if at all, only in the long term.</p>"
+  },
+  {
+   "id": "4",
+   "text": "are usually eroded by expenditure incurred by the host city.",
+   "html": "<p>are usually eroded by expenditure incurred by the host city.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p5",
+ "direction": null,
+ "pictures": []
+}

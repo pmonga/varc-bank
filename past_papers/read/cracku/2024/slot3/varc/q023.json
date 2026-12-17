@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:01.077Z",
+ "year": 2024,
+ "slot": 3,
+ "section": "varc",
+ "number": 23,
+ "kind": "choices",
+ "text": "We can infer that the author is most likely to agree with which of the following statements?",
+ "html": "\n            \n                <div><p>We can infer that the author is most likely to agree with which of the following statements?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "People’s fears of the dangers of students using ChatGPT and other new AI tools are unfounded.",
+   "html": "<p>People’s fears of the dangers of students using ChatGPT and other new AI tools are unfounded.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The commonly expressed fear that future AI developments will fatally harm humans is unfounded.",
+   "html": "<p>The commonly expressed fear that future AI developments will fatally harm humans is unfounded.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Apart from its drawbacks, AI tools have been beneficial in boosting technological and industrial advance worldwide.",
+   "html": "<p>Apart from its drawbacks, AI tools have been beneficial in boosting technological and industrial advance worldwide.</p>"
+  },
+  {
+   "id": "4",
+   "text": "One of the biggest casualties from the spread of unregulated AI is likely to be the democratic process.",
+   "html": "<p>One of the biggest casualties from the spread of unregulated AI is likely to be the democratic process.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s3-p4",
+ "direction": null,
+ "pictures": []
+}

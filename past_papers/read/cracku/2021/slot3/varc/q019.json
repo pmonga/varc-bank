@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:57.843Z",
+ "year": 2021,
+ "slot": 3,
+ "section": "varc",
+ "number": 19,
+ "kind": "choices",
+ "text": "Which one of the following statements best describes what the passage is about?",
+ "html": "\n            \n                <div><p>Which one of the following statements best describes what the passage is about?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The discovery of the unconscious as a part of the human mind.",
+   "html": "<p>The discovery of the unconscious as a part of the human mind.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The growing vocabulary of the soul and the mind, as diverse processes.",
+   "html": "<p>The growing vocabulary of the soul and the mind, as diverse processes.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The collating of diverse ideas under the single term: unconscious.",
+   "html": "<p>The collating of diverse ideas under the single term: unconscious.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The identification of the unconscious as an object of psychical research.",
+   "html": "<p>The identification of the unconscious as an object of psychical research.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s3-p4",
+ "direction": null,
+ "pictures": []
+}

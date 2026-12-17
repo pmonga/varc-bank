@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:23.368Z",
+ "year": 2020,
+ "slot": 2,
+ "section": "varc",
+ "number": 4,
+ "kind": "choices",
+ "text": "Which one of the following best describes the word “epiphenomena” in the last sentence of the passage?",
+ "html": "\n            \n                <div><p>Which one of the following best describes the word “epiphenomena” in the last sentence of the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Overarching collections of images.",
+   "html": "<p>Overarching collections of images.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Visual phenomena of epic proportions.",
+   "html": "<p>Visual phenomena of epic proportions.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Phenomena amenable to analysis.",
+   "html": "<p>Phenomena amenable to analysis.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Phenomena supplemental to the evidence.",
+   "html": "<p>Phenomena supplemental to the evidence.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s2-p1",
+ "direction": null,
+ "pictures": []
+}

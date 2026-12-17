@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 16,
+ "kind": "choices",
+ "text": "The primary purpose of the reference to William Morris and his floral prints is to show:",
+ "html": "\n            \n                <div><p>The primary purpose of the reference to William Morris and his floral prints is to show:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "that despite its archaic origins, folk continues to remain a popular tradition.",
+   "html": "<p>that despite its archaic origins, folk continues to remain a popular tradition.</p>"
+  },
+  {
+   "id": "2",
+   "text": "the pervasive influence of folk on contemporary art, culture, and fashion.",
+   "html": "<p>the pervasive influence of folk on contemporary art, culture, and fashion.</p>"
+  },
+  {
+   "id": "3",
+   "text": "that what is once regarded as radical in folk, can later be seen as conformist.",
+   "html": "<p>that what is once regarded as radical in folk, can later be seen as conformist.</p>"
+  },
+  {
+   "id": "4",
+   "text": "that what was once derided as genteel is now considered revolutionary.",
+   "html": "<p>that what was once derided as genteel is now considered revolutionary.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p3",
+ "direction": null,
+ "pictures": []
+}

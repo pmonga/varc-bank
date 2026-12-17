@@ -1,5 +1,5 @@
 {
-  "_about": "The program that reads past CAT papers (scripts/pastpapers/fetch.ts). Read by that program alone. The contact in the user agent is never here: it is given on the box, ATP_PASTPAPERS_CONTACT. This bank has no key source set: none is fetched until the owner allows one.",
+  "_about": "The program that reads past CAT papers (scripts/pastpapers/fetch.ts). Read by that program, and by its check (scripts/pastpapers/check.ts), which looks at `site_solution` only to prove none of it is in what was read. The contact in the user agent is never here: it is given on the box, ATP_PASTPAPERS_CONTACT. This bank has no key source set: none is fetched until the owner allows one.",
   "wait_seconds": 5,
   "user_agent": "ATP-pastpapers/1.0 (CAT test-prep research, one page at a time; contact: {contact})",
   "forbidden_in_a_row": 3,
@@ -47,8 +47,20 @@
         "section": ".palette-accordion > div",
         "section_label": "label span",
         "section_numbers": "[data-question-target]@data-question-target",
-        "picture": "img@src"
+        "picture": "img@src",
+        "alone": [
+          "^For the following questions answer them individually\\.?$"
+        ],
+        "direction": [
+          "^The (four|five|six) sentences .* properly sequenced",
+          "^The passage given below is followed by (four|five) alternate summaries"
+        ]
       },
+      "site_solution": [
+        "[id^=explanation]",
+        ".expl-btn",
+        "[data-yt-code]"
+      ],
       "not_open": {
         "status": [
           401,

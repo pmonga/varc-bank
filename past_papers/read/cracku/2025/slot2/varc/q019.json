@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2025-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:06:14.514Z",
+ "year": 2025,
+ "slot": 2,
+ "section": "varc",
+ "number": 19,
+ "kind": "choices",
+ "text": "Which one of the following is not true of the argument in the second paragraph?",
+ "html": "\n            \n                <div><p>Which one of the following is not true of the argument in the second paragraph?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Analysing the literary descriptions of a place can give us a sense of how people relate emotionally to it.",
+   "html": "<p>Analysing the literary descriptions of a place can give us a sense of how people relate emotionally to it.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The spiritual experience of a place may be considered as real as the physical experience of it.",
+   "html": "<p>The spiritual experience of a place may be considered as real as the physical experience of it.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The emotional and spiritual experience of a place can replace a surveyor’s map.",
+   "html": "<p>The emotional and spiritual experience of a place can replace a surveyor’s map.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Literary accounts of places can be filled with histories, manifested as memory or imagination.",
+   "html": "<p>Literary accounts of places can be filled with histories, manifested as memory or imagination.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2025-s2-p4",
+ "direction": null,
+ "pictures": []
+}

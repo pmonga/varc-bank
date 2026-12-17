@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 12,
+ "kind": "choices",
+ "text": "Which of the following best explains the purpose of the word “paradoxically” as used by the author?",
+ "html": "\n            \n                <div><p>Which of the following best explains the purpose of the word “paradoxically” as used by the author?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Keeping their body colder helps penguins keep their plumage warmer.",
+   "html": "<p>Keeping their body colder helps penguins keep their plumage warmer.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Heat gain through radiation happens despite the heat loss through convection.",
+   "html": "<p>Heat gain through radiation happens despite the heat loss through convection.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Heat loss through radiation happens despite the heat gain through convection.",
+   "html": "<p>Heat loss through radiation happens despite the heat gain through convection.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Keeping a part of their body colder helps penguins keep their bodies warmer.",
+   "html": "<p>Keeping a part of their body colder helps penguins keep their bodies warmer.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p2",
+ "direction": null,
+ "pictures": []
+}

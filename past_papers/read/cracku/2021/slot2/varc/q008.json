@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:49.120Z",
+ "year": 2021,
+ "slot": 2,
+ "section": "varc",
+ "number": 8,
+ "kind": "choices",
+ "text": "We can infer all of the following about indigenous languages from the passage EXCEPT that:",
+ "html": "\n            \n                <div><p>We can infer all of the following about indigenous languages from the passage EXCEPT that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "they are repositories of traditional knowledge about the environment and culture.",
+   "html": "<p>they are repositories of traditional knowledge about the environment and culture.</p>"
+  },
+  {
+   "id": "2",
+   "text": "they are in danger of being wiped out as most can only be transmitted orally.",
+   "html": "<p>they are in danger of being wiped out as most can only be transmitted orally.</p>"
+  },
+  {
+   "id": "3",
+   "text": "people are increasingly working on documenting these languages.",
+   "html": "<p>people are increasingly working on documenting these languages.</p>"
+  },
+  {
+   "id": "4",
+   "text": "their vocabulary and grammatical constructs have been challenging to document.",
+   "html": "<p>their vocabulary and grammatical constructs have been challenging to document.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s2-p2",
+ "direction": null,
+ "pictures": []
+}

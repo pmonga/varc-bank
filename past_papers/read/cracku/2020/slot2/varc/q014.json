@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:23.368Z",
+ "year": 2020,
+ "slot": 2,
+ "section": "varc",
+ "number": 14,
+ "kind": "choices",
+ "text": "Which one of the following statements, if false, could be seen as best supporting the arguments in the passage?",
+ "html": "\n            \n                <div><p>Which one of the following statements, if false, could be seen as best supporting the arguments in the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Renewable energy systems are as expensive as non-renewable energy systems.",
+   "html": "<p>Renewable energy systems are as expensive as non-renewable energy systems.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Renewable energy systems have little or no environmental impact.",
+   "html": "<p>Renewable energy systems have little or no environmental impact.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Renewable energy systems are not as profitable as non-renewable energy systems.",
+   "html": "<p>Renewable energy systems are not as profitable as non-renewable energy systems.</p>"
+  },
+  {
+   "id": "4",
+   "text": "The production and distribution of renewable energy through small-scale, local systems is not economically sustainable.",
+   "html": "<p>The production and distribution of renewable energy through small-scale, local systems is not economically sustainable.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s2-p2",
+ "direction": null,
+ "pictures": []
+}

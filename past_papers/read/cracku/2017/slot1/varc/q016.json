@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 16,
+ "kind": "choices",
+ "text": "Which of the following best sums up Ehrlich and Raven's argument in their classic 1969 paper?",
+ "html": "\n            \n                <div><p>Which of the following best sums up Ehrlich and Raven's argument in their classic 1969 paper?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Ernst Mayr was wrong in identifying physical separation as the cause of species diversity.",
+   "html": "<p>Ernst Mayr was wrong in identifying physical separation as the cause of species diversity.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Checkerspot butterflies in the 50-acre Jasper Ridge Preserve formed three groups that rarely interacted with each other.",
+   "html": "<p>Checkerspot butterflies in the 50-acre Jasper Ridge Preserve formed three groups that rarely interacted with each other.</p>"
+  },
+  {
+   "id": "3",
+   "text": "While a factor, isolation was not as important to speciation as natural selection.",
+   "html": "<p>While a factor, isolation was not as important to speciation as natural selection.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Gene flow is less common and more erratic than Mayr and his colleagues claimed.",
+   "html": "<p>Gene flow is less common and more erratic than Mayr and his colleagues claimed.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p3",
+ "direction": null,
+ "pictures": []
+}

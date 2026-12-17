@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:04.644Z",
+ "year": 2022,
+ "slot": 1,
+ "section": "varc",
+ "number": 19,
+ "kind": "choices",
+ "text": "On the basis of the passage, which one of the following statements can be regarded as true?",
+ "html": "\n            \n                <div><p>On the basis of the passage, which one of the following statements can be regarded as true?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "The Stoics valorised the pursuit of money, power, and sexual gratification.",
+   "html": "<p>The Stoics valorised the pursuit of money, power, and sexual gratification.</p>"
+  },
+  {
+   "id": "2",
+   "text": "The Stoic influences can be seen in multiple religions.",
+   "html": "<p>The Stoic influences can be seen in multiple religions.</p>"
+  },
+  {
+   "id": "3",
+   "text": "The Epicureans believed in controlling all emotions.",
+   "html": "<p>The Epicureans believed in controlling all emotions.</p>"
+  },
+  {
+   "id": "4",
+   "text": "There were no Stoics in India at the time of the Roman civilisation.",
+   "html": "<p>There were no Stoics in India at the time of the Roman civilisation.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s1-p3",
+ "direction": null,
+ "pictures": []
+}

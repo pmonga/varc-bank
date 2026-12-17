@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:11.044Z",
+ "year": 2022,
+ "slot": 2,
+ "section": "varc",
+ "number": 21,
+ "kind": "choices",
+ "text": "Which one of the following sets of terms best serves as keywords to the passage?",
+ "html": "\n            \n                <div><p>Which one of the following sets of terms best serves as keywords to the passage?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Musicking; Cognitive psychology; Antique; Symbol-makers; Modernity.",
+   "html": "<p>Musicking; Cognitive psychology; Antique; Symbol-makers; Modernity.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Humans; Capacities; Language; Symbols; Modernity.",
+   "html": "<p>Humans; Capacities; Language; Symbols; Modernity.</p>"
+  },
+  {
+   "id": "3",
+   "text": "Humans; Musicking; Linguistic capacities; Symbol-making; Modern humanity.",
+   "html": "<p>Humans; Musicking; Linguistic capacities; Symbol-making; Modern humanity.</p>"
+  },
+  {
+   "id": "4",
+   "text": "Humans; Psychological vantage; Musicking; Cassirer; Emergence of music.",
+   "html": "<p>Humans; Psychological vantage; Musicking; Cassirer; Emergence of music.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s2-p4",
+ "direction": null,
+ "pictures": []
+}

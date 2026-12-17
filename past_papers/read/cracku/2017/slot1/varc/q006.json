@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:32.434Z",
+ "year": 2017,
+ "slot": 1,
+ "section": "varc",
+ "number": 6,
+ "kind": "choices",
+ "text": "The author describes 'Perfume clouds in the department stores' in order to",
+ "html": "\n            \n                <div><p>The author describes 'Perfume clouds in the department stores' in order to</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "evoke memories by painting a picture of malls.",
+   "html": "<p>evoke memories by painting a picture of malls.</p>"
+  },
+  {
+   "id": "2",
+   "text": "describe the smells and sights of malls.",
+   "html": "<p>describe the smells and sights of malls.</p>"
+  },
+  {
+   "id": "3",
+   "text": "emphasise that all brands were available under one roof.",
+   "html": "<p>emphasise that all brands were available under one roof.</p>"
+  },
+  {
+   "id": "4",
+   "text": "show that malls smelt good because of the various stores and food court.",
+   "html": "<p>show that malls smelt good because of the various stores and food court.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s1-p1",
+ "direction": null,
+ "pictures": []
+}

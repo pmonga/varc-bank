@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:16.602Z",
+ "year": 2020,
+ "slot": 1,
+ "section": "varc",
+ "number": 12,
+ "kind": "choices",
+ "text": "According to the passage, the modern currency system shares all the following features with that of the Tang, EXCEPT that:",
+ "html": "\n            \n                <div><p>According to the passage, the modern currency system shares all the following features with that of the Tang, EXCEPT that:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "it uses different materials as currency.",
+   "html": "<p>it uses different materials as currency.</p>"
+  },
+  {
+   "id": "2",
+   "text": "it uses different currencies for different situations.",
+   "html": "<p>it uses different currencies for different situations.</p>"
+  },
+  {
+   "id": "3",
+   "text": "its currencies fluctuate in value over time.",
+   "html": "<p>its currencies fluctuate in value over time.</p>"
+  },
+  {
+   "id": "4",
+   "text": "it is undergoing transformation.",
+   "html": "<p>it is undergoing transformation.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s1-p2",
+ "direction": null,
+ "pictures": []
+}

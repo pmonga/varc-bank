@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2023-slot-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:31.247Z",
+ "year": 2023,
+ "slot": 2,
+ "section": "varc",
+ "number": 15,
+ "kind": "choices",
+ "text": "Based only on information provided in the passage, which one of the following hypothetical Netflix shows would be most successful with audiences across the EU?",
+ "html": "\n            \n                <div><p>Based only on information provided in the passage, which one of the following hypothetical Netflix shows would be most successful with audiences across the EU?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "An Italian comedy show hosted by an international star.",
+   "html": "<p>An Italian comedy show hosted by an international star.</p>"
+  },
+  {
+   "id": "2",
+   "text": "An original German TV science fiction production.",
+   "html": "<p>An original German TV science fiction production.</p>"
+  },
+  {
+   "id": "3",
+   "text": "A murder mystery drama set in North Africa and France.",
+   "html": "<p>A murder mystery drama set in North Africa and France.</p>"
+  },
+  {
+   "id": "4",
+   "text": "A trans-Atlantic romantic drama set in Europe and America.",
+   "html": "<p>A trans-Atlantic romantic drama set in Europe and America.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2023-s2-p3",
+ "direction": null,
+ "pictures": []
+}

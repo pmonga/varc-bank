@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2022-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:18.088Z",
+ "year": 2022,
+ "slot": 3,
+ "section": "varc",
+ "number": 7,
+ "kind": "choices",
+ "text": "The author claims that, “Part of this bionic convergence is a matter of words”. Which one of the following statements best expresses the point being made by the author?",
+ "html": "\n            \n                <div><p>The author claims that, “Part of this bionic convergence is a matter of words”. Which one of the following statements best expresses the point being made by the author?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "“Bios” and “Technos” are both convergent forms of logic, but they generate meanings about the world that are mutually exclusive.",
+   "html": "<p>“Bios” and “Technos” are both convergent forms of logic, but they generate meanings about the world that are mutually exclusive.</p>"
+  },
+  {
+   "id": "2",
+   "text": "“Mechanical” and “life” are words from different logical systems and are, therefore,fundamentally incompatible in meaning.",
+   "html": "<p>“Mechanical” and “life” are words from different logical systems and are, therefore,fundamentally incompatible in meaning.</p>"
+  },
+  {
+   "id": "3",
+   "text": "A bionic convergence indicates the meeting ground of genetic engineering and artificial intelligence.",
+   "html": "<p>A bionic convergence indicates the meeting ground of genetic engineering and artificial intelligence.</p>"
+  },
+  {
+   "id": "4",
+   "text": "“Mechanical” and “life” were earlier seen as opposite in meaning, but the difference between the two is increasingly blurred.",
+   "html": "<p>“Mechanical” and “life” were earlier seen as opposite in meaning, but the difference between the two is increasingly blurred.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2022-s3-p2",
+ "direction": null,
+ "pictures": []
+}

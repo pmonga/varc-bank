@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2018-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:48.440Z",
+ "year": 2018,
+ "slot": 1,
+ "section": "varc",
+ "number": 31,
+ "kind": "choices",
+ "text": "Which of the following interventions would the author most strongly support:",
+ "html": "\n            \n                <div><p>Which of the following interventions would the author most strongly support:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "having all consumers change their plastic consumption habits.",
+   "html": "<p>having all consumers change their plastic consumption habits.</p>"
+  },
+  {
+   "id": "2",
+   "text": "recycling all plastic debris in the seabed.",
+   "html": "<p>recycling all plastic debris in the seabed.</p>"
+  },
+  {
+   "id": "3",
+   "text": "passing regulations targeted at producers that generate plastic products.",
+   "html": "<p>passing regulations targeted at producers that generate plastic products.</p>"
+  },
+  {
+   "id": "4",
+   "text": "completely banning all single-use plastic bags.",
+   "html": "<p>completely banning all single-use plastic bags.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2018-s1-p5",
+ "direction": null,
+ "pictures": []
+}

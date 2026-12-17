@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2021-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:40.895Z",
+ "year": 2021,
+ "slot": 1,
+ "section": "varc",
+ "number": 4,
+ "kind": "choices",
+ "text": "Which one of the following, if true, would not undermine the democratising potential of the Classic Maya worldview?",
+ "html": "\n            \n                <div><p>Which one of the following, if true, would not undermine the democratising potential of the Classic Maya worldview?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "They believed that animals like cats and dogs that live in proximity to humans have a more clearly articulated personhood.",
+   "html": "<p>They believed that animals like cats and dogs that live in proximity to humans have a more clearly articulated personhood.</p>"
+  },
+  {
+   "id": "2",
+   "text": "While they believed in the personhood of objects and plants, they did not believe in the personhood of rivers and animals.",
+   "html": "<p>While they believed in the personhood of objects and plants, they did not believe in the personhood of rivers and animals.</p>"
+  },
+  {
+   "id": "3",
+   "text": "They understood the stone implement and the incense burner in a purely human form.",
+   "html": "<p>They understood the stone implement and the incense burner in a purely human form.</p>"
+  },
+  {
+   "id": "4",
+   "text": "They depicted their human healers with physical attributes of local medicinal plants.",
+   "html": "<p>They depicted their human healers with physical attributes of local medicinal plants.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2021-s1-p1",
+ "direction": null,
+ "pictures": []
+}

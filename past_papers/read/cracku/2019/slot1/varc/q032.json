@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 32,
+ "kind": "choices",
+ "text": "The word “topophobia” in the passage is used:",
+ "html": "\n            \n                <div><p>The word “topophobia” in the passage is used:</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "to represent a feeling of dread towards particular spaces and places.",
+   "html": "<p>to represent a feeling of dread towards particular spaces and places.</p>"
+  },
+  {
+   "id": "2",
+   "text": "to signify the fear of studying the complex discipline of topography.",
+   "html": "<p>to signify the fear of studying the complex discipline of topography.</p>"
+  },
+  {
+   "id": "3",
+   "text": "to signify feelings of fear or anxiety towards topophilic people.",
+   "html": "<p>to signify feelings of fear or anxiety towards topophilic people.</p>"
+  },
+  {
+   "id": "4",
+   "text": "as a metaphor expressing the failure of the homeland to accommodate non-citizens.",
+   "html": "<p>as a metaphor expressing the failure of the homeland to accommodate non-citizens.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2019-s1-p5",
+ "direction": null,
+ "pictures": []
+}

@@ -1,0 +1,19 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2019-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:02.480Z",
+ "year": 2019,
+ "slot": 1,
+ "section": "varc",
+ "number": 14,
+ "kind": "typed",
+ "text": "The four sentences (labelled 1, 2, 3, 4) given below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequence of the order of the sentences and key in the sequence of the four numbers as your answer.\n1. If you’ve seen a little line of text on websites that says something like \"customers who bought this also enjoyed that” you have experienced this collaborative filtering firsthand.\n2. The problem with these algorithms is that they don’t take into account a host of nuances and circumstances that might interfere with their accuracy.\n3. If you just bought a gardening book for your cousin, you might get a flurry of links to books about gardening, recommended just for you! - the algorithm has no way of knowing you hate gardening and only bought the book as a gift.\n4. Collaborative filtering is a mathematical algorithm by which correlations and cooccurrences of behaviors are tracked and then used to make recommendations.",
+ "html": "\n            \n                <div><p>The four sentences (labelled 1, 2, 3, 4) given below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequence of the order of the sentences and key in the sequence of the four numbers as your answer.<br>1. If you’ve seen a little line of text on websites that says something like \"customers who bought this also enjoyed that” you have experienced this collaborative filtering firsthand.<br>2. The problem with these algorithms is that they don’t take into account a host of nuances and circumstances that might interfere with their accuracy.<br>3. If you just bought a gardening book for your cousin, you might get a flurry of links to books about gardening, recommended just for you! - the algorithm has no way of knowing you hate gardening and only bought the book as a gift.<br>4. Collaborative filtering is a mathematical algorithm by which correlations and cooccurrences of behaviors are tracked and then used to make recommendations.</p></div>\n            \n        ",
+ "choices": [],
+ "key": null,
+ "key_official": false,
+ "passage": null,
+ "direction": null,
+ "pictures": []
+}

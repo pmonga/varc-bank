@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:16.602Z",
+ "year": 2020,
+ "slot": 1,
+ "section": "varc",
+ "number": 20,
+ "kind": "choices",
+ "text": "According to the passage, what is the one idea that is common to all forms of anarchism?",
+ "html": "\n            \n                <div><p>According to the passage, what is the one idea that is common to all forms of anarchism?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "They all derive from the work of Pierre-Joseph Proudhon.",
+   "html": "<p>They all derive from the work of Pierre-Joseph Proudhon.</p>"
+  },
+  {
+   "id": "2",
+   "text": "They are all opposed to the centralisation of power in the state.",
+   "html": "<p>They are all opposed to the centralisation of power in the state.</p>"
+  },
+  {
+   "id": "3",
+   "text": "They all focus on the primacy of the power of the individual.",
+   "html": "<p>They all focus on the primacy of the power of the individual.</p>"
+  },
+  {
+   "id": "4",
+   "text": "There is no idea common to all forms of anarchism; that is why it is anarchic.",
+   "html": "<p>There is no idea common to all forms of anarchism; that is why it is anarchic.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2020-s1-p3",
+ "direction": null,
+ "pictures": []
+}

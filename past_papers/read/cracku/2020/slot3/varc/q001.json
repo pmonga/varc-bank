@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2020-slot-3-question-paper-solved",
+ "fetched_at": "2026-12-16T03:04:31.284Z",
+ "year": 2020,
+ "slot": 3,
+ "section": "varc",
+ "number": 1,
+ "kind": "choices",
+ "text": "Which of the following statements about the negative effects of screen time is the author least likely to endorse?",
+ "html": "\n            \n                <div><p>Which of the following statements about the negative effects of screen time is the author least likely to endorse?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "It is shown to have adverse effects on young children’s learning",
+   "html": "<p>It is shown to have adverse effects on young children’s learning</p>"
+  },
+  {
+   "id": "2",
+   "text": "It increases human contact as it fills an isolation void.",
+   "html": "<p>It increases human contact as it fills an isolation void.</p>"
+  },
+  {
+   "id": "3",
+   "text": "It can cause depression in viewers.",
+   "html": "<p>It can cause depression in viewers.</p>"
+  },
+  {
+   "id": "4",
+   "text": "It is designed to be addictive.",
+   "html": "<p>It is designed to be addictive.</p>"
+  }
+ ],
+ "key": "2",
+ "key_official": false,
+ "passage": "cracku-2020-s3-p1",
+ "direction": null,
+ "pictures": []
+}

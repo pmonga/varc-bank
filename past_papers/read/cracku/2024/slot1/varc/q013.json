@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2024-slot-1-question-paper-solved",
+ "fetched_at": "2026-12-16T03:05:44.800Z",
+ "year": 2024,
+ "slot": 1,
+ "section": "varc",
+ "number": 13,
+ "kind": "choices",
+ "text": "Which of the following statements is suggested by the sentence “Back then, at least, cinema was defined by its ephemerality: the sense that a film was as good as gone once it left your local cinema”?",
+ "html": "\n            \n                <div><p>Which of the following statements is suggested by the sentence “Back then, at least, cinema was defined by its ephemerality: the sense that a film was as good as gone once it left your local cinema”?</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "Around a century ago, people were more accepting of not having access to films once they left the local cinema.",
+   "html": "<p>Around a century ago, people were more accepting of not having access to films once they left the local cinema.</p>"
+  },
+  {
+   "id": "2",
+   "text": "Today, films are expected to be available for a long time, since they are no longer tied solely to their stay at the local cinema",
+   "html": "<p>Today, films are expected to be available for a long time, since they are no longer tied solely to their stay at the local cinema</p>"
+  },
+  {
+   "id": "3",
+   "text": "Cinema is now no longer as ephemeral as it used to be earlier, because the technology used for creating and preserving films has improved manifold",
+   "html": "<p>Cinema is now no longer as ephemeral as it used to be earlier, because the technology used for creating and preserving films has improved manifold</p>"
+  },
+  {
+   "id": "4",
+   "text": "Presently, there is no reason why film studios should remove access to films once they have left the local cinema",
+   "html": "<p>Presently, there is no reason why film studios should remove access to films once they have left the local cinema</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2024-s1-p2",
+ "direction": null,
+ "pictures": []
+}

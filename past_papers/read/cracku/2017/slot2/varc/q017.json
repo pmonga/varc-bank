@@ -1,0 +1,40 @@
+{
+ "use": "show as it is",
+ "source": "cracku",
+ "address": "https://cracku.in/cat-2017-shift-2-question-paper-solved",
+ "fetched_at": "2026-12-16T03:03:39.777Z",
+ "year": 2017,
+ "slot": 2,
+ "section": "varc",
+ "number": 17,
+ "kind": "choices",
+ "text": "In paragraph 6, the author mentions electrically powered bicycles to argue that",
+ "html": "\n            \n                <div><p>In paragraph 6, the author mentions electrically powered bicycles to argue that</p></div>\n            \n        ",
+ "choices": [
+  {
+   "id": "1",
+   "text": "if Elon Musk were a true visionary, he would invest funds in developing electric bicycles.",
+   "html": "<p>if Elon Musk were a true visionary, he would invest funds in developing electric bicycles.</p>"
+  },
+  {
+   "id": "2",
+   "text": "our fantasies of autonomy might unexpectedly require us to consider electric bicycles.",
+   "html": "<p>our fantasies of autonomy might unexpectedly require us to consider electric bicycles.</p>"
+  },
+  {
+   "id": "3",
+   "text": "in terms of environmental friendliness and safety, electric bicycles rather than electric cars are the future.",
+   "html": "<p>in terms of environmental friendliness and safety, electric bicycles rather than electric cars are the future.</p>"
+  },
+  {
+   "id": "4",
+   "text": "electric buses are the best form of public transport.",
+   "html": "<p>electric buses are the best form of public transport.</p>"
+  }
+ ],
+ "key": null,
+ "key_official": false,
+ "passage": "cracku-2017-s2-p3",
+ "direction": null,
+ "pictures": []
+}
