@@ -687,3 +687,14 @@ One short entry for each round, newest last.
 - Built 2017 slot 1 in a scratch clone for its numbers: 34 questions, 5 passages, 24 tied, 10 alone, 7 typed (all five sentences); check passes.
 - Sent **0070** (solve 2017-1), **0071** (its key page), **0072** (its key), **0073** (the 5 differs of 2020).
 - Queue: 0068, 0069, 0070, 0071, 0072, 0073.
+
+## Round 58 — Fri 18 Dec 2026, 00:28–00:30 IST
+
+- New: reports on 0067 and 0068; 0068 merged as `2ce597c`. Agent on 0069 (since 00:23). No new owner entry.
+- **0067 (`836f8af`, the key page of 2018 slot 2): sound.** Diff is BANK_STATUS only; 3 requests, one host, 42 of 80 across runs; raw-keys not tracked.
+- **Merge reviewed: `2ce597c` (0068, the 2iim key of 2018 slot 2). Sound.** Only the 2018-2 key file, 34 metadata files (key, status, review, version only), the compare file, BANK_STATUS. No code, test, config, package, passages, study, raw or protected change; no request.
+- Ran in my copy on `2ce597c`: types pass; `npm test` 227 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 22 papers.
+- My count: 510 validated, 532 agree, 37 differ, 5 no key. Matches the report.
+- 2018-2: 4 differ (q17, q25, q27, q28), to the 2018 differs re-read.
+- Sent **0074** (the 5 differs of 2019, as 0073).
+- Queue: 0069 (running), 0070, 0071, 0072, 0073, 0074.
