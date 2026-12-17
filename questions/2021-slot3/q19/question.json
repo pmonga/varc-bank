@@ -1,0 +1,30 @@
+{
+  "id": "2021-s3-q19",
+  "year": 2021,
+  "slot": 3,
+  "number": 19,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements best describes what the passage is about?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The discovery of the unconscious as a part of the human mind."
+    },
+    {
+      "id": "2",
+      "text": "The growing vocabulary of the soul and the mind, as diverse processes."
+    },
+    {
+      "id": "3",
+      "text": "The collating of diverse ideas under the single term: unconscious."
+    },
+    {
+      "id": "4",
+      "text": "The identification of the unconscious as an object of psychical research."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s3-p4",
+  "from": "past_papers/read/cracku/2021/slot3/varc/q019.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2021-s3-q21",
+  "year": 2021,
+  "slot": 3,
+  "number": 21,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following sets of words is closest to mapping the main arguments of the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Unconscious; Latent conception; Dreams."
+    },
+    {
+      "id": "2",
+      "text": "Literary language; Unconscious; Insanity."
+    },
+    {
+      "id": "3",
+      "text": "Language; Unconscious; Psychoanalysis."
+    },
+    {
+      "id": "4",
+      "text": "Imagination; Magnetism; Psychiatry."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s3-p4",
+  "from": "past_papers/read/cracku/2021/slot3/varc/q021.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2021-s3-q17",
+  "year": 2021,
+  "slot": 3,
+  "number": 17,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements, if true, would be the most direct extension of the arguments in the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Sentinel robots will be used in warfare to cause large-scale destructive mutations amongst civilians."
+    },
+    {
+      "id": "2",
+      "text": "X-Men may be created by injecting people with mutant nano-gels that will respond to the brain’s magnetic field."
+    },
+    {
+      "id": "3",
+      "text": "In the future, robots will be used to search and destroy diseases even in the deepest recesses of the human body."
+    },
+    {
+      "id": "4",
+      "text": "1-centimetre blobs of gel that have nano-robots in them will be used to send messages."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s3-p3",
+  "from": "past_papers/read/cracku/2021/slot3/varc/q017.json"
+}

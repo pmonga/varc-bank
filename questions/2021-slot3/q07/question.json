@@ -1,0 +1,30 @@
+{
+  "id": "2021-s3-q07",
+  "year": 2021,
+  "slot": 3,
+  "number": 7,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nPeople view idleness as a sin and industriousness as a virtue, and in the process have developed an unsatisfactory relationship with their jobs. Work has become a way for them to keep busy, even though many find their work meaningless. In their need for activity people undertake what was once considered work (fishing, gardening) as hobbies. The opposing view is that hard work has made us prosperous and improved our levels of health and education. It has also brought innovation and labour and time-saving devices, which have lessened life’s drudgery.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Despite some detractors, hard work is essential in today’s world to enable economic progress, for education and health and to propel innovations that make life easier."
+    },
+    {
+      "id": "2",
+      "text": "Hard work has overtaken all aspects of our lives and has enabled economic prosperity, but it is important that people reserve their leisure time for some idleness."
+    },
+    {
+      "id": "3",
+      "text": "Some believe that hard work has been glorified to the extent that it has become meaningless, and led to greater idleness, but it has also had enormous positive impacts on everyday life."
+    },
+    {
+      "id": "4",
+      "text": "While the idealisation of hard work has propelled people into meaningless jobs and endless activity, it has also led to tremendous social benefits from prosperity and innovation."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2021/slot3/varc/q007.json"
+}

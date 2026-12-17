@@ -1,0 +1,34 @@
+{
+  "id": "2021-s3-q06",
+  "year": 2021,
+  "slot": 3,
+  "number": 6,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five jumbled up sentences, related to a topic, are given below. Four of them can be put together to form a coherent paragraph. Identify the odd one out and key in the number of the sentence as your answer:\n1. A typical example is Wikipedia, where the overwhelming majority of contributors are male and so the available content is skewed to reflect their interests.\n2. Without diversity of thought and representation, society is left with a distorted picture of future options, which are likely to result in augmenting existing inequalities.\n3. Gross gender inequality in the technology sector is problematic, not only for the industry-wide marginalisation of women, but because technology designs embody the values of their makers.\n4. While redressing unequal representation in the workplace is a step in the right direction, broader social change is needed to address the structural inequalities embedded within the current organisation of work and employment.\n5. If technology merely reflects the perspectives of the male stereotype, then new technologies are unlikely to accommodate the diverse social contexts within which they operate.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "A typical example is Wikipedia, where the overwhelming majority of contributors are male and so the available content is skewed to reflect their interests."
+    },
+    {
+      "number": 2,
+      "text": "Without diversity of thought and representation, society is left with a distorted picture of future options, which are likely to result in augmenting existing inequalities."
+    },
+    {
+      "number": 3,
+      "text": "Gross gender inequality in the technology sector is problematic, not only for the industry-wide marginalisation of women, but because technology designs embody the values of their makers."
+    },
+    {
+      "number": 4,
+      "text": "While redressing unequal representation in the workplace is a step in the right direction, broader social change is needed to address the structural inequalities embedded within the current organisation of work and employment."
+    },
+    {
+      "number": 5,
+      "text": "If technology merely reflects the perspectives of the male stereotype, then new technologies are unlikely to accommodate the diverse social contexts within which they operate."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2021/slot3/varc/q006.json"
+}

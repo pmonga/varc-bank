@@ -1,0 +1,30 @@
+{
+  "id": "2021-s3-q18",
+  "year": 2021,
+  "slot": 3,
+  "number": 18,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements best summarises the central point of the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Robots will use nano-robots on their feet and wheels to climb walls or move on ceilings."
+    },
+    {
+      "id": "2",
+      "text": "Nano-robots made from molecules that react to water have become increasingly useful."
+    },
+    {
+      "id": "3",
+      "text": "Once the stuff of science fiction, nano-robots now feature in cutting-edge scientific research."
+    },
+    {
+      "id": "4",
+      "text": "The field of robotics is likely to be featured more and more in comics like the New X-Men."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s3-p3",
+  "from": "past_papers/read/cracku/2021/slot3/varc/q018.json"
+}

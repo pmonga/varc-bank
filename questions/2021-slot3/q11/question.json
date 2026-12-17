@@ -1,0 +1,30 @@
+{
+  "id": "2021-s3-q11",
+  "year": 2021,
+  "slot": 3,
+  "number": 11,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "On the basis of the information in the passage, Pinker and Chomsky may disagree with each other on which one of the following points?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The language instinct."
+    },
+    {
+      "id": "2",
+      "text": "The inborn language acquisition skills of humans."
+    },
+    {
+      "id": "3",
+      "text": "The Darwinian explanatory paradigm for language."
+    },
+    {
+      "id": "4",
+      "text": "The possibility of a universal grammar."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s3-p2",
+  "from": "past_papers/read/cracku/2021/slot3/varc/q011.json"
+}

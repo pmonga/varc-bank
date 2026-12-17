@@ -1,0 +1,30 @@
+{
+  "id": "2021-s3-q14",
+  "year": 2021,
+  "slot": 3,
+  "number": 14,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. Restitution of artefacts to original cultures could face legal obstacles, as many Western museums are legally prohibited from disposing off their collections.\n2. This is in response to countries like Nigeria, which are pressurising European museums to return their precious artefacts looted by colonisers in the past.\n3. Museums in Europe today are struggling to come to terms with their colonial legacy, some taking steps to return artefacts but not wanting to lose their prized collections.\n4. Legal hurdles notwithstanding, politicians and institutions in France and Germany would now like to defuse the colonial time bombs, and are now backing the return of part of their holdings.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Restitution of artefacts to original cultures could face legal obstacles, as many Western museums are legally prohibited from disposing off their collections."
+    },
+    {
+      "number": 2,
+      "text": "This is in response to countries like Nigeria, which are pressurising European museums to return their precious artefacts looted by colonisers in the past."
+    },
+    {
+      "number": 3,
+      "text": "Museums in Europe today are struggling to come to terms with their colonial legacy, some taking steps to return artefacts but not wanting to lose their prized collections."
+    },
+    {
+      "number": 4,
+      "text": "Legal hurdles notwithstanding, politicians and institutions in France and Germany would now like to defuse the colonial time bombs, and are now backing the return of part of their holdings."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2021/slot3/varc/q014.json"
+}

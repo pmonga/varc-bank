@@ -1,0 +1,30 @@
+{
+  "id": "2021-s3-q15",
+  "year": 2021,
+  "slot": 3,
+  "number": 15,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements best captures the sense of the first paragraph?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "People who were infected by Nano-Sentinel robots became mutants who were called X-Men."
+    },
+    {
+      "id": "2",
+      "text": "Tiny sentinels called X-Men infected people, turning them into mutant robot overlords."
+    },
+    {
+      "id": "3",
+      "text": "None of the options listed here."
+    },
+    {
+      "id": "4",
+      "text": "The X-Men were mutant heroes who now had to battle tiny robots called Nano-Sentinels"
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s3-p3",
+  "from": "past_papers/read/cracku/2021/slot3/varc/q015.json"
+}

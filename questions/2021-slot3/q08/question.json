@@ -1,0 +1,34 @@
+{
+  "id": "2021-s3-q08",
+  "year": 2021,
+  "slot": 3,
+  "number": 8,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five jumbled up sentences, related to a topic, are given below. Four of them can be put together to form a coherent paragraph. Identify the odd one out and key in the number of the sentence as your answer:\n1. They often include a foundation course on navigating capitalism with Chinese characteristics and have replaced typical cases from US corporates with a focus on how Western theories apply to China’s buzzing local firms.\n2. The best Chinese business schools look like their Western rivals but are now growing distinct in terms of what they teach and the career boost they offer.\n3. Western schools have enhanced their offerings with double degrees, popular with domestic and overseas students alike—and boosted the prestige of their Chinese partners.\n4. For students, a big draw is the chance to rub shoulders with captains of China’s private sector.\n5. Their business courses now largely cater to the growing demand from China Inc which has become more global, richer and ready to recruit from this sinocentric student body.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "They often include a foundation course on navigating capitalism with Chinese characteristics and have replaced typical cases from US corporates with a focus on how Western theories apply to China’s buzzing local firms."
+    },
+    {
+      "number": 2,
+      "text": "The best Chinese business schools look like their Western rivals but are now growing distinct in terms of what they teach and the career boost they offer."
+    },
+    {
+      "number": 3,
+      "text": "Western schools have enhanced their offerings with double degrees, popular with domestic and overseas students alike—and boosted the prestige of their Chinese partners."
+    },
+    {
+      "number": 4,
+      "text": "For students, a big draw is the chance to rub shoulders with captains of China’s private sector."
+    },
+    {
+      "number": 5,
+      "text": "Their business courses now largely cater to the growing demand from China Inc which has become more global, richer and ready to recruit from this sinocentric student body."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2021/slot3/varc/q008.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2021-s3-q01",
+  "year": 2021,
+  "slot": 3,
+  "number": 1,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. It is regimes of truth that make certain relationships speakable - relationships, like subjectivities, are constituted through discursive formations, which sustain regimes of truth.\n2. Relationships are nothing without the communication that brings them into being; interpersonal communication is connected to knowledge shared by interlocutors, and scholars should attend to relational histories in their analyses.\n3. A Foucauldian approach to relationships goes beyond these conceptions of discourse and history to macrolevel regimes of truth as constituting relationships.\n4. Reconsidering micropractices within relationships that are constituted within and simultaneously contributors to regimes of truth acknowledges the central position of power/knowledge in the constitution of what has come to be considered true and real.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "It is regimes of truth that make certain relationships speakable - relationships, like subjectivities, are constituted through discursive formations, which sustain regimes of truth."
+    },
+    {
+      "number": 2,
+      "text": "Relationships are nothing without the communication that brings them into being; interpersonal communication is connected to knowledge shared by interlocutors, and scholars should attend to relational histories in their analyses."
+    },
+    {
+      "number": 3,
+      "text": "A Foucauldian approach to relationships goes beyond these conceptions of discourse and history to macrolevel regimes of truth as constituting relationships."
+    },
+    {
+      "number": 4,
+      "text": "Reconsidering micropractices within relationships that are constituted within and simultaneously contributors to regimes of truth acknowledges the central position of power/knowledge in the constitution of what has come to be considered true and real."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2021/slot3/varc/q001.json"
+}

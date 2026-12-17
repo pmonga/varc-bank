@@ -1,0 +1,30 @@
+{
+  "id": "2021-s3-q04",
+  "year": 2021,
+  "slot": 3,
+  "number": 4,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "“It’s a bit like fuel use in a car. Just because I’m using more fuel doesn’t mean that I’m going faster or further . . .” What is the purpose of this example?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "If you go faster in a car, you will tend to consume more fuel, but the converse is not necessarily true. In the same way, increased entropy does not necessarily mean greater accuracy of a clock."
+    },
+    {
+      "id": "2",
+      "text": "The further you go in a car, the more fuel you use. In the same way, the faster you go in a car, the less time you use."
+    },
+    {
+      "id": "3",
+      "text": "If you measure the speed of a car with a grandfather clock, the result will be different than if you measured it with an atomic clock."
+    },
+    {
+      "id": "4",
+      "text": "The further and faster you go in a car, the greater the amount of fuel you will use, the greater the amount of heat produced and, hence, the greater the entropy."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s3-p1",
+  "from": "past_papers/read/cracku/2021/slot3/varc/q004.json"
+}
