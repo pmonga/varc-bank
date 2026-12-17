@@ -15,8 +15,14 @@
  * version raised by one. A not sure solve that agrees, and a solve that differs, stay "solved", with only their key changed. A key taken
  * from the read file, with no key file, is filled as before 0036 (key and updated) and validates nothing.
  *
- * It will not run until the paper's records pass `check-records.ts --solved` (a key as written before 0036 is let by, since this mends
- * it), and, from the command line, until the solve is committed. It writes nothing but metadata.json, and a second run the same bytes.
+ * A record whose review holds "re-solved after the key was read" (note 0043): its answer may have changed since its key was filled, so
+ * its key is written again by rule 4, agrees_with_ours by code from the new answer. Its status is never changed (it stays "solved"; only
+ * a person validates it, rule 9 (b)), no review entry is added, and only if the key's bytes change are updated (the day) and version
+ * (raised by one) changed. Nothing else in the record changes.
+ *
+ * It will not run until the paper's records pass `check-records.ts --solved` (a key as written before 0036 is let by, and a stale
+ * agrees_with_ours on rule 4's value and from (note 0043), since this mends them), and, from the command line, until the solve is
+ * committed. It writes nothing but metadata.json, and a second run the same bytes.
  */
 import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
@@ -69,7 +75,8 @@ export function fillKey(o: KeyOptions): KeyResult {
     if (resolved) counts.re_solved++;
     if (toJson(m.key) !== toJson(key)) {
       m.key = key;
-      if (key.from !== KEY_FROM_2IIM) m.updated = day; // as before note 0036
+      if (resolved) { m.updated = day; m.version = m.version + 1; } // note 0043: the key follows a re-solved answer
+      else if (key.from !== KEY_FROM_2IIM) m.updated = day; // as before note 0036
     }
     if (key.from === KEY_FROM_2IIM && key.agrees_with_ours === true && sol.sure === "sure" && m.status === "solved" && !resolved) {
       m.status = "validated";
