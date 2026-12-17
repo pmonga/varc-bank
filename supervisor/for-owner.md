@@ -8,6 +8,14 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 02:36 IST. The lists are proposed (note 0086, merged and checked). No record changed.** All checks pass (238 tests, up 11); my own count from the records matches every number; no eight words of any passage or question sit in `study/`.
+  - Counted by code in `study/counts.json`; proposed in `study/kinds.md`, `study/modules.md`, `study/lists-proposal.md`.
+  - **Kinds:** 13 in use, all kept. `complete-paragraph` (0 questions) dropped. Reading 68%, verbal ability 32%. `place-sentence` is new since 2022; `order-sentences` asked less now (none in 2024).
+  - **Modules:** 9, in 2 sections (reading a passage: 6; paragraphs and sentences: 3). Each covers 6% to 23% of the questions.
+  - **Skills (15):** `S-eliminate` becomes a habit (used by 570, first way in 9); three sentence skills merge into `S-build-paragraph` (each was a whole kind, so a module's name; 138 records would change).
+  - **Knowledge (14):** `K-ethics-terms` dropped (one passage's subject, not reading); 1 record would change.
+  - Your decision is asked under Open.
+
 - **18 Dec 2026, 02:28 IST. The 5 differing answers of CAT 2017 slot 2 read again (note 0085, merged and checked). Every differing answer of all 24 papers has now been read again.** All checks pass (227 tests); my count from the files is the same.
   - 4 persuaded by the key (q01, q11, q18, q28): each names what our first read missed. I reach the key on all 4 (on q28 the passage bears our old reading too; it stays "not sure").
   - 1 not persuaded (q13), "not sure", both cases written, listed for a person. I lean our answer on it.
@@ -216,9 +224,14 @@ Nothing.
 
 ## Open
 
-Nothing. (Your answer of 22:02 closed the three; see Answered.)
+- **18 Dec 2026, 02:36 IST. Do the lists stand as proposed (note 0086)?** Files: `study/kinds.md`, `study/modules.md`, `study/lists-proposal.md`.
+  - **What I would do:** accept them, with one change: keep `S-judge-summary` only if the same rule that merges the sentence skills does not apply to it (66 of its 73 uses are the summary kind). I would keep it; it is also how she tests a main-idea choice.
+  - Also yes to: `S-eliminate` as a habit, the `S-build-paragraph` merge, dropping `K-ethics-terms` and `complete-paragraph`. `author-agrees` stays its own kind inside the inference module (it keeps its own share by year).
+  - **What waits on it:** the note that mends the records to the decided ids (139 records), and every learning note after the sample.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 02:36 IST. The sample learning note is sent before the lists are decided (note 0089).** It is for `S-locate-and-read`, the base skill, which the proposal keeps unchanged (287 questions). Its short passages are our own writing; its usual mistakes come from our own records. The agent stops after it, for you to read, as entry 2 asks of each new kind of work. This keeps the agent working while you decide the lists. Nothing waits on it.
 
 - **18 Dec 2026, 01:50 IST. Our made-up test questions are reworded so the copy check passes again; the check itself is not touched.** Two test files held a CAT-style direction line of eight words that a newly kept key page also prints. The words were ours, in a common form. Rewording our own test data keeps every test proving what it did. Nothing waits on you.
 

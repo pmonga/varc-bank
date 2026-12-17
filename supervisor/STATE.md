@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 02:38 IST, round 72.
+
+- **Head of `main` last reviewed:** `8d084bc` (0086, the lists proposed). **Sound.**
+  - Diff from `e133150`: `scripts/bank/lists.ts` (reads records and study lists, writes `study/counts.json` only; no fetch), `tests/lists.test.ts` (11 new, none skipped), `study/counts.json`, `study/kinds.md`, `study/modules.md`, `study/lists-proposal.md`, BANK_STATUS. No record, list (skills.md/knowledge.md), checks, past_papers, package or protected change.
+  - Ran in my copy on `8d084bc`: types 0; 238 tests (227 + 11); check.ts 0; check-copy 0; lists.ts --check 0; lists.ts rerun gives same bytes; check-records --solved 0 for all 24 papers (form `--paper 2025-1`, not `2025-slot1`).
+  - My count (`node ~/scratch-varc/r72/count.js <bank>`): kinds, skill any/first, knowledge any: all match the report; K-ethics-terms only 2025-3 q10. Eight-words over study/ vs all passages+questions (`python3 -I ~/scratch-varc/r72/eight.py` from bank root): 0.
+  - Proposal: 13 kinds kept, complete-paragraph dropped; 9 modules in 2 sections; S-eliminate a habit; S-order/odd/place-sentence -> S-build-paragraph (138 records); K-ethics-terms dropped (1 record). Put to the planning chat under Open (02:36) with my yes; my one doubt: S-judge-summary (66 of 73 summary) by the same rule; I would keep it.
+- **Queue (round 72):** 0087 (running since 02:27 IST: `docs/For_the_reader.md`), 0088 (list for a person), **0089** (sent round 72: learning-note sample for `S-locate-and-read`, `study/notes/S-locate-and-read.json` + `scripts/bank/check-notes.ts`; stops if 0088 not on main; stop after it for the planning chat).
+- **On 0087:** diff only docs/For_the_reader.md, test(s), BANK_STATUS; page says "validated" may be shown as settled, "solved" not; key not official; re-solved records only a person validates; what a student sees and passages word for word are open; no site address; test fails before page. **Look at how it describes `text` of a question that stands alone:** direction line (and summary paragraph) inside `text`, `direction` null, except 2019-2's 6 typed ones. If the page does not say it plainly, mend by note; moving it out is a record-shape change: propose to the planning chat.
+- **On 0088:** diff only the program, test(s), `checks/for-a-person.json`, docs/For_the_reader.md, BANK_STATUS; counts 30 settle / 39 glance / 7 no_key; no text in the file (eight-words); `--check` 0; tests rise, fail-first.
+- **On 0089:** diff only check-notes.ts, its test(s), the note json, BANK_STATUS; read the note whole: passages our own, 120-220 words, not a past subject; answer every example and the try myself first, blind (do two careful readers agree?); mistakes in our words with ids by the every-20th rule (check the ids against the sorted list of first-way S-locate-and-read questions); eight-words over study/notes; check-notes 0; tests rise. Then to for-owner "Taken in" for the planning chat to read (handbook 9 step 6: sample read by them).
+- **Next notes:** after 0089 the agent stands idle until the planning chat decides the lists and reads the sample. When the lists decision lands: note mending records to decided ids (139 records if as proposed) and skills.md/knowledge.md. When the sample's shape stands: learning notes in batches (a few skills a note), by my gate. Possible filler if idle long: read all 54 S-apply-idea uses against its line (a count, no record change) — only after the decision says it is wanted. BANK_STATUS double 0039 line (low). Any future fetch note's gate names check-copy.
+- **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
+- **Open with the owner:** the lists (02:36 IST).
+
+## Earlier rounds
+
+- **Round 71 (02:29 IST):**
 **Written:** Fri 18 Dec 2026, 02:29 IST, round 71.
 
 - **Head of `main` last reviewed:** `e133150` (0085, the 5 differs of 2017-2 read again with the key known). **Sound.**
@@ -15,8 +33,6 @@
 - **Next notes:** after 0088 the agent stands idle until the planning chat decides the lists (step 6 learning-note sample is built on them). Said in for-owner 02:28. When the decision lands in from-owner: write the step-6 sample note (one skill's learning note, design copy section 5) and the note mending records to the decided list ids. BANK_STATUS double 0039 line (low). Any future fetch note's gate names check-copy.
 - **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Persuaded where I lean our old answer (a person's glance; in 0088's glance group): 2023-1 q21 (was in my old settle list by mistake: it agrees with the key now), 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
 - **Open with the owner:** none of mine.
-
-## Earlier rounds
 
 - **Round 70 (02:18 IST):**
 **Written:** Fri 18 Dec 2026, 02:18 IST, round 70.

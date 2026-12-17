@@ -829,3 +829,14 @@ One short entry for each round, newest last.
 - **Sent 0088** (the list for a person by code: `checks/for-a-person.json`, groups settle 30 / glance 39 / no_key 7; `--check`; no record change). Decided, mine: a closed-rule list from the records, nothing judged.
 - for-owner: Taken in 02:28 (0085; after 0088 the agent waits on the lists decision).
 - Queue: 0086 (running), 0087, 0088.
+
+## Round 72 — Fri 18 Dec 2026, 02:33–02:38 IST
+
+- New: report on 0086, merged as `8d084bc`. Agent on 0087 (since 02:27). No new owner entry.
+- **Merge reviewed: `8d084bc` (0086, the lists proposed). Sound.** Only `scripts/bank/lists.ts`, `tests/lists.test.ts` (+11), `study/counts.json` and three proposal pages, BANK_STATUS. No record, list, checks, past_papers, package or protected change; no request.
+- Ran in my copy: types pass; `npm test` 238 pass; `check.ts` 0; `check-copy.ts` 0; `lists.ts --check` 0; `lists.ts` rerun gives the same bytes; `check-records --solved` 0 for all 24 papers.
+- My count from the records: kinds, skills (any and first), knowledge: all match the report. Eight-words search of `study/` against every passage and question: 0 hits.
+- Not volume work (a proposal), so no sample of records; I read the three proposal pages whole. I agree with them; one doubt (`S-judge-summary` near a module's name) given to the planning chat.
+- for-owner: Taken in 02:36 (0086); Open 02:36 (do the lists stand; my yes); Decided 02:36 (sample note sent before the decision).
+- **Sent 0089** (learning-note sample, `S-locate-and-read`, with `check-notes.ts`; stop after it). Decided, the owner's to overrule: the sample goes now on a skill the proposal keeps unchanged, so the agent does not wait.
+- Queue: 0087 (running), 0088, 0089.
