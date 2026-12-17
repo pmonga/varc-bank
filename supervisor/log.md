@@ -284,3 +284,14 @@ One short entry for each round, newest last.
   - Layout: the agent opened one question of 2024 slot 3 (q01), within rule 3. No slip.
 - Not stopped: 4 of 24 not sure.
 - Queue: 0023 (running), 0024, 0025.
+
+## Round 21 — Thu 17 Dec 2026, 18:59–19:05 IST
+
+- New: report on 0023. Agent on 0024; 0025 queued. No new owner entry.
+- **Merge reviewed: `32abd52` (0023, the key program fit for VARC, and its dry run). Sound.**
+  - Files: `config/pastpapers.json` (`key_sources.2iim`), `scripts/pastpapers/fetch.ts`, `tests/pastpapers.test.ts` (+12), `tests/bank.test.ts` → `tests/bank_made_up.ts` (moved, unchanged), `BANK_STATUS.md`. No protected file, no package file, nothing in `past_papers/`.
+  - Read the `runKeys` diff whole. robots.txt first, the one client (wait, no cookie, 429 / 403 run stop), `most_requests` across runs: unchanged. Mended stricter: sign-in marks looked for on any page; nothing on another host; sign-in path checked before "off the list". `--papers` refuses before any request a paper not built, not `--solved`, or with changes; a real run without `--papers` refused. No manner loosened.
+  - Ran in my copy on `32abd52`: types pass; `npm test` 130 pass (was 118); `check.ts` 0; `check-records --solved` 0 for the 9 solved papers. No `.skip/.only/.todo`. The host appears only in `config/`. No secret (the only cookie is the tests' made-up one). Tree clean.
+  - Not checked: `raw-keys/index.jsonl` is in the agent's copy, not mine; the 2 requests are the report's word.
+- Sent **0026**: fetch the VARC page of each solved, merged paper; one dry run with `--papers`, one run; ≤ 2 + N requests; no page opened; no key written.
+- Queue: 0024 (running), 0025, 0026.
