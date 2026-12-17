@@ -30,8 +30,9 @@ Kept by the planning chat. The owner's words are in quotes. Read it every round.
 
 - Every past question must have a key before a student sees it.
 - **Nothing is fetched on a session, with a cookie, or from a site's answer or solution address. Never.** That route is closed for good.
-- For the QA bank the owner allowed one second open source, for its QA pages only. **For VARC no source is allowed yet.** The planning chat asks him when the solves are in. **Write no note that fetches for a key.**
-- Until then: what the kept page itself marks, if anything, is kept as found, marked not official. Our own solve is the check. Where two blind solves of ours disagree, a person looks.
+- **The owner, 17 Dec, 6:21 pm: "yes you may use the other server for answer key. you may get expalantiosn from there too."** The second site is allowed for VARC, by the rules of `from-owner.md`, entry 3: its list and the VARC page of each paper only; its pages on the box, never committed; only answers kept; a paper's key only after that paper is solved.
+- **Its explanation is read in one case only:** where our answer and the key differ. Never copied, kept or shown; never for a note or a made question.
+- **Two solves of ours that agree are weak proof in VARC.** "Validated" needs the key to agree, or a person.
 
 ## 4. How the work is guarded
 
@@ -42,6 +43,6 @@ Kept by the planning chat. The owner's words are in quotes. Read it every round.
 
 ## 5. Open with the owner (do not decide; do not build around a guess)
 
-- Where the VARC key comes from.
+- Which published sources a made passage may be cut from, once a lawyer has looked (the design copy, section 6).
 - A lawyer's look at showing past CAT questions and passages word for word.
 - Who the teacher is that looks at what our solves disagree on.
