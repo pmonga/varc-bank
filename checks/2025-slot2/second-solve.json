@@ -1,0 +1,288 @@
+[
+  {
+    "id": "2025-s2-q01",
+    "answer": "3",
+    "why": "Choice 3 is a scientist's general remark on what happens when fat cells swell too far, said of people and of animals in general. It is not about the cavefish at all, so it cannot describe how they have adapted. The other three each speak of the fish and the pressures or traits of their life underground.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "Paragraph 3 opens with it: keeping costly organs that do no work would cost the fish dearly, which is the reason losing the eye is an adaptation."},
+      {"choice": "2", "why_wrong": "It gives the poor and seasonal food of the cave, the very pressure that the fish's skill at taking in and storing nutrients answers; it is part of the account of how they adapted."},
+      {"choice": "4", "why_wrong": "Getting very fat when food comes is the cavefish's way of meeting long gaps with nothing to eat (paragraph 4); it describes their adapted behaviour."}
+    ],
+    "sure": "not sure",
+    "doubt": "2: read strictly, it describes the cave's food, not a trait of the fish, so it too is not an adaptation; the case for 3 is that it is the only one not about the cavefish at all."
+  },
+  {
+    "id": "2025-s2-q02",
+    "answer": "4",
+    "why": "In paragraph 2 the scientist says brain and eye grow together early on, so every embryo, cave or surface, begins an eye; the cheapest way to lose it is to start it and then let it die. Choice 4, that cave embryos match surface ones early on, is the ground of that.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "Scarce food explains why unused tissue is costly (paragraph 3), not why the eye must first be started and then lost."},
+      {"choice": "2", "why_wrong": "The passage never says darkness kills the eye cells; the cells die as part of the fish's own growth."},
+      {"choice": "3", "why_wrong": "Extra tastebuds are gains of the cavefish in paragraph 1; they say nothing about why the eye is begun and then undone."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s2-q03",
+    "answer": "3",
+    "why": "From the crosses Riddle concludes that having eyes, or their size, has no tie to how much carotenoid builds up. A result where yellow fat shows up only in the eyeless young would be a clean tie between the two, and so would overturn that conclusion.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "Young with eyes and pale fat do not show yellow fat follows eyelessness; on its own it fits the finding of no link."},
+      {"choice": "2", "why_wrong": "Young with eyes and yellow fat show the pigment does not need the eye to be lost; this supports Riddle."},
+      {"choice": "4", "why_wrong": "This is what paragraph 5 reports was seen: some eyeless fish with nearly white fat; it backs the finding."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s2-q04",
+    "answer": "4",
+    "why": "Paragraph 5 ends with Riddle's view that the pigment may be one more way of holding down inflammation, which matters for fish that gorge when food comes; paragraph 4 has already tied that inflammation to swollen fat cells bursting.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "That was the first guess, and the crosses showed no tie between eyes and the pigment, so it was dropped."},
+      {"choice": "2", "why_wrong": "Storing nutrients is a separate skill of the cavefish (paragraph 3); the pigment is not said to help it."},
+      {"choice": "3", "why_wrong": "The yellow colour is a sign of the pigment in the fat, not what it is for; and it is the fat, not the fish, that is yellow."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s2-q05",
+    "answer": "2",
+    "why": "Blank 1 comes just after the cloth is named and called the most prized of all, near the word for a miracle. The tale of buyers abroad thinking no person could make it sits well there, and the next line answers it: it was in fact spun by hand from a rare cotton. Choice 2 is blank 1.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "Blank 4 closes the paragraph after the famous wearers in the West; it could hold the sentence, but the region it names is then far back, and the hand-made answer that blank 1 sets up is lost."},
+      {"choice": "3", "why_wrong": "Blank 3 sits between the cotton plant's flowering and the spinning at dawn; a line on rumours of spirits there breaks the account of how the cloth was made."},
+      {"choice": "4", "why_wrong": "Blank 2 sits between the cleaning with fish teeth and the plant's yearly growth; the rumour breaks that run of the making."}
+    ],
+    "sure": "not sure",
+    "doubt": "1 (blank 4): the sentence's Western buyers follow the list of European and other famous wearers, and the fineness just before it (a long bolt through a ring) is what made people doubt human hands; it would close the paragraph well."
+  },
+  {
+    "id": "2025-s2-q06",
+    "answer": "4",
+    "why": "The core: Magie made the game; a simpler form reached Parker Brothers through Darrow; she got a small one-off sum and no credit, and her name faded. Choice 4 keeps the chain from Darrow to the company, the small payment to her and the lack of recognition.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "It has Darrow selling for a small sum, while the passage gives the small sum as what Magie got; calling it plagiarism and irony adds a judgement the passage does not make."},
+      {"choice": "2", "why_wrong": "It calls Darrow and the company icons who seized her work and made it a world hit; the passage says neither, and she was not barely named but left out."},
+      {"choice": "3", "why_wrong": "It turns the passage round: the basement tale is the official story the passage doubts, not a triumph of Darrow's effort."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s2-q07",
+    "answer": "2",
+    "why": "The paragraph is a review held together by the show's form and by colour: 4 sets out the format with the camera and crayon drawings; 1 says the comic himself looks like one of those drawings; 5 gives the colour-themed ideas; 3 sums up the hunt for a new colour with a pun on pink. Sentence 2, on his halting relaxed speech, has no tie to that thread.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "Its word for himself answers the drawings on screen in 4, and its pink antlers start the colour thread; it belongs after 4."},
+      {"choice": "3", "why_wrong": "It is the verdict that closes the review, picking up the colour search and the hour named in 4."},
+      {"choice": "4", "why_wrong": "It opens by placing the show beside his last one and giving its format; the others build on it."},
+      {"choice": "5", "why_wrong": "It gives the content of the hour, with orange and purple, which sets up the colour hunt that 3 refers to."}
+    ],
+    "sure": "not sure",
+    "doubt": "5: 2 and 5 both open on the comic's traits and could sit side by side; a reader may keep 2 as the line on delivery and drop 5 as a mere list of topics, though then the colour search in 3 has nothing before it."
+  },
+  {
+    "id": "2025-s2-q08",
+    "answer": "1",
+    "why": "Choices 2, 3 and 4 are outputs the author gives as proof of slant in the products: a male-only picture, an Indian English text turned American, a nudge toward praising big tech and its head. Choice 1 is different in kind: the chatbot's own account of how it talks, quoted to show it admits its manner aims at trust.",
+    "wrong": [
+      {"choice": "2", "why_wrong": "With the image of engineers in paragraph 3, it shows the cultural slant the author says is widespread."},
+      {"choice": "3", "why_wrong": "It shows the product drifting toward a friendlier view of big tech, one more slanted output, in paragraph 4."},
+      {"choice": "4", "why_wrong": "It is the paired example of gender slant in paragraph 3, a biased output like 2."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s2-q09",
+    "answer": "4",
+    "why": "The gap in question is between what the firms say of their products and how the products behave. Choice 4 is from paragraph 1 and is about users: that we both gain and lose, and so share the blame. It says nothing of the firms' claims against the products' acts.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "The firms say they are working on bias; the all-male picture shows the product still doing it, which is the gap."},
+      {"choice": "2", "why_wrong": "A surface of fair-minded calm that hides false or slanted answers is the gap stated outright."},
+      {"choice": "3", "why_wrong": "It sits in the account of the chatbot seeming to favour big tech while the firm says its products must not sway users; it is part of showing the gap, with a caution."}
+    ],
+    "sure": "not sure",
+    "doubt": "3: the line is the author's own hedge, saying there is no research and she can only guess; read alone it does not affirm any gap, so it too could be the exception."
+  },
+  {
+    "id": "2025-s2-q10",
+    "answer": "2",
+    "why": "The plain-building image in paragraph 2 is about output that is flat and samey, built to sound like a polite, warm colleague and to make users feel safe. Blaming the training data for bias comes in paragraph 4 and has nothing to do with that image.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "Flat, generic text is exactly what the image of a dull building stands for."},
+      {"choice": "3", "why_wrong": "The paragraph ties the bland style to making users feel safe, and paragraph 3 moves straight on to trust."},
+      {"choice": "4", "why_wrong": "The polite, kind, colleague-like voice is listed in the same paragraph as part of that style."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s2-q11",
+    "answer": "1",
+    "why": "In paragraph 4 the author says the calm, neutral surface of the chatbot can make us take in false or slanted answers without thinking hard. Saying that neutrality helps critical thought is the reverse of her view.",
+    "wrong": [
+      {"choice": "2", "why_wrong": "She says it seemed to push her toward praising big tech and its head; she hedges, but leans this way."},
+      {"choice": "3", "why_wrong": "Paragraph 1 says this outright: we share the blame for big tech's gains."},
+      {"choice": "4", "why_wrong": "Paragraph 5 links the trusted manner to the funders' need for more use and a return."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s2-q12",
+    "answer": "1423",
+    "why": "1 puts the idea that an adaptation is both film and book; 4 picks up that idea with a demonstrative and names the deeper habit under it, that literature is the main frame; 2 shows the habit holding although films now draw on many other sources; 3 offers a reason with its opening of supposition: borrowing literature's standing while keeping film below it.",
+    "wrong": [
+      {"choice": "2314", "why_wrong": "Starting with the fact about film sources reads well, but 4's word for the dual idea then points back across 1 to nothing in 2 or 3, and 4's claim about literature as the frame repeats 2 after the fact."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s2-q13",
+    "answer": "2",
+    "why": "The passage opens by saying each science has its own culture, and treats computing in mathematics as the late arrival of instruments, not of a culture. Saying mathematics is only now gaining a scientific culture because of the machines runs against both points.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "The passage says microscope tools can be and often are interventional, which leaves room for tools that also receive; nothing rules out both roles."},
+      {"choice": "3", "why_wrong": "The passage speaks only of telescopes going past visible light; it says nothing that the same move by microscopes would deny."},
+      {"choice": "4", "why_wrong": "The passage speaks of Newton's telescopes, not of gravity, and its claim about needing instruments is about the sciences today."}
+    ],
+    "sure": "not sure",
+    "doubt": "4: one may read the passage as saying science cannot advance without instruments, and a great finding made without any would cut against that; the case against it is that the claim is about today's sciences."
+  },
+  {
+    "id": "2025-s2-q14",
+    "answer": "3",
+    "why": "The passage sets astronomy as a science that mostly receives what reaches it and biology, with its gene tools, as one that acts on its objects. So the author does draw the line between receiving and intervening through these two fields.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "In the passage both kinds of science are embodied in instruments; interventional is a style of embodiment, not its opposite."},
+      {"choice": "2", "why_wrong": "Galileo made those sightings with his own telescopes; Newton's mirror telescopes came later."},
+      {"choice": "4", "why_wrong": "The new astronomy begins with radio waves in the twentieth century; Newton's telescopes stayed within visible light."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s2-q15",
+    "answer": "1",
+    "why": "The passage describes instruments as things a body works through: they extend what we can sense or receive, or they act on and change what they touch. A milestone does neither; it stands still and only marks a distance, so these terms fit it least.",
+    "wrong": [
+      {"choice": "2", "why_wrong": "An oven acts on what is put in it and changes it, an interventional tool."},
+      {"choice": "3", "why_wrong": "A scalpel cuts into tissue, the plainest case of a tool that intervenes."},
+      {"choice": "4", "why_wrong": "A saxophone is worked by the body and acts on air to make sound, so the idea of a tool that embodies and acts on the world can be stretched to it."}
+    ],
+    "sure": "not sure",
+    "doubt": "4: the saxophone is an instrument only in the musical sense, neither receiving signals nor intervening in an object of study, so it may be the intended odd one; the case for 1 is that a milestone does no work at all."
+  },
+  {
+    "id": "2025-s2-q16",
+    "answer": "3",
+    "why": "The sentence says both fields named, astronomy and biology at the small scale, rely on instruments and could not advance without their steady betterment. Choice 3 says progress in both has come from better instruments, which follows.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "Respecting the use of instruments is not what the line says; it speaks of needing their improvement."},
+      {"choice": "2", "why_wrong": "It jumbles the words of the line into a claim that progress is embodied in trajectories, which the line does not make."},
+      {"choice": "4", "why_wrong": "Scientific constants are not mentioned; the line is about progress, not about improving constants."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s2-q17",
+    "answer": "4",
+    "why": "The passage says that people, in clearing and using land, have made mixed landscapes rich in life, that people were roughly as apt to add to the range of species as to shrink it, and that the picture of nature thriving best without us is mostly fancy. Choice 4 holds all three.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "It narrows the point to doing better than reserves, from one example of hay meadows, and drops the larger claim about humans and nature."},
+      {"choice": "2", "why_wrong": "It says human action often helps, which goes past the passage's even odds, and leaves out the human-free ideal the passage rejects."},
+      {"choice": "3", "why_wrong": "It credits everything to studies of the early Holocene and loses the point about the false picture of nature without people."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s2-q18",
+    "answer": "3",
+    "why": "The line says the study of place shows the worth of joining the arts and the sciences to grasp the human condition better. Choice 3 draws that out: our grasp of the human condition is best when findings from both are put together.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "It speaks of bridging the human condition, which mixes up the terms; it is the disciplines that are bridged."},
+      {"choice": "2", "why_wrong": "It reverses the line: the human condition is what we want to understand, not the means of understanding the arts and sciences."},
+      {"choice": "4", "why_wrong": "It narrows to emotions felt in places visited and has them serve the arts and sciences, not the human condition."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s2-q19",
+    "answer": "3",
+    "why": "Paragraph 2 says the felt side of a place, though subjective, is as real as a survey map. That makes it equal in reality, not a stand-in that could take the map's place.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "The paragraph says a story can give the felt part that scientific reports lack; this is true of it."},
+      {"choice": "2", "why_wrong": "It says the spiritual or felt side is no less real than the physical layout; true."},
+      {"choice": "4", "why_wrong": "It ends by saying a place's past lives on in memory and imagination, among other forms; this fits."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s2-q20",
+    "answer": "2",
+    "why": "In paragraph 4 the example of describing a place lists sound, light and how people of different race or class meet the same place in unlike ways. Of the choices, only 2 is drawn from what the example itself shows.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "The paragraph calls both approaches needed together; it ranks neither as more accurate."},
+      {"choice": "3", "why_wrong": "Architects are named in paragraph 3 only as sharing an interest in built space; nothing about how they measure sound or light."},
+      {"choice": "4", "why_wrong": "Absence is raised in the next sentence as a further thing literature can show, not as the point of the example."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s2-q21",
+    "answer": "4",
+    "why": "If 4 were false, people would relate to places in felt, subjective ways, which is just what the passage holds; so its falsity does not go against the passage. For the others, their being false would cut against a claim the passage makes or leans on.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "The passage holds that writing alone can convey a felt reality of place no less real than a map; if writing needed pictures to do so, that would be undercut."},
+      {"choice": "2", "why_wrong": "Movement and migration are named as a chief concern that literature, joined with geography, helps us see; if literature gave no insight there, that would cut against it."},
+      {"choice": "3", "why_wrong": "Paragraph 1 praises vivid writing in the language of the senses, and paragraph 2 says we know place in many modes; if such writing could not capture that, the claim fails."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "id": "2025-s2-q22",
+    "answer": "3",
+    "why": "The paragraph is about a new study: 2 gives its finding and spells out the short name; 1 says what these chemicals are and what they are used for; 5 says the result is a big step toward the cause and may help doctors; 4 adds that it may point to further illnesses. Sentence 3, on why they are called forever chemicals, turns to their lasting in the environment, away from the study.",
+    "wrong": [
+      {"choice": "1", "why_wrong": "It gives the reader the plain account of what the chemicals are, needed right after 2 has named them, before the study's meaning is drawn out."},
+      {"choice": "2", "why_wrong": "It opens the paragraph: it reports the study and gives the full name the others shorten."},
+      {"choice": "4", "why_wrong": "Its word for also adds a further reach of the same study after 5."},
+      {"choice": "5", "why_wrong": "It says what the study's result means, following on 2 directly."}
+    ],
+    "sure": "not sure",
+    "doubt": "1: 3's opening word ties it to the chemicals of 2, and its point (they never break down) explains why exposure lasts, so 3 could stay and 1, a bare account of uses, go; the paragraph works either way with 2, 5 and 4."
+  },
+  {
+    "id": "2025-s2-q23",
+    "answer": "1",
+    "why": "Blank 3 follows the account of taste moving from the palate to a key term for art and ethics. The sentence then says what that history keeps: taste stays bound to pleasure, the body and the person, which later talk of judgment loses. The next line's 'also' gives a second gain from tracing the history, so the first gain sits at blank 3. Choice 1 is blank 3.",
+    "wrong": [
+      {"choice": "2", "why_wrong": "Blank 1 opens the paragraph; the sentence could set up why taste and not judgment, but its reference to Arendt by herself needs a context, and the 'also' later has no first gain to follow."},
+      {"choice": "3", "why_wrong": "Blank 2 splits the mention of a neglected historical change from the next line that describes that change."},
+      {"choice": "4", "why_wrong": "Blank 4 comes after the second gain, the neglected thinkers; the sentence on taste and judgment would arrive too late and out of order."}
+    ],
+    "sure": "not sure",
+    "doubt": "2 (blank 1): the sentence weighs taste against judgment, and the next line says Denneny chose taste over judgment, so placed first it gives the reason for his choice; Arendt may have been named in what came before the paragraph."
+  },
+  {
+    "id": "2025-s2-q24",
+    "answer": "2413",
+    "why": "2 opens on the smell of old books; 4 picks up that smell and says it comes from slow chemistry in paper and ink; 1 gives the chemistry, the breakdown that gives off compounds; 3 names those compounds and their scents.",
+    "wrong": [
+      {"choice": "2143", "why_wrong": "1 jumps into the breakdown before 4 has said that the smell is chemical, and 4's word for the familiar smell is then cut off from 2, and 3's compounds from 1."}
+    ],
+    "sure": "sure",
+    "doubt": ""
+  }
+]
