@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "name the objection, find what removes it",
+      "steps": [
+        "Paragraph 2: he says the project serves the firm's promotion through ads and traffic, and that the scans belong with a museum or a school.",
+        "If the scans went to museum sites only, both points fall: the firm gains no traffic and the scans are where he wants them: choice 3."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 1: taking down ads still leaves traffic to the firm and the scans off museum sites.",
+        "Choice 2: a ban on scanning abroad ends the work rather than showing his objection wrong.",
+        "Choice 4: copyright is the other issue, raised by other scholars, not his.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It answers the ads but not the traffic, nor where he says the scans belong."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It stops the work instead of showing his objection mistaken."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Copyright is a separate charge, made by others in the passage."
+    }
+  ],
+  "check": "With choice 3 true, both halves of his objection, the firm's gain and the wrong home for the scans, are met.",
+  "sure": "sure",
   "doubt": null
 }

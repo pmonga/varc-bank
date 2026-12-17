@@ -1,6 +1,25 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "A tech firm's hosting of 3D scans of threatened heritage sites, and the critics who object to it.",
+  "kind_of_writing": "A news report built on quoted views.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Sets out the losses of heritage sites, the scans a nonprofit made and the firm hosts, and the firm's claim that it earns nothing; flags the charge of a new colonialism."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Gives an archaeologist's charge that the project promotes the firm and that the scans belong with museums; adds that the nonprofit, not the host countries, holds the copyright."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Gives a professor's view that this is Western taking of another culture, the nonprofit's reply, and her wish that the countries own the scans."
+    }
+  ],
+  "tone": "Even, reporting both sides, with more room for the critics."
 }

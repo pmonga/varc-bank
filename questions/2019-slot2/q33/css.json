@@ -1,19 +1,33 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of five sentences on knowing oneself does not belong.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences are on how to come to know oneself: the old aim, why brooding fails, a method, and why it works; the fifth is on brooding's harm to health."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "What each sentence says about the way to know oneself.",
+  "ways": [
+    "build the four, find the one left",
+    "test 1 as the odd one"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "An old quotation can look like a mere hook."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "It can seem a loose comment on any of the others."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "very near"
     }
   }
 }

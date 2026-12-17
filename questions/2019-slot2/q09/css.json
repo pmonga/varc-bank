@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "How the archaeologist's stance is best described.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "He is uneasy with the tie between the nonprofit and the firm, calls it self-promotion for ads and traffic, and wants the scans with museums."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The archaeologist's remarks in paragraph 2.",
+  "ways": [
+    "his own words",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Uneasy echoes his discomfort, and commercial sounds like his talk of ads."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "He says the scans belong where there is serious scholarship."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "He is a critic of a tech project."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

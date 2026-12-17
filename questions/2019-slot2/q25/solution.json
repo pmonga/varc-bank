@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "test the cause",
+      "steps": [
+        "Seek the one that would not support the passage.",
+        "The passage says the policy turned because, as heir of Enlightenment reason, the state could not stay marginal; resistance came after, against its measures.",
+        "Choice 3 makes resistance the cause of the change, a reversal; it does not support."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "match the others",
+      "steps": [
+        "Choice 1 fits the view of the colonies as a laboratory.",
+        "Choice 2 fits modernity from outside and its end in underdevelopment.",
+        "Choice 4 fits the denial that what was replaced was feudal.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 1: some thinkers saw the colonies as a laboratory for experiments."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraphs 2 and 3: modernity came from outside and ended in underdevelopment."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 2: what was replaced was not like feudalism."
+    }
+  ],
+  "check": "Only choice 3 sets cause and effect the other way round from paragraph 1.",
+  "sure": "sure",
   "doubt": null
 }

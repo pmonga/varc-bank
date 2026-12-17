@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which statement about British colonialism paragraph 1 does not support.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Modernity was the colonial state's, brought from outside; what resisted it were forms already in place, not an Indian modernity."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The turn EXCEPT, then the line on resistance in paragraph 1.",
+  "ways": [
+    "find the twist",
+    "match the others"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The passage says only some theorists, so it may seem too narrow to infer."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "At least partly may seem a hedge the passage lacks."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "European modernity is not the paragraph's phrase, so one may doubt it."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

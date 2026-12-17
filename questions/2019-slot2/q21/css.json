@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the author would say to a French ethnographer setting out to study a Nigerian tribe.",
+  "kind": "author-agrees",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      5
+    ],
+    "in_our_words": "An outsider can come to understand a people, and learning their language is the path; identity matters less than speech."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "His answer to the critics in paragraph 3.",
+  "ways": [
+    "carry his view to the case",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It echoes the call for an insider writer."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It sounds fair and careful."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It too deals with language, and allows the study."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

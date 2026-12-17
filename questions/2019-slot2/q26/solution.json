@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find the twist",
+      "steps": [
+        "Seek the one paragraph 1 does not let us infer.",
+        "It says modernity was the state's, entering from outside, and was resisted by forms already in place.",
+        "Choice 2 calls those forms Indian modernity, a twist: choice 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "match the others",
+      "steps": [
+        "Choice 1: some thinkers treated the colonies as a laboratory.",
+        "Choice 3: the state stood for the conquering discourse of Enlightenment reason.",
+        "Choice 4: it would remake India as Europe had been remade.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 1 says some theorists saw the colonies as a laboratory."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 1 makes the state the bearer of Enlightenment reason."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 1 has it set to remake India as Europe's modern order had remade Europe."
+    }
+  ],
+  "check": "Every choice but 2 has a line in paragraph 1; choice 2 gives the resisters a modernity the passage keeps for the colonisers.",
+  "sure": "sure",
   "doubt": null
 }

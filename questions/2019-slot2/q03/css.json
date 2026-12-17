@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which reason for the greenness of squatter settlements the passage does not give.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "The green features given are density, low energy use, travel on foot or shared, recycling and sorting rubbish; clean streets are not among them."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The turn EXCEPT, then the green features in the first two paragraphs.",
+  "ways": [
+    "find each reason, then the one not given",
+    "test choice 3 against paragraph 2"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Stated so plainly that a reader who forgets the turn of the stem picks it."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Energy efficient is not the passage's own phrase, so one may doubt it is given."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Sorting and recycling may seem one reason told twice, so one may take one of them as the odd one."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "far"
     }
   }
 }

@@ -1,6 +1,37 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "A writer's defence of his article on Chinese lingerie sellers in Upper Egypt against the charge of orientalism.",
+  "kind_of_writing": "A personal essay, part memoir and part argument.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Tells how the Chinese sellers thrive as discreet outsiders and pick up a feminine Arabic from their customers."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Reports two reporters who called the piece orientalist and said an Egyptian woman would have seen more."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Rejects that as essentialism: empathy is learned, above all by struggling with a language, which changed the sellers and him; speech counted for more than his race and sex."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Argues the label misses the tangle of who watches whom when all share a language."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Calls for a sense of identity built on language: what you speak shapes the self, and can be learned."
+    }
+  ],
+  "tone": "Personal and reflective, firm, lightly ironic toward the critics."
 }

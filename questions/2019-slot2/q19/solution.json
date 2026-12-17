@@ -1,8 +1,81 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "4132",
+  "ways": [
+    {
+      "name": "follow the pointing word and the answer",
+      "steps": [
+        "Sentence 1 opens on a pointing word for a representation, which needs 4's portrayal of clock-time in feminist writing: 4 then 1.",
+        "Sentence 3 reports a finding set against what is usually theorised; that mark needs the theory before it, and it answers 1's view of women's time as opposed to the clock: 1 then 3.",
+        "Sentence 2 states the article's thesis, and its men and women sum up 3's working fathers and mothers: 3 then 2.",
+        "Sentence 4 needs nothing before it and opens: 4, 1, 3, 2."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "try the near orders",
+      "steps": [
+        "Orders 1432, 1342 and 1324 fail: 1 opens on a pointing word with nothing to point to.",
+        "Orders 4312 and 4321 fail: 1's pointing word is cut from the portrayal in 4.",
+        "Order 3412 fails: 3's contrast with theory comes before any theory is stated.",
+        "Orders 2413 and 4213 fail: 2's pairs of times are summed up before they are named, or 2 cuts 1 from 4.",
+        "Order 4123 fails on no link: the thesis may come before the finding, as a claim before its case."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1324",
+      "why_wrong": "It opens on a pointing word with nothing before it."
+    },
+    {
+      "choice": "1342",
+      "why_wrong": "It opens on a pointing word with nothing before it."
+    },
+    {
+      "choice": "1432",
+      "why_wrong": "It opens on a pointing word with nothing before it."
+    },
+    {
+      "choice": "2413",
+      "why_wrong": "It opens by summing up pairs of times not yet named."
+    },
+    {
+      "choice": "3412",
+      "why_wrong": "The finding against theory comes before any theory is stated."
+    },
+    {
+      "choice": "4123",
+      "why_wrong": "No link fails; only the closer answer of 3 to 1 and the summing-up of 3 by 2 speak against it."
+    },
+    {
+      "choice": "4213",
+      "why_wrong": "Sentence 2 sits between 4 and the pointing word of 1 that needs 4."
+    },
+    {
+      "choice": "4312",
+      "why_wrong": "Sentence 3 cuts 1's pointing word from the portrayal in 4."
+    },
+    {
+      "choice": "4321",
+      "why_wrong": "Sentences 3 and 2 cut 1's pointing word from 4."
+    }
+  ],
+  "check": "Read 4, 1, 3, 2: view, its harm, a finding against it, the thesis that sums up; each link has what it needs before it.",
+  "sure": "not sure",
+  "doubt": "Rival 4123: once 4 and 1 set out the view, the article's thesis (2) may come before the finding that backs it (3), as a claim and then its evidence. The case for ours: 3's finding answers 1's view head on, and 2's men and women sum up 3's working fathers and mothers."
 }

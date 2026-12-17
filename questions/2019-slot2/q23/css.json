@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the author's critics would argue.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "The critics hold that an Egyptian woman would have seen more, so identity gives insight a foreign speaker of the language lacks."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The two reporters' remarks in paragraph 2.",
+  "ways": [
+    "carry their view one step",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Empathy is a key word of the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It echoes the author's call for an identity of language."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The critics do prefer an Egyptian writer."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

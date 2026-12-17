@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which statement would weaken the author's claim that cities are green.",
+  "kind": "strengthen-weaken",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      3,
+      4
+    ],
+    "in_our_words": "The green case rests on density: compactness cuts the land, energy and material each person uses."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "What the green claim rests on: density.",
+  "ways": [
+    "find the ground, then what denies it",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It hits the recycling the author praises."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It hits compactness, the very ground of the New York claim."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It seems to answer the savings on services of paragraph 4."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

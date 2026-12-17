@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on the idea of a balance of nature.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The idea of balance is not science; it is a case of teleology; the parts fit a designed whole; such a belief needs a divine purpose."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The pointing words that open sentences 4, 2 and 1.",
+  "ways": [
+    "follow the pointing words",
+    "try the near orders"
+  ],
+  "traps": [
+    {
+      "choice": "3142",
+      "why_tempting": "Balance and harmony are near in sense, so 1 can seem to follow 3."
+    },
+    {
+      "choice": "3412",
+      "why_tempting": "A divine purpose can seem to follow straight on teleology."
+    },
+    {
+      "choice": "4321",
+      "why_tempting": "Its opening pointing word can seem to name nature itself."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3142",
+      "closeness": "very near"
     }
   }
 }

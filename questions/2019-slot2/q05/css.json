@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which is not a reason the passage gives for cities being good places to live.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      5,
+      6
+    ],
+    "in_our_words": "Cities spare the forest by offering jobs, and they change the people who move there; suburbs and office towers are only where that change happens."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The turn EXCEPT, then the goods of the city in the last two paragraphs.",
+  "ways": [
+    "match each choice to a reason given",
+    "test the odd one"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is about the environment, not about living well, so it may look like no reason to live there."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "A cultural change may seem too grand to be a stated reason."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Paragraph 6 says cities offer more than jobs, which may seem to play jobs down."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

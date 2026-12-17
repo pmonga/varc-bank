@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which argument the scanning firms would be least likely to make for themselves.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "Saving sites, access from afar and free use are the firms' own case; a big company dressing itself in culture is the critics' charge."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The word LEAST, and whose voice each choice carries.",
+  "ways": [
+    "who says what",
+    "test choice 4 against the critics"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "So obviously the firms' case that a hurried reader may overthink it."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Like 1, plainly theirs."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Free use is not said in so many words, so one may doubt the firms would claim it."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

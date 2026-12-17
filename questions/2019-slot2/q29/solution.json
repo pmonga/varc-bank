@@ -1,8 +1,80 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "3421",
+  "ways": [
+    {
+      "name": "follow the pointing words",
+      "steps": [
+        "Sentence 4 opens on a pointing word for the idea of nature's balance named in 3: 3 then 4.",
+        "Sentence 2 opens on a pointing word for parts, which needs the component parts at the end of 4: 4 then 2.",
+        "Sentence 1 opens on a summing-up of a belief in harmony, which sums up 2's picture of parts fitted into a designed whole: 2 then 1.",
+        "Sentence 3 needs nothing before it and opens: 3, 4, 2, 1."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "try the near orders",
+      "steps": [
+        "Orders 4321, 4231 and 4213 fail: they open on a pointing word with nothing before it.",
+        "Orders 3241, 3214 and 2341 fail: 2's parts come before any parts are named.",
+        "Orders 3412 and 1342 fail: 1's summing-up of a belief in harmony comes before the designed whole it sums up, and 2's parts then follow a sentence that names none.",
+        "Order 3142 fails only if 1's summing-up must take 2's designed whole; read as pointing back to 3's balance, no link fails."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1342",
+      "why_wrong": "It opens on a summing-up with nothing to sum up."
+    },
+    {
+      "choice": "2341",
+      "why_wrong": "It opens on parts not yet named."
+    },
+    {
+      "choice": "3142",
+      "why_wrong": "The summing-up of 1 must take 3's bare balance as a belief in harmony, a looser fit than 2's designed whole."
+    },
+    {
+      "choice": "3214",
+      "why_wrong": "The parts of 2 come before any parts are named."
+    },
+    {
+      "choice": "3241",
+      "why_wrong": "The parts of 2 come before any parts are named."
+    },
+    {
+      "choice": "3412",
+      "why_wrong": "1 sums up a harmony not yet described, and 2's parts follow a sentence that names none."
+    },
+    {
+      "choice": "4213",
+      "why_wrong": "It opens on a pointing word with nothing before it."
+    },
+    {
+      "choice": "4231",
+      "why_wrong": "It opens on a pointing word with nothing before it."
+    },
+    {
+      "choice": "4321",
+      "why_wrong": "It opens on a pointing word with nothing before it."
+    }
+  ],
+  "check": "Read 3, 4, 2, 1: each pointing word has its thing just before it, and the close sums up the designed whole.",
+  "sure": "not sure",
+  "doubt": "Rival 3142: sentence 1's summing-up may point back to the balance of nature in 3 (balance being near to harmony); then 4's pointing word takes that belief, and 2's parts follow the parts named at the end of 4. The case for ours: harmony and a deity's purpose sum up 2's designed, well-ordered whole, a fuller fit than 3's bare balance."
 }

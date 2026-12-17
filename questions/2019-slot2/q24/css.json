@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which paraphrase keeps the sense of the sentence on the colonial state's turn to modernising.",
+  "kind": "meaning-in-context",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Holding the high ground but standing apart was not enough for a state heir to Enlightenment reason, so it set out to remake Indian society."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The phrase settle for, read as accept.",
+  "ways": [
+    "read the sentence in its place",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It keeps the sentence's own words."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The word cost invites a money reading."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Its line from a marginal position to modernising is close to the sentence."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

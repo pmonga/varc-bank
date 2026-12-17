@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read the key word",
+      "steps": [
+        "Endogenous change is change from within; the sentence says that model fails because change came as a force from outside.",
+        "So India's change was not organic but forced by colonial plans: choice 2."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-academic-vocabulary",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 1 makes a rule for all colonised lands and misreads logic as reasoning.",
+        "Choice 3 swaps inside and outside.",
+        "Choice 4 confuses endogenous with endogamous, a word about marriage.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-academic-vocabulary"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The line is about India's case, not a rule for every colony, and logic here means a model of change, not reasoning."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It turns it round: colonialism is the outside force."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Marriage within a group is another word altogether."
+    }
+  ],
+  "check": "Choice 2 restates the sentence plainly: not organic, but imposed.",
+  "sure": "sure",
   "doubt": null
 }

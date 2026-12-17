@@ -1,8 +1,85 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "4231",
+  "ways": [
+    {
+      "name": "fix the two pairs, then join them",
+      "steps": [
+        "Sentence 2 glosses its economy as treating objects as alike, a restating of what 4 sets out as the meaning of categorizing: 4 then 2.",
+        "Sentence 1 is a case (living things) of the general claim of 3 (what the senses take in has structure): 3 then 1.",
+        "No link joins 2 to 3, so that pair is not fixed and the two blocks could swap.",
+        "Ours puts the definition first, then why we treat things as alike, then why the world lets us, with its case: 4, 2, 3, 1."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "try the near orders",
+      "steps": [
+        "Orders 2431, 2341 and 2314 fail: 2's restating gloss comes before what it restates.",
+        "Orders 4321 and 4312 fail: 2 is cut off from the definition it restates.",
+        "Order 3421 fails: the case of 1 is cut off from its claim in 3.",
+        "Orders 4213, 1423 and 4123 fail: the case of 1 comes before the claim it is a case of.",
+        "None of the nine survives; the swap of the two blocks, 3142, is not a one-move order and fails on no link."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1423",
+      "why_wrong": "It opens on a case before any claim it could be a case of."
+    },
+    {
+      "choice": "2314",
+      "why_wrong": "The gloss comes before the definition, and the case is split from the definition's pair."
+    },
+    {
+      "choice": "2341",
+      "why_wrong": "The gloss comes first, and the case of 1 is cut from its claim."
+    },
+    {
+      "choice": "2431",
+      "why_wrong": "The gloss in 2 comes before the definition it restates."
+    },
+    {
+      "choice": "3142",
+      "why_wrong": "No link fails; it only puts the structure of the world before the topic of categorizing is named."
+    },
+    {
+      "choice": "3421",
+      "why_wrong": "The case of 1 is cut off from its claim in 3."
+    },
+    {
+      "choice": "4123",
+      "why_wrong": "The case of 1 comes before the general claim of 3."
+    },
+    {
+      "choice": "4213",
+      "why_wrong": "The case of 1 comes before its general claim."
+    },
+    {
+      "choice": "4312",
+      "why_wrong": "Sentence 2 closes far from the definition it restates, after a case it has nothing to do with."
+    },
+    {
+      "choice": "4321",
+      "why_wrong": "Sentence 3 cuts 2's gloss from the definition, and 1's case follows 2, not its claim."
+    }
+  ],
+  "check": "Read 4, 2, 3, 1: definition, its restating gloss, the general claim of structure, and its case; both fixed pairs sit together.",
+  "sure": "not sure",
+  "doubt": "Rival 3142: the two pairs (4 with 2, 3 with 1) are fixed, but nothing links 2 to 3, so the pairs may swap; a reader may open on the structured input of the senses and its case, then define categorizing and give the economy. The case for ours: the paragraph is about categorizing, and the definition leads into why we treat things as alike and why the world makes that work."
 }

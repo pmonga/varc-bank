@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "his own words",
+      "steps": [
+        "Paragraph 2: he is uneasy with the deal between the nonprofit and the firm, calls it the firm promoting itself for ads and traffic, and wants the scans on museum or school sites.",
+        "That is a critic of a nonprofit tied to a commercial platform to spread the images: choice 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 2: he does not look down on lay viewers; his worry is where the scans live.",
+        "Choice 4: he does not oppose the technology itself.",
+        "Choice 1: commercial use of the images is the copyright issue raised by others; his worry is the firm's promotion.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Commercial use of the images is the copyright worry, which the passage gives as another issue, for other scholars."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Nothing shows him against lay viewers; a museum's site serves them too."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "He opposes the arrangement, not scanning or digital tools."
+    }
+  ],
+  "check": "Choice 3 names both partners and his objection to their tie, which is what paragraph 2 gives.",
+  "sure": "sure",
   "doubt": null
 }

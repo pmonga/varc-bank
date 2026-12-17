@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The best summary of a passage on groups that span more than one social movement.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Movements struggle to draw supporters from allied causes; groups with mixed identities are key to drawing them and recruit more."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The second sentence, which names what hybrid groups do.",
+  "ways": [
+    "find the core",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is the opening sentence."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is stated almost as written."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Anti-war is the movement studied."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

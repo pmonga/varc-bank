@@ -1,6 +1,49 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Governments moving civil servants out of capital cities, and whether the move pays.",
+  "kind_of_writing": "A magazine analysis of a policy trend.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Names the trend, from building new capitals to moving offices piece by piece, and why better links make it possible."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Lists the benefits its backers promise, some of them rosy."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Narrows to three plain aims and warns that they are not always met."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Takes the first aim (better lives), with a British case and high losses of staff, and the second (saving money)."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Takes the third aim (evening out regions), with second-tier cities and an American health agency as the case."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "States the dilemma between small poor towns and bigger, better-equipped cities."
+    },
+    {
+      "paragraphs": [
+        7
+      ],
+      "what_it_does": "Adds a further objection: officials far from the press grow more corrupt."
+    }
+  ],
+  "tone": "Measured and somewhat sceptical, wry at the larger promises."
 }

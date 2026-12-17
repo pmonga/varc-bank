@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find the core",
+      "steps": [
+        "The passage: movements struggle to draw supporters from allied causes; groups with hybrid identities are vital to drawing them; studies show they recruit more.",
+        "Choice 2: hybrid groups can draw people of different leanings, the core claim."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "Choice 1 is only the problem.",
+        "Choice 3 is only one finding.",
+        "Choice 4 turns the finding: the draw is people from other movements.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Only the problem, not the answer the passage gives."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "One study's detail, not the essence."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It reverses the finding: hybrid groups draw people who worked in other movements."
+    }
+  ],
+  "check": "Choice 2 holds the claim that the study then backs.",
+  "sure": "sure",
   "doubt": null
 }

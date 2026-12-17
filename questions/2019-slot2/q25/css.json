@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which statement would not support the passage's arguments.",
+  "kind": "strengthen-weaken",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "The policy turned because a state heir to Enlightenment reason could not stay marginal; resistance came after, against its measures."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The turn EXCEPT, then the order of cause and resistance in paragraph 1.",
+  "ways": [
+    "test the cause",
+    "match the others"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Throughout the history of conquest goes wider than India."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Its therefore joins claims the passage keeps in different paragraphs."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It says capitalism was introduced, where the passage speaks of a stunted form."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

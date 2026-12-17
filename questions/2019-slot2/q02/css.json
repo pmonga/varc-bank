@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why the author brings in the Brazilian city.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "The city is offered as the answer to forest loss: jobs in town keep people from clearing the jungle."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "What the city is said to answer, in paragraph 5.",
+  "ways": [
+    "read the paragraph's job",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It is the point of the paragraph just before."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Jobs are named in the very paragraph."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "People moving to town to make goods reads like a story of labour supply."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

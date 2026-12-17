@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which reason for relocation falling short the author does not give.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      4,
+      6,
+      7
+    ],
+    "in_our_words": "Moving fails through loss of staff, trouble drawing skilled people to small towns, and more corruption; pollution at the new sites is not said."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The turn EXCEPT, then the failings in paragraphs 4, 6 and 7.",
+  "ways": [
+    "find each failing, then the one not given",
+    "test choice 1"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It is told as one horn of a dilemma, not as a failure, so a reader may not count it."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Corruption comes as what others contend, so a reader may doubt the author gives it."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The losses are told under the first aim, which may seem a different topic."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

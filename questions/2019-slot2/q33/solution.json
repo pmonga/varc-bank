@@ -1,8 +1,58 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "3",
+  "ways": [
+    {
+      "name": "build the four, find the one left",
+      "steps": [
+        "Sentence 1 sets the aim: an old philosopher's call to know oneself.",
+        "Sentence 4 says plain brooding is not the way to that self-knowledge.",
+        "Sentence 2 offers a way (speaking of oneself in the third person, as an ancient general did), and 5's small change points back to 2's method.",
+        "Sentence 3, on research tying brooding to poor choices and depression, turns to harm to health, away from how to know oneself; 2's opening pointing word has no clear thing in either reading, so it decides nothing: 3 is out."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test 1 as the odd one",
+      "steps": [
+        "Without 1, the run 4, 3, 2, 5 holds, and 2's pointing word could take 3's research.",
+        "But 4's self-realization and its word simple ask for the aim of 1 before them, so 1 stays and 3 goes."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Sets the aim that 4 and 2 answer."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The method that 5 then explains."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The claim about brooding that the method answers."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "Points back to 2's method and says why it works."
+    }
+  ],
+  "check": "Read 1, 4, 2, 5: aim, a wrong way, a right way, why it works; 3 sits outside that line.",
+  "sure": "not sure",
+  "doubt": "Rival 1: without the opener on knowing oneself, 4, 3, 2, 5 also runs well, and sentence 2's opening pointing word can take the research of 3 as the thing that suggests the method. The case for 3: the four are on how to know oneself, 3 turns to harm to health, and 4's self-realization and its word simple call back to the aim that 1 sets."
 }
