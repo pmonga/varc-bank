@@ -3,13 +3,14 @@
  * file starts as a process group of its own and stops by its saved id. Every question here is made up; the layout is the source's.
  * The reading rules are the real ones, from config/pastpapers.json; only the base address is the made-up site's.
  */
-import { spawn, spawnSync } from "node:child_process";
-import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
+import { execFileSync, spawn, spawnSync } from "node:child_process";
+import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { connect } from "node:net";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
-import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { insideGitTree, loadConfig, mayWrite, paperAddress, run, type Config, type Options, type World } from "../scripts/pastpapers/fetch.js";
+import { afterAll, afterEach, beforeAll, describe, expect, it } from "vitest";
+import { chooseLinks, insideGitTree, loadConfig, mayWrite, paperAddress, run, runKeys, type Config, type KeyOptions, type KeySource, type Options, type World } from "../scripts/pastpapers/fetch.js";
+import { Q, SLOT, YEAR, edit, fresh, solved } from "./bank_made_up.js";
 import { allowed, parseRobots } from "../scripts/pastpapers/robots.js";
 
 const REPO = resolve(import.meta.dirname, "..");
@@ -350,11 +351,15 @@ describe("the program that fetches past papers, on made-up pages", () => {
 
   it("no line of the repo holds a real paper's address, but past_papers/ may; the source's base address is in config/ only", () => {
     const host = new URL(REAL.sources[NAME].base).host;
-    const lines = (repo: string): { host: string[]; papers: string[] } => {
+    const lines = (repo: string, h = host): { host: string[]; papers: string[] } => {
       const grep = (args: string[]): string[] => spawnSync("git", ["grep", "-n", "--untracked", ...args, "--", ".", ":(exclude)past_papers"], { cwd: repo, encoding: "utf8" }).stdout.split("\n").filter(Boolean);
-      return { host: grep(["-F", host]).map((l) => l.split(":")[0]), papers: grep(["-E", "https?://[^ \"]*/cat-[0-9]{4}-(slot|shift)-[0-9]"]) };
+      return { host: [...new Set(grep(["-F", h]).map((l) => l.split(":")[0]))], papers: grep(["-E", "https?://[^ \"]*/cat-[0-9]{4}-(slot|shift)-[0-9]"]) };
     };
     expect(lines(REPO)).toEqual({ host: ["config/pastpapers.json"], papers: [] });
+    // the key source's host too (note 0023): set, and in config/ only
+    const keyHosts = Object.values(REAL.key_sources ?? {}).map((k) => new URL(k.base).host);
+    expect(keyHosts.length).toBeGreaterThan(0);
+    for (const h of keyHosts) expect(lines(REPO, h).host, h).toEqual(["config/pastpapers.json"]);
     // a made-up bank: a paper's address inside past_papers/ passes; the same address in any other file fails
     const g = mkdtempSync(join(tmpdir(), "atp-test-"));
     expect(spawnSync("git", ["init", "-q", g]).status).toBe(0);
@@ -368,5 +373,254 @@ describe("the program that fetches past papers, on made-up pages", () => {
     writeFileSync(join(g, "past_papers.md"), `see ${address}\n`);
     expect(lines(g).host.sort()).toEqual(["notes/a.md", "past_papers.md"]);
     expect(lines(g).papers).toHaveLength(2);
+  });
+});
+
+// ---- the second source, for the key (note 0023): made fit for a section's pages, held to solved papers, on the made-up site ----
+
+const KNAME = Object.keys(REAL.key_sources ?? {})[0];
+const KINDEX = "/made-up-papers/";
+const kpath = (y: number, s: number, part = "varc"): string => `${KINDEX}cat-${y}-slot-${s}-${part}/`;
+/** A made-up list of papers: for each paper of 2098 and 2099 (two slots), one link of the section, and the links the rule must leave out
+ * (another section, a single question, a solution, a PDF, a video, another host). `more` adds links. */
+const kindex = (more = "", skip: string[] = []): string => `<!doctype html><html><body><h1>Made-up list of papers</h1><ul>
+${[2098, 2099].flatMap((y) => [1, 2].map((s) => [
+    skip.includes(`${y}-${s}`) ? "" : `<li><a href="${kpath(y, s)}">CAT ${y} Slot ${s} VARC</a></li>`,
+    `<li><a href="${kpath(y, s, "quant")}">CAT ${y} Slot ${s} Quant</a></li>`,
+    `<li><a href="${kpath(y, s, "dilr")}">CAT ${y} Slot ${s} DILR</a></li>`,
+    `<li><a href="${kpath(y, s)}question-1/">CAT ${y} Slot ${s} VARC Question 1</a></li>`,
+    `<li><a href="${kpath(y, s, "varc-solutions")}">CAT ${y} Slot ${s} VARC Solutions</a></li>`,
+    `<li><a href="/files/cat-${y}-slot-${s}-varc.pdf">CAT ${y} Slot ${s} VARC PDF</a></li>`,
+    `<li><a href="${kpath(y, s, "varc-video")}">CAT ${y} Slot ${s} VARC video</a></li>`,
+    `<li><a href="https://elsewhere.example${kpath(y, s)}">CAT ${y} Slot ${s} VARC</a></li>`,
+  ].join("\n"))).join("\n")}${more}</ul></body></html>`;
+const KPAGE = "<!doctype html><html><body><h1>Made-up section page</h1><p>Made-up question and its made-up answer.</p></body></html>";
+const kroutes = (more: Record<string, object> = {}, index = kindex()): Record<string, object> => ({
+  "/robots.txt": ROBOTS_OK, [KINDEX]: { body: index },
+  ...Object.fromEntries([2098, 2099].flatMap((y) => [1, 2].map((s) => [kpath(y, s), { body: KPAGE }]))), ...more,
+});
+const kconfig = (over: Partial<KeySource> = {}, top: Partial<Config> = {}): Config => ({ ...REAL, ...top, key_sources: { [KNAME]: {
+  ...REAL.key_sources[KNAME], base: `http://127.0.0.1:${site.port}`, index: KINDEX, years: [2098, 2099], slots: { default: 2 }, ...over } } });
+const kpaths = (): string[] => requests().map((r) => r.path);
+
+describe("the key program (note 0023), on the made-up site", () => {
+  const made: string[] = [];
+  const temp = (): string => { const d = mkdtempSync(join(tmpdir(), "varc-0023-test-")); made.push(d); return d; };
+  afterEach(() => { for (const d of made.splice(0)) rmSync(d, { recursive: true, force: true }); });
+  const git = (root: string, ...args: string[]): string => execFileSync("git", args, { cwd: root, encoding: "utf8" });
+  /** A made-up bank in git (its made-up name set in that repo only), with 2099 slot 1 built, and solved if asked; committed if asked. */
+  const bank = (o: { solve?: boolean; commit?: boolean } = {}): string => {
+    const root = o.solve === false ? fresh() : solved();
+    made.push(root);
+    git(root, "init", "-q"); git(root, "config", "user.name", "made-up tester"); git(root, "config", "user.email", "made-up"); git(root, "config", "commit.gpgsign", "false");
+    if (o.commit !== false) { git(root, "add", "-A"); git(root, "commit", "-q", "-m", "made-up commit"); }
+    return root;
+  };
+  const kopts = (o: Partial<KeyOptions> = {}): KeyOptions => ({ source: KNAME, out: join(temp(), "raw-keys"), dry: true, contact: CONTACT, papers: null, ...o });
+  const ONE = `${YEAR}-${SLOT}`;
+  const keptHeaderFiles = (dir: string): string[] => files(dir).filter((f) => f.endsWith(".json") && !["dry-run.json", "inventory.json"].includes(f));
+
+  it("the rule picks each paper's section page by its link's words, and leaves out another section, a question, a solution, a PDF, a video, another host", () => {
+    const base = "http://made-up.invalid";
+    const s = { ...REAL.key_sources[KNAME], base, index: KINDEX, years: [2098, 2099] as [number, number], slots: { default: 2 } };
+    const got = chooseLinks(kindex(), base + KINDEX, s);
+    expect(got.map((p) => [p.year, p.slot, p.links])).toEqual([2098, 2099].flatMap((y) => [1, 2].map((sl) => [y, sl, [base + kpath(y, sl)]])));
+    // the settings: the one source named in the note, its folder, not official, 80 requests, two pages a paper, 24 papers
+    const real = REAL.key_sources[KNAME];
+    expect(real).toMatchObject({ index: "/CAT-question-paper/", years: [2017, 2025], folder: "past_papers/raw-keys", key_official: false, most_requests: 80, pages_a_paper_most: 2 });
+    expect(real.not_open).toEqual(REAL.sources[NAME].not_open);
+    expect(chooseLinks("", real.base + real.index, real)).toHaveLength(24);
+  });
+
+  it("(a) robots.txt first, every run; a robots.txt that disallows the list stops the run, nothing more fetched", async () => {
+    routes(kroutes()); clearRequests();
+    const o = kopts();
+    expect((await runKeys(o, world(), kconfig())).code).toBe(0);
+    expect((await runKeys(o, world(), kconfig())).code).toBe(0);
+    expect(kpaths()).toEqual(["/robots.txt", KINDEX, "/robots.txt"]);
+    routes(kroutes({ "/robots.txt": { body: `User-agent: *\nDisallow: ${KINDEX}\n`, type: "text/plain" } })); clearRequests();
+    const r = await runKeys(kopts(), world(), kconfig());
+    expect(r.code).toBe(3);
+    expect(r.message).toMatch(/disallows the index/);
+    expect(kpaths()).toEqual(["/robots.txt"]);
+    // a chosen page disallowed: the run stops after the list, before any page
+    routes(kroutes({ "/robots.txt": { body: `User-agent: *\nDisallow: ${kpath(2098, 2)}\n`, type: "text/plain" } })); clearRequests();
+    const r2 = await runKeys(kopts({ dry: false, papers: [ONE] }), world(), kconfig(), bank());
+    expect(r2.code).toBe(3);
+    expect(r2.message).toMatch(/robots\.txt disallows the pages of 1 of the 4 papers \(2098 slot 2\)/);
+    expect(kpaths()).toEqual(["/robots.txt", KINDEX]);
+  });
+
+  it("(b) one request at a time, with the wait between them, or the site's Crawl-delay if longer", async () => {
+    const root = bank();
+    routes(kroutes()); clearRequests();
+    const w = world();
+    expect((await runKeys(kopts({ dry: false, papers: [ONE] }), w, kconfig(), root)).code).toBe(0);
+    expect(kpaths()).toEqual(["/robots.txt", KINDEX, kpath(YEAR, SLOT)]);
+    expect(w.sleeps).toEqual([5000, 5000]);
+    routes(kroutes({ "/robots.txt": { body: "User-agent: ATP-pastpapers\nCrawl-delay: 9\n", type: "text/plain" } })); clearRequests();
+    const w2 = world();
+    expect((await runKeys(kopts({ dry: false, papers: [ONE] }), w2, kconfig(), root)).code).toBe(0);
+    expect(w2.sleeps).toEqual([9000, 9000]);
+  });
+
+  it("(c) no cookie sent on the next request; none kept in the headers kept", async () => {
+    routes(kroutes({ [kpath(YEAR, SLOT)]: { body: KPAGE, headers: { "Set-Cookie": "csrftoken=made-up-cookie-value; Path=/" } } })); clearRequests();
+    const o = kopts({ dry: false, papers: [ONE] });
+    expect((await runKeys(o, world(), kconfig(), bank())).code).toBe(0);
+    const seen = requests();
+    expect(seen).toHaveLength(3);
+    for (const x of seen) { expect(x.cookie).toBeNull(); expect(x.agent).toMatch(/^ATP-pastpapers\/1\.0 .*made-up contact for tests/); }
+    const kept = keptHeaderFiles(o.out);
+    expect(kept).toHaveLength(3);
+    for (const f of kept) expect(readFileSync(join(o.out, f), "utf8"), f).not.toMatch(/set-cookie|made-up-cookie-value|sessionid/i);
+  });
+
+  it("(d) a 429 stops the run: nothing after it fetched, nothing retried", async () => {
+    // the paper's section on two pages; the first answers 429
+    const two = `<li><a href="${kpath(YEAR, SLOT, "varc-part-two")}">CAT ${YEAR} Slot ${SLOT} VARC part two</a></li>`;
+    routes(kroutes({ [kpath(YEAR, SLOT)]: { status: 429, body: "slow down" }, [kpath(YEAR, SLOT, "varc-part-two")]: { body: KPAGE } }, kindex(two))); clearRequests();
+    const o = kopts({ dry: false, papers: [ONE] });
+    const r = await runKeys(o, world(), kconfig(), bank());
+    expect(r.code).toBe(4);
+    expect(r.message).toMatch(/429/);
+    expect(kpaths()).toEqual(["/robots.txt", KINDEX, kpath(YEAR, SLOT)]);
+    expect(json(join(o.out, "inventory.json")).rows.map((x: any) => [x.page, x.why])).toEqual([[1, "429"], [2, "not reached"]]);
+    // robots.txt itself answering 429: nothing more
+    routes(kroutes({ "/robots.txt": { status: 429 } })); clearRequests();
+    expect((await runKeys(kopts(), world(), kconfig())).code).toBe(4);
+    expect(kpaths()).toEqual(["/robots.txt"]);
+  });
+
+  it("(e) a run of 403s stops the run; a 403 for the list stops it too", async () => {
+    const two = `<li><a href="${kpath(YEAR, SLOT, "varc-part-two")}">CAT ${YEAR} Slot ${SLOT} VARC part two</a></li>`;
+    routes(kroutes({ [kpath(YEAR, SLOT)]: { status: 403 }, [kpath(YEAR, SLOT, "varc-part-two")]: { status: 403 } }, kindex(two))); clearRequests();
+    const r = await runKeys(kopts({ dry: false, papers: [ONE] }), world(), kconfig({}, { forbidden_in_a_row: 2 }), bank());
+    expect(r.code).toBe(4);
+    expect(r.message).toMatch(/refused 2 requests in a row \(403\)/);
+    routes(kroutes({ [KINDEX]: { status: 403 } })); clearRequests();
+    const r2 = await runKeys(kopts(), world(), kconfig());
+    expect(r2.code).toBe(3);
+    expect(kpaths()).toEqual(["/robots.txt", KINDEX]);
+  });
+
+  it("(f) a page that asks for a sign-in is not open: skipped, counted, the sign-in page never fetched; a list that asks for one stops the run", async () => {
+    const two = `<li><a href="${kpath(YEAR, SLOT, "varc-part-two")}">CAT ${YEAR} Slot ${SLOT} VARC part two</a></li>`;
+    // the first page sends to a sign-in address; the second is a sign-in form, sent with no html type
+    routes(kroutes({ [kpath(YEAR, SLOT)]: { status: 302, headers: { location: "/login/?next=/x" } }, "/login/?next=/x": { file: "signin.html" },
+      [kpath(YEAR, SLOT, "varc-part-two")]: { file: "signin.html", type: "application/octet-stream" } }, kindex(two))); clearRequests();
+    const o = kopts({ dry: false, papers: [ONE] });
+    expect((await runKeys(o, world(), kconfig(), bank())).code).toBe(0);
+    expect(kpaths()).not.toContain("/login/?next=/x");
+    expect(json(join(o.out, "inventory.json"))).toMatchObject({ got: 0, rows: [{ page: 1, got: "not got", why: "not open" }, { page: 2, got: "not got", why: "not open" }] });
+    routes(kroutes({ [KINDEX]: { file: "signin.html" } })); clearRequests();
+    const r = await runKeys(kopts(), world(), kconfig());
+    expect(r.code).toBe(3);
+    expect(r.message).toMatch(/asks for a sign-in/);
+    expect(kpaths()).toEqual(["/robots.txt", KINDEX]);
+  });
+
+  it("(g) a redirect to an address off the list is not followed: another paper's page, or another host", async () => {
+    const two = `<li><a href="${kpath(YEAR, SLOT, "varc-part-two")}">CAT ${YEAR} Slot ${SLOT} VARC part two</a></li>`;
+    routes(kroutes({ [kpath(YEAR, SLOT)]: { status: 302, headers: { location: kpath(2098, 1) } },
+      [kpath(YEAR, SLOT, "varc-part-two")]: { status: 301, headers: { location: "https://elsewhere.example/x" } } }, kindex(two))); clearRequests();
+    const o = kopts({ dry: false, papers: [ONE] });
+    expect((await runKeys(o, world(), kconfig(), bank())).code).toBe(0);
+    expect(kpaths()).toEqual(["/robots.txt", KINDEX, kpath(YEAR, SLOT), kpath(YEAR, SLOT, "varc-part-two")]);
+    expect(json(join(o.out, "inventory.json")).rows.map((x: any) => x.why)).toEqual(["off the list", "off the list"]);
+    // an index set on another host than the base: refused before any request
+    clearRequests();
+    const r = await runKeys(kopts(), world(), kconfig({ index: "http://127.0.0.1:1/made-up-papers/" }));
+    expect(r.code).toBe(2);
+    expect(requests()).toEqual([]);
+  });
+
+  it("(h) most_requests holds across runs", async () => {
+    routes(kroutes()); clearRequests();
+    const o = kopts(), cfg = kconfig({ most_requests: 3 });
+    expect((await runKeys(o, world(), cfg)).code).toBe(0);   // robots.txt, the list: 2
+    expect((await runKeys(o, world(), cfg)).code).toBe(0);   // robots.txt: 3
+    const r = await runKeys(o, world(), cfg);
+    expect(r.code).toBe(4);
+    expect(r.message).toMatch(/the most requests allowed \(3, every run counted\)/);
+    expect(kpaths()).toEqual(["/robots.txt", KINDEX, "/robots.txt"]);
+  });
+
+  it("(i) the dry run: robots.txt and the list, two requests at most, no paper's page; a second dry run does not fetch the list again", async () => {
+    routes(kroutes()); clearRequests();
+    const o = kopts(), w = world();
+    const r = await runKeys(o, w, kconfig());
+    expect(r.code, r.message).toBe(0);
+    expect(kpaths()).toEqual(["/robots.txt", KINDEX]);
+    const d = json(join(o.out, "dry-run.json"));
+    expect(d.papers.map((p: any) => [p.year, p.slot, p.found])).toEqual([[2098, 1, 1], [2098, 2, 1], [2099, 1, 1], [2099, 2, 1]]);
+    expect(d).toMatchObject({ to_fetch: 0, named: [], requests_so_far: 2 });
+    clearRequests();
+    expect((await runKeys(o, world(), kconfig())).code).toBe(0);
+    expect(kpaths()).toEqual(["/robots.txt"]);
+    // a dry run with a solved paper named counts its page, and still fetches none
+    clearRequests();
+    expect((await runKeys({ ...o, papers: [ONE] }, world(), kconfig(), bank())).code).toBe(0);
+    expect(kpaths()).toEqual(["/robots.txt"]);
+    expect(json(join(o.out, "dry-run.json"))).toMatchObject({ to_fetch: 1, named: [ONE] });
+  });
+
+  it("(j, rule 5) a paper's section on up to pages_a_paper_most pages: two are fetched; none, or more than the most, stops the run before any page", async () => {
+    const extra = (n: number): string => Array.from({ length: n }, (_, i) => `<li><a href="${kpath(YEAR, SLOT, `varc-part-${i + 2}`)}">CAT ${YEAR} Slot ${SLOT} VARC part ${i + 2}</a></li>`).join("");
+    const root = bank();
+    routes(kroutes({ [kpath(YEAR, SLOT, "varc-part-2")]: { body: KPAGE } }, kindex(extra(1)))); clearRequests();
+    const o = kopts({ dry: false, papers: [ONE] });
+    const r = await runKeys(o, world(), kconfig(), root);
+    expect(r.code, r.message).toBe(0);
+    expect(kpaths()).toEqual(["/robots.txt", KINDEX, kpath(YEAR, SLOT), kpath(YEAR, SLOT, "varc-part-2")]);
+    expect(json(join(o.out, "inventory.json"))).toMatchObject({ got: 2, rows: [{ year: YEAR, slot: SLOT, page: 1, got: "got" }, { year: YEAR, slot: SLOT, page: 2, got: "got" }] });
+    // three links for a paper: stopped after the list; the dry run's file lists what was found
+    routes(kroutes({}, kindex(extra(2)))); clearRequests();
+    const o3 = kopts({ dry: false, papers: [ONE] });
+    const r3 = await runKeys(o3, world(), kconfig(), root);
+    expect(r3.code).toBe(3);
+    expect(r3.message).toMatch(/not 1 to 2 links of the section a paper \(2099 slot 1: 3\)/);
+    expect(kpaths()).toEqual(["/robots.txt", KINDEX]);
+    expect(json(join(o3.out, "dry-run.json")).papers.map((p: any) => p.found)).toEqual([1, 1, 3, 1]);
+    // no link for a paper: the same
+    routes(kroutes({}, kindex("", ["2098-2"]))); clearRequests();
+    const o0 = kopts();
+    const r0 = await runKeys(o0, world(), kconfig());
+    expect(r0.code).toBe(3);
+    expect(r0.message).toMatch(/\(2098 slot 2: 0\)/);
+    expect(json(join(o0.out, "dry-run.json")).papers.map((p: any) => p.found)).toEqual([1, 0, 1, 1]);
+  });
+
+  it("(j, rule 6) a page is fetched only for a named paper whose solve is committed; any other is refused before any request", async () => {
+    routes(kroutes()); clearRequests();
+    // without --papers, a run that is not dry fetches nothing at all
+    expect((await runKeys(kopts({ dry: false }), world(), kconfig(), bank())).code).toBe(2);
+    // not built (2098 slot 1), built but not solved, solved but not committed, solved and changed after the commit: refused
+    const notSolved = bank({ solve: false }), notCommitted = bank({ commit: false }), changed = bank();
+    edit(Q(changed, 2, "solution.json"), (x) => { x.check = "a made-up change left out of git"; });
+    const cases: [string, string, RegExp][] = [
+      [bank(), "2098-1", /2098 slot 1 is not built/],
+      [notSolved, ONE, /is not solved/],
+      [notCommitted, ONE, /is not committed/],
+      [changed, ONE, /is not committed/],
+      [bank(), "2030-1", /not a paper of this source/],
+    ];
+    for (const [root, paper, why] of cases) {
+      for (const dry of [false, true]) {
+        const o = kopts({ dry, papers: [paper] });
+        const r = await runKeys(o, world(), kconfig(), root);
+        expect(r.code, `${paper} ${dry}`).toBe(2);
+        expect(r.message).toMatch(why);
+        expect(existsSync(o.out)).toBe(false);
+      }
+    }
+    // one good paper named beside a refused one: the whole run refused
+    expect((await runKeys(kopts({ dry: false, papers: [ONE, "2098-1"] }), world(), kconfig(), bank())).code).toBe(2);
+    expect(requests()).toEqual([]);
+    // solved and committed: only its own page fetched, no other paper's
+    const o = kopts({ dry: false, papers: [ONE] });
+    expect((await runKeys(o, world(), kconfig(), bank())).code).toBe(0);
+    expect(kpaths()).toEqual(["/robots.txt", KINDEX, kpath(YEAR, SLOT)]);
+    expect(json(join(o.out, "inventory.json")).rows).toHaveLength(1);
   });
 });

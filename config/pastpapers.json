@@ -1,5 +1,5 @@
 {
-  "_about": "The program that reads past CAT papers (scripts/pastpapers/fetch.ts). Read by that program, and by its check (scripts/pastpapers/check.ts), which looks at `site_solution` only to prove none of it is in what was read. The contact in the user agent is never here: it is given on the box, ATP_PASTPAPERS_CONTACT. This bank has no key source set: none is fetched until the owner allows one.",
+  "_about": "The program that reads past CAT papers (scripts/pastpapers/fetch.ts). Read by that program, and by its check (scripts/pastpapers/check.ts), which looks at `site_solution` only to prove none of it is in what was read. The contact in the user agent is never here: it is given on the box, ATP_PASTPAPERS_CONTACT. `key_sources` (the owner, 17 Dec 2026; note 0023): the one second site allowed for the key. Only its robots.txt, its list of papers (`index`) and the VARC page or pages of a solved, committed paper are ever fetched (`--papers`); they are kept in `folder`, which git ignores, and never committed. `most_requests` 80, every run counted: about one robots.txt a run for up to 24 runs, the list once, and up to two pages for each of the 24 papers (24 + 1 + 48 = 73), with a little room and no more.",
   "wait_seconds": 5,
   "user_agent": "ATP-pastpapers/1.0 (CAT test-prep research, one page at a time; contact: {contact})",
   "forbidden_in_a_row": 3,
@@ -68,6 +68,51 @@
         ".expl-btn",
         "[data-yt-code]"
       ],
+      "not_open": {
+        "status": [
+          401,
+          402,
+          407
+        ],
+        "paths": [
+          "/login",
+          "/users/login",
+          "/signin",
+          "/payment",
+          "/pay/"
+        ],
+        "marks": [
+          "form[action*='login']",
+          "form[action*='signin']",
+          ".paywall"
+        ]
+      }
+    }
+  },
+  "key_sources": {
+    "2iim": {
+      "base": "https://online.2iim.com",
+      "index": "/CAT-question-paper/",
+      "years": [
+        2017,
+        2025
+      ],
+      "slots": {
+        "2017": 2,
+        "2018": 2,
+        "2019": 2,
+        "default": 3
+      },
+      "choose": {
+        "year": "\\b(20\\d\\d)\\b",
+        "slot": "\\b(?:slot|shift)\\s*([1-3])\\b",
+        "section": "\\b(?:varc|verbal|reading comprehension)\\b",
+        "not": "\\b(?:quant|qa|quantitative|dilr|lrdi|lr|di|logical|data interpretation|question\\s*\\d+|q\\s*\\d+|solutions?|explanations?|answer key|pdf|video|videos|youtube|download)\\b"
+      },
+      "folder": "past_papers/raw-keys",
+      "key_official": false,
+      "most_requests": 80,
+      "pages_a_paper_most": 2,
       "not_open": {
         "status": [
           401,
