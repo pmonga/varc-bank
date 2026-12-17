@@ -1,5 +1,22 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 02:05 IST, round 68.
+
+- **Head of `main` last reviewed:** `7b71a57` (0082, the made-up test stems reworded). **Sound.**
+  - Diff from `a467259`: `tests/bank_made_up.ts`, `tests/keys_made_up.ts`, `tests/keys.test.ts` (6 string lines: the order and odd-one stems, and the wrapped copy) + one BANK_STATUS line. No script, config, record, past_papers, study, package or protected change. check-copy unchanged. No .skip/.only/.todo. Stems still made up; word counts kept so the pinned hash holds (report).
+  - Ran in my copy on `7b71a57`: types 0; 227 tests (same as before); check.ts 0; `scripts/pastpapers/check-copy.ts` 0 (trivially: no raw-keys on my box; the agent's copy: 1 -> 0, report); `scripts/bank/check-records.ts --solved --paper <y>-<s>` 0 for all 24 papers.
+  - Paths for my checks: check-copy is `scripts/pastpapers/check-copy.ts`; check-records takes `--paper 2025-1` (not a positional).
+- **Queue (round 68):** 0083 (running since 01:57 IST: 2017-2 key read into records and compared), 0084 (2017-1 differs), 0085 (2017-2 differs), 0086 (the lists proposal), 0087 (`docs/For_the_reader.md`).
+- **On 0083, 0084:** as 0071/0072 and 0075 (count: `node ~/scratch-varc/r33/count.js ~/dev/varc-bank`; read 0084's 5 answer first with `~/scratch-varc/r48/showp.sh <bank> <paper> <q>`). Check 2017-2 not sure ones against the key. **On 0085:** same, for the 2017-2 differs.
+- **On 0086:** diff only `scripts/bank/lists.ts`, tests, `study/` (3 new md + counts.json), BANK_STATUS; no questions/passages/checks/past_papers change; skills.md/knowledge.md unchanged; tests rise; `lists.ts --check` 0; counts.json numbers only (kinds sum 642: my count before 0084/0085 fact-stated 118, inference 112, summary 66, order 63, main-idea 49, odd 48, strengthen-weaken 41, purpose 40, meaning 37, author-agrees 34, place 27, tone 4, assumption 3); eight-words search over study/. Then the proposal to `for-owner.md` "Taken in" for the planning chat to decide (step 5 is theirs).
+- **On 0087:** diff only docs/For_the_reader.md, test(s), BANK_STATUS; page says "validated" may be shown as settled, "solved" not; key not official; re-solved records only a person validates; what a student sees and passages word for word are open (not decided); no site address; test fails before page.
+- **Next notes:** step 6 (learning-note sample) waits on the planning chat's decision of the lists. Also look at the 2025-1 summary question that holds its direction line in `text`. No-key left (7: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21) for a later look or a person. BANK_STATUS double 0039 line (low). Any future fetch note's gate names check-copy.
+- **For a person so far (27):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-1 q21, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27. Persuaded where I lean our old answer (a person's glance): 2018-1 q22, q28.
+- **Open with the owner:** none of mine.
+
+## Earlier rounds
+
+- **Round 67 (01:55 IST):**
 **Written:** Fri 18 Dec 2026, 01:55 IST, round 67 (nothing new: 0081 stopped at start, as expected; state below is round 66's, still true).
 
 - **Head of `main` last reviewed:** `a467259` (0077, the 2iim key page of 2017-2 kept). **Sound.**
@@ -18,7 +35,7 @@
 - **For a person so far (27):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-1 q21, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27. Persuaded where I lean our old answer (a person's glance): 2018-1 q22, q28.
 - **Open with the owner:** none of mine.
 
-## Earlier rounds
+
 
 - **Round 65 (01:40 IST):**
 **Written:** Fri 18 Dec 2026, 01:40 IST, round 65.
