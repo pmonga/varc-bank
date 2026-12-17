@@ -1,0 +1,30 @@
+{
+  "id": "2022-s1-q07",
+  "year": 2022,
+  "slot": 1,
+  "number": 7,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. The creative element in product design has become of paramount importance as it is one of the few ways a firm or industry can sustain a competitive advantage over its rivals.\n2. In fact, the creative element in the value of world industry would be larger still, if we added the contribution of the creative element in other industries, such as the design of tech accessories.\n3. The creative industry is receiving a lot of attention today as its growth rate is faster than that of the world economy as a whole.\n4. It is for this reason that today’s trade issues are increasingly involving intellectual property, as Western countries have an interest in protecting their revenues along with freeing trade in non-tangibles.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "The creative element in product design has become of paramount importance as it is one of the few ways a firm or industry can sustain a competitive advantage over its rivals."
+    },
+    {
+      "number": 2,
+      "text": "In fact, the creative element in the value of world industry would be larger still, if we added the contribution of the creative element in other industries, such as the design of tech accessories."
+    },
+    {
+      "number": 3,
+      "text": "The creative industry is receiving a lot of attention today as its growth rate is faster than that of the world economy as a whole."
+    },
+    {
+      "number": 4,
+      "text": "It is for this reason that today’s trade issues are increasingly involving intellectual property, as Western countries have an interest in protecting their revenues along with freeing trade in non-tangibles."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2022/slot1/varc/q007.json"
+}

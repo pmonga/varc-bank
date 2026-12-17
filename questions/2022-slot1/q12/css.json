@@ -1,0 +1,37 @@
+{
+  "asks": "Which choice best states the claim of a quoted line from paragraph 3.",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "People gave these beings unnatural powers so as to set them apart as abnormal, which deepened fear."
+  },
+  "entry_point": "Find who gives the traits and why; the line is about how humans pictured the beings.",
+  "ways": [
+    "restate the line",
+    "strike the twists"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Paragraph 2 links them with old gods."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It uses the line's own terms, status and attributes, in another order."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It joins abnormal status and nature's order, both in the line."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one sentence",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

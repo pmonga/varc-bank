@@ -1,0 +1,30 @@
+{
+  "id": "2022-s1-q14",
+  "year": 2022,
+  "slot": 1,
+  "number": 14,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements best describes what the passage is about?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The writer discusses the transition from primitive thinking to the Age of Enlightenment."
+    },
+    {
+      "id": "2",
+      "text": "The passage discusses the evolution of theories of the Undead from primitive thinking to the Age of Enlightenment."
+    },
+    {
+      "id": "3",
+      "text": "The passage describes the failure of human beings to fully comprehend their environment."
+    },
+    {
+      "id": "4",
+      "text": "The writer describes the ways in which the Undead come to be associated with Shamans and the practice of magic."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s1-p2",
+  "from": "past_papers/read/cracku/2022/slot1/varc/q014.json"
+}

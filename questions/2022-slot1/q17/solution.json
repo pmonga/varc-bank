@@ -1,0 +1,55 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "what the example takes for granted",
+      "steps": [
+        "The example has a general accuse Marcus before the other officers, and Marcus going on leading the Romans.",
+        "Other officers means Marcus is counted among them, and he leads the Romans.",
+        "So he was among the army's leaders: choice 4."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike the hypotheticals",
+      "steps": [
+        "The example is imagined: what could have happened, what Marcus may have felt, what he might have done.",
+        "Choices 1 and 3 turn imagined feelings and acts into facts.",
+        "Choice 2 mixes up Marcus with Stoicism's survival into the Roman era.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The example is imagined; it only says he might have felt surprise and anger."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It is Stoicism, not Marcus's own philosophy, that is said to last into the Roman era."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Plotting revenge is only one imagined option, and one the Stoics would reject."
+    }
+  ],
+  "check": "The example's framing (an imagined accusation, other officers, his leadership of Romans) supports only his place as a leader.",
+  "sure": "sure",
+  "doubt": null
+}

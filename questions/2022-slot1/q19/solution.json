@@ -1,0 +1,52 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "locate the claim",
+      "steps": [
+        "Paragraph 3: the Stoic idea of growing virtue laid the ground for three monotheistic faiths.",
+        "Choice 2, Stoic influence in more than one religion, follows."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike the false and unsupported",
+      "steps": [
+        "Choice 1 reverses the Stoic view of money, power and sex.",
+        "Choice 3 gives the Epicureans control of all emotions; the text gives that to these thinkers broadly, and only for strong ones.",
+        "Choice 4 says no Stoics were in India; the text compares Buddhism but says nothing of that.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It reverses paragraph 2: the Stoics wanted people free of those desires."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It overstates: the Epicureans enjoyed modest pleasures, and the passage speaks of reining in strong emotions, not all."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage only compares Buddhism with Stoicism; it says nothing of Stoics in India."
+    }
+  ],
+  "check": "Paragraph 3 names three religions built on a Stoic idea: more than one, as choice 2 says.",
+  "sure": "sure",
+  "doubt": null
+}

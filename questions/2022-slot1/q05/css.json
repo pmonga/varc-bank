@@ -1,0 +1,39 @@
+{
+  "asks": "Which stated likeness between the Japanese shrine and the German cathedral is not correct.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "The shrine is wholly rebuilt every twenty years; the cathedral is under constant repair, its stones replaced over time; the writer calls these one operation at two speeds."
+  },
+  "entry_point": "Paragraph 4's sentence that names the only difference between the two.",
+  "ways": [
+    "find the stated sameness",
+    "test each likeness"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Neither building's purpose is stated outright, so it can look unsupported."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The shrine's age is said to be its age for pilgrims, so it can look doubtful."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The cathedral is never said in so many words to be wholly rebuilt."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "very near"
+    }
+  }
+}

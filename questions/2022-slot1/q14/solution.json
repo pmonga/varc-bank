@@ -1,0 +1,55 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "follow the run",
+      "steps": [
+        "Paragraph 1: the earliest vague fears; 2: firmer shapes as people settle; 3: unnatural powers; 4: ties to magic; 5: the Middle Ages and Enlightenment.",
+        "The thread is how beliefs about these beings changed over time.",
+        "Choice 2 says this."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike the parts",
+      "steps": [
+        "Choice 1 drops the beings and makes it a history of thinking in general.",
+        "Choice 3 speaks of human failure to grasp the world: not the topic.",
+        "Choice 4 is paragraph 4 alone.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It leaves out the subject: the passage follows beliefs about these beings, not thought as a whole."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It names a theme the passage does not take up."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It is one paragraph's matter, not the whole."
+    }
+  ],
+  "check": "Every paragraph marks a stage in time of the same beliefs; choice 2 names the beliefs and the span.",
+  "sure": "sure",
+  "doubt": null
+}

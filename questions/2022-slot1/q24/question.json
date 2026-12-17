@@ -1,0 +1,30 @@
+{
+  "id": "2022-s1-q24",
+  "year": 2022,
+  "slot": 1,
+  "number": 24,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (option 1, 2, 3, or 4) the following sentence would best fit.\nSentence: Having made citizens more and less knowledgeable than their predecessors, the Internet has proved to be both a blessing and a curse.\nParagraph: Never before has a population, nearly all of whom has enjoyed at a least a secondary school education, been exposed to so much information, whether in newspapers and magazines or through YouTube, Google, and Facebook. ___(1)___. Yet it is not clear that people today are more knowledgeable than their barely literate predecessors. Contemporary advances in technology offered more serious and inquisitive students access to realms of knowledge previously unimaginable and unavailable. ___(2)___. But such readily available knowledge leads many more students away from serious study, the reading of actual texts, and toward an inability to write effectively and grammatically. ___(3)___. It has let people choose sources that reinforce their opinions rather than encouraging them to question inherited beliefs. ___(4)___.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Option 1"
+    },
+    {
+      "id": "2",
+      "text": "Option 2"
+    },
+    {
+      "id": "3",
+      "text": "Option 3"
+    },
+    {
+      "id": "4",
+      "text": "Option 4"
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2022/slot1/varc/q024.json"
+}

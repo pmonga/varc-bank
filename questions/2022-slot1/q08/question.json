@@ -1,0 +1,30 @@
+{
+  "id": "2022-s1-q08",
+  "year": 2022,
+  "slot": 1,
+  "number": 8,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. Fish skin collagen has excellent thermo-stability and tensile strength making it ideal for use as bandage that adheres to the skin and adjusts to body movements.\n2. Collagen, one of the main structural proteins in connective tissues in the human body, is well known for promoting skin regeneration.\n3. Fish skin swims in here as diseases and bacteria that affect fish are different from most human pathogens.\n4. The risk of introducing disease agents into other species through the use of pig and cow collagen proteins for wound healing has inhibited its broader applications in the medical field.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Fish skin collagen has excellent thermo-stability and tensile strength making it ideal for use as bandage that adheres to the skin and adjusts to body movements."
+    },
+    {
+      "number": 2,
+      "text": "Collagen, one of the main structural proteins in connective tissues in the human body, is well known for promoting skin regeneration."
+    },
+    {
+      "number": 3,
+      "text": "Fish skin swims in here as diseases and bacteria that affect fish are different from most human pathogens."
+    },
+    {
+      "number": 4,
+      "text": "The risk of introducing disease agents into other species through the use of pig and cow collagen proteins for wound healing has inhibited its broader applications in the medical field."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2022/slot1/varc/q008.json"
+}

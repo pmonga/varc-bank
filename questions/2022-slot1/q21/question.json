@@ -1,0 +1,30 @@
+{
+  "id": "2022-s1-q21",
+  "year": 2022,
+  "slot": 1,
+  "number": 21,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements could be inferred as supporting the arguments of the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "It is not human nature, but human culture that is represented by institutions such as law and custom."
+    },
+    {
+      "id": "2",
+      "text": "Technologies form the environmental context and shape the contours of human society."
+    },
+    {
+      "id": "3",
+      "text": "Nature decides the point at which society loses its capacity to control history."
+    },
+    {
+      "id": "4",
+      "text": "The romantic conception of nature referred to by the passage is the one that requires theoretical legitimacy."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s1-p4",
+  "from": "past_papers/read/cracku/2022/slot1/varc/q021.json"
+}

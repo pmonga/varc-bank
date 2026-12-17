@@ -1,0 +1,54 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "restate the line",
+      "steps": [
+        "The line says people gave these beings powers against nature to mark them as unlike the normal world.",
+        "That is: people imagined them as having abnormal traits.",
+        "Choice 1 says that."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike the twists",
+      "steps": [
+        "Choice 2 makes them gods given divine traits: not what the line says.",
+        "Choice 3 reverses cause and effect: the traits confirm the status, they are not changed by it.",
+        "Choice 4 makes granting the status a rejection of nature: a twist of the line.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It turns abnormal traits into divine ones; the line speaks of nature being defied, not of gods."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It reverses the line: the traits were given to confirm the status, not altered by it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It makes the act of granting status a rejection of nature, which the line does not say."
+    }
+  ],
+  "check": "The line's who-did-what: humans gave traits, the traits break nature's rules, the purpose was to mark them abnormal. Choice 1 keeps that.",
+  "sure": "sure",
+  "doubt": null
+}

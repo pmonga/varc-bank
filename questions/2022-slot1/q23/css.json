@@ -1,0 +1,40 @@
+{
+  "asks": "Which claim cannot be inferred from the passage.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "Rights advance in form while authority grows; analysis must bring out the meanings in devices using their histories; institutions favour parts of human nature; no eternal nature is implied."
+  },
+  "entry_point": "Look for words of intent or cost that the passage never uses.",
+  "ways": [
+    "find the added claim",
+    "test each"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Its therefore and its use of parental authority look like a leap."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Lose sight of is stronger than the passage's background."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Must and both implicit and explicit meanings look stronger than the passage."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

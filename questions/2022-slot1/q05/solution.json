@@ -1,0 +1,56 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find the stated sameness",
+      "steps": [
+        "Paragraph 4 says the cathedral's work is at root the same as the shrine's; the one difference is pace, slow against all at once.",
+        "So the sameness is that both are in time wholly remade; the difference is that only the cathedral is worked on all the time.",
+        "Choice 3 calls ongoing repair a shared trait; the shrine is instead razed and rebuilt every twenty years.",
+        "So choice 3 does not state a true likeness."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "test each likeness",
+      "steps": [
+        "Choice 1: a shrine and a cathedral are both houses of worship. True.",
+        "Choice 2: one is counted 1,300 years old, the other is medieval. True.",
+        "Choice 4: the shrine is rebuilt from scratch; the cathedral's medieval stones too are in the end all replaced. True.",
+        "Choice 3: the shrine is not repaired bit by bit. Not a likeness."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "A true likeness: both are religious buildings."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "A true likeness: both are treated as very old."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "A true likeness: the writer calls the two the same operation, with every stone of the cathedral replaced in the end."
+    }
+  ],
+  "check": "The writer marks the difference between the two as speed; ongoing repair is the cathedral's side of that difference, not a shared trait.",
+  "sure": "not sure",
+  "doubt": "The rival is choice 4. A reader may hold that the passage never says the whole cathedral will be rebuilt, only that its stones are replaced one by one, and that the shrine's rebuilding every twenty years is itself a kind of constant renewal, so choice 3 holds and choice 4 is the false likeness. Our answer rests on paragraph 4 naming the two the same operation at different speeds."
+}

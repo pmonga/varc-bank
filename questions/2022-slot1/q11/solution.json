@@ -1,0 +1,52 @@
+{
+  "answer": "1243",
+  "ways": [
+    {
+      "name": "finding, cause, counter-view, reply",
+      "steps": [
+        "1 opens with a finding: leaders now place offices with commutes in mind, since their best inventors lost most when commutes grew.",
+        "2 explains that finding: short commutes mean more office time and face-to-face work, and less strain. 1 then 2.",
+        "4 brings in another reading of the same link: some take it as a case for working from home. It needs the link already set out.",
+        "3 answers 4 with this is not always so: remote work does not by itself bring creativity. 4 then 3.",
+        "So 1243."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "fix the firm pair",
+      "steps": [
+        "3 begins by denying a claim; the only claim it can deny is 4's case for home working: 4 then 3.",
+        "4 speaks of the link as known, so it cannot open; 1 gives the link with its evidence, so 1 opens.",
+        "That leaves 2: it explains 1's finding and is placed after it: 1243."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1432",
+      "why_wrong": "It puts the cause of the commute effect after the reply on home working, far from the finding it explains."
+    },
+    {
+      "choice": "2143",
+      "why_wrong": "2 states a cause before the finding it explains, so the paragraph opens on an answer to a question not yet raised."
+    }
+  ],
+  "check": "Read 1243: the finding, why shorter commutes help, the home-working reading of it, and the reply that office contact still matters.",
+  "sure": "not sure",
+  "doubt": "The rival order is 1432. There 4 follows 1 at once (the link just shown), 3 rejects the home-working view, and 2 closes by saying why short commutes and office time aid new ideas, which rounds off 3's point on chats in the office. Both orders keep 1 first and 4 before 3; ours rests on 2 explaining 1's finding straight away."
+}

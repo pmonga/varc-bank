@@ -1,0 +1,55 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "check the 17th-century case",
+      "steps": [
+        "Paragraph 4: in the West in the 1600s, ancient works were not restored faithfully; they were heavily altered.",
+        "Choice 3 has a 1600s artist bound to stay wholly true to the source: the reverse of that.",
+        "So choice 3 does not follow."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-negative-stems"
+      ]
+    },
+    {
+      "name": "test each scenario",
+      "steps": [
+        "Choice 1: a painter of the 1600s adding his own touches fits paragraph 4.",
+        "Choice 2: a Japanese monk valuing the rebuilt shrine as the original fits paragraph 2.",
+        "Choice 4: a Christian scientist opposing cloning fits paragraph 5's split between faiths.",
+        "Only choice 3 clashes with the passage."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It follows: paragraph 4 says works were freely changed in that century."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It follows: paragraph 2 says pilgrims count the rebuilt shrine as old as its first form."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It follows: paragraph 5 sets Christian opposition to cloning against Buddhist ease."
+    }
+  ],
+  "check": "The faithful-restoration ideal is called a later Western growth, so it cannot bind an artist of the 1600s.",
+  "sure": "sure",
+  "doubt": null
+}

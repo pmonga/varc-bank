@@ -1,0 +1,30 @@
+{
+  "id": "2022-s1-q02",
+  "year": 2022,
+  "slot": 1,
+  "number": 2,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nPetitioning is an expeditious democratic tradition, used frequently in prior centuries, by which citizens can bring issues directly to governments. As expressions of collective voice, they support procedural democracy by shaping agendas. They can also recruit citizens to causes, give voice to the voteless, and apply the discipline of rhetorical argument that clarifies a point of view. By contrast, elections are limited in several respects: they involve only a few candidates, and thus fall far short of a representative democracy. Further, voters’ choices are not specific to particular policies or laws, and elections are episodic, whereas the voice of the people needs to be heard and integrated constantly into democratic government.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "By giving citizens greater control over shaping political and democratic agendas, political petitions are invaluable as they represent an ideal form of a representative democracy."
+    },
+    {
+      "id": "2",
+      "text": "Citizens become less inclined to petitioning as it enables vocal citizens to shape political agendas, but this needs to change to strengthen democracies today."
+    },
+    {
+      "id": "3",
+      "text": "Petitioning has been important to democratic functioning, as it supplements the electoral process by enabling ongoing engagement with the government."
+    },
+    {
+      "id": "4",
+      "text": "Petitioning is definitely more representative of the collective voice, and the functioning of democratic government could improve if we relied more on petitioning rather than holding periodic elections."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2022/slot1/varc/q002.json"
+}

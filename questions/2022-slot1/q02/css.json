@@ -1,0 +1,37 @@
+{
+  "asks": "The best summary of a short text on petitions and elections.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Petitions keep citizens in touch with government and shape agendas, while elections are rare, narrow and not tied to policies."
+  },
+  "entry_point": "Notice the contrast with elections: the text sets petitions beside voting as a fix for its limits.",
+  "ways": [
+    "find the point, then match",
+    "strike out the faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It praises petitions, as the text does, but in grander terms."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It speaks of strengthening democracy, a theme the text shares."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It uses the text's contrast with elections and pushes it to a call for replacing them."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

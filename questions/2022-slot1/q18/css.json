@@ -1,0 +1,39 @@
+{
+  "asks": "With a double turn: which statement's falsity would contradict the passage, that is, which the passage affirms.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "Stoicism lasted to about AD 300; the chosen response is the second stage; Epicureans enjoy simple things without excess; feelings can be managed."
+  },
+  "entry_point": "Turn the stem into a search for the true statement, then check each detail against its paragraph.",
+  "ways": [
+    "turn the stem",
+    "strike the false ones"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The passage says feelings cannot be prevented, which sounds like cannot be controlled."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It repeats the dates of paragraph 1."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It keeps the Stoic ideal of a reasoned response and swaps only the stage."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

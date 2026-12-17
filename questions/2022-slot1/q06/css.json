@@ -1,0 +1,40 @@
+{
+  "asks": "Which is not a result of the modern Western value placed on the untouchable original.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "Western museums refuse copies; the cathedral's stones are copied because they wear away; the West now restores faithfully; Christians resist cloning."
+  },
+  "entry_point": "Ask, for each choice, what causes it in the passage: erosion is the cause of the craftsmen's work.",
+  "ways": [
+    "find the effect with another cause",
+    "test each result"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Displays of copies are never mentioned, so it looks unsupported."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Paragraph 4 speaks of past interventions, which can read as if the West still makes them."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Cloning is linked to faith, not directly to art, so the tie can look loose."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

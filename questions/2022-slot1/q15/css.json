@@ -1,0 +1,39 @@
+{
+  "asks": "With a double turn: which statement's falsity would not fit the passage, that is, which the passage affirms.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      4,
+      5
+    ],
+    "in_our_words": "Beliefs grew firmer with settled life; the magician's hold was shaky; theories kept growing into the Enlightenment."
+  },
+  "entry_point": "Turn the stem into a search for the one true statement.",
+  "ways": [
+    "turn the stem",
+    "test each against the text"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Paragraph 2 says some beings stayed vague."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Growing sophistication is named in the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Shamans did claim power over spirits."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

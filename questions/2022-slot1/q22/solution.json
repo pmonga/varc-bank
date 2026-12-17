@@ -1,0 +1,54 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "check who sets the pattern",
+      "steps": [
+        "Paragraph 2: the pattern came from capitalist control of labour; prisons and the public sphere are places where it also prevails.",
+        "Choice 3 says the masses are organised on patterns set by prisons and the public sphere: it makes the examples the source.",
+        "That contradicts the passage."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "test each against paragraph 2",
+      "steps": [
+        "Choice 1: the problems of command over labour gave rise to the pattern, found wherever masses are organised. A close restatement.",
+        "Choice 2: Marx's idea and Marcuse's project are linked by the paragraph. Fits.",
+        "Choice 4: the paragraph says the path marks so-called socialist systems too. Fits.",
+        "Choice 3 is the one at odds."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It restates paragraph 2: the pattern arose from controlling a deskilled workforce and prevails wherever masses are organised."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It fits: Marcuse's project is offered as a later account of the same path Marx named."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It fits: the paragraph says so-called socialist systems are marked by it too."
+    }
+  ],
+  "check": "In paragraph 2, prisons and the public sphere are instances of the pattern, not its origin; only choice 3 makes them the origin.",
+  "sure": "sure",
+  "doubt": null
+}

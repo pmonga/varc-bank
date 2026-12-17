@@ -1,0 +1,53 @@
+{
+  "answer": "2431",
+  "ways": [
+    {
+      "name": "problem, then the fix",
+      "steps": [
+        "2 opens: it defines collagen and its known use in healing skin.",
+        "4 gives the problem: collagen from farm animals risks passing on disease, which has held back its medical use.",
+        "3 brings fish skin in as the answer to that problem, since fish illnesses differ from ours: it must follow 4.",
+        "1 then gives the further merits of fish collagen for bandages: it needs fish skin to be already named, so it follows 3.",
+        "So 2431."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "first mention",
+      "steps": [
+        "Fish skin is introduced in 3 with a phrase about it entering the story; 1 treats fish collagen as known.",
+        "So 3 comes before 1.",
+        "3's reason (different germs) answers a disease risk, which only 4 raises: 4 before 3.",
+        "2 is the only general opener: 2431."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2143",
+      "why_wrong": "It praises fish collagen before fish skin has been brought in, and the disease problem comes after its answer."
+    },
+    {
+      "choice": "2413",
+      "why_wrong": "It gives fish collagen's merits before fish skin enters, leaving 3's entrance too late."
+    }
+  ],
+  "check": "Read 2431: what collagen is, the risk of animal sources, why fish avoid it, what fish collagen is good for.",
+  "sure": "sure",
+  "doubt": null
+}

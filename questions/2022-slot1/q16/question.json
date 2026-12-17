@@ -1,0 +1,30 @@
+{
+  "id": "2022-s1-q16",
+  "year": 2022,
+  "slot": 1,
+  "number": 16,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "“Through meditation and the right attitude, one allows emotions to happen to oneself (it is impossible to prevent this), but one is advised to observe the emotions without necessarily acting on them; one achieves some distance and decides what has value and what does not have value.”\nIn the context of the passage, which one of the following is not a possible implication of the quoted statement?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "“Meditation and the right attitude”, in this instance, implies an initially passive reception of all experiences."
+    },
+    {
+      "id": "2",
+      "text": "Meditation allows certain out-of-body experiences that permit us to gain the distance necessary to control our emotions."
+    },
+    {
+      "id": "3",
+      "text": "The observation of emotions in a distant manner corresponds to the second movement referred to earlier in the passage."
+    },
+    {
+      "id": "4",
+      "text": "Emotional responses can make it difficult to distinguish valuable experiences from valueless experiences."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s1-p3",
+  "from": "past_papers/read/cracku/2022/slot1/varc/q016.json"
+}

@@ -1,0 +1,37 @@
+{
+  "asks": "The best summary of a short text on the limits of our view of life and matter.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Our sense of how life fits together is an illusion from limited vision; quantum study erases the line between living and lifeless; the universe's pattern exceeds our grasp."
+  },
+  "entry_point": "The opening and closing sentences agree on the main claim; the middle is evidence.",
+  "ways": [
+    "find the thesis",
+    "strike out the parts and the overstatements"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It repeats a stated detail closely."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It sounds like the striking claim that stones are alive."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It restates the most vivid sentence, on quantum mechanics."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

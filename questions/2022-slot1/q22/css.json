@@ -1,0 +1,37 @@
+{
+  "asks": "Which statement contradicts the passage.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "A pattern born of capitalist control over labour now runs through all mass organisations and political systems; Marcuse later named its project."
+  },
+  "entry_point": "Ask for each choice what is cause and what is instance in paragraph 2.",
+  "ways": [
+    "check who sets the pattern",
+    "test each against paragraph 2"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It joins the pattern with capitalist production in every setting, which can look like a stretch."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Shared inclinations between thinkers is not said outright."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Paradoxically sounds like an added claim."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

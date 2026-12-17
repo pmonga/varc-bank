@@ -1,0 +1,37 @@
+{
+  "asks": "Which of four gaps in a paragraph on information and knowledge best takes a sentence calling the Internet both a gift and a harm.",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "People now see more information than ever, yet may not know more; the net gave serious students more but drew many away from real study, and lets people seek confirming sources."
+  },
+  "entry_point": "The line that opens with it needs a noun before it that only the given sentence supplies.",
+  "ways": [
+    "the pointing word after the gap",
+    "try each gap"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It follows the line on unprecedented exposure to information."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It follows the gain, and the next line turns with but."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A verdict of blessing and curse sounds like a closing line."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

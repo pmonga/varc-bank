@@ -1,0 +1,56 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "the pointing word after the gap",
+      "steps": [
+        "After gap 3 comes a sentence opening on it, which lets people pick sources that confirm their views.",
+        "That it must be the Internet; nothing before gap 3 names the Internet, while the sentence does.",
+        "The sentence also sums up both sides just given: deeper study for some, shallow learning for many.",
+        "So gap 3."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "try each gap",
+      "steps": [
+        "Gap 1: no case for more and less knowledge has been made yet. Out.",
+        "Gap 2: only the gain has been named; the loss comes after. Out.",
+        "Gap 4: at the end, the it of the line before would have no clear referent. Out.",
+        "Gap 3 fits both what comes before and after."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Neither the gain nor the loss has been shown yet, so the double verdict comes too soon."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Only the gain has been shown; the sentence's both sides need the loss too."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Left out of gap 3, the next-to-last line's it has nothing to point back to."
+    }
+  ],
+  "check": "With the sentence in gap 3, the gain and the loss are summed up, and the next line's it points to the Internet.",
+  "sure": "sure",
+  "doubt": null
+}

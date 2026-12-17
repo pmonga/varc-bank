@@ -1,0 +1,53 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "match the core claim",
+      "steps": [
+        "Paragraphs 3 and 4: technology is a setting rather than a set of tools; it decides ways of life and shapes those who live in it.",
+        "Choice 2: technologies are the setting and shape society. It fits."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-academic-vocabulary"
+      ]
+    },
+    {
+      "name": "strike the twists",
+      "steps": [
+        "Choice 1 says institutions stand for culture, not nature: the passage says they stand for sides of human nature.",
+        "Choice 3 makes nature decide where society's control ends; the passage defines nature as what lies at that limit.",
+        "Choice 4 makes the romantic view the one needing legitimacy; the passage proposes a less romantic view that grants it.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It denies what paragraph 4 says: institutions stand for sides of human nature."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It turns a definition into an agent: nature is what lies at the limit, it does not decide it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It reverses paragraph 5: it is a less romantic view that would grant theoretical standing."
+    }
+  ],
+  "check": "Choice 2 restates the passage's central move, technology as a shaping environment; each other choice twists a line.",
+  "sure": "sure",
+  "doubt": null
+}

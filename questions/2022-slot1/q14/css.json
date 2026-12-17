@@ -1,0 +1,41 @@
+{
+  "asks": "What the passage as a whole is about.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "The passage traces beliefs about beings neither alive nor dead from early fears to the Enlightenment."
+  },
+  "entry_point": "The order of the paragraphs is by time; the subject is constant.",
+  "ways": [
+    "follow the run",
+    "strike the parts"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It names the same span of time."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Early people's vague fears can suggest not understanding their world."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Paragraph 4 is long and detailed."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

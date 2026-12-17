@@ -1,0 +1,30 @@
+{
+  "id": "2022-s1-q18",
+  "year": 2022,
+  "slot": 1,
+  "number": 18,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements, if false, could be seen as contradicting the facts/arguments in the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Despite practising meditation and cultivating the right attitude, emotions cannot ever be controlled."
+    },
+    {
+      "id": "2",
+      "text": "The Greek philosopher Zeno survived into the Roman era until about AD 300."
+    },
+    {
+      "id": "3",
+      "text": "In the Epicurean view, indulging in simple pleasures is not desirable."
+    },
+    {
+      "id": "4",
+      "text": "In the Stoic view, choosing a reasoned, unemotional response as the first movement is an appropriate response to emotional situations."
+    }
+  ],
+  "sentences": [],
+  "passage": "2022-s1-p3",
+  "from": "past_papers/read/cracku/2022/slot1/varc/q018.json"
+}

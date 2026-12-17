@@ -1,0 +1,56 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find the effect with another cause",
+      "steps": [
+        "Paragraph 3: the cathedral's workshop copies stones and figures because the soft stone wears away.",
+        "Paragraph 4 calls that copying at root the same as the Japanese rebuilding, not a fruit of the cult of the original.",
+        "So steady work for craftsmen does not come from the value of an untouchable original.",
+        "Choice 2 is the exception."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "test each result",
+      "steps": [
+        "Choice 3: faithful restoration today, against the free changes of the 1600s: a result. In.",
+        "Choice 4: the West's view opposed to the Buddhist ease with cloning: a result. In.",
+        "Choice 1: Western museums turn down copies sent in place of originals; showing several copies as if equal would clash with that value: a fair result.",
+        "Choice 2 rests on erosion, not on the value. Out: the exception."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It follows from the Western refusal of copies in paragraph 1: valuing the one original works against showing many copies as if equal."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It follows from paragraph 4: today the West restores faithfully, unlike in the 1600s."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It follows from paragraph 5: the Western position stands against cloning."
+    }
+  ],
+  "check": "The cathedral's copying is the passage's example of Eastern-style replacement inside the West, so it cannot be a result of the Western cult of the original.",
+  "sure": "sure",
+  "doubt": null
+}

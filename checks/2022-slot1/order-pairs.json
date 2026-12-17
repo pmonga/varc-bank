@@ -1,0 +1,5 @@
+{
+  "q07": { "pairs": [["3", "2"], ["2", "1"], ["1", "4"]], "first": "3", "way": "opener, then the pairs" },
+  "q08": { "pairs": [["4", "3"], ["3", "1"]], "first": "2", "way": "problem, then the fix" },
+  "q11": { "pairs": [["1", "2"], ["4", "3"]], "first": "1", "way": "finding, cause, counter-view, reply" }
+}

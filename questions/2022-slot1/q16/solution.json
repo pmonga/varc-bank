@@ -1,0 +1,55 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find what is added",
+      "steps": [
+        "The line speaks of letting feelings come, watching them without acting, and gaining distance to judge value.",
+        "Choice 2 brings in out-of-body experiences: the distance in the line is mental, and nothing points to leaving the body.",
+        "So choice 2 is not an implication."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-figurative-language"
+      ]
+    },
+    {
+      "name": "test each",
+      "steps": [
+        "Choice 1: letting emotions happen is a first, passive acceptance. Possible.",
+        "Choice 3: watching and deciding is what one does after the feeling, the passage's second stage. Possible.",
+        "Choice 4: the need for distance to judge value implies feelings blur that judgment. Possible.",
+        "Choice 2 is left as the one not implied."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It is a fair reading: one first lets emotions arrive without resisting."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It is a fair reading: watching and choosing what to do is the response stage of the Stoic scheme."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It is a fair reading: one needs distance to judge value, so emotion can cloud it."
+    }
+  ],
+  "check": "Distance in the line is a figure for detachment; turning it into leaving the body is the one reading the text cannot bear.",
+  "sure": "sure",
+  "doubt": null
+}

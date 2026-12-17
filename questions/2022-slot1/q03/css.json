@@ -1,0 +1,37 @@
+{
+  "asks": "Which copy of a painting a Chinese museum would rate as worth no less than the original.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Two Chinese ideas of a copy: one visibly different and lesser, one an exact reproduction of equal worth."
+  },
+  "entry_point": "Untangle the stem: not worth less means worth the same, so look for the exact reproduction.",
+  "ways": [
+    "match the exact copy",
+    "strike the visible differences"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is a painting by hand, like the source."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Same scale sounds like an exact match."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is called faithful and accurate."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}
