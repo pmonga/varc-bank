@@ -1,5 +1,19 @@
 # The supervisor's state
 
+**Written:** Thu 17 Dec 2026, 22:28 IST, round 45.
+
+- **Head of `main` last reviewed:** `3cda28e` (0051, the 2iim page of 2019-1 fetched). **Sound.** Only BANK_STATUS (one line). raw-keys tracked 0. Requests per the report: 3 this note, 33 of 80 across runs, all 200, one host.
+  - Ran in my copy on `06865c9` (0052 already merged, its report not yet in): types 0; 196 tests (190→196, added by 0052; not yet read); check.ts 0.
+- **0052 merged (`06865c9`) before its report.** Review it whole next round, when its report lands: read-keys.ts diff whole (mended for a passage outside its list and a typed mark in digits), tests +6 (none loosened), only 2019-1's key/metadata/compare files; my count after (`node ~/scratch-varc/r33/count.js ~/dev/varc-bank`). Commit message: 34 of 34 keyed, 27 validated, 32 agree, 2 differ, 0 no key.
+- **Sent round 45:** nothing (queue holds six).
+- **Queue (round 45):** 0052 (report pending), 0053, 0054, 0055, 0056, 0057, 0058.
+- **On 0053–0058 merge look for:** as round 44 below (unchanged).
+- **Next notes, open with the owner:** as round 44 below (unchanged).
+
+## Earlier rounds
+
+- **Round 44 (22:20 IST):**
+
 **Written:** Thu 17 Dec 2026, 22:20 IST, round 44.
 
 - **Head of `main` last reviewed:** `7410074` (0050, the solve of 2019-1). **Sound.** Files: only `questions/2019-slot1/` (34 × 4), `passages/2019-slot1/` (5 × 2), `checks/2019-slot1/order-pairs.json`, BANK_STATUS. No code, test, study, package, config, raw or protected change. Also in it `344e3f9` (planning chat, docs).
