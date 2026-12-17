@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q15",
+  "year": 2021,
+  "slot": 2,
+  "number": 15,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author implies that, like scholars, successful leaders:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "today know how to create social cohesion better than in the past."
+    },
+    {
+      "id": "2",
+      "text": "use myths to attain the first type of power."
+    },
+    {
+      "id": "3",
+      "text": "know how to balance truth and social unity."
+    },
+    {
+      "id": "4",
+      "text": "need to leverage both types of power to remain in office."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s2-p3",
+  "from": "past_papers/read/cracku/2021/slot2/varc/q015.json"
+}

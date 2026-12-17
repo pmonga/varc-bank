@@ -1,0 +1,34 @@
+{
+  "id": "2021-s2-q01",
+  "year": 2021,
+  "slot": 2,
+  "number": 1,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five jumbled up sentences, related to a topic, are given below. Four of them can be put together to form a coherent paragraph. Identify the odd one out and key in the number of the sentence as your answer:\n1. The care with which philosophers examine arguments for and against forms of biotechnology makes this an excellent primer on formulating and assessing moral arguments.\n2. Although most people find at least some forms of genetic engineering disquieting, it is not easy to articulate why: what is wrong with re-engineering our nature?\n3. Breakthroughs in genetics present us with the promise that we will soon be able to prevent a host of debilitating diseases, and the predicament that our newfound genetic knowledge may enable us to enhance our genetic traits.\n4. To grapple with the ethics of enhancement, we need to confront questions that verge on theology, which is why modern philosophers and political theorists tend to shrink from them.\n5. One argument is that the drive for human perfection through genetics is objectionable as it represents a bid for mastery that fails to appreciate the gifts of human powers and achievements.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "The care with which philosophers examine arguments for and against forms of biotechnology makes this an excellent primer on formulating and assessing moral arguments."
+    },
+    {
+      "number": 2,
+      "text": "Although most people find at least some forms of genetic engineering disquieting, it is not easy to articulate why: what is wrong with re-engineering our nature?"
+    },
+    {
+      "number": 3,
+      "text": "Breakthroughs in genetics present us with the promise that we will soon be able to prevent a host of debilitating diseases, and the predicament that our newfound genetic knowledge may enable us to enhance our genetic traits."
+    },
+    {
+      "number": 4,
+      "text": "To grapple with the ethics of enhancement, we need to confront questions that verge on theology, which is why modern philosophers and political theorists tend to shrink from them."
+    },
+    {
+      "number": 5,
+      "text": "One argument is that the drive for human perfection through genetics is objectionable as it represents a bid for mastery that fails to appreciate the gifts of human powers and achievements."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2021/slot2/varc/q001.json"
+}

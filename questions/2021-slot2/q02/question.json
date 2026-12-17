@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q02",
+  "year": 2021,
+  "slot": 2,
+  "number": 2,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author discusses all of the following arguments in the passage, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "sceptics believe that we can never fully know anything, if by “knowing” we mean knowledge of a reality that is independent of the knower."
+    },
+    {
+      "id": "2",
+      "text": "if we cannot distinguish knowledge from opinion or delusion, we will not be able to justify our actions."
+    },
+    {
+      "id": "3",
+      "text": "the best way to deal with scepticism about the veracity of knowledge is to ignore it."
+    },
+    {
+      "id": "4",
+      "text": "philosophers maintain that the scandal of philosophy should be of concern to everyone."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s2-p1",
+  "from": "past_papers/read/cracku/2021/slot2/varc/q002.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q14",
+  "year": 2021,
+  "slot": 2,
+  "number": 14,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author would support none of the following statements about political power EXCEPT that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "there are definite advantages to promoting fiction, but there needs to be some limit to a pervasive belief in myths."
+    },
+    {
+      "id": "2",
+      "text": "while unalloyed truth is not recommended, leaders should stay as close as possible to it."
+    },
+    {
+      "id": "3",
+      "text": "manipulating people’s beliefs is politically advantageous, but a leader who propagates only myths is likely to lose power."
+    },
+    {
+      "id": "4",
+      "text": "people cannot handle the unvarnished truth, so leaders retain power by deviating from it."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s2-p3",
+  "from": "past_papers/read/cracku/2021/slot2/varc/q014.json"
+}

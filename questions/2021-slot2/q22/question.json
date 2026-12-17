@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q22",
+  "year": 2021,
+  "slot": 2,
+  "number": 22,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following best describes the liberal perception of Indian nationalism?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Indian nationalism’s sophistication resided in its distinction of the material from the spiritual spheres."
+    },
+    {
+      "id": "2",
+      "text": "Indian nationalist discourses reaffirmed traditional gender roles for Indian women."
+    },
+    {
+      "id": "3",
+      "text": "Indian nationalism embraced the changes brought about by colonialism in Indian women’s traditional gender roles."
+    },
+    {
+      "id": "4",
+      "text": "Indian nationalist discourses provided an ideological principle of selection."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s2-p4",
+  "from": "past_papers/read/cracku/2021/slot2/varc/q022.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q05",
+  "year": 2021,
+  "slot": 2,
+  "number": 5,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author of the passage is most likely to support which one of the following statements?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The confidence with which we maintain something to be true is usually independent of the source of the alleged truth."
+    },
+    {
+      "id": "2",
+      "text": "The scandal of philosophy is that we might not know anything at all about reality if we think of reality as independent of our perceptions, ideas or descriptions."
+    },
+    {
+      "id": "3",
+      "text": "The actions taken on the basis of presumed knowledge are rational and justifiable if we are confident that that knowledge is widely held."
+    },
+    {
+      "id": "4",
+      "text": "For the sceptic, if we think of reality as independent of our perceptions, ideas or descriptions, we should aim to know that reality independently too."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s2-p1",
+  "from": "past_papers/read/cracku/2021/slot2/varc/q005.json"
+}

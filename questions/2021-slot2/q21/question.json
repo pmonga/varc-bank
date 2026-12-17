@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q21",
+  "year": 2021,
+  "slot": 2,
+  "number": 21,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following, if true, would weaken the author’s claims in the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Indian nationalists rejected the cause of English education for women during the colonial period."
+    },
+    {
+      "id": "2",
+      "text": "Forces of colonial modernity played an important role in shaping anti-colonial Indian nationalism."
+    },
+    {
+      "id": "3",
+      "text": "The colonial period saw the hybridisation of Indian culture in all realms as it came in contact with British/European culture."
+    },
+    {
+      "id": "4",
+      "text": "The Industrial Revolution played a crucial role in shaping the economic prowess of Britain in the eighteenth century."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s2-p4",
+  "from": "past_papers/read/cracku/2021/slot2/varc/q021.json"
+}

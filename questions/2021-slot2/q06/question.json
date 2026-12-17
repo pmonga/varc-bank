@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q06",
+  "year": 2021,
+  "slot": 2,
+  "number": 6,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. The US has long maintained that the Northwest Passage is an international strait through which its commercial and military vessels have the right to pass without seeking Canada’s permission.\n2. Canada, which officially acquired the group of islands forming the Northwest Passage in 1880, claims sovereignty over all the shipping routes through the Passage.\n3. The dispute could be transitory, however, as scientists speculate that the entire Arctic Ocean will soon be ice-free in summer, so ship owners will not have to ask for permission to sail through any of the Northwest Passage routes.\n4. The US and Canada have never legally settled the question of access through the Passage, but have an agreement whereby the US needs to seek Canada’s consent for any transit.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "The US has long maintained that the Northwest Passage is an international strait through which its commercial and military vessels have the right to pass without seeking Canada’s permission."
+    },
+    {
+      "number": 2,
+      "text": "Canada, which officially acquired the group of islands forming the Northwest Passage in 1880, claims sovereignty over all the shipping routes through the Passage."
+    },
+    {
+      "number": 3,
+      "text": "The dispute could be transitory, however, as scientists speculate that the entire Arctic Ocean will soon be ice-free in summer, so ship owners will not have to ask for permission to sail through any of the Northwest Passage routes."
+    },
+    {
+      "number": 4,
+      "text": "The US and Canada have never legally settled the question of access through the Passage, but have an agreement whereby the US needs to seek Canada’s consent for any transit."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2021/slot2/varc/q006.json"
+}

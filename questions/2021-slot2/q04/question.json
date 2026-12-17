@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q04",
+  "year": 2021,
+  "slot": 2,
+  "number": 4,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the last paragraph of the passage, “We hold our beliefs and presumptive knowledges more or less confidently, usually depending on” something. Which one of the following most broadly captures what we depend on?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "How we come to hold them; how widely they are held in our social circles."
+    },
+    {
+      "id": "2",
+      "text": "All of the options listed here."
+    },
+    {
+      "id": "3",
+      "text": "How much of a stake we have in them; what resources there are to support them."
+    },
+    {
+      "id": "4",
+      "text": "Remaining outside the academy; ignoring epistemic anxieties."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s2-p1",
+  "from": "past_papers/read/cracku/2021/slot2/varc/q004.json"
+}

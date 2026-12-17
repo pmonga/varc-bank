@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q08",
+  "year": 2021,
+  "slot": 2,
+  "number": 8,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "We can infer all of the following about indigenous languages from the passage EXCEPT that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "they are repositories of traditional knowledge about the environment and culture."
+    },
+    {
+      "id": "2",
+      "text": "they are in danger of being wiped out as most can only be transmitted orally."
+    },
+    {
+      "id": "3",
+      "text": "people are increasingly working on documenting these languages."
+    },
+    {
+      "id": "4",
+      "text": "their vocabulary and grammatical constructs have been challenging to document."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s2-p2",
+  "from": "past_papers/read/cracku/2021/slot2/varc/q008.json"
+}

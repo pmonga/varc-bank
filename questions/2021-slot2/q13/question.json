@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q13",
+  "year": 2021,
+  "slot": 2,
+  "number": 13,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The central theme of the passage is about the choice between:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "stories that unite people and those that distinguish groups from each other."
+    },
+    {
+      "id": "2",
+      "text": "attaining social cohesion and propagating objective truth."
+    },
+    {
+      "id": "3",
+      "text": "leaders who unknowingly spread fictions and those who intentionally do so."
+    },
+    {
+      "id": "4",
+      "text": "truth and power."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s2-p3",
+  "from": "past_papers/read/cracku/2021/slot2/varc/q013.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q09",
+  "year": 2021,
+  "slot": 2,
+  "number": 9,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "From the passage, we can infer that the author is in favour of:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "greater multilingualism."
+    },
+    {
+      "id": "2",
+      "text": "“language shifts” across languages."
+    },
+    {
+      "id": "3",
+      "text": "cultural homogenisation."
+    },
+    {
+      "id": "4",
+      "text": "an expanded state role in the preservation of languages."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s2-p2",
+  "from": "past_papers/read/cracku/2021/slot2/varc/q009.json"
+}

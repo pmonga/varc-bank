@@ -1,0 +1,30 @@
+{
+  "id": "2021-s2-q18",
+  "year": 2021,
+  "slot": 2,
+  "number": 18,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. But today there is an epochal challenge to rethink and reconstitute the vision and practice of development as a shared responsibility - a sharing which binds both the agent and the audience, the developed world and the developing, in a bond of shared destiny.\n2. We are at a crossroads now in our vision and practice of development.\n3. This calls for the cultivation of an appropriate ethical mode of being in our lives which enables us to realize this global and planetary situation of shared living and responsibility.\n4. Half a century ago, development began as a hope for a better human possibility, but in the last fifty years, this hope has lost itself in the dreary desert of various kinds of hegemonic applications.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "But today there is an epochal challenge to rethink and reconstitute the vision and practice of development as a shared responsibility - a sharing which binds both the agent and the audience, the developed world and the developing, in a bond of shared destiny."
+    },
+    {
+      "number": 2,
+      "text": "We are at a crossroads now in our vision and practice of development."
+    },
+    {
+      "number": 3,
+      "text": "This calls for the cultivation of an appropriate ethical mode of being in our lives which enables us to realize this global and planetary situation of shared living and responsibility."
+    },
+    {
+      "number": 4,
+      "text": "Half a century ago, development began as a hope for a better human possibility, but in the last fifty years, this hope has lost itself in the dreary desert of various kinds of hegemonic applications."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2021/slot2/varc/q018.json"
+}

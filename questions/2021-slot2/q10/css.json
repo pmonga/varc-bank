@@ -1,0 +1,19 @@
+{
+  "asks": null,
+  "kind": null,
+  "rests_on": {
+    "paragraphs": [],
+    "in_our_words": null
+  },
+  "entry_point": null,
+  "ways": [],
+  "traps": [],
+  "measures": {
+    "steps": null,
+    "reading_needed": null,
+    "best_wrong": {
+      "choice": null,
+      "closeness": null
+    }
+  }
+}
