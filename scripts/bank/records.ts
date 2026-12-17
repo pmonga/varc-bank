@@ -20,7 +20,8 @@ export const ALL_KINDS: string[] = [...KINDS.RC, ...KINDS.VA];
 export const READING_NEEDED = ["one sentence", "one paragraph", "some paragraphs", "whole passage", "whole paragraph"];
 export const CLOSENESS = ["far", "near", "very near"];
 export const SURE = ["sure", "not sure"];
-export const STATUS = ["draft", "validated", "active"];
+/** The states of a record: "solved" once our blind solve fills it (note 0003); "validated" and "active" as the design says. */
+export const STATUS = ["draft", "solved", "validated", "active"];
 export const KEY_FROM = "the kept page";
 
 export interface Paper { root: string; year: number; slot: number }

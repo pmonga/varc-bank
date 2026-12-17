@@ -9,7 +9,8 @@
  *   2. question.json and passage.json are what the build makes from the read files (text, choices, sentences, passage tie, counts):
  *      so no key is in them;
  *   3. no field named level or time, in any record;
- *   4. metadata: its fields by code; its kind is the css's kind once that is filled; its key is empty, or is the read file's key, from
+ *   4. metadata: its fields by code; a status past "draft" (solved, validated, active) only with solution.json and css.json filled and
+ *      an entry in review; its kind is the css's kind once that is filled; its key is empty, or is the read file's key, from
  *      the kept page, not official, and agrees_with_ours is set by code;
  *   5. a filled solution.json: the answer is one of the choices (for a typed order, a full order of the sentence numbers; for the
  *      sentence that does not belong, one of them); every wrong choice has a why_wrong; every way has steps; every skill and knowledge
@@ -194,7 +195,7 @@ export function checkRecords(o: CheckOptions): CheckResult {
     const tq: TheQuestion = { q, want, kind, odd };
     if (sFilled) checkSolution(`${at}/solution.json`, s, tq, lists, problems);
     if (cFilled) checkCss(`${at}/css.json`, c, tq, sFilled ? s : null, q.passage === null ? null : paraCount.get(want.passage!) ?? null, problems);
-    if (meta.ok) checkMetadata(`${at}/metadata.json`, meta.v, p, r, q, kind, sFilled ? s.answer : null, !!o.solved, problems);
+    if (meta.ok) checkMetadata(`${at}/metadata.json`, meta.v, p, r, q, kind, sFilled ? s.answer : null, !!o.solved, sFilled && cFilled, problems);
   }
 
   // 3. no level and no time
@@ -361,7 +362,7 @@ function checkCss(at: string, c: any, t: TheQuestion, s: any | null, paragraphs:
   if (!CLOSENESS.includes(m.best_wrong.closeness)) problems.push(`${at}: measures.best_wrong.closeness not set to one of ${CLOSENESS.join(", ")}`);
 }
 
-function checkMetadata(at: string, m: any, p: Paper, r: ReturnType<typeof readPaper>, q: ReadQuestion, kind: string | null, answer: unknown, solved: boolean, problems: string[]): void {
+function checkMetadata(at: string, m: any, p: Paper, r: ReturnType<typeof readPaper>, q: ReadQuestion, kind: string | null, answer: unknown, solved: boolean, filled: boolean, problems: string[]): void {
   const want = ["id", "section", "area", "kind", "source", "key", "status", "review", "made", "created", "updated", "version"];
   if (!fields(at, m, want, problems)) return;
   const code = metadataCode(p, r, q.number, kind);
@@ -371,6 +372,10 @@ function checkMetadata(at: string, m: any, p: Paper, r: ReturnType<typeof readPa
   if (solved && m.kind === null) problems.push(`${at}: no kind`);
   if (!STATUS.includes(m.status)) problems.push(`${at}: status not one of ${STATUS.join(", ")}`);
   if (!Array.isArray(m.review)) problems.push(`${at}: review not a list`);
+  else if (STATUS.includes(m.status) && m.status !== "draft") {
+    if (!filled) problems.push(`${at}: status ${m.status}, but its solution.json and css.json are not both filled`);
+    if (!m.review.length) problems.push(`${at}: status ${m.status}, with no entry in review`);
+  }
   if (m.made !== "taken as it is") problems.push(`${at}: made is not "taken as it is"`);
   for (const k of ["created", "updated"]) if (typeof m[k] !== "string" || !/^\d{4}-\d{2}-\d{2}/.test(m[k])) problems.push(`${at}: ${k} not a date`);
   if (!isInt(m.version) || m.version < 1) problems.push(`${at}: version not a whole number from 1`);
