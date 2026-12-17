@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 02:44 IST. The page for the product's reader is in (note 0087), and the list for a person by code (note 0088). Both merged and checked.** All checks pass (246 tests, up 8).
+  - `docs/For_the_reader.md`: every field of every record (176 paths), what it means, its values with counts, and which statuses may be shown ("validated" as settled; "solved" not; the key never official). What a student sees and passages word for word are written as open. A test fails if a field is left off the page.
+  - Two things on it are not right for a reader; sent **0090** to mend them, no record changes: (1) a question that stands alone keeps the paper's direction line inside its `text` (198 of 204); the page will say so plainly. (2) It calls the record's shape a draft; you decided it on 17 Dec ("keep it"); the page will say it stands.
+  - `checks/for-a-person.json`: 76 questions for a person (30 to settle, 39 to glance at, 7 without a key). Same ids as my own list. Ids and short fields only.
+  - Next: the learning-note sample (0089, running), then 0090. **After 0090 the agent waits** for your word on the lists and on the sample.
+
 - **18 Dec 2026, 02:36 IST. The lists are proposed (note 0086, merged and checked). No record changed.** All checks pass (238 tests, up 11); my own count from the records matches every number; no eight words of any passage or question sit in `study/`.
   - Counted by code in `study/counts.json`; proposed in `study/kinds.md`, `study/modules.md`, `study/lists-proposal.md`.
   - **Kinds:** 13 in use, all kept. `complete-paragraph` (0 questions) dropped. Reading 68%, verbal ability 32%. `place-sentence` is new since 2022; `order-sentences` asked less now (none in 2024).
@@ -230,6 +236,8 @@ Nothing.
   - **What waits on it:** the note that mends the records to the decided ids (139 records), and every learning note after the sample.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 02:44 IST. A "sure" record may also hold a `doubt` (5 do); there the doubt is a note, not a rival the solver could not rule out.** The agent asked (0087). Written so on the reader's page; no record changed.
 
 - **18 Dec 2026, 02:36 IST. The sample learning note is sent before the lists are decided (note 0089).** It is for `S-locate-and-read`, the base skill, which the proposal keeps unchanged (287 questions). Its short passages are our own writing; its usual mistakes come from our own records. The agent stops after it, for you to read, as entry 2 asks of each new kind of work. This keeps the agent working while you decide the lists. Nothing waits on it.
 

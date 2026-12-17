@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 02:47 IST, round 73.
+
+- **Head of `main` last reviewed:** `a33cbc8` (0088 merged; its report not yet in the mailbox: read it next round). **0087 (`eb68882`) sound; 0088 by its diff sound.**
+  - 0087 diff from `8d084bc`: only `docs/For_the_reader.md`, `tests/for-the-reader.test.ts` (+2), BANK_STATUS. 0088 diff: `scripts/bank/for-a-person.ts` (reads records, writes one file; no fetch), `tests/for-a-person.test.ts` (+6), `checks/for-a-person.json`, page +17 lines, reader test +1 line, BANK_STATUS. No skip/only/todo, no address, no secret, no record/package/protected change.
+  - Ran in my copy on `a33cbc8`: types 0; 246 tests; check.ts 0; check-copy 0; for-a-person --check 0; lists --check 0; check-records --solved 0 for all 24 papers.
+  - for-a-person.json: settle 30 / glance 39 / no_key 7, ids the same as my list below; keys id year slot number group kind ours key sure status cases_in; longest value 47 chars.
+  - Page read whole: sound. Two mends sent as **0090**: (1) VA `text` holds the direction line at its head (my count: 204 VA, 198 direction null, all 198 with a direction-like first line; 6 set, 2019-2); page must say so, with the count, test checks the count. (2) Section 8 calls the record shape a draft: wrong, from-owner entry 2 "keep it".
+  - Agent's three questions answered in 0090: rests_on [1] for VA stands (entry 2 pt 4); sure+doubt allowed (decided, mine; in for-owner); empty doubt in second-solve = none.
+- **Queue (round 73):** 0089 (learning-note sample, `S-locate-and-read`; likely running), **0090** (sent: the two page mends).
+- **On 0088's report (next round):** read whole; counts 30/39/7; tests 240->246 fail-first.
+- **On 0089:** diff only check-notes.ts, its test(s), the note json, BANK_STATUS; read the note whole: passages our own, 120-220 words, not a past subject; answer every example and the try myself first, blind; mistakes in our words with ids by the every-20th rule (check the ids against the sorted list of first-way S-locate-and-read questions); eight-words over study/notes; check-notes 0; tests rise. Then to for-owner "Taken in" for the planning chat to read (handbook 9 step 6).
+- **On 0090:** diff only the page, `tests/for-the-reader.test.ts`, BANK_STATUS; page states 198 (or the count) and 2019-2 for the 6; section 8 says the shape stands (from-owner 17 Dec); test fails first; no record change.
+- **Next notes:** after 0090 the agent stands idle until the planning chat decides the lists and reads the sample (said in for-owner 02:44). When the lists decision lands: note mending records to decided ids (139 if as proposed) and skills.md/knowledge.md. When the sample's shape stands: learning notes in batches. BANK_STATUS double 0039 line (low). Any future fetch note's gate names check-copy.
+- **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
+- **Open with the owner:** the lists (02:36 IST).
+
+## Earlier rounds
+
+- **Round 72 (02:38 IST):**
 **Written:** Fri 18 Dec 2026, 02:38 IST, round 72.
 
 - **Head of `main` last reviewed:** `8d084bc` (0086, the lists proposed). **Sound.**
@@ -14,8 +33,6 @@
 - **Next notes:** after 0089 the agent stands idle until the planning chat decides the lists and reads the sample. When the lists decision lands: note mending records to decided ids (139 records if as proposed) and skills.md/knowledge.md. When the sample's shape stands: learning notes in batches (a few skills a note), by my gate. Possible filler if idle long: read all 54 S-apply-idea uses against its line (a count, no record change) — only after the decision says it is wanted. BANK_STATUS double 0039 line (low). Any future fetch note's gate names check-copy.
 - **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
 - **Open with the owner:** the lists (02:36 IST).
-
-## Earlier rounds
 
 - **Round 71 (02:29 IST):**
 **Written:** Fri 18 Dec 2026, 02:29 IST, round 71.

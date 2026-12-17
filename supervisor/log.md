@@ -840,3 +840,14 @@ One short entry for each round, newest last.
 - for-owner: Taken in 02:36 (0086); Open 02:36 (do the lists stand; my yes); Decided 02:36 (sample note sent before the decision).
 - **Sent 0089** (learning-note sample, `S-locate-and-read`, with `check-notes.ts`; stop after it). Decided, the owner's to overrule: the sample goes now on a skill the proposal keeps unchanged, so the agent does not wait.
 - Queue: 0087 (running), 0088, 0089.
+
+## Round 73 — Fri 18 Dec 2026, 02:42–02:47 IST
+
+- New: report on 0087, merged as `eb68882`. 0088 also merged on `main` (`a33cbc8`); its report not yet in the mailbox. No new owner entry.
+- **Merge reviewed: `eb68882` (0087, `docs/For_the_reader.md`). Sound.** Only the page, its test (+2), BANK_STATUS. No record, code, package or protected change; no request.
+- **Merge reviewed by its diff: `a33cbc8` (0088, the list for a person). Sound.** Program reads records and writes one file, no fetch; tests +6; list ids match my own (settle 30, glance 39, no key 7); ids and short fields only.
+- Ran in my copy on `a33cbc8`: types pass; `npm test` 246 pass; `check.ts` 0; `check-copy.ts` 0; `for-a-person.ts --check` 0; `lists.ts --check` 0; `check-records --solved` 0 for all 24 papers.
+- Read the page whole. Two faults for a reader: it does not say that 198 of 204 questions that stand alone hold the direction line inside `text` (my count by code), and it calls the record shape a draft though the planning chat decided it on 17 Dec.
+- **Sent 0090** (the two mends, a test on the count, no record change; answers the agent's three questions). Decided, the owner's to overrule: a "sure" record may hold a doubt as a note.
+- for-owner: Taken in 02:44 (0087, 0088); Decided 02:44.
+- Queue: 0089, 0090. After 0090 the agent waits on the lists decision and the sample read.
