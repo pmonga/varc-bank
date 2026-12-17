@@ -1,0 +1,37 @@
+{
+  "asks": "What the author thinks of the anti-litter body.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "Paragraph 4 says the body's kindly face hid the firms' role and shifted blame to the public."
+  },
+  "entry_point": "Paragraph 4's at face value.",
+  "ways": [
+    "read the author's verdict",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The body was formed by firms together."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It speaks of tackling pollution."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It uses the passage's own label."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q31",
+  "year": 2018,
+  "slot": 1,
+  "number": 31,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which of the following interventions would the author most strongly support:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "having all consumers change their plastic consumption habits."
+    },
+    {
+      "id": "2",
+      "text": "recycling all plastic debris in the seabed."
+    },
+    {
+      "id": "3",
+      "text": "passing regulations targeted at producers that generate plastic products."
+    },
+    {
+      "id": "4",
+      "text": "completely banning all single-use plastic bags."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s1-p5",
+  "from": "past_papers/read/cracku/2018/slot1/varc/q031.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q14",
+  "year": 2018,
+  "slot": 1,
+  "number": 14,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In the first paragraph, the author laments the fact that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the new war memorial will be built right next to India Gate."
+    },
+    {
+      "id": "2",
+      "text": "there is no recognition of the Indian soldiers who served in the Second World War."
+    },
+    {
+      "id": "3",
+      "text": "India lost thousands of human lives during the Second World War."
+    },
+    {
+      "id": "4",
+      "text": "funds will be wasted on another war memorial when we already have the India Gate memorial."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s1-p2",
+  "from": "past_papers/read/cracku/2018/slot1/varc/q014.json"
+}

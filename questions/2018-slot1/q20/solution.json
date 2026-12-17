@@ -1,0 +1,51 @@
+{
+  "answer": "1432",
+  "ways": [
+    {
+      "name": "from the canopy to the swifts",
+      "steps": [
+        "Opener: sentence 1, the canopy and its sunlight, sets the scene the others build on.",
+        "1 then 4: the sunshine and the canopy of 4 take up those of 1, and 4 brings in insects and the swifts that eat them.",
+        "4 then 3: 3 enlarges on the swifts just named as hunters, saying how their build suits the chase of those insects.",
+        "The pair 3 then 2 has no pointing link; 2 is placed last as it widens their hunting beyond the woods. Order 1432."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "test the one-move rivals",
+      "steps": [
+        "Breaking 1-4 fails: 1324, 1342, 3142 leave the sunshine above the canopy cut from the canopy's sunlight; 4132, 4312, 4321 put 4's canopy before 1 brings it in.",
+        "1243 puts 2 before swifts are shown hunting in the woods, so its not only in woodland denies what has not been said; 2143 opens on that same denial.",
+        "1423 breaks no link: 2 can follow 4 as a widening and 3 then gives the build. It survives, so the order is not sure."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1423",
+      "why_wrong": "Reads well too; it is less natural only because 3 describes the swifts just named, before their range is widened."
+    },
+    {
+      "choice": "1243",
+      "why_wrong": "2 widens the swifts' range before 4 has set them hunting over the woods."
+    }
+  ],
+  "check": "Scene, then the insects and the swifts over it, then the swifts' build, then their wider range: each step carries the last one's subject.",
+  "sure": "not sure",
+  "doubt": "Rival order 1423: it keeps the canopy and the insects above it first, then says at once that swifts hunt beyond woods too, and then says how their bodies fit the chase, linked by insects in the air leading to chasing flying insects. No link breaks in it. For 1432: 3 enlarges on the swifts just named as hunters in 4, and 2 then widens their range as a close. Both read well; the order of 3 and 2 rests on no pointing word."
+}

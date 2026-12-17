@@ -1,0 +1,54 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the frame, then match",
+      "steps": [
+        "Name the text's frame: in Europe, seeing land as a geometric object grew alongside seeing the body that way.",
+        "Leonardo and the later rise of landscape as its own art form are cases of that tie.",
+        "Choice 1 states the tie between the body's three-dimensional reading and the same reading of land: choice 1."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out the parts",
+      "steps": [
+        "Choice 2 gives only the last sentence's date, and shifts it.",
+        "Choices 3 and 4 put the artists at the centre, and 4 makes them the cause; the text gives them as a sign of the tie.",
+        "Choice 1 alone keeps the frame."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Only the closing detail, and it moves the date from the end of the century to its turn."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Mixes two claims: the artists helped grasp landscape's structure; the text does not say they aided its study as a genre."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Makes the artists the cause of landscape as an art subject, which the text never claims."
+    }
+  ],
+  "check": "The text opens on the body-land tie and every later sentence serves it; choice 1 is that tie.",
+  "sure": "not sure",
+  "doubt": "Rival choice 3: it joins the Renaissance artists to landscape's rise as its own subject, both of which the text names. Against it: the text says those artists helped people grasp landscape's structure, not that they aided its study as a genre, and the text's frame is the tie between seeing the body and seeing land as geometric forms, which only choice 1 holds. Choice 1 says one led to the other where the text says they are linked in history, so a strict reader may balk at its causal tone."
+}

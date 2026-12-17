@@ -1,0 +1,51 @@
+{
+  "answer": "3241",
+  "ways": [
+    {
+      "name": "from the site's words to the hard concepts",
+      "steps": [
+        "Opener: sentence 3 gives what the network's site says about how posts are ranked; 2 and 4 react to it, and 1 needs the talk of openness first.",
+        "3 then 2: the it of 2 is the ranking 3 describes, and 2 picks out the vague closing words of the quote in 3.",
+        "2 then 4: 4 spells out the deeper problem 2 announced: only some rules are shown, the method stays hidden.",
+        "4 then 1: 1 takes up the two ideals 4 ends on and goes further: even done openly, they are hard. Order 3241."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "test the one-move rivals",
+      "steps": [
+        "Opening on 1 (1324) leaves its even if done openly with no talk of openness before it; opening on 2 or 4 (2341, 2413, 2431, 4321) leaves it, or we are only told, with nothing named.",
+        "Keeping 3 first: 3124 and 3214 put 1 before the complaint it answers; 3412 puts the explanation before the problem is raised and cuts 2's it from 3.",
+        "3421 puts 2's deeper problem after 4 has already given it. All nine fail; 3241 stands."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1324",
+      "why_wrong": "1's concession about openness has nothing before it to concede to."
+    },
+    {
+      "choice": "3421",
+      "why_wrong": "The deeper problem is announced after it has been spelled out."
+    }
+  ],
+  "check": "Quote, its fault, the fault spelled out, then the harder point beyond it: each sentence answers the last.",
+  "sure": "sure",
+  "doubt": null
+}

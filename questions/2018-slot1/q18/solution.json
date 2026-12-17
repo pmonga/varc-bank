@@ -1,0 +1,54 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "deny the trend",
+      "steps": [
+        "The author's view rests on a trend: more and more data on well-being, used on individuals.",
+        "A finding that those collecting such data are pulling back cuts the trend away.",
+        "Choice 1: choice 1."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out what fits",
+      "steps": [
+        "Choices 2, 3 and 4 all show more tracking of feelings and well-being.",
+        "Each fits the trend the author describes, so each supports the view.",
+        "Only choice 1 runs against it."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "More adoption of such devices fits the trend."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Gyms gathering well-being data fit both the trend and the gym image of paragraph 6."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "People tracking their own well-being fits the personal project of paragraph 6."
+    }
+  ],
+  "check": "Only a decline in collecting well-being data undercuts a view built on its rise.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,53 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "go to the 1970s",
+      "steps": [
+        "Paragraph 6: since the 1970s depression is seen as a fault inside the person, never the result of conditions.",
+        "The author says this only raises each person's sense of being answerable for feelings, and of failure.",
+        "That is more strain from being held responsible for one's own happiness: choice 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-read-tone"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-tone-words"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 calls it freeing; the author calls it a burden.",
+        "Choice 2 calls it welcome; the author's words are critical.",
+        "Choice 4 brings in brain science as an authority, which is not the claim. Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Nothing says people grew less reliant on experts."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The author does not welcome the shift; it adds blame."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The shift is to see depression as an inner defect, not to make brain science the judge of feeling."
+    }
+  ],
+  "check": "The author's word for the effect is that it escalates responsibility and failure: strain, as choice 3 says.",
+  "sure": "sure",
+  "doubt": null
+}

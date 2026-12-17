@@ -1,0 +1,6 @@
+{
+  "q02": {"pairs": [["4", "2"], ["2", "1"], ["1", "3"]], "first": "4", "way": "follow the story in time"},
+  "q20": {"pairs": [["1", "4"], ["4", "3"]], "first": "1", "way": "from the canopy to the swifts"},
+  "q21": {"pairs": [["4", "1"], ["1", "3"]], "first": "2", "way": "claim, first group, second group"},
+  "q28": {"pairs": [["3", "2"], ["2", "4"], ["4", "1"]], "first": "3", "way": "from the site's words to the hard concepts"}
+}

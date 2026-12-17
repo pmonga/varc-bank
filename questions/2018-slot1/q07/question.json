@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q07",
+  "year": 2018,
+  "slot": 1,
+  "number": 7,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage makes all of the following claims EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "elephants establish extended and enduring familial relationships as do humans."
+    },
+    {
+      "id": "2",
+      "text": "human actions such as poaching and culling have created stressful conditions for elephant communities."
+    },
+    {
+      "id": "3",
+      "text": "the elephant response to deeply disturbing experiences is similar to that of humans."
+    },
+    {
+      "id": "4",
+      "text": "elephant mothers are evolving newer ways of rearing their calves to adapt to emerging threats."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s1-p1",
+  "from": "past_papers/read/cracku/2018/slot1/varc/q007.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q03",
+  "year": 2018,
+  "slot": 1,
+  "number": 3,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four summaries. Choose the option that best captures the author’s position.\nArtificial embryo twinning is a relatively low-tech way to make clones. As the name suggests, this technique mimics the natural process that creates identical twins. In nature, twins form very early in development when the embryo splits in two. Twinning happens in the first days after egg and sperm join, while the embryo is made of just a small number of unspecialized cells. Each half of the embryo continues dividing on its own, ultimately developing into separate, complete individuals. Since they developed from the same fertilized egg, the resulting individuals are genetically identical.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Artificial embryo twinning is low-tech and mimetic of the natural development of genetically identical twins from the embryo after fertilization."
+    },
+    {
+      "id": "2",
+      "text": "Artificial embryo twinning is low-tech and is close to the natural development of twins where the embryo splits into two identical twins."
+    },
+    {
+      "id": "3",
+      "text": "Artificial embryo twinning is low-tech unlike the natural development of identical twins from the embryo after fertilization."
+    },
+    {
+      "id": "4",
+      "text": "Artificial embryo twinning is just like the natural development of twins, where during fertilization twins are formed."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2018/slot1/varc/q003.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q08",
+  "year": 2018,
+  "slot": 1,
+  "number": 8,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In the first paragraph, Bradshaw uses the term “violence” to describe the recent change in the human-elephant relationship because, according to her:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "both humans and elephants have killed members of each other’s species."
+    },
+    {
+      "id": "2",
+      "text": "there is a purposefulness in human and elephant aggression towards each other."
+    },
+    {
+      "id": "3",
+      "text": "human-elephant interactions have changed their character over time."
+    },
+    {
+      "id": "4",
+      "text": "elephant herds and their habitat have been systematically destroyed by humans."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s1-p1",
+  "from": "past_papers/read/cracku/2018/slot1/varc/q008.json"
+}

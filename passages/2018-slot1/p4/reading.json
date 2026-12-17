@@ -1,0 +1,37 @@
+{
+  "subject": "New evidence that evolution works through more than genes: parents can pass on what they learned, through epigenetic marks and culture.",
+  "kind_of_writing": "Popular science essay that argues against a received view.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Opens on a puzzle: mice taught to fear a smell had young and grandyoung who feared it too, though the inheritance of learned traits is held impossible."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "States the dominant modern view (selection plus Mendelian genes explain adaptation) and says new fields show evolution is more complex."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Reworks an older image of culture on a genetic lead: genes now hold many dogs pulling different ways, the other forces of inheritance."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Explains epigenetic marks, how some survive into the next generation, and returns to the mice to explain their fear."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Widens the case to culture and parental effects; all these work over different spans of time and let organisms adapt fast, with genes following."
+    }
+  ],
+  "tone": "Confident and explanatory, gently corrective of the textbook view."
+}

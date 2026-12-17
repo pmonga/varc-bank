@@ -1,0 +1,38 @@
+{
+  "asks": "Which outcome of the war the author does not list.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4
+    ],
+    "in_our_words": "Paragraph 4 says India ended the war as a major creditor to Britain."
+  },
+  "entry_point": "The line on creditors in paragraph 4.",
+  "ways": [
+    "check the debt",
+    "tick off the three listed"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "US interest is in paragraph 3, apart from the list of outcomes in paragraph 4."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The famine is a cost, which might not seem an outcome."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is a political change, which might seem outside a list of war outcomes."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

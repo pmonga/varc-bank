@@ -1,0 +1,53 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "go to her reason",
+      "steps": [
+        "Paragraph 1: she gives her reason for the word: the intent behind the acts.",
+        "She applies it to people's aggression and, at times, to elephants'.",
+        "Choice 2 says purpose lies in both sides' aggression: choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 is about killing, not intent; it is not her reason.",
+        "Choice 3 is the change itself, not why she names it violence.",
+        "Choice 4 is a fact from later paragraphs, again not her reason. Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Killing is not the reason she gives; intent is."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "States that the bond changed, not why the change is called violence."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "A fact from later in the passage, not her reason for the word."
+    }
+  ],
+  "check": "Her own explanation in paragraph 1 rests on intent; choice 2 alone names intent.",
+  "sure": "sure",
+  "doubt": null
+}

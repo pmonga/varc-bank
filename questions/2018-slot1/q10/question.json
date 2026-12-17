@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q10",
+  "year": 2018,
+  "slot": 1,
+  "number": 10,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author suggests that a major reason why India has not so far acknowledged its role in the Second World War is that it:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "wants to forget the human and financial toll of the War on the country."
+    },
+    {
+      "id": "2",
+      "text": "has been focused on building an independent, non-colonial political identity."
+    },
+    {
+      "id": "3",
+      "text": "views the War as a predominantly Allied effort, with India playing only a supporting role."
+    },
+    {
+      "id": "4",
+      "text": "blames the War for leading to the momentous partition of the country."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s1-p2",
+  "from": "past_papers/read/cracku/2018/slot1/varc/q010.json"
+}

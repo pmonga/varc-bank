@@ -1,0 +1,37 @@
+{
+  "asks": "What the author regrets in paragraph 1.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Paragraph 1 closes by saying the war is erased between the two memorials."
+  },
+  "entry_point": "The last sentence of paragraph 1.",
+  "ways": [
+    "read the last line of paragraph 1",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The siting is the paragraph's chief detail."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Death in war is the memorial's theme."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Two memorials might seem a waste."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

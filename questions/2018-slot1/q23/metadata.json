@@ -1,0 +1,33 @@
+{
+  "id": "2018-s1-q23",
+  "section": "VARC",
+  "area": "RC",
+  "kind": "meaning-in-context",
+  "source": {
+    "exam": "CAT",
+    "year": 2018,
+    "slot": 1,
+    "number": 23,
+    "site": "cracku",
+    "read_file": "past_papers/read/cracku/2018/slot1/varc/q023.json"
+  },
+  "key": {
+    "value": null,
+    "from": null,
+    "official": false,
+    "agrees_with_ours": null
+  },
+  "status": "solved",
+  "review": [
+    {
+      "by": "agent",
+      "note": "0061",
+      "what": "first blind solve",
+      "on": "2026-12-17"
+    }
+  ],
+  "made": "taken as it is",
+  "created": "2026-12-17",
+  "updated": "2026-12-17",
+  "version": 1
+}

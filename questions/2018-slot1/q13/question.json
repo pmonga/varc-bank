@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q13",
+  "year": 2018,
+  "slot": 1,
+  "number": 13,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author claims that omitting mention of Indians who served in the Second World War from the new National War Memorial is:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "is something which can be rectified in future by constructing a separate memorial."
+    },
+    {
+      "id": "2",
+      "text": "a reflection of misplaced priorities of the post-independence Indian governments."
+    },
+    {
+      "id": "3",
+      "text": "appropriate as their names can always be included in the India Gate memorial."
+    },
+    {
+      "id": "4",
+      "text": "a reflection of the academic and popular view of India’s role in the War."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s1-p2",
+  "from": "past_papers/read/cracku/2018/slot1/varc/q013.json"
+}

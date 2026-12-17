@@ -1,0 +1,37 @@
+{
+  "asks": "What the author means by the lie in paragraph 1.",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Paragraph 1's last sentence names the lie: blame on consumers and faith in changing habits."
+  },
+  "entry_point": "The last sentence of paragraph 1.",
+  "ways": [
+    "read the sentence that names the lie",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Recycling is the next paragraph's subject."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The scale of the problem is in the same paragraph."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It uses the paragraph's opening words."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

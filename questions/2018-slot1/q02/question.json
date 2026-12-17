@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q02",
+  "year": 2018,
+  "slot": 1,
+  "number": 2,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, and 4) given in this question, when properly sequenced, form a coherent paragraph. Decide on the proper order for the sentences and key in this sequence of four numbers as your answer.\n1.The eventual diagnosis was skin cancer and after treatment all seemed well.\n2. The viola player didn’t know what it was; nor did her GP.\n3. Then a routine scan showed it had come back and spread to her lungs.\n4. It started with a lump on Cathy Perkins’ index finger.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "The eventual diagnosis was skin cancer and after treatment all seemed well."
+    },
+    {
+      "number": 2,
+      "text": "The viola player didn’t know what it was; nor did her GP."
+    },
+    {
+      "number": 3,
+      "text": "Then a routine scan showed it had come back and spread to her lungs."
+    },
+    {
+      "number": 4,
+      "text": "It started with a lump on Cathy Perkins’ index finger."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2018/slot1/varc/q002.json"
+}

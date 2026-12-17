@@ -1,0 +1,52 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "go to the cause named",
+      "steps": [
+        "Paragraph 5: the cause is a lax legal framework; paragraph 4 regrets that laws on producers' duty were blocked.",
+        "So the author would most back rules aimed at producers: choice 3."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 puts it on consumers, the lie the author rejects.",
+        "Choice 2 is recycling, which the author calls far too small.",
+        "Choice 4 is a ban on one item, all of them; the author speaks of the law and producers, not bans. Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The author rejects putting the load on consumers."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Recycling is called a distraction from the cause."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "A total ban on one item is stronger and narrower than the author's call for law on producers."
+    }
+  ],
+  "check": "Both of the author's remedies, law and producers' duty, meet in choice 3.",
+  "sure": "sure",
+  "doubt": null
+}

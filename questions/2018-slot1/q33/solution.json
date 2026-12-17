@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read the analogy",
+      "steps": [
+        "Paragraph 2 likens recycling to a tiny act against a vast collapse: it feels good, does nothing, and hides the cause.",
+        "Recycling is a consumer's act; so the image is of tackling plastic through consumer habits.",
+        "Choice 4."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-figurative-language",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1, throwaway bags, is what the author calls the real problem, not the futile act.",
+        "Choice 2, producers' duty, is the author's remedy.",
+        "Choice 3, new technology, is not in the image. Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-figurative-language",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Single-use plastic is the cause the image points away from, not the futile act."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Producers' duty is what the author wants, not the futile act."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Technology is not what the image stands for."
+    }
+  ],
+  "check": "The nail is recycling, an individual's habit; choice 4 names consumer behaviour.",
+  "sure": "sure",
+  "doubt": null
+}

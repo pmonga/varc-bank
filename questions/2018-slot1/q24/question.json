@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q24",
+  "year": 2018,
+  "slot": 1,
+  "number": 24,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which of the following options best describes the author's argument?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Wilson’s theory of evolution is scientifically superior to either Darwin’s or Mendel’s."
+    },
+    {
+      "id": "2",
+      "text": "Darwin’s theory of natural selection cannot fully explain evolution."
+    },
+    {
+      "id": "3",
+      "text": "Darwin’s and Mendel’s theories together best explain evolution."
+    },
+    {
+      "id": "4",
+      "text": "Mendel’s theory of inheritance is unfairly underestimated in explaining evolution."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s1-p4",
+  "from": "past_papers/read/cracku/2018/slot1/varc/q024.json"
+}

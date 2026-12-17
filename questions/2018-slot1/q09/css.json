@@ -1,0 +1,39 @@
+{
+  "asks": "Which step the researcher would most likely back against elephant aggression.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      5,
+      6
+    ],
+    "in_our_words": "Paragraphs 5 and 6 say herds show the signs of trauma seen in people and that the two species' brains are much alike."
+  },
+  "entry_point": "The likeness to human trauma in paragraph 5.",
+  "ways": [
+    "apply her diagnosis",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It builds on the likeness she stresses."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It names early brain growth, which paragraph 4 raises."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Hormones are named in the passage."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

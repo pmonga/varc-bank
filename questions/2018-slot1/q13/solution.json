@@ -1,0 +1,52 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "go to the claim",
+      "steps": [
+        "Paragraph 2: the memorial's plan was not careless; it truly shows that scholars and the public have not yet faced the war.",
+        "Choice 4 says it reflects the academic and popular view: choice 4."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 offers a separate memorial; the author wants the war in the new one.",
+        "Choice 2 blames the priorities of later governments; the author points to scholars and public memory.",
+        "Choice 3 calls the omission fitting; the author regrets it. Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The author's remedy, in paragraph 5, is to bring the war into the new memorial."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The author blames history and memory, not government priorities as such."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The author regrets the omission; nothing calls it fitting."
+    }
+  ],
+  "check": "Paragraph 2 says outright that the plan mirrors how scholars and the public see the war.",
+  "sure": "sure",
+  "doubt": null
+}

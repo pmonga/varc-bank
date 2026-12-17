@@ -1,0 +1,33 @@
+{
+  "asks": "Which of five sentences does not fit the paragraph the others make.",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "3 frames, 2 gives the cause, 4 the hidden nature, 5 the contrast; 1 draws a conclusion none of them supports."
+  },
+  "entry_point": "The thus in 1, which claims a conclusion the others do not give.",
+  "ways": [
+    "build by links, find the clash",
+    "test each as the odd one"
+  ],
+  "traps": [
+    {
+      "choice": "5",
+      "why_tempting": "It speaks of what would have happened, not what did."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It reads like a loose opener."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "5",
+      "closeness": "far"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "apply her diagnosis",
+      "steps": [
+        "Her claim: the aggression is trauma, the same disorder people get after violence (paragraphs 5 and 6).",
+        "If the cause is trauma like that of people, the fitting response treats the trauma.",
+        "Choice 1 builds treatment on what is known of treating such trauma in people: choice 1."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 4 studies hormones, the usual cause she sets aside.",
+        "Choice 2 funds research into likeness in general, not the problem of aggression.",
+        "Choice 3 would study the harm she already finds shown, and by isolating calves would repeat it. Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Broad research on likeness does not address the aggression."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "She treats the harm as shown; more study, by isolating calves, does nothing to address it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Hormones are the usual cause she sets aside in paragraph 2."
+    }
+  ],
+  "check": "A trauma reading calls for trauma care; only choice 1 acts on the cause she names.",
+  "sure": "sure",
+  "doubt": null
+}

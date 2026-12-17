@@ -1,0 +1,37 @@
+{
+  "asks": "A main reason, as the author suggests, why India has not owned its part in the war.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "Paragraph 2: the war is read only as background to independence, and the new states sought fresh stories to stand on."
+  },
+  "entry_point": "Paragraph 2, which explains the neglect.",
+  "ways": [
+    "go to the reasons",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The toll is a theme in paragraph 4."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It sounds like little more than background."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "War and partition are linked in paragraph 4."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

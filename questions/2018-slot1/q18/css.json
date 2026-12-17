@@ -1,0 +1,38 @@
+{
+  "asks": "Which finding would undermine the author's view.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      4,
+      5
+    ],
+    "in_our_words": "Paragraphs 4 and 5 describe growing, intrusive collection of well-being data turned on individuals."
+  },
+  "entry_point": "The trend named in paragraph 5.",
+  "ways": [
+    "deny the trend",
+    "strike out what fits"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It sounds like a definitive new fact."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Gyms are in the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It sounds like people taking charge."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "far"
+    }
+  }
+}

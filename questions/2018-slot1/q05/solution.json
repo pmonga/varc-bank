@@ -1,0 +1,54 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "name what the whole builds to",
+      "steps": [
+        "Paragraph 2 gives the researcher's claim against the usual causes: herds suffer a trauma of the whole species.",
+        "Paragraphs 3 to 6 back it: what herd life was, how it was torn, the trauma signs, the likeness of brains.",
+        "Choice 2 states that claim as the reading of today's aggression: choice 2."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out the parts",
+      "steps": [
+        "Choice 1 is the last paragraph's support, not the point.",
+        "Choice 3 is the opening fact the passage sets out to explain.",
+        "Choice 4 says elephants are social like people; the passage says they are social, not that it is like people. Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "A support from the last paragraph, not the argument."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The change the passage opens on and explains, not its argument."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Draws a likeness of social life the passage does not argue, and it is only background."
+    }
+  ],
+  "check": "Every paragraph after the first serves the trauma claim; only choice 2 is that claim.",
+  "sure": "sure",
+  "doubt": null
+}

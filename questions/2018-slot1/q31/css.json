@@ -1,0 +1,39 @@
+{
+  "asks": "Which step the author would most strongly back.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 5 blames a permissive legal framework; paragraph 4 regrets the blocking of producer responsibility laws."
+  },
+  "entry_point": "The legal framework in paragraph 5.",
+  "ways": [
+    "go to the cause named",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The author grants we could all do more."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Plastic in the sea is a harm named."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The author attacks throwaway plastic."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

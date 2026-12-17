@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q06",
+  "year": 2018,
+  "slot": 1,
+  "number": 6,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In paragraph 4, the phrase, “The fabric of elephant society . . . has[s] effectively been frayed by . . .” is:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "an accurate description of the condition of elephant herds today."
+    },
+    {
+      "id": "2",
+      "text": "a metaphor for the effect of human activity on elephant communities."
+    },
+    {
+      "id": "3",
+      "text": "an exaggeration aimed at bolstering Bradshaw’s claims."
+    },
+    {
+      "id": "4",
+      "text": "an ode to the fragility of elephant society today."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s1-p1",
+  "from": "past_papers/read/cracku/2018/slot1/varc/q006.json"
+}

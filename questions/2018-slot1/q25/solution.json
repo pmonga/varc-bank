@@ -1,0 +1,53 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "deny the main message",
+      "steps": [
+        "The main message: evolution works through more than selection and genes.",
+        "A study showing selection and inheritance alone shape evolution denies it: choice 1."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out what fits",
+      "steps": [
+        "Choice 2, the weight of epigenetic inheritance, supports the message.",
+        "Choice 3, ecology as a force, fits the many dogs; even its primacy does not bring back the gene-only view.",
+        "Choice 4, social and cultural factors, supports the message. Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Supports the role of epigenetics the passage argues."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "A force beyond genes fits the passage, even if ranked high."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Culture is one of the inheritances the passage adds."
+    }
+  ],
+  "check": "Only choice 1 brings back the single-cause view the passage rejects.",
+  "sure": "sure",
+  "doubt": null
+}

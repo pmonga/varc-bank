@@ -1,0 +1,53 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "take the passage's frame",
+      "steps": [
+        "Paragraph 1: the result should not happen, since school teaches that learned traits cannot pass on.",
+        "So the experiment is put forward as a sign of that very thing: the inheritance of acquired characteristics.",
+        "Choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choices 3 and 4, mental markers and personality, are not what was passed on or what the passage names.",
+        "Choice 1 is the case itself; the passage uses it to point beyond, to acquired traits in general.",
+        "Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "True of the mice, but the passage uses the case to point to the wider principle."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage speaks of chemical marks on genes, not psychological markers."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "No personality traits are passed on in the experiment."
+    }
+  ],
+  "check": "Paragraph 1 sets the case against the rule that acquired traits are not inherited; it points to that rule's breach.",
+  "sure": "not sure",
+  "doubt": "Rival choice 1: the mice's young inherited a fear their parents had learned, and choice 1 says just that. Against it: the question asks what the experiment points to, and paragraph 1 frames it as a case of the inheritance of acquired characteristics, the general thing held impossible; the fear is the instance, the acquired trait the principle. A reader who takes points to as what it shows directly may pick 1."
+}

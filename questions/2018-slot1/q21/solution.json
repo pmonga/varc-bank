@@ -1,0 +1,51 @@
+{
+  "answer": "2413",
+  "ways": [
+    {
+      "name": "claim, first group, second group",
+      "steps": [
+        "Opener: sentence 2, the general claim that democracy cannot live with deep inequality; the others are its case.",
+        "2 then 4: a general claim and its first case, the rich who use money to keep power. This pair rests on that role, not on a pointing word.",
+        "4 then 1: another group needs a first group just before it, the rich of 4.",
+        "1 then 3: these people and they in 3 are the unwitting enablers of 1, who think they help but keep the system going. Order 2413."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "test the one-move rivals",
+      "steps": [
+        "Opening on 1 (1243) or putting 1 straight after 2 (2134, 2143) leaves another group with no first group.",
+        "Putting 3 before 1 (2341, 2431, 3241) gives they with no one, or the wrong ones, to point to; 4123 and 4213 split 4 from 1 or 1 from 3.",
+        "4132 breaks no link: 2 can close as a conclusion. It survives, so the order is not sure."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4132",
+      "why_wrong": "Holds every link but ends on the general claim with no mark of conclusion; the claim reads better as the frame."
+    },
+    {
+      "choice": "4213",
+      "why_wrong": "2 cuts the second group off from the first group it is set against."
+    }
+  ],
+  "check": "A claim, then the rich, then a second group set against them, then what that group does: each link holds.",
+  "sure": "not sure",
+  "doubt": "Rival order 4132: it opens on the rich holding on to power, adds the second group and what they do, and closes on the claim that democracy and such inequality cannot live together. No pointing word bars 2 from the end. For 2413: 2 is a general claim and the rest is the case, who keeps the inequality going, which reads more naturally after the claim than before it with no word of conclusion."
+}

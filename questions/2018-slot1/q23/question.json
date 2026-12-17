@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q23",
+  "year": 2018,
+  "slot": 1,
+  "number": 23,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage uses the metaphor of a dog walker to argue that evolutionary adaptation is most comprehensively understood as being determined by:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "ecological, hormonal, extra genetic and genetic legacies."
+    },
+    {
+      "id": "2",
+      "text": "genetic, epigenetic, developmental factors, and ecological legacies."
+    },
+    {
+      "id": "3",
+      "text": "extra genetic, genetic, epigenetic and genomic legacies."
+    },
+    {
+      "id": "4",
+      "text": "socio-cultural, genetic, epigenetic, and genomic legacies."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s1-p4",
+  "from": "past_papers/read/cracku/2018/slot1/varc/q023.json"
+}

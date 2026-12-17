@@ -1,0 +1,37 @@
+{
+  "asks": "Which summary best holds the author's point.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "After an opening line, the text names the professions view, its focus on institutions, and its fault: it keeps knowledge making to a select few."
+  },
+  "entry_point": "The sentence that brings in the professions view.",
+  "ways": [
+    "take the frame and its fault",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It names institutions and higher education, both in the text."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It is a true line from the start of the text."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It echoes the mention of earlier research on management."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

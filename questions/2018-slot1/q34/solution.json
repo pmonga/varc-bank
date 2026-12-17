@@ -1,0 +1,52 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the sentence that names the lie",
+      "steps": [
+        "Paragraph 1's last sentence says what the lie is: that wasteful consumers are to blame and personal habits will fix it.",
+        "Choice 3, blame placed on consumers: choice 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 2 says the problem is played down; the author grants it is huge and calls that true.",
+        "Choice 1 says recycling's effects are understated; the author says the reverse.",
+        "Choice 4 is the paragraph's opening remark on being lied to, not the lie. Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The author thinks recycling's effect is overstated, not understated."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The author calls the size of the problem true, not a lie."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "That is a remark about lies in general, not the lie itself."
+    }
+  ],
+  "check": "Paragraph 1 states the lie in its own words; choice 3 restates it.",
+  "sure": "sure",
+  "doubt": null
+}

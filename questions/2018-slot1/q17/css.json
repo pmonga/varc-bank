@@ -1,0 +1,37 @@
+{
+  "asks": "What the author thinks of the 1970s change in how depression is seen.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      6
+    ],
+    "in_our_words": "Paragraph 6 says the inner-fault view of depression raises the burden and the sense of failure."
+  },
+  "entry_point": "The mention of the 1970s in paragraph 6.",
+  "ways": [
+    "go to the 1970s",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It sounds like personal control."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It names the older view of circumstances."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Neurology is named in the same sentence."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

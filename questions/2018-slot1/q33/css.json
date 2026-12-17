@@ -1,0 +1,37 @@
+{
+  "asks": "What the nail and skyscraper image of paragraph 2 means.",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "Paragraph 2 compares recycling to a futile act that hides the cause, then names throwaway plastic as that cause."
+  },
+  "entry_point": "The comparison at the start of paragraph 2.",
+  "ways": [
+    "read the analogy",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Bags are named in the same paragraph."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It is the author's aim."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Abuse of technology is named."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

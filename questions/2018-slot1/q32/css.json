@@ -1,0 +1,37 @@
+{
+  "asks": "Which harm of plastic the author does not list.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "Paragraph 3 lists the harms of plastic; none concerns air."
+  },
+  "entry_point": "The list of harms in paragraph 3.",
+  "ways": [
+    "check each harm in paragraph 3",
+    "tick off the three listed"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Poison is a strong word, stronger than the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Digestion is not named in so many words."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Non-degradation goes beyond slow."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "far"
+    }
+  }
+}

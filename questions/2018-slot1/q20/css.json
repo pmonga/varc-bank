@@ -1,0 +1,33 @@
+{
+  "asks": "The order of four sentences on woodland light, insects and swifts.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "1 and 4 are tied by the canopy and the sunshine; 4 brings the swifts that 3 and 2 go on about."
+  },
+  "entry_point": "The pair 1 and 4, joined by the canopy and the sun.",
+  "ways": [
+    "from the canopy to the swifts",
+    "test the one-move rivals"
+  ],
+  "traps": [
+    {
+      "choice": "1423",
+      "why_tempting": "2's woods follow straight on from 4's woods."
+    },
+    {
+      "choice": "1243",
+      "why_tempting": "2 names woodland, like 1."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1423",
+      "closeness": "very near"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "asks": "Which finding would negate the passage's main message.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      5
+    ],
+    "in_our_words": "Paragraph 2 rejects the view that selection and inheritance fully explain adaptation; paragraph 5 sums up the many forces."
+  },
+  "entry_point": "The main message from paragraph 2.",
+  "ways": [
+    "deny the main message",
+    "strike out what fits"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Critical sounds strong."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Primacy of one force might seem to undo the many."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Markers sounds like the passage's chemical marks."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "far"
+    }
+  }
+}

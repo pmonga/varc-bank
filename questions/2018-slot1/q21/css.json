@@ -1,0 +1,33 @@
+{
+  "asks": "The order of four sentences on inequality and those who sustain it.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "4 and 1 are tied by a first group and another group; 1 and 3 by the enablers and what they do; 2 frames them."
+  },
+  "entry_point": "The phrase another group in 1, which needs the rich of 4 before it.",
+  "ways": [
+    "claim, first group, second group",
+    "test the one-move rivals"
+  ],
+  "traps": [
+    {
+      "choice": "4132",
+      "why_tempting": "2 can sound like a closing verdict."
+    },
+    {
+      "choice": "4213",
+      "why_tempting": "4 can sound like an opener."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4132",
+      "closeness": "very near"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read the last line of paragraph 1",
+      "steps": [
+        "Paragraph 1 ends on the point it builds to: between the old memorial and the new, India's part in the Second World War is wiped out.",
+        "That is the regret: no honour for those who served in that war: choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-read-tone"
+      ],
+      "knowledge": [
+        "K-tone-words",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 is the siting, a fact given, not regretted.",
+        "Choice 3 speaks of lives lost; paragraph 1 does not.",
+        "Choice 4 speaks of waste; the author does not object to the new memorial. Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The site is stated, not regretted."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Lives lost are not raised in paragraph 1."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The author wants the new memorial to include the war, not to be dropped."
+    }
+  ],
+  "check": "The loaded verb of erasure in paragraph 1's last sentence marks the regret, and it is about the war's soldiers.",
+  "sure": "sure",
+  "doubt": null
+}

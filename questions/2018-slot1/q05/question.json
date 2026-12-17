@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q05",
+  "year": 2018,
+  "slot": 1,
+  "number": 5,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which of the following statements best expresses the overall argument of this passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The brain organisation and early development of elephants and humans are extremely similar."
+    },
+    {
+      "id": "2",
+      "text": "Recent elephant behaviour could be understood as a form of species-wide trauma related response."
+    },
+    {
+      "id": "3",
+      "text": "The relationship between elephants and humans has changed from one of coexistence to one of hostility."
+    },
+    {
+      "id": "4",
+      "text": "Elephants, like the humans they are in conflict with, are profoundly social creatures."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s1-p1",
+  "from": "past_papers/read/cracku/2018/slot1/varc/q005.json"
+}

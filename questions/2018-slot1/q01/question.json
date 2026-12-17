@@ -1,0 +1,30 @@
+{
+  "id": "2018-s1-q01",
+  "year": 2018,
+  "slot": 1,
+  "number": 1,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four summaries. Choose the option that best captures the author’s position.\nThe conceptualization of landscape as a geometric object first occurred in Europe and is historically related to the European conceptualization of the organism, particularly the human body, as a geometric object with parts having a rational, three-dimensional organization and integration. The European idea of landscape appeared before the science of landscape emerged, and it is no coincidence that Renaissance artists such as Leonardo da Vinci, who studied the structure of the human body, also facilitated an understanding of the structure of landscape. Landscape which had been a subordinate background to religious or historical narratives, became an independent genre or subject of art by the end of sixteenth century or the beginning of the seventeenth century.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The three-dimensional understanding of the organism in Europe led to a similar approach towards the understanding of landscape."
+    },
+    {
+      "id": "2",
+      "text": "Landscape became a major subject of art at the turn of the sixteenth century."
+    },
+    {
+      "id": "3",
+      "text": "The study of landscape as an independent genre was aided by the Renaissance artists."
+    },
+    {
+      "id": "4",
+      "text": "The Renaissance artists were responsible for the study of landscape as a subject of art."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2018/slot1/varc/q001.json"
+}

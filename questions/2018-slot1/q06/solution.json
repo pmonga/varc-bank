@@ -1,0 +1,54 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read the image",
+      "steps": [
+        "Paragraph 4 speaks of elephant society as a cloth that has worn and come apart.",
+        "Society is not cloth: this is a figure for what human acts (poaching, culling, moving herds) have done to herd ties.",
+        "Choice 2 names it a metaphor for that effect: choice 2."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-figurative-language",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 calls it a plain description, but the words are an image, not literal.",
+        "Choice 3 calls it a stretch to prop up a claim; the passage backs the claim with evidence and does not inflate it.",
+        "Choice 4 calls it a poem of praise; nothing praises. Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-figurative-language",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The phrase is figurative; whether it is true is a different question from what kind of phrase it is."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Nothing marks it as overstated; paragraph 5 says the evidence is strong."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "An ode praises; the phrase describes damage."
+    }
+  ],
+  "check": "Cloth wearing thin stands for herd ties broken by people: a metaphor for an effect.",
+  "sure": "sure",
+  "doubt": null
+}

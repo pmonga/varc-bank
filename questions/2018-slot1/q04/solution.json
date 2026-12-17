@@ -1,0 +1,58 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "build by links, find the loose one",
+      "steps": [
+        "Build the links: 5 gives an expert's claim that the bee cannot fly; 2's this claim points to 5; 3's similar claims about translation take up 5; 4's these debates gathers both and lands the likeness.",
+        "So 5, 2, 3, 4 form a paragraph, each sentence tied to the last.",
+        "Sentence 1 states the likeness flatly; no sentence points to it and it points to none, and 4 already makes the point: 1 is the odd one."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test each as the odd one",
+      "steps": [
+        "Drop 5 and 2 and 3 lose what they point to; drop 3 and 4's link to translators has no ground; drop 4 and the paragraph has no close.",
+        "Drop 2 and the rest still reads, but 2 is tied to 5 by its pointing word.",
+        "Drop 1 and nothing is lost or broken: 1 is the odd one."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Its pointing word ties it to the claim of 5."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Its similar claims need 5 and lead into 4."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It gathers the bee and the translator strands and closes the paragraph."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It is the claim that 2 and 3 point to."
+    }
+  ],
+  "check": "The four kept sentences form an unbroken chain of pointers ending in the joke of 4; 1 adds only what 4 shows.",
+  "sure": "not sure",
+  "doubt": "Rival sentence 2: it adds that the bee claim was disproved yet still repeated, a side note that the joke of 4 does not need either. Against 2 as the odd one: it is tied in by its pointing word to the claim of 5. Sentence 1 has no link to any other sentence; it states outright the likeness that 3 and 4 leave the reader to draw, so the paragraph runs from 5 without it."
+}

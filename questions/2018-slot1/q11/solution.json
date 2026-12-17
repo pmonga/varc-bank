@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read the image",
+      "steps": [
+        "Music that sets a mood plays behind the action, not as the action.",
+        "Paragraph 2 sets it within the story of India's march to independence and partition.",
+        "So the war is seen as a mere background to those events: choice 4."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-figurative-language",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 makes the war the cause of the rivalry between the two states; the image is about background, not cause.",
+        "Choice 2 brings in colonial harm, not raised there.",
+        "Choice 3 is about loss of life and wealth, not how the war is placed. Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-figurative-language",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The image says background, not the setting up of the rivalry."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Colonial ill effects are not the subject of the image."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The war's toll is not what the image is about."
+    }
+  ],
+  "check": "Background music to a drama is a backdrop; choice 4 says backdrop.",
+  "sure": "sure",
+  "doubt": null
+}

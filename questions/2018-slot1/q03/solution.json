@@ -1,0 +1,54 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "hold the two claims",
+      "steps": [
+        "The text makes two claims: the method is simple, and it copies how nature makes identical twins.",
+        "The rest explains the natural process: an early embryo splits after fertilisation, and the halves grow into genetically identical people.",
+        "Choice 1 keeps both claims and the genetic sameness: choice 1."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 3 says the method is unlike nature, the reverse of the text.",
+        "Choice 4 places the split during fertilisation; the text puts it in the first days after.",
+        "Choice 2 softens copying to being close, and drops the genetic sameness; choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Weakens the text's claim of copying nature to mere closeness and drops why the twins are identical."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Reverses the text: the method copies nature, it is not unlike it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Puts twin forming at fertilisation, where the text puts it in the days after."
+    }
+  ],
+  "check": "Choice 1 is the one that keeps both the simplicity and the copying of nature, with the time after fertilisation right.",
+  "sure": "not sure",
+  "doubt": "Rival choice 2: it too says the method is low-tech and close to how natural twins form by an embryo's split. Against it: close to is weaker than the text's claim that the method copies nature, and it leaves out that the twins share their genes because they come from one fertilised egg; choice 1 keeps both the copying and the genetic sameness. A reader who values the split itself may still prefer 2."
+}

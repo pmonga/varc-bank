@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the claim not made",
+      "steps": [
+        "Turn the stem: find the one choice the passage does not claim.",
+        "Paragraph 4 says calves are now raised by younger, untried mothers: a loss, not a new way of rearing.",
+        "Nothing says mothers are evolving new methods: choice 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "tick off the three made",
+      "steps": [
+        "Choice 1: paragraph 3 gives lifelong family ties, and paragraph 6 likens elephants to people.",
+        "Choice 2: paragraphs 2 and 4 blame poaching and culling for the stress.",
+        "Choice 3: paragraphs 5 and 6 say traumatised elephants act as traumatised people do. Left: choice 4."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 3 gives long family ties, and the passage likens elephants to people."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraphs 2 and 4 make this claim directly."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraphs 5 and 6 make it."
+    }
+  ],
+  "check": "Paragraph 4's young untried mothers are a sign of breakdown, the opposite of adaptation.",
+  "sure": "sure",
+  "doubt": null
+}
