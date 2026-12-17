@@ -1,0 +1,30 @@
+{
+  "id": "2025-s2-q02",
+  "year": 2025,
+  "slot": 2,
+  "number": 2,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following best explains why the “apparent inefficiency” is “unavoidable”?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The caves have poor and inconsistent availability of food and nutrition for Mexican tetra cavefish."
+    },
+    {
+      "id": "2",
+      "text": "The lack of light in the caves kills the eye cells in the developing Mexican tetra cavefish embryo."
+    },
+    {
+      "id": "3",
+      "text": "The inefficiency resulting from eyelessness is compensated by enhancements like more tastebuds in Mexican tetra cavefish."
+    },
+    {
+      "id": "4",
+      "text": "Mexican tetra cavefish are similar to non-cave-dwelling variants in their early stages of development."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s2-p1",
+  "from": "past_papers/read/cracku/2025/slot2/varc/q002.json"
+}

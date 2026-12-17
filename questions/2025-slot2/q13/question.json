@@ -1,0 +1,30 @@
+{
+  "id": "2025-s2-q13",
+  "year": 2025,
+  "slot": 2,
+  "number": 13,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "None of the following statements, if true, contradicts the arguments in the passage EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "some scientific instruments may be classified as both receptive and interventional in their functions."
+    },
+    {
+      "id": "2",
+      "text": "because of the relatively recent entry of computational machinery in mathematics, the field is only now beginning to develop a scientific culture."
+    },
+    {
+      "id": "3",
+      "text": "like telescopy, microscopy has also sought to move beyond the visible spectrum to be able to detect objects that are invisible in that spectrum."
+    },
+    {
+      "id": "4",
+      "text": "Isaac Newton’s discovery of gravity was accomplished without the help of instruments."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s2-p3",
+  "from": "past_papers/read/cracku/2025/slot2/varc/q013.json"
+}

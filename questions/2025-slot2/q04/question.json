@@ -1,0 +1,30 @@
+{
+  "id": "2025-s2-q04",
+  "year": 2025,
+  "slot": 2,
+  "number": 4,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "On the basis of the information in the passage, what is the most likely function of carotenoids in Mexican tetra cavefish?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "To act as a substitute for eyes."
+    },
+    {
+      "id": "2",
+      "text": "To help the fat cells store nutrients."
+    },
+    {
+      "id": "3",
+      "text": "To render bright yellow colour to the cavefish."
+    },
+    {
+      "id": "4",
+      "text": "To control inflammation from the bursting of fat cells."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s2-p1",
+  "from": "past_papers/read/cracku/2025/slot2/varc/q004.json"
+}

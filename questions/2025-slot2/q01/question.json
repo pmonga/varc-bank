@@ -1,0 +1,30 @@
+{
+  "id": "2025-s2-q01",
+  "year": 2025,
+  "slot": 2,
+  "number": 1,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following statements from the passage describe adaptation in Mexican tetra cavefish EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "“It’s easy to see why cavefish would be at a disadvantage if they were to maintain expensive tissues they aren’t using.”"
+    },
+    {
+      "id": "2",
+      "text": "“Since relatively little lives or grows in their caves, the fish are likely surviving on a meager diet of mostly bat feces and organic waste that washes in during the rainy season.”"
+    },
+    {
+      "id": "3",
+      "text": "“‘But when these cells get too big, they can burst, which is why we often see chronic inflammation in humans and other animals that have stored a lot of fat in their tissues.’”"
+    },
+    {
+      "id": "4",
+      "text": "“Even in their sparse cave conditions, wild cavefish can sometimes get very fat, says Riddle.”"
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s2-p1",
+  "from": "past_papers/read/cracku/2025/slot2/varc/q001.json"
+}

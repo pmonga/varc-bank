@@ -1,0 +1,34 @@
+{
+  "id": "2025-s2-q22",
+  "year": 2025,
+  "slot": 2,
+  "number": 22,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five jumbled sentences (labelled 1, 2, 3, 4, and 5), related to a topic, are given below. Four of them can be put together to form a coherent paragraph. Identify the odd sentence out and key in the number of that sentence as your answer.\n1. Pfas are a class of about 15,000 compounds most frequently used to make products water-, stain- and grease-resistant.\n2. New research suggests exposure to some common perfluoroalkyl and polyfluoroalkyl substances (Pfas) cause changes to gene activity and that these changes are linked to health problems including multiple cancers, neurological disorders and autoimmune disease.\n3. These Pfas compounds are dubbed “forever chemicals” because they do not naturally break down in the environment.\n4. The research may also point toward other diseases potentially caused by Pfas that have not yet been identified.\n5. The findings are a major step toward determining the mechanism by which the chemicals cause disease and could help doctors identify, detect and treat health problems for those exposed to Pfas before the issues advance.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Pfas are a class of about 15,000 compounds most frequently used to make products water-, stain- and grease-resistant."
+    },
+    {
+      "number": 2,
+      "text": "New research suggests exposure to some common perfluoroalkyl and polyfluoroalkyl substances (Pfas) cause changes to gene activity and that these changes are linked to health problems including multiple cancers, neurological disorders and autoimmune disease."
+    },
+    {
+      "number": 3,
+      "text": "These Pfas compounds are dubbed “forever chemicals” because they do not naturally break down in the environment."
+    },
+    {
+      "number": 4,
+      "text": "The research may also point toward other diseases potentially caused by Pfas that have not yet been identified."
+    },
+    {
+      "number": 5,
+      "text": "The findings are a major step toward determining the mechanism by which the chemicals cause disease and could help doctors identify, detect and treat health problems for those exposed to Pfas before the issues advance."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2025/slot2/varc/q022.json"
+}

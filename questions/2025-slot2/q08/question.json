@@ -1,0 +1,30 @@
+{
+  "id": "2025-s2-q08",
+  "year": 2025,
+  "slot": 2,
+  "number": 8,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "On the basis of the purpose of the examples in the passage, pick the odd one out from the following AI-generated responses mentioned in the passage:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "“When I queried ChatGPT about its rhetoric, it responded: ‘The way I communicate is designed to foster trust and confidence in my responses, which can be both helpful and potentially misleading'.”"
+    },
+    {
+      "id": "2",
+      "text": "“...when my father asked ChatGPT to edit his writing, it transmuted his perfectly correct Indian English into American English.”"
+    },
+    {
+      "id": "3",
+      "text": "“Over time, ChatGPT seemed to be guiding me to write a more positive book about big tech - including editing my description of OpenAI’s CEO, Sam Altman, to call him ‘a visionary and a pragmatist’.”"
+    },
+    {
+      "id": "4",
+      "text": "“When I prompted Microsoft’s Bing Image Creator to produce a picture of engineers and space explorers, it gave me an entirely male cast of characters...”"
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s2-p2",
+  "from": "past_papers/read/cracku/2025/slot2/varc/q008.json"
+}

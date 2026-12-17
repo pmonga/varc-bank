@@ -1,0 +1,30 @@
+{
+  "id": "2025-s2-q16",
+  "year": 2025,
+  "slot": 2,
+  "number": 16,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following observations is a valid conclusion to draw from the statement that “the sciences involved are today highly instrumentalised and could not progress successfully without constant improvements upon the respective instrumental trajectories”?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The use of instruments in scientific trajectories must be respected in order to see successful progress in them."
+    },
+    {
+      "id": "2",
+      "text": "The growth of scientific technologies has led to the embodiment of progress in the trajectories of improvement."
+    },
+    {
+      "id": "3",
+      "text": "In both astronomy and microbiology, progress has been the consequence of improvements in the instruments they use."
+    },
+    {
+      "id": "4",
+      "text": "Highly instrumentalised work in the sciences has resulted in the progressive improvement of scientific constants."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s2-p3",
+  "from": "past_papers/read/cracku/2025/slot2/varc/q016.json"
+}

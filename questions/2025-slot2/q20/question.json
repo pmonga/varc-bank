@@ -1,0 +1,30 @@
+{
+  "id": "2025-s2-q20",
+  "year": 2025,
+  "slot": 2,
+  "number": 20,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author uses the example of the literary description of place to illustrate that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "scientific approaches to place are more accurate than literary ones."
+    },
+    {
+      "id": "2",
+      "text": "literature can convey how different people experience the same place differently."
+    },
+    {
+      "id": "3",
+      "text": "architects use diverse methods to calibrate the noises and lights of a given place."
+    },
+    {
+      "id": "4",
+      "text": "the absence of other people, animals, and so on in a place can profoundly affect its inhabitants."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s2-p4",
+  "from": "past_papers/read/cracku/2025/slot2/varc/q020.json"
+}

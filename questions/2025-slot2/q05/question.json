@@ -1,0 +1,30 @@
+{
+  "id": "2025-s2-q05",
+  "year": 2025,
+  "slot": 2,
+  "number": 5,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The given sentence is missing in the paragraph below. Decide where it best fits among the options 1, 2, 3, or 4 indicated in the paragraph.\nSentence- The region’s Western customers found it hard to believe that Dhaka muslin could possibly have been made by human hands - there were rumour that it was woven by mermaids, fairies and even ghosts.\nPassage- Once upon the silty banks of the Meghna River, a miracle was spun — a fabric so light it was called “baft-hawa”, or woven air. This was Dhaka Muslin — the world’s most coveted cloth. ____(1)____. Handspun from a rare cotton called Phuti Karpas, found nowhere else on Earth, and woven with a 16-step sacred ritual — beginning with cleaning the cotton using the teeth of a river catfish! ____(2)____. Every spring, the maple-like leaves pushed up through the grey, silty soil to produce a single daffodil yellow flower twice a year, which gave way to a snowy floret of cotton fibres. ____(3)____. Spun at dawn on boats by sharp-eyed young women, its threads were so fine the elderly could barely see them. Motifs of wildflowers, river breeze, and soul were etched into each piece — some so light, a 91-metre bolt could pass through a ring, or a 60' length fit inside a snuffbox. It draped Greek goddesses, Roman nobles, Mughal emperors, and European aristocrats. Marie Antoinette, Empress Joséphine — even Jane Austen adored its floating grace. ____(4)____.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Option 4"
+    },
+    {
+      "id": "2",
+      "text": "Option 1"
+    },
+    {
+      "id": "3",
+      "text": "Option 3"
+    },
+    {
+      "id": "4",
+      "text": "Option 2"
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2025/slot2/varc/q005.json"
+}

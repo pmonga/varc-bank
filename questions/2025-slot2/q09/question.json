@@ -1,0 +1,30 @@
+{
+  "id": "2025-s2-q09",
+  "year": 2025,
+  "slot": 2,
+  "number": 9,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following statements from the passage affirm the disjunct between the claims about AI made by tech companies and what AI actually does EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "“When I prompted Microsoft’s Bing Image Creator to produce a picture of engineers and space explorers, it gave me an entirely male cast of characters . . .”"
+    },
+    {
+      "id": "2",
+      "text": "“In my own ChatGPT dialogues, I wanted to enact how the product’s veneer of collegial neutrality could lull us into absorbing false or biased responses without much critical engagement.”"
+    },
+    {
+      "id": "3",
+      "text": "“I’m not aware of research on whether ChatGPT tends to favor big tech, OpenAI or Altman, and I can only guess why it seemed that way in our conversation.”"
+    },
+    {
+      "id": "4",
+      "text": "“It’s a dynamic that makes us complicit in big tech’s accumulation of wealth and power: we’re both victims and beneficiaries.”"
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s2-p2",
+  "from": "past_papers/read/cracku/2025/slot2/varc/q009.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2025-s2-q19",
+  "year": 2025,
+  "slot": 2,
+  "number": 19,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following is not true of the argument in the second paragraph?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Analysing the literary descriptions of a place can give us a sense of how people relate emotionally to it."
+    },
+    {
+      "id": "2",
+      "text": "The spiritual experience of a place may be considered as real as the physical experience of it."
+    },
+    {
+      "id": "3",
+      "text": "The emotional and spiritual experience of a place can replace a surveyor’s map."
+    },
+    {
+      "id": "4",
+      "text": "Literary accounts of places can be filled with histories, manifested as memory or imagination."
+    }
+  ],
+  "sentences": [],
+  "passage": "2025-s2-p4",
+  "from": "past_papers/read/cracku/2025/slot2/varc/q019.json"
+}
