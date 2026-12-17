@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why the author discusses the three biologists.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "Paragraph 1 gives one view of what causes splits, paragraphs 2 and 3 a challenge to it."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The word challenged in paragraph 2.",
+  "ways": [
+    "say what the three names do",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "A challenge between scientists can sound like controversy."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The paper is called classic."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The butterflies are the passage's only example."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "far"
     }
   }
 }

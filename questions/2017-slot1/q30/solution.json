@@ -1,8 +1,63 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "51423",
+  "ways": [
+    {
+      "name": "fix the pairs by their links",
+      "steps": [
+        "Opener 5: it names the plague and the finding that it began far earlier than the great epidemic of the 1300s; 1's the study and its such intensity point to that finding and that sweeping epidemic: 5-1.",
+        "4 gives the analysis behind 1's finding, the skeletons tested and the seven positive (a claim and the evidence for it): 1-4.",
+        "2 speaks of the oldest sample, a definite phrase that picks one out of 4's positive samples: 4-2.",
+        "3 speaks of the ages of the skeletons, widening from 2's one age to all of them, and closes by restating 1's point about migrations with its ground: a restating sentence after its evidence: 2-3.",
+        "The order is 5-1-4-2-3."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "test the one-move rivals",
+      "steps": [
+        "14235, 14253, 14523, 15423: 1 opens, and its the study and such intensity point to nothing; fail.",
+        "25143: 2's the oldest sample opens with no samples; fail.",
+        "35142: 3's the skeletons opens with no skeletons; fail.",
+        "45123: 4 opens and its the disease names nothing before it; fail.",
+        "51234 and 51243: 2's the oldest sample comes before 4's samples; fail.",
+        "52143: 2 comes before 4, so the oldest sample has no samples yet, and 1's such intensity must reach back past 2 to 5; fail.",
+        "53142: 3's ages of the skeletons and its migrations come before the study's claim and the test; fail.",
+        "51342: 3's ages come before 4's tested skeletons and before any age is given; fail.",
+        "51432: 2's oldest sample reaches back past 3, and the paragraph ends on a detail after its point has been restated; fail.",
+        "54123, 54213, 54231: 1's such intensity is cut off from 5's sweeping epidemic, and in 54231 it follows 3's pandemic, so not with such intensity would clash with it; fail. None of the 16 survives."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "52143",
+      "why_wrong": "2's oldest sample comes before 4 has named any samples, and 1's such intensity is cut off from 5's epidemic."
+    },
+    {
+      "choice": "51432",
+      "why_wrong": "2's oldest sample is cut off from 4's samples by 3, and the paragraph closes on a detail after 3 has drawn the point."
+    },
+    {
+      "choice": "54231",
+      "why_wrong": "1's not with such intensity comes after 3's pandemic and far from 5's epidemic, so its such has no near target and seems to clash."
+    }
+  ],
+  "check": "Read 5-1-4-2-3: the finding, what the study suggests, the test, the oldest positive, and how the ages fit the migrations.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why the author describes the scent of the department stores.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "Paragraph 5 asks the reader to recall a mall from life or childhood, then lists its smells and sights."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The two calls to think of a mall that open paragraph 5.",
+  "ways": [
+    "read what the paragraph asks of the reader",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It is a fair account of the words themselves."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Department stores and a food court suggest many shops in one place."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The image is about pleasant smells."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

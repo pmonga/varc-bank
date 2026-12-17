@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why the venues built for the Games are little used afterwards.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "Paragraph 2 gives oversized venues that stand empty or cost a great deal to run."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The two examples at the end of paragraph 2.",
+  "ways": [
+    "read the paragraph on the venues",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Idle venues are often far from a city's centre in real life."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "A need for a conversion plan can suggest a failure to adapt."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Paragraph 3 says planning was rushed."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

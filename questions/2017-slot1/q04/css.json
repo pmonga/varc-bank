@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why the author calls the mall a world of its own.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      6
+    ],
+    "in_our_words": "Paragraph 6 explains the name at once: the mall joined community and trade in one place."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The words right after the name in paragraph 6.",
+  "ways": [
+    "read the line",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Paragraph 3's picture of all kinds of people under one roof feels like an ecosystem."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "An ecosystem suggests a place where all needs are met, such as food and goods."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is drawn from the same sentence, the list of goods needed and not."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one sentence",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

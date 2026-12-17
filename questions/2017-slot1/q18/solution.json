@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "say what the three names do",
+      "steps": [
+        "One biologist held that barriers cause the split; the other two challenged him and gave selection the larger role.",
+        "Setting them side by side shows that scientists dispute what causes speciation: choice 3."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 1 says the topic is touchy, which the passage never suggests.",
+        "Choice 2 says the pair's ideas are widely accepted, which is not said.",
+        "Choice 4 calls the butterflies the best example, a claim the passage does not make.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Nothing shows the topic is sensitive; the debate is calm and scientific."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The passage calls the paper a classic but does not say its ideas are widely accepted."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The butterflies are the study's subject, not said to be the best example of anything."
+    }
+  ],
+  "check": "Paragraph 2's challenged and paragraph 3's argued against what the older school held: a debate on the causes of speciation.",
+  "sure": "sure",
   "doubt": null
 }

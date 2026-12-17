@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why the author calls the mall the nation's public square.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "Paragraph 3 contrasts the mall with mere workplaces and shows it as the place where people of every kind went to meet."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The first two sentences of paragraph 3, which name the mall a gathering place.",
+  "ways": [
+    "read the paragraph the phrase closes",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "A public square sounds like a place open to all."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The paragraph names the middle class and a huge share of it."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Family photos are in the list, and the mall is warmly remembered."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

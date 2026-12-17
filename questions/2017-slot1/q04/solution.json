@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the line",
+      "steps": [
+        "Paragraph 6 calls the mall a world of its own and at once says why: it joined community and commerce.",
+        "Community is the gathering place, commerce the trade: choice 3."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 4 takes the list of things sold, which comes after and describes the commerce, not the reason for the name.",
+        "Choice 1 comes from paragraph 3, not from the line that gives the name.",
+        "Choice 2 names shopping and eating, two kinds of trade, and drops the community half.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The mix of ages and kinds of people is in paragraph 3; paragraph 6 explains the name by community and commerce together."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Shopping and eating are both commerce; the name rests on the mall being both a place to meet and a place to buy."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The goods needed and not needed are what the commerce sold, a detail after the reason, not the reason."
+    }
+  ],
+  "check": "Read paragraph 6: the word after the name gives the pair community and commerce, which choice 3 restates.",
+  "sure": "sure",
   "doubt": null
 }

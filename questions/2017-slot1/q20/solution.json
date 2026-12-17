@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "1",
+  "ways": [
+    {
+      "name": "say what the passage does part by part",
+      "steps": [
+        "Paragraph 2 raises the question why north is on top, and says it rarely was.",
+        "Paragraph 3 sets aside the compass as the reason for Chinese maps; paragraph 5 sets aside the navigators as the reason for the modern habit.",
+        "The close gives no settled answer: the passage questions explanations of how maps were oriented, choice 1."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 3 speaks of a method of making maps, which the passage never examines.",
+        "Choice 4 calls the matter myths; the passage deals with reasons for a habit, not myths.",
+        "Choice 2 says the passage corrects the misconception; it shows the north-up habit is recent but never says what the right account is.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The passage shows north was seldom on top, but its work is to test explanations and it gives no corrected account in their place."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "No method of drawing maps is judged."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage weighs historical reasons for a habit, not myths about maps."
+    }
+  ],
+  "check": "Find the passage's two not-the-reason moves, in paragraphs 3 and 5, and its open close: it questions an explanation.",
+  "sure": "not sure",
+  "doubt": "Rival choice 2: paragraph 2 shows that the reader's likely belief, that maps always had north on top, is false, which can be read as correcting a misconception. Against it: the passage sets out to answer why north is now on top, and what it does throughout is test and set aside explanations, the compass for China and the navigators for Europe, while leaving the real answer open; it corrects no single named belief about how maps are made."
 }

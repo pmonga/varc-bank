@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of five sentences on posting ourselves on social media.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "2 claims the urge is old; 3 proves it with albums; 1 says new tools only heighten it; 4 shows what they let us do; 5 sums up: the wish is old, the ease is new."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The pointing phrase this instinct in 1, which needs 3's instinct before it.",
+  "ways": [
+    "fix the pairs by their links",
+    "test the one-move rivals"
+  ],
+  "traps": [
+    {
+      "choice": "23154",
+      "why_tempting": "5's word for ease follows 1's list of easy tools closely, and 4 makes a lively close."
+    },
+    {
+      "choice": "23514",
+      "why_tempting": "5's contrast can seem to follow 3's old albums at once."
+    },
+    {
+      "choice": "25314",
+      "why_tempting": "5's not-the-wish can seem to answer 2's nothing new at once."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 5,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "23154",
+      "closeness": "very near"
     }
   }
 }

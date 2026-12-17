@@ -1,8 +1,56 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "3",
+  "ways": [
+    {
+      "name": "set the paper against the view it challenged",
+      "steps": [
+        "Paragraph 1: the older view says splits come from a barrier that cuts a group off.",
+        "Paragraph 2: the two biologists challenged that view of speciation.",
+        "Paragraph 3: they held that isolation and gene mixing matter less than natural selection, and gave an example where selection decides.",
+        "So their argument is that isolation counts but less than selection: choice 3."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 2 is the study's finding, not the paper's argument.",
+        "Choice 1 says the older biologist was simply wrong about barriers; the paper says they matter less, not not at all.",
+        "Choice 4 states one claim of the paper, the lead-in, not its core.",
+        "Choice 3 is left as the sum."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Too strong: the paper ranks barriers below selection; it does not call the older view simply wrong."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "This is what the field study found, the evidence, not the argument the paper made."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It gives one claim of the paper, the one that leads into the main point, not the argument as a whole."
+    }
+  ],
+  "check": "The example in paragraph 3 shows selection deciding whether an isolated group changes: that example backs choice 3, not choice 4.",
+  "sure": "not sure",
+  "doubt": "Rival choice 4: the paper's first claim, that gene mixing is less regular and less common than the older school held, is close to choice 4's words. Against it: the passage frames the dispute as one about what drives speciation (paragraph 1 gives the barrier view; paragraph 2 says the pair challenged it), and the paper's larger claim, backed by its example, is that selection matters more than isolation; the gene-flow point leads into that. A reader who takes the first-named claim as the argument may pick 4."
 }

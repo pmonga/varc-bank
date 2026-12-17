@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "match each map to its reason",
+      "steps": [
+        "Egyptian: east on top, where the sun rises, a natural event.",
+        "Islamic: south, toward a holy city; Christian: east, toward Eden; Chinese: north, toward the ruler.",
+        "Only the Egyptian choice rests wholly on nature: choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Islamic and Christian maps rest on faith; out.",
+        "Chinese maps face a natural wind in the ruler's view, but the map puts north up for the ruler, so nature is not what sets it.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Early Islamic maps put south up toward a holy city, a reason of faith."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The winds explain the ruler's facing; the map's north at the top rests on the ruler, not on nature."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Christian world maps put east up toward paradise, a reason of faith."
+    }
+  ],
+  "check": "Sunrise is a natural event and the Egyptian top is set by it alone: choice 1.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read what the paragraph asks of the reader",
+      "steps": [
+        "Paragraph 5 opens by asking the reader to think of their own mall, or the one from childhood.",
+        "The smells and sights that follow fill in that remembered picture.",
+        "So they are there to call up memories by painting the mall: choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-read-tone"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-figurative-language"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 2 says what the words are, smells and sights, not what they are for: half right.",
+        "Choice 3 speaks of every brand under one roof, which these words do not show.",
+        "Choice 4 makes it a claim about why malls smelt good, which is not the point.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It names what the image holds, not why it is there; the paragraph asks the reader to remember."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The image says nothing of the range of brands."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The author does not explain the smell; the image serves memory, not a claim about causes."
+    }
+  ],
+  "check": "The paragraph begins with think of your mall and the one you knew as a child; the image answers that call.",
+  "sure": "sure",
   "doubt": null
 }

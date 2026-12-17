@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "state the position, then match",
+      "steps": [
+        "The author says a classic is the opposite of what earlier critics thought: not the timeless, shared and current, but what shows how different people were.",
+        "It opens to readers ways of being human unlike their own and widens what being human can mean.",
+        "Choice 3 has a classic going past the universal, the current and one shared mind: choice 3."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out the reversals",
+      "steps": [
+        "Choice 1 puts the classic on the present human state and one shared mind: the author's opposite.",
+        "Choice 2 has it resist difference while stressing a shared humanity: reversed.",
+        "Choice 4 gives it a universal experience as against different minds: reversed.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The author says a classic resists the current and the universal; this choice says it focuses on them."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It reverses the author: a classic shows particular difference rather than resisting it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It reverses the author, who says a classic opens to minds unlike ours rather than to a universal experience."
+    }
+  ],
+  "check": "The author's last sentence, access to very different human minds that widens what it means to be human, fits choice 3 and none of the others.",
+  "sure": "sure",
   "doubt": null
 }

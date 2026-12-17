@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which choice is not a reason early maps did not put north on top.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "Paragraphs 2 and 4 give darkness, sunrise and faith as reasons; paragraph 3 shows the ruler facing south led to north on top in China."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The word EXCEPT, then the Chinese case in paragraph 3.",
+  "ways": [
+    "check each against the text",
+    "spot the turned fact"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is a reason against north, the reverse of what is sought, so it may confuse a reader turned by the stem."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Two cultures with different directions may seem mixed up."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Positive may seem stronger than the text's words."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "far"
     }
   }
 }

@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the line in its place",
+      "steps": [
+        "Paragraph 2 says online sellers have added few jobs; some of them are in the online giant's huge warehouses.",
+        "The line adds that these warehouses often stand near the malls that the same company helped to close.",
+        "A firm that empties the malls then sets up beside them: the line points out an irony, choice 1."
+      ],
+      "skills": [
+        "S-read-tone",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-figurative-language",
+        "K-tone-words"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 2 takes the line as a fact of place only and drops the point of the twist: half right.",
+        "Choice 3 speaks of brands going online, which the passage never says.",
+        "Choice 4 is a claim of paragraph 7, not what this line does.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The nearness is stated, but the author mentions it for the twist it makes, not to report where buildings stand."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Nothing in the passage says the online giant helps brands sell online."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The change in habits comes in paragraph 7; this line is about the warehouses and the malls, not shoppers' habits."
+    }
+  ],
+  "check": "Read the line with its phrase about the malls the company helped close: the point is the mismatch of a wrecker setting up beside what it wrecked, which is irony.",
+  "sure": "sure",
   "doubt": null
 }

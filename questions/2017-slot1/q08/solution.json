@@ -1,8 +1,61 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "5",
+  "ways": [
+    {
+      "name": "build the chain the links allow",
+      "steps": [
+        "4 says solar storms stripped most of the planet's air; 2 says how, as solar particles hit the air's molecules: 2 follows 4.",
+        "1 says the water of old lakes and perhaps a sea was lost: the result of losing the air, after 2.",
+        "3 speaks of the water that remains, which needs the loss in 1 before it.",
+        "4-2-1-3 is whole. 5 reads as a news lead for two studies, and the second study it names, showing liquid water now, is reported by no sentence: 5 is the odd one."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "try each one out",
+      "steps": [
+        "Leave out 4: 2 then speaks of particles and the air with no storms or planet named: broken.",
+        "Leave out 2: 4-1-3 holds but the how is lost; 2 ties so closely to 4 that it is not the stray.",
+        "Leave out 3: 5's second half, the water that remains, has nothing to answer it.",
+        "Leave out 1: the loss of water is said only in 5, and 3's remaining water must reach back past the air's story; it holds, but less tightly.",
+        "Leave out 5: every link holds and nothing is promised that is not given: 5."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It gives the result of losing the air, the water lost, and the word remaining in 3 leans on it."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It explains how 4's storms stripped the air, so it is tied to 4."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It turns to the water left after the loss, following 1."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It names the probe's finding that the air was stripped, which 2 then explains."
+    }
+  ],
+  "check": "Read 4-2-1-3 aloud: air stripped, how, water lost, what water is left; each sentence needs the one before.",
+  "sure": "not sure",
+  "doubt": "Rival sentence 1: with 5 as the lead, 4 and 2 explain how the air was lost and 3 turns to the water left; then 1 only repeats the loss 5 has named, and could be the one left out. Against it: 5 promises a second study showing that liquid water remains, which no sentence reports (3 gives older clues only), and without 5 the other four link at each step, while without 1 the word remaining in 3 must reach back to 5 across the account of the air."
 }

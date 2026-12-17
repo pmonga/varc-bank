@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of five sentences on tradition and invention.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "5 gives the default view; 4 the truism against it; 1 restates handing down as contest; 3 gives each generation's picking; 2 the plainer case of picking."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The phrase the process of handing down in 1, which restates 4.",
+  "ways": [
+    "fix the pairs by their links",
+    "test the one-move rivals"
+  ],
+  "traps": [
+    {
+      "choice": "41325",
+      "why_tempting": "4 reads like a strong opener, and 5's image of life and death sounds like a closing line."
+    },
+    {
+      "choice": "54312",
+      "why_tempting": "3's innovations follow 4's invented smoothly."
+    },
+    {
+      "choice": "54123",
+      "why_tempting": "1's contest over what is passed on can seem a kind of selection."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 5,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "54312",
+      "closeness": "near"
     }
   }
 }

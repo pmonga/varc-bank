@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read the idiom",
+      "steps": [
+        "To fall over oneself to do a thing is to be very keen to do it; to court someone here is to try to win them, not to sue them.",
+        "So the developers were once eager to win the big brand stores for their malls: choice 4."
+      ],
+      "skills": [
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-academic-vocabulary",
+        "K-figurative-language"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 1 takes court in its law sense, which the line does not use.",
+        "Choice 3 reads joint work into the phrase, which says only that each was eager.",
+        "Choice 2 rests on the word once, a hint that this is past, but the phrase itself speaks of eagerness, not of what they do now.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-context-clues"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Court here means to woo, not to take to law."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The word once hints the past, but the phrase asked about says how keen they were, not that they stopped."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The phrase speaks of each developer's eagerness, not of developers working together."
+    }
+  ],
+  "check": "Put the choice in the line's place: the brand stores that developers were once keen to attract reads smoothly and keeps the sense.",
+  "sure": "sure",
   "doubt": null
 }

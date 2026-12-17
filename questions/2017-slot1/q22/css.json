@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why early Chinese maps put north on top.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "Paragraph 3 says the ruler lived in the north and was placed at the top, his subjects looking up."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The but in paragraph 3 that turns from the compass to the ruler.",
+  "ways": [
+    "read the reason given",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Compasses are named, and the Chinese had them."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The winds and the ruler are in the same quote."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "North on top may seem to mean north was prized."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

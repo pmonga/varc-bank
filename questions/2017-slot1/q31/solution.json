@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the paragraph's turn",
+      "steps": [
+        "Paragraph 1 says the outlook is poor and the task is to turn the costs of a short event into long-run returns.",
+        "The Games' own income goes mostly to the sporting bodies, so any gain to the city must come from lasting things: publicity, transport, later use of venues.",
+        "So gains reach the city, if at all, only over the long run: choice 3."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 1 says the income is shared equally, which is not said.",
+        "Choice 2 makes publicity and ticket income the main source, which the paragraph gives as doubtful or as going to others.",
+        "Choice 4 says the costs eat up the gains, a claim the paragraph does not make.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The paragraph says most income goes to the sporting bodies, not that it is split equally among them."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Publicity is named as one possible source of gain, and ticket income is not named; neither is the main one."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The paragraph does not say the city's spending wipes out the gains; it says gains must come later, if at all."
+    }
+  ],
+  "check": "The paragraph's task, turning a short event's costs into long-run returns, and its if any gain, match choice 3's if at all and long term.",
+  "sure": "sure",
   "doubt": null
 }

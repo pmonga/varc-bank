@@ -1,6 +1,25 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "How new species arise: an older view that physical barriers drive the split, and a later challenge from two biologists who studied butterflies.",
+  "kind_of_writing": "Popular science history: one theory set out, then a study and a paper that questioned it.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Gives the older view: variety within a species grew slowly over ages; a great biologist of the 1940s held that groups split only when a barrier such as mountains or desert cut off breeding, since mixing of genes would otherwise go on."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Brings in two Stanford biologists of the 1960s who questioned that view after years of marking butterflies on a small reserve and finding three groups that seldom mixed though living close."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Gives their 1969 paper's claims: the mixing of genes is less regular and less everywhere than held, so splits between near neighbours are likely common; and barriers and mixing matter less to such splits than natural selection, which can even outweigh the mixing."
+    }
+  ],
+  "tone": "Neutral and explanatory, with mild respect for both sides."
 }

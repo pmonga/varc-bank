@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which summary best captures the author's position on warming and the storm.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph says warming does not cause such storms but makes them wetter and stronger, then explains by warmer seas and air and by a higher sea."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The third sentence, with its turn: not the cause, but a strengthener.",
+  "ways": [
+    "state the position, then match",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The text grants that storms in that gulf have always occurred."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It strings together words from the text, melt, expansion, vapour, energy, into a chain that sounds right."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Its middle states the link between warming and moisture well."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "very near"
     }
   }
 }

@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which summary best captures the author's view of what makes a classic.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph says a classic resists the current and the universal and gives access to very different ways of being human."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The phrase saying the author's view is the opposite of earlier critics'.",
+  "ways": [
+    "state the position, then match",
+    "strike out the reversals"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Human consciousness is the passage's own theme."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Particularity and difference are the passage's own words, in a turned claim."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Radically different forms of consciousness is named, but placed on the wrong side."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "far"
     }
   }
 }

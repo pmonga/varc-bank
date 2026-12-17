@@ -1,0 +1,6 @@
+{
+  "q19": {"pairs": [["2","3"], ["3","1"], ["1","4"], ["4","5"]], "first": "2", "way": "fix the pairs by their links"},
+  "q26": {"pairs": [["1","5"], ["5","2"], ["2","4"], ["4","3"]], "first": "1", "way": "fix the pairs by their links"},
+  "q27": {"pairs": [["5","4"], ["4","1"], ["1","3"], ["3","2"]], "first": "5", "way": "fix the pairs by their links"},
+  "q30": {"pairs": [["5","1"], ["1","4"], ["4","2"], ["2","3"]], "first": "5", "way": "fix the pairs by their links"}
+}

@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find the evidence on freedom",
+      "steps": [
+        "The doubt is about faith and self-rule, what the press did for them.",
+        "Paragraph 6 gives the evidence: the hope that phones would free closed societies has not come true, with failed uprisings and ideas still suppressed in several states.",
+        "So the sign is that free speech is still put down in closed societies: choice 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out by fault",
+      "steps": [
+        "Choice 1 is not in the passage.",
+        "Choice 2 is in paragraph 3, but as harms in daily life, not as evidence on faith and self-rule.",
+        "Choice 4 is not said; the passage says printed books came back.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage mentions no rise of religious groups."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Trolls and vanity are listed among the phone's harms in paragraph 3, not as the evidence about faith and self-rule."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "No decline in reading is given; paragraph 5 says printed books are back."
+    }
+  ],
+  "check": "Paragraph 6's failed hope of freeing closed societies is the evidence that matches a doubt about freedom: choice 3.",
+  "sure": "sure",
   "doubt": null
 }

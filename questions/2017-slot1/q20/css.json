@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the passage as a whole is trying to do.",
+  "kind": "main-idea",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3,
+      5
+    ],
+    "in_our_words": "Paragraphs 3 and 5 each take a likely reason for north at the top, the compass and the navigators, and reject it; paragraph 2 sets up the question."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The tempting answer named and then rejected in paragraph 5.",
+  "ways": [
+    "say what the passage does part by part",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Paragraph 2 does upset a common belief about map orientation."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "A historian criticises reasons, which can look like criticising a method."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Myths sounds like a fair word for beliefs the passage doubts."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "very near"
     }
   }
 }

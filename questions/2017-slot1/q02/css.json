@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why the author mentions the warehouses near the malls in paragraph 2.",
+  "kind": "purpose-of-part",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "The last sentence of paragraph 2 sets the online firm's new warehouses beside the malls it helped to empty."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The closing clause of paragraph 2, about the malls the company helped to shut.",
+  "ways": [
+    "read the line in its place",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It restates the plain fact of the line, that the two stand close."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The online giant is named, and one may guess at its help to brands."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The passage does say shopping habits changed, so the choice sounds true."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one sentence",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which of four effects is not credited to the printing press.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      4
+    ],
+    "in_our_words": "Paragraph 2 lists the press's effects on books, maps, medicine, scripture and revolt; paragraph 4 adds the revolutions; none is about doing many tasks at once."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The word EXCEPT in the stem, then the list in paragraph 2.",
+  "ways": [
+    "check each against the text",
+    "spot the stranger"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Across countries may seem more than the passage says."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Authentic and direct may seem stronger than the text's words."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Pamphlets are not said to be made faster, only pages."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "far"
     }
   }
 }

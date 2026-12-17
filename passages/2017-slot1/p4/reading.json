@@ -1,6 +1,37 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Why north sits at the top of our maps, and how recent and uncertain that habit is.",
+  "kind_of_writing": "Popular history in a science magazine, built on one historian's account.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Sets the scene: knowing where we are is a survival skill and humans share it by drawing maps, from cave walls to screens."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Raises the surprise: only for a few centuries has north been reliably on top; for most of history it was not, since north was linked to darkness and west to the sun's going."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Takes the seeming exception of early Chinese maps: north was on top not because of the compass, which pointed south, but because the ruler lived in the north and his subjects looked up to him."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Shows how cultures chose differently by what they looked up to: east for the Egyptians, south for early Muslims facing their holy city, east for Christian world maps."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Asks when north became the top and sets aside the tempting answer, the great navigators: the historian says they still thought with east at the top, toward paradise, and no one then knew where they were going."
+    }
+  ],
+  "tone": "Curious and light, explaining and questioning, with a historian's quoted voice."
 }

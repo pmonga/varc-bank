@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "In which early maps the role of nature in setting the top is clearest.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      4
+    ],
+    "in_our_words": "Paragraph 4 says the Egyptian top was east, where the sun rises; the other cultures' tops rest on a city, a garden or a ruler."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The sunrise in paragraph 4.",
+  "ways": [
+    "match each map to its reason",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The direction of a holy city may feel like geography."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The winds from the south are a natural thing, named in the Chinese case."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "East is also the side of sunrise."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What a phrase about developers in paragraph 1 suggests about them.",
+  "kind": "meaning-in-context",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Paragraph 1 says many closing stores were the big brand outlets that developers were once very eager to win."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The idiom of falling over oneself, joined to the verb court.",
+  "ways": [
+    "read the idiom",
+    "strike out by fault"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Court is read in its common law sense."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The word once does point to a change, so a reader may think the phrase is about the present."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Themselves in the plural may suggest the developers acting together."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one sentence",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }
