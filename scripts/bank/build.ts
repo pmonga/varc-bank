@@ -27,19 +27,20 @@ export function questionRecord(p: Paper, r: ReadPaper, n: number) {
   const tie = q.passage === null ? null : r.passages.find((x) => x.id === q.passage);
   return {
     id: qid(p.year, p.slot, q.number), year: p.year, slot: p.slot, number: q.number,
-    answer_form: q.kind === "typed" ? "typed" : "choice", text: q.text,
+    answer_form: q.kind === "typed" ? "typed" : "choice", direction: q.direction, text: q.text,
     choices: q.kind === "typed" ? [] : q.choices.map((c) => ({ id: c.id, text: c.text })),
     sentences: q.kind === "typed" ? sentencesOf(q.text) : [],
     passage: tie ? pid(p.year, p.slot, tie.n) : null, from: q.file,
   };
 }
 
-/** The passage.json of a read passage, by code. */
+/** The passage.json of a read passage, by code: its direction line apart, as the read file has it; its paragraphs and counts of its own
+ * text only (note 0005). */
 export function passageRecord(p: Paper, r: ReadPaper, n: number) {
   const x = r.passages.find((y) => y.n === n)!;
   const paragraphs = paragraphsOf(x.text);
   return {
-    id: pid(p.year, p.slot, x.n), year: p.year, slot: p.slot, text: x.text, paragraphs,
+    id: pid(p.year, p.slot, x.n), year: p.year, slot: p.slot, direction: x.direction, text: x.text, paragraphs,
     questions: r.questions.filter((q) => q.passage === x.id).map((q) => qid(p.year, p.slot, q.number)),
     word_count: wordCount(x.text), paragraph_count: paragraphs.length, from: x.file,
   };

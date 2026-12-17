@@ -10,15 +10,19 @@ import { build } from "../scripts/bank/build.js";
 import { checkRecords } from "../scripts/bank/check-records.js";
 import { fillKey } from "../scripts/bank/key.js";
 import { compare } from "../scripts/bank/compare.js";
+import { lowerParagraphs, mentions, renumber } from "../scripts/bank/renumber.js";
 
 const YEAR = 2099, SLOT = 1;
-const DIRECTION = "The passage below is accompanied by a set of questions. Choose the best answer to each question.";
+/** A made-up direction line, kept apart from the passage's text by the reader (note 0005). */
+const DIRECTION = "Made-up direction line: a short history of a cape follows, with two questions on it.";
+/** A made-up direction of a question that stands alone, as the reader keeps it on the question. */
+const Q_DIRECTION = "Made-up direction: key in the order of the four sentences.";
 const PARAS = [
   "Lighthouse keepers on the windy northern cape kept careful logs of every passing ship and every change in the colour of the sea at dusk.",
   "Their notes, written in pencil and often smudged by salt spray, were later gathered by a small museum that wished to show how lonely the work had been.",
   "Yet the museum found that the keepers rarely wrote about loneliness at all; they wrote instead about gulls, lamp oil, broken clocks and the slow arrival of supply boats.",
 ];
-const PASSAGE = [DIRECTION, ...PARAS].join("\n");
+const PASSAGE = PARAS.join("\n");
 const ORDER_TEXT = [
   "The four sentences (labelled 1, 2, 3, and 4) below, when put in order, make a paragraph. Key in the order of the four numbers.",
   "1. Then the baker shapes the risen dough into round loaves for the oven.",
@@ -36,8 +40,8 @@ const ODD_TEXT = [
 ].join("\n");
 
 const choices = (xs: string[]) => xs.map((t, i) => ({ id: String(i + 1), text: t, html: `<p>${t}</p>` }));
-function readQ(n: number, kind: "choices" | "typed", text: string, cs: { id: string; text: string; html: string }[], passage: string | null, key: string | null) {
-  return { use: "show as it is", source: "cracku", address: "https://example.invalid/paper", fetched_at: "2099-01-01T00:00:00.000Z", year: YEAR, slot: SLOT, section: "varc", number: n, kind, text, html: `<p>${text}</p>`, choices: cs, key, key_official: false, passage, direction: null, pictures: [] };
+function readQ(n: number, kind: "choices" | "typed", text: string, cs: { id: string; text: string; html: string }[], passage: string | null, key: string | null, direction: string | null = null) {
+  return { use: "show as it is", source: "cracku", address: "https://example.invalid/paper", fetched_at: "2099-01-01T00:00:00.000Z", year: YEAR, slot: SLOT, section: "varc", number: n, kind, text, html: `<p>${text}</p>`, choices: cs, key, key_official: false, passage, direction, pictures: [] };
 }
 
 /** A made-up repo: its read files for one paper, and the two lists, empty. */
@@ -47,11 +51,11 @@ function madeUp(): string {
   mkdirSync(join(dir, "varc"), { recursive: true });
   mkdirSync(join(dir, "passages"), { recursive: true });
   const pid = `cracku-${YEAR}-s${SLOT}-p1`;
-  writeFileSync(join(dir, "passages", "p1.json"), JSON.stringify({ use: "show as it is", id: pid, source: "cracku", address: "https://example.invalid/paper", fetched_at: "2099-01-01T00:00:00.000Z", year: YEAR, slot: SLOT, section: "varc", questions: [1, 2], text: PASSAGE, html: "", pictures: [] }));
+  writeFileSync(join(dir, "passages", "p1.json"), JSON.stringify({ use: "show as it is", id: pid, source: "cracku", address: "https://example.invalid/paper", fetched_at: "2099-01-01T00:00:00.000Z", year: YEAR, slot: SLOT, section: "varc", questions: [1, 2], direction: DIRECTION, text: PASSAGE, html: "", pictures: [] }));
   const qs = [
     readQ(1, "choices", "What do the keepers' logs mostly record?", choices(["their loneliness", "daily things of the cape", "the museum's plans", "the price of oil"]), pid, "2"),
     readQ(2, "choices", "Why does the writer mention the museum?", choices(["to praise it", "to set up a surprise", "to mock the keepers", "to date the logs"]), pid, null),
-    readQ(3, "typed", ORDER_TEXT, [], null, null),
+    readQ(3, "typed", ORDER_TEXT, [], null, null, Q_DIRECTION),
     readQ(4, "typed", ODD_TEXT, [], null, null),
     readQ(5, "choices", "Which summary best fits a short note on tea?", choices(["tea is old", "tea cools slowly", "tea is grown on hills and drunk widely", "tea is green"]), null, "3"),
   ];
@@ -81,16 +85,16 @@ function solve(root: string): void {
   const w = (ids: string[]) => ids.map((c) => ({ choice: c, why_wrong: `choice ${c} misses the point` }));
   const t = (ids: string[]) => ids.map((c) => ({ choice: c, why_tempting: `choice ${c} sounds close` }));
   wr(Q(root, 1, "solution.json"), sol("2", w(["1", "3", "4"])));
-  wr(Q(root, 1, "css.json"), css("fact-stated", t(["1", "3", "4"]), "1", [4], "one paragraph"));
+  wr(Q(root, 1, "css.json"), css("fact-stated", t(["1", "3", "4"]), "1", [3], "one paragraph"));
   wr(Q(root, 2, "solution.json"), sol("2", w(["1", "3", "4"])));
-  wr(Q(root, 2, "css.json"), css("purpose-of-part", t(["1", "3", "4"]), "1", [3, 4], "some paragraphs"));
+  wr(Q(root, 2, "css.json"), css("purpose-of-part", t(["1", "3", "4"]), "1", [2, 3], "some paragraphs"));
   wr(Q(root, 3, "solution.json"), sol("2413", [{ choice: "2143", why_wrong: "shaping comes after rising" }]));
   wr(Q(root, 3, "css.json"), css("order-sentences", [{ choice: "2143", why_tempting: "then seems to follow first" }], "2143", [1, 2, 3, 4], "whole paragraph"));
   wr(Q(root, 4, "solution.json"), sol("3", w(["1", "2", "4", "5"]).map((x) => ({ ...x, why_wrong: `sentence ${x.choice} is about the roots` }))));
   wr(Q(root, 4, "css.json"), css("odd-one-out", [{ choice: "4", why_tempting: "it names the town's sea life" }], "4", [1, 2, 3, 4, 5], "whole paragraph"));
   wr(Q(root, 5, "solution.json"), sol("3", w(["1", "2", "4"])));
   wr(Q(root, 5, "css.json"), css("summary", t(["1", "2", "4"]), "1", [1], "whole paragraph"));
-  wr(P(root, 1, "reading.json"), { subject: "old logs of a remote post", kind_of_writing: "a short history", run: [{ paragraphs: [2, 3], what_it_does: "sets up what was expected" }, { paragraphs: [4], what_it_does: "turns it round" }], tone: "quietly ironic" });
+  wr(P(root, 1, "reading.json"), { subject: "old logs of a remote post", kind_of_writing: "a short history", run: [{ paragraphs: [1, 2], what_it_does: "sets up what was expected" }, { paragraphs: [3], what_it_does: "turns it round" }], tone: "quietly ironic" });
 }
 
 const fresh = (): string => { const r = madeUp(); build({ root: r, year: YEAR, slot: SLOT, today: "2099-02-01" }); return r; };
@@ -102,7 +106,7 @@ describe("the build (a)", () => {
     for (let n = 1; n <= 5; n++) for (const f of ["question.json", "solution.json", "css.json", "metadata.json"]) expect(existsSync(Q(root, n, f))).toBe(true);
     for (const f of ["passage.json", "reading.json"]) expect(existsSync(P(root, 1, f))).toBe(true);
     const q1 = rd(Q(root, 1, "question.json"));
-    expect(q1).toEqual({ id: "2099-s1-q01", year: 2099, slot: 1, number: 1, answer_form: "choice", text: "What do the keepers' logs mostly record?",
+    expect(q1).toEqual({ id: "2099-s1-q01", year: 2099, slot: 1, number: 1, answer_form: "choice", direction: null, text: "What do the keepers' logs mostly record?",
       choices: [{ id: "1", text: "their loneliness" }, { id: "2", text: "daily things of the cape" }, { id: "3", text: "the museum's plans" }, { id: "4", text: "the price of oil" }],
       sentences: [], passage: "2099-s1-p1", from: "past_papers/read/cracku/2099/slot1/varc/q001.json" });
     const q3 = rd(Q(root, 3, "question.json"));
@@ -114,8 +118,8 @@ describe("the build (a)", () => {
     const p = rd(P(root, 1, "passage.json"));
     expect(p.id).toBe("2099-s1-p1");
     expect(p.text).toBe(PASSAGE);
-    expect(p.paragraphs).toEqual([DIRECTION, ...PARAS]);
-    expect(p.paragraph_count).toBe(4);
+    expect(p.paragraphs).toEqual(PARAS);
+    expect(p.paragraph_count).toBe(3);
     expect(p.questions).toEqual(["2099-s1-q01", "2099-s1-q02"]);
     expect(p.word_count).toBe(PASSAGE.split(/\s+/).length);
     const m = rd(Q(root, 1, "metadata.json"));
@@ -186,6 +190,10 @@ describe("the check of the records (c)", () => {
     ["question.json's choices are not the read file's", (r) => edit(Q(r, 2, "question.json"), (q) => { q.choices[1].text = "something else"; }), /q02\/question\.json: its choices is not/],
     ["question.json's passage tie is not the read file's", (r) => edit(Q(r, 5, "question.json"), (q) => { q.passage = "2099-s1-p1"; }), /q05\/question\.json: its passage is not/],
     ["passage.json's text is not the read file's", (r) => edit(P(r, 1, "passage.json"), (p) => { p.text = p.text.replace("gulls", "terns"); }), /p1\/passage\.json: its text is not/],
+    ["passage.json's direction is not the read file's (note 0005)", (r) => edit(P(r, 1, "passage.json"), (p) => { p.direction = null; }), /p1\/passage\.json: its direction is not/],
+    ["passage.json's direction is missing (note 0005)", (r) => edit(P(r, 1, "passage.json"), (p) => { delete p.direction; }), /p1\/passage\.json: missing direction/],
+    ["question.json's direction is not the read file's (note 0005)", (r) => edit(Q(r, 3, "question.json"), (q) => { q.direction = "Made-up other direction."; }), /q03\/question\.json: its direction is not/],
+    ["question.json's direction is missing (note 0005)", (r) => edit(Q(r, 1, "question.json"), (q) => { delete q.direction; }), /q01\/question\.json: missing direction/],
     ["passage.json's word count is wrong", (r) => edit(P(r, 1, "passage.json"), (p) => { p.word_count += 1; }), /p1\/passage\.json: its word_count is not/],
     ["passage.json's questions are not the ones that point to it", (r) => edit(P(r, 1, "passage.json"), (p) => { p.questions = ["2099-s1-q01"]; }), /p1\/passage\.json: its questions is not/],
     ["a key is in question.json", (r) => edit(Q(r, 1, "question.json"), (q) => { q.key = "2"; }), /q01\/question\.json: fields beyond the shape: key/],
@@ -323,5 +331,58 @@ describe("the compare of two solves (note 0004)", () => {
     const r = cmp(root);
     expect(r.code).toBe(1);
     expect(r.problems.some((x) => /2099-s1-q05 is not in the second solve/.test(x)), JSON.stringify(r.problems)).toBe(true);
+  });
+});
+
+describe("the direction line out of the passage (note 0005)", () => {
+  it("(c) the build writes direction in passage.json and question.json, and counts only the passage's own paragraphs and words", () => {
+    const root = fresh();
+    const p = rd(P(root, 1, "passage.json"));
+    expect(p.direction).toBe(DIRECTION);
+    expect(p.paragraphs).toEqual(PARAS);
+    expect(p.paragraph_count).toBe(PARAS.length);
+    expect(p.word_count).toBe(PARAS.join(" ").split(/\s+/).length);
+    expect(p.text).not.toContain(DIRECTION);
+    expect(rd(Q(root, 3, "question.json")).direction).toBe(Q_DIRECTION);
+    expect(rd(Q(root, 1, "question.json")).direction).toBeNull();
+    expect(run(root).problems).toEqual([]);
+    rmSync(root, { recursive: true, force: true });
+  });
+
+  it("(e) the renumbering lowers rests_on and run paragraph numbers by one, and lists a number that pointed at the direction line", () => {
+    const root = solved();
+    // the records as they were before the reader split the line: the passage counts it as its paragraph 1, and our numbers follow it
+    edit(P(root, 1, "passage.json"), (x) => { delete x.direction; x.paragraphs = [DIRECTION, ...PARAS]; });
+    edit(Q(root, 1, "css.json"), (c) => { c.rests_on.paragraphs = [4]; });
+    edit(Q(root, 2, "css.json"), (c) => { c.rests_on.paragraphs = [3, 4]; });
+    edit(P(root, 1, "reading.json"), (g) => { g.run = [{ paragraphs: [1], what_it_does: "made-up words on the direction" }, { paragraphs: [2, 3], what_it_does: "sets up" }, { paragraphs: [4], what_it_does: "turns" }]; });
+    const typedBefore = readFileSync(Q(root, 3, "css.json"), "utf8");
+    const dry = renumber({ root, year: YEAR, slot: SLOT });
+    expect(dry.lowered).toBe(6);
+    expect(rd(Q(root, 1, "css.json")).rests_on.paragraphs).toEqual([4]); // nothing written without --write
+    const r = renumber({ root, year: YEAR, slot: SLOT, write: true });
+    expect(r.shifted).toEqual([`cracku-${YEAR}-s${SLOT}-p1`]);
+    expect(r.lowered).toBe(6);
+    expect(r.atDirection).toEqual([{ file: `passages/${YEAR}-slot${SLOT}/p1/reading.json`, path: "run[0].paragraphs", number: 1 }]);
+    expect(rd(Q(root, 1, "css.json")).rests_on.paragraphs).toEqual([3]);
+    expect(rd(Q(root, 2, "css.json")).rests_on.paragraphs).toEqual([2, 3]);
+    expect(rd(P(root, 1, "reading.json")).run.map((x: any) => x.paragraphs)).toEqual([[], [1, 2], [3]]);
+    expect(readFileSync(Q(root, 3, "css.json"), "utf8")).toBe(typedBefore); // a question with no passage is not touched
+    // once the build has written the direction, a second run lowers nothing
+    build({ root, year: YEAR, slot: SLOT, today: "2099-02-03" });
+    expect(renumber({ root, year: YEAR, slot: SLOT, write: true })).toMatchObject({ shifted: [], lowered: 0, atDirection: [] });
+    rmSync(root, { recursive: true, force: true });
+  });
+
+  it("(e) lowerParagraphs: each number down by one; a number at the direction line is named, not dropped silently", () => {
+    expect(lowerParagraphs([2, 5, 3], 1)).toEqual({ numbers: [1, 4, 2], atDirection: [] });
+    expect(lowerParagraphs([1, 2], 1)).toEqual({ numbers: [1], atDirection: [1] });
+    expect(lowerParagraphs([1, 2], 0)).toEqual({ numbers: [1, 2], atDirection: [] });
+  });
+
+  it("finds, by code, a paragraph named by number in our sentences", () => {
+    expect(mentions("See paragraph 3, then para 2 and P4; the third paragraph and the record's fourth; paragraphs 2 and 3.")).toEqual(
+      ["paragraph 3", "para 2", "P4", "third paragraph", "record's fourth", "paragraphs 2 and 3"]);
+    expect(mentions("The last paragraph says so; p1 is an id, and so is 2099-s1-p1.")).toEqual([]);
   });
 });

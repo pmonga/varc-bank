@@ -4,7 +4,7 @@
     {
       "name": "go to the term",
       "steps": [
-        "Find where the term appears: the third paragraph.",
+        "Find where the term appears: the second paragraph.",
         "It is given there as another name for the doctors who studied madness and cared for the insane in that century.",
         "Choice 2 says the same."
       ],
@@ -44,7 +44,7 @@
       "why_wrong": "Beings from other worlds have nothing to do with the passage; another play on the everyday sense."
     }
   ],
-  "check": "The third paragraph gives the term as another name for doctors of madness, forerunners of psychiatrists; choice 2 matches it point by point.",
+  "check": "The second paragraph gives the term as another name for doctors of madness, forerunners of psychiatrists; choice 2 matches it point by point.",
   "sure": "sure",
   "doubt": null
 }

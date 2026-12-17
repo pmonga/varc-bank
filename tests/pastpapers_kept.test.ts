@@ -10,7 +10,7 @@ import { join, resolve } from "node:path";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { check } from "../scripts/pastpapers/check.js";
 import { loadConfig, paperAddress, run, type Config, type Options, type World } from "../scripts/pastpapers/fetch.js";
-import { readPage } from "../scripts/pastpapers/read.js";
+import { passageDirection, readPage } from "../scripts/pastpapers/read.js";
 
 const REPO = resolve(import.meta.dirname, "..");
 const REAL = loadConfig(REPO);
@@ -220,4 +220,69 @@ describe("scripts/pastpapers/check.ts", () => {
     expect(r.problems).toEqual([]);
     expect(r.rows.reduce((t, x) => t + x.questions, 0)).toBe(642);
   }, 120_000);
+});
+
+// ---- note 0005: the paper's direction line taken out of the passage; a made-up list, so no real direction line is in this file ----
+const LINE = "Made-up direction line: a passage follows, with its questions.";
+const LINE2 = "Made-up heading:";
+const LIST = ["^Made-up direction line: a passage follows, with its questions\\.$", "^Made-up heading:$"];
+const withList = (): Config => { const c = config(); const s = c.sources[NAME]; return { ...c, sources: { [NAME]: { ...s, read: { ...s.read, passage_direction: LIST } } } }; };
+const DIRECTED = page([{ label: "VARC", blocks: [
+  { block: `<p><strong>${LINE}</strong></p><p>${para(1)}</p><p>${para(2)}</p><p>${para(7)}</p>`, qs: [1, 2].map((n) => ({ n, text: `<p>Made-up reading question ${n}?</p>`, choices: four(`r${n}`) })) },
+  { block: `<p>${LINE}</p><p>${LINE2}</p><p>${para(3)}</p><p>${para(4)}</p><p>${para(8)}</p>`, qs: [3].map((n) => ({ n, text: `<p>Made-up reading question ${n}?</p>`, choices: four(`r${n}`) })) },
+  { block: `<p>${para(5)}</p><p>${para(6)}</p><p>${para(9)}</p>`, qs: [4].map((n) => ({ n, text: `<p>Made-up reading question ${n}?</p>`, choices: four(`r${n}`) })) },
+] }]);
+
+describe("the direction line out of the passage (note 0005)", () => {
+  it("(a) the reader puts a listed direction line into direction and leaves it out of text; a passage with none keeps its text whole", () => {
+    const s = withList().sources[NAME];
+    const r = readPage(DIRECTED, s.read, s.not_open);
+    expect(r.passages.map((x) => x.direction)).toEqual([LINE, `${LINE}\n${LINE2}`, null]);
+    expect(r.passages[0].text.split("\n")).toEqual([para(1), para(2), para(7)]);
+    expect(r.passages[1].text.split("\n")).toEqual([para(3), para(4), para(8)]);
+    expect(r.passages[2].text.split("\n")).toEqual([para(5), para(6), para(9)]);
+    expect(r.passages[0].html).toContain(LINE); // the page's block is kept whole in html
+    // the source's own layout, under the real list: its made-up first line is not on it, so the text is whole
+    const real = readPage(PAPER, REAL.sources[NAME].read, REAL.sources[NAME].not_open);
+    expect(real.passages[0].direction).toBeNull();
+    expect(real.passages[0].text.split("\n")[0]).toBe("Made-up line before the passage:");
+  });
+  it("(a) by the list only: a line not on it, a line on it later in the block, or a block that is only the line, keeps the text whole", () => {
+    expect(passageDirection(`Made-up other line.\n${para(1)}`, LIST)).toEqual({ direction: null, rest: `Made-up other line.\n${para(1)}` });
+    expect(passageDirection(`${para(1)}\n${LINE}`, LIST)).toEqual({ direction: null, rest: `${para(1)}\n${LINE}` });
+    expect(passageDirection(LINE, LIST)).toEqual({ direction: null, rest: LINE });
+    expect(passageDirection(`${LINE}\n${para(1)}`, undefined)).toEqual({ direction: null, rest: `${LINE}\n${para(1)}` });
+    expect(passageDirection(`${LINE}\n${para(1)}`, LIST)).toEqual({ direction: LINE, rest: para(1) });
+  });
+  it("(a) a kept-only run writes direction in the passage's read file, a string or null", async () => {
+    const out = keptFolder([{ slot: 1, html: DIRECTED }]), w = noRequests();
+    expect((await run(opts({ out }), w, withList())).code).toBe(0);
+    expect(w.asked).toEqual([]);
+    const dir = join(out, "read", NAME, "2030", "slot1", "passages");
+    expect(json(join(dir, "p1.json"))).toMatchObject({ direction: LINE, text: `${para(1)}\n${para(2)}\n${para(7)}` });
+    expect(json(join(dir, "p3.json"))).toMatchObject({ direction: null, text: `${para(5)}\n${para(6)}\n${para(9)}` });
+  });
+  it("(b) check.ts ends with 0 on it, and with 1 when a passage's text begins with a listed line, or its direction is missing or not on the list", async () => {
+    const out = keptFolder([{ slot: 1, html: DIRECTED }]);
+    expect((await run(opts({ out }), noRequests(), withList())).code).toBe(0);
+    const cfg = { ...withList(), sources: { [NAME]: { ...withList().sources[NAME], slots: { default: 1 } } } };
+    const checkIt = (o: string) => check({ out: o, source: NAME, section: "varc", years: [2030], expected: { default: 4 } }, cfg);
+    expect(checkIt(out).problems).toEqual([]);
+    const edit = (p: string, f: (v: any) => void): void => { const v = json(p); f(v); writeFileSync(p, JSON.stringify(v)); };
+    const cases: [string, (v: any) => void, RegExp][] = [
+      ["the line left in the text", (v) => { v.text = `${v.direction}\n${v.text}`; v.direction = null; }, /its text begins with a line on the direction list/],
+      ["a passage with none, given a listed line", (v) => { v.text = `${LINE2}\n${v.text}`; }, /its text begins with a line on the direction list/],
+      ["no direction field", (v) => { delete v.direction; }, /its direction is neither null nor a string/],
+      ["a direction not on the list", (v) => { v.direction = "Made-up line not on the list."; }, /its direction is not lines on the direction list/],
+    ];
+    for (const [what, change, why] of cases) {
+      const copy = join(mkdtempSync(join(tmpdir(), "atp-test-")), "papers");
+      cpSync(out, copy, { recursive: true });
+      const f = join(copy, "read", NAME, "2030", "slot1", "passages", what === "a passage with none, given a listed line" ? "p3.json" : "p1.json");
+      edit(f, change);
+      const r = checkIt(copy);
+      expect(r.code, what).toBe(1);
+      expect(r.problems.join("\n"), what).toMatch(why);
+    }
+  });
 });

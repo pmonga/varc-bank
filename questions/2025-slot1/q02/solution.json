@@ -22,9 +22,9 @@
     {
       "name": "strike out by where each choice comes from",
       "steps": [
-        "Choice 2 comes from the third paragraph and is about how madness was once judged.",
+        "Choice 2 comes from the second paragraph and is about how madness was once judged.",
         "Choice 3 names signs of mental disease, traits of the accused, not of these men.",
-        "Choice 4 comes from the second paragraph and is about how a mind is judged, not what links these men.",
+        "Choice 4 comes from the first paragraph and is about how a mind is judged, not what links these men.",
         "One remains: 1."
       ],
       "skills": [
@@ -39,7 +39,7 @@
   "wrong": [
     {
       "choice": "2",
-      "why_wrong": "It is how madness was judged before experts came in, in the third paragraph, and says nothing of these men."
+      "why_wrong": "It is how madness was judged before experts came in, in the second paragraph, and says nothing of these men."
     },
     {
       "choice": "3",
@@ -47,10 +47,10 @@
     },
     {
       "choice": "4",
-      "why_wrong": "This is the act of judging another's mind, from the second paragraph; the passage does not say it binds the lawyers and doctors to each other."
+      "why_wrong": "This is the act of judging another's mind, from the first paragraph; the passage does not say it binds the lawyers and doctors to each other."
     }
   ],
   "check": "Back in the last paragraph: the shared traits, then the turn to the dispute over criminal responsibility, which engages both professions; choice 1 is the only option tied to both groups.",
   "sure": "not sure",
-  "doubt": "Choice 4 could be argued: the second paragraph says judging a mind is easier when judge and accused are alike, and a reader may take likeness and empathy as the link. Choice 1 is, strictly, what the passage says divided them, so the word 'connection' cuts both ways, and 'qualities' fits choice 1 poorly."
+  "doubt": "Choice 4 could be argued: the first paragraph says judging a mind is easier when judge and accused are alike, and a reader may take likeness and empathy as the link. Choice 1 is, strictly, what the passage says divided them, so the word 'connection' cuts both ways, and 'qualities' fits choice 1 poorly."
 }

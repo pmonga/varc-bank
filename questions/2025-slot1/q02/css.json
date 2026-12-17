@@ -3,10 +3,10 @@
   "kind": "inference",
   "rests_on": {
     "paragraphs": [
-      5,
-      2
+      4,
+      1
     ],
-    "in_our_words": "The last paragraph lists what the two professions shared, then turns to their contest over where criminal responsibility ends; the second paragraph ties the ease of judging to likeness."
+    "in_our_words": "The last paragraph lists what the two professions shared, then turns to their contest over where criminal responsibility ends; the first paragraph ties the ease of judging to likeness."
   },
   "entry_point": "The question names the last paragraph: read its turn from what they shared to what they fought over.",
   "ways": [
@@ -24,7 +24,7 @@
     },
     {
       "choice": "4",
-      "why_tempting": "Likeness between these men and those they judged is the theme of the second paragraph, and empathy sounds like a bond."
+      "why_tempting": "Likeness between these men and those they judged is the theme of the first paragraph, and empathy sounds like a bond."
     }
   ],
   "measures": {

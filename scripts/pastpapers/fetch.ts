@@ -347,7 +347,7 @@ async function readAll(o: Options, w: World, config: Config, s: Source, c: Clien
           mkdirSync(join(dir, "passages"), { recursive: true });
           writeFileSync(join(dir, "passages", `p${passage.index}.json`), JSON.stringify({
             use: USE, id: passageId(passage.index), source: o.source, address: g.k.address, fetched_at: g.k.at,
-            year: p.year, slot: p.slot, section, questions: passageQuestions.get(passage.index) ?? [], text: passage.text, html: passage.html, pictures: pp,
+            year: p.year, slot: p.slot, section, questions: passageQuestions.get(passage.index) ?? [], direction: passage.direction, text: passage.text, html: passage.html, pictures: pp,
           }, null, 1));
           passagesWritten.add(passage.index);
         }
