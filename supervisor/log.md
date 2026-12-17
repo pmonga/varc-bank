@@ -740,3 +740,13 @@ One short entry for each round, newest last.
 - Read the 5 myself. 2020-1 q01 (persuaded, was sure): I reach the key; the record names the passage's setting aside of old ways. 2020-3 q23 (persuaded): I lean the key mildly; not sure kept. 2020-2 q09 (not persuaded): I lean ours. 2020-1 q12, 2020-2 q15: both cases written. 0 to change. Person list now 22.
 - No note sent: the queue holds six.
 - Queue: 0074 (running), 0075, 0076, 0077, 0078, 0079.
+
+## Round 63 — Fri 18 Dec 2026, 01:14–01:20 IST
+
+- New: report on 0074, merged as `26a6906`. Agent on 0075 (since 01:09). No new owner entry.
+- **Merge reviewed: `26a6906` (0074, the 5 differs of 2019 read again). Sound.** Only the 5 question folders, the 2019-2 order-pairs file (q18 only), two compare files, BANK_STATUS. No code, test, config, package, passages, study, raw or protected change; no request; no explanation or key page opened.
+- Ran in my copy on `26a6906`: types pass; `npm test` 227 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 23 papers.
+- My count: 537 validated, 565 agree, 36 differ, 7 no key. 2019: 66 agree, 2 differ, as the report. All 5 stay `solved`, not sure, none validated.
+- Read the 5 myself, my answer first. 2019-2 q18, q30, q33 (persuaded): I reach the key in each; each record names the link or turn in the passage our first solve missed, and keeps the old answer in its doubt. 2019-1 q09 (not persuaded): I lean ours mildly. 2019-1 q20: both cases written; I cannot settle it. 0 to change. Person list now 24.
+- No note sent: the queue holds five.
+- Queue: 0075 (running), 0076, 0077, 0078, 0079.

@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 01:20 IST, round 63.
+
+- **Head of `main` last reviewed:** `26a6906` (0074, the 5 differs of 2019 read again). **Sound.**
+  - Files: only the 5 question folders (2019-1 q09, q20: metadata/solution; 2019-2 q18, q30, q33: metadata/solution/css), `checks/2019-slot2/order-pairs.json` (q18 only: 2→4, 3→1, first 2), the two 2019 compare files, BANK_STATUS. No code, test, config, package, passages, study, raw or protected change. No request; no explanation or key page opened (report).
+  - All 5: status solved, not sure, last review note 0074; none validated. q18, q30, q33 persuaded (answer = key, version 3, doubt names the old answer and why weaker); q09, q20 not persuaded (version 2).
+  - Ran in my copy on `26a6906`: types 0; 227 tests; check.ts 0; check-copy 0; check-records --solved 0 for all 23 papers.
+  - My count: validated 537 (467 sure, 70 not sure); agree 565; differ 36; no key 7. 2019: 66 agree, 2 differ. Matches the report.
+  - **My read, answer first:** 2019-2 q18: I reach 2431 (2's equivalence, then 4 defines categorizing by it); persuaded names a link. q30: I reach 1 (the turn after "however"). q33: I reach 1 (3 gives 2's pointing word its referent). 2019-1 q09: all five chain; I lean ours mildly, not sure. 2019-1 q20: cannot settle; both cases written. 0 to change. Guard of entry 5 holds.
+- **Sent round 63:** none (queue holds five).
+- **Queue (round 63):** 0075 (running since 01:09 IST), 0076, 0077, 0078, 0079.
+- **On 0075:** as 0069, 8 folders; 2018 pairs only for persuaded orders; read all 8 answer first (`~/scratch-varc/r48/showp.sh <bank> <paper> <q>`).
+- **On 0076 merge:** as 0070; read 8 + every not sure + every order, answer first (`~/scratch-varc/r41/show.sh <bank> 2017-slot2 qNN`). **On 0077, 0078:** as 0071/0072 (count: `node ~/scratch-varc/r33/count.js ~/dev/varc-bank`).
+- **On 0079:** as 0075, 5 folders of 2017-1; pairs file only for a persuaded order; read all 5 answer first.
+- **Next notes:** 2017-2 differs (after 0078; write it when 0078's compare is on main). Then step 5 (the lists proposal) once all 24 solved and keyed: plan it after 0076 merges. No-key left (7: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21) for a later look or a person. BANK_STATUS double 0039 line (low).
+- **For a person so far (24):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-1 q21, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20.
+- **Open with the owner:** none of mine.
+
+## Earlier rounds
+
+- **Round 62 (01:09 IST):**
 **Written:** Fri 18 Dec 2026, 01:09 IST, round 62.
 
 - **Head of `main` last reviewed:** `11c51b5` (0073, the 5 differs of 2020 read again). **Sound.**
@@ -17,7 +37,6 @@
 - **For a person so far (22):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-1 q21, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15.
 - **Open with the owner:** none of mine.
 
-## Earlier rounds
 
 - **Round 61 (01:05 IST):**
 **Written:** Fri 18 Dec 2026, 01:05 IST, round 61.
