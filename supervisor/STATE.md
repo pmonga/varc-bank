@@ -1,13 +1,30 @@
 # The supervisor's state
 
-**Written:** Thu 17 Dec 2026, 20:47 IST, round 32.
+**Written:** Thu 17 Dec 2026, 21:00 IST, round 33.
 
-- **Head of `main` last reviewed:** `cab8f59` (merge of 0036). Sound (round 32).
+- **Head of `main` last reviewed:** `0c0330b` (merge of 0039; its diff is BANK_STATUS only; **its report not yet in: read it next round**, as planned: ≤ 3 requests, one host, raw-keys tracked 0, across runs 24 of 80).
+- **Round 33: 0037 and 0038 reviewed. Sound.**
+  - **0037 (`b04c61f`):** files only the 8 folders + 2025-3 order-pairs + 3 key-compare + BANK_STATUS. Persuaded 5 (2025-1 q01, 2025-2 q07, q12, q15, 2025-3 q01), not 3 (2025-1 q24, 2025-2 q09, 2025-3 q16; now not sure, both cases, listed for a person). I read all 8 records: agree with each handling; on the 3 open I lean ours on 1-q24 and 3-q16, key on 2-q09. Slips: 3 order links missed, 1 typed against steps, 1 scope. agrees_with_ours set by hand (key.ts guard refused) → **0043** mends. 2025-1 and 2025-2 have **no order-pairs.json** (check gap; the 0013/0016 check began with 2024-1).
+  - **0038 (`60e1436`):** files: 4 key files, 91 metadata.json of those 4 papers, 4 compare files, BANK_STATUS. Key files: 2iim, official false, only strings >4 words are the why_none reason. 5 tied, no key (2021-1 q02, q23; 2021-2 q03, q19; 2021-3 q10) → **0044** (exact same words in order, only where tied). Commit message of afc5d88 says 92/4, truth 91/5 (agent's own note; not mended, main not rewritten: fine).
+  - Ran in my copy on `0c0330b`: types; 172 tests; check.ts 0; check-copy 0; --solved 0 for all 16 papers. raw-keys tracked 0.
+  - **My count (`~/scratch-varc/r33/count.js`):** validated 277 (all sure + 2iim agree); solved not-sure agree 40 (37 + 3 re-solved); solved sure agree 2 (re-solved); differ 36 (16 sure, 20 not sure); no 2iim key 31 (2020-1's 26 + the 5 tied). Matches the reports.
+- **0040 expected (queued before this round):** validates the 37 not-sure agrees that are not re-solved → validated 314. **On merge look for:** only metadata.json + key.ts + check-records + tests + BANK_STATUS; validated not-sure keep doubt; the 5 re-solved records that agree stay solved; key-compare same bytes.
+- **Sent round 33:**
+  - **0041** key of 2020-1 (read-keys + key.ts + compare, as 0038, one paper, 26 q; q01 first site 4 vs ours 1). **On merge look for:** as 0038; only 2020-1's metadata; my count after.
+  - **0042** solve of 2020-2 (copy of 0035; 26 q; typed q01, q07, q08, q09, q10 per read files with no choices; layout may open one 2024 question only, **not 2025** (re-solved records); **rule 8 b**: each order pair named by its link; every one-move rival tried; a surviving rival → not sure). **Hold on solves lifted** (0037 read). **On merge look for:** as 0035 + the 8 b lines in each order's ways/wrong and the report's rival counts.
+  - **0043** key.ts sets agrees_with_ours after a re-solve (guard lets a stale agrees by under keyBeforeFill only; status of re-solved never changed; --all same bytes). **On merge look for:** check-records + key.ts + tests + BANK_STATUS only; no record changed.
+  - **0044** tie-break by the very same words in the same order (only "tied" choice picks; not contains; exactly one). **On merge look for:** read-keys + tests + only the tied entries in key files changed + metadata of newly keyed + compare files; my count after.
+- **Next notes (not yet sent):**
+  - Fetch the 2iim page of 2020-2 after 0042 merges (copy of 0039), then its key (copy of 0041).
+  - Solve 2020-3 after 0042 is read (copy of 0042).
+  - **The 33 differs of 2021–2024: WAIT for the planning chat's word** on the 0037 sample (Open, 20:58). When yes: a year to a note (2024: 10; 2023: 9; 2022: 11; 2021: 3; then 2020-1's), copy of 0037 rules, after 0043 is merged (so no hand-set agrees).
+  - Order-pairs files for 2025-1 and 2025-2 (every typed order, pairs from the first way's steps; report only, never mend an answer now the key is in). Low.
+  - 2017/2018 reader mend before their builds (own note).
 - **Round 32: 0036 reviewed.** Files: key.ts, records.ts (readKeyFile, keyOf), check-records.ts, key-compare.ts (first-site mark from read file), tests (key-into-records.test.ts new, 11; bank/key-compare mended), 264 metadata.json, BANK_STATUS. No skip/only/todo. Ran in my copy: types, 172 tests, check.ts 0, check-copy 0, --solved 0 for 16. My count (`~/scratch-varc/r32/count.js`): validated 201 (all sure+2iim agree, entry by code 0036), not sure agree 29, differ 34 (20 not sure, 14 sure); 2021-1 q01 and 2020-1 q01 still kept-page keys (not keyed yet).
   - **My error found:** from-owner entry 3 says a NOT SURE solve that the key agrees with is "Validated" (doubt kept); entry 2 too ("until a key agrees"). Note 0036 (mine) and check rule 9 (note 0007) held them "solved". **Sent 0040**: rule 9(a) drops "sure"; key.ts validates not-sure+2iim agree (entry by code, note 0040); --all. Told owner (Taken in, 20:45). **On 0040 merge look for:** only metadata.json + key.ts + check-records + tests + BANK_STATUS; validated not-sure keep doubt; re-solved (0037) records stay solved; my count: validated = all agrees minus re-solved; key-compare same bytes.
   - Note 0038's rule 4 tells the agent not-sure agrees stay solved: fine, 0040 runs after and covers them by --all.
-- **The agent:** on 0037 (since ~20:38 IST).
-- **Queue:** 0037 (running), 0038, 0039, 0040.
+- **The agent (round 33):** 0039 merged; on 0040 next.
+- **Queue (round 33):** 0040, 0041, 0042, 0043, 0044.
 - **Round 31 (mailbox copy was stale: status still said 0034 while the agent was on 0036; I read the 0034/0035 reports from `origin/mailbox` with git show, read only).**
   - **2021 slot 3 (0033):** 21 sure, 3 not sure (q15 rival 3, q22 rival 2, q24 rival 1234). No page key. 5 typed (orders q01, q14, q24; odd q06, q08). Spread 2/1/10/6 of 19. My read 11 (q02,05,08,11,14,15,17,20,22,23,24), my answer first: agree all 11; q24 doubt fair.
   - **0034:** only BANK_STATUS; 6 requests (report's word), one host, all 200; 21 across runs of 80.

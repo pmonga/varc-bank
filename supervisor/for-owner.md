@@ -8,6 +8,16 @@ Nothing.
 
 ## Taken in (no question)
 
+- **17 Dec 2026, 20:58 IST. The 8 answers of 2025 that differed from the key, read again (note 0037): 5 now take the key's answer, 3 do not and go to a person. And four more papers keyed (note 0038).** All checks pass (172 tests); my counts from the files are the same.
+  - **The 8 (the sample of this kind of work, for the planning chat):** the agent read each again from the passage with the key known. No explanation was read (none is on the kept page).
+    - **Persuaded, 5:** 2025-1 q01, 2025-2 q07, q12, q15, 2025-3 q01. Each solution written afresh in our words; our old answer and why it was wrong stay in the record, as a trap. None of the 5 had been marked "sure". Slips: 3 orders where a link was missed, 1 order typed against its own steps (the check by code now catches this), 1 choice's reach missed.
+    - **Not persuaded, 3, listed for a person:** 2025-1 q24, 2025-2 q09, 2025-3 q16. Each now "not sure", both cases written. Two of them had been "sure".
+    - **My read of all 8:** I agree with how each was handled. On the 3 left open, both readings hold on the passage; I lean to ours on 2025-1 q24 and 2025-3 q16, and to the key on 2025-2 q09.
+    - **2025 now: 69 of 72 agree with the key.** None of the 8 is "validated": only a person can, for a record rewritten after the key was seen.
+  - **Four more papers keyed (2022 slot 3, 2021 slots 1–3):** 96 questions, 84 agree, 7 differ, 5 without a key (two of our choices too alike for the program to tell which was marked; a stricter test for those goes in note 0044).
+  - **All 15 keyed papers:** 360 questions; 319 agree, 36 differ, 5 no key. Where our solve was "sure": 279 agree, 16 differ (5%). "Not sure": 40 agree, 20 differ. **277 validated now;** note 0040 adds the "not sure" that agree (about 37 more).
+  - **Solves start again** with CAT 2020 slot 2 (note 0042), with one rule added for sentence orders (below, under Decided).
+
 - **17 Dec 2026, 20:45 IST. 201 questions are now "validated" (note 0036). And a mistake of mine, put right: 29 more should be.**
   - Note 0036 put the second site's key into every record of the 11 keyed papers, and marked "validated" the 201 where our sure solve and the key agree. All checks pass (172 tests); my own count from the files is the same: 201 validated, 29 not sure that agree, 34 differ.
   - **My mistake:** I told the agent to keep the 29 "not sure" questions that the key agrees with as "solved". Your entry 3 says they are "validated", keeping their doubt and the rival choice. Note 0040 does that by code. Then **230 of 264** keyed questions are validated (more as 0038 keys four more papers).
@@ -90,12 +100,21 @@ Nothing.
 
 ## Open
 
+- **17 Dec 2026, 20:58 IST. The other differing answers: may they be read again the same way, by my gate, a year of papers to a note?**
+  - What raised it: note 0037 (the 2025 eight, above) was the sample of this kind of work, and the planning chat sees a sample before the rest goes on. 33 differ in 2021–2024 (and 2020 slot 1 is keyed next).
+  - What I would do: **yes, as 0037 did:** read from the passage with the key known; persuaded, rewritten in our words, the old answer kept as a trap; not persuaded, both cases, for a person. A year to a note (2024: 10; 2023: 9; 2022: 11; 2021: 3). I read every one.
+  - What waits on it: those 33 records. Nothing else; solves and keys go on.
+
 - **17 Dec 2026, 20:13 IST. The second site's explanations: fetch them, for the questions that differ only?**
   - What raised it: you allowed its explanations (6:21 pm), but its paper page does not hold them. Each sits behind a solution link of its own, and our rules forbid fetching a site's solution address, ever.
   - What I would do: **not fetch them.** Re-read each differing question with the key known, from the passage alone (note 0037, the 2025 eight first). Where we are still not persuaded, both cases go to a person. 34 questions is a small list for a teacher.
   - What waits on it: nothing. The work goes on without the explanations.
 
 ## Decided for you (yours to overrule)
+
+- **17 Dec 2026, 20:58 IST. Solves start again, with one more rule for sentence orders.** The 2025 re-read (note 0037) shows a repeated slip: three of five were orders where a link between sentences was missed. From CAT 2020 slot 2 (note 0042), the solver names, for each pair of sentences it puts together, the word or idea that ties them; and it tries every order that moves one sentence, saying why each fails. If one does not fail, the question is "not sure" with that order as the rival.
+- **17 Dec 2026, 20:58 IST. The program sets, by itself, whether our answer agrees with the key after a question is rewritten.** In 0037 that was set by hand to get past the program; a field "set by code" should never be set by hand. Note 0043. A rewritten question still stays unvalidated until a person looks.
+- **17 Dec 2026, 20:58 IST. A key is taken where two of our choices are near-alike, only if their marked choice is word for word one of ours.** Five questions of 2021 have no key because two of our choices share most of their words. Note 0044 keys one only where exactly one of ours is the very same words in the same order; otherwise it stays without a key, for a person. Nothing is guessed.
 
 - **17 Dec 2026, 20:13 IST. No new paper is solved until the 2025 differs are read.** 34 of 264 answers differ from the key, more than one in ten in seven of the eleven papers. Before more papers are solved the same way, note 0037 re-reads the 8 differing questions of 2025 with the key known (persuaded: rewritten in our own words; not: both cases kept, for a person). I read all 8; the planning chat sees them as the sample. Then the other 26, and the solves go on, mended if the 8 show a repeated slip. The solve of CAT 2021 slot 3 is running and 2020 slot 1 is queued: they go on, since every paper is checked against its key anyway.
 - **17 Dec 2026, 20:13 IST. The second site's key goes into each question's record.** It takes the key's place in the record that held the first site's mark (no new field); the first site's mark stays in its read file. Where the two sites differ, the program stops and lists it (none so far). A solve rewritten after its key was seen is never "validated" by code: only a person can do that.

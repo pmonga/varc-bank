@@ -439,3 +439,15 @@ One short entry for each round, newest last.
 - My count (`~/scratch-varc/r32/count.js`): 201 validated, each sure + 2iim agrees + one review entry by code 0036; 29 not sure that agree; 34 differ (14 sure, 20 not sure). Matches the report. Two diffs read whole (one validated, one differ): only key, status, review, version as the note said.
 - **Finding, mine:** from-owner entry 3 makes a not-sure solve that the key agrees with "Validated", doubt kept. My note 0036 (and check rule 9 since 0007) held them "solved". Sent **0040** to put it right; told the owner under Taken in.
 - Queue: 0037 (running), 0038, 0039, 0040. Hold on new solves stands until 0037 is read.
+
+## Round 33 — Thu 17 Dec 2026, 20:51–21:00 IST
+
+- New: reports on 0037 and 0038. 0039 merged during the round (BANK_STATUS only; report not yet in). Agent next on 0040. No new owner entry.
+- **Merge reviewed: `b04c61f` (0037, the 8 differs of 2025 read again). Sound.** Files: only the 8 folders, 2025-3 order-pairs, 3 key-compare, BANK_STATUS. 5 persuaded, 3 not (listed for a person, now not sure, both cases). I read all 8 records: agree with each handling. No explanation read; no request. agrees_with_ours set by hand to get past key.ts's guard: mended by note 0043.
+- **Merge reviewed: `60e1436` (0038, 2iim key of 2022-3, 2021-1..3). Sound.** Files: 4 key files, 91 metadata.json of those papers, 4 compare files, BANK_STATUS. 84 agree, 7 differ, 5 no key (tied). Key files hold no site text.
+- Ran in my copy on `0c0330b`: types pass; `npm test` 172 pass; `check.ts` 0; `check-copy.ts` 0; `check-records --solved` 0 for all 16 papers.
+- My count (`~/scratch-varc/r33/count.js`): validated 277; not-sure agree 40 (3 re-solved); differ 36 (16 sure, 20 not sure); no 2iim key 31 (2020-1 + 5 tied). Matches the reports.
+- Decided, the owner's to overrule: (1) the hold on solves is lifted, with rule 8 b for orders (link per pair; every one-move rival tried); (2) key.ts sets agrees_with_ours itself after a re-solve; (3) a tied choice is keyed only where exactly one of ours is the very same words in order.
+- Asked (Open): may the 33 differs of 2021–2024 be read again as 0037 did, by my gate, a year to a note? Held until the planning chat answers.
+- Sent **0041** (key of 2020-1), **0042** (solve of 2020-2), **0043** (key.ts follows a re-solve), **0044** (tied choices, exact words).
+- Queue: 0040, 0041, 0042, 0043, 0044.
