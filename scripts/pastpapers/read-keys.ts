@@ -31,6 +31,11 @@
  * (only `br` between; taken only where the list holds no `p` of its own); and a typed mark in digits alone in one `b`, the words after it
  * checked as a lettered mark's are (note 0041).
  *
+ * Note 0064: a question that matches none of ours surely, within its passage or alone, and that stands under a block their page sets as
+ * a passage which matched none of our passages surely (not "two of theirs to one of ours"), is tried once more among ours that stand
+ * alone, with that block joined before its words (their page sets the direction line of a typed question apart; ours holds it in the
+ * question's words). The rule is where the text sits, not what it says; the bar and the margin are the same.
+ *
  * It refuses a paper that is not built, does not pass `check-records.ts --solved`, or is not committed (`paperReady`, as fetch.ts).
  * It never opens our solution or metadata: no answer of ours is compared with the key here.
  */
@@ -208,8 +213,11 @@ const sm = (p: Pick) => ({ score: p.score, margin: p.margin });
 
 /** Note 0044: where the marked choice's pick was tied and exactly one of ours is their marked choice's very words in the same order. */
 export const SAME_WORDS = " then choice by the same words in order";
+/** Note 0064: matched alone, with the block their page set apart before it (a passage of theirs that matched none of ours) joined. */
+export const JOINED = "alone, their block before it joined as its direction line";
+type How = "passage then question" | "alone" | typeof JOINED;
 export interface Matched {
-  how: "passage then question" | "alone" | `${"passage then question" | "alone"}${typeof SAME_WORDS}`;
+  how: How | `${How}${typeof SAME_WORDS}`;
   passage: { score: number; margin: number } | null;
   question: { score: number; margin: number };
   choice: { score: number; margin: number } | null;
@@ -246,6 +254,16 @@ export function matchPaper(theirs: TheirPage, ours: Ours): Record<string, KeyEnt
     if (inPassage?.ok) { qmatch.push({ t, id: inPassage.id!, how: "passage then question", q: inPassage, p: pm!.pick }); continue; }
     const asAlone = vs(alone);
     if (asAlone.ok) { qmatch.push({ t, id: asAlone.id!, how: "alone", q: asAlone, p: null }); continue; }
+    // note 0064: a block their page sets as a passage that matched none of ours surely is read as the direction line of each question
+    // under it, joined before that question's words, and tried again among ours that stand alone; only where the try without it was
+    // not sure, so that every match made without it stays as it was. Where the block sits decides it, never what it says.
+    const block = t.group !== null && !pmatch.has(t.group) && pfail.get(t.group)?.why.startsWith("their passage had no sure match")
+      ? theirs.passages.find((x) => x.n === t.group) : undefined;
+    if (block) {
+      const tb = questionWords([block.text, t.stem].join("\n"), t.choices);
+      const joined = pick(alone.map((q) => ({ id: q.id, score: score(tb, questionWords(q.words, q.choices.map((c) => c.text))) })));
+      if (joined.ok) { qmatch.push({ t, id: joined.id!, how: JOINED, q: joined, p: null }); continue; }
+    }
     // no sure match: the reason goes to our nearest question(s)
     const tried = [inPassage, asAlone].filter((x): x is Pick => x !== null).sort((a, b) => b.score - a.score)[0];
     const pf = t.group !== null ? pfail.get(t.group) : undefined;
@@ -284,7 +302,7 @@ function keyOf(t: TheirQuestion, q: OurQuestion, matched: Matched): KeyEntry {
     if (c.why === "tied") {
       const tw = words(theirs).join(" ");
       const same = q.choices.filter((x) => words(x.text).join(" ") === tw);
-      if (same.length === 1) { matched.how = `${matched.how as "passage then question" | "alone"}${SAME_WORDS}`; return { key: same[0].id, matched, why_none: null }; }
+      if (same.length === 1) { matched.how = `${matched.how as How}${SAME_WORDS}`; return { key: same[0].id, matched, why_none: null }; }
     }
     return none(`their marked choice matched none of ours surely (${c.why})`);
   }
