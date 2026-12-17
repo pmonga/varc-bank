@@ -41,9 +41,9 @@
       "why_none": null
     },
     "2021-s2-q03": {
-      "key": null,
+      "key": "4",
       "matched": {
-        "how": "passage then question",
+        "how": "passage then question then choice by the same words in order",
         "passage": {
           "score": 0.985,
           "margin": 0.639
@@ -58,7 +58,7 @@
         },
         "sentences": null
       },
-      "why_none": "their marked choice matched none of ours surely (tied)"
+      "why_none": null
     },
     "2021-s2-q04": {
       "key": "1",
@@ -349,9 +349,9 @@
       "why_none": null
     },
     "2021-s2-q19": {
-      "key": null,
+      "key": "4",
       "matched": {
-        "how": "passage then question",
+        "how": "passage then question then choice by the same words in order",
         "passage": {
           "score": 0.978,
           "margin": 0.687
@@ -366,7 +366,7 @@
         },
         "sentences": null
       },
-      "why_none": "their marked choice matched none of ours surely (tied)"
+      "why_none": null
     },
     "2021-s2-q20": {
       "key": "1",
