@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q33",
+  "year": 2018,
+  "slot": 2,
+  "number": 33,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The main purpose of the passage is to:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "argue that some types of services can be improved by providing independence and requiring accountability."
+    },
+    {
+      "id": "2",
+      "text": "analyse the shortcomings of government-appointed nurses and their management through technology."
+    },
+    {
+      "id": "3",
+      "text": "critique the government’s involvement in educational activities and other implementation-intensive services."
+    },
+    {
+      "id": "4",
+      "text": "find a solution to the problem of poor service delivery in education by examining different strategies."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p5",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q033.json"
+}

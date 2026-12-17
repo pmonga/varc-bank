@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q07",
+  "year": 2018,
+  "slot": 2,
+  "number": 7,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four summaries. Choose the option that best captures the author’s position.\nShould the moral obligation to rescue and aid persons in grave peril, felt by a few, be enforced by the criminal law? Should we follow the lead of a number of European countries and enact bad Samaritan laws? Proponents of Bad Samaritan laws must overcome at least three different sorts of obstacles. First, they must show the laws are morally legitimate in principle, that is, that the duty to aid others is a proper candidate for legal enforcement. Second, they must show that this duty to aid can be defined in a way that can be fairly enforced by the courts. Third, they must show that the benefits of the laws are worth their problems, risks and costs.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "A number of European countries that have successfully enacted Bad Samaritan laws may serve as model statutes."
+    },
+    {
+      "id": "2",
+      "text": "Everyone agrees that people ought to aid others, the only debate is whether to have a law on it."
+    },
+    {
+      "id": "3",
+      "text": "If Bad Samaritan laws are found to be legally sound and enforceable, they must be enacted."
+    },
+    {
+      "id": "4",
+      "text": "Bad Samaritan laws may be desirable but they need to be tested for legal soundness."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2018/slot2/varc/q007.json"
+}

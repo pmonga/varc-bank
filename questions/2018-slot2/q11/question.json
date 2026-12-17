@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q11",
+  "year": 2018,
+  "slot": 2,
+  "number": 11,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following evidence supports the passage’s explanation of sea travel/trade EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the oldest fossil evidence of white-lipped grove snails in Ireland dates back to roughly 9,000 years ago, the time when humans colonised Ireland."
+    },
+    {
+      "id": "2",
+      "text": "archaeological evidence of early sea trade between the ancient peoples of Spain and Ireland via the Atlantic Ocean."
+    },
+    {
+      "id": "3",
+      "text": "absence of genetic variation within the white-lipped grove snails of Ireland and the Pyrenees, whose genes were sampled."
+    },
+    {
+      "id": "4",
+      "text": "the coincidental existence of similar traits in the white-lipped grove snails of Ireland and the Pyrenees because of convergent evolution."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p2",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q011.json"
+}

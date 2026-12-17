@@ -1,0 +1,34 @@
+{
+  "id": "2018-s2-q01",
+  "year": 2018,
+  "slot": 2,
+  "number": 1,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and coherent short paragraph. Identify the odd one out.\n1. Much has been recently discovered about the development of songs in birds.\n2. Some species are restricted to a single song learned by all individuals, others have a range of songs.\n3. The most important auditory stimuli for the birds are the sounds of other birds.\n4. For all bird species there is a prescribed path to development of the final song,\n5. A bird begins with the subsong, passes through plastic song, until it achieves the species song.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Much has been recently discovered about the development of songs in birds."
+    },
+    {
+      "number": 2,
+      "text": "Some species are restricted to a single song learned by all individuals, others have a range of songs."
+    },
+    {
+      "number": 3,
+      "text": "The most important auditory stimuli for the birds are the sounds of other birds."
+    },
+    {
+      "number": 4,
+      "text": "For all bird species there is a prescribed path to development of the final song,"
+    },
+    {
+      "number": 5,
+      "text": "A bird begins with the subsong, passes through plastic song, until it achieves the species song."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2018/slot2/varc/q001.json"
+}

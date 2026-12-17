@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q08",
+  "year": 2018,
+  "slot": 2,
+  "number": 8,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage outlines several hypotheses and evidence related to white-lipped grove snails to arrive at the most convincing explanation for:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "why the white-lipped variety of grove snails are found only in Ireland and the Pyrenees."
+    },
+    {
+      "id": "2",
+      "text": "why the white-lipped variety of grove snails were wiped out everywhere except in Ireland and the Pyrenees."
+    },
+    {
+      "id": "3",
+      "text": "how the white-lipped variety of grove snails might have migrated from the Pyrenees to Ireland."
+    },
+    {
+      "id": "4",
+      "text": "how the white-lipped variety of grove snails independently evolved in Ireland and the Pyrenees."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p2",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q008.json"
+}

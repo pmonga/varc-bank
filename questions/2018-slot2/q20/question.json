@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q20",
+  "year": 2018,
+  "slot": 2,
+  "number": 20,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which of the following best describes the purpose of the example of neuroscience?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "In narrow fields of knowledge, a meaningful assessment of expertise has always been possible."
+    },
+    {
+      "id": "2",
+      "text": "Unlike other fields of knowledge, neuroscience is an exceptionally complex field, making a meaningful assessment of neuroscientists impossible."
+    },
+    {
+      "id": "3",
+      "text": "In the modern age, every field of knowledge is so vast that a meaningful assessment of merit is impossible."
+    },
+    {
+      "id": "4",
+      "text": "Neuroscience is an advanced field of science because of its connections with other branches of science like oncology and biostatistics."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p4",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q020.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q06",
+  "year": 2018,
+  "slot": 2,
+  "number": 6,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The main objective of the passage is to:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "highlight the beauty, finer structures and celestial drama of Saturn’s rings and moons."
+    },
+    {
+      "id": "2",
+      "text": "establish that Saturn’s rings and inner moons have been around since the beginning of time."
+    },
+    {
+      "id": "3",
+      "text": "provide evidence that Saturn’s rings and moons are recent creations."
+    },
+    {
+      "id": "4",
+      "text": "demonstrate how the orbital patterns of Saturn’s rings and moons change over time."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p1",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q006.json"
+}

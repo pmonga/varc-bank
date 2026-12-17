@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q24",
+  "year": 2018,
+  "slot": 2,
+  "number": 24,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, and 4) given in this question, when properly sequenced, form a coherent paragraph. Decide on the proper order for the sentences and key in this sequence of four numbers as your answer.\n1. Self-management is thus defined as the ‘individual’s ability to manage the symptoms, treatment, physical and psychosocial consequences and lifestyle changes inherent in living with a chronic condition’.\n2. Most people with progressive diseases like dementia prefer to have control over their own lives and health-care for as long as possible.\n3. Having control means, among other things, that patients themselves perform self-management activities.\n4. Supporting people in decisions and actions that promote self-management is called self-management support requiring a cooperative relationship between the patient, the family, and the professionals.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Self-management is thus defined as the ‘individual’s ability to manage the symptoms, treatment, physical and psychosocial consequences and lifestyle changes inherent in living with a chronic condition’."
+    },
+    {
+      "number": 2,
+      "text": "Most people with progressive diseases like dementia prefer to have control over their own lives and health-care for as long as possible."
+    },
+    {
+      "number": 3,
+      "text": "Having control means, among other things, that patients themselves perform self-management activities."
+    },
+    {
+      "number": 4,
+      "text": "Supporting people in decisions and actions that promote self-management is called self-management support requiring a cooperative relationship between the patient, the family, and the professionals."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2018/slot2/varc/q024.json"
+}

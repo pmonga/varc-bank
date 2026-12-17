@@ -1,0 +1,34 @@
+{
+  "id": "2018-s2-q25",
+  "year": 2018,
+  "slot": 2,
+  "number": 25,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and coherent short paragraph. Identify the odd one out. Choose its number as your answer and key the number in:\n1. Our smartphones can now track our diets, our biological cycles, even our digestive systems and sleep-patterns.\n2. Researchers have even coined a new term, “orthosomnia”, to describe the insomnia brought on by paying too much attention to smartphones and sleep-tracking apps.\n3. Sleep, nature’s soft nurse, is a blissful, untroubled state all too easily disturbed by earthly worries or a guilty conscience.\n4. The existence of a market for such apps is unsurprising: shift work, a long-hours culture and blue light from screens have conspired to rob many of us of sufficient rest.\n5. A new threat to a good night’s rest has emerged - smart-phones, with sleep-tracking apps.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Our smartphones can now track our diets, our biological cycles, even our digestive systems and sleep-patterns."
+    },
+    {
+      "number": 2,
+      "text": "Researchers have even coined a new term, “orthosomnia”, to describe the insomnia brought on by paying too much attention to smartphones and sleep-tracking apps."
+    },
+    {
+      "number": 3,
+      "text": "Sleep, nature’s soft nurse, is a blissful, untroubled state all too easily disturbed by earthly worries or a guilty conscience."
+    },
+    {
+      "number": 4,
+      "text": "The existence of a market for such apps is unsurprising: shift work, a long-hours culture and blue light from screens have conspired to rob many of us of sufficient rest."
+    },
+    {
+      "number": 5,
+      "text": "A new threat to a good night’s rest has emerged - smart-phones, with sleep-tracking apps."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2018/slot2/varc/q025.json"
+}

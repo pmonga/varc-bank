@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q30",
+  "year": 2018,
+  "slot": 2,
+  "number": 30,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "According to the author, service delivery in Indian education can be improved in all of the following ways EXCEPT through:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "access to information on the quality of teaching."
+    },
+    {
+      "id": "2",
+      "text": "elimination of government involvement."
+    },
+    {
+      "id": "3",
+      "text": "recruitment of motivated teachers."
+    },
+    {
+      "id": "4",
+      "text": "use of technology."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p5",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q030.json"
+}

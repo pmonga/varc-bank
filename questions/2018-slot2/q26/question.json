@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q26",
+  "year": 2018,
+  "slot": 2,
+  "number": 26,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, and 4) given in this question, when properly sequenced, form a coherent paragraph. Decide on the proper order for the sentences and key in this sequence of four numbers as your answer.\n1. It was his taxpayers who had to shell out as much as $1.6bn over 10 years to employees of failed companies.\n2. Companies in many countries routinely engage in such activities which means that the employees are left with unpaid entitlements\n3. Deliberate and systematic liquidation of a company to avoid liabilities and then restarting the business is called phoenixing.\n4. The Australian Minister for Revenue and Services discovered in an audit that phoenixing had cost the Australian economy between $2.9bn and $5.1bn last year.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "It was his taxpayers who had to shell out as much as $1.6bn over 10 years to employees of failed companies."
+    },
+    {
+      "number": 2,
+      "text": "Companies in many countries routinely engage in such activities which means that the employees are left with unpaid entitlements"
+    },
+    {
+      "number": 3,
+      "text": "Deliberate and systematic liquidation of a company to avoid liabilities and then restarting the business is called phoenixing."
+    },
+    {
+      "number": 4,
+      "text": "The Australian Minister for Revenue and Services discovered in an audit that phoenixing had cost the Australian economy between $2.9bn and $5.1bn last year."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2018/slot2/varc/q026.json"
+}

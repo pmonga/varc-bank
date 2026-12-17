@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q13",
+  "year": 2018,
+  "slot": 2,
+  "number": 13,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "What main point does the author want to convey through the examples of the police officer and the surgeon?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Some professionals are likely to be significantly influenced by the design of performance measurement systems."
+    },
+    {
+      "id": "2",
+      "text": "Metrics-linked rewards may encourage unethical behaviour among some professionals."
+    },
+    {
+      "id": "3",
+      "text": "Critical public roles should not be evaluated on metrics-based performance measures."
+    },
+    {
+      "id": "4",
+      "text": "The actions of police officers and surgeons have a significantly impact on society."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p3",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q013.json"
+}

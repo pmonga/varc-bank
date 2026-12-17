@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q32",
+  "year": 2018,
+  "slot": 2,
+  "number": 32,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author questions the use of monitoring systems in services that involve face-to-face interaction between service providers and clients because such systems:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "do not improve services that need committed service providers."
+    },
+    {
+      "id": "2",
+      "text": "are ineffective because they are managed by the government."
+    },
+    {
+      "id": "3",
+      "text": "improve the skills but do not increase the motivation of service providers."
+    },
+    {
+      "id": "4",
+      "text": "are not as effective in the public sector as they are in the private sector."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p5",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q032.json"
+}

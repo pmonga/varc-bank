@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q31",
+  "year": 2018,
+  "slot": 2,
+  "number": 31,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In the context of the passage, we can infer that the title “Band Aids on a Corpse” (in paragraph 2) suggests that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the nurses attended the clinics, but the clinics were ill-equipped."
+    },
+    {
+      "id": "2",
+      "text": "the clinics were better funded, but performance monitoring did not result in any improvement."
+    },
+    {
+      "id": "3",
+      "text": "the nurses who attended the clinics were too poorly trained to provide appropriate medical care."
+    },
+    {
+      "id": "4",
+      "text": "the electronic monitoring system was a superficial solution to a serious problem."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p5",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q031.json"
+}

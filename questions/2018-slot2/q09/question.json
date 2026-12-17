@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q09",
+  "year": 2018,
+  "slot": 2,
+  "number": 9,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In paragraph 4, the evidence that “humans routinely ate these types of snails before the advent of agriculture” can be used to conclude that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "white-lipped grove snails may have inadvertently traveled from the Pyrenees to Ireland on the floor of the small, coast-hugging skiffs that early seafarers used for travel."
+    },
+    {
+      "id": "2",
+      "text": "9,000 years ago, during the Stone Age, humans traveled from the South of France to Ireland via the Atlantic Ocean."
+    },
+    {
+      "id": "3",
+      "text": "rivers and oceans in the Stone Age facilitated trade in white-lipped grove snails."
+    },
+    {
+      "id": "4",
+      "text": "the seafarers who traveled from the Pyrenees to Ireland might have carried white-lipped grove snails with them as edibles."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p2",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q009.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q22",
+  "year": 2018,
+  "slot": 2,
+  "number": 22,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which of the following conditions would weaken the efficacy of a random decision forest?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "If the types of decision trees in each ensemble of the forest were doubled."
+    },
+    {
+      "id": "2",
+      "text": "If a large number of decision trees in the ensemble were trained on data derived from easy cases."
+    },
+    {
+      "id": "3",
+      "text": "If the types of ensembles of decision trees in the forest were doubled."
+    },
+    {
+      "id": "4",
+      "text": "If a large number of decision trees in the ensemble were trained on data derived from easy and hard cases."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p4",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q022.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2018-s2-q23",
+  "year": 2018,
+  "slot": 2,
+  "number": 23,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "On the basis of the passage, which of the following teams is likely to be most effective in solving the problem of rising obesity levels?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "A specialised team of nutritionists from various countries, who are also trained in the machine-learning algorithm of random decision forest."
+    },
+    {
+      "id": "2",
+      "text": "A team comprised of nutritionists, psychologists, urban planners and media personnel, who have each scored a distinction in their respective subject tests."
+    },
+    {
+      "id": "3",
+      "text": "A specialised team of top nutritionists from various countries, who also possess some knowledge of psychology."
+    },
+    {
+      "id": "4",
+      "text": "A team comprised of nutritionists, psychologists, urban planners and media personnel, who have each performed well in their respective subject tests."
+    }
+  ],
+  "sentences": [],
+  "passage": "2018-s2-p4",
+  "from": "past_papers/read/cracku/2018/slot2/varc/q023.json"
+}
