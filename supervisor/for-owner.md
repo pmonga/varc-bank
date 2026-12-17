@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **17 Dec 2026, 23:53 IST. CAT 2018 slot 1 keyed (note 0063, merged and checked).** All checks pass (224 tests); my count from the files is the same.
+  - 34 questions: 27 agree (all validated), 3 differ (q01 not sure; q22, q28 sure), 4 without a key. Nothing settled; the 3 go to the 2018 re-read later.
+  - 3 of the 4 without a key are the shape the key reader mend fixes (0064, running). The 4th (q16) waits for a later look.
+  - **All 21 keyed papers: 477 validated, 36 differ, 10 without a key.**
+  - Next: 2022's differs read again (0065), CAT 2018 slot 2 solved and keyed (0066 to 0068).
+
 - **17 Dec 2026, 23:31 IST. The 9 differing answers of 2023 read again (note 0059), and the 2017/2018 typed-question mend done (0060); both merged and checked.** All checks pass (224 tests); my count from the files is the same.
   - 2023: 5 persuaded by the key, 4 not (2023-1 q05; 2023-2 q19, q21, q22), listed for a person. I read all 9 with my own answer first. I reach the key on 4 of the 5 persuaded; on 2023-1 q21 I would hold our first answer, so it goes on the person list too. The 4 not persuaded truly argue.
   - **All keyed papers: 450 validated, 33 differ, 6 without a key.** 2022's 11 differs go next (0065, sent).
