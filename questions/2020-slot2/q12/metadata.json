@@ -1,0 +1,33 @@
+{
+  "id": "2020-s2-q12",
+  "section": "VARC",
+  "area": "RC",
+  "kind": "main-idea",
+  "source": {
+    "exam": "CAT",
+    "year": 2020,
+    "slot": 2,
+    "number": 12,
+    "site": "cracku",
+    "read_file": "past_papers/read/cracku/2020/slot2/varc/q012.json"
+  },
+  "key": {
+    "value": null,
+    "from": null,
+    "official": false,
+    "agrees_with_ours": null
+  },
+  "status": "solved",
+  "review": [
+    {
+      "by": "agent",
+      "note": "0042",
+      "what": "first blind solve",
+      "on": "2026-12-17"
+    }
+  ],
+  "made": "taken as it is",
+  "created": "2026-12-17",
+  "updated": "2026-12-17",
+  "version": 1
+}

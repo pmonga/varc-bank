@@ -1,0 +1,37 @@
+{
+  "asks": "What the reviewer believes, as shown by a remark on what a fuller history would include.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "An emperor differs from a pirate only in scale, so colonial builders were the biggest pirates; a wider history would have taken them in."
+  },
+  "entry_point": "The sentence just before, on empire-builders as pirates.",
+  "ways": [
+    "read the logic before it",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Not including them can feel like letting them off."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Small fry set against great empires suggests a contrast in strength."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Paragraph 4 does link colonialism to the rise of piracy."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

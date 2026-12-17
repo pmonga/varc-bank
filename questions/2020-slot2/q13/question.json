@@ -1,0 +1,30 @@
+{
+  "id": "2020-s2-q13",
+  "year": 2020,
+  "slot": 2,
+  "number": 13,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements, if true, could be an accurate inference from the first paragraph of the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The author has reservations about the consequences of renewable energy systems"
+    },
+    {
+      "id": "2",
+      "text": "The author has reservations about the consequences of non-renewable energy systems."
+    },
+    {
+      "id": "3",
+      "text": "The author does not think renewable energy systems can be as efficient as non-renewable energy systems."
+    },
+    {
+      "id": "4",
+      "text": "The author’s only reservation is about the profitability of renewable energy systems."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s2-p2",
+  "from": "past_papers/read/cracku/2020/slot2/varc/q013.json"
+}

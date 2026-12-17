@@ -1,0 +1,30 @@
+{
+  "id": "2020-s2-q12",
+  "year": 2020,
+  "slot": 2,
+  "number": 12,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements best captures the main argument of the last paragraph of the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The development of the renewable energy sector is a double-edged sword."
+    },
+    {
+      "id": "2",
+      "text": "Renewable energy systems are not democratic unless they are corporate-controlled."
+    },
+    {
+      "id": "3",
+      "text": "Renewable energy produced at the household or neighbourhood level is more efficient than mass-produced forms of energy."
+    },
+    {
+      "id": "4",
+      "text": "Most forms of renewable energy are not profitable investments for institutional investors."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s2-p2",
+  "from": "past_papers/read/cracku/2020/slot2/varc/q012.json"
+}

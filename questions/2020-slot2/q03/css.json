@@ -1,0 +1,39 @@
+{
+  "asks": "Which statement does not follow from the passage.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      4,
+      5
+    ],
+    "in_our_words": "The opening says images change worlds, the third concern says artifacts build a world, the fourth asks for study of perception; no part makes institutions a need."
+  },
+  "entry_point": "The word EXCEPT, then each choice to its paragraph.",
+  "ways": [
+    "find the one not supported",
+    "check each against its paragraph"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Not just about how we see could sound like an addition."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Precisely because could sound too strong."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Important part could sound like an overstatement."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "far"
+    }
+  }
+}

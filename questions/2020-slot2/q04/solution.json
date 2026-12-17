@@ -1,0 +1,51 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read the contrast",
+      "steps": [
+        "Paragraph 6 sets epiphenomena against evidence for explanation: images are to be treated as the one, not the other.",
+        "So epiphenomena are things that add on to the real account without explaining anything, by-products: choice 4."
+      ],
+      "skills": [
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 (collections of images) and 2 (on an epic scale) play on the look of the word.",
+        "Choice 3 (open to analysis) is what the author wants images to be, the opposite of the term. Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-context-clues"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Nothing in the contrast is about gathering images together."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It takes epi for epic; size has nothing to do with it."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Being open to analysis is what evidence is; the term is set against that."
+    }
+  ],
+  "check": "Put choice 4 in the sentence: images are evidence that explains, not things merely tacked on to the evidence; it reads true.",
+  "sure": "sure",
+  "doubt": null
+}

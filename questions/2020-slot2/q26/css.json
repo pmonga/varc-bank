@@ -1,0 +1,38 @@
+{
+  "asks": "Which argument the passage does not discuss.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "The passage discusses kinds by intent, biological roots, and hormones in men; it says nothing of social control of the death instinct."
+  },
+  "entry_point": "The word EXCEPT, then Freud's death instinct in paragraph 2.",
+  "ways": [
+    "find the one not discussed",
+    "check each against the passage"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Believed and hormonally driven could seem to go beyond the evidence."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Biological condition of humanity is not the passage's phrase."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Several factors could seem broader than the one, intent, the passage gives."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "far"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "map the concerns",
+      "steps": [
+        "The passage lists four concerns, then a close: all imagery (paragraph 2), visual practice (3), life worlds (4), the structures of perception (5).",
+        "Choice 3 names exactly these four. So 3."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 takes aesthetic value and lay audience, which the passage mentions in passing or sets aside.",
+        "Choice 2 picks work of genius and ethnography, a detail and a method, not the arguments.",
+        "Choice 4 picks names and devices from inside single paragraphs. Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Aesthetic value is what scholars must not limit themselves to, and lay audience is a passing phrase."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Genius and ethnography are a detail and a method inside single paragraphs."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The two artists and the interpretive devices are examples inside one paragraph each."
+    }
+  ],
+  "check": "Each word of choice 3 is the subject of one of the four numbered concerns.",
+  "sure": "sure",
+  "doubt": null
+}

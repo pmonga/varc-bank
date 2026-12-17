@@ -1,0 +1,38 @@
+{
+  "asks": "Which practice the author would most likely back.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4
+    ],
+    "in_our_words": "The author calls the flow of toxic waste to poor places unjust, and sets the hope of local, democratic energy against investors' need for control."
+  },
+  "entry_point": "The charge of injustice in paragraph 3.",
+  "ways": [
+    "follow the author's concerns",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Marginalised people are named in the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Environment-friendly sounds like the author's concern."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The author's critical tone toward concentrated finance suggests support for the local model."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "very near"
+    }
+  }
+}

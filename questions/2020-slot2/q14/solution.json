@@ -1,0 +1,53 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "negate and test",
+      "steps": [
+        "The stem wants a statement whose falsity backs the passage; so negate each and see which then supports it.",
+        "Not 2: renewables do have marked environmental impact; that is the passage's central charge (paragraphs 1 to 3). So 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 false: renewables cost more or less than others; cost is not the passage's point.",
+        "Choice 3 false: renewables as profitable as others; this does not help a case about harm.",
+        "Choice 4 false: small local supply pays well; that goes against paragraph 4. Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Whether it is true or false, the cost of renewables beside others is not what the passage argues."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Its negation, that renewables pay as well, has no bearing on the harms the passage stresses."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It agrees with the passage as it stands, so its falsity would weaken it."
+    }
+  ],
+  "check": "Choice 2 is the exact claim the passage sets out to refute, so its falsity is the passage's thesis.",
+  "sure": "sure",
+  "doubt": null
+}

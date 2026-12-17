@@ -1,0 +1,37 @@
+{
+  "asks": "The best summary of a short text on Hobbes's account of the state.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Hobbes explained secular rule as people trading their rights for a sovereign's protection, to escape fear and constant war."
+  },
+  "entry_point": "The sentence on delivering rights in return for security.",
+  "ways": [
+    "find what the text builds",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is short and true as far as it goes."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The papacy and a transaction both appear."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It names insecurity and sovereign equality, both in the text."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

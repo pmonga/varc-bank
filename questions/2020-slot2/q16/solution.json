@@ -1,0 +1,53 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "follow the author's concerns",
+      "steps": [
+        "The author's charge is social and environmental harm; paragraph 3 calls the flow of toxic waste to poor places a long-standing injustice.",
+        "Firmer rules for a fairer disposal of toxic waste answer that charge directly: choice 1."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 2, a study of how marginal people live with their land, is not the author's subject.",
+        "Choice 3, cleaner carbon fuels, is far from a passage on renewables.",
+        "Choice 4, small local renewables, is mentioned only as unprofitable, and the author never backs it; such systems still need mined minerals and leave waste. Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The passage speaks of harm to marginal people, not of studying how they live with their surroundings."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Carbon-based fuels are outside a passage that weighs renewables."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The author only reports that small local systems earn little; nowhere is that model urged, and it would not escape the mining and waste harms."
+    }
+  ],
+  "check": "Choice 1 is the one practice that answers a harm the author names as injustice.",
+  "sure": "not sure",
+  "doubt": "Rival 4: the author sets the democratic, spread-out promise of renewables against the concentration finance brings, and may be read as favouring local, small-scale systems. Ours holds that the author only reports this model as unprofitable and that it would still carry the mining and waste harms the passage stresses."
+}

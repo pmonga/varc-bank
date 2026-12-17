@@ -1,0 +1,30 @@
+{
+  "id": "2020-s2-q18",
+  "year": 2020,
+  "slot": 2,
+  "number": 18,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "“A more eclectic history might have included the conquistadors, Vasco da Gama and the East India Company. But Lehr sticks to the disorganised small fry . . .” From this statement we can infer that the author believes that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Lehr does not assign adequate blame to empire builders for their past deeds."
+    },
+    {
+      "id": "2",
+      "text": "the disorganised piracy of today is no match for the organised piracy of the past."
+    },
+    {
+      "id": "3",
+      "text": "Vasco da Gama and the East India Company laid the ground for modern piracy."
+    },
+    {
+      "id": "4",
+      "text": "colonialism should be considered an organised form of piracy."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s2-p3",
+  "from": "past_papers/read/cracku/2020/slot2/varc/q018.json"
+}

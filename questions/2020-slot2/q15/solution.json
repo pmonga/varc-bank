@@ -1,0 +1,53 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the one that twists",
+      "steps": [
+        "The stem asks for the one choice that does not back the passage.",
+        "Paragraph 4 uses farming finance to show that concentrated control yields profit, as a warning; it does not offer it as a guide on how to concentrate. Choice 1 twists that use. So 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "check each against its paragraph",
+      "steps": [
+        "Choice 2: paragraph 3 ties toxic waste to injustice; it backs the passage.",
+        "Choice 3: paragraph 2 says minerals lie under poor communities in those regions; it backs the passage.",
+        "Choice 4: paragraph 1 asks for scrutiny of harms before renewables are championed; it backs the passage. Choice 1 is the exception."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 3 says toxic waste disposal has long kept injustice going; it supports."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 2 places the minerals under marginalised communities; it supports."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 1 says harms must be examined before renewables are championed; it supports."
+    }
+  ],
+  "check": "Choice 1 turns the author's warning into advice the author does not give.",
+  "sure": "sure",
+  "doubt": null
+}

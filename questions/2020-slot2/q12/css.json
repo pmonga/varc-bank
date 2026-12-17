@@ -1,0 +1,37 @@
+{
+  "asks": "The main argument of the passage's last paragraph.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "The last paragraph sets the hope of democratic, local energy against the need of finance for concentrated control."
+  },
+  "entry_point": "The but that turns from the activists' hope to the caution.",
+  "ways": [
+    "sum up the last paragraph",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It joins two of the paragraph's words, democratic and control."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Household and neighbourhood are in the paragraph."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Small local systems are said not to pay investors well."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

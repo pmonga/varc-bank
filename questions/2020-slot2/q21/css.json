@@ -1,0 +1,37 @@
+{
+  "asks": "The best summary of a short text on telling urban from rural areas.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Cities vary so much that simple fixed measures fall short; a richer mix helps but needs human judgement."
+  },
+  "entry_point": "The last clause, on human judgement.",
+  "ways": [
+    "find what the text builds",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The text does doubt the present methods."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Rich combination of criteria is the text's own phrase."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Judgement, objective methodology and functions are all in the text."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "restate the sentence",
+      "steps": [
+        "In paragraph 5 the sentence says that seeing rests on agreements made with images, and these set what makes a visual experience meaningful.",
+        "Choice 1 says the same: sight becomes meaningful through the agreements of meaning we set up with images."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 2 makes images, not seeing, the meaningful experience, and garbles who holds the covenants.",
+        "Choice 3 puts the covenants inside the images, an order of words that loses the sense.",
+        "Choice 4 has covenants acting on images, reversing the roles. Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It turns images into the experience and has covenants seeing them, which the sentence does not say."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It places the covenants in the images, a jumble that drops our part in making them."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It has covenants work on images; in the passage seeing rests on covenants with images."
+    }
+  ],
+  "check": "Choice 1 keeps all three parts: seeing as the subject, covenants with images as the base, and meaningful experience as the result.",
+  "sure": "sure",
+  "doubt": null
+}

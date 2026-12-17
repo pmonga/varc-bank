@@ -1,0 +1,37 @@
+{
+  "asks": "What a sentence on social analysis and two great artists means.",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "The second concern grants that social study cannot wholly explain great artists, yet says studying how their work was received sheds light."
+  },
+  "entry_point": "The sentence after the quoted one, on unique makers.",
+  "ways": [
+    "read it in its paragraph",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It keeps social, analysed and the two names."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Genius is the paragraph's word, and cannot sounds like no amount."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It keeps no and social accounts."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

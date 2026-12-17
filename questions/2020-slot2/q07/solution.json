@@ -1,0 +1,61 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "build the chain, find the spare",
+      "steps": [
+        "3 gives an economist's claim that the point of inventing in a free market is to create property rights.",
+        "1 says this is borne out in every online business that hoards its data: this points to 3.",
+        "5 turns with yet: information is plentiful and copies cost nothing, against the hoarding of 1.",
+        "4 names a second force beside the world of hoarded data: information as a shared good that cannot be priced; it builds on 1 and 5.",
+        "2, on experts thinking a new kind of capitalism is being born, links to none of these and is not needed. Odd one: 2."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test each sentence as the odd one",
+      "steps": [
+        "Without 3, this in 1 has nothing fitting to point to.",
+        "Without 1, nothing states the hoarding that yet in 5 and the monopolised world of 4 need.",
+        "Without 5 or 4, the turn from scarcity to abundance, and its result, is lost.",
+        "Only 2 can go and leave the chain whole."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Its this ties it to 3, and 4 and 5 need the hoarding it states."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It is the claim that this in 1 confirms; without it 1 has no referent."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It closes the line: the shared-good force set beside the hoarding of 1, after the abundance of 5."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "Its yet is the turn the paragraph rests on, from hoarding to abundance."
+    }
+  ],
+  "check": "3-1-5-4 reads as one line on property in information and its undoing; 2 talks of capitalism being remade in general, a topic none of the four takes up.",
+  "sure": "sure",
+  "doubt": null
+}

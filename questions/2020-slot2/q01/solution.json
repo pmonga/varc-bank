@@ -1,0 +1,58 @@
+{
+  "answer": "2143",
+  "ways": [
+    {
+      "name": "chain the pointing words",
+      "steps": [
+        "Sentence 2 must come first: 1 opens on it and also, 4 on these, 3 on this configuration, so each needs something named before it; only 2 brings in the telescope and its four large mirrors.",
+        "Pair 2-1: in 1, it is the telescope of 2, and also adds a second set (the small movable telescopes) to the large ones of 2.",
+        "Pair 1-4: these in 4 are joined with the large telescopes, so they are the small ones, named just before in 1.",
+        "Pair 4-3: this configuration in 3 is the joined set of 4, whose fine resolution is what lets one pick out a person on the Moon. So 2143."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "test the near rivals",
+      "steps": [
+        "Move 2 later (1243, 1423, 1432): 1 or 4 would open on a word pointing back to nothing.",
+        "Move 1 (2413, 2431): these in 4 would come before the small telescopes are named.",
+        "Move 4 (4213, 2134): 4 would open on these with nothing before it, or 3 would claim the fine resolution before the joining that gives it.",
+        "Move 3 (3214, 2314): 3 would open on this, or would credit the large mirrors alone with what needs the joint set. None of the nine survives."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2134",
+      "why_wrong": "This configuration would sit before the joining is described, and these in 4 would no longer follow the small telescopes it points to."
+    },
+    {
+      "choice": "2413",
+      "why_wrong": "These in 4 would point to the large telescopes it is joined with, before the small ones are named."
+    },
+    {
+      "choice": "1243",
+      "why_wrong": "It and also in 1 need the telescope already named; 1 cannot open."
+    }
+  ],
+  "check": "Read 2143 through: the telescope, its extra small units, the two joined into one virtual instrument, and what that instrument can resolve; every pointing word finds its noun just before it.",
+  "sure": "sure",
+  "doubt": null
+}

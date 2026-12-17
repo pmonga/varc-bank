@@ -1,0 +1,38 @@
+{
+  "asks": "Which factor for today's rise in piracy the passage does not give.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      4,
+      5
+    ],
+    "in_our_words": "Globalisation, shipping, colonial disruption and ransom are all given as spurs; warships are only said to be always too few."
+  },
+  "entry_point": "The word EXCEPT, then paragraphs 4 and 5.",
+  "ways": [
+    "find the one not named",
+    "check each against its paragraph"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The ransom story is told as an event, not as a factor."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Globalisation could seem to be said to curb piracy."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Historic ties is not the passage's phrase."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "very near"
+    }
+  }
+}

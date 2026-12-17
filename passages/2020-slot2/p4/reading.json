@@ -1,0 +1,19 @@
+{
+  "subject": "What aggression is, how it is classed, and the theories that seek its causes in the aggressor's biology.",
+  "kind_of_writing": "Expository writing, as in a reference work on psychology.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Defines aggression, adds that the victim must want to avoid it, splits it by intent into hostile and instrumental (with the torture example), notes its breadth, and says theories are grouped by three variables: aggressor, situation, target."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Takes the aggressor: inborn causes, Freud's death instinct, weak inhibition and a territorial instinct, then hormones, with evidence on testosterone and on men being more aggressive."
+    }
+  ],
+  "tone": "Neutral and informative."
+}

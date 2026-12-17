@@ -1,0 +1,51 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "tie the example to its claim",
+      "steps": [
+        "The torture case follows the definition of instrumental aggression: harm used as a means to another end.",
+        "It shows harm done without anger, for another goal: choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 2 is on whether the information is reliable; not raised.",
+        "Choice 3 says real hostility may enter; the example says the opposite.",
+        "Choice 4 says torture works best without feeling; no claim of effect is made. Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Reliability of what is extracted is never discussed."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The example stresses the absence of anger, not its presence."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage says nothing of when torture is most effective."
+    }
+  ],
+  "check": "Choice 1 restates instrumental aggression, which the example illustrates.",
+  "sure": "sure",
+  "doubt": null
+}

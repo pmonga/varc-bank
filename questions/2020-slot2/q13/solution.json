@@ -1,0 +1,51 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the first paragraph's stance",
+      "steps": [
+        "Paragraph 1 says renewables must be scrutinised before being praised, and lists their costs to people and the land.",
+        "So the author has doubts about what renewables lead to: choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 2 is about other energy, which the paragraph does not discuss.",
+        "Choice 3 compares efficiency, never raised.",
+        "Choice 4 says profit is the only worry, against the list of social and green costs. Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The paragraph weighs renewables, not other energy."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Efficiency is not compared anywhere."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Only is wrong: land, water, labour, mining and waste are all named before profit."
+    }
+  ],
+  "check": "The call to examine direct and indirect harms is itself a reservation about the consequences of renewables.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2020-s2-q26",
+  "year": 2020,
+  "slot": 2,
+  "number": 26,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author discusses all of the following arguments in the passage EXCEPT that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "men in general are believed to be more hormonally driven to exhibit violence than women."
+    },
+    {
+      "id": "2",
+      "text": "several studies indicate that aggression may have roots in the biological condition of humanity."
+    },
+    {
+      "id": "3",
+      "text": "aggression in most societies is kept under control through moderating the death instinct identified by Freud."
+    },
+    {
+      "id": "4",
+      "text": "the nature of aggression can vary depending on several factors, including intent."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s2-p4",
+  "from": "past_papers/read/cracku/2020/slot2/varc/q026.json"
+}

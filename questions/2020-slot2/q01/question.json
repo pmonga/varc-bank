@@ -1,0 +1,30 @@
+{
+  "id": "2020-s2-q01",
+  "year": 2020,
+  "slot": 2,
+  "number": 1,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. It also has four movable auxiliary telescopes 1.8 m in diameter.\n2. Completed in 2006, the Very Large Telescope (VLT) has four reflecting telescopes, 8.2 m in diameter that can observe objects 4 billion times weaker than can normally be seen with the naked eye.\n3. This configuration enables one to distinguish an astronaut on the Moon.\n4. When these are combined with the large telescopes, they produce what is called interferometry: a simulation of the power of a mirror 16 m in diameter and the resolution of a telescope of 200 m.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "It also has four movable auxiliary telescopes 1.8 m in diameter."
+    },
+    {
+      "number": 2,
+      "text": "Completed in 2006, the Very Large Telescope (VLT) has four reflecting telescopes, 8.2 m in diameter that can observe objects 4 billion times weaker than can normally be seen with the naked eye."
+    },
+    {
+      "number": 3,
+      "text": "This configuration enables one to distinguish an astronaut on the Moon."
+    },
+    {
+      "number": 4,
+      "text": "When these are combined with the large telescopes, they produce what is called interferometry: a simulation of the power of a mirror 16 m in diameter and the resolution of a telescope of 200 m."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2020/slot2/varc/q001.json"
+}

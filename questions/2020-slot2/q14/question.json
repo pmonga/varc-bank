@@ -1,0 +1,30 @@
+{
+  "id": "2020-s2-q14",
+  "year": 2020,
+  "slot": 2,
+  "number": 14,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements, if false, could be seen as best supporting the arguments in the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Renewable energy systems are as expensive as non-renewable energy systems."
+    },
+    {
+      "id": "2",
+      "text": "Renewable energy systems have little or no environmental impact."
+    },
+    {
+      "id": "3",
+      "text": "Renewable energy systems are not as profitable as non-renewable energy systems."
+    },
+    {
+      "id": "4",
+      "text": "The production and distribution of renewable energy through small-scale, local systems is not economically sustainable."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s2-p2",
+  "from": "past_papers/read/cracku/2020/slot2/varc/q014.json"
+}

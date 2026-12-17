@@ -1,0 +1,30 @@
+{
+  "id": "2020-s2-q06",
+  "year": 2020,
+  "slot": 2,
+  "number": 6,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which set of keywords below most closely captures the arguments of the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Visual Culture, Aesthetic Value, Lay Audience, Visual Experience."
+    },
+    {
+      "id": "2",
+      "text": "Visual Construction of Reality, Work of Genius, Ethnography, Epiphenomena."
+    },
+    {
+      "id": "3",
+      "text": "Imagery, Visual Practices, Lifeworlds, Structures of Perception."
+    },
+    {
+      "id": "4",
+      "text": "Scholars, Social Analysis, Michelangelo and Leonardo, Interpretive Devices."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s2-p1",
+  "from": "past_papers/read/cracku/2020/slot2/varc/q006.json"
+}

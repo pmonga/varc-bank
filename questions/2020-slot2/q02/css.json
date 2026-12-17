@@ -1,0 +1,37 @@
+{
+  "asks": "What a sentence on seeing and covenants with images means.",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "Vision is both bodily and cultural, and it works on the basis of agreements with images that make seeing meaningful."
+  },
+  "entry_point": "The quoted sentence, at the end of paragraph 5.",
+  "ways": [
+    "restate the sentence",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It uses the same key words: foundation, covenants, meaningful."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It sounds close, with conditions, foundation and covenants all present."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is short and keeps meaningful covenants and images."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

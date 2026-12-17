@@ -1,0 +1,54 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "find the one not supported",
+      "steps": [
+        "The stem asks for the choice that does not follow from the passage.",
+        "Nothing in the passage says the study needs institutions, still less that perception cannot be analysed without them; institutions appear only as things images help shape (paragraph 1). So choice 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "check each against its paragraph",
+      "steps": [
+        "Choice 1: paragraph 1 says images and seeing build and change worlds; supported.",
+        "Choice 2: paragraph 4 says artifacts help build a world; supported.",
+        "Choice 3: paragraph 5 asks scholars to study the structures of perception; supported.",
+        "Choice 4 has no ground. It is the exception."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 1 says visual culture builds, keeps and changes the worlds people live in; it follows."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 4 says artifacts help build a world; it follows."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 5 names the structures of perception as a concern of the field; it follows."
+    }
+  ],
+  "check": "Choice 4 adds a need for institutions and a condition on analysing perception that the passage never states.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,40 @@
+{
+  "asks": "Which statement does not back the passage.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "Each harm in the choices is in its paragraph; farming finance is cited only to show how concentration makes profit."
+  },
+  "entry_point": "The word EXCEPT, then the reference to farming finance in paragraph 4.",
+  "ways": [
+    "find the one that twists",
+    "check each against its paragraph"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It reads like a general truth rather than the passage's point."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Often and main sufferers could seem to go beyond the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Financial investment opportunity could seem to add something."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

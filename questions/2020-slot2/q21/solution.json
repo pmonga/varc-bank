@@ -1,0 +1,52 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find what the text builds",
+      "steps": [
+        "The text: cities vary so much that one or two fixed measures miss their range; a richer mix is better but needs human judgement to read together.",
+        "Choice 1: given that range, measures may need to be joined by human judgement. So 1."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 2: current methods no longer relevant; too strong, the text says only that they may fall short.",
+        "Choice 3: one rich set applied to all; drops human judgement, the text's last point.",
+        "Choice 4: judgement on the method itself; a twist, the judgement is in reading the criteria together. Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It overstates: the text says simple measures may not capture the range, not that they are irrelevant."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It leaves out the need for human judgement and adds that one set fits all."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It moves the judgement onto the method and onto a city's functions, which is not what the text says."
+    }
+  ],
+  "check": "Choice 1 keeps the cause (diversity), the limit of measures, and the remedy (judgement), and adds nothing.",
+  "sure": "sure",
+  "doubt": null
+}

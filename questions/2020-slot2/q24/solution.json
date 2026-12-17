@@ -1,0 +1,50 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "go to the three variables",
+      "steps": [
+        "Paragraph 1 ends with the three variables: the one who aggresses, the setting in which it happens, and the target.",
+        "Choice 1 names those three. So 1."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 2 lists fields of study, not variables.",
+        "Choice 3 mixes the two kinds by intent with a causal factor.",
+        "Choice 4 lists degrees, never given. Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Fields of study are not the variables named."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Hostile and instrumental are kinds by intent, and hormones a cause, not the grouping variables."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "No scale of degree is given."
+    }
+  ],
+  "check": "The last three sentences of paragraph 1 name exactly aggressor, situation and victim.",
+  "sure": "sure",
+  "doubt": null
+}

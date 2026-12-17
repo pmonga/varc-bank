@@ -1,0 +1,39 @@
+{
+  "asks": "Which statement, if false, best backs the passage.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "The passage lists land, water, labour, mining and waste as harms of renewables."
+  },
+  "entry_point": "The turn in the stem: if false.",
+  "ways": [
+    "negate and test",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Cost sounds like part of the debate on renewables."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Profit is a theme of the last paragraph."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is close to the passage's own words; a reader who forgets the if false picks it."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

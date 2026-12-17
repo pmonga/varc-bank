@@ -1,0 +1,30 @@
+{
+  "id": "2020-s2-q15",
+  "year": 2020,
+  "slot": 2,
+  "number": 15,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following statements, if true, could be seen as supporting the arguments in the passage, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The example of agricultural finance helps us to see how to concentrate corporate activity in the renewable energy sector."
+    },
+    {
+      "id": "2",
+      "text": "One reason for the perpetuation of social injustice lies in the problem of the disposal of toxic waste."
+    },
+    {
+      "id": "3",
+      "text": "Marginalised people in Africa, Asia and Latin America have often been the main sufferers of corporate mineral extraction projects"
+    },
+    {
+      "id": "4",
+      "text": "The possible negative impacts of renewable energy need to be studied before it can be offered as a financial investment opportunity."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s2-p2",
+  "from": "past_papers/read/cracku/2020/slot2/varc/q015.json"
+}

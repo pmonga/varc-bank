@@ -1,0 +1,43 @@
+{
+  "subject": "A review of a book on piracy, past and present, and what history teaches about stopping it.",
+  "kind_of_writing": "A book review.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Gives last year's count and spread of piracy, few of it Somali, and the author's view that its history should teach us."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Asks where piracy ends: by an old story, empires are pirates on a large scale; the reviewer notes the book keeps to small players, which makes comparison with today possible."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "The motive has always been need joined with greed."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Globalisation and colonialism fed piracy; where poverty stays, its roots are what they were centuries ago."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Prevention has failed: a ransom drew more pirates, warships are too few and only a stopgap, and robot ships would shift attacks to poorer carriers."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "The book's advice is old: past remedies were hard to enforce, hampered by corruption, or blocked by distrust between states."
+    }
+  ],
+  "tone": "Brisk and a little wry; mildly sceptical of the book's novelty."
+}

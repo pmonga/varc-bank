@@ -1,0 +1,37 @@
+{
+  "asks": "The larger point of the torture example.",
+  "kind": "purpose-of-part",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The example comes right after instrumental aggression is defined as harm used as a means to some other end."
+  },
+  "entry_point": "The definition of instrumental aggression just before the example.",
+  "ways": [
+    "tie the example to its claim",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Torture and animosity are named in the example."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Feelings of hostility are named in the example."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "No emotion in the torturer is part of the example."
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "far"
+    }
+  }
+}

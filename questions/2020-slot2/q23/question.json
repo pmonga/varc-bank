@@ -1,0 +1,30 @@
+{
+  "id": "2020-s2-q23",
+  "year": 2020,
+  "slot": 2,
+  "number": 23,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following statements can be seen as logically implied by the arguments of the passage EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "a common theory of aggression is that it is the result of an abnormally low neural regulation of testosterone."
+    },
+    {
+      "id": "2",
+      "text": "if the alleged aggressive act is not sought to be avoided, it cannot really be considered aggression."
+    },
+    {
+      "id": "3",
+      "text": "Freud’s theory of aggression proposes that aggression results from the suppression of aggressive urges."
+    },
+    {
+      "id": "4",
+      "text": "the Freudian theory of suicide as self-inflicted aggression implies that an aggressive act need not be sought to be avoided in order for it to be considered aggression."
+    }
+  ],
+  "sentences": [],
+  "passage": "2020-s2-p4",
+  "from": "past_papers/read/cracku/2020/slot2/varc/q023.json"
+}

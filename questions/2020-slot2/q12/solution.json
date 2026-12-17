@@ -1,0 +1,52 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "sum up the last paragraph",
+      "steps": [
+        "Paragraph 4: renewables carry a hope of spread-out, democratic energy, but investors profit only from concentrated control, so growth will mean concentration.",
+        "The same sector holds promise and its undoing: a double-edged sword, choice 1."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 2 says renewables are not democratic unless corporate; a twist of the paragraph.",
+        "Choice 3 claims small local energy is more efficient; the paragraph never compares efficiency.",
+        "Choice 4 says most renewables do not pay; the paragraph says only small local supply earns little. Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It turns the paragraph around: corporate control is set against democracy, not made its condition."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Efficiency is never compared."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Too broad: only small, local production is said to earn little, and concentrated renewables are said to pay."
+    }
+  ],
+  "check": "Choice 1 holds both turns of the paragraph: the democratic hope, and the profit that needs concentration.",
+  "sure": "sure",
+  "doubt": null
+}

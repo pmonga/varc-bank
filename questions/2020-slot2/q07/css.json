@@ -1,0 +1,37 @@
+{
+  "asks": "Which of five sentences on information and property does not belong.",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences link by this, yet and alongside into one line on hoarded versus free information; one speaks only of a new capitalism in general."
+  },
+  "entry_point": "The pointing word in 1 and the turn in 5.",
+  "ways": [
+    "build the chain, find the spare",
+    "test each sentence as the odd one"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "A dated quote from an economist can look like a side note."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It moves to a new dynamic and could look like a change of topic."
+    },
+    {
+      "choice": "5",
+      "why_tempting": "It has three short sentences and could look like a separate point."
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "far"
+    }
+  }
+}

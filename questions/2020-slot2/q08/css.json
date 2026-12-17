@@ -1,0 +1,41 @@
+{
+  "asks": "The order of four sentences on the dangers of nuclear fission.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The resultant of one sentence ties it to fission; a but turns to the public's focus on the bomb; a however compares peaceful use with that bomb."
+  },
+  "entry_point": "The word resultant, and the comparison that needs the bomb before it.",
+  "ways": [
+    "chain the links",
+    "test the near rivals"
+  ],
+  "traps": [
+    {
+      "choice": "2134",
+      "why_tempting": "Resultant can be read as the result of peaceful use, which lets the radiation sentence close."
+    },
+    {
+      "choice": "2143",
+      "why_tempting": "But can be read as turning straight from the opening claim."
+    },
+    {
+      "choice": "2431",
+      "why_tempting": "The however sentence could seem to follow the radiation threat as a further danger."
+    },
+    {
+      "choice": "4213",
+      "why_tempting": "The radiation sentence could look like a bold opener."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "2134",
+      "closeness": "very near"
+    }
+  }
+}
