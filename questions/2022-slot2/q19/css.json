@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which summary best gives the gist of the paragraph on early cities.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph says some early cities were equal, with no temples, palaces or rulers; concludes that city life need not bring a fixed politics; and ends that this widens what we think possible."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Note the word several in the first sentence: the claim is about some cities, not all.",
+  "ways": [
+    "say the gist, then match",
+    "strike out by the tests of a summary"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It sets the new picture against an old belief, as the passage does."
+    },
+    {
+      "choice": "1",
+      "why_tempting": "It uses the temples and palaces the passage names."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It names the class of administrators the passage mentions."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "very near"
     }
   }
 }

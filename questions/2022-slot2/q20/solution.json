@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find what 'this' and 'he' need",
+      "steps": [
+        "The sentence opens on 'this' and ends on 'he explained', so a man must be named before it and a trend just before it.",
+        "Karmakar is named just before gap 3, with the return-to-basics movement.",
+        "The next sentence, 'this movement is also part', follows on. Choose 3."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test each gap",
+      "steps": [
+        "Gaps 1 and 2 come before any speaker is named, so 'he' has no one.",
+        "Gap 4 is followed by a definition of ghee, and before it is the slow food link; the movement's start would come late there.",
+        "Gap 3 follows the speaker and the movement. Choose 3."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "No speaker is named before it, so 'he' has no one to point to."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Still no speaker before it; the sentence would quote a man not yet named."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The movement has moved on to slow food, and the next line turns to what ghee is; the timing of the trend fits better right after it is named."
+    }
+  ],
+  "check": "Read back with the sentence at gap 3: Karmakar's view of a return to basics, its long build and pandemic push, then its place in slow food.",
+  "sure": "sure",
   "doubt": null
 }

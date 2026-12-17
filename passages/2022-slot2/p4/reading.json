@@ -1,6 +1,37 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Making music as a capacity shared by almost all humans, and how its emergence must be traced.",
+  "kind_of_writing": "Scholarly argument from the opening of a book on the origins of music.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Claims that humans make music, sets aside the caveats, widens music-making to all who perceive it, and adopts an old word for this."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Makes these capacities a marker of modern humans, notes they are many and mostly shared with other faculties, language above all."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Adds that humans make symbols too, but says music is at root unlike language and symbol, which gives clues to its origins."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Ties music's emergence to the slow forming of modern humans over a very long span, and rules out a sudden birth."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Concludes that its history was both social and biological, with many separate strands to follow."
+    }
+  ],
+  "tone": "Confident and reflective, with a scholar's care in qualifying."
 }

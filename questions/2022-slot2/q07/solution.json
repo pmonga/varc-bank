@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "say the gist, then match",
+      "steps": [
+        "Gist: museum art is not timeless; much of it decays from faults in its own make, and a famous shark shows it.",
+        "Choice 4 says art may not last, that it decays, and that this is a problem to manage.",
+        "It keeps both the claim and the point of the example. Choose 4."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out by the tests of a summary",
+      "steps": [
+        "1 brings in the artist's lifespan and a moral duty of museums; neither is said.",
+        "2 calls the works timeless, the very idea the passage denies.",
+        "3 says museums now keep works forever, which the passage says cannot be done.",
+        "4 stands. Choose 4."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It invents a moral duty and a link to the artist's life that the passage does not give."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It keeps the myth of timeless works that the passage sets out to deny."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It claims a lasting preservation the passage says decay prevents."
+    }
+  ],
+  "check": "The passage opens by denying that art is timeless and closes on a case of rapid decay; only 4 carries that point.",
+  "sure": "sure",
   "doubt": null
 }

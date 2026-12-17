@@ -1,6 +1,43 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "How octopuses and their kin disguise themselves, by four kinds of skin cell.",
+  "kind_of_writing": "Popular science explanation, light and chatty, with everyday comparisons.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Sets cephalopods apart from other molluscs: no shell, all arms, large brains for an invertebrate."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Says lacking a shell and being prey makes protection useful, and names the four means of disguise."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Explains pigment sacs opened by muscles on a nerve signal, in the colours that light gives at their depth."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Explains a layer of cells that reflect other colours, likened to the shimmer of a sticker or oil."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Explains skin that can rise into bumps to match rock or reef."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Explains cells that scatter light to look white and take on the colour of the water around."
+    }
+  ],
+  "tone": "Informal, curious and admiring; neutral on any dispute."
 }

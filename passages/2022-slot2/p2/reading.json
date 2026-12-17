@@ -1,6 +1,25 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "What an institution is, in the philosophy of the social sciences, with language as its model case.",
+  "kind_of_writing": "Academic philosophy: definitions and distinctions, built up step by step.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Says the field is both thought and institutions; defines institutions as what organises action; sorts them into grown and designed, formal and informal, and says mixtures are the rule."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Takes culture and tradition as parts of institutions, sets aside differing definitions as matters of emphasis, and defines institutions broadly as structures that coordinate action, with no aims of their own."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Gives language as the formative institution, itself a nest of institutions, part grown and part designed, and above all a tool of coordination."
+    }
+  ],
+  "tone": "Measured and analytic; the author's own view is stated plainly against the usual one."
 }

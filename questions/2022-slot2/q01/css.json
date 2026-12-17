@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Where the sentence on first-time users of a tablet fits in the paragraph on a money app.",
+  "kind": "place-sentence",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph moves from the research behind the app, to its design for new users, to who it serves, to a trial with rural women and the interest it raised; the new sentence describes the people of the trial."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The bare 'most' at the head of the sentence: find the counted group it must follow.",
+  "ways": [
+    "find what the pronoun needs",
+    "test each gap"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The talk of non-literate users nearby makes a line about new users seem at home."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The sentence before gap 2 speaks of users with little digital experience, close in sense."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The list of users before it might seem to invite a remark about them."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

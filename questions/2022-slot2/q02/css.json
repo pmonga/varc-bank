@@ -1,19 +1,40 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which feature of a reformed engineering teaching the author would not support.",
+  "kind": "author-agrees",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2,
+      5,
+      7
+    ],
+    "in_our_words": "The first paragraph names the split of the technical and the social as the flaw; the second and fifth add what is lost; the seventh praises courses that join engineering to place and community."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Pin down what the term for the split means in the first paragraph; the choice that calls for more of it is the odd one.",
+  "ways": [
+    "turn the stem, then find the clash",
+    "test each against the passage"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Sustainability sits in a paragraph of failings, so a hasty reader may think it off the main line."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It reads as a comparison, so a reader may doubt the author ranks the two this way."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Local knowledge appears only in the closing example, so it may seem minor."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "far"
     }
   }
 }

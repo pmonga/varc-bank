@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which claim about the disguise of cephalopods is not true by the passage.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      5,
+      6
+    ],
+    "in_our_words": "The third paragraph gives colour change by pigment sacs; the fifth gives texture change; the sixth gives reflecting the colour of the water."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "A not-true stem: look for the claim with no paragraph behind it.",
+  "ways": [
+    "test each against the passage",
+    "spot the one outside the text"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is put in general terms and may seem more than the passage says."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Texture is a less obvious part of disguise and may be doubted."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is so central that a reader may read past it."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 5,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "far"
     }
   }
 }

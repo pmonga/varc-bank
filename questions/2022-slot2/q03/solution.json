@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "test each against the medical examples",
+      "steps": [
+        "Restate: three are harms the author pins on technical ideals in medicine; find the one he does not give.",
+        "1 is in the fifth paragraph: tools for diseases of the marginalised are not built.",
+        "2 is in the fourth: lung meters still carry race-based corrections from old biased research.",
+        "3 is in the third: groups left out of trials get wrong doses.",
+        "4 says the label at birth was given wrongly; the passage says no such thing. Choose 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "spot the twist",
+      "steps": [
+        "Look for the choice that bends the wording of an example.",
+        "The passage speaks of people given a female label at birth being dosed wrongly, not of the label being wrong.",
+        "Choice 4 moves the error from the dose to the label. Choose 4."
+      ],
+      "skills": [
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The fifth paragraph gives the neglect of diagnosis and care for such diseases as a harm."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The fourth paragraph gives the race-based setting of lung meters as a harm."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The third paragraph gives poor representation in trials, and the wrong doses it leads to, as a harm."
+    }
+  ],
+  "check": "Each of 1 to 3 maps to a paragraph; choice 4 holds words of the third paragraph but turns its claim around.",
+  "sure": "sure",
   "doubt": null
 }

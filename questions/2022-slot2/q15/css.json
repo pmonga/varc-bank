@@ -1,19 +1,40 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which animal's way of hiding is most unlike an octopus's.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2,
+      5,
+      6
+    ],
+    "in_our_words": "The first paragraph sets octopuses apart from shelled molluscs such as snails; the second ties their hiding to having no shell; the fifth and sixth give squids, cuttlefish and the polar bear comparison."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Ask which animal the passage ties to the same means of hiding and which it sets apart.",
+  "ways": [
+    "sort the animals by how they hide",
+    "strike out those the passage likens"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "A polar bear is not a mollusc at all, so it looks the farthest off."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Cuttlefish are named next to octopuses but in a separate list."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Squids are named only once, in passing."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

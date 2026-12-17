@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "match the claim of the opening",
+      "steps": [
+        "The first paragraph states the author's case: students are taught to seek one best answer by technical measures alone, as if pure and objective.",
+        "The rest shows the cost of leaving the social out.",
+        "Choice 2 says students are taught to aim at technical outcomes apart from social ones. Choose 2."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out the faulty ones",
+      "steps": [
+        "1 claims a shift away from humanism; the passage never says the teaching was once humane.",
+        "3 says this training is best and needed; the author holds the opposite.",
+        "4 makes the dualism a way to bring in the social; it is the way the social is kept out.",
+        "2 is left. Choose 2."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It adds a past in which teaching was humane and then shifted; the passage tells of no such change."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It praises the training the author faults, as giving solutions the world needs."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It reverses the term: the dualism keeps the social apart, it does not bring it in."
+    }
+  ],
+  "check": "The author's opening paragraph and the remedy at the end both turn on teaching that leaves out the social; choice 2 is that claim.",
+  "sure": "sure",
   "doubt": null
 }

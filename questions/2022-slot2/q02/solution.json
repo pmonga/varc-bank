@@ -1,8 +1,55 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "turn the stem, then find the clash",
+      "steps": [
+        "Restate: three choices are things the author would want in teaching; find the one he would not.",
+        "The author names the split of the technical from the social as the fault of present teaching.",
+        "Choice 4 calls for moving towards that very split. Choose 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "test each against the passage",
+      "steps": [
+        "1: the author faults the neglect of sustainable building and medical waste, so he would want it built in.",
+        "2: he faults ideals like cost and speed, so a more responsible approach fits.",
+        "3: he praises a course on knowledge of place built with communities, so it fits.",
+        "4: it names the dualism he attacks, even if it then speaks of social needs. Choose 4."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The fifth paragraph regrets that no one asks if devices are built sustainably, so he would want this."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The first two paragraphs fault cost and speed as the only ideals, so he would back a more responsible design."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The last paragraph praises teaching that draws on local people and their history, so he would back it."
+    }
+  ],
+  "check": "Choice 4 joins a term the author condemns to a goal he wants; the term itself is the fault, so it is the one he would not approve.",
+  "sure": "sure",
   "doubt": null
 }

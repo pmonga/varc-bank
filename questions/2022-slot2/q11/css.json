@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the example of the two markets shows in the passage.",
+  "kind": "meaning-in-context",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "In the first paragraph the author sorts institutions into formal and informal, notes that some come in both forms, and gives the two markets as one domain holding both."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Read the sentence just before the line.",
+  "ways": [
+    "read the line in its place",
+    "strike out the faulty ones"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It names formal and informal, the passage's words, and sounds like the two markets."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Both are organised, which sounds right of an institution."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Both are markets, which sounds like the plain sense of the line."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

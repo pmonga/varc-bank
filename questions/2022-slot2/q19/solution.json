@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "4",
+  "ways": [
+    {
+      "name": "say the gist, then match",
+      "steps": [
+        "Gist: some early cities ran themselves without rulers, so city life does not need a ruling class, and this opens us to equal ways of living.",
+        "Choice 4 says we now have evidence of equal city life in some old cities, with little hierarchy.",
+        "It keeps the 'some' of the passage and the new picture. Choose 4."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out by the tests of a summary",
+      "steps": [
+        "1 says hierarchy is deduced from missing temples, a detail made into the point.",
+        "2 says ancient cities were not so organised, as if all were; the passage says several.",
+        "3 tells a change from equal cities to ours, which the passage does not trace.",
+        "4 stands. Choose 4."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It makes one sign of equality, the missing temples, the main point."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It spreads the claim from several early cities to ancient cities in general, too strong."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It adds a story of change that the passage does not tell."
+    }
+  ],
+  "check": "The passage stresses several and some cities, and an emerging picture; choice 4 keeps both, where 2 widens the claim to all.",
+  "sure": "not sure",
+  "doubt": "Choice 2 is the rival: it keeps the passage's turn against the belief that city life always brings hierarchy, which 4 leaves unspoken. The case for 4 is that 2 says ancient cities in general, while the passage speaks only of several; 4 keeps the 'some' but loses the point about city life in general."
 }

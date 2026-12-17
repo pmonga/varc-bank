@@ -1,19 +1,33 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on food, choice and responsibility.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Sentence 2 states the framing; 4 names it and adds its cost; 3 says where it bites hardest; 1 shows the burden falling on women."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Find the opener with no pointing word, then the sentence that takes up its key term.",
+  "ways": [
+    "opener, then the chain of responsibility",
+    "fix the pairs, then place the rest"
+  ],
+  "traps": [
+    {
+      "choice": "2341",
+      "why_tempting": "The pointing word of 3 can fit right after 2, since 2 states the framing it refers to."
+    },
+    {
+      "choice": "2314",
+      "why_tempting": "Sentence 1 follows the talk of responsibility in 3 and so seems to sit beside it early."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2341",
+      "closeness": "near"
     }
   }
 }

@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which choice is not a reason octopuses are odd ones out among their kin.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "The first paragraph contrasts cephalopods with shelled molluscs by body and brain; the second says many animals eat them, which is why disguise helps."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Read the first paragraph for the contrasts; then see where being eaten comes in.",
+  "ways": [
+    "find what makes them odd",
+    "test each against the first two paragraphs"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Shells are named in a later paragraph as the reason for disguise, so a reader may think it a different point."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Intelligence is named as protection, not only as a contrast."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Several arms is so plain it may seem not to be a reason."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "far"
     }
   }
 }

@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "2",
+  "ways": [
+    {
+      "name": "say the gist, then match",
+      "steps": [
+        "Gist: today's worries about data and control repeat older fears, and they have led to calls for privacy and withdrawal.",
+        "Choice 2 says the old debate on freedom and privacy has come back with big data.",
+        "It keeps the echo of the past and the call for a private space. Choose 2."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out by the tests of a summary",
+      "steps": [
+        "1 states as fact that technology enslaves us; the passage reports a fear and a debate.",
+        "3 keeps only the comparison with the Cold War, a part.",
+        "4 says freedom is at stake from machine learning, close, but leaves out the debate and its return, and speaks of AI as settled fact.",
+        "2 stands. Choose 2."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It turns a fear the passage reports into a firm claim and drops the debate."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It gives only the comparison with the past, not what follows from it."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It states the danger as fact and leaves out that this is a debate echoing older ones and calling for withdrawal."
+    }
+  ],
+  "check": "The paragraph frames everything as debates, fears and polemics that echo the past; choice 2 keeps that frame and the turn to privacy.",
+  "sure": "not sure",
+  "doubt": "Choice 4 is the rival: it keeps the threat to freedom from learning machines that is the core of the fear; the case against it is that it states the threat as fact and drops the debate and its echo of the past, while 2 keeps them, though 2 says less about the threat itself."
 }

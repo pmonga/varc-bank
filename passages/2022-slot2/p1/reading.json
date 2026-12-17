@@ -1,6 +1,39 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "How engineering is taught to treat its problems as purely technical, and the harm of that in medical devices.",
+  "kind_of_writing": "An opinion essay by a practising engineer, arguing from examples to a call for reform.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Describes teaching that seeks one best answer by technical measures and names the belief that the technical and the social can be kept apart."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Argues that the technical measures are themselves social choices that serve the privileged, and that leaving out welfare breeds disengagement."
+    },
+    {
+      "paragraphs": [
+        3,
+        4
+      ],
+      "what_it_does": "Gives cases from medicine: drugs dosed wrongly for a group left out of trials, and lung meters with race-based settings rooted in eugenics."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Adds tools never built for diseases of the marginalised, and the waste of devices not built to last."
+    },
+    {
+      "paragraphs": [
+        6,
+        7
+      ],
+      "what_it_does": "Calls for justice to be central to training and praises courses and teachers already doing so, ending that such design gives better solutions."
+    }
+  ],
+  "tone": "Critical and urgent, then hopeful; earnest and argued from cases."
 }

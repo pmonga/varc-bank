@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2431",
+  "ways": [
+    {
+      "name": "opener, then the chain of responsibility",
+      "steps": [
+        "2 opens: it names the common way of seeing food as an individual's choice.",
+        "4 takes up that framing by name and says what it does: it pleases but hides the structural limits.",
+        "3 says this holds most of all where the state has passed food onto the consumer.",
+        "1 ends: women feel they alone must answer for a bad food system, which follows from the burden passed down. Order 2431."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "fix the pairs, then place the rest",
+      "steps": [
+        "Pair 2-4: the framing of choice in 4 needs the idea of choice set out in 2.",
+        "Pair 3-1: the burden moved onto consumers in 3 is what makes women feel they alone are responsible in 1.",
+        "3 opens on a pointing word, so it cannot open; 2 must lead.",
+        "Join the two pairs: 2431."
+      ],
+      "skills": [
+        "S-order-sentences"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2341",
+      "why_wrong": "It puts the neoliberal point straight after the opener, which leaves the women's line after the framing and loses the link of responsibility."
+    },
+    {
+      "choice": "2314",
+      "why_wrong": "It puts the women's line in the middle, before the framing of choice it rests on is named."
+    }
+  ],
+  "check": "Read 2431 through: choice framed, its effect, where it is strongest, who bears it. Each sentence takes up a word of the one before.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find the claim about emergence that the passage gives",
+      "steps": [
+        "The question asks about how music emerged.",
+        "The fourth paragraph says humans of about twenty thousand years ago had musical capacities little different from ours.",
+        "Choice 3 says that. Choose 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out the faulty ones",
+      "steps": [
+        "1 is about who counts as making music, not about its emergence, and its 'must' is stronger than the passage's 'almost all'.",
+        "2 says music is a form of expression like language; the passage stresses unlike, and does not say it shares that quality.",
+        "4 says all musical work lies in the overlap; the passage says only most capacities overlap, and some are distinct.",
+        "3 stands. Choose 3."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It is about present-day musicking, not its emergence, and it is stronger than the passage."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It adds a shared quality of expression the passage does not claim."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It is too strong: the passage allows some capacities that are only musical."
+    }
+  ],
+  "check": "Choice 3 restates the fourth paragraph's line on twenty thousand years ago, the one claim about emergence among the four.",
+  "sure": "sure",
   "doubt": null
 }

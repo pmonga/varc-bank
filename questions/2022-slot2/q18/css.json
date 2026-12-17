@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which fact would not weaken the skill of cephalopods at hiding.",
+  "kind": "strengthen-weaken",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      4,
+      6
+    ],
+    "in_our_words": "The third paragraph explains colour change by pigment sacs opened by muscles on a signal from the brain, matched to the colours that reach their depths; the fourth and sixth give other cells."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Lay out the chain of colour change from the third paragraph, then test each choice against a link.",
+  "ways": [
+    "turn the stem, then test each",
+    "find the one with no tie to a mechanism"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Temperature seems far from disguise at first sight."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It changes only one colour of three and may seem minor."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Pressure seems a fact of physics, not of disguise."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 5,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which quoted line is not a reason the author gives for the unfair treatment of marginalised people.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      4,
+      5
+    ],
+    "in_our_words": "The second paragraph blames ideals set by a dominant culture; the fourth blames biased beliefs and eugenic research; the fifth turns to sustainability and waste, a separate failing."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Ask of each line: does it explain why a group is treated unfairly?",
+  "ways": [
+    "turn the stem, then find the one off the topic",
+    "test each line"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is a broad social claim and may not look like a reason tied to a group."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is a story of history and may read as an example, not a reason."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is general and might be read as a summary, not a reason."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "far"
     }
   }
 }

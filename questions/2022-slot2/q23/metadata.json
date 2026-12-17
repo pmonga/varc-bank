@@ -2,7 +2,7 @@
   "id": "2022-s2-q23",
   "section": "VARC",
   "area": "RC",
-  "kind": null,
+  "kind": "inference",
   "source": {
     "exam": "CAT",
     "year": 2022,
@@ -17,8 +17,15 @@
     "official": false,
     "agrees_with_ours": null
   },
-  "status": "draft",
-  "review": [],
+  "status": "solved",
+  "review": [
+    {
+      "by": "agent",
+      "note": "0025",
+      "what": "first blind solve",
+      "on": "2026-12-17"
+    }
+  ],
   "made": "taken as it is",
   "created": "2026-12-17",
   "updated": "2026-12-17",

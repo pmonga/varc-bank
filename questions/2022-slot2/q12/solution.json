@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "turn the stem, then test each",
+      "steps": [
+        "Restate: three are false by the passage; find the one it supports.",
+        "1 is false: culture and tradition are kept as parts of institutions picked out to explain.",
+        "2 is false: the author says mixtures are the rule, so informal ties live inside formal bodies.",
+        "3 is false: the author says these grown institutions are now shaped by conscious plans.",
+        "4 fits: the author calls natural languages the product of action but not of design. Choose 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "find the one the passage backs",
+      "steps": [
+        "Look for a choice that restates a line of the passage.",
+        "The last paragraph contrasts natural languages, made by action without a plan, with reformed and artificial ones that bring in design.",
+        "Choice 4 says natural language is that without conscious design. Choose 4."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The second paragraph treats culture and tradition as parts set apart for explaining, so they do have use."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The first paragraph says mixtures are the norm and formal bodies rest on informal ties."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The first paragraph says these institutions in their present form are planned and moulded."
+    }
+  ],
+  "check": "Choices 1 to 3 each contradict a line; choice 4 matches the author's account of natural languages, though its word 'stage' is loose.",
+  "sure": "sure",
   "doubt": null
 }
