@@ -3,21 +3,22 @@
   "kind": "author-agrees",
   "rests_on": {
     "paragraphs": [
+      1,
       4,
       5,
       6
     ],
-    "in_our_words": "Paragraph 4 gives carbon to the whole industrial age; paragraph 5 puts leaded fuel's harm in its waste and says it was seen early; paragraph 6 looks to global harms from small groups."
+    "in_our_words": "Paragraph 1 grants that some results are harmless; paragraph 4 makes carbon from the industrial age the gravest unintended result; paragraph 5 puts leaded fuel's harm in its waste; paragraph 6 looks to global harms from small groups."
   },
-  "entry_point": "The turned stem, then the fifth paragraph's grouping of two harmful products.",
+  "entry_point": "The turned stem, then paragraph 4: an old advance with the gravest global result.",
   "ways": [
     "check each view against the passage",
     "find support for the other three"
   ],
   "traps": [
     {
-      "choice": "1",
-      "why_tempting": "The passage's gravest case, carbon, is old, which seems to clash with past effects being harmless."
+      "choice": "2",
+      "why_tempting": "Its tie of leaded fuel to carbon gases is drawn nowhere, so it looks like the view the author would reject; our first solve chose it."
     },
     {
       "choice": "3",
@@ -32,7 +33,7 @@
     "steps": 3,
     "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": "1",
+      "choice": "2",
       "closeness": "near"
     }
   }

@@ -1,13 +1,14 @@
 {
-  "answer": "2",
+  "answer": "1",
   "ways": [
     {
       "name": "build the chain, find the spare",
       "steps": [
-        "4 opens: it names the book that made the topic serious.",
-        "3 follows with a pronoun for Singer and his claim that animals have weighty interests.",
-        "1 names those interests and repeats the call for moral weight; 5 draws the result with a link word: equal weight and direct duties.",
-        "4, 3, 1, 5 run as one argument; 2, a label for the kind of theory, is not needed: the odd one is 2."
+        "4 opens: it names the writer and the book that made the topic serious.",
+        "2 picks up the writer by his surname and says what kind of theory he held: a direct one, set against indirect views.",
+        "3 follows with a pronoun for him and gives his ground: animals, like people, have weighty interests.",
+        "5 draws the result with its link word, and its direct duties pay off the direct theory named in 2: 4, 2, 3, 5 is one report of his view.",
+        "1 says again, in a voice of its own and with no tie to the report, what 3 has said: the odd one is 1."
       ],
       "skills": [
         "S-odd-sentence",
@@ -21,9 +22,10 @@
     {
       "name": "test each sentence as the spare",
       "steps": [
-        "Without 4 the pronoun in 3 has nothing to point to, so 4 stays.",
-        "Without 3 or 1 the step from interests to equal weight in 5 is thinner; 1 and 3 work as claim and detail.",
-        "Without 2 the paragraph loses nothing it needs: 2."
+        "Without 4 nothing names the man that 2 and 3 speak of, so 4 stays.",
+        "Without 2 the direct duties of 5 lose the term they close on, so 2 stays.",
+        "Without 3 the link word of 5 has no ground to point back to, so 3 stays.",
+        "Without 1 the paragraph loses nothing, since 3 already holds its claim: 1."
       ],
       "skills": [
         "S-odd-sentence",
@@ -37,23 +39,23 @@
   ],
   "wrong": [
     {
-      "choice": "1",
-      "why_wrong": "It gives the content of the interests that 3 only names, and sets up the link word that opens 5."
+      "choice": "2",
+      "why_wrong": "Our first answer. It is not a mere label: its direct theory, set against indirect views, is the term that the direct duties of 5 close on, and it carries the surname between the full name in 4 and the pronoun in 3."
     },
     {
       "choice": "3",
-      "why_wrong": "Its pronoun picks up Singer from 4 and it states the claim the rest builds on."
+      "why_wrong": "Its pronoun picks up the writer, and it gives the ground that the link word of 5 points back to."
     },
     {
       "choice": "4",
-      "why_wrong": "It is the opener: it names the book and the writer the others refer to."
+      "why_wrong": "It is the opener: it names the writer and the book the others refer to."
     },
     {
       "choice": "5",
-      "why_wrong": "It draws the conclusion of the chain, marked by its opening link word."
+      "why_wrong": "It draws the conclusion, and its direct duties answer the direct theory of 2."
     }
   ],
-  "check": "Read 4, 3, 1, 5: book, its claim, the interests, the result; then 2 read in any place adds a label without a link to the steps around it.",
+  "check": "Read 4, 2, 3, 5: the book, the kind of theory, its ground, its result in direct duties; then 1, read in any place, only says 3 again, out of the report's voice.",
   "sure": "not sure",
-  "doubt": "The rival is 1. Sentence 1 says much the same as 3 (animals have interests, so they deserve moral weight), so a reader may drop it as a repeat and keep 4, 2, 3, 5, where 2 places Singer among theories and 5's direct duties echo 2's direct theory. Our answer rests on 4, 3, 1, 5 being one chain of argument, each sentence leaning on the last, while 2 is a label for the theory that the chain does not need."
+  "doubt": "Our first answer was 2. Its case: 4, 3, 1, 5 also runs, with 1 spelling out the interests 3 names and setting up the link word of 5, while 2 only classes the theory. It is weaker because 1 repeats the claim of 3 in a voice of its own, and without 2 the direct duties of 5 lose the term they answer."
 }

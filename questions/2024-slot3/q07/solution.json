@@ -1,12 +1,12 @@
 {
-  "answer": "4",
+  "answer": "3",
   "ways": [
     {
       "name": "find the point it builds to",
       "steps": [
-        "The text's point: by taking the dream of an old-fashioned life literally, the tradwife shows how much of everyone's life is costume and pretence.",
-        "So a summary needs: her dress and roles, and what they reveal about modern life being artificial and shallow.",
-        "Choice 4 says just that, and adds no claim about her aims."
+        "The text has two halves: by living the old-fashioned dream to the letter, she reminds us how much of our lives is costume and pretence; and, with ideals called deliberate and a genius called trollish, she outrages people and leaves them feeling cheated.",
+        "So a summary needs her dress and roles, what they show of modern life, and the stir she makes against today's norms.",
+        "Choice 3 holds all three: choice 3."
       ],
       "skills": [
         "S-judge-summary",
@@ -17,12 +17,12 @@
       ]
     },
     {
-      "name": "strike the additions",
+      "name": "strike the gaps and the additions",
       "steps": [
-        "Choice 1 says she critiques today's ideals: it gives her a purpose the text does not.",
-        "Choice 3 adds that she challenges norms: the text says she outrages, not that she changes norms.",
-        "Choice 2 adds that she mocks norms and is promoting the past: closer, but the text stresses that she is like the rest of us, not that she mocks.",
-        "Choice 4 is left, with nothing added."
+        "Choice 4 holds the reveal but drops the provocation and the outrage, half of the text.",
+        "Choice 1 makes her a critic of today's ideals, a purpose the text does not give her.",
+        "Choice 2 has her promoting the past; the text has her living it, and beating us at our own game.",
+        "Choice 3 is left."
       ],
       "skills": [
         "S-eliminate",
@@ -41,14 +41,14 @@
     },
     {
       "choice": "2",
-      "why_wrong": "Its second half, that she mocks society's norms, goes past the text, which says her play matches everyone's own."
+      "why_wrong": "It has her promoting an idealized past, when the text has her living it out, and its mocking adds a sneer that the troll line only hints at."
     },
     {
-      "choice": "3",
-      "why_wrong": "It says she challenges current norms; the text is about what she reveals, not a challenge she mounts."
+      "choice": "4",
+      "why_wrong": "Our first answer. It keeps the reveal but leaves out the other half of the text: her deliberate, trollish provocation, and the outrage and hollowness it leaves in others."
     }
   ],
-  "check": "Choice 4 holds the two things the text needs, her costume and roles and the artificial life they lay bare, with no claim on her intent.",
+  "check": "Choice 3 holds her costume and roles, what they show of modern life, and the challenge her deliberate play makes to current norms.",
   "sure": "not sure",
-  "doubt": "Rival: choice 2. The text calls her a troll who beats us at our own game, which a careful reader may take as mockery of norms, and its first half, that she lays bare the artifice of today's values, is as close as choice 4."
+  "doubt": "Our first answer was 4. Its case: the text's point is what she reveals about our own pretence, and 4 says that with no claim on her aims. It is weaker because the text also calls her ideals deliberate and her genius trollish, and dwells on the outrage she causes, which 4 drops. Choice 2 stays close too, since mocking may be read in the troll line."
 }

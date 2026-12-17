@@ -1,14 +1,12 @@
 {
-  "answer": "4",
+  "answer": "2",
   "ways": [
     {
       "name": "find a ground for each cause",
       "steps": [
-        "Turn the stem round: three choices have a ground in the passage as causes of the decline; find the one without.",
-        "Paragraph 3: hot spices fought bacteria when there was no cold storage, so cold storage would lessen their need (choice 1).",
-        "Paragraph 3: spices were medicine under the theory of humours, so a change in medicine would lessen their pull (choice 3).",
-        "Paragraphs 4 and 5: high prices rested on believed scarcity, so more supply would lessen their pull (choice 2).",
-        "Nothing in the passage points to a change in cooking as a cause: choice 4."
+        "Turn the stem round: three choices undo a reason the passage gives for prizing spices; find the one that does not.",
+        "Paragraph 3 gives the reasons for demand: hot spices fought bacteria where there was no cold storage (choice 1), spices were medicine under the theory of humours (choice 3), and medieval recipes used them in sauces to balance meat and fish (choice 4).",
+        "Paragraph 2 sets supply apart from demand, and every reason the passage gives for wanting spices is of demand; more supply undoes none of them, and paragraph 6 shows the taste lasting after the voyages: choice 2."
       ],
       "skills": [
         "S-untangle-stem",
@@ -22,9 +20,9 @@
     {
       "name": "strike out the grounded ones",
       "steps": [
-        "Choices 1, 2 and 3 each undo one reason for prizing spices that the passage gives.",
-        "Choice 4 undoes none; it restates the decline more than it explains it.",
-        "Choice 4 is left."
+        "Choices 1, 3 and 4 each undo one use of spices that paragraph 3 names: keeping meat, medicine, cooking.",
+        "Choice 2 speaks to supply and price, which the passage keeps apart from why people wanted spices.",
+        "Choice 2 is left."
       ],
       "skills": [
         "S-eliminate",
@@ -42,15 +40,15 @@
       "why_wrong": "Paragraph 3 ties hot spices to keeping meat in an age with no cold storage, so cold storage would weaken their need."
     },
     {
-      "choice": "2",
-      "why_wrong": "Paragraph 5 ties high price to believed scarcity, so greater supply would weaken their allure."
-    },
-    {
       "choice": "3",
       "why_wrong": "Paragraph 3 makes spices part of medicine by humours, so a change in medicine would weaken their use."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Our first answer. Paragraph 3 makes spices part of medieval cooking, in sauces meant to balance the humours of meat and fish, so a change in cooking would weaken their use; our first solve missed that line."
     }
   ],
-  "check": "Each of the three struck choices removes a reason the passage gives for prizing spices; a change of cuisine removes none and is not raised.",
+  "check": "Each struck choice removes one of the three uses paragraph 3 gives for spices; more supply removes none, and paragraph 5 ties scarcity to price, not to the wish for them.",
   "sure": "not sure",
-  "doubt": "Rival: choice 1. Paragraph 3 sets aside the claim that spices hid spoiled meat and stresses that meat was fresh, so a reader may say cold storage was never a reason and so cannot be inferred. Choice 4 is kept because paragraph 3 still grants spices a part in keeping meat, while nothing at all speaks of cooking changing."
+  "doubt": "Our first answer was 4. Its case was that nothing speaks of cooking changing; that fails, since paragraph 3 ties spices to medieval recipes. A case for 2 as a cause is left: paragraph 5 ties high prices to believed scarcity, and paragraph 4 ties the East's allure to how little was known, so more supply and knowledge could dull the allure too. It is weaker because the passage gives the wish for spices through their uses, and paragraph 6 shows it lasting after the routes were known."
 }
