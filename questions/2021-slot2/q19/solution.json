@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read paragraph 1",
+      "steps": [
+        "Paragraph 1: to overcome rule, the colonised had to learn the West's material techniques.",
+        "But they could not copy the West in everything, or their own identity would vanish.",
+        "So the pull is to fight the ruler while borrowing from him in the material sphere: 4."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "2 puts the borrowing in the spiritual sphere, the one kept free of the West.",
+        "1 and 3 give one-sided reasons for fighting, with no pull the other way.",
+        "4 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It gives no pull toward the West; spiritual pride and fighting rule pull the same way."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The spiritual sphere is the one nationalism kept from the West."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Lagging in science is why borrowing was needed, but the choice leaves out the borrowing that makes the pulls contrary."
+    }
+  ],
+  "check": "The two pulls of paragraph 1 are the need to learn the West's material ways and the need not to become the West; 4 names the first against the fight.",
+  "sure": "sure",
   "doubt": null
 }

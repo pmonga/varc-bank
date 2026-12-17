@@ -1,19 +1,41 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The sentence that does not fit a paragraph on neuromarketing.",
+  "kind": "odd-one-out",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Four sentences are on the new field of neuromarketing and how advertisers and scientists regard it; one is on marketing's older use of psychology and focus groups."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The one sentence that never names or points to the new field.",
+  "ways": [
+    "build the paragraph, find the spare",
+    "follow the pointing words"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Its opening pronoun can seem to have nothing to refer to."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Its view that marketing is not science may seem off the topic."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It reads like a definition that could stand alone."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Its talk of turning art into science fits well with 5."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

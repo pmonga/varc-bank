@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "check each against the passage",
+      "steps": [
+        "Turn the stem: find the one claim the passage does not make.",
+        "Paragraph 2 holds the sceptic's claim of 1; paragraph 1 holds the claims of 2 and 4.",
+        "Paragraph 3 says ignoring the problem is the most common way, not the best way: 3 is the answer."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "spot the changed word",
+      "steps": [
+        "Read each choice for a word stronger than the passage would use.",
+        "3 turns most common into best, a judgment the author never makes.",
+        "The others match lines of paragraphs 1 and 2: 3."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 2 sets out this sceptic's view, tied to knowing a world apart from the knower."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 1 says actions would be irrational and unjustified without a ground for knowledge."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 1 says philosophers hold that the scandal should matter to all."
+    }
+  ],
+  "check": "Only 3 asks the reader to accept a ranking the passage never gives; it reports frequency, not merit.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "How liberals saw Indian nationalism.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      4
+    ],
+    "in_our_words": "Women were made the keepers of the home; liberals, dismayed by nationalism's social conservatism, read it as a rejection of the West."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The word liberals in the last paragraph.",
+  "ways": [
+    "go to the liberals",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is a true account of the passage's framework."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Women's roles are the topic."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It quotes the passage's final phrase."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

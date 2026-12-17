@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "go to the liberals",
+      "steps": [
+        "Paragraph 4: liberals despair at the many signs of social conservatism in nationalist practice and read it as rejecting the West.",
+        "In this passage that conservatism lies in the gender roles tied to the home.",
+        "So liberals see nationalism as holding women to traditional roles: 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "1 and 4 are the author's own reading, not the liberals'.",
+        "3 is the reverse of what liberals despair at.",
+        "2 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Praise of the split is the author's framework, not the liberal view."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Liberals see conservatism, not an embrace of change in women's roles."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The principle of selection is the author's answer to the liberals."
+    }
+  ],
+  "check": "Despair at social conservatism, with the home given to women, points to 2.",
+  "sure": "sure",
   "doubt": null
 }

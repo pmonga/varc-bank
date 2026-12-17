@@ -1,19 +1,29 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences on rethinking development as a shared duty.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "A crossroads is named, the history of development's lost hope is told, today's challenge is set against it, and the ethical need is drawn."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The contrast word with today, which needs the past before it.",
+  "ways": [
+    "opener, past, but now, so",
+    "fix the pairs"
+  ],
+  "traps": [
+    {
+      "choice": "4132",
+      "why_tempting": "The history reads well as an opener, with the crossroads as a summing up."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4132",
+      "closeness": "near"
     }
   }
 }

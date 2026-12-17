@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which claim about indigenous languages cannot be drawn from the passage.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      6
+    ],
+    "in_our_words": "The first paragraph: most languages are only spoken, fragile, protected by new projects, and carry culture and lore; their odd words and grammar are mentioned as not the whole of their worth."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The choice built on the words about vocabulary and grammar.",
+  "ways": [
+    "check against paragraph 1",
+    "look for the added claim"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It looks like a paraphrase and so may seem too easy."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Can only be spoken is stronger than the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Documenting is a narrower word than protecting."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

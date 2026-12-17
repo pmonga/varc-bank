@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What choice the passage is centrally about.",
+  "kind": "main-idea",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "Power over people rests on shared stories; fiction serves cohesion better than truth; so thinkers must pick truth or harmony."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The final question of the last paragraph.",
+  "ways": [
+    "read the close",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Uniting and marking off are both said of stories."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Leaders and fictions both appear."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Truth and power are the passage's own opening terms."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "near"
     }
   }
 }

@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the author is in favour of.",
+  "kind": "author-agrees",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      5,
+      6
+    ],
+    "in_our_words": "The fifth paragraph names monolingualism as the true concern; the sixth praises multilingualism and digital tools."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The author's closing claims.",
+  "ways": [
+    "find the conclusion",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "The term is quoted from the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Globalisation is defended, and sameness can be mistaken for it."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "A revived language in paragraph 2 may suggest the state helps."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "far"
     }
   }
 }

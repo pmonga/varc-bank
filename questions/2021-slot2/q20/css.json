@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which claim about the material and spiritual split the passage does not support.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "The second paragraph turns the split into inner and outer, then home and world; the third says colonial rule filled these pairs with new meaning."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The choice about age-old oppositions against paragraph 3's new substance.",
+  "ways": [
+    "check each against the passage",
+    "find the clash"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Premise is a strong word."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "A negative claim may look unsupported."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Safeguarding sounds like a stretch of protecting."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

@@ -1,8 +1,59 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "build the paragraph, find the spare",
+      "steps": [
+        "Find the opener: 3 sets out what gene science now offers, both cure and the chance to improve ourselves.",
+        "2 follows: people feel uneasy about changing our nature but cannot say why.",
+        "4 says that answering this means facing near-religious questions, which thinkers avoid; 5 then gives one such argument, about mastery and gifts.",
+        "1 praises a text as a good primer on moral argument; nothing it points to (this) is in the paragraph, and it speaks of a book, not the issue: 1 is out."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test each for its link",
+      "steps": [
+        "Look for the sentence with a different subject: four speak about the ethics of gene change; 1 speaks about a book's worth to readers.",
+        "Check that 1's pointing word has nothing to refer to among the other four.",
+        "Check that 3, 2, 4, 5 run without a gap: 1 is out."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It is the question the paragraph turns on; 4 and 5 answer it."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It opens the paragraph by naming the promise and the problem that the rest discusses."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It links the unease of 2 to the kind of argument in 5."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It gives the one argument the paragraph builds toward."
+    }
+  ],
+  "check": "Read 3, 2, 4, 5 in turn: promise and problem, unease, why thinkers avoid it, one argument; each needs the one before, and 1 is a reviewer's remark.",
+  "sure": "sure",
   "doubt": null
 }

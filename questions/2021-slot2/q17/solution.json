@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "keep the chain",
+      "steps": [
+        "The paragraph runs: creativity is prized; its very success has blurred its meaning; obsession with it now hinders real creativity.",
+        "4 keeps all three: great value, lost meaning, real creativity hampered.",
+        "4."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "1 stops at the loss of meaning and drops the harm to real creativity.",
+        "2 says the research industry destroyed creativity, far too strong; 3 makes creativity itself, not its idea, the thing that proliferated and mutated.",
+        "4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It leaves out the point the paragraph ends on, that the obsession gets in the way of real creativity."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Destroyed is far stronger than gets in the way, and the paragraph does not blame the research industry."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It is the concept's identity that eroded, not creativity as a process."
+    }
+  ],
+  "check": "Each part of 4 maps to one step of the paragraph, and nothing in it is added or stronger.",
+  "sure": "sure",
   "doubt": null
 }

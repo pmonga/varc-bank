@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "check each against the passage",
+      "steps": [
+        "Turn the stem: find the one the passage does not support.",
+        "Paragraph 2 supports 2 and 3; paragraphs 1 and 3 support 4.",
+        "Paragraph 3 says colonial rule gave these pairs a wholly new content and transformed them, so 1, a continuation of old oppositions, is the exception."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "find the clash",
+      "steps": [
+        "Look for the choice that runs against a line of the passage.",
+        "1 says continuation; paragraph 3 says new substance and transformation.",
+        "1."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 2 builds the home and world split out of the material and spiritual one."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 2 calls the inner and outer split far more powerful in ideology."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraphs 1 and 3 say the split kept the nation's spiritual identity safe."
+    }
+  ],
+  "check": "The word transformation in paragraph 3 rules out continuation.",
+  "sure": "sure",
   "doubt": null
 }

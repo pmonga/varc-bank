@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the contrary pulls on Indian nationalism were.",
+  "kind": "meaning-in-context",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The first paragraph: resisting colonial rule required taking up the West's material techniques, while copying it fully would erase the nation's identity."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The opening framework and its material sphere.",
+  "ways": [
+    "read paragraph 1",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Spiritual superiority is the nationalists' own claim."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Borrowing from the ruler is the right idea, but the sphere is swapped."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Material weakness is the ground of the pull."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

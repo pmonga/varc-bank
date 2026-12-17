@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find the core claim and deny it",
+      "steps": [
+        "The author's claim: nationalism took the West's material ways but kept the inner, spiritual domain, the home, unconquered.",
+        "3 says Indian culture mixed with the West's in every realm, the inner one too.",
+        "That denies the very split the author describes: 3."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "test each for fit",
+      "steps": [
+        "1 fits the claim: guarding women from Western ways is guarding the home.",
+        "2 fits too, since nationalism learned from the West in the material sphere; 4 is about Britain and bears on nothing claimed.",
+        "Only 3 clashes: 3."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Keeping Western schooling from women fits the claim that the home was guarded from the West."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The author says nationalism took the West's material methods, so colonial influence on it fits."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Where Britain's wealth came from is outside the claims about nationalism."
+    }
+  ],
+  "check": "If every realm was mixed, there was no inner sphere left untouched, and the framework of the passage fails.",
+  "sure": "sure",
   "doubt": null
 }

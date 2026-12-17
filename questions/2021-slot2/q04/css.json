@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What, by the last paragraph, our confidence in a belief depends on.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "Paragraph 3 has two parallel sentences: one says confidence rests on the source of a belief and its spread among others; the next says examining and defending rest on the stakes and on the support to hand."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The quoted words, which pick the first of the two parallel sentences.",
+  "ways": [
+    "go to the sentence",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "A catch-all choice tempts when two choices both look half right."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is the second sentence's pair, built the same way."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It names the paragraph's first point."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "very near"
     }
   }
 }

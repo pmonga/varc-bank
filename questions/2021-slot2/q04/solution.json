@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "go to the sentence",
+      "steps": [
+        "Find the sentence in paragraph 3: confidence depends on how we got a belief and how widely and firmly others share it.",
+        "1 names both: how we came to hold them and how widely held they are.",
+        "3 matches the next sentence, which is about examining and defending, not holding: 1."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "4 is about ignoring the problem, a different point of the paragraph.",
+        "3 belongs to the sentence after; so 2, all of them, fails too.",
+        "1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Not all fit; 3 and 4 answer other points of the paragraph."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Stake and resources govern how we examine and defend beliefs, the next sentence, not how confidently we hold them."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Staying outside the academy and ignoring worry describe who ignores the problem, not what confidence rests on."
+    }
+  ],
+  "check": "The two conditions in 1 line up with the two depending-on clauses of the quoted sentence, each with its examples in brackets.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find what scholars do",
+      "steps": [
+        "Paragraph 4 says scholars have long had to decide between serving the truth and serving social harmony.",
+        "A leader who succeeds must likewise weigh truth against unity, using fiction where it unites.",
+        "3, weighing truth against unity, names that likeness: 3."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "2 links myths to the first power, but myths give the second, power over people.",
+        "1 brings in a comparison of past and present never made; 4 is about power, while the likeness to scholars is about truth and harmony.",
+        "3 stands."
+      ],
+      "skills": [
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage never says leaders today unite people better than before."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Myths give power over people, the second kind; the first kind needs truth."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 2 says great feats need both, but the likeness to scholars lies in the choice between truth and harmony."
+    }
+  ],
+  "check": "The likeness the stem asks for can only be what the passage says of scholars, the pull between truth and harmony; 3 names it.",
+  "sure": "sure",
   "doubt": null
 }

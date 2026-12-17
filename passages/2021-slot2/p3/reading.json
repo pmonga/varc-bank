@@ -1,6 +1,31 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Why stories that are not true often win over the truth in uniting people and gaining power.",
+  "kind_of_writing": "Argumentative essay of popular history and social thought.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Rejects the comfortable belief that truth brings power, because power has two senses."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Separates power over things, which needs truth, from power over people's beliefs, which needs shared stories that need not be true; hence humans know most truths and believe most nonsense."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Gives three edges fiction has over truth in uniting a group: it is local and so marks a group off; believing the absurd is a costly and so trusted sign of loyalty; and the truth often hurts, so it loses votes."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Concludes that cohesion so often outweighs the cost of switching off reason that fiction wins in history, and that thinkers have long had to choose between truth and harmony."
+    }
+  ],
+  "tone": "Cool, provocative and somewhat cynical."
 }

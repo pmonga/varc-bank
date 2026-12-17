@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which statement the author would most likely support.",
+  "kind": "author-agrees",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "The scandal of the first paragraph is given its force by the sceptic of the second, whose doubt holds when reality is taken as apart from us; the third says confidence rests on source and spread."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The choice that ties the scandal to the sceptic's condition.",
+  "ways": [
+    "match to the argument",
+    "strike out"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It uses the paragraph 3 language of confidence and source."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Paragraph 3 does say wide sharing raises confidence."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It repeats the sceptic's condition word for word in spirit."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }
