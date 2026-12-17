@@ -1,13 +1,13 @@
 {
-  "answer": "3",
+  "answer": "1",
   "ways": [
     {
-      "name": "build the four, find the one left",
+      "name": "find what sentence 2's it takes",
       "steps": [
-        "Sentence 1 sets the aim: an old philosopher's call to know oneself.",
-        "Sentence 4 says plain brooding is not the way to that self-knowledge.",
-        "Sentence 2 offers a way (speaking of oneself in the third person, as an ancient general did), and 5's small change points back to 2's method.",
-        "Sentence 3, on research tying brooding to poor choices and depression, turns to harm to health, away from how to know oneself; 2's opening pointing word has no clear thing in either reading, so it decides nothing: 3 is out."
+        "Sentence 2 opens on an it that suggests a method; it needs a thing before it that can make a suggestion.",
+        "Of the other four, only 3, the research on brooding, is such a thing; a saying of an old philosopher is a he, and brooding itself suggests nothing. So 3 comes right before 2.",
+        "Sentence 4 says brooding is not the way to know oneself; 3 backs that with research on brooding's harm; 2 gives the method the research points to; 5 says why that small shift works: 4, 3, 2, 5.",
+        "Sentence 1, the old call to know oneself, is not needed by any of the four and nothing points back to it: 1 is the odd one."
       ],
       "skills": [
         "S-odd-sentence",
@@ -19,10 +19,11 @@
       ]
     },
     {
-      "name": "test 1 as the odd one",
+      "name": "test 3 as the odd one",
       "steps": [
-        "Without 1, the run 4, 3, 2, 5 holds, and 2's pointing word could take 3's research.",
-        "But 4's self-realization and its word simple ask for the aim of 1 before them, so 1 stays and 3 goes."
+        "Without 3, the run is 1, 4, 2, 5.",
+        "There 2's it can take nothing that suggests: not the philosopher, not brooding, so 2 hangs.",
+        "So 3 stays, and the one the paragraph does without is 1."
       ],
       "skills": [
         "S-odd-sentence",
@@ -36,8 +37,8 @@
   ],
   "wrong": [
     {
-      "choice": "1",
-      "why_wrong": "Sets the aim that 4 and 2 answer."
+      "choice": "3",
+      "why_wrong": "Our first pick. We read it as a turn to harm to health, off the line; but it is the research that 2's it takes, the source of the method, and without it 2 has nothing to point back to."
     },
     {
       "choice": "2",
@@ -45,14 +46,14 @@
     },
     {
       "choice": "4",
-      "why_wrong": "The claim about brooding that the method answers."
+      "why_wrong": "The claim about brooding that opens the four and that 3 backs."
     },
     {
       "choice": "5",
       "why_wrong": "Points back to 2's method and says why it works."
     }
   ],
-  "check": "Read 1, 4, 2, 5: aim, a wrong way, a right way, why it works; 3 sits outside that line.",
+  "check": "Read 4, 3, 2, 5: brooding fails, research shows its harm, it suggests a method, why the method works; it is whole, and 1 only sets an old aim no sentence returns to.",
   "sure": "not sure",
-  "doubt": "Rival 1: without the opener on knowing oneself, 4, 3, 2, 5 also runs well, and sentence 2's opening pointing word can take the research of 3 as the thing that suggests the method. The case for 3: the four are on how to know oneself, 3 turns to harm to health, and 4's self-realization and its word simple call back to the aim that 1 sets."
+  "doubt": "Our old answer was 3. Its case: 4's self-realization and its word simple call back to the aim of 1, and 1, 4, 2, 5 reads as aim, a wrong way, a right way, why it works, while 3 dwells on harm to health. It is weaker because 2's it then has nothing that can suggest, while 3's research gives it one."
 }

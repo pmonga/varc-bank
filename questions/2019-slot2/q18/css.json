@@ -5,17 +5,17 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "What it is to categorize, why we treat things as alike (economy), why the world allows it (structured input), and a case (living things)."
+    "in_our_words": "Two blocks, each a claim and then its unpacking: we save effort by taking things as alike, which is what categorizing is; and what we take in is ordered, as living things show."
   },
-  "entry_point": "The gloss in sentence 2 that restates the definition in 4.",
+  "entry_point": "The gloss in sentence 2 is of its own term, so 4 unpacks 2 and follows it.",
   "ways": [
-    "fix the two pairs, then join them",
-    "try the near orders"
+    "read each block as claim, then unpacking",
+    "test the direction of the 2-4 link"
   ],
   "traps": [
     {
-      "choice": "2431",
-      "why_tempting": "Sentence 2 reads like a strong opening claim."
+      "choice": "4231",
+      "why_tempting": "A definition looks like the natural opening, and 2's gloss can be read as restating it."
     },
     {
       "choice": "3142",
@@ -30,7 +30,7 @@
     "steps": 4,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "3142",
+      "choice": "4231",
       "closeness": "very near"
     }
   }
