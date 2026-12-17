@@ -2,13 +2,14 @@
  * The proofs of the records of a question and a passage (the bank's note 0002): the build, the check of the records, and the key.
  * Every paper here is made up. No text of a past paper is in this file.
  */
+import { execFileSync } from "node:child_process";
 import { mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { build } from "../scripts/bank/build.js";
 import { checkRecords } from "../scripts/bank/check-records.js";
-import { fillKey } from "../scripts/bank/key.js";
+import { committed, fillKey } from "../scripts/bank/key.js";
 import { compare } from "../scripts/bank/compare.js";
 import { lowerParagraphs, mentions, renumber } from "../scripts/bank/renumber.js";
 
@@ -384,5 +385,76 @@ describe("the direction line out of the passage (note 0005)", () => {
     expect(mentions("See paragraph 3, then para 2 and P4; the third paragraph and the record's fourth; paragraphs 2 and 3.")).toEqual(
       ["paragraph 3", "para 2", "P4", "third paragraph", "record's fourth", "paragraphs 2 and 3"]);
     expect(mentions("The last paragraph says so; p1 is an id, and so is 2099-s1-p1.")).toEqual([]);
+  });
+});
+
+describe("the eight-words test over checks/ (note 0006)", () => {
+  it("(a) check-records ends with 1 when a file under checks/ holds eight words in a row of the made-up passage, and names that file", () => {
+    const root = fresh();
+    expect(run(root).code).toBe(0);
+    const dir = join(root, "checks", "some-other-folder");
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, "note.md"), "A made-up check note: they wrote instead about gulls, lamp oil, broken clocks.\n");
+    const r = run(root);
+    expect(r.code).toBe(1);
+    expect(r.problems.some((x) => /^checks\/some-other-folder\/note\.md: holds eight words in a row/.test(x)), JSON.stringify(r.problems)).toBe(true);
+  });
+  it("(a) a file under checks/ in our own words passes", () => {
+    const root = fresh();
+    mkdirSync(join(root, "checks", `${YEAR}-slot${SLOT}`), { recursive: true });
+    writeFileSync(join(root, "checks", `${YEAR}-slot${SLOT}`, "note.md"), "A made-up note in our own words about a cape.\n");
+    const r = run(root);
+    expect(r.problems).toEqual([]);
+    expect(r.code).toBe(0);
+  });
+});
+
+describe("the key's guard: the solve must be committed (note 0006)", () => {
+  /** A made-up git repo in the test's own temporary folder; its made-up name and email are set in that repo only. */
+  const git = (root: string, ...args: string[]): string => execFileSync("git", args, { cwd: root, encoding: "utf8" });
+  const repo = (root: string): string => {
+    git(root, "init", "-q");
+    git(root, "config", "user.name", "made-up tester");
+    git(root, "config", "user.email", "made-up");
+    git(root, "config", "commit.gpgsign", "false");
+    return root;
+  };
+  const commitAll = (root: string): void => { git(root, "add", "-A"); git(root, "commit", "-q", "-m", "made-up commit"); };
+  const paper = (root: string) => ({ root, year: YEAR, slot: SLOT });
+  const metas = (root: string): string => [1, 2, 3, 4, 5].map((n) => readFileSync(Q(root, n, "metadata.json"), "utf8")).join("");
+  const keyCli = (root: string): number => {
+    try { execFileSync(join(process.cwd(), "node_modules", ".bin", "tsx"), [join(process.cwd(), "scripts", "bank", "key.ts"), "--paper", `${YEAR}-${SLOT}`, "--root", root], { cwd: root, encoding: "utf8", stdio: "pipe" }); return 0; }
+    catch (e: any) { return e.status ?? -1; }
+  };
+
+  it("(b) not committed: refused, and no metadata.json changes", () => {
+    const root = repo(solved());
+    commitAll(root);
+    edit(Q(root, 2, "solution.json"), (s) => { s.check = "a made-up change left out of git"; });
+    const c = committed(paper(root));
+    expect(c.ok).toBe(false);
+    expect(c.why).toMatch(/not committed/);
+    const before = metas(root);
+    expect(keyCli(root)).toBe(1);
+    expect(metas(root)).toBe(before);
+    expect(rd(Q(root, 1, "metadata.json")).key.value).toBeNull();
+  });
+  it("(b) a record not yet in git at all: refused", () => {
+    const root = repo(solved());
+    const c = committed(paper(root));
+    expect(c.ok).toBe(false);
+    expect(c.why).toMatch(/not committed/);
+  });
+  it("(b) committed: allowed", () => {
+    const root = repo(solved());
+    commitAll(root);
+    expect(committed(paper(root))).toEqual({ ok: true, why: null });
+  });
+  it("(b) not built: refused", () => {
+    const root = repo(madeUp());
+    commitAll(root);
+    const c = committed(paper(root));
+    expect(c.ok).toBe(false);
+    expect(c.why).toMatch(/not built/);
   });
 });
