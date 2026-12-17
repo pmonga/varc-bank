@@ -1,13 +1,13 @@
 {
-  "answer": "5",
+  "answer": "1",
   "ways": [
     {
-      "name": "build the chain the links allow",
+      "name": "find the frame and what it holds",
       "steps": [
-        "4 says solar storms stripped most of the planet's air; 2 says how, as solar particles hit the air's molecules: 2 follows 4.",
-        "1 says the water of old lakes and perhaps a sea was lost: the result of losing the air, after 2.",
-        "3 speaks of the water that remains, which needs the loss in 1 before it.",
-        "4-2-1-3 is whole. 5 reads as a news lead for two studies, and the second study it names, showing liquid water now, is reported by no sentence: 5 is the odd one."
+        "5 is the frame: it names two findings, how the planet came to lose its early water, and that some liquid water is still there.",
+        "4 gives the first finding's data, the probe showing that the sun's storms stripped the thick air; 2 then says how, particles from the sun hitting the air's molecules: 5-4-2.",
+        "3 turns to the water left and the hint that some may still be liquid below ground; its remaining answers the second half of 5: 2-3.",
+        "5-4-2-3 reads whole, and 5 is what makes the story of the air a story of the water. 1 only says again that the water was lost, which 5 has said: 1 is the odd one."
       ],
       "skills": [
         "S-odd-sentence",
@@ -21,11 +21,11 @@
     {
       "name": "try each one out",
       "steps": [
-        "Leave out 4: 2 then speaks of particles and the air with no storms or planet named: broken.",
-        "Leave out 2: 4-1-3 holds but the how is lost; 2 ties so closely to 4 that it is not the stray.",
-        "Leave out 3: 5's second half, the water that remains, has nothing to answer it.",
-        "Leave out 1: the loss of water is said only in 5, and 3's remaining water must reach back past the air's story; it holds, but less tightly.",
-        "Leave out 5: every link holds and nothing is promised that is not given: 5."
+        "Leave out 5: 4-2-1-3 runs, but nothing says that losing the air is how the water went; 2 and 1 sit side by side with no tie, and 4 opens with no frame.",
+        "Leave out 4: 2's particles and air come with no finding named; broken.",
+        "Leave out 2: 4's stripping is given with no account of how; 2 is tied to 4, not the stray.",
+        "Leave out 3: the second half of 5, water still there, has nothing to answer it.",
+        "Leave out 1: every link holds, and 5 already says the water was lost: 1."
       ],
       "skills": [
         "S-odd-sentence",
@@ -39,23 +39,23 @@
   ],
   "wrong": [
     {
-      "choice": "1",
-      "why_wrong": "It gives the result of losing the air, the water lost, and the word remaining in 3 leans on it."
-    },
-    {
       "choice": "2",
       "why_wrong": "It explains how 4's storms stripped the air, so it is tied to 4."
     },
     {
       "choice": "3",
-      "why_wrong": "It turns to the water left after the loss, following 1."
+      "why_wrong": "It answers the second half of 5, the water still there, with the clues of recent years."
     },
     {
       "choice": "4",
-      "why_wrong": "It names the probe's finding that the air was stripped, which 2 then explains."
+      "why_wrong": "It gives the data behind the first finding 5 names, which 2 then explains."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "Our first answer. It is the frame, not the stray: its first half is filled by 4 and 2, its second by 3, and without it nothing links the stripped air to the lost water. The second finding it names is only led up to by 3, which a paragraph that opens a report may do."
     }
   ],
-  "check": "Read 4-2-1-3 aloud: air stripped, how, water lost, what water is left; each sentence needs the one before.",
+  "check": "Read 5-4-2-3: two findings named, the data for the first, how it happened, and the water left; 1 adds nothing 5 has not said.",
   "sure": "not sure",
-  "doubt": "Rival sentence 1: with 5 as the lead, 4 and 2 explain how the air was lost and 3 turns to the water left; then 1 only repeats the loss 5 has named, and could be the one left out. Against it: 5 promises a second study showing that liquid water remains, which no sentence reports (3 gives older clues only), and without 5 the other four link at each step, while without 1 the word remaining in 3 must reach back to 5 across the account of the air."
+  "doubt": "Our old answer, 5: without it, 4-2-1-3 still runs from the stripped air to the lost water to what is left, and 5 names a second finding that no sentence reports, since 3 gives only older clues. Against it: in 4-2-1-3 nothing says that the air's loss is how the water was lost, while 5 says just that, and 3's remaining answers 5's second half; 1 is the one sentence whose content another already holds."
 }

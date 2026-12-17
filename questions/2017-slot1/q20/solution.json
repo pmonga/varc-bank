@@ -1,12 +1,14 @@
 {
-  "answer": "1",
+  "answer": "2",
   "ways": [
     {
       "name": "say what the passage does part by part",
       "steps": [
-        "Paragraph 2 raises the question why north is on top, and says it rarely was.",
-        "Paragraph 3 sets aside the compass as the reason for Chinese maps; paragraph 5 sets aside the navigators as the reason for the modern habit.",
-        "The close gives no settled answer: the passage questions explanations of how maps were oriented, choice 1."
+        "Paragraph 1 sets the scene: people have drawn maps for a very long time.",
+        "Paragraph 2 meets the reader's likely belief, that north has long been on top, and says it is new: for most of history north was seldom there.",
+        "Paragraph 3 takes the seeming exception, early Chinese maps, and shows their north-up had another cause; paragraph 4 shows each culture put a different point on top.",
+        "Paragraph 5 sets aside the tempting thought that the great navigators made north the top.",
+        "All four later paragraphs serve one end: to put right the common belief about which way maps were drawn. Choice 2."
       ],
       "skills": [
         "S-map-argument",
@@ -20,10 +22,10 @@
     {
       "name": "strike out by fault",
       "steps": [
-        "Choice 3 speaks of a method of making maps, which the passage never examines.",
-        "Choice 4 calls the matter myths; the passage deals with reasons for a habit, not myths.",
-        "Choice 2 says the passage corrects the misconception; it shows the north-up habit is recent but never says what the right account is.",
-        "Choice 1 is left."
+        "Choice 3 speaks of a method of making maps; no method is judged.",
+        "Choice 4 calls the matter myths, and some myths; the passage works on one belief, the place of north, not a set of tales.",
+        "Choice 1 fits paragraph 5 and in part paragraph 3, where a reason is set aside; it leaves out paragraphs 2 and 4, whose work is to show the belief itself false.",
+        "Choice 2 covers paragraphs 2 to 5."
       ],
       "skills": [
         "S-eliminate",
@@ -37,8 +39,8 @@
   ],
   "wrong": [
     {
-      "choice": "2",
-      "why_wrong": "The passage shows north was seldom on top, but its work is to test explanations and it gives no corrected account in their place."
+      "choice": "1",
+      "why_wrong": "Our first answer. It names one explanation questioned, which is the work of paragraph 5 and part of paragraph 3; paragraphs 2 and 4 question no explanation but show the north-up belief is wrong, so choice 1 is too narrow."
     },
     {
       "choice": "3",
@@ -46,10 +48,10 @@
     },
     {
       "choice": "4",
-      "why_wrong": "The passage weighs historical reasons for a habit, not myths about maps."
+      "why_wrong": "The passage sets right one belief about the place of north, not a set of myths about maps."
     }
   ],
-  "check": "Find the passage's two not-the-reason moves, in paragraphs 3 and 5, and its open close: it questions an explanation.",
+  "check": "Ask of each of paragraphs 2 to 5 what it does to the belief that north was always on top: each shows it wrong or sets aside a reason for it.",
   "sure": "not sure",
-  "doubt": "Rival choice 2: paragraph 2 shows that the reader's likely belief, that maps always had north on top, is false, which can be read as correcting a misconception. Against it: the passage sets out to answer why north is now on top, and what it does throughout is test and set aside explanations, the compass for China and the navigators for Europe, while leaving the real answer open; it corrects no single named belief about how maps are made."
+  "doubt": "Our old answer, 1: the passage ends on the navigators' reason set aside, and paragraph 3 sets aside the compass for China; it gives no new account of when north came to the top, so it may be read as questioning explanations rather than correcting. Against it: paragraphs 2 and 4 carry the passage's main work, showing the belief in a long north-up habit false, and correcting a belief needs no new account in its place; choice 1's one explanation covers only the close."
 }
