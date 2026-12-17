@@ -1,1 +1,1 @@
-2026-12-17T18:16:32Z  finished 0063-the-key-of-cat-2018-slot-1-read-into-records-and-compared.md (exit 0); waiting for notes
+2026-12-17T18:16:35Z  working on 0064-the-key-reader-reads-a-direction-line-set-apart.md
