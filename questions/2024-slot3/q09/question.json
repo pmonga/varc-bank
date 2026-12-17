@@ -1,0 +1,30 @@
+{
+  "id": "2024-s3-q09",
+  "year": 2024,
+  "slot": 3,
+  "number": 9,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author is unlikely to disagree with any of the following EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the proposal for a zonal segregation of the Martian landscape into regions for different purposes."
+    },
+    {
+      "id": "2",
+      "text": "that while NASA’s earlier missions were not ideal in their approach to space contamination, they likely did no grave damage."
+    },
+    {
+      "id": "3",
+      "text": "space contamination should be minimised until the possibility of life on the astronomical body being explored is ruled out."
+    },
+    {
+      "id": "4",
+      "text": "the exorbitant costs of continuing to keep the space environment pristine may be unsustainable."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s3-p2",
+  "from": "past_papers/read/cracku/2024/slot3/varc/q009.json"
+}

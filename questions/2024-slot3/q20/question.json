@@ -1,0 +1,30 @@
+{
+  "id": "2024-s3-q20",
+  "year": 2024,
+  "slot": 3,
+  "number": 20,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit.\nSentence: This reality is putting stress on employees who have to pay for transport, desk lunches, more childcare, clothing and that after-work socialisation - costs they haven’t incurred for nearly two years.\nParagraph: ___(1)___. Prices are rising at their fastest rate in 40 years; consequently, return-to-office-related costs have shot up - think petrol and food, for instance.___(2)___. Yet wages haven’t kept up with inflation - even despite the salary growth many workers have enjoyed during a favourable pandemic labour market. ___(3)___.This is especially jarring for workers who were able to save during remote work, when these expenditures weren’t a factor. ___(4)___. In April 2022, Umus, a London university lecturer, told BBC Worklife that they were spending nearly a quarter of what they made every day on return-to-work costs.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Option 4"
+    },
+    {
+      "id": "2",
+      "text": "Option 3"
+    },
+    {
+      "id": "3",
+      "text": "Option 2"
+    },
+    {
+      "id": "4",
+      "text": "Option 1"
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2024/slot3/varc/q020.json"
+}

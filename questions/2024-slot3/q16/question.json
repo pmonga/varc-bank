@@ -1,0 +1,30 @@
+{
+  "id": "2024-s3-q16",
+  "year": 2024,
+  "slot": 3,
+  "number": 16,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In the context of the passage, we can infer that to succeed in the liquor industry in China, a marketing firm must consider all of the following factors affecting the Chinese liquor market EXCEPT that",
+  "choices": [
+    {
+      "id": "1",
+      "text": "there is money to be made from marketing to the middle class."
+    },
+    {
+      "id": "2",
+      "text": "the government may control the pricing of products."
+    },
+    {
+      "id": "3",
+      "text": "there are few competitors to meet the demands of high end liquor consumers."
+    },
+    {
+      "id": "4",
+      "text": "the competition for winning over the middle class is very stiff."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s3-p3",
+  "from": "past_papers/read/cracku/2024/slot3/varc/q016.json"
+}

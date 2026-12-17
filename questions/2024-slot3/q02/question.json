@@ -1,0 +1,30 @@
+{
+  "id": "2024-s3-q02",
+  "year": 2024,
+  "slot": 3,
+  "number": 2,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In the context of the passage, which one of the following hypothetical scenarios, if true, is NOT an example of the kind of loss that occurs when a language becomes extinct?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The Nicobarese language describes 20 different moods of the ocean. By the time the last speaker is educated in a Central Board school, they will have forgotten their language."
+    },
+    {
+      "id": "2",
+      "text": "The Lamkangs of Manipur have only 3 remaining native speakers of the language. When they die, we will lose one more group from the government list of indigenous tribes."
+    },
+    {
+      "id": "3",
+      "text": "The Andamanese language has a word to describe someone who has lost a step-sister. When the language dies, we will lose the concept of the word and the emotions it evokes."
+    },
+    {
+      "id": "4",
+      "text": "The Inuits of Alaska have 35 different words to describe the texture of snow. When the language becomes extinct, we will lose that understanding of nature."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s3-p1",
+  "from": "past_papers/read/cracku/2024/slot3/varc/q002.json"
+}

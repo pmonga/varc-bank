@@ -1,0 +1,30 @@
+{
+  "id": "2024-s3-q12",
+  "year": 2024,
+  "slot": 3,
+  "number": 12,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The contrasting reactions to the Chinese and Israeli “contaminations” of lunar space",
+  "choices": [
+    {
+      "id": "1",
+      "text": "are valid as the contamination of the lunar environment from animal sources is far greater than from plants."
+    },
+    {
+      "id": "2",
+      "text": "are evidence of China’s reasonable approach towards space contamination."
+    },
+    {
+      "id": "3",
+      "text": "indicate that national scientists may have different sensitivities to issues of biosphere protection."
+    },
+    {
+      "id": "4",
+      "text": "reveal global biases prevalent in attitudes towards different countries."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s3-p2",
+  "from": "past_papers/read/cracku/2024/slot3/varc/q012.json"
+}

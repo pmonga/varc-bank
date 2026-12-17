@@ -1,0 +1,30 @@
+{
+  "id": "2024-s3-q04",
+  "year": 2024,
+  "slot": 3,
+  "number": 4,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "It can be inferred from the passage that it is likely South America had a slightly better language survival rate than North America for all of the following reasons EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "European colonists allowed children of native speakers to stay at home with their families."
+    },
+    {
+      "id": "2",
+      "text": "the colonial government was unable to mainstream the locals."
+    },
+    {
+      "id": "3",
+      "text": "not many native speakers were killed by European colonists."
+    },
+    {
+      "id": "4",
+      "text": "locals were provided job opportunities in the colonial administration."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s3-p1",
+  "from": "past_papers/read/cracku/2024/slot3/varc/q004.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2024-s3-q15",
+  "year": 2024,
+  "slot": 3,
+  "number": 15,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In the context of the passage, it is most likely that the author refers to Moutai’s marketing strategy as “the unholy trinity” because",
+  "choices": [
+    {
+      "id": "1",
+      "text": "there is nothing holy about marketing techniques for liquor."
+    },
+    {
+      "id": "2",
+      "text": "it profits from Chinese nationalist feelings."
+    },
+    {
+      "id": "3",
+      "text": "it contradicts the Western strategy of marketing."
+    },
+    {
+      "id": "4",
+      "text": "it exposes the firm to long term risks."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s3-p3",
+  "from": "past_papers/read/cracku/2024/slot3/varc/q015.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2024-s3-q07",
+  "year": 2024,
+  "slot": 3,
+  "number": 7,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nWhen the tradwife puts on that georgic, pinstriped dress, she is not just admiring the visual cues of a fantastical past. She takes these dreams of storybook bliss literally, tracing them backward in time until she reaches a logical conclusion that satisfies her. And by doing so, she ends up delivering an unhappy reminder of just how much our lives consist of artifice and playacting. The tradwife outrages people because of her deliberately regressive ideals. And yet her behaviour is, on some level, indistinguishable from the non-tradwife’s. The tradwife’s trollish genius is to beat us at our own dress-up game. By insisting that the idyllic cottage daydream should be real, right down to the primitive gender roles, she leaves others feeling hollow, cheated. The hullabaloo and headaches she causes may be the price we pay for taking too many things at face value: our just deserts, served Instagram-perfect by a manicured hand on a gorgeous ceramic dish, with fat, mouthwatering maraschino cherries on top.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The tradwife’s commitment to outdated gender roles and retro fashion critiques the superficiality of today's societal ideals."
+    },
+    {
+      "id": "2",
+      "text": "By promoting an idealized past, the tradwife exposes the artifice of contemporary values and mocks societal norms."
+    },
+    {
+      "id": "3",
+      "text": "The tradwife, with her vintage dress and traditional roles, highlights the superficiality of modern life and challenges current societal norms."
+    },
+    {
+      "id": "4",
+      "text": "The tradwife’s vintage dress and adherence to traditional roles reveal the artificial nature of modern life and its superficial values."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2024/slot3/varc/q007.json"
+}

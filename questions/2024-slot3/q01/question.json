@@ -1,0 +1,30 @@
+{
+  "id": "2024-s3-q01",
+  "year": 2024,
+  "slot": 3,
+  "number": 1,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nHumans have managed to tweak the underlying biology of various plants and animals to produce high-tech crops and microbes. But regulating these entities is complicated, as the framework of policies and procedures are outdated and not flexible enough to adapt to emerging technology. The question is whether regulation will ever be able to keep up with human innovation, to regulate living things, which are apt to be unpredictable and unique; to capture all the potential risks when new biological entities are introduced, or when they pass on variations of their genes?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The mercurial nature of biological entities calls for scientists to shape the regulations governing emerging technology, with regular calibration to handle variations in the field."
+    },
+    {
+      "id": "2",
+      "text": "A new framework of rules and procedures for regulating the most recent research emerging from biotechnology is urgently needed, to keep up with this rapidly changing discipline."
+    },
+    {
+      "id": "3",
+      "text": "Current regulation of biotechnology is outdated, but it is debatable if we can create a framework, imaginative and flexible, to cover all contingencies in this fast-changing area."
+    },
+    {
+      "id": "4",
+      "text": "The problem with formulating regulation for innovation in the scientific arena it that it is impossible to imagine the outcomes or risks related to the outcomes of all the research."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2024/slot3/varc/q001.json"
+}

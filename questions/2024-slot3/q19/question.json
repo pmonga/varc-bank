@@ -1,0 +1,30 @@
+{
+  "id": "2024-s3-q19",
+  "year": 2024,
+  "slot": 3,
+  "number": 19,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit.\nSentence: Many have had to leave their homes behind, with more than 1.3 million people being displaced due to the drought.\nPassage: Somalia has been dealing with an enormous humanitarian catastrophe, driven by the longest and most severe drought the country has experienced in at least 40 years. ___(1)___. Five consecutive rainy seasons have failed, causing more than 8 million people - almost half of the country’s population - to experience acute food insecurity. ___(2)___. More than 43,000 people are believed to have lost their lives, with half of the lives lost likely being children under five. The damage the drought has caused is far-reaching. ___(3)___. Farmers have lost all their agricultural income, while pastoralists have lost more than 3 million livestock, impoverishing entire communities, and leaving them on the brink of famine. ___(4)___. Some, like the pastoralists, may never be able to go back as their livelihoods have been irreversibly wiped out.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Option 4"
+    },
+    {
+      "id": "2",
+      "text": "Option 2"
+    },
+    {
+      "id": "3",
+      "text": "Option 3"
+    },
+    {
+      "id": "4",
+      "text": "Option 1"
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2024/slot3/varc/q019.json"
+}

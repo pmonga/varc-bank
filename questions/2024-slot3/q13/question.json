@@ -1,0 +1,30 @@
+{
+  "id": "2024-s3-q13",
+  "year": 2024,
+  "slot": 3,
+  "number": 13,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The phrase “would make it an invention to rival gunpowder” has been used in the passage in a sense that is",
+  "choices": [
+    {
+      "id": "1",
+      "text": "literal"
+    },
+    {
+      "id": "2",
+      "text": "substantive"
+    },
+    {
+      "id": "3",
+      "text": "metaphorical"
+    },
+    {
+      "id": "4",
+      "text": "synonymical"
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s3-p3",
+  "from": "past_papers/read/cracku/2024/slot3/varc/q013.json"
+}

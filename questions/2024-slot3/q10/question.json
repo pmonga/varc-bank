@@ -1,0 +1,30 @@
+{
+  "id": "2024-s3-q10",
+  "year": 2024,
+  "slot": 3,
+  "number": 10,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author mentions all of the following reasons to dismiss concerns about contaminating Mars EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the lack of evidence of living organisms on Mars makes possible contamination from earthly microbes a moot point."
+    },
+    {
+      "id": "2",
+      "text": "efforts to contain contamination on Mars are likely to be derailed as competitor countries may not follow similar restrictions."
+    },
+    {
+      "id": "3",
+      "text": "the use of similar probes on astronomical bodies like the moon have had little effect on the environment."
+    },
+    {
+      "id": "4",
+      "text": "earlier explorations have already contaminated pristine space environments."
+    }
+  ],
+  "sentences": [],
+  "passage": "2024-s3-p2",
+  "from": "past_papers/read/cracku/2024/slot3/varc/q010.json"
+}
