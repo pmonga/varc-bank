@@ -19,8 +19,8 @@
       "id": "2018-s1-q02",
       "ours": "4213",
       "sure": "sure",
-      "key": null,
-      "result": "no key"
+      "key": "4213",
+      "result": "agree"
     },
     {
       "id": "2018-s1-q03",
@@ -33,8 +33,8 @@
       "id": "2018-s1-q04",
       "ours": "1",
       "sure": "not sure",
-      "key": null,
-      "result": "no key"
+      "key": "2",
+      "result": "differ"
     },
     {
       "id": "2018-s1-q05",
@@ -152,8 +152,8 @@
       "id": "2018-s1-q21",
       "ours": "2413",
       "sure": "not sure",
-      "key": null,
-      "result": "no key"
+      "key": "2413",
+      "result": "agree"
     },
     {
       "id": "2018-s1-q22",
@@ -249,20 +249,20 @@
   ],
   "totals": {
     "questions": 34,
-    "agree": 27,
-    "differ": 3,
-    "no_key": 4,
+    "agree": 29,
+    "differ": 4,
+    "no_key": 1,
     "sure": {
       "questions": 26,
-      "agree": 23,
+      "agree": 24,
       "differ": 2,
-      "no_key": 1
+      "no_key": 0
     },
     "not_sure": {
       "questions": 8,
-      "agree": 4,
-      "differ": 1,
-      "no_key": 3
+      "agree": 5,
+      "differ": 2,
+      "no_key": 1
     },
     "first_site": {
       "marks": 1,

@@ -321,14 +321,40 @@
       "why_none": null
     },
     "2019-s2-q17": {
-      "key": null,
-      "matched": null,
-      "why_none": "their nearest question's match was weak (score 0.796, margin 0.496)"
+      "key": "2143",
+      "matched": {
+        "how": "alone, their block before it joined as its direction line",
+        "passage": null,
+        "question": {
+          "score": 1,
+          "margin": 0.494
+        },
+        "choice": null,
+        "sentences": {
+          "count": 4,
+          "lowest_score": 1,
+          "smallest_margin": 0.7
+        }
+      },
+      "why_none": null
     },
     "2019-s2-q18": {
-      "key": null,
-      "matched": null,
-      "why_none": "their nearest question's match was weak (score 0.768, margin 0.54)"
+      "key": "2431",
+      "matched": {
+        "how": "alone, their block before it joined as its direction line",
+        "passage": null,
+        "question": {
+          "score": 1,
+          "margin": 0.511
+        },
+        "choice": null,
+        "sentences": {
+          "count": 4,
+          "lowest_score": 1,
+          "smallest_margin": 0.786
+        }
+      },
+      "why_none": null
     },
     "2019-s2-q19": {
       "key": "4132",

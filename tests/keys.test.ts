@@ -12,7 +12,7 @@ import { BAR, MARGIN, findKeptPages, matchPaper, readKeyPage, readKeys, type Our
 import type { KeySource } from "../scripts/pastpapers/fetch.js";
 import { copyCheck } from "../scripts/pastpapers/check-copy.js";
 import { DIRECTION, PARAS, SLOT, YEAR, fresh, solved } from "./bank_made_up.js";
-import { DIGITS_Q3, DIGITS_Q4, EXPLANATION, EXPLANATION_WORDS, HEADING, LETTERED_Q3, LETTERED_Q4, MADE_UP_DIRECTIONS, SOUND_PAGE, pageOutside, THEIR_Q1, THEIR_Q2, THEIR_Q3, THEIR_Q4, THEIR_Q5, page, type MadeUpQuestion } from "./keys_made_up.js";
+import { APART_DIRECTIONS, APART_Q3, DIGITS_Q3, DIGITS_Q4, EXPLANATION, EXPLANATION_WORDS, HEADING, LETTERED_Q3, LETTERED_Q4, MADE_UP_DIRECTIONS, SOUND_PAGE, pageOutside, THEIR_Q1, THEIR_Q2, THEIR_Q3, THEIR_Q4, THEIR_Q5, page, type MadeUpQuestion } from "./keys_made_up.js";
 
 const made: string[] = [];
 afterEach(() => { for (const root of made.splice(0)) rmSync(root, { recursive: true, force: true }); });
@@ -544,5 +544,39 @@ describe("the passage set before its list, and a typed mark in digits in a b (no
   it("digits in a b are no mark on a question with choices", () => {
     const p = readKeyPage(page([{ passage: null, questions: [{ ...THEIR_Q1, tip: "<b>4</b>" }] }]));
     expect(p.questions[0].mark).toBeNull();
+  });
+});
+
+describe("a direction line their page sets apart, as a passage of its own (note 0064)", () => {
+  const APART = pageOutside([
+    { before: PARAS, questions: [THEIR_Q2, THEIR_Q1] },
+    { before: APART_DIRECTIONS, questions: [APART_Q3] },
+    { before: MADE_UP_DIRECTIONS, questions: [THEIR_Q5, DIGITS_Q4] },
+  ]);
+
+  it("keys a typed question whose direction line their page sets apart: the block that matches none of our passages is joined before it", () => {
+    const root = ready(APART);
+    expect(readKeys({ root, year: YEAR, slot: SLOT }).code).toBe(0);
+    const k = keyFile(root);
+    expect(k.questions[id(3)].key).toBe("2413");
+    expect(k.questions[id(3)].matched.how).toBe("alone, their block before it joined as its direction line");
+    expect(k.questions[id(3)].matched.question.score).toBeGreaterThanOrEqual(BAR);
+    // the others as before: a question already sure alone is matched without the block
+    expect([1, 2, 4, 5].map((n) => k.questions[id(n)].key)).toEqual(["2", "2", "3", "3"]);
+    for (const n of [4, 5]) expect(k.questions[id(n)].matched.how).toBe("alone");
+  });
+
+  it("joins nothing to a question with no block before it: it stays without a key, for the same reason as before", () => {
+    const root = ready(pageOutside([{ before: PARAS, questions: [THEIR_Q2, THEIR_Q1] }, { before: null, questions: [APART_Q3, THEIR_Q5, DIGITS_Q4] }]));
+    expect(readKeys({ root, year: YEAR, slot: SLOT }).code).toBe(0);
+    const k = keyFile(root);
+    expect(k.questions[id(3)].key).toBeNull();
+    expect(k.questions[id(3)].why_none).toMatch(/weak/);
+  });
+
+  it("joins nothing from a block that matches a passage of ours surely", () => {
+    const root = ready(pageOutside([{ before: PARAS, questions: [THEIR_Q2, THEIR_Q1, APART_Q3] }, { before: MADE_UP_DIRECTIONS, questions: [THEIR_Q5, DIGITS_Q4] }]));
+    expect(readKeys({ root, year: YEAR, slot: SLOT }).code).toBe(0);
+    expect(keyFile(root).questions[id(3)].key).toBeNull();
   });
 });

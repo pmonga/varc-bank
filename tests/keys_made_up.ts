@@ -4,7 +4,7 @@
  * (tests/bank_made_up.ts), in another order, with their choices and their sentences in another order, and a made-up explanation that
  * must never come out.
  */
-import { PARAS } from "./bank_made_up.js";
+import { PARAS, Q_DIRECTION } from "./bank_made_up.js";
 
 /** The made-up explanation: words that are nowhere else, so that a test can prove none of them ever comes out. */
 export const EXPLANATION = "Zephyrine quokkas juggle obsidian marmalade beneath velvet lighthouses whenever pelicans recite algebra";
@@ -104,3 +104,7 @@ export const MADE_UP_DIRECTIONS = ["Gooseberry lanterns hum quietly over marzipa
  *  sentence's words after it), as the second site set a paper of 2019. */
 export const DIGITS_Q3: MadeUpQuestion = { ...THEIR_Q3, tip: "<b>4321</b>" };
 export const DIGITS_Q4: MadeUpQuestion = { ...THEIR_Q4, tip: "<b>1</b><br>Fishermen in the town prefer blue boats painted every spring." };
+/** Note 0064: the made-up bank's q3 as their page may set it: its direction lines taken out of the question and set apart, as a
+ *  passage of their own (`APART_DIRECTIONS`), the question holding only its numbered sentences. Every word is made up. */
+export const APART_DIRECTIONS = [Q_DIRECTION, THEIR_Q3.stem[0]];
+export const APART_Q3: MadeUpQuestion = { ...THEIR_Q3, stem: THEIR_Q3.stem.slice(1), tip: "<b>4321</b>" };
