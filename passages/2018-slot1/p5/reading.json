@@ -1,6 +1,37 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Plastic pollution, and the claim that blaming consumers hides the part of the producers.",
+  "kind_of_writing": "Argued opinion piece by a scientist, with a call to act.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Grants that plastic pollution is huge and that each of us could do more, but calls the idea that consumers are to blame a lie."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "An image of a tiny effort against a collapsing building: recycling is too small and distracts from the real fault, the making of throwaway plastic."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "The writer's standing as a scientist and the harms found: slow decay, harm to wildlife, toxins, and plastic rising up the food chain to us."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "The history: drink and tobacco firms founded a body that taught the public to tidy and recycle, which moved the blame onto the public and blocked laws on producers."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "What to do: refuse the lie; the cause is lax law and poor recycling systems, not careless people."
+    }
+  ],
+  "tone": "Indignant and persuasive, with a scientist's authority."
 }

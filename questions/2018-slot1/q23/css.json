@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which set of forces the dog-walker image says shapes adaptation.",
+  "kind": "meaning-in-context",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "Paragraph 3 makes the genes the walker and the developmental, epigenetic, ecological and cultural legacies the many dogs."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The second image in paragraph 3, of many dogs.",
+  "ways": [
+    "match the image's parts",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Extra-genetic sounds like the many dogs in one word."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Genomic and epigenetic are named in the passage."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Culture is one of the dogs."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "very near"
     }
   }
 }

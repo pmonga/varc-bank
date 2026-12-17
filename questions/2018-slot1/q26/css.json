@@ -1,19 +1,38 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the mice experiment points to.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      4
+    ],
+    "in_our_words": "Paragraph 1 says the result breaks the rule against inheriting acquired traits; paragraph 4 explains it by a mark carried in sperm."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The rule named in paragraph 1.",
+  "ways": [
+    "take the passage's frame",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It describes the result exactly."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Fear is a mental state."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Fearfulness might seem a trait of character."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "very near"
     }
   }
 }

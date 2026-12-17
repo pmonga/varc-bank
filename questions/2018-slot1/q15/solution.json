@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read the author's stance",
+      "steps": [
+        "Paragraph 1: economists long ignored psychology and now lean on happiness, driven by a push to measure feelings.",
+        "Paragraphs 3 to 6: the author says the trend is not bad in itself but is used to manage people and hide aims.",
+        "So the author would want psychology brought in with care: choice 2."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 backs closer work with brain science, which the author treats warily.",
+        "Choice 3 backs tying happiness measures to the economy, the very trend the author doubts.",
+        "Choice 4 asks economists to measure social media ads, a side case. Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The author does not call for closer work with brain science; its measuring is part of what is doubted."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Linking happiness measures to economic ones is the push the author is wary of."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The network's power over feelings is a warning, not a task for economists."
+    }
+  ],
+  "check": "Not bad in itself, but disquieting in use: that stance asks for caution, not rejection and not zeal.",
+  "sure": "sure",
   "doubt": null
 }

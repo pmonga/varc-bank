@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the author says the omission from the memorial is.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "Paragraph 2 says the plan accurately mirrors history's and memory's failure to face the war."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The start of paragraph 2.",
+  "ways": [
+    "go to the claim",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "A remedy may seem welcome."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Paragraph 2 also speaks of politics after the war."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The old gate memorial is named."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "near"
     }
   }
 }

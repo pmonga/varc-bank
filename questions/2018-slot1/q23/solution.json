@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "2",
+  "ways": [
+    {
+      "name": "match the image's parts",
+      "steps": [
+        "Paragraph 3: the walker is the genes; the many dogs are developmental factors, including epigenetics, antibodies and hormones from parents, and the ecological and cultural legacies they leave.",
+        "Choice 2 names the genes, epigenetics, developmental factors and ecological legacies: the image's parts.",
+        "Choice 2."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-figurative-language",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choices 3 and 4 list genetic and genomic as two items, which are one, and 3 adds no ecology or culture as a dog.",
+        "Choice 1 lists hormones beside extra-genetic, a part beside its whole, and drops epigenetics.",
+        "Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-context-clues"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Puts a part (hormones) beside a whole (extra-genetic) and leaves out epigenetics, the factor the image names first."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Lists the genes twice under two names and leaves out ecology and culture."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Lists the genes twice under two names and leaves out developmental factors."
+    }
+  ],
+  "check": "Read the image item by item; only choice 2 maps the walker and each named kind of dog.",
+  "sure": "not sure",
+  "doubt": "Rival choice 1: it too names the genes with ecological and hormone legacies, and adds extra-genetic forces, so it also covers the many dogs. Against it: hormones are one item in the paragraph's list of developmental factors, and extra-genetic is the umbrella that already holds ecology and hormones, so 1 mixes a whole with its parts and leaves out epigenetics, which the paragraph names first; choice 2 uses the paragraph's own heads: genes, epigenetics, developmental factors, ecological legacies."
 }

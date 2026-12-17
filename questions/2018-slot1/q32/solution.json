@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "check each harm in paragraph 3",
+      "steps": [
+        "Turn the stem: find the harm not listed.",
+        "Paragraph 3 lists slow decay, tangling and swallowing by wildlife, toxins in water, smells that lure, and plastic in our seafood.",
+        "Air pollution from recycling is not there: choice 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "tick off the three listed",
+      "steps": [
+        "Choice 2: toxins in water and plastic in seafood.",
+        "Choice 3: animals swallow it.",
+        "Choice 4: it breaks down slowly if at all. Left: choice 1."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 3 names toxic chemicals in water and plastic in seafood."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 3 names harm to wildlife from eating plastic."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 3 names slow or no breakdown."
+    }
+  ],
+  "check": "Nothing about air or about recycling's own harm appears in the list of harms.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
-  "doubt": null
+  "answer": "3",
+  "ways": [
+    {
+      "name": "go to the turn",
+      "steps": [
+        "Paragraph 5 joins the growing science and the closer technologies to one trend: happiness measures now used to change and discipline people.",
+        "Paragraphs 3 and 4 give the cases: work devices track stress for output; a network sways feelings.",
+        "Choice 3: choice 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 is a benefit the author does not credit to them.",
+        "Choice 2 says depression is past; the author says the opposite of a cure.",
+        "Choice 4 is close, but the passage ties the personal burden to a wider view, not to these tools most of all. Choice 3 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Devices are said to track stress for the employer's ends, not to help people notice it."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Nothing says depression is gone."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 6's personal project is tied to the wider shift and to the 1970s view, not to the tools in particular."
+    }
+  ],
+  "check": "Paragraph 5 names technology and discipline in one sentence; that is the closest tie the passage makes.",
+  "sure": "not sure",
+  "doubt": "Rival choice 4: paragraph 6 says happiness has become each person's own project, and it follows straight from the trend that devices are part of. Against it: paragraph 6 ties that personal burden as much to the view of depression held since the 1970s; paragraph 5 is the one that ties the closer technologies to their use, which is to shape and discipline people, and the workplace devices of paragraph 3 track staff to raise output. A careful reader may take 4 as the deeper result."
 }

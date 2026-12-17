@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "check the debt",
+      "steps": [
+        "Turn the stem: find the outcome the author does not list.",
+        "Paragraph 4: India ended the war as one of Britain's largest creditors, a reversal of the old order.",
+        "So a large debt India owed Britain is the reverse of what is said: choice 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "tick off the three listed",
+      "steps": [
+        "Choice 1: paragraph 3 says India's role as a base drew the United States' interest.",
+        "Choice 3: paragraph 4 names the Bengal famine among the human costs.",
+        "Choice 4: paragraph 4 says the war played a key part in independence and partition. Left: choice 2."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 3 gives the United States' new interest in India as a result of its wartime role."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 4 names the famine and wartime want."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 4 opens on the war's part in independence and partition."
+    }
+  ],
+  "check": "India was owed, not owing: the passage reverses choice 2.",
+  "sure": "sure",
   "doubt": null
 }

@@ -1,8 +1,53 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "go to the reasons",
+      "steps": [
+        "Paragraph 2 gives the reasons: the war is seen as background to independence, and after partition both states needed new founding stories to justify themselves.",
+        "That is a focus on building a new national identity, apart from the colonial past.",
+        "Choice 2: choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 speaks of wanting to forget the cost; the passage gives no such wish.",
+        "Choice 3 says India's part is seen as small; the passage says the war is seen as background to independence, not as an allied effort.",
+        "Choice 4 blames the war for partition; no one is said to blame it. Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "No wish to forget the toll is given as a reason."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The neglect is put down to the independence story, not to a view of the war as the allies' effort."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The passage links the war to partition but never says India blames it."
+    }
+  ],
+  "check": "Paragraph 2's new states needing their own stories is choice 2 in other words.",
+  "sure": "sure",
   "doubt": null
 }

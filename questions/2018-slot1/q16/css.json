@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What, in the author's view, wearable devices and social media most add to.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 5 says as the tools grow more intimate, happiness measures serve to shape and discipline individuals."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Paragraph 5, which names the trend.",
+  "ways": [
+    "go to the turn",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The devices do track stress."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Depression is named."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It quotes the passage's own phrase for the result."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4",
+      "closeness": "very near"
     }
   }
 }

@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What kind of phrase the paragraph 4 image of torn social fabric is.",
+  "kind": "meaning-in-context",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "Paragraph 4 says human acts have worn away herd society, then lists the results."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The image of cloth at the start of paragraph 4.",
+  "ways": [
+    "read the image",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The passage presents the claim as shown, so it may seem simply accurate."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The researcher's view could seem pushed."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The word fragility echoes the tone."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

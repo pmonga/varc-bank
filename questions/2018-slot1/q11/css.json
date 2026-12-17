@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the image of mood music in paragraph 2 says about how the war is seen.",
+  "kind": "meaning-in-context",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "Paragraph 2 places the war as mere mood in the drama of independence and partition."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The image in paragraph 2's second sentence.",
+  "ways": [
+    "read the image",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The rivalry is named in the same paragraph."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Colonial rule is part of the history."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The toll is part of the passage."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "far"
     }
   }
 }

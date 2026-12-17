@@ -1,8 +1,58 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "build by links, find the off-topic one",
+      "steps": [
+        "1 states the general idea that putting things off blocks acting on intent; 3 turns, with a however, to doubt that it alone explains delay in immunising.",
+        "2 says such endless delay would need people to keep fooling themselves; 5 spells out the two things they must believe.",
+        "4 is about cost putting people off, a different cause the others do not touch: 4 is the odd one."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "test each as the odd one",
+      "steps": [
+        "Drop 1 and 3's however has nothing to turn from; drop 3 and the doubt that 2 and 5 support is gone.",
+        "Drop 2 and 5's not only has no claim to expand; drop 5 and 2's self-deceit is left unexplained.",
+        "Drop 4 and nothing is lost: 4 goes."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "3's however needs this general idea before it."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It gives the condition that 5 spells out."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It is the turn the paragraph argues."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It explains what self-deceit would take."
+    }
+  ],
+  "check": "The kept four argue one point about delay and self-deceit; 4 brings in cost, outside it.",
+  "sure": "sure",
   "doubt": null
 }

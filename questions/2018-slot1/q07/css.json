@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which claim the passage does not make.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 4 says calves now have younger, untried mothers; nowhere are mothers said to adapt."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Paragraph 4, on mothers.",
+  "ways": [
+    "find the claim not made",
+    "tick off the three made"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The likeness to humans is only drawn in a later paragraph."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It may seem too obvious to be the claim."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Its likeness to people might seem overstated."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "some paragraphs",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

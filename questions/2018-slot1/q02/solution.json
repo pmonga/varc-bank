@@ -1,8 +1,51 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4213",
+  "ways": [
+    {
+      "name": "follow the story in time",
+      "steps": [
+        "Opener: sentence 4 starts the story with the first sign, a lump on a named woman's finger; every other sentence needs something before it.",
+        "4 then 2: the it of 2, which nobody could name, is the lump of 4, and the viola player is the woman of 4.",
+        "2 then 1: an eventual diagnosis follows the time when neither she nor her doctor knew what it was.",
+        "1 then 3: the cancer coming back, marked by then, needs the treatment and the seeming cure of 1 before it. Order 4213."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "test the one-move rivals",
+      "steps": [
+        "Any order that opens on 2 (2134, 2143, 2413) leaves its it pointing at nothing.",
+        "Opening on 1 (1423) gives a final diagnosis before any puzzle; opening on 3 (3421) has the illness return before it came.",
+        "Keeping 4 first: 4123 puts the diagnosis before the doubt; 4132 puts the doubt after the spread; 4231 and 4321 have it come back before any treatment. All nine fail; 4213 stands."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4231",
+      "why_wrong": "The return of the illness comes before the diagnosis and treatment it needs."
+    },
+    {
+      "choice": "4123",
+      "why_wrong": "The final diagnosis comes before the doubt that eventual answers."
+    }
+  ],
+  "check": "Read in order: first sign, nobody knows, diagnosis and cure, then it returns; each step needs the one before.",
+  "sure": "sure",
   "doubt": null
 }

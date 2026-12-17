@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "go to the city",
+      "steps": [
+        "Paragraph 4: the city has vowed to be the happiest and keeps devising more elaborate, intrusive ways to collect well-being data, even cameras reading faces.",
+        "Choice 2 says it devises refined means to watch its people's states of mind: choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 joins it to the social network, which the passage names apart.",
+        "Choice 3 says it is on its way to the goal; the passage gives only the pledge.",
+        "Choice 4 brings in rewards for firms, never mentioned. Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The network's case is separate; no tie to the city is given."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Only a pledge is given, not progress."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "No incentives to firms are mentioned."
+    }
+  ],
+  "check": "Paragraph 4 gives the city only its pledge and its means of collecting data; choice 2 is the latter.",
+  "sure": "sure",
   "doubt": null
 }

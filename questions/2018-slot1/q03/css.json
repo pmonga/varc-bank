@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which summary best holds the author's point.",
+  "kind": "summary",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The first two sentences: a simple method that copies natural twinning; the rest explains natural twinning."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The second sentence, which says the method copies nature.",
+  "ways": [
+    "hold the two claims",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It is nearly the same as the answer and names the split."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It keeps the low-tech claim."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It sounds like the text's likeness to nature, stated strongly."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "2",
+      "closeness": "very near"
     }
   }
 }

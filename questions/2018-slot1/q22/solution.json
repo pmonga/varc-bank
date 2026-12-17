@@ -1,8 +1,58 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "1",
+  "ways": [
+    {
+      "name": "build by links, find the clash",
+      "steps": [
+        "3 opens: displacement in this region is worth study for its nature.",
+        "2 names the cause, rivers shifting and eating banks; 4 says such slow displacement goes unseen; 5 says a fast one would have made people see its human cost.",
+        "1 draws a conclusion that it is not significant, which clashes with the paragraph's point that it is unseen, not small: 1 is the odd one."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test each as the odd one",
+      "steps": [
+        "Drop 3 and there is no frame; drop 2 and 4's erosion has no source; drop 4 and 5's contrast with slow loss has no ground.",
+        "Drop 5 and 4's point loses its sharpest case, but nothing breaks so badly as 1's clash.",
+        "1 has a thus with no premise that it is small: it goes."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "It gives the cause that 4 builds on."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It frames the paragraph as a case worth study."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It makes the central point: slow loss stays unseen."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It sets fast against slow loss to show what the slowness hides."
+    }
+  ],
+  "check": "The kept four say this loss is real but hidden; 1 says it is minor, which none of them claims.",
+  "sure": "sure",
   "doubt": null
 }

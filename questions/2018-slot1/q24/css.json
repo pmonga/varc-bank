@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Which choice best states the author's argument.",
+  "kind": "main-idea",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 2 sets the dominant view against new evidence; paragraphs 4 and 5 give the other kinds of inheritance."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The yet in paragraph 2.",
+  "ways": [
+    "name what the whole builds to",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The biologist's book is named."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The passage describes the synthesis at length."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Mendel is named."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

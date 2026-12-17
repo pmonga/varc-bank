@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The overall argument of the passage.",
+  "kind": "main-idea",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      2,
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 2 sets the trauma claim against the usual causes; paragraphs 4 and 5 give how and the evidence."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The turn in paragraph 2 from the usual causes to the researcher's claim.",
+  "ways": [
+    "name what the whole builds to",
+    "strike out the parts"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is a striking closing claim."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is the passage's opening point."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It joins the social nature of herds to people."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

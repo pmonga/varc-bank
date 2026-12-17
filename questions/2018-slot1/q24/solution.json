@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "name what the whole builds to",
+      "steps": [
+        "Paragraph 2: the dominant view says selection and gene inheritance fully explain adaptation; new evidence says evolution is more complex.",
+        "Paragraphs 4 and 5 add epigenetic, cultural and parental inheritance.",
+        "So selection alone cannot fully explain evolution: choice 2."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 ranks the biologist above Darwin and Mendel; his image is said to need revising.",
+        "Choice 3 is the received view the author argues against.",
+        "Choice 4 says Mendel is undervalued; the passage does not say so. Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The biologist's image is revised, not ranked above the others."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The synthesis of the two is the dominant view the author says is incomplete."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Mendel's genes are part of the view said to be incomplete, not undervalued."
+    }
+  ],
+  "check": "Every paragraph adds a kind of inheritance beyond selection and genes: the dominant view is incomplete.",
+  "sure": "sure",
   "doubt": null
 }

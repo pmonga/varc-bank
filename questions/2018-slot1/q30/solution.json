@@ -1,8 +1,52 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read the author's verdict",
+      "steps": [
+        "Paragraph 4: the body's work looks kind but hides the producers' part, shifts blame to the public, and fought laws on producers.",
+        "So the author sees it as a sham that turned eyes away from firms: choice 2."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-read-tone"
+      ],
+      "knowledge": [
+        "K-tone-words",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 1 praises it as a fine joint effort; the author condemns it.",
+        "Choice 3 says it made producers aware; it shielded them.",
+        "Choice 4 gives a wrong reason for the label: kind on its face, but labelled for hiding the firms' part. Choice 2 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Praise the author does not give."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It spared producers, the reverse."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Its kindness is only on the surface; it is called a front for its misdirection, not for good intent."
+    }
+  ],
+  "check": "Paragraph 4's misdirection and blame-shifting are what sham means here.",
+  "sure": "sure",
   "doubt": null
 }

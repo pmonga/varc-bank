@@ -1,19 +1,39 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the author would like economists to do.",
+  "kind": "inference",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1,
+      3,
+      5
+    ],
+    "in_our_words": "Paragraph 3 says the trend is not sinister in itself but its use is troubling; paragraph 5 says the measures are now used on individuals."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The two-sided stance at the start of paragraph 3.",
+  "ways": [
+    "read the author's stance",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Brain science is named in paragraph 1."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Paragraph 5 recalls happiness measures set against output figures."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The social network's case is vivid."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "whole passage",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

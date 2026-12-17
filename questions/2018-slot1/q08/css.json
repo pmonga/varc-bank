@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "Why the researcher calls the change violence.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "In paragraph 1 she says she uses the word for the intent behind it, on both sides."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Her own gloss on the word in paragraph 1.",
+  "ways": [
+    "go to her reason",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Violence suggests killing."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is the change she describes."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It is true by the passage."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 3,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "1",
+      "closeness": "near"
     }
   }
 }

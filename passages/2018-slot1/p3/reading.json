@@ -1,6 +1,43 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "The rise of measuring happiness, and how it has turned from a tool for changing society into one for managing people.",
+  "kind_of_writing": "Critical essay on economics, technology and society.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Economists once ignored psychology; now happiness is tied to the economy and to business, driven by efforts to measure feelings, with brain science and wearable devices as cases."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Happiness is no longer a matter for philosophy but something tracked through behaviour, online use and the body."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "The trend is not wicked in itself, but those behind it hide their aims behind claims of care; at work, devices track stress to raise output."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "More cases of intrusion: a city's plans to watch faces, a firm that reads moods from calls, a social network that showed it could shift feelings."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "The turn named: happiness measures once served to reform society against the cult of output, and now serve to shape and discipline each person."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "The cost: happiness made each person's own job, depression seen as a fault within since the 1970s, more blame and failure felt; a fairer society would do better than chasing one passing feeling."
+    }
+  ],
+  "tone": "Wary and critical, measured rather than alarmed."
 }

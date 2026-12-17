@@ -1,19 +1,37 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "What the author says of the Gulf city.",
+  "kind": "fact-stated",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "Paragraph 4 says the city pledged to be happiest and is devising intrusive ways to gather well-being data."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "The city's name in paragraph 4.",
+  "ways": [
+    "go to the city",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The network is in the same paragraph."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It echoes the pledge."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Worker welfare is in paragraph 3."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 2,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "3",
+      "closeness": "near"
     }
   }
 }

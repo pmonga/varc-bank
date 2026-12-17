@@ -1,19 +1,33 @@
 {
-  "asks": null,
-  "kind": null,
+  "asks": "The order of four sentences that tell a short story.",
+  "kind": "order-sentences",
   "rests_on": {
-    "paragraphs": [],
-    "in_our_words": null
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "A story in time: a lump, a puzzle, a diagnosis and treatment, a relapse; pointing words and time words tie each step."
   },
-  "entry_point": null,
-  "ways": [],
-  "traps": [],
+  "entry_point": "Sentence 4, the only one that can start the story.",
+  "ways": [
+    "follow the story in time",
+    "test the one-move rivals"
+  ],
+  "traps": [
+    {
+      "choice": "4123",
+      "why_tempting": "Diagnosis may seem to follow at once from the first sign."
+    },
+    {
+      "choice": "4231",
+      "why_tempting": "The relapse might be read as part of not knowing."
+    }
+  ],
   "measures": {
-    "steps": null,
-    "reading_needed": null,
+    "steps": 4,
+    "reading_needed": "one paragraph",
     "best_wrong": {
-      "choice": null,
-      "closeness": null
+      "choice": "4123",
+      "closeness": "near"
     }
   }
 }

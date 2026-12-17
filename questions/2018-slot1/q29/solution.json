@@ -1,8 +1,54 @@
 {
-  "answer": null,
-  "ways": [],
-  "wrong": [],
-  "check": null,
-  "sure": null,
+  "answer": "4",
+  "ways": [
+    {
+      "name": "take the frame and its fault",
+      "steps": [
+        "The text picks one approach to how knowledge is made: the professions view, which looks at how knowledge becomes institutional.",
+        "It then faults it: it limits making knowledge to a chosen few in universities and colleges, and sees power as shutting others out.",
+        "Choice 4 holds both the aim and the fault: choice 4."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out by faults",
+      "steps": [
+        "Choice 2 is only the opening line, the setting, not the point.",
+        "Choice 1 says the approach builds institutions; the text says it studies them.",
+        "Choice 3 claims it is among the most used, which the text does not say. Choice 4 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Turns an approach that studies institutions into one that founds them."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Just the opening sentence; it misses the approach and its fault."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Overstates: the text says the approach informed earlier work, not that it is among the most relied upon."
+    }
+  ],
+  "check": "The text spends most of its length on the professions view's focus and its narrowing; only choice 4 holds both.",
+  "sure": "sure",
   "doubt": null
 }

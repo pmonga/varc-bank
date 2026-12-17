@@ -1,6 +1,43 @@
 {
-  "subject": null,
-  "kind_of_writing": null,
-  "run": [],
-  "tone": null
+  "subject": "Why elephants have turned aggressive: a psychologist's case that broken herd life has left them traumatised.",
+  "kind_of_writing": "Popular science report, built on one researcher's claims and her quoted words.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Sets the problem: the bond between people and elephants has turned hostile, and the researcher explains why she calls it violence: both sides act with intent."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Gives the usual causes (young males' hormones, fights over land) and then her rival claim: long poaching, culling and lost habitat have wrecked elephant society, a trauma of the whole species."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Shows what that society was: young raised by many related females, ties kept for life, set stages for young females and males."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Says how human acts have torn that web: young and untried mothers, orphans growing up without elders, harm to brain and behaviour."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Answers the charge of reading human traits into animals: the evidence shows trauma signs like those of people."
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "Closes on her claim that elephant and human brains and growth are much alike, so their suffering is alike."
+    }
+  ],
+  "tone": "Sympathetic and explanatory; it lays out the researcher's view and leans toward accepting it."
 }
