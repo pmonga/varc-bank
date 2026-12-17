@@ -1,0 +1,55 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "go to the list of groups",
+      "steps": [
+        "The second paragraph lists who pushed tea besides traders: the anti-drink movement, industrialists after free trade, factory owners, missionaries.",
+        "Choices 1, 3 and 4 match the industrialists, the anti-drink movement and the factory owners.",
+        "Drinkers asking for more kinds of tea are nowhere: choice 2."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the ones named",
+      "steps": [
+        "Free trade wanted by manufacturers: named.",
+        "Tea in place of alcohol: named.",
+        "Sober workers: named.",
+        "Product variety: not named; it is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Industrialists argued for free trade in tea to open markets for their cloth."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The temperance movement put tea forward as a drink that cheers without making one drunk."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Factory owners backed tea for the sake of sober workers."
+    }
+  ],
+  "check": "Every group in the second paragraph matches a wrong choice; no group of drinkers appears anywhere.",
+  "sure": "sure",
+  "doubt": null
+}

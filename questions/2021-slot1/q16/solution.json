@@ -1,0 +1,60 @@
+{
+  "answer": "5",
+  "ways": [
+    {
+      "name": "build the paragraph the links allow",
+      "steps": [
+        "1 opens on fake journals as a dark side of research.",
+        "4's they are those journals and their claims; 3's thus sums up those claims: they look like real journals.",
+        "2's but in truth turns from look to fact: pay and you are printed.",
+        "1, 4, 3, 2 is whole; 5 is left out."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test each sentence for a place",
+      "steps": [
+        "5 opens with but, and turns to the victims across the world.",
+        "No sentence sets up a contrast it could answer: 2 already holds the only turn from look to truth.",
+        "Its world scale also sits ill with 1's stress on one country.",
+        "So 5 is the odd one."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It opens the paragraph by naming the topic the others need."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It turns from how the journals look to what they are, the paragraph's point."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Its thus sums up the claims of 4 and leads to the turn in 2."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Its they points back to the journals of 1 and lists their claims."
+    }
+  ],
+  "check": "Read 1, 4, 3, 2: topic, claims, the look they give, the truth beneath; no pointer is left without its noun.",
+  "sure": "sure",
+  "doubt": null
+}

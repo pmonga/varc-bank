@@ -1,0 +1,30 @@
+{
+  "id": "2021-s1-q03",
+  "year": 2021,
+  "slot": 1,
+  "number": 3,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "On the basis of the passage, which one of the following worldviews can be inferred to be closest to that of the Classic Maya?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "A tribe that perceives its hunting weapons as sacred person-artefacts because of their significance to its survival."
+    },
+    {
+      "id": "2",
+      "text": "A tribe that perceives plants as person-plants because they form an ecosystem and are marked by needs of nutrition."
+    },
+    {
+      "id": "3",
+      "text": "A futuristic society that perceives robots to be persons as well as robots because of their similarity to humans."
+    },
+    {
+      "id": "4",
+      "text": "A tribe that perceives its utensils as person-utensils in light of their functionality and bodily needs."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s1-p1",
+  "from": "past_papers/read/cracku/2021/slot1/varc/q003.json"
+}

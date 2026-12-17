@@ -1,0 +1,30 @@
+{
+  "id": "2021-s1-q11",
+  "year": 2021,
+  "slot": 1,
+  "number": 11,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Following from the passage, which one of the following may be seen as a characteristic of a utopian society?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "A society without any laws to restrain one’s individuality."
+    },
+    {
+      "id": "2",
+      "text": "A society where public power is earned through merit rather than through privilege."
+    },
+    {
+      "id": "3",
+      "text": "Institutional surveillance of every individual to ensure his/her security and welfare."
+    },
+    {
+      "id": "4",
+      "text": "The regulation of homogeneity through promoting competitive heterogeneity."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s1-p3",
+  "from": "past_papers/read/cracku/2021/slot1/varc/q011.json"
+}

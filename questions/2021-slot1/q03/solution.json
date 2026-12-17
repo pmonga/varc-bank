@@ -1,0 +1,55 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "list the marks of the Maya view, then match",
+      "steps": [
+        "Marks: a non-human can be a person; personhood comes from bodily needs and a part in shared life; it is not drawn from use to humans; the thing stays what it is too.",
+        "Choice 2 has plants as persons and plants at once, made so by a need of the body and by belonging to a living community.",
+        "The other choices ground personhood in use to people or likeness to people."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out the human-centred grounds",
+      "steps": [
+        "Choice 1 grounds it in what the weapons do for the tribe's survival: a tie to humans.",
+        "Choice 3 grounds it in likeness to humans, which would make humans the measure.",
+        "Choice 4 joins bodily needs to functionality, and usefulness is not what made a person.",
+        "Choice 2 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Personhood here comes from value to human survival, the very tie to people the passage denies."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Likeness to humans as the ground puts humans at the centre, against the levelling view."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It mixes in function as a ground; for the Maya a thing kept its function but was not a person because of it."
+    }
+  ],
+  "check": "Run choice 2 through both halves of the second paragraph: a need of its own (nutrition) and a part in a community (the ecosystem); and it keeps its plant nature, as the third paragraph asks.",
+  "sure": "sure",
+  "doubt": null
+}

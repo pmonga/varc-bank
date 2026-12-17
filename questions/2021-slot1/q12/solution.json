@@ -1,0 +1,55 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "turn the stem, then test each against its line",
+      "steps": [
+        "All are made in the passage except one: look for the one that twists its line.",
+        "The first paragraph says that, given plenty and safety, the curbs would not have seemed too unfair to people of More's day.",
+        "Choice 1 says people did not need the curbs, which is not what the passage says: choice 1."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "tick off the three that are made",
+      "steps": [
+        "Choice 2: the many real communities of consent in the third paragraph.",
+        "Choice 3: the tradition where wrongdoing is near impossible in the second.",
+        "Choice 4: unity at the cost of the individual, the model of early modern utopias, in the second.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The third paragraph points to many communities where harmony comes by consent, not force."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The second paragraph says the later tradition often shows societies where vice is nearly impossible."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The second paragraph says unity and sameness prevail at the price of individuality, the dominant early modern model."
+    }
+  ],
+  "check": "Read choice 1 against the first paragraph: the passage says the curbs would have seemed bearable, not that they were unneeded; the cause and effect are twisted.",
+  "sure": "sure",
+  "doubt": null
+}

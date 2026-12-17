@@ -1,0 +1,56 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "say what levelling needs, then test each",
+      "steps": [
+        "The levelling view holds that humans are not higher persons; personhood does not depend on people.",
+        "A fact undermines it if it ranks persons by closeness to humans, or makes human form the measure.",
+        "Choice 4 gives humans plant features, blurring the line from the human side; it ranks nothing above anything."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "turn the stem, then strike out",
+      "steps": [
+        "The stem asks for the one fact that leaves the view whole; three facts will weaken it.",
+        "Choice 1 ranks animals near humans higher: weakens.",
+        "Choice 2 shuts whole kinds of beings out of personhood: weakens.",
+        "Choice 3 casts objects only in human shape, making humans the pattern: weakens.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Fuller personhood for creatures that live near people makes closeness to humans the measure, which weakens the levelling view."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Denying personhood to rivers and animals narrows the circle of persons and so weakens the view that many kinds share it."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Showing objects only in human form makes the human the pattern of a person, against the levelling view."
+    }
+  ],
+  "check": "The first paragraph's levelling claim is that humans are one kind of person among many; human healers drawn with plant traits keep that and add to the porous boundaries of the third paragraph.",
+  "sure": "sure",
+  "doubt": null
+}

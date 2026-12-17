@@ -1,0 +1,30 @@
+{
+  "id": "2021-s1-q07",
+  "year": 2021,
+  "slot": 1,
+  "number": 7,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Today, “conflat[ing] consumption with virtue” can be seen in the marketing of:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "sustainably farmed foods."
+    },
+    {
+      "id": "2",
+      "text": "natural health supplements."
+    },
+    {
+      "id": "3",
+      "text": "travel to pristine destinations."
+    },
+    {
+      "id": "4",
+      "text": "ergonomically designed products."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s1-p2",
+  "from": "past_papers/read/cracku/2021/slot1/varc/q007.json"
+}

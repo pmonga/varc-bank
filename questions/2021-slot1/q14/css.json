@@ -1,0 +1,39 @@
+{
+  "asks": "Which statement cannot be drawn from the passage.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "Each paragraph grounds one of the three; no part says utopias are made of imagined people in imagined worlds."
+  },
+  "entry_point": "Turn the stem around and look for the claim that brings something new in.",
+  "ways": [
+    "turn the stem, then find the claim with no ground",
+    "tick off the three with a ground"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It is hedged in the passage and stated flat here, so it seems too strong."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "One person's utopia is another's dystopia is not said in so many words."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Cultural homogeneity is more than the passage says of outlook and look."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "very near"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "list the passage's marks of utopia, then match",
+      "steps": [
+        "The passage gives utopia: constant openness to view, less privacy, many curbs, all for safety.",
+        "Watching every person for their safety and welfare is that openness to view in an institution's hands.",
+        "Choice 3."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out what the passage reverses",
+      "steps": [
+        "No laws: utopia is full of rules.",
+        "Power earned by merit: the desire for public power is curbed.",
+        "Promoting competition and difference: utopia prizes sameness and curbs rivalry.",
+        "Surveillance for security is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Utopia as described is bound by many rules and curbs, not free of laws."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The passage says the wish for public power is curbed; it says nothing of merit."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Utopia curbs rivalry and keeps people alike; it does not foster competing difference."
+    }
+  ],
+  "check": "The first paragraph's security at the cost of privacy and its constant openness to view is what choice 3 describes.",
+  "sure": "sure",
+  "doubt": null
+}

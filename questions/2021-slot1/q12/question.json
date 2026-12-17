@@ -1,0 +1,30 @@
+{
+  "id": "2021-s1-q12",
+  "year": 2021,
+  "slot": 1,
+  "number": 12,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following arguments are made in the passage EXCEPT that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "in More’s time, there was plenty and security, so people did not need restraints that could appear unreasonable."
+    },
+    {
+      "id": "2",
+      "text": "there have been thousands of communities where homogeneity and stability have been achieved through choice, rather than by force."
+    },
+    {
+      "id": "3",
+      "text": "the tradition of utopian literature has often shown societies in which it would be nearly impossible for anyone to be sinful or criminal."
+    },
+    {
+      "id": "4",
+      "text": "in early modern utopianism, the stability of utopian societies was seen to be achieved only with individuals surrendering their sense of self."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s1-p3",
+  "from": "past_papers/read/cracku/2021/slot1/varc/q012.json"
+}

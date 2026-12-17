@@ -1,0 +1,38 @@
+{
+  "asks": "Which view the reviewer is least likely to back.",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      5
+    ],
+    "in_our_words": "Wartime tea as patriotic in the second paragraph; tea offered as friendship in many lands in the last."
+  },
+  "entry_point": "Turn the stem into a search for the one claim the review never grounds.",
+  "ways": [
+    "turn the stem, then find the one with no ground",
+    "tick off each choice against the text"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Worldwide sounds too broad, so it seems unsupported."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It sounds like praise beyond a book review's remit."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Duty is stronger than activity, so it looks like an overstatement."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

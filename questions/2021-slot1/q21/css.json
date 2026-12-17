@@ -1,0 +1,38 @@
+{
+  "asks": "Which fact would best add to the passage's findings.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      5
+    ],
+    "in_our_words": "Cuttlefish waited for their favourite food, longer and longer, while living solitary lives."
+  },
+  "entry_point": "State the finding first; then test each choice for agreement, not for interest.",
+  "ways": [
+    "say the findings, then find the fit",
+    "strike out what clashes"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It speaks of the foods in the test."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Social living is linked in the passage to self-control, so it seems to round off the finding."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Shapes are central to the test."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

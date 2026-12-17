@@ -1,0 +1,39 @@
+{
+  "asks": "Which run of four words follows the passage's argument in order.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "Utopia and its price, the tradition of sameness, and the closing appeal to communities joined by consent."
+  },
+  "entry_point": "Name the key idea of each paragraph in turn, and look hard at where the passage ends.",
+  "ways": [
+    "name each paragraph's key idea, in order",
+    "test each choice's order and its last word"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "All four words appear in the passage."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It ties the passage's stress on safety to the dystopia it fears."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It begins and ends with terms from the passage's first and last paragraphs."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

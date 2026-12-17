@@ -1,0 +1,30 @@
+{
+  "id": "2021-s1-q01",
+  "year": 2021,
+  "slot": 1,
+  "number": 1,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following, if true about the Classic Maya, would invalidate the purpose of the iPhone example in the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The clay incense burner with spiky appliques was categorised only as a person and not as a tree by the Classic Maya."
+    },
+    {
+      "id": "2",
+      "text": "Unlike modern societies equipped with mobile phones, the Classic Maya did not have any communicating objects."
+    },
+    {
+      "id": "3",
+      "text": "Classic Maya songs represent both humans and non-living objects as characters, talking and interacting with each other."
+    },
+    {
+      "id": "4",
+      "text": "The personhood of the incense burner and the stone chopper was a function of their usefulness to humans."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s1-p1",
+  "from": "past_papers/read/cracku/2021/slot1/varc/q001.json"
+}

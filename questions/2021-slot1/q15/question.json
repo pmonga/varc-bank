@@ -1,0 +1,30 @@
+{
+  "id": "2021-s1-q15",
+  "year": 2021,
+  "slot": 1,
+  "number": 15,
+  "answer_form": "typed",
+  "direction": null,
+  "text": "The four sentences (labelled 1, 2, 3, 4) below, when properly sequenced would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n1. In the central nervous systems of other animal species, such a comprehensive regeneration of neurons has not yet been proven beyond doubt.\n2. Biologists from the University of Bayreuth have discovered a uniquely rapid form of regeneration in injured neurons and their function in the central nervous system of zebrafish.\n3. They studied the Mauthner cells, which are solely responsible for the escape behaviour of the fish, and previously regarded as incapable of regeneration.\n4. However, their ability to regenerate crucially depends on the location of the injury.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "In the central nervous systems of other animal species, such a comprehensive regeneration of neurons has not yet been proven beyond doubt."
+    },
+    {
+      "number": 2,
+      "text": "Biologists from the University of Bayreuth have discovered a uniquely rapid form of regeneration in injured neurons and their function in the central nervous system of zebrafish."
+    },
+    {
+      "number": 3,
+      "text": "They studied the Mauthner cells, which are solely responsible for the escape behaviour of the fish, and previously regarded as incapable of regeneration."
+    },
+    {
+      "number": 4,
+      "text": "However, their ability to regenerate crucially depends on the location of the injury."
+    }
+  ],
+  "passage": null,
+  "from": "past_papers/read/cracku/2021/slot1/varc/q015.json"
+}

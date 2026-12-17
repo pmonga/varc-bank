@@ -1,0 +1,55 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "read the example in its place",
+      "steps": [
+        "The third paragraph has said an entity can be a person and still be its kind of object, made of its material.",
+        "The burner is a person and a clay object, and also a tree: a third category held at once with the other two.",
+        "The tree category sits with person and object in the same way they sit together, all at the same time, none cancelling another: choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out the choices the paragraph does not allow",
+      "steps": [
+        "Choice 2 calls it an exception, but it extends the nonbinary view rather than breaking it.",
+        "Choice 4 brings in divine and profane, which the paragraph never sets against each other.",
+        "Choice 3 needs the tree to relate to the other two in some other way; nothing says so.",
+        "Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The example widens the nonbinary view; it is not an exception to it."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Nothing in the paragraph makes the tree relate to person and object differently from how they relate to each other."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The sacred tree is a detail of decoration; the passage sets up no line between divine and profane."
+    }
+  ],
+  "check": "The paragraph ends by asking us to accept blurred boundaries; a third category held alongside the first two, in the same way, is what more blurring means.",
+  "sure": "sure",
+  "doubt": null
+}

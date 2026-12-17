@@ -1,0 +1,55 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "turn the stem, then find the one with no ground",
+      "steps": [
+        "Least likely to support: find the claim the reviewer gives no ground for.",
+        "Tea as a ritual across the world and as a builder of friendship come from the last paragraph; tea as a patriotic service comes from the second.",
+        "When tea became Britain's leading drink is never said: choice 3."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "tick off each choice against the text",
+      "steps": [
+        "Choice 1: tea offered in many lands: supported.",
+        "Choice 2: each offer was of friendship and respect: supported.",
+        "Choice 4: wartime tea as a patriotic act: supported.",
+        "Choice 3 has no line behind it."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The reviewer's tea in four very different places shows a ritual found across the world."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "The reviewer says each offer of tea was really friendship and community."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "In the war tea service was presented as patriotic."
+    }
+  ],
+  "check": "A search of the review for a date or a rank of tea in Britain finds none; the other three each rest on a paragraph.",
+  "sure": "sure",
+  "doubt": null
+}

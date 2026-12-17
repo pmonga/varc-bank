@@ -1,0 +1,55 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "say the core, then match",
+      "steps": [
+        "The core: poor countries, once known for cheap labour, now innovate in business models, driven by ambition and fear, climbing the value chain and going global.",
+        "Choice 1 holds the change from cheap labour, new business models, climbing the chain and going global.",
+        "Choice 1."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out what adds or narrows",
+      "steps": [
+        "Choice 2 says they compete with the countries they once supplied, which is not said.",
+        "Choice 3 keeps them to home markets, while they go global.",
+        "Choice 4 makes the change worldwide and centres the rich countries.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Competing with the countries they once supplied with labour is an addition; and it drops going global."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It keeps the aim to staying competitive at home, while the passage stresses going global."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It shifts the focus to rich countries being challenged and to change everywhere."
+    }
+  ],
+  "check": "Each part of choice 1 has its sentence in the passage; fear of rivals is fairly called competition.",
+  "sure": "sure",
+  "doubt": null
+}

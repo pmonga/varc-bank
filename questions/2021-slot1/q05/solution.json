@@ -1,0 +1,51 @@
+{
+  "answer": "4312",
+  "ways": [
+    {
+      "name": "opener, then the chain of pointers",
+      "steps": [
+        "4 opens: it names the work's two poles and defines them; nothing before it is needed.",
+        "3 begins from that polarity and draws that the work lies between text and its realisation.",
+        "1 explains why the work is more than the text: the text lives only when a reader realises it.",
+        "2 closes: the meeting of text and reader makes the work, and is neither one alone: 4312."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "fix the pair, then place the rest",
+      "steps": [
+        "3 points back to a polarity, which only 4 sets up: 4 then 3.",
+        "1 and 2 both speak of the reader's disposition; 1 brings it in, 2 sums it up as a meeting.",
+        "A summing sentence comes last: 4312."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4123",
+      "why_wrong": "It leaves the pointer to the polarity in 3 far from 4, where the polarity is named."
+    },
+    {
+      "choice": "4321",
+      "why_wrong": "It puts the summing-up meeting of text and reader before the reason that leads to it."
+    }
+  ],
+  "check": "Read 4312 through: two poles named, what follows from them, why the work exceeds the text, and the meeting that makes the work; each step leans on the one before.",
+  "sure": "sure",
+  "doubt": null
+}

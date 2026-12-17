@@ -1,0 +1,33 @@
+{
+  "asks": "The order of four sentences on nerve cells regrowing in a fish.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "A finding announced, the cells studied, a limit on their regrowth, and a comparison with other animals."
+  },
+  "entry_point": "The sentence naming the researchers opens; the two that open with pointing words each need the sentence just before them.",
+  "ways": [
+    "opener, then the chain of pointers",
+    "fix the pairs, then place the rest"
+  ],
+  "traps": [
+    {
+      "choice": "2314",
+      "why_tempting": "1's other species seems to belong right after the cells were thought unable to regrow."
+    },
+    {
+      "choice": "2134",
+      "why_tempting": "1's comparison seems to follow at once from the finding in 2."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "2314",
+      "closeness": "near"
+    }
+  }
+}

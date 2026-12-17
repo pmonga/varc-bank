@@ -1,0 +1,55 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "say what self-control is in the test, then match",
+      "steps": [
+        "Self-control in the test: a lesser food is there now, the favourite is due later, and the animal waits.",
+        "Choice 1: two lesser foods free now, the favourite behind a later-drawer: waiting there is self-control.",
+        "Choice 1."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out the setups that test nothing",
+      "steps": [
+        "Choice 2: the square means never, so taking the prawn is no failure.",
+        "Choice 3: the later food is the least liked; waiting for it is not self-control.",
+        "Choice 4: the favourite is free now; there is nothing better to wait for.",
+        "Choice 1 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-apply-idea"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The square means the shrimp will never come, so there is no reason to wait."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Waiting would be for the least liked food, which shows no self-control."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The favourite food is already free, so nothing better lies ahead."
+    }
+  ],
+  "check": "Only in choice 1 does the cuttlefish give up a food it can have now for a food it likes more, due later.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2021-s1-q23",
+  "year": 2021,
+  "slot": 1,
+  "number": 23,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "In which one of the following scenarios would the cuttlefish’s behaviour demonstrate self-control?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Asian shore crabs and raw prawns are simultaneously released while a live grass shrimp drawer labelled with a triangle is placed in front of the cuttlefish, to be opened after one minute."
+    },
+    {
+      "id": "2",
+      "text": "raw prawns are released while a live grass shrimp drawer labelled with a square is placed in front of the cuttlefish."
+    },
+    {
+      "id": "3",
+      "text": "raw prawns are released while an Asian shore crab drawer labelled with a triangle is placed in front of the cuttlefish, to be opened after one minute."
+    },
+    {
+      "id": "4",
+      "text": "live grass shrimp are released while two raw prawn drawers labelled with a circle and a triangle respectively are placed in front of the cuttlefish; the triangle-labelled drawer is opened after 50 seconds."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s1-p4",
+  "from": "past_papers/read/cracku/2021/slot1/varc/q023.json"
+}

@@ -1,0 +1,37 @@
+{
+  "subject": "An experiment showing that cuttlefish can hold off eating now to get a better food later.",
+  "kind_of_writing": "A popular science report on a study, with the researcher's words and a comparison to the children's test it adapts.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Introduces the researcher and why self-control matters: it is held to underlie intelligence and planning."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Recalls the original test on children and its follow-up, then describes the cuttlefish version: food ranked by preference, shapes taught to signal now, later or never, on see-through drawers."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Gives the results: with no better food coming they took the lesser food, but when the favourite was due later many waited, for up to a little over two minutes as the delay grew."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Describes how they waited, sometimes turning away from the nearer food, as other animals do to distract themselves."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Raises a puzzle: most animals with self-control live long social lives, but cuttlefish live alone; another scientist says the link to social life needs testing in less social species."
+    }
+  ],
+  "tone": "Lively and informative, curious, with no strong stance of its own."
+}

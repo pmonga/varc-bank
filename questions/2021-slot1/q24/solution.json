@@ -1,0 +1,55 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "say the core, then match",
+      "steps": [
+        "The core: foreign peacekeepers keep apart from locals, for partly fair reasons, but are resented; working closely with communities would be better.",
+        "Choice 4 keeps the aloofness, its partial reasons, and the better way.",
+        "Choice 4."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out what adds or narrows",
+      "steps": [
+        "Choice 1 hands the work to locals, which the passage does not propose.",
+        "Choice 2 blames the setting for the enclaves; the passage gives fear and strain.",
+        "Choice 3 calls the anger justified and drops the remedy.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage asks the foreign forces to work with communities; it does not hand their work to locals."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "It puts the cause on the country's environment, which the passage does not; and it gives no remedy."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It judges the anger justified and leaves out the bottom-up remedy that is the point."
+    }
+  ],
+  "check": "Each part of choice 4 has its sentence: the bubble, the partial justification, and the closer work with communities.",
+  "sure": "sure",
+  "doubt": null
+}

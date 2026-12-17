@@ -1,0 +1,30 @@
+{
+  "id": "2021-s1-q22",
+  "year": 2021,
+  "slot": 1,
+  "number": 22,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following cannot be inferred from Alexandra Schnell’s experiment?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Like human children, cuttlefish are capable of self-control."
+    },
+    {
+      "id": "2",
+      "text": "Intelligence in a species is impossible without sociability."
+    },
+    {
+      "id": "3",
+      "text": "Cuttlefish exercise choice when it comes to food."
+    },
+    {
+      "id": "4",
+      "text": "Cuttlefish exert self-control with the help of diversions."
+    }
+  ],
+  "sentences": [],
+  "passage": "2021-s1-p4",
+  "from": "past_papers/read/cracku/2021/slot1/varc/q022.json"
+}
