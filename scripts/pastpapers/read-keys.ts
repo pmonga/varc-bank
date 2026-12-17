@@ -47,6 +47,9 @@ export const RAW_KEYS = join("past_papers", "raw-keys");
 const MARK_LABEL = /^\s*correct\s+answer\s*$/i;
 const LETTER = /^\s*choice\s+([A-Z])\s*$/i;
 const TYPED = /^\s*(\d+)\s*$/;
+const LETTERS = "ABCDEFGHI";
+/** Note 0041: a typed mark in letters, alone in one `b` of the tip (as "CABD", or "C" with that sentence's words after it). */
+const TYPED_LETTERS = /^\s*([A-I]{1,9})\s*$/;
 
 // ---- the page -------------------------------------------------------------------------------------------------------------------
 
@@ -69,21 +72,26 @@ function lines(el: HTMLElement, skip: (e: HTMLElement) => boolean = () => false)
   return parts.join("").split("\n").map((x) => x.replace(/\s+/g, " ").trim()).filter(Boolean).join("\n");
 }
 
-/** The numbered sentences of a typed question, "1. ..." or "(1) ...". A sentence opens on a line that begins with the next number in
+/** The numbered sentences of a typed question, "1. ..." or "(1) ...", or lettered, "A. ..." or "(A) ..." (note 0041: the site's page of
+ *  CAT 2020 letters them; A is sentence 1, B is 2, and so on; one question is all numbers or all letters). A sentence opens on a line that begins with the next number in
  *  turn (1, then 2, ...), with or without a space after its mark, and may stand alone on that line; it runs on over the lines after it
  *  until the next number in turn (note 0031: the site's page breaks a sentence over lines). Lines before sentence 1 are not a sentence. */
 export function theirSentences(stem: string): { number: number; text: string }[] {
   const out: { number: number; text: string }[] = [];
+  let lettered: boolean | null = null;
   for (const line of stem.split("\n")) {
-    const m = /^\(?\s*(\d+)\s*[.)]\s*(.*)$/.exec(line);
-    if (m && Number(m[1]) === out.length + 1) { out.push({ number: Number(m[1]), text: m[2].trim() }); continue; }
+    const m = /^\(?\s*(\d+|[A-Z])\s*[.)]\s*(.*)$/.exec(line);
+    const isLetter = m !== null && /^[A-Z]$/.test(m[1]);
+    const want = (letter: boolean) => (letter ? LETTERS[out.length] : String(out.length + 1));
+    const next = m !== null && (lettered === null || lettered === isLetter) && m[1] === want(isLetter);
+    if (m && next) { lettered = isLetter; out.push({ number: out.length + 1, text: m[2].trim() }); continue; }
     if (out.length) { const last = out[out.length - 1]; last.text = [last.text, line.trim()].filter(Boolean).join(" "); }
   }
   return out.filter((s) => s.text !== "");
 }
 
 /** The answer mark of a question block: the one tooltip whose button reads "Correct Answer". Null if there is none, or more than one. */
-function markOf(li: HTMLElement): TheirMark | null {
+function markOf(li: HTMLElement, hasChoices: boolean): TheirMark | null {
   const marks = li.querySelectorAll(".tooltip").filter((t) => { const b = t.querySelector("button"); return b !== null && MARK_LABEL.test(b.text); });
   if (marks.length !== 1) return null;
   const tip = marks[0].querySelector(".tooltiptext");
@@ -92,6 +100,10 @@ function markOf(li: HTMLElement): TheirMark | null {
   const letter = bs.length === 1 ? LETTER.exec(bs[0])?.[1]?.toUpperCase() ?? null : null;
   const words = lines(tip, (e) => tag(e) === "b").replace(/\n/g, " ").trim();
   if (letter) return { letter, typed: null, words };
+  // note 0041: on a question with no choices, a typed mark in letters in one `b`: A is 1, B is 2, ...; the words after it are kept, to be
+  // checked against the sentence it names
+  const tl = !hasChoices && bs.length === 1 ? TYPED_LETTERS.exec(bs[0]) : null;
+  if (tl) return { letter: null, typed: [...tl[1]].map((x) => String(LETTERS.indexOf(x) + 1)).join(""), words };
   const t = TYPED.exec(words);
   return bs.length === 0 && t ? { letter: null, typed: t[1], words } : null;
 }
@@ -107,7 +119,7 @@ export function readKeyPage(html: string): TheirPage {
       if (tag(c) !== "li") continue;
       const stem = kids(c).filter((x) => tag(x) === "p").map((x) => lines(x)).join("\n");
       const choices = c.querySelectorAll("ol.choice > li").map((x) => lines(x).replace(/\n/g, " "));
-      out.questions.push({ n: out.questions.length + 1, group, stem, choices, sentences: theirSentences(stem), mark: markOf(c) });
+      out.questions.push({ n: out.questions.length + 1, group, stem, choices, sentences: theirSentences(stem), mark: markOf(c, choices.length > 0) });
     }
   }
   return out;
@@ -265,6 +277,12 @@ function keyOf(t: TheirQuestion, q: OurQuestion, matched: Matched): KeyEntry {
     map.set(String(s.number), Number(p.id));
   }
   if (new Set(map.values()).size !== map.size) return none("two of their sentences matched one sentence of ours");
+  // note 0041: words beside a typed mark (other than the mark itself) must be the one sentence it names, as a choice's words must be
+  if (t.mark.words !== "" && t.mark.words !== t.mark.typed) {
+    if (t.mark.typed.length !== 1) return none("their mark holds words beside an order");
+    const named = t.sentences.find((s) => String(s.number) === t.mark!.typed);
+    if (!named || score(t.mark.words, named.text) < BAR) return none("the words of their mark differ from the sentence it names");
+  }
   matched.sentences = { count: map.size, lowest_score: r3(low), smallest_margin: r3(small) };
   const value = [...t.mark.typed].map((d) => map.get(d));
   if (value.some((x) => x === undefined)) return none("their typed value names a sentence their question does not have");
