@@ -95,6 +95,27 @@ export function pastShingles(root: string): Set<string> {
   return out;
 }
 
+/** The eight-words test: for a text, how many of its 8-word runs are in a past passage or question. */
+export function copiedRuns(root: string): (text: string) => number {
+  const past = pastShingles(root);
+  return (text: string): number => shingles(words(text)).filter((x) => past.has(x)).length;
+}
+
+/** The eight-words test over every file of a folder (study/, checks/): one problem for each file that holds a run. */
+export function copiedInFolder(root: string, dir: string, hits: (text: string) => number = copiedRuns(root)): string[] {
+  const problems: string[] = [];
+  const visit = (d: string): void => {
+    if (!existsSync(d)) return;
+    for (const f of readdirSync(d).sort()) {
+      const x = join(d, f);
+      if (statSync(x).isDirectory()) visit(x);
+      else { const n = hits(readFileSync(x, "utf8")); if (n) problems.push(`${relative(root, x).split("\\").join("/")}: holds eight words in a row of a past paper (${n} runs)`); }
+    }
+  };
+  visit(dir);
+  return problems;
+}
+
 const isStr = (v: unknown): v is string => typeof v === "string" && v.trim() !== "";
 const isInt = (v: unknown): v is number => Number.isInteger(v);
 const strOrNull = (v: unknown): boolean => v === null || typeof v === "string";
@@ -202,8 +223,7 @@ export function checkRecords(o: CheckOptions): CheckResult {
   for (const { at, v } of allRecords) walk(v, (k, path) => { if (FORBIDDEN_FIELD.test(k)) problems.push(`${at}: a field ${path}: no level and no time in a record`); }, () => {});
 
   // 7. no eight words in a row of a past passage or question in ours, or in study/
-  const past = pastShingles(p.root);
-  const hits = (text: string): number => shingles(words(text)).filter((x) => past.has(x)).length;
+  const hits = copiedRuns(p.root);
   for (const { at, v } of ours) {
     const where = new Map<string, number>();
     const visit = (x: unknown, path: string): void => {
@@ -214,16 +234,7 @@ export function checkRecords(o: CheckOptions): CheckResult {
     visit(v, "");
     for (const [path, n] of where) problems.push(`${at}: ${path} holds eight words in a row of a past paper (${n} runs)`);
   }
-  const study = join(p.root, "study");
-  const visitStudy = (d: string): void => {
-    if (!existsSync(d)) return;
-    for (const f of readdirSync(d)) {
-      const x = join(d, f);
-      if (statSync(x).isDirectory()) visitStudy(x);
-      else { const n = hits(readFileSync(x, "utf8")); if (n) problems.push(`${rel(x)}: holds eight words in a row of a past paper (${n} runs)`); }
-    }
-  };
-  visitStudy(study);
+  problems.push(...copiedInFolder(p.root, join(p.root, "study"), hits));
   return done();
 }
 
