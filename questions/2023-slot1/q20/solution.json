@@ -1,0 +1,55 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "go to the list of local complaints",
+      "steps": [
+        "Paragraph 1 lists the region's complaints: schools, jobs, phone and internet links, and for herders the wolves that take their stock.",
+        "Choices 1, 2 and 3 are on it.",
+        "The fall in hunting licences is given in paragraph 4 only as a cause of quieter forests, not as a trouble for residents.",
+        "So 4."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "tell a cause from a complaint",
+      "steps": [
+        "Ask of each choice whether residents are said to suffer it.",
+        "Fewer hunters is part of why wolves return; no one is said to grumble about it.",
+        "Strike 1, 2 and 3 as complaints and keep 4."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 1: mayors grumble about the lack of schools."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 1: they grumble about poor phone and internet links."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraphs 1 and 3: farmers fear and report the loss of sheep and other grazing animals."
+    }
+  ],
+  "check": "Three choices are complaints of paragraph 1; the licence count is a cause in paragraph 4, so it is the exception.",
+  "sure": "sure",
+  "doubt": null
+}

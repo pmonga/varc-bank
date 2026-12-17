@@ -1,0 +1,54 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "find the solution and its two sides",
+      "steps": [
+        "Paragraph 5 foresees clashes between farmers and those who welcome the wolves.",
+        "It then offers tourism as a gain beside the farmers' losses.",
+        "Those who welcome the wolves are the environmentalists of paragraph 3, so the two sides are farmers and environmentalists: 3."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "track the conflict through the passage",
+      "steps": [
+        "Paragraph 3 sets green activists, glad of the wolves, against farmers who lose sheep.",
+        "Politicians appear once as a voice, not as a side; tourists enjoy the wolves but are not a side in the clash.",
+        "The two competing groups are farmers and environmentalists: 3."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "A would-be politician speaks once; politicians are not a side whose interests the tourism idea weighs."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Neither the clash nor the solution sets politicians against environmentalists."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Tourists and environmentalists both welcome the wolves; their interests do not compete."
+    }
+  ],
+  "check": "Paragraph 5 names the clash between farmers and wolf-lovers and offers tourism income as the balance; the wolf-lovers are paragraph 3's environmentalists.",
+  "sure": "sure",
+  "doubt": null
+}

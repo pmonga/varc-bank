@@ -1,0 +1,37 @@
+{
+  "subject": "A scholar presents a book on novels set around the Indian Ocean, and how they redraw the reader's picture of the world.",
+  "kind_of_writing": "An author's account of their own book: literary criticism for a general reader.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Sets the old frame: early postcolonial fiction took the nation as its world, which helped the fight against empire but kept the view turned inward and tied to land."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Brings in the book and its four novelists, whose sea-centred stories face outward; different as the writers are, together they shift the reader's map towards a linked global south."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Explains the ocean world as a fact of history: sea travel joined distant ports more easily than land joined near towns, and early globalisation began there."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Sets these novels against the usual English-language fiction, centred on the West, white and Christian, and shows their Muslim, non-white, port-city world instead."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Turns to Africa: its people act in this history as traders, captains and more, though the novels do not prettify it, showing forced moves, unfree women and slavery."
+    }
+  ],
+  "tone": "Confident and approving of the novels, informative, with a care to say the picture is not idealised."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2023-s1-q06",
+  "year": 2023,
+  "slot": 1,
+  "number": 6,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nColonialism is not a modern phenomenon. World history is full of examples of one society gradually expanding by incorporating adjacent territory and settling its people on newly conquered territory. In the sixteenth century, colonialism changed decisively because of technological developments in navigation that began to connect more remote parts of the world. The modern European colonial project emerged when it became possible to move large numbers of people across the ocean and to maintain political control in spite of geographical dispersion. The term colonialism is used to describe the process of European settlement, violent dispossession and political\ndomination over the rest of the world, including the Americas, Australia, and parts of Africa and Asia.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "As a result of developments in navigation technology, European colonialism led to the displacement of indigenous populations and global political changes in the 16th century."
+    },
+    {
+      "id": "2",
+      "text": "Colonialism, conceptualized in the 16th century, allowed colonizers to expand their territories, establish settlements, and exercise political power."
+    },
+    {
+      "id": "3",
+      "text": "Technological advancements in navigation in the 16th century, transformed colonialism, enabling Europeans to establish settlements and exert political dominance over distant regions."
+    },
+    {
+      "id": "4",
+      "text": "Colonialism surged in the 16th century due to advancements in navigation, enabling British settlements abroad and global dominance."
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2023/slot1/varc/q006.json"
+}

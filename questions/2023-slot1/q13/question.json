@@ -1,0 +1,30 @@
+{
+  "id": "2023-s1-q13",
+  "year": 2023,
+  "slot": 1,
+  "number": 13,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following are advanced by the author as reasons why non-geographers disregard geographic influences on human phenomena EXCEPT their:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "lingering impressions of past geographic analyses that were politically offensive."
+    },
+    {
+      "id": "2",
+      "text": "belief in the central role of humans, unrelated to physical surroundings, in influencing phenomena."
+    },
+    {
+      "id": "3",
+      "text": "disciplinary training which typically does not include technical knowledge of geography."
+    },
+    {
+      "id": "4",
+      "text": "dismissal of explanations that involve geographical causes for human behaviour."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s1-p3",
+  "from": "past_papers/read/cracku/2023/slot1/varc/q013.json"
+}

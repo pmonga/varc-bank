@@ -1,0 +1,30 @@
+{
+  "id": "2023-s1-q20",
+  "year": 2023,
+  "slot": 1,
+  "number": 20,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The inhabitants of Lozère have to grapple with all of the following problems, EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "lack of educational facilities."
+    },
+    {
+      "id": "2",
+      "text": "poor rural communication infrastructure."
+    },
+    {
+      "id": "3",
+      "text": "livestock losses."
+    },
+    {
+      "id": "4",
+      "text": "decline in the number of hunting licences."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s1-p4",
+  "from": "past_papers/read/cracku/2023/slot1/varc/q020.json"
+}

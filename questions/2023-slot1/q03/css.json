@@ -1,0 +1,38 @@
+{
+  "asks": "Which choice would NOT weaken the contrast drawn between mainstream English fiction and the ocean novels.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 4 sets the West-centred, white, Christian frame of usual fiction against the ocean novels' world; paragraph 5 says the African part is shown actively and not idealised."
+  },
+  "entry_point": "The EXCEPT: find the one choice that leaves the contrast standing.",
+  "ways": [
+    "sort each choice as weaken or not",
+    "look for the one that agrees"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It talks about Africa's depiction, not mainstream fiction, so it may seem off the claim and so not a weakener."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Same as 1: it seems to bear only on the ocean novels' Africa, not on the comparison."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It mentions mainstream fiction's settings neutrally, so a hasty reader may not see that it contradicts the passage."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

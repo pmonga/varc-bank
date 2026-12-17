@@ -1,0 +1,40 @@
+{
+  "asks": "Which choice can NOT be drawn from the passage.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 1 says outcomes come from both kinds of cause, ranked nowhere; paragraphs 2, 4 and 5 support the other choices."
+  },
+  "entry_point": "The word most in one choice against a passage that only says both.",
+  "ways": [
+    "test each choice for support",
+    "hunt the overstatement"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Dictat and contingency are uncommon words, so the match with paragraph 5 may be missed."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Drastically is a strong word, and change in farming after colonisation is not said in so many words."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Several academic studies sounds wider than the passage's list of fields."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

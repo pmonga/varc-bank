@@ -1,0 +1,39 @@
+{
+  "asks": "Which claim does NOT feed the passage's redrawing of the world's centre.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "Paragraph 2 names the remapping towards the linked south; paragraph 3 dates globalisation's start to this ocean; paragraph 4 calls its culture southern and cosmopolitan."
+  },
+  "entry_point": "What the remapping moves the centre towards, from paragraph 2.",
+  "ways": [
+    "check each claim against the remapping",
+    "spot the reversal"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Regional pasts are not named as such, so it may seem a stretch."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It is put as a negative, which can make a reader think it argues against something."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Global south as opposed to north is stronger wording than the passage, so it may look overstated."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "far"
+    }
+  }
+}

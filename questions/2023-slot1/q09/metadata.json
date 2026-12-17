@@ -1,0 +1,33 @@
+{
+  "id": "2023-s1-q09",
+  "section": "VARC",
+  "area": "RC",
+  "kind": "main-idea",
+  "source": {
+    "exam": "CAT",
+    "year": 2023,
+    "slot": 1,
+    "number": 9,
+    "site": "cracku",
+    "read_file": "past_papers/read/cracku/2023/slot1/varc/q009.json"
+  },
+  "key": {
+    "value": null,
+    "from": null,
+    "official": false,
+    "agrees_with_ours": null
+  },
+  "status": "solved",
+  "review": [
+    {
+      "by": "agent",
+      "note": "0020",
+      "what": "first blind solve",
+      "on": "2026-12-17"
+    }
+  ],
+  "made": "taken as it is",
+  "created": "2026-12-17",
+  "updated": "2026-12-17",
+  "version": 1
+}

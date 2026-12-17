@@ -1,0 +1,37 @@
+{
+  "asks": "The summary that best keeps the paragraph's point about manipulated information.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph: twisting information for power is old, as a Roman smear shows, but this century has armed it with new technology and social networks on a new scale."
+  },
+  "entry_point": "The but in the middle of the paragraph that turns from the old case to today.",
+  "ways": [
+    "state the core, then match",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It names both the old roots and today's technology, and is worded plainly."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The weaponization of information is a phrase of the paragraph itself."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Octavian and fake news are the paragraph's most vivid parts."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "very near"
+    }
+  }
+}

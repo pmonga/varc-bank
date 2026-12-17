@@ -1,0 +1,55 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find the line that the sentence leads into",
+      "steps": [
+        "The sentence says a finding explains similar finds in old China, Japan and the Americas.",
+        "The line after gap 3 begins with they shared likenesses in making stone points: it spells out those finds, and its they needs the three peoples just named.",
+        "Before gap 3 comes the finding itself, that the same ancestry reached Japan.",
+        "So gap 3, which is choice 2."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "try the gaps",
+      "steps": [
+        "Gap 1 and gap 2 come before the Japan link is found, so there is no discovery yet to explain.",
+        "Gap 4 comes after the point stones, too late to introduce them.",
+        "Gap 3 is left: choice 2."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Gap 2 comes before the finding about the Japanese gene pool is stated, so the discovery it would explain is not yet given."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Gap 1 follows only the first mention of a link, and the next line goes on to the migration, not to likenesses in finds."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Gap 4 follows the likenesses in point-making, so the sentence would introduce what has already been described."
+    }
+  ],
+  "check": "Read with the sentence at gap 3: the gene finding, then that it explains the shared finds, then they shared their way of making points; the they now has its people.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,55 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "name each pair's relation",
+      "steps": [
+        "For each pair, ask whether the passage gives the second item as a mark of the first.",
+        "Ocean novels are outward-facing, the ocean world held slavery, and early postcolonial novels served anti-colonial nationalism: each is a mark of its first item.",
+        "Early postcolonial novels are described as inward and land-bound, the reverse of crossing borders.",
+        "So pair 2 is the odd one: its relation is a contrast, not a trait."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "find the pair the passage reverses",
+      "steps": [
+        "Recall that paragraph 1 and paragraph 2 set two kinds of novel against each other.",
+        "Border-crossing belongs to the ocean novels of paragraph 2, not to the national novels of paragraph 1.",
+        "A pair that gives one side the other side's trait is the odd one: pair 2."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraph 2 calls the ocean novels outward-facing: a trait of its first item, like the others."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 5 says slavery was widespread in that world: a trait, even if a dark one."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 1 says the national novel supported anti-colonial nationalism: a trait."
+    }
+  ],
+  "check": "Pairs 1, 3 and 4 each join a thing to a feature the passage gives it; pair 2 joins early postcolonial novels to a feature the passage gives their rivals.",
+  "sure": "sure",
+  "doubt": null
+}

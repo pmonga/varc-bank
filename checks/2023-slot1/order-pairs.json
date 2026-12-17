@@ -1,0 +1,12 @@
+{
+  "q07": {
+    "pairs": [["4", "1"], ["1", "3"]],
+    "first": "2",
+    "way": "opener, then the pair, then the close"
+  },
+  "q24": {
+    "pairs": [["3", "1"], ["1", "2"]],
+    "first": "4",
+    "way": "opener, then the pair"
+  }
+}

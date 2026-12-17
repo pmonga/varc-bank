@@ -1,0 +1,30 @@
+{
+  "id": "2023-s1-q21",
+  "year": 2023,
+  "slot": 1,
+  "number": 21,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following statements, if true, would weaken the author’s claims?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Having migrated out in the last century, wolves are now returning to Lozère."
+    },
+    {
+      "id": "2",
+      "text": "Unemployment concerns the residents of Lozère."
+    },
+    {
+      "id": "3",
+      "text": "Wolf attacks on tourists in Lozère are on the rise."
+    },
+    {
+      "id": "4",
+      "text": "The old mining sites of Lozère are now being used as grazing pastures for sheep."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s1-p4",
+  "from": "past_papers/read/cracku/2023/slot1/varc/q021.json"
+}

@@ -1,0 +1,56 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "find the choice that contradicts a claim",
+      "steps": [
+        "List the author's claims: wolves were killed off in France by the 1930s and came back from Italy in the 1990s; the return has local causes; tourism brings money.",
+        "Choice 1 says the wolves had left of their own accord and are coming back; that undoes the claim that hunting and poison wiped them out.",
+        "Choices 2, 3 and 4 clash with no stated claim.",
+        "So 1."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the neutral and the supporting",
+      "steps": [
+        "Choice 2 fits the complaints of paragraph 1: it supports.",
+        "Choice 3 adds a new danger, but the author never claims wolves are safe for visitors.",
+        "Choice 4 talks of old mines used for grazing, which touches no claim made.",
+        "Choice 1 remains, against the account of extinction in paragraph 3."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "Paragraph 1 already lists jobs among the complaints, so this agrees with the author."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The author claims wolf tourism brings income, not that wolves are harmless; attacks would raise a new worry, not refute a claim."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Reusing old mines for grazing is not against anything stated; the forest growth is about fields given over to trees."
+    }
+  ],
+  "check": "Choice 1 contradicts paragraph 3's account that the wolves were killed off, not that they moved away; no other choice meets a claim head on.",
+  "sure": "sure",
+  "doubt": null
+}

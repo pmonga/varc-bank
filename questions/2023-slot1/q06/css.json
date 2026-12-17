@@ -1,0 +1,37 @@
+{
+  "asks": "The summary that best keeps the paragraph's point about colonialism.",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph: an old practice, changed in the sixteenth century by sea technology, which let Europe settle and rule far-off lands."
+  },
+  "entry_point": "The sentence on the sixteenth-century change, which is the paragraph's turn.",
+  "ways": [
+    "state the core, then match",
+    "strike out by faults"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It has the navigation cause and the displacement, both real parts of the paragraph."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It lists settlements and political power, which the paragraph names."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Its surge and global dominance sound close to the paragraph's scale."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

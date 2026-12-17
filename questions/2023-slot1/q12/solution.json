@@ -1,0 +1,56 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "go to the paragraph of faults",
+      "steps": [
+        "Paragraph 5 lists what has not aged well.",
+        "First: it admits colonial violence, racism and dispossession but does not dwell on them as we would now.",
+        "Choice 1, a light treatment of racism and colonialism, matches.",
+        "The other fault named, using living foragers as stand-ins for ancient ones, is not what choice 2 says."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out the rest",
+      "steps": [
+        "Choice 2 speaks of outdated values, not of using modern foragers as proxies.",
+        "Choice 3 names the essay's critique of other anthropologists, which the author does not fault as such.",
+        "Choice 4 faults the data, but paragraph 3 says data were not the point.",
+        "Choice 1 stands."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The fault named is using living foragers as a window on ancient ones, a method slip, not values that have dated."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The author faults the essay for falling into the same habit it scolded, not for scolding."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 3 sets the data aside as beside the point; the author does not ask for more of it."
+    }
+  ],
+  "check": "Paragraph 5's first fault is a light touch on colonial harm and racism, which is choice 1 in other words.",
+  "sure": "sure",
+  "doubt": null
+}

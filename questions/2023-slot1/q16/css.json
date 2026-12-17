@@ -1,0 +1,38 @@
+{
+  "asks": "What the cold-region and continent examples are used to show.",
+  "kind": "purpose-of-part",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "Paragraph 2 sets geographic cases against a policy case and says each is explained by geography alone; paragraph 3 then defends geographic causes."
+  },
+  "entry_point": "The author's comment after the examples that the explanation is geographic.",
+  "ways": [
+    "place the examples in the argument",
+    "strike out the choices that miss the point"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The examples do show adaptation, so resourcefulness seems a fair reading."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Traditional peoples in remote places suggests self-reliant isolation."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "The cases contrast ways of life, so divergent paths fits the surface of the examples."
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "very near"
+    }
+  }
+}

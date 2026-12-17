@@ -1,0 +1,60 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "build the chain and find the spare",
+      "steps": [
+        "Sentence 5 opens: the human ability to read others' behaviour through their mental states.",
+        "Sentence 1 says why it matters: it underlies language, social play, reflection and moral judgment.",
+        "Sentence 4 follows the ability through a life, from infancy to the adult; sentence 3 goes back further, to its origin in the species.",
+        "Sentence 2 only names the ability and says, more vaguely, that it matters for thinking, which 1 already says better: 2 is the odd one."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "look for the sentence that repeats",
+      "steps": [
+        "Sentences 1 and 2 both say the ability matters for the mind; a paragraph needs only one.",
+        "Sentence 2's it is opener and its loose though clause fit less well after 5 than 1 does.",
+        "Sentences 4 and 3 both take up the ability from 5 with this and its, so they stay.",
+        "Leave 2 out."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It gives the ability's weight in concrete terms, the step from 5 that 4 and 3 build on."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It carries the ability's story from the person to the species, a natural close after 4."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Its this capacity points straight back to 5 and gives the ability's growth in a life."
+    },
+    {
+      "choice": "5",
+      "why_wrong": "It names the topic and opens the paragraph."
+    }
+  ],
+  "check": "Read 5-1-4-3: the ability, why it matters, how it grows in a life, where it came from in the species; nothing is missing without 2.",
+  "sure": "not sure",
+  "doubt": "The rival is sentence 1. With 2 kept, 5-2-4-3 also reads well: the ability, its usual name and its importance, its growth, its origin; then 1 is the sentence that repeats the importance. Our choice rests on 2's loose build and on 1 giving the importance in full, but both 1 and 2 do the same job, so either can be the spare."
+}

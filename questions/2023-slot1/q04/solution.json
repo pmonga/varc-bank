@@ -1,0 +1,55 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "check each claim against the remapping",
+      "steps": [
+        "The remapping moves the reader's centre of the world to the linked global south, outward and beyond the nation.",
+        "Choices 1, 2 and 4 each serve this: past national themes, trade not only European, and globalisation first in the south.",
+        "Choice 3 places the origin of cosmopolitan culture in the West, which puts the centre back in the north.",
+        "So 3 is the exception."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "spot the reversal",
+      "steps": [
+        "Look for the choice that turns the passage's direction round.",
+        "Paragraph 3 puts the start of globalisation in this ocean, and paragraph 4 speaks of a southern cosmopolitan culture.",
+        "Choice 3 has culture flowing from West to East: the reversal, so it is the answer."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraphs 1 and 2: the ocean novels go beyond the nation's concerns to a wide regional history; this is part of the remapping."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Paragraphs 4 and 5: traders and sailors were African, Indian and Arab too; this serves the remapping."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 3: globalisation first appeared in this southern ocean; this is the remapping's core."
+    }
+  ],
+  "check": "Choice 3 contradicts paragraphs 3 and 4, which place both early globalisation and a cosmopolitan culture in the south.",
+  "sure": "sure",
+  "doubt": null
+}

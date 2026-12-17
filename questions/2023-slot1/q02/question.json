@@ -1,0 +1,30 @@
+{
+  "id": "2023-s1-q02",
+  "year": 2023,
+  "slot": 1,
+  "number": 2,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "On the basis of the nature of the relationship between the items in each pair below, choose the odd pair out:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Indian Ocean novels : Outward-looking"
+    },
+    {
+      "id": "2",
+      "text": "Postcolonial novels : Border-crossing"
+    },
+    {
+      "id": "3",
+      "text": "Indian Ocean world : Slavery"
+    },
+    {
+      "id": "4",
+      "text": "Postcolonial novels : Anti-colonial nationalism"
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s1-p1",
+  "from": "past_papers/read/cracku/2023/slot1/varc/q002.json"
+}

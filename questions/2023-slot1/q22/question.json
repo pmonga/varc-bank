@@ -1,0 +1,30 @@
+{
+  "id": "2023-s1-q22",
+  "year": 2023,
+  "slot": 1,
+  "number": 22,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The author presents a possible economic solution to an existing issue facing Lozère that takes into account the divergent and competing interests of:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "politicians and farmers."
+    },
+    {
+      "id": "2",
+      "text": "environmentalists and politicians."
+    },
+    {
+      "id": "3",
+      "text": "farmers and environmentalists."
+    },
+    {
+      "id": "4",
+      "text": "tourists and environmentalists."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s1-p4",
+  "from": "past_papers/read/cracku/2023/slot1/varc/q022.json"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2023-s1-q17",
+  "year": 2023,
+  "slot": 1,
+  "number": 17,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage.\nManipulating information was a feature of history long before modern journalism established rules of integrity. A record dates back to ancient Rome, when Antony met Cleopatra and his political enemy Octavian launched a smear campaign against him with “short, sharp slogans written upon coins.” The perpetrator became the first Roman Emperor and “fake news had allowed Octavian to hack the republican system once and for all”. But the 21st century has seen the weaponization of information on an unprecedented scale. Powerful new technology makes the fabrication of content simple, and social networks amplify falsehoods peddled by States, populist politicians, and dishonest corporate entities. The platforms have become fertile ground for computational propaganda, ‘trolling’ and ‘troll armies’.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Disinformation, which is mediated by technology today, is not new and has existed since ancient times."
+    },
+    {
+      "id": "2",
+      "text": "People need to become critical of what they read, since historically, weaponization of information has led to corruption."
+    },
+    {
+      "id": "3",
+      "text": "Use of misinformation for attaining power, a practice that is as old as the Octavian era, is currently fueled by technology."
+    },
+    {
+      "id": "4",
+      "text": "Octavian used fake news to manipulate people and attain power and influence, just as people do today"
+    }
+  ],
+  "sentences": [],
+  "passage": null,
+  "from": "past_papers/read/cracku/2023/slot1/varc/q017.json"
+}

@@ -1,0 +1,37 @@
+{
+  "asks": "Where a given sentence about shared finds best fits in a paragraph with four gaps.",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "The paragraph: a genetic tie between Native Americans and the Japanese, a branch that went to Japan, a scientist's surprise at the Japanese share, likeness in stone points, and a closing quote joining culture and genes."
+  },
+  "entry_point": "The line beginning they shared, which needs the sentence's three peoples before it.",
+  "ways": [
+    "find the line that the sentence leads into",
+    "try the gaps"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Gap 2 follows the branch that went to Japan, a discovery of sorts."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Gap 1 follows the first statement of an unexpected link, which can be read as the discovery."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Gap 4 is just before the closing quote on culture and genes, which the sentence seems to lead to."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

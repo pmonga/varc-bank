@@ -1,0 +1,39 @@
+{
+  "asks": "Which reason is NOT one the author gives for faulting scholars who are not geographers.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 3 faults the determinism label; paragraph 5 the stress on individual choice and chance; paragraphs 2 and 4 support the role of geography."
+  },
+  "entry_point": "The EXCEPT, and a search for a charge with no line behind it.",
+  "ways": [
+    "find what the author never charges",
+    "strike out by the text"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Biogeographic is a technical word used only once, so its link to the critique may be missed."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "The author also grants that personal choice often matters, so this may seem not a criticism."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Labelling sounds mild, so it may not read as a charge."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

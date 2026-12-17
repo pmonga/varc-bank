@@ -1,0 +1,55 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "read the sentence that names the book",
+      "steps": [
+        "Go to paragraph 4: the essay's title nods to the economist's book.",
+        "That book is called sceptical of postwar wealth and inequality, and the essay brought this critical view to bear.",
+        "So the essay extends the same critique: choice 4."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "strike out the opposites and the extras",
+      "steps": [
+        "Choice 1 says the economist refutes the essayist; the passage shows them on the same side.",
+        "Choice 2 brings in a peaceful nature of foragers that the passage never names, and turns the mention into a contrast.",
+        "Choice 3 claims an influence on views of prehistoric life, which goes beyond the nod in the title.",
+        "Choice 4 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "The passage presents the two as allies in critique; nothing says one refutes the other."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Peaceful is the choice's own word, and the mention links the two works rather than contrasting them."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The passage says the essay applied a shared critical view to the present, not that the book shaped its view of prehistory."
+    }
+  ],
+  "check": "Paragraph 4 says the essay carried the book's critical view of affluence and inequality into its own argument; choice 4 says the two fit together.",
+  "sure": "sure",
+  "doubt": null
+}

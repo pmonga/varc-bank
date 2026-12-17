@@ -1,0 +1,30 @@
+{
+  "id": "2023-s1-q16",
+  "year": 2023,
+  "slot": 1,
+  "number": 16,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "The examples of the Inuit and Aboriginal Australians are offered in the passage to show:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "human resourcefulness across cultures in adapting to their surroundings."
+    },
+    {
+      "id": "2",
+      "text": "how physical circumstances can dictate human behaviour and cultures."
+    },
+    {
+      "id": "3",
+      "text": "that despite geographical isolation, traditional societies were self-sufficient and adaptive."
+    },
+    {
+      "id": "4",
+      "text": "how environmental factors lead to comparatively divergent paths in livelihoods and development."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s1-p3",
+  "from": "past_papers/read/cracku/2023/slot1/varc/q016.json"
+}

@@ -1,0 +1,55 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "test each choice against the passage",
+      "steps": [
+        "Turn the stem round: three choices are true of migration in this ocean world; find the one the passage does not support.",
+        "Choice 1 speaks of north joined to south, but the passage stresses links within the south and a map centred there.",
+        "Choices 2, 3 and 4 each match a part: far ports linked by sea, a Muslim trading space, and travel shown as both active and harsh.",
+        "So choice 1 is the one not true."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "find the false one by its key term",
+      "steps": [
+        "Read paragraph 2's phrase about links among southern regions and the remapping towards the south.",
+        "Scan the choices for a word that clashes with it: only choice 1 brings in the north.",
+        "Confirm the other three are at least supported, and keep choice 1."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "True by paragraph 3: sea links made far ports closer than near inland towns, so position on the sea, not nearness, set where people went."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Supported by paragraphs 4 and 5: a largely Islamic space and traders and captains among the travellers."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Supported by paragraph 5: movement could be forced and felt like abandonment, yet Africans played an active part, a mixed picture."
+    }
+  ],
+  "check": "Choice 1 contradicts the stress on south-to-south links in paragraph 2; the other three each have a line behind them.",
+  "sure": "sure",
+  "doubt": null
+}

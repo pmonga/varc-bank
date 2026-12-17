@@ -1,0 +1,30 @@
+{
+  "id": "2023-s1-q03",
+  "year": 2023,
+  "slot": 1,
+  "number": 3,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "All of the following statements, if true, would weaken the passage’s claim about the relationship between mainstream English-language fiction and Indian Ocean novels EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the depiction of Africa in most Indian Ocean novels is driven by a postcolonial nostalgia for an idyllic past"
+    },
+    {
+      "id": "2",
+      "text": "the depiction of Africa in most Indian Ocean novels is driven by an Orientalist imagination of its cultural crudeness."
+    },
+    {
+      "id": "3",
+      "text": "very few mainstream English-language novels have historically been set in American and European metropolitan centres."
+    },
+    {
+      "id": "4",
+      "text": "most mainstream English-language novels have historically privileged the Christian, white, male experience of travel and adventure."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s1-p1",
+  "from": "past_papers/read/cracku/2023/slot1/varc/q003.json"
+}

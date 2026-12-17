@@ -1,0 +1,54 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "find what the author never charges",
+      "steps": [
+        "The author faults non-geographers for rejecting geographic causes (paragraphs 3 to 5), for calling them determinism (paragraph 3), and for leaning on personal decisions where they do not apply (paragraph 5).",
+        "Choices 1, 4 and 3 are these.",
+        "Nothing faults their reading of past cultural and historical events as out of date.",
+        "So 2."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by the text",
+      "steps": [
+        "Find each charge in the passage and strike its choice: determinism label, rejection of biogeography, overuse of individual choice.",
+        "The one left without a line is 2."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Paragraphs 2 and 3: rejecting a geographic, even biogeographic, cause is just what the author attacks."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Paragraph 5 faults the habit of putting events down to personal decisions where geography explains them."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Paragraph 3 faults the cry of geographic determinism that ends thought."
+    }
+  ],
+  "check": "Three charges each have a paragraph behind them; outdated readings of past events have none, and the old racist theories of paragraph 4 are not laid at the critics' door.",
+  "sure": "sure",
+  "doubt": null
+}

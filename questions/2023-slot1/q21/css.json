@@ -1,0 +1,38 @@
+{
+  "asks": "Which new fact would weaken what the author says.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      5
+    ],
+    "in_our_words": "Paragraph 3: the wolves were hunted and poisoned to extinction in France by the 1930s and came back from Italy; paragraph 5 gives tourism as an economic gain."
+  },
+  "entry_point": "The account of how the wolves vanished in paragraph 3.",
+  "ways": [
+    "find the choice that contradicts a claim",
+    "strike out the neutral and the supporting"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "It is about the region's troubles, so a reader may think any new fact weakens something."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Attacks on tourists seem to hit the hopeful note on tourism at the end."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Grazing on old mine land seems to cut against the story of land turning to forest."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

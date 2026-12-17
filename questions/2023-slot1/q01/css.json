@@ -1,0 +1,40 @@
+{
+  "asks": "Which statement about movement of people in the ocean world the passage does not support.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "Paragraph 2 makes the links south to south and centres the map on the south; paragraph 3 explains sea routes; paragraphs 4 and 5 give the faith, trade and the mixed nature of travel."
+  },
+  "entry_point": "The NOT in the stem, and the word north in one choice against a passage that speaks only of the south.",
+  "ways": [
+    "test each choice against the passage",
+    "find the false one by its key term"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Its contrast of location and proximity sounds like a twist, and needs paragraph 3 read closely to accept."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Religion and trade are not tied to migration in one sentence, so a reader may think it is beyond the text."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Ambivalent is an abstract word the passage never uses, so it can look unsupported."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}

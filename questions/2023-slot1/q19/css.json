@@ -1,0 +1,38 @@
+{
+  "asks": "Which choice the passage does NOT give as a cause of the wolves' return.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4
+    ],
+    "in_our_words": "Paragraph 4 lists the causes of the return; paragraph 3 tells of the old office of hunters and the extinction it brought."
+  },
+  "entry_point": "The list of causes in paragraph 4, against the history of paragraph 3.",
+  "ways": [
+    "list the causes and match",
+    "strike out the stated causes"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "The figures given are for the region's population, not wolves, so the link may be missed."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "The forest figures are for France as a whole, not the region alone."
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Protection is said to be for Europe, not for the region."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "far"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "2023-s1-q19",
+  "year": 2023,
+  "slot": 1,
+  "number": 19,
+  "answer_form": "choice",
+  "direction": null,
+  "text": "Which one of the following has NOT contributed to the growing wolf population in Lozère?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "A decline in the rural population of Lozère."
+    },
+    {
+      "id": "2",
+      "text": "An increase in woodlands and forest cover in Lozère."
+    },
+    {
+      "id": "3",
+      "text": "The shutting down of the royal office of the Luparii."
+    },
+    {
+      "id": "4",
+      "text": "The granting of a protected status to wolves in Europe."
+    }
+  ],
+  "sentences": [],
+  "passage": "2023-s1-p4",
+  "from": "past_papers/read/cracku/2023/slot1/varc/q019.json"
+}

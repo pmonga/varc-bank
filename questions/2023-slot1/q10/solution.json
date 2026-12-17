@@ -1,0 +1,56 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "read the lines around the example",
+      "steps": [
+        "Go to paragraph 2, where the Tanzanian group is named.",
+        "It lived beside farmers, knew of farming and turned it down.",
+        "The essayist takes this to show that societies make real choices.",
+        "Choice 3, a way of life chosen rather than forced by not knowing, matches."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    },
+    {
+      "name": "strike out what the example does not show",
+      "steps": [
+        "Choice 1 is about survival into modern times; the example is about choice.",
+        "Choice 2 is about not blocking neighbours' farming, which is never discussed.",
+        "Choice 4 is about long coexistence; the passage gives no span and no stress on it.",
+        "Choice 3 is left."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Surviving into the present is not why the group is named; the point is that they chose."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Whether foragers held back their farming neighbours is never raised."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Living side by side is a detail of the example, not its point, and centuries are not mentioned."
+    }
+  ],
+  "check": "Paragraph 2 draws from the example that societies choose their way of life; choice 3 says this.",
+  "sure": "sure",
+  "doubt": null
+}

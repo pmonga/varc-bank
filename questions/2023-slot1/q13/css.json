@@ -1,0 +1,40 @@
+{
+  "asks": "Which choice is NOT one of the author's reasons for the neglect of geography.",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "in_our_words": "Paragraphs 4, 5 and 6 each open with a reason for the reflex named in paragraph 3."
+  },
+  "entry_point": "The words first, another and a third that mark the reasons in paragraphs 4 to 6.",
+  "ways": [
+    "match each choice to a reason",
+    "spot the circular choice"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Politically offensive is a soft name for racist, so the match may be missed."
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It is worded more broadly than paragraph 5, so it may seem a stretch."
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It is the last reason and briefly put, easy to forget."
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near"
+    }
+  }
+}
