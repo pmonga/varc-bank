@@ -22,8 +22,8 @@
       "id": "2021-s2-q03",
       "ours": "4",
       "sure": "sure",
-      "key": null,
-      "result": "no key"
+      "key": "4",
+      "result": "agree"
     },
     {
       "id": "2021-s2-q04",
@@ -134,8 +134,8 @@
       "id": "2021-s2-q19",
       "ours": "4",
       "sure": "sure",
-      "key": null,
-      "result": "no key"
+      "key": "4",
+      "result": "agree"
     },
     {
       "id": "2021-s2-q20",
@@ -175,14 +175,14 @@
   ],
   "totals": {
     "questions": 24,
-    "agree": 22,
+    "agree": 24,
     "differ": 0,
-    "no_key": 2,
+    "no_key": 0,
     "sure": {
       "questions": 22,
-      "agree": 20,
+      "agree": 22,
       "differ": 0,
-      "no_key": 2
+      "no_key": 0
     },
     "not_sure": {
       "questions": 2,
@@ -209,7 +209,7 @@
       "1": 5,
       "2": 5,
       "3": 4,
-      "4": 3
+      "4": 5
     }
   }
 }
