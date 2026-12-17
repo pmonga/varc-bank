@@ -63,7 +63,7 @@
     {
       "id": "2019-s1-q09",
       "ours": "1",
-      "sure": "sure",
+      "sure": "not sure",
       "key": "2",
       "result": "differ"
     },
@@ -249,15 +249,15 @@
     "differ": 2,
     "no_key": 0,
     "sure": {
-      "questions": 28,
+      "questions": 27,
       "agree": 27,
-      "differ": 1,
+      "differ": 0,
       "no_key": 0
     },
     "not_sure": {
-      "questions": 6,
+      "questions": 7,
       "agree": 5,
-      "differ": 1,
+      "differ": 2,
       "no_key": 0
     },
     "first_site": {
