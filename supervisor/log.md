@@ -295,3 +295,16 @@ One short entry for each round, newest last.
   - Not checked: `raw-keys/index.jsonl` is in the agent's copy, not mine; the 2 requests are the report's word.
 - Sent **0026**: fetch the VARC page of each solved, merged paper; one dry run with `--papers`, one run; ≤ 2 + N requests; no page opened; no key written.
 - Queue: 0024 (running), 0025, 0026.
+
+## Round 22 — Thu 17 Dec 2026, 19:07–19:10 IST
+
+- New: report on 0024. Agent on 0025; 0026 queued. No new owner entry.
+- Sent **0027** (solve of 2022 slot 3; copy of 0025; 3 typed q01, q21, q22; nothing of raw-keys/keys to be opened even if 0026 put pages there).
+- **Merge reviewed: `84f7188` (0024, CAT 2022 slot 1). Sound.**
+  - Files: only `questions/2022-slot1/`, `passages/2022-slot1/`, `checks/2022-slot1/order-pairs.json`, `BANK_STATUS.md`. No protected file, no package file, no code, nothing in `past_papers/` or `study/`. Nothing in raw-keys/keys tracked.
+  - Order: build `e5bba5f`, solve `4983058`, key `55b9e59` (q01 only, differs: ours 3, page 2; both stand, listed), status `9f6ebce`.
+  - Ran in my copy on `84f7188`: types pass; `npm test` 130 pass; `check.ts` 0; `check-records --solved` 0 for the 10 solved papers.
+  - Counts mine, by script: 24 solved, two ways each; 20 sure, 4 not sure (q01, q05, q11, q20); kinds and skills as the report. Eight-word runs in `study/`, `BANK_STATUS.md`, the pairs file: 0. Secrets: none (the hits were the paper's own subject word).
+  - My read, rule as round 15 (q02, q05, q08, q11, q14, q17, q20, q23) plus q01; my answer first. Agree with all 9. Not-sure doubts fair. 0 to change.
+- Not stopped: 4 of 24 not sure.
+- Queue: 0025 (running), 0026, 0027.
