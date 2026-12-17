@@ -1,5 +1,5 @@
 {
-  "q01": { "way": "definition first, then the chain", "first": "4", "pairs": [["4", "3"], ["3", "2"], ["2", "1"]] },
+  "q01": { "way": "definition, working, uses, a case", "first": "4", "pairs": [["4", "3"], ["3", "1"], ["1", "2"]] },
   "q21": { "way": "claim, turn, chain", "first": "3", "pairs": [["3", "2"], ["2", "1"], ["1", "4"]] },
   "q22": { "way": "background, then the pair", "first": "3", "pairs": [["3", "2"], ["2", "1"], ["1", "4"]] }
 }

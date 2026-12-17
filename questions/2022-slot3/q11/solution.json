@@ -1,13 +1,14 @@
 {
-  "answer": "3",
+  "answer": "2",
   "ways": [
     {
-      "name": "the sentence after the gap",
+      "name": "what the line after the gap answers",
       "steps": [
-        "The sentence to place says people copy what works without knowing why.",
-        "After gap 3 comes the claim that repeating this process over time yields cultural packages fitted to local needs.",
-        "Blind copying, repeated, giving fitted habits is the evolutionary point: the sentence explains how fit arises with no one understanding it.",
-        "Gap 3 holds on both sides: before it, whom people copy; after it, what repeated copying makes."
+        "The sentence to place says people copy what works without knowing why it works.",
+        "Before gap 2, social learning is named as a second line of inheritance beside the genes; the sentence takes up that learning and says how it goes on.",
+        "After gap 2, people are said to fix on the most successful person and on what the many do. That is the answer to the sentence's problem: if you cannot tell why a thing works, you pick whom to copy by such signs.",
+        "After gap 3, this process repeated over time gives local packages: the process is the choosing of whom to copy, just described, and it should stay next to it.",
+        "So gap 2."
       ],
       "skills": [
         "S-place-sentence",
@@ -21,10 +22,10 @@
     {
       "name": "test each gap",
       "steps": [
-        "Gap 1 opens the paragraph, before the theory is named: the sentence presumes social learning is known.",
-        "Gap 4 closes on different psychologies; the sentence would step back.",
-        "Gap 2 sits between the claim of a second inheritance and whom people copy; possible, but it breaks the run from the second inheritance to how we pick whom to copy.",
-        "Gap 3 joins the copying and its repetition best."
+        "Gap 1 opens the paragraph, before the theory is named: the sentence takes social learning as known. Out.",
+        "Gap 4 closes on different psychologies; the sentence would step back from the outcome to the act of copying. Out.",
+        "Gap 3 would set the sentence between whom people copy and the repeated process, so this process would point past it to the choosing. Out.",
+        "Gap 2 joins the second inheritance to the signs by which people choose whom to copy. Keep 2."
       ],
       "skills": [
         "S-place-sentence",
@@ -42,15 +43,15 @@
       "why_wrong": "The sentence takes social learning as already named, so it cannot open before the theory is set out."
     },
     {
-      "choice": "2",
-      "why_wrong": "It would come between the claim of a second inheritance and the account of whom people copy, and leave the repeated process after gap 3 with less to point to."
+      "choice": "3",
+      "why_wrong": "Our first answer. It reads blind copying as the process that is repeated, but the line before gap 3 is the one that describes a process, the choosing of whom to copy, and the sentence would part it from the words that point back to it."
     },
     {
       "choice": "4",
       "why_wrong": "At the end it would step back from the outcome, different psychologies, to the act of copying."
     }
   ],
-  "check": "Read the paragraph with the sentence at gap 3: whom we copy, that we copy without knowing why, and that this repeated gives local fit.",
+  "check": "Read with the sentence at gap 2: culture as a second inheritance, copying without knowing why, so choosing whom to copy by success and by the many, and that process repeated giving local fit.",
   "sure": "not sure",
-  "doubt": "The rival is blank 2. There the sentence would come right after social learning is named as a second line of inheritance, and would introduce how people copy, before the detail of whom they choose to copy. Our blank 3 rests on the next sentence's talk of repeating this process over time, which reads best when the process just named is copying without understanding, so that fitted packages come about with nobody knowing why they work."
+  "doubt": "Our first answer was gap 3. Its case: repeating the process reads well when the process just named is copying without understanding, so that fitted packages arise with nobody knowing why they work. It is weaker because the line after gap 2 makes most sense as the answer to the sentence's problem, and this process then points to the choosing just described."
 }

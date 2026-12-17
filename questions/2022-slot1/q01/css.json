@@ -5,11 +5,11 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "The piece lists why couples now marry in secret, then quotes a therapist on wedding stress; the sentence names stress as one draw."
+    "in_our_words": "The piece lists why couples now marry in secret, health and money first and a celebrity fashion last, then quotes a therapist on the trend growing; the sentence names stress as one draw."
   },
-  "entry_point": "Ask what the line after each gap needs: the therapist on wedding stress needs stress to have been named.",
+  "entry_point": "Ask what the line after each gap needs: a line that opens with Plus caps a list of reasons, so a main reason goes before it.",
   "ways": [
-    "link to what follows",
+    "follow the run of reasons",
     "try each gap"
   ],
   "traps": [
@@ -18,8 +18,8 @@
       "why_tempting": "It sits near the opening, where the theme of a smaller wedding begins."
     },
     {
-      "choice": "2",
-      "why_tempting": "It follows other reasons for secrecy, so one more reason seems to belong there."
+      "choice": "3",
+      "why_tempting": "The therapist brought in next works on wedding stress, so a line on stress seems to lead to her; our first solve chose it."
     },
     {
       "choice": "4",
@@ -30,7 +30,7 @@
     "steps": 5,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "2",
+      "choice": "3",
       "closeness": "very near"
     }
   }

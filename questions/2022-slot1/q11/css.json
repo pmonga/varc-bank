@@ -5,28 +5,28 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "A finding on commutes and inventors, why short commutes help, a reading of it in favour of home working, and a reply that office contact matters."
+    "in_our_words": "A claim that short commutes help new ideas, a case of leaders placing offices by it, a reading of the same link in favour of home working, and a reply that office contact matters."
   },
-  "entry_point": "The sentence that opens by denying a claim needs the home-working claim just before it.",
+  "entry_point": "The sentence that names the link between long commutes and output needs, just before it, the sentence that shows that link.",
   "ways": [
-    "finding, cause, counter-view, reply",
-    "fix the firm pair"
+    "claim, case, counter-view, reply",
+    "fix the firm pairs"
   ],
   "traps": [
     {
-      "choice": "1432",
-      "why_tempting": "2 reads well as a closing line that sums up the case for the office."
+      "choice": "1243",
+      "why_tempting": "2 explains 1's finding, so it seems to belong right after it; our first solve chose it."
     },
     {
-      "choice": "2143",
-      "why_tempting": "2 is a general claim and looks like an opener."
+      "choice": "1432",
+      "why_tempting": "2 reads well as a closing line that sums up the case for the office."
     }
   ],
   "measures": {
     "steps": 5,
     "reading_needed": "whole paragraph",
     "best_wrong": {
-      "choice": "1432",
+      "choice": "1243",
       "closeness": "very near"
     }
   }

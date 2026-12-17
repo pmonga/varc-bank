@@ -1,13 +1,14 @@
 {
-  "answer": "4321",
+  "answer": "4312",
   "ways": [
     {
-      "name": "definition first, then the chain",
+      "name": "definition, working, uses, a case",
       "steps": [
         "Find the opener: 4 says what these devices are; every other sentence takes them as known.",
-        "3 follows the definition with how the signal is picked up and how far away the phone is judged.",
-        "2 puts that distance reading to use in one shop: the seller knows who is near a shelf and sends offers.",
-        "1 widens from the one shop to many trades now using the same thing, and closes: 4321."
+        "3 follows with how a phone picks up the signal and judges how far off it is. 4 then 3.",
+        "1 turns from how they work to who uses them: many trades, the shop trade named first, now use them to track customers and speak to them. 3 then 1.",
+        "2 shows those two uses in one shop: the seller judges who is near and sends offers fitted to each shelf. It is a case of 1's claim, in the trade 1 names first. 1 then 2.",
+        "So 4312."
       ],
       "skills": [
         "S-order-sentences",
@@ -22,9 +23,9 @@
       "name": "test the two closes",
       "steps": [
         "Fix 4 first and 3 second: what the device is, then how it works.",
-        "Try 4312: the list of trades comes before the shop case, so the shop case hangs at the end after the wider claim.",
-        "Try 4321: the shop case uses the distance reading of 3 at once, and the list of trades sums up as a close.",
-        "Keep the order that runs from one case out to many: 4321."
+        "Try 4321: the shop case comes first and 1 then lists the shop trade again among the rest, with no word that marks it as a widening from the case just given.",
+        "Try 4312: 1 makes the claim of use, tracking and speaking to customers, and 2 shows both at work in one shop.",
+        "Keep the order that runs from the claim to its case: 4312."
       ],
       "skills": [
         "S-order-sentences",
@@ -38,15 +39,15 @@
   ],
   "wrong": [
     {
-      "choice": "4312",
-      "why_wrong": "It puts the wide list of trades before the shop case that leads to it, and so breaks the tie between the distance reading of 3 and its use in 2."
+      "choice": "4321",
+      "why_wrong": "Our first answer. It ties the distance reading of 3 to its use in 2, but then 1 names the shop trade again among many as if it had not been shown, and 2's case of tracking and offers comes before the claim it illustrates."
     },
     {
       "choice": "4231",
       "why_wrong": "It shows the shop using distance before saying how distance is measured."
     }
   ],
-  "check": "Read 4321 through: what the device is, how its signal gives distance, one shop that uses distance, then many trades; 1's pointing word has the devices before it.",
-  "sure": "sure",
-  "doubt": null
+  "check": "Read 4312 through: what the device is, how its signal gives distance, the many trades that use it to track and reach customers, then one shop doing both.",
+  "sure": "not sure",
+  "doubt": "Our first answer was 4321. Its case: 2's judging of nearness uses 3's distance reading at once, and 1 can close by widening from one shop to many trades. It is weaker because 1 carries no mark of widening and names the shop trade first, as new, while 2 shows just the two uses 1 ends on; yet 3 to 2 is a real link, so the order is not sure."
 }
