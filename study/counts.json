@@ -1,0 +1,1890 @@
+{
+  "made_by": "scripts/bank/lists.ts",
+  "total": 642,
+  "years": {
+    "2017": {
+      "questions": 68,
+      "papers": [
+        "2017-slot1",
+        "2017-slot2"
+      ]
+    },
+    "2018": {
+      "questions": 68,
+      "papers": [
+        "2018-slot1",
+        "2018-slot2"
+      ]
+    },
+    "2019": {
+      "questions": 68,
+      "papers": [
+        "2019-slot1",
+        "2019-slot2"
+      ]
+    },
+    "2020": {
+      "questions": 78,
+      "papers": [
+        "2020-slot1",
+        "2020-slot2",
+        "2020-slot3"
+      ]
+    },
+    "2021": {
+      "questions": 72,
+      "papers": [
+        "2021-slot1",
+        "2021-slot2",
+        "2021-slot3"
+      ]
+    },
+    "2022": {
+      "questions": 72,
+      "papers": [
+        "2022-slot1",
+        "2022-slot2",
+        "2022-slot3"
+      ]
+    },
+    "2023": {
+      "questions": 72,
+      "papers": [
+        "2023-slot1",
+        "2023-slot2",
+        "2023-slot3"
+      ]
+    },
+    "2024": {
+      "questions": 72,
+      "papers": [
+        "2024-slot1",
+        "2024-slot2",
+        "2024-slot3"
+      ]
+    },
+    "2025": {
+      "questions": 72,
+      "papers": [
+        "2025-slot1",
+        "2025-slot2",
+        "2025-slot3"
+      ]
+    }
+  },
+  "kinds": {
+    "assumption": {
+      "area": "RC",
+      "all": 3,
+      "share": 0.5,
+      "share_last_three": 0.9,
+      "by_year": {
+        "2017": {
+          "count": 1,
+          "share": 1.5
+        },
+        "2018": {
+          "count": 0,
+          "share": 0
+        },
+        "2019": {
+          "count": 0,
+          "share": 0
+        },
+        "2020": {
+          "count": 0,
+          "share": 0
+        },
+        "2021": {
+          "count": 0,
+          "share": 0
+        },
+        "2022": {
+          "count": 0,
+          "share": 0
+        },
+        "2023": {
+          "count": 0,
+          "share": 0
+        },
+        "2024": {
+          "count": 0,
+          "share": 0
+        },
+        "2025": {
+          "count": 2,
+          "share": 2.8
+        }
+      },
+      "by_paper": {
+        "2017-slot1": 0,
+        "2017-slot2": 1,
+        "2018-slot1": 0,
+        "2018-slot2": 0,
+        "2019-slot1": 0,
+        "2019-slot2": 0,
+        "2020-slot1": 0,
+        "2020-slot2": 0,
+        "2020-slot3": 0,
+        "2021-slot1": 0,
+        "2021-slot2": 0,
+        "2021-slot3": 0,
+        "2022-slot1": 0,
+        "2022-slot2": 0,
+        "2022-slot3": 0,
+        "2023-slot1": 0,
+        "2023-slot2": 0,
+        "2023-slot3": 0,
+        "2024-slot1": 0,
+        "2024-slot2": 0,
+        "2024-slot3": 0,
+        "2025-slot1": 1,
+        "2025-slot2": 0,
+        "2025-slot3": 1
+      },
+      "skills": {
+        "S-eliminate": 3,
+        "S-test-argument": 3
+      }
+    },
+    "author-agrees": {
+      "area": "RC",
+      "all": 34,
+      "share": 5.3,
+      "share_last_three": 5.6,
+      "by_year": {
+        "2017": {
+          "count": 1,
+          "share": 1.5
+        },
+        "2018": {
+          "count": 2,
+          "share": 2.9
+        },
+        "2019": {
+          "count": 5,
+          "share": 7.4
+        },
+        "2020": {
+          "count": 6,
+          "share": 7.7
+        },
+        "2021": {
+          "count": 5,
+          "share": 6.9
+        },
+        "2022": {
+          "count": 3,
+          "share": 4.2
+        },
+        "2023": {
+          "count": 4,
+          "share": 5.6
+        },
+        "2024": {
+          "count": 5,
+          "share": 6.9
+        },
+        "2025": {
+          "count": 3,
+          "share": 4.2
+        }
+      },
+      "by_paper": {
+        "2017-slot1": 0,
+        "2017-slot2": 1,
+        "2018-slot1": 2,
+        "2018-slot2": 0,
+        "2019-slot1": 4,
+        "2019-slot2": 1,
+        "2020-slot1": 1,
+        "2020-slot2": 1,
+        "2020-slot3": 4,
+        "2021-slot1": 1,
+        "2021-slot2": 3,
+        "2021-slot3": 1,
+        "2022-slot1": 1,
+        "2022-slot2": 1,
+        "2022-slot3": 1,
+        "2023-slot1": 0,
+        "2023-slot2": 3,
+        "2023-slot3": 1,
+        "2024-slot1": 1,
+        "2024-slot2": 2,
+        "2024-slot3": 2,
+        "2025-slot1": 0,
+        "2025-slot2": 3,
+        "2025-slot3": 0
+      },
+      "skills": {
+        "S-apply-idea": 9,
+        "S-eliminate": 33,
+        "S-locate-and-read": 17,
+        "S-main-point": 8,
+        "S-map-argument": 7,
+        "S-read-tone": 1,
+        "S-supported-or-not": 26,
+        "S-untangle-stem": 15
+      }
+    },
+    "complete-paragraph": {
+      "area": "VA",
+      "all": 0,
+      "share": 0,
+      "share_last_three": 0,
+      "by_year": {
+        "2017": {
+          "count": 0,
+          "share": 0
+        },
+        "2018": {
+          "count": 0,
+          "share": 0
+        },
+        "2019": {
+          "count": 0,
+          "share": 0
+        },
+        "2020": {
+          "count": 0,
+          "share": 0
+        },
+        "2021": {
+          "count": 0,
+          "share": 0
+        },
+        "2022": {
+          "count": 0,
+          "share": 0
+        },
+        "2023": {
+          "count": 0,
+          "share": 0
+        },
+        "2024": {
+          "count": 0,
+          "share": 0
+        },
+        "2025": {
+          "count": 0,
+          "share": 0
+        }
+      },
+      "by_paper": {
+        "2017-slot1": 0,
+        "2017-slot2": 0,
+        "2018-slot1": 0,
+        "2018-slot2": 0,
+        "2019-slot1": 0,
+        "2019-slot2": 0,
+        "2020-slot1": 0,
+        "2020-slot2": 0,
+        "2020-slot3": 0,
+        "2021-slot1": 0,
+        "2021-slot2": 0,
+        "2021-slot3": 0,
+        "2022-slot1": 0,
+        "2022-slot2": 0,
+        "2022-slot3": 0,
+        "2023-slot1": 0,
+        "2023-slot2": 0,
+        "2023-slot3": 0,
+        "2024-slot1": 0,
+        "2024-slot2": 0,
+        "2024-slot3": 0,
+        "2025-slot1": 0,
+        "2025-slot2": 0,
+        "2025-slot3": 0
+      },
+      "skills": {}
+    },
+    "fact-stated": {
+      "area": "RC",
+      "all": 118,
+      "share": 18.4,
+      "share_last_three": 19.4,
+      "by_year": {
+        "2017": {
+          "count": 21,
+          "share": 30.9
+        },
+        "2018": {
+          "count": 13,
+          "share": 19.1
+        },
+        "2019": {
+          "count": 10,
+          "share": 14.7
+        },
+        "2020": {
+          "count": 12,
+          "share": 15.4
+        },
+        "2021": {
+          "count": 11,
+          "share": 15.3
+        },
+        "2022": {
+          "count": 9,
+          "share": 12.5
+        },
+        "2023": {
+          "count": 19,
+          "share": 26.4
+        },
+        "2024": {
+          "count": 16,
+          "share": 22.2
+        },
+        "2025": {
+          "count": 7,
+          "share": 9.7
+        }
+      },
+      "by_paper": {
+        "2017-slot1": 13,
+        "2017-slot2": 8,
+        "2018-slot1": 7,
+        "2018-slot2": 6,
+        "2019-slot1": 6,
+        "2019-slot2": 4,
+        "2020-slot1": 4,
+        "2020-slot2": 3,
+        "2020-slot3": 5,
+        "2021-slot1": 4,
+        "2021-slot2": 4,
+        "2021-slot3": 3,
+        "2022-slot1": 4,
+        "2022-slot2": 4,
+        "2022-slot3": 1,
+        "2023-slot1": 7,
+        "2023-slot2": 6,
+        "2023-slot3": 6,
+        "2024-slot1": 5,
+        "2024-slot2": 6,
+        "2024-slot3": 5,
+        "2025-slot1": 1,
+        "2025-slot2": 2,
+        "2025-slot3": 4
+      },
+      "skills": {
+        "S-eliminate": 107,
+        "S-locate-and-read": 108,
+        "S-main-point": 2,
+        "S-map-argument": 18,
+        "S-read-tone": 1,
+        "S-sentence-links": 1,
+        "S-supported-or-not": 73,
+        "S-test-argument": 2,
+        "S-untangle-stem": 69,
+        "S-word-in-context": 2
+      }
+    },
+    "inference": {
+      "area": "RC",
+      "all": 112,
+      "share": 17.4,
+      "share_last_three": 16.2,
+      "by_year": {
+        "2017": {
+          "count": 3,
+          "share": 4.4
+        },
+        "2018": {
+          "count": 12,
+          "share": 17.6
+        },
+        "2019": {
+          "count": 13,
+          "share": 19.1
+        },
+        "2020": {
+          "count": 17,
+          "share": 21.8
+        },
+        "2021": {
+          "count": 13,
+          "share": 18.1
+        },
+        "2022": {
+          "count": 19,
+          "share": 26.4
+        },
+        "2023": {
+          "count": 10,
+          "share": 13.9
+        },
+        "2024": {
+          "count": 12,
+          "share": 16.7
+        },
+        "2025": {
+          "count": 13,
+          "share": 18.1
+        }
+      },
+      "by_paper": {
+        "2017-slot1": 2,
+        "2017-slot2": 1,
+        "2018-slot1": 6,
+        "2018-slot2": 6,
+        "2019-slot1": 3,
+        "2019-slot2": 10,
+        "2020-slot1": 8,
+        "2020-slot2": 5,
+        "2020-slot3": 4,
+        "2021-slot1": 6,
+        "2021-slot2": 3,
+        "2021-slot3": 4,
+        "2022-slot1": 8,
+        "2022-slot2": 3,
+        "2022-slot3": 8,
+        "2023-slot1": 3,
+        "2023-slot2": 3,
+        "2023-slot3": 4,
+        "2024-slot1": 2,
+        "2024-slot2": 6,
+        "2024-slot3": 4,
+        "2025-slot1": 3,
+        "2025-slot2": 6,
+        "2025-slot3": 4
+      },
+      "skills": {
+        "S-apply-idea": 41,
+        "S-eliminate": 104,
+        "S-locate-and-read": 80,
+        "S-main-point": 4,
+        "S-map-argument": 10,
+        "S-read-tone": 2,
+        "S-supported-or-not": 72,
+        "S-test-argument": 1,
+        "S-untangle-stem": 44,
+        "S-word-in-context": 4
+      }
+    },
+    "main-idea": {
+      "area": "RC",
+      "all": 49,
+      "share": 7.6,
+      "share_last_three": 4.6,
+      "by_year": {
+        "2017": {
+          "count": 11,
+          "share": 16.2
+        },
+        "2018": {
+          "count": 6,
+          "share": 8.8
+        },
+        "2019": {
+          "count": 1,
+          "share": 1.5
+        },
+        "2020": {
+          "count": 6,
+          "share": 7.7
+        },
+        "2021": {
+          "count": 7,
+          "share": 9.7
+        },
+        "2022": {
+          "count": 8,
+          "share": 11.1
+        },
+        "2023": {
+          "count": 1,
+          "share": 1.4
+        },
+        "2024": {
+          "count": 3,
+          "share": 4.2
+        },
+        "2025": {
+          "count": 6,
+          "share": 8.3
+        }
+      },
+      "by_paper": {
+        "2017-slot1": 5,
+        "2017-slot2": 6,
+        "2018-slot1": 2,
+        "2018-slot2": 4,
+        "2019-slot1": 0,
+        "2019-slot2": 1,
+        "2020-slot1": 3,
+        "2020-slot2": 2,
+        "2020-slot3": 1,
+        "2021-slot1": 1,
+        "2021-slot2": 1,
+        "2021-slot3": 5,
+        "2022-slot1": 2,
+        "2022-slot2": 3,
+        "2022-slot3": 3,
+        "2023-slot1": 1,
+        "2023-slot2": 0,
+        "2023-slot3": 0,
+        "2024-slot1": 2,
+        "2024-slot2": 1,
+        "2024-slot3": 0,
+        "2025-slot1": 4,
+        "2025-slot2": 0,
+        "2025-slot3": 2
+      },
+      "skills": {
+        "S-eliminate": 49,
+        "S-judge-summary": 7,
+        "S-locate-and-read": 4,
+        "S-main-point": 47,
+        "S-map-argument": 33,
+        "S-supported-or-not": 7
+      }
+    },
+    "meaning-in-context": {
+      "area": "RC",
+      "all": 37,
+      "share": 5.8,
+      "share_last_three": 4.2,
+      "by_year": {
+        "2017": {
+          "count": 2,
+          "share": 2.9
+        },
+        "2018": {
+          "count": 6,
+          "share": 8.8
+        },
+        "2019": {
+          "count": 7,
+          "share": 10.3
+        },
+        "2020": {
+          "count": 4,
+          "share": 5.1
+        },
+        "2021": {
+          "count": 3,
+          "share": 4.2
+        },
+        "2022": {
+          "count": 6,
+          "share": 8.3
+        },
+        "2023": {
+          "count": 0,
+          "share": 0
+        },
+        "2024": {
+          "count": 4,
+          "share": 5.6
+        },
+        "2025": {
+          "count": 5,
+          "share": 6.9
+        }
+      },
+      "by_paper": {
+        "2017-slot1": 1,
+        "2017-slot2": 1,
+        "2018-slot1": 5,
+        "2018-slot2": 1,
+        "2019-slot1": 3,
+        "2019-slot2": 4,
+        "2020-slot1": 1,
+        "2020-slot2": 3,
+        "2020-slot3": 0,
+        "2021-slot1": 0,
+        "2021-slot2": 2,
+        "2021-slot3": 1,
+        "2022-slot1": 1,
+        "2022-slot2": 3,
+        "2022-slot3": 2,
+        "2023-slot1": 0,
+        "2023-slot2": 0,
+        "2023-slot3": 0,
+        "2024-slot1": 2,
+        "2024-slot2": 0,
+        "2024-slot3": 2,
+        "2025-slot1": 3,
+        "2025-slot2": 0,
+        "2025-slot3": 2
+      },
+      "skills": {
+        "S-apply-idea": 2,
+        "S-eliminate": 37,
+        "S-locate-and-read": 27,
+        "S-map-argument": 1,
+        "S-read-tone": 1,
+        "S-sentence-links": 1,
+        "S-supported-or-not": 8,
+        "S-untangle-stem": 1,
+        "S-word-in-context": 33
+      }
+    },
+    "odd-one-out": {
+      "area": "VA",
+      "all": 48,
+      "share": 7.5,
+      "share_last_three": 8.3,
+      "by_year": {
+        "2017": {
+          "count": 6,
+          "share": 8.8
+        },
+        "2018": {
+          "count": 6,
+          "share": 8.8
+        },
+        "2019": {
+          "count": 6,
+          "share": 8.8
+        },
+        "2020": {
+          "count": 6,
+          "share": 7.7
+        },
+        "2021": {
+          "count": 6,
+          "share": 8.3
+        },
+        "2022": {
+          "count": 0,
+          "share": 0
+        },
+        "2023": {
+          "count": 6,
+          "share": 8.3
+        },
+        "2024": {
+          "count": 6,
+          "share": 8.3
+        },
+        "2025": {
+          "count": 6,
+          "share": 8.3
+        }
+      },
+      "by_paper": {
+        "2017-slot1": 3,
+        "2017-slot2": 3,
+        "2018-slot1": 3,
+        "2018-slot2": 3,
+        "2019-slot1": 3,
+        "2019-slot2": 3,
+        "2020-slot1": 2,
+        "2020-slot2": 2,
+        "2020-slot3": 2,
+        "2021-slot1": 2,
+        "2021-slot2": 2,
+        "2021-slot3": 2,
+        "2022-slot1": 0,
+        "2022-slot2": 0,
+        "2022-slot3": 0,
+        "2023-slot1": 2,
+        "2023-slot2": 2,
+        "2023-slot3": 2,
+        "2024-slot1": 2,
+        "2024-slot2": 2,
+        "2024-slot3": 2,
+        "2025-slot1": 2,
+        "2025-slot2": 2,
+        "2025-slot3": 2
+      },
+      "skills": {
+        "S-eliminate": 23,
+        "S-main-point": 17,
+        "S-odd-sentence": 48,
+        "S-sentence-links": 47
+      }
+    },
+    "order-sentences": {
+      "area": "VA",
+      "all": 63,
+      "share": 9.8,
+      "share_last_three": 5.6,
+      "by_year": {
+        "2017": {
+          "count": 8,
+          "share": 11.8
+        },
+        "2018": {
+          "count": 8,
+          "share": 11.8
+        },
+        "2019": {
+          "count": 8,
+          "share": 11.8
+        },
+        "2020": {
+          "count": 9,
+          "share": 11.5
+        },
+        "2021": {
+          "count": 9,
+          "share": 12.5
+        },
+        "2022": {
+          "count": 9,
+          "share": 12.5
+        },
+        "2023": {
+          "count": 6,
+          "share": 8.3
+        },
+        "2024": {
+          "count": 0,
+          "share": 0
+        },
+        "2025": {
+          "count": 6,
+          "share": 8.3
+        }
+      },
+      "by_paper": {
+        "2017-slot1": 4,
+        "2017-slot2": 4,
+        "2018-slot1": 4,
+        "2018-slot2": 4,
+        "2019-slot1": 4,
+        "2019-slot2": 4,
+        "2020-slot1": 3,
+        "2020-slot2": 3,
+        "2020-slot3": 3,
+        "2021-slot1": 3,
+        "2021-slot2": 3,
+        "2021-slot3": 3,
+        "2022-slot1": 3,
+        "2022-slot2": 3,
+        "2022-slot3": 3,
+        "2023-slot1": 2,
+        "2023-slot2": 2,
+        "2023-slot3": 2,
+        "2024-slot1": 0,
+        "2024-slot2": 0,
+        "2024-slot3": 0,
+        "2025-slot1": 2,
+        "2025-slot2": 2,
+        "2025-slot3": 2
+      },
+      "skills": {
+        "S-eliminate": 42,
+        "S-map-argument": 5,
+        "S-order-sentences": 63,
+        "S-sentence-links": 63
+      }
+    },
+    "place-sentence": {
+      "area": "VA",
+      "all": 27,
+      "share": 4.2,
+      "share_last_three": 9.7,
+      "by_year": {
+        "2017": {
+          "count": 0,
+          "share": 0
+        },
+        "2018": {
+          "count": 0,
+          "share": 0
+        },
+        "2019": {
+          "count": 0,
+          "share": 0
+        },
+        "2020": {
+          "count": 0,
+          "share": 0
+        },
+        "2021": {
+          "count": 0,
+          "share": 0
+        },
+        "2022": {
+          "count": 6,
+          "share": 8.3
+        },
+        "2023": {
+          "count": 6,
+          "share": 8.3
+        },
+        "2024": {
+          "count": 9,
+          "share": 12.5
+        },
+        "2025": {
+          "count": 6,
+          "share": 8.3
+        }
+      },
+      "by_paper": {
+        "2017-slot1": 0,
+        "2017-slot2": 0,
+        "2018-slot1": 0,
+        "2018-slot2": 0,
+        "2019-slot1": 0,
+        "2019-slot2": 0,
+        "2020-slot1": 0,
+        "2020-slot2": 0,
+        "2020-slot3": 0,
+        "2021-slot1": 0,
+        "2021-slot2": 0,
+        "2021-slot3": 0,
+        "2022-slot1": 2,
+        "2022-slot2": 2,
+        "2022-slot3": 2,
+        "2023-slot1": 2,
+        "2023-slot2": 2,
+        "2023-slot3": 2,
+        "2024-slot1": 3,
+        "2024-slot2": 3,
+        "2024-slot3": 3,
+        "2025-slot1": 2,
+        "2025-slot2": 2,
+        "2025-slot3": 2
+      },
+      "skills": {
+        "S-eliminate": 26,
+        "S-place-sentence": 27,
+        "S-sentence-links": 27
+      }
+    },
+    "purpose-of-part": {
+      "area": "RC",
+      "all": 40,
+      "share": 6.2,
+      "share_last_three": 8.3,
+      "by_year": {
+        "2017": {
+          "count": 9,
+          "share": 13.2
+        },
+        "2018": {
+          "count": 3,
+          "share": 4.4
+        },
+        "2019": {
+          "count": 5,
+          "share": 7.4
+        },
+        "2020": {
+          "count": 2,
+          "share": 2.6
+        },
+        "2021": {
+          "count": 3,
+          "share": 4.2
+        },
+        "2022": {
+          "count": 0,
+          "share": 0
+        },
+        "2023": {
+          "count": 7,
+          "share": 9.7
+        },
+        "2024": {
+          "count": 3,
+          "share": 4.2
+        },
+        "2025": {
+          "count": 8,
+          "share": 11.1
+        }
+      },
+      "by_paper": {
+        "2017-slot1": 3,
+        "2017-slot2": 6,
+        "2018-slot1": 0,
+        "2018-slot2": 3,
+        "2019-slot1": 4,
+        "2019-slot2": 1,
+        "2020-slot1": 0,
+        "2020-slot2": 1,
+        "2020-slot3": 1,
+        "2021-slot1": 1,
+        "2021-slot2": 1,
+        "2021-slot3": 1,
+        "2022-slot1": 0,
+        "2022-slot2": 0,
+        "2022-slot3": 0,
+        "2023-slot1": 3,
+        "2023-slot2": 1,
+        "2023-slot3": 3,
+        "2024-slot1": 2,
+        "2024-slot2": 1,
+        "2024-slot3": 0,
+        "2025-slot1": 3,
+        "2025-slot2": 4,
+        "2025-slot3": 1
+      },
+      "skills": {
+        "S-eliminate": 39,
+        "S-locate-and-read": 35,
+        "S-main-point": 3,
+        "S-map-argument": 31,
+        "S-read-tone": 4,
+        "S-supported-or-not": 9,
+        "S-untangle-stem": 2,
+        "S-word-in-context": 3
+      }
+    },
+    "strengthen-weaken": {
+      "area": "RC",
+      "all": 41,
+      "share": 6.4,
+      "share_last_three": 6,
+      "by_year": {
+        "2017": {
+          "count": 0,
+          "share": 0
+        },
+        "2018": {
+          "count": 6,
+          "share": 8.8
+        },
+        "2019": {
+          "count": 7,
+          "share": 10.3
+        },
+        "2020": {
+          "count": 6,
+          "share": 7.7
+        },
+        "2021": {
+          "count": 6,
+          "share": 8.3
+        },
+        "2022": {
+          "count": 3,
+          "share": 4.2
+        },
+        "2023": {
+          "count": 7,
+          "share": 9.7
+        },
+        "2024": {
+          "count": 2,
+          "share": 2.8
+        },
+        "2025": {
+          "count": 4,
+          "share": 5.6
+        }
+      },
+      "by_paper": {
+        "2017-slot1": 0,
+        "2017-slot2": 0,
+        "2018-slot1": 2,
+        "2018-slot2": 4,
+        "2019-slot1": 4,
+        "2019-slot2": 3,
+        "2020-slot1": 1,
+        "2020-slot2": 2,
+        "2020-slot3": 3,
+        "2021-slot1": 3,
+        "2021-slot2": 2,
+        "2021-slot3": 1,
+        "2022-slot1": 0,
+        "2022-slot2": 2,
+        "2022-slot3": 1,
+        "2023-slot1": 2,
+        "2023-slot2": 3,
+        "2023-slot3": 2,
+        "2024-slot1": 1,
+        "2024-slot2": 0,
+        "2024-slot3": 1,
+        "2025-slot1": 1,
+        "2025-slot2": 1,
+        "2025-slot3": 2
+      },
+      "skills": {
+        "S-apply-idea": 2,
+        "S-eliminate": 37,
+        "S-locate-and-read": 13,
+        "S-main-point": 6,
+        "S-map-argument": 4,
+        "S-sentence-links": 1,
+        "S-supported-or-not": 8,
+        "S-test-argument": 38,
+        "S-untangle-stem": 18
+      }
+    },
+    "summary": {
+      "area": "VA",
+      "all": 66,
+      "share": 10.3,
+      "share_last_three": 9.7,
+      "by_year": {
+        "2017": {
+          "count": 6,
+          "share": 8.8
+        },
+        "2018": {
+          "count": 6,
+          "share": 8.8
+        },
+        "2019": {
+          "count": 6,
+          "share": 8.8
+        },
+        "2020": {
+          "count": 9,
+          "share": 11.5
+        },
+        "2021": {
+          "count": 9,
+          "share": 12.5
+        },
+        "2022": {
+          "count": 9,
+          "share": 12.5
+        },
+        "2023": {
+          "count": 6,
+          "share": 8.3
+        },
+        "2024": {
+          "count": 9,
+          "share": 12.5
+        },
+        "2025": {
+          "count": 6,
+          "share": 8.3
+        }
+      },
+      "by_paper": {
+        "2017-slot1": 3,
+        "2017-slot2": 3,
+        "2018-slot1": 3,
+        "2018-slot2": 3,
+        "2019-slot1": 3,
+        "2019-slot2": 3,
+        "2020-slot1": 3,
+        "2020-slot2": 3,
+        "2020-slot3": 3,
+        "2021-slot1": 3,
+        "2021-slot2": 3,
+        "2021-slot3": 3,
+        "2022-slot1": 3,
+        "2022-slot2": 3,
+        "2022-slot3": 3,
+        "2023-slot1": 2,
+        "2023-slot2": 2,
+        "2023-slot3": 2,
+        "2024-slot1": 3,
+        "2024-slot2": 3,
+        "2024-slot3": 3,
+        "2025-slot1": 2,
+        "2025-slot2": 2,
+        "2025-slot3": 2
+      },
+      "skills": {
+        "S-eliminate": 66,
+        "S-judge-summary": 66,
+        "S-locate-and-read": 1,
+        "S-main-point": 57,
+        "S-supported-or-not": 2,
+        "S-word-in-context": 1
+      }
+    },
+    "tone": {
+      "area": "RC",
+      "all": 4,
+      "share": 0.6,
+      "share_last_three": 1.4,
+      "by_year": {
+        "2017": {
+          "count": 0,
+          "share": 0
+        },
+        "2018": {
+          "count": 0,
+          "share": 0
+        },
+        "2019": {
+          "count": 0,
+          "share": 0
+        },
+        "2020": {
+          "count": 1,
+          "share": 1.3
+        },
+        "2021": {
+          "count": 0,
+          "share": 0
+        },
+        "2022": {
+          "count": 0,
+          "share": 0
+        },
+        "2023": {
+          "count": 0,
+          "share": 0
+        },
+        "2024": {
+          "count": 3,
+          "share": 4.2
+        },
+        "2025": {
+          "count": 0,
+          "share": 0
+        }
+      },
+      "by_paper": {
+        "2017-slot1": 0,
+        "2017-slot2": 0,
+        "2018-slot1": 0,
+        "2018-slot2": 0,
+        "2019-slot1": 0,
+        "2019-slot2": 0,
+        "2020-slot1": 0,
+        "2020-slot2": 1,
+        "2020-slot3": 0,
+        "2021-slot1": 0,
+        "2021-slot2": 0,
+        "2021-slot3": 0,
+        "2022-slot1": 0,
+        "2022-slot2": 0,
+        "2022-slot3": 0,
+        "2023-slot1": 0,
+        "2023-slot2": 0,
+        "2023-slot3": 0,
+        "2024-slot1": 1,
+        "2024-slot2": 0,
+        "2024-slot3": 2,
+        "2025-slot1": 0,
+        "2025-slot2": 0,
+        "2025-slot3": 0
+      },
+      "skills": {
+        "S-eliminate": 4,
+        "S-locate-and-read": 2,
+        "S-main-point": 1,
+        "S-read-tone": 4
+      }
+    }
+  },
+  "skills": {
+    "S-apply-idea": {
+      "any": 54,
+      "first": 50,
+      "by_kind": {
+        "author-agrees": 9,
+        "inference": 41,
+        "meaning-in-context": 2,
+        "strengthen-weaken": 2
+      },
+      "by_year": {
+        "2017": 3,
+        "2018": 5,
+        "2019": 7,
+        "2020": 9,
+        "2021": 8,
+        "2022": 8,
+        "2023": 4,
+        "2024": 6,
+        "2025": 4
+      }
+    },
+    "S-eliminate": {
+      "any": 570,
+      "first": 9,
+      "by_kind": {
+        "assumption": 3,
+        "author-agrees": 33,
+        "fact-stated": 107,
+        "inference": 104,
+        "main-idea": 49,
+        "meaning-in-context": 37,
+        "odd-one-out": 23,
+        "order-sentences": 42,
+        "place-sentence": 26,
+        "purpose-of-part": 39,
+        "strengthen-weaken": 37,
+        "summary": 66,
+        "tone": 4
+      },
+      "by_year": {
+        "2017": 59,
+        "2018": 64,
+        "2019": 64,
+        "2020": 71,
+        "2021": 60,
+        "2022": 66,
+        "2023": 62,
+        "2024": 68,
+        "2025": 56
+      }
+    },
+    "S-judge-summary": {
+      "any": 73,
+      "first": 69,
+      "by_kind": {
+        "main-idea": 7,
+        "summary": 66
+      },
+      "by_year": {
+        "2017": 7,
+        "2018": 6,
+        "2019": 6,
+        "2020": 9,
+        "2021": 9,
+        "2022": 10,
+        "2023": 6,
+        "2024": 11,
+        "2025": 9
+      }
+    },
+    "S-locate-and-read": {
+      "any": 287,
+      "first": 241,
+      "by_kind": {
+        "author-agrees": 17,
+        "fact-stated": 108,
+        "inference": 80,
+        "main-idea": 4,
+        "meaning-in-context": 27,
+        "purpose-of-part": 35,
+        "strengthen-weaken": 13,
+        "summary": 1,
+        "tone": 2
+      },
+      "by_year": {
+        "2017": 34,
+        "2018": 27,
+        "2019": 36,
+        "2020": 38,
+        "2021": 29,
+        "2022": 31,
+        "2023": 34,
+        "2024": 30,
+        "2025": 28
+      }
+    },
+    "S-main-point": {
+      "any": 145,
+      "first": 125,
+      "by_kind": {
+        "author-agrees": 8,
+        "fact-stated": 2,
+        "inference": 4,
+        "main-idea": 47,
+        "odd-one-out": 17,
+        "purpose-of-part": 3,
+        "strengthen-weaken": 6,
+        "summary": 57,
+        "tone": 1
+      },
+      "by_year": {
+        "2017": 15,
+        "2018": 18,
+        "2019": 12,
+        "2020": 17,
+        "2021": 18,
+        "2022": 19,
+        "2023": 16,
+        "2024": 17,
+        "2025": 13
+      }
+    },
+    "S-map-argument": {
+      "any": 109,
+      "first": 95,
+      "by_kind": {
+        "author-agrees": 7,
+        "fact-stated": 18,
+        "inference": 10,
+        "main-idea": 33,
+        "meaning-in-context": 1,
+        "order-sentences": 5,
+        "purpose-of-part": 31,
+        "strengthen-weaken": 4
+      },
+      "by_year": {
+        "2017": 14,
+        "2018": 16,
+        "2019": 9,
+        "2020": 10,
+        "2021": 11,
+        "2022": 10,
+        "2023": 16,
+        "2024": 8,
+        "2025": 15
+      }
+    },
+    "S-odd-sentence": {
+      "any": 48,
+      "first": 48,
+      "by_kind": {
+        "odd-one-out": 48
+      },
+      "by_year": {
+        "2017": 6,
+        "2018": 6,
+        "2019": 6,
+        "2020": 6,
+        "2021": 6,
+        "2023": 6,
+        "2024": 6,
+        "2025": 6
+      }
+    },
+    "S-order-sentences": {
+      "any": 63,
+      "first": 63,
+      "by_kind": {
+        "order-sentences": 63
+      },
+      "by_year": {
+        "2017": 8,
+        "2018": 8,
+        "2019": 8,
+        "2020": 9,
+        "2021": 9,
+        "2022": 9,
+        "2023": 6,
+        "2025": 6
+      }
+    },
+    "S-place-sentence": {
+      "any": 27,
+      "first": 27,
+      "by_kind": {
+        "place-sentence": 27
+      },
+      "by_year": {
+        "2022": 6,
+        "2023": 6,
+        "2024": 9,
+        "2025": 6
+      }
+    },
+    "S-read-tone": {
+      "any": 13,
+      "first": 12,
+      "by_kind": {
+        "author-agrees": 1,
+        "fact-stated": 1,
+        "inference": 2,
+        "meaning-in-context": 1,
+        "purpose-of-part": 4,
+        "tone": 4
+      },
+      "by_year": {
+        "2017": 3,
+        "2018": 3,
+        "2020": 1,
+        "2023": 2,
+        "2024": 4
+      }
+    },
+    "S-sentence-links": {
+      "any": 140,
+      "first": 140,
+      "by_kind": {
+        "fact-stated": 1,
+        "meaning-in-context": 1,
+        "odd-one-out": 47,
+        "order-sentences": 63,
+        "place-sentence": 27,
+        "strengthen-weaken": 1
+      },
+      "by_year": {
+        "2017": 14,
+        "2018": 13,
+        "2019": 15,
+        "2020": 16,
+        "2021": 15,
+        "2022": 16,
+        "2023": 18,
+        "2024": 15,
+        "2025": 18
+      }
+    },
+    "S-supported-or-not": {
+      "any": 205,
+      "first": 117,
+      "by_kind": {
+        "author-agrees": 26,
+        "fact-stated": 73,
+        "inference": 72,
+        "main-idea": 7,
+        "meaning-in-context": 8,
+        "purpose-of-part": 9,
+        "strengthen-weaken": 8,
+        "summary": 2
+      },
+      "by_year": {
+        "2017": 15,
+        "2018": 21,
+        "2019": 21,
+        "2020": 26,
+        "2021": 22,
+        "2022": 26,
+        "2023": 23,
+        "2024": 27,
+        "2025": 24
+      }
+    },
+    "S-test-argument": {
+      "any": 44,
+      "first": 43,
+      "by_kind": {
+        "assumption": 3,
+        "fact-stated": 2,
+        "inference": 1,
+        "strengthen-weaken": 38
+      },
+      "by_year": {
+        "2017": 1,
+        "2018": 6,
+        "2019": 9,
+        "2020": 5,
+        "2021": 5,
+        "2022": 3,
+        "2023": 7,
+        "2024": 2,
+        "2025": 6
+      }
+    },
+    "S-untangle-stem": {
+      "any": 149,
+      "first": 144,
+      "by_kind": {
+        "author-agrees": 15,
+        "fact-stated": 69,
+        "inference": 44,
+        "meaning-in-context": 1,
+        "purpose-of-part": 2,
+        "strengthen-weaken": 18
+      },
+      "by_year": {
+        "2017": 9,
+        "2018": 9,
+        "2019": 18,
+        "2020": 19,
+        "2021": 18,
+        "2022": 22,
+        "2023": 20,
+        "2024": 21,
+        "2025": 13
+      }
+    },
+    "S-word-in-context": {
+      "any": 43,
+      "first": 43,
+      "by_kind": {
+        "fact-stated": 2,
+        "inference": 4,
+        "meaning-in-context": 33,
+        "purpose-of-part": 3,
+        "summary": 1
+      },
+      "by_year": {
+        "2017": 4,
+        "2018": 8,
+        "2019": 10,
+        "2020": 6,
+        "2021": 3,
+        "2022": 4,
+        "2024": 4,
+        "2025": 4
+      }
+    }
+  },
+  "knowledge": {
+    "K-academic-vocabulary": {
+      "any": 18,
+      "first": 17,
+      "by_kind": {
+        "inference": 2,
+        "meaning-in-context": 12,
+        "purpose-of-part": 1,
+        "summary": 3
+      },
+      "by_year": {
+        "2017": 1,
+        "2019": 5,
+        "2020": 3,
+        "2022": 3,
+        "2024": 3,
+        "2025": 3
+      }
+    },
+    "K-argument-support": {
+      "any": 49,
+      "first": 49,
+      "by_kind": {
+        "assumption": 3,
+        "author-agrees": 1,
+        "fact-stated": 2,
+        "inference": 2,
+        "purpose-of-part": 1,
+        "strengthen-weaken": 40
+      },
+      "by_year": {
+        "2017": 1,
+        "2018": 7,
+        "2019": 9,
+        "2020": 8,
+        "2021": 6,
+        "2022": 3,
+        "2023": 7,
+        "2024": 2,
+        "2025": 6
+      }
+    },
+    "K-choice-faults": {
+      "any": 486,
+      "first": 142,
+      "by_kind": {
+        "assumption": 3,
+        "author-agrees": 33,
+        "fact-stated": 111,
+        "inference": 111,
+        "main-idea": 49,
+        "meaning-in-context": 36,
+        "place-sentence": 2,
+        "purpose-of-part": 38,
+        "strengthen-weaken": 33,
+        "summary": 66,
+        "tone": 4
+      },
+      "by_year": {
+        "2017": 54,
+        "2018": 52,
+        "2019": 54,
+        "2020": 63,
+        "2021": 54,
+        "2022": 56,
+        "2023": 47,
+        "2024": 59,
+        "2025": 47
+      }
+    },
+    "K-context-clues": {
+      "any": 52,
+      "first": 51,
+      "by_kind": {
+        "fact-stated": 4,
+        "inference": 9,
+        "meaning-in-context": 35,
+        "purpose-of-part": 2,
+        "tone": 2
+      },
+      "by_year": {
+        "2017": 3,
+        "2018": 8,
+        "2019": 10,
+        "2020": 7,
+        "2021": 5,
+        "2022": 7,
+        "2024": 7,
+        "2025": 5
+      }
+    },
+    "K-ethics-terms": {
+      "any": 1,
+      "first": 1,
+      "by_kind": {
+        "meaning-in-context": 1
+      },
+      "by_year": {
+        "2025": 1
+      }
+    },
+    "K-figurative-language": {
+      "any": 22,
+      "first": 21,
+      "by_kind": {
+        "fact-stated": 1,
+        "inference": 4,
+        "meaning-in-context": 10,
+        "place-sentence": 1,
+        "purpose-of-part": 5,
+        "tone": 1
+      },
+      "by_year": {
+        "2017": 5,
+        "2018": 6,
+        "2019": 2,
+        "2020": 2,
+        "2021": 2,
+        "2022": 3,
+        "2023": 1,
+        "2024": 1
+      }
+    },
+    "K-negative-stems": {
+      "any": 150,
+      "first": 147,
+      "by_kind": {
+        "author-agrees": 15,
+        "fact-stated": 69,
+        "inference": 45,
+        "meaning-in-context": 1,
+        "purpose-of-part": 2,
+        "strengthen-weaken": 18
+      },
+      "by_year": {
+        "2017": 9,
+        "2018": 9,
+        "2019": 18,
+        "2020": 20,
+        "2021": 18,
+        "2022": 22,
+        "2023": 20,
+        "2024": 21,
+        "2025": 13
+      }
+    },
+    "K-paragraph-roles": {
+      "any": 198,
+      "first": 175,
+      "by_kind": {
+        "author-agrees": 11,
+        "fact-stated": 19,
+        "inference": 11,
+        "main-idea": 40,
+        "meaning-in-context": 1,
+        "odd-one-out": 5,
+        "order-sentences": 60,
+        "place-sentence": 6,
+        "purpose-of-part": 31,
+        "strengthen-weaken": 3,
+        "summary": 10,
+        "tone": 1
+      },
+      "by_year": {
+        "2017": 30,
+        "2018": 27,
+        "2019": 22,
+        "2020": 21,
+        "2021": 17,
+        "2022": 23,
+        "2023": 22,
+        "2024": 13,
+        "2025": 23
+      }
+    },
+    "K-paragraph-unity": {
+      "any": 73,
+      "first": 55,
+      "by_kind": {
+        "odd-one-out": 48,
+        "place-sentence": 25
+      },
+      "by_year": {
+        "2017": 6,
+        "2018": 6,
+        "2019": 6,
+        "2020": 6,
+        "2021": 6,
+        "2022": 5,
+        "2023": 12,
+        "2024": 14,
+        "2025": 12
+      }
+    },
+    "K-question-stems": {
+      "any": 261,
+      "first": 233,
+      "by_kind": {
+        "assumption": 2,
+        "author-agrees": 24,
+        "fact-stated": 96,
+        "inference": 88,
+        "main-idea": 5,
+        "meaning-in-context": 11,
+        "purpose-of-part": 23,
+        "strengthen-weaken": 12
+      },
+      "by_year": {
+        "2017": 37,
+        "2018": 25,
+        "2019": 32,
+        "2020": 33,
+        "2021": 28,
+        "2022": 25,
+        "2023": 25,
+        "2024": 32,
+        "2025": 24
+      }
+    },
+    "K-reference-words": {
+      "any": 128,
+      "first": 123,
+      "by_kind": {
+        "fact-stated": 1,
+        "meaning-in-context": 1,
+        "odd-one-out": 44,
+        "order-sentences": 61,
+        "place-sentence": 21
+      },
+      "by_year": {
+        "2017": 15,
+        "2018": 10,
+        "2019": 13,
+        "2020": 15,
+        "2021": 15,
+        "2022": 15,
+        "2023": 15,
+        "2024": 13,
+        "2025": 17
+      }
+    },
+    "K-signal-words": {
+      "any": 112,
+      "first": 82,
+      "by_kind": {
+        "author-agrees": 2,
+        "fact-stated": 2,
+        "inference": 3,
+        "main-idea": 15,
+        "odd-one-out": 11,
+        "order-sentences": 52,
+        "place-sentence": 18,
+        "purpose-of-part": 6,
+        "summary": 3
+      },
+      "by_year": {
+        "2017": 12,
+        "2018": 9,
+        "2019": 14,
+        "2020": 12,
+        "2021": 13,
+        "2022": 13,
+        "2023": 15,
+        "2024": 7,
+        "2025": 17
+      }
+    },
+    "K-summary-tests": {
+      "any": 92,
+      "first": 81,
+      "by_kind": {
+        "main-idea": 24,
+        "odd-one-out": 1,
+        "strengthen-weaken": 1,
+        "summary": 66
+      },
+      "by_year": {
+        "2017": 11,
+        "2018": 8,
+        "2019": 7,
+        "2020": 11,
+        "2021": 14,
+        "2022": 12,
+        "2023": 7,
+        "2024": 12,
+        "2025": 10
+      }
+    },
+    "K-tone-words": {
+      "any": 11,
+      "first": 10,
+      "by_kind": {
+        "author-agrees": 1,
+        "fact-stated": 1,
+        "inference": 2,
+        "purpose-of-part": 3,
+        "tone": 4
+      },
+      "by_year": {
+        "2017": 2,
+        "2018": 3,
+        "2020": 1,
+        "2023": 2,
+        "2024": 3
+      }
+    }
+  },
+  "missing": {
+    "skills": [],
+    "knowledge": []
+  },
+  "unused": {
+    "skills": [],
+    "knowledge": []
+  },
+  "modules": {
+    "M-argument": {
+      "section": "Reading a passage",
+      "kinds": [
+        "strengthen-weaken",
+        "assumption"
+      ],
+      "questions": 44,
+      "share": 6.9
+    },
+    "M-inference": {
+      "section": "Reading a passage",
+      "kinds": [
+        "inference",
+        "author-agrees"
+      ],
+      "questions": 146,
+      "share": 22.7
+    },
+    "M-main-idea": {
+      "section": "Reading a passage",
+      "kinds": [
+        "main-idea"
+      ],
+      "questions": 49,
+      "share": 7.6
+    },
+    "M-meaning-in-context": {
+      "section": "Reading a passage",
+      "kinds": [
+        "meaning-in-context"
+      ],
+      "questions": 37,
+      "share": 5.8
+    },
+    "M-paragraph-fit": {
+      "section": "Paragraphs and sentences",
+      "kinds": [
+        "odd-one-out",
+        "place-sentence",
+        "complete-paragraph"
+      ],
+      "questions": 75,
+      "share": 11.7
+    },
+    "M-purpose-and-tone": {
+      "section": "Reading a passage",
+      "kinds": [
+        "purpose-of-part",
+        "tone"
+      ],
+      "questions": 44,
+      "share": 6.9
+    },
+    "M-sentence-order": {
+      "section": "Paragraphs and sentences",
+      "kinds": [
+        "order-sentences"
+      ],
+      "questions": 63,
+      "share": 9.8
+    },
+    "M-stated-detail": {
+      "section": "Reading a passage",
+      "kinds": [
+        "fact-stated"
+      ],
+      "questions": 118,
+      "share": 18.4
+    },
+    "M-summary": {
+      "section": "Paragraphs and sentences",
+      "kinds": [
+        "summary"
+      ],
+      "questions": 66,
+      "share": 10.3
+    }
+  },
+  "problems": []
+}
