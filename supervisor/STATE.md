@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Thu 17 Dec 2026, 22:16 IST, round 43.
+
+- **Head of `main` last reviewed:** `344e3f9` (planning chat, docs only: design copy v1.02, section 1: validated when the key agrees with our blind solve, sure or not sure; a record rewritten after the key was seen is validated only by a person). Before it `2aa5370` (0049), sound (round 42). No agent merge since. No tests run this round (no code change).
+- **from-owner entry 5 (22:02) taken in:** not-sure that agrees = validated (design mended); the differs re-read a year to a note by my gate, with the guard: "persuaded" must name the thing in the passage our first solve missed, never "the key says so"; explanations not fetched; step 7 not started until the owner says what a student sees; go on with solves 2019 to 2017, each keyed after.
+- **Sent round 43:** **0053** (0040 again: check rule 9 (a) sure or not sure, no re-solved entry; key.ts validates not-sure agrees with what "the 2iim key agrees with a not-sure solve; its doubt is kept"; `--all --note 0053`; stops if design copy not v1.02). **0054** (2024 differs re-read, copy of 0037 + guard; 10: 2024-1 q03 q13; 2024-2 q08 q13 q14 q18; 2024-3 q03 q07 q14 q17; 5 were sure; typed: 2024-1 q03, 2024-2 q14; key.ts --paper --note 0054 then key-compare; stops if 0043 not on main).
+- **Queue (round 43):** 0050 (running since 22:00 IST), 0051, 0052, 0053, 0054.
+- **On 0050 merge look for:** as 0047; read 8 (q02,05,08,11,14,17,20,23 or nearest) + every not sure + every order, answer first (`~/scratch-varc/r41/show.sh`). 34 questions: watch the not-sure share (stop above a quarter). Then send solve 2019-2 (check its build by a scratch build; `~/scratch-varc/r29/build-2019-2.txt`) + its 2iim page + key notes.
+- **On 0051 merge look for:** only BANK_STATUS; ≤ 33 of 80; one page.
+- **On 0052 merge look for:** as 0049; only 2019-1's files; my count after. Note: before 0053, key.ts validates only sure agrees.
+- **On 0053 merge look for:** check-records diff whole (rule 9 only; re-solved still only by person); key.ts diff whole; tests mended not loosened (count not falling); only metadata.json in questions; key-compare same bytes; my count: validated should rise by the not-sure agrees without a re-solved entry (37 in 15 papers at 0040 + 2020 + 2019-1). Each new entry keeps doubt and rival.
+- **On 0054 merge look for:** each (a) names a thing in the passage (not the key); read all 10 myself, my answer first, then the record; only the 10 folders + pairs + compare + BANK_STATUS; none validated; 8-word runs 0. Then send 2023 differs (9: 2023-1 q05 q07 q21 q24; 2023-2 q12 q19 q21 q22; 2023-3 q12), then 2022 (11), 2021 (3), 2020 (5: 2020-1 q01 q12; 2020-2 q09 q15; 2020-3 q23), each after my read of the one before.
+- **Next notes:** solve 2019-2 after I read 0050; differs 2023 after I read 0054; 2017/2018 reader mend before their builds; BANK_STATUS double 0039 line (low).
+- **Open with the owner:** none of mine. The planning chat asked the owner what a student sees from this bank (past questions held apart, as QA?); if yes, step 7 moves up. Until then nothing of step 7.
+
+## Earlier rounds
+
+- **Round 42 (22:04 IST):**
+
 **Written:** Thu 17 Dec 2026, 22:04 IST, round 42.
 
 - **Head of `main` last reviewed:** `2aa5370` (0049, the 2iim key of 2020-3 read, into records, compared). **Sound.** Also `42e230f` (0048, 2iim page of 2020-3): only BANK_STATUS. 0049 files: key file 2020-slot3, 24 metadata.json of 2020-3 (q05, q21 unchanged), compare file, BANK_STATUS. No code, config, test, package, .gitignore, passages, study, raw or protected change. Key file holds no site text (why_none in our words). raw-keys tracked 0. 30 of 80 requests across runs (report).
@@ -15,7 +33,6 @@
 - **Next notes:** solve 2019-2 after I read 0050; resend of 0040 when the planning chat mends the design page; the differs (41) when the planning chat says yes; 2017/2018 reader mend before their builds; BANK_STATUS double 0039 line (low).
 - **Open with the owner (unchanged):** 0040 vs design section 1 (21:03); the differs re-read (20:58); explanations fetch (recommend no). from-owner.md unchanged since 19:33 IST.
 
-## Earlier rounds
 
 - **Round 41 (21:57 IST):**
 

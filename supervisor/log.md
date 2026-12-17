@@ -537,3 +537,11 @@ One short entry for each round, newest last.
 - Decided, the owner's to overrule: 2020-3 q05 and q21 stay without a key (page's mark broken; no hand keying). In `for-owner.md` under "Decided for you".
 - No note sent: the queue holds three (0050–0052); 2019-2's solve waits on my read of 0050.
 - Queue: 0050 (running), 0051, 0052.
+
+## Round 43 — Thu 17 Dec 2026, 22:09–22:16 IST
+
+- New: from-owner entry 5 (22:02). Agent on 0050 (since 22:00). No new report.
+- `main` moved only by the planning chat: `344e3f9`, design copy v1.02 (docs only; section 1 now agrees with entry 3). Read the diff. No agent merge to review; no tests run.
+- Entry 5 answered my three open questions: not-sure that agrees is validated (doubt kept; a rewritten record only by a person); the differs re-read a year to a note by my gate, "persuaded" must name the thing in the passage our first solve missed; explanations not fetched. Moved to Answered in `for-owner.md`.
+- Sent **0053** (0040 again, now that the design page allows it; `--all --note 0053`) and **0054** (the 10 differing answers of 2024 read again, 0037's form plus the guard).
+- Queue: 0050 (running), 0051, 0052, 0053, 0054.

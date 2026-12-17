@@ -8,6 +8,8 @@ Nothing.
 
 ## Taken in (no question)
 
+- **17 Dec 2026, 22:15 IST. Your answer of 22:02 taken in.** Two notes sent: 0053 (the not-sure answers the key agrees with made "validated", doubt kept; about 50 records) and 0054 (the 10 differing answers of 2024 read again). They run after the solve and key of CAT 2019 slot 1 (0050, running; 0051, 0052). 2023, 2022, 2021 and 2020 follow, a year to a note, each after I read the one before. Nothing of step 7 is started.
+
 - **17 Dec 2026, 22:04 IST. CAT 2020 slot 3's key page kept and its key read and compared (notes 0048, 0049, merged and checked).** 3 requests, all fine (30 of the allowed 80 so far). 26 questions: 23 agree, 1 differs (q23, not sure), 2 without a key (q05, q21). 18 validated. All checks pass (190 tests); my count from the files is the same.
   - **All 18 keyed papers:** 393 agree, 41 differ, 4 without a key; 339 validated. Sure: 341 agree, 18 differ. Not sure: 52 agree, 23 differ.
   - All of 2020 to 2025 is solved and keyed. Next: CAT 2019 slot 1 solved (0050, running), its key page and key (0051, 0052).
@@ -114,20 +116,7 @@ Nothing.
 
 ## Open
 
-- **17 Dec 2026, 21:03 IST. A "not sure" answer that the key agrees with: "validated" or not? Your entry 3 says yes; the design page says no. Please make the two say the same.**
-  - What raised it: the agent declined note 0040, rightly. `from-owner.md` entry 3 says a not-sure solve the key agrees with is "Validated", doubt kept. `docs/What_the_design_says.md`, section 1, says "validated" only when the key agrees with a solve that was **sure**, or a person settled it. The agent obeys the design page over a note. Nothing was changed.
-  - What I would do: **follow entry 3, the later and plainer word:** validate them, keeping the doubt and the rival in the record. Mend the design page's line to match. Then I send 0040 again under a new number.
-  - What waits on it: 37 records (40 once 2020 slot 1 is keyed), which stay "solved". Nothing else; solves and keys go on.
-
-- **17 Dec 2026, 20:58 IST. The other differing answers: may they be read again the same way, by my gate, a year of papers to a note?**
-  - What raised it: note 0037 (the 2025 eight, above) was the sample of this kind of work, and the planning chat sees a sample before the rest goes on. 33 differ in 2021–2024 (and 2020 slot 1 is keyed next).
-  - What I would do: **yes, as 0037 did:** read from the passage with the key known; persuaded, rewritten in our words, the old answer kept as a trap; not persuaded, both cases, for a person. A year to a note (2024: 10; 2023: 9; 2022: 11; 2021: 3). I read every one.
-  - What waits on it: those 33 records. Nothing else; solves and keys go on.
-
-- **17 Dec 2026, 20:13 IST. The second site's explanations: fetch them, for the questions that differ only?**
-  - What raised it: you allowed its explanations (6:21 pm), but its paper page does not hold them. Each sits behind a solution link of its own, and our rules forbid fetching a site's solution address, ever.
-  - What I would do: **not fetch them.** Re-read each differing question with the key known, from the passage alone (note 0037, the 2025 eight first). Where we are still not persuaded, both cases go to a person. 34 questions is a small list for a teacher.
-  - What waits on it: nothing. The work goes on without the explanations.
+Nothing. (Your answer of 22:02 closed the three; see Answered.)
 
 ## Decided for you (yours to overrule)
 
@@ -176,4 +165,7 @@ Nothing.
 
 ## Answered
 
-Nothing yet.
+- **17 Dec 2026, answered 22:02 IST (from-owner entry 5), taken in 22:15 IST:**
+  - A not-sure answer the key agrees with is "validated", doubt kept: the design page is mended (v1.02). Sent as note 0053 (0040 again).
+  - The other differing answers read again, a year to a note, by my gate: sent 2024 as note 0054. Your guard is in it: "persuaded" must name what in the passage our first solve missed; "the key says so" is never a reason. I check that line in each.
+  - The second site's explanations: not fetched. Written into 0054.
