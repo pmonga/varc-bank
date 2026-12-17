@@ -224,3 +224,18 @@ One short entry for each round, newest last.
   - My read, rule: as round 15 (q02, q05, q08, q11, q14, q17, q20, q23); not-sure ones among them kept, and sure ones added from q24, q03, q06 to make 8 sure; plus q18 and q01. My answer first. 13 read: agree with all 13. Doubts honest, each names its rival. 0 to change. Passages p1–p4 read whole: tied right.
 - Not stopped: 4 of 24 not sure.
 - Queue: 0019 (running), 0020, 0021.
+
+## Round 17 — Thu 17 Dec 2026, 18:22–18:32 IST
+
+- New: report on 0019. Agent on 0020; 0021 queued. New on `main`: `0b3d0ca`, the planning chat's (CLAUDE.md, design copy v1.01: the key from the second site; its explanation read only where answers differ; made passages may be cut from published sources).
+- Sent 0022 first (solve of 2023 slot 3; copy of 0021; needs 0016 only).
+- **Merge reviewed: `41c85f4` (0019, CAT 2024 slot 3). Sound.**
+  - Files: only `questions/2024-slot3/`, `passages/2024-slot3/`, `checks/2024-slot3/order-pairs.json` (`{}`), `study/knowledge.md` (+`K-figurative-language`), `study/skills.md` (`S-word-in-context` rests on it too), `BANK_STATUS.md`. No protected file, no package file, no code, nothing in `past_papers/`.
+  - Order: build `418eb21`, solve `7b72ae9`, key `493ae35` (q01 only, agrees), status `b0fcb00`.
+  - Ran in my copy on `0b3d0ca` (docs only after the merge): types pass; `npm test` 116 pass; `check.ts` 0; `check-records --solved` 0 for 2025-1/2/3, 2024-1/2/3. Tree clean.
+  - Counts mine, by script: 24 solved, one review entry each, two ways each; 22 sure, 2 not sure (q07, q22); 22 choice questions 5/4/9/4, as the report. Passages: q02–05 p1, q09–12 p2, q13–16 p3, q21–24 p4.
+  - Eight-word runs of this paper in `study/`, `BANK_STATUS.md`, the pairs file: 0. Secrets: none.
+  - My read, rule as round 15 (q02, q05, q08, q11, q14, q17, q20, q23) plus q07, q22; my answer first. Agree with 8 at first sight. q20: my first answer was gap 2; their case (gap 3, the next line's back-reference needs the list) persuades me. q07 torn, lean to the rival 2; q22 agree. 0 to change.
+- Not stopped: 2 of 24 not sure.
+- Key: `from-owner.md` entry 3, named by `0b3d0ca`, is not in the mailbox yet; `decisions.md` still says no source. No key note written. Waits on entry 3.
+- Queue: 0020 (running), 0021, 0022.

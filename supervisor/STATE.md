@@ -1,8 +1,11 @@
 # The supervisor's state
 
-**Written:** Thu 17 Dec 2026, 18:18 IST, round 16.
+**Written:** Thu 17 Dec 2026, 18:32 IST, round 17.
 
-- **Head of `main` last reviewed:** `ad5e87c` (merge of 0018, CAT 2024 slot 2). Sound (round 16).
+- **Head of `main` last reviewed:** `41c85f4` (merge of 0019, CAT 2024 slot 3). Sound (round 17). After it, `0b3d0ca` is the planning chat's own (CLAUDE.md and the design copy v1.01), read, not a fault.
+- **The key is coming (planning chat's commit `0b3d0ca`, 18:22 IST):** CLAUDE.md and the design copy now allow the key from the second site (its list of papers and the VARC page of a paper only; pages kept in `past_papers/raw-keys/`, git-ignored; only answers committed in `past_papers/keys/`; a paper's key only after its solve is committed). Its explanation may be read only where our answer and the key differ; our solution then written afresh. Both name **`from-owner.md` entry 3**, which is **not in the mailbox yet** (round 17), and `decisions.md` section 3 still says no source. **Write no key note until entry 3 is in.** When it is: read it whole, then plan the key notes (the program for the second site, with its manners and tests, a sample first; then papers solved, one a note), and keep the solves going beside them.
+- **2024 slot 3 (0019):** 22 sure, 2 not sure (q07, q22). Page key for q01 only; agrees. Typed: 2, both odd-one-out; pairs `{}`. My read: 10 (q02,05,08,11,14,17,20,23 + q07,q22). Agree with 8 at first sight; q20 my first answer was the gap before (blank 2), their case (the next line's "these expenditures" needs the list) persuades me; q07 torn, lean to the rival 2; q22 agree, doubt honest. 0 to change. Loose fits (agent's): q13, q15 as meaning-in-context. Added `K-figurative-language`. Choice spread 5/4/9/4 of 22.
+- **The agent's choices in 0019, decided (not for the owner):** `rests_on` [1] for a question that stands alone: already ruled fine (from-owner entry 2, point 4). A scratch folder inside the repo, never committed, deleted: within CLAUDE.md's scratch rule.
 - **2024 slot 2 (0018):** 20 sure, 4 not sure (q02, q14, q17, q18). Page key for q01 only; agrees. No typed order (pairs `{}`). My read: 13 questions, all agree (8 sure + 4 not sure + q01). Not sure ones listed, not settled. Loose fits (agent's): q08 as fact-stated, q11 as main-idea (one paragraph's point). Choice spread 2/8/1/11 of 22: a lean to 4 this paper; watch.
 - **2024 slot 1 (0017):** 21 sure, 3 not sure (q03, q13, q21). Page key for q01 only; agrees. No typed order (pairs file `{}`). My read: 8 sure agree; q03, q21 agree; q13 I lean to the rival 2. Listed, not settled.
 - **0016's report read (round 14):** matches my review. The 8th test is (h): bad entries (question not in paper, order not solved, empty pairs, wrong way name). (a) and (g) passed before by nature (they check nothing goes wrong). Fine.
@@ -15,13 +18,13 @@
   - **Stop and say so** if more than a quarter of a paper is "not sure", or passages read wrongly.
   - When all are solved: `docs/For_the_reader.md` in the bank.
   - 2025 slot 1 q02: left as it is.
-- **The agent:** on 0019 (since 18:11).
-- **Queue:** 0019, 0020, 0021.
-  - **0019** — solve of 2024 slot 3 (copy of 0018); needs 0016 only, not 0017/0018; gate adds --solved for 2024-1/2 where on main. **On merge look for:** as 0017.
+- **The agent:** on 0020 (since 18:20).
+- **Queue:** 0020, 0021, 0022.
   - **0020** — solve of 2023 slot 1 (copy of 0019); needs 0016 only. **On merge look for:** as 0017; does build.ts fit a 2023 paper (any mend with a test).
   - **0021** — solve of 2023 slot 2 (copy of 0020); needs 0016 only; layout from 2025/2024 only, not 2023. **On merge look for:** as 0020.
+  - **0022** — solve of 2023 slot 3 (copy of 0021 by sed; start runs --solved for 2025 and 2024, all six); needs 0016 only. **On merge look for:** as 0020.
   - **How I review a solve merge:** files only that paper's questions/passages/checks, study/, BANK_STATUS; commits build→solve→key→status; run types, test, check.ts, check-records --solved for every solved paper; counts by script; `~/scratch-varc/runs.js <repo> <year-slotN>` for 8-word runs in study/; read 8 sure (q02,05,08,11,14,17,20,23) + every not sure, my answer first.
-- **Next notes (keep one paper queued ahead):** 2023 slot 3 (0022) when 0020 starts, then on, one solve a paper (copy 0021).
+- **Next notes (keep one paper queued ahead):** 2022 slot 1 (0023) when 0021 starts, then on, one solve a paper (copy 0022). Note the 2022 slot 1 passages have two-line directions (decided 15:44); build.ts may need a look.
 - **Small gap:** none open (0018's agent ran --solved for 2024-1 too; so did I). Papers: 24 in all (2017–2025), 642 questions. Keep one paper queued ahead.
 - **Findings for later notes:**
   - For the lists (step 5): `K-ethics-terms` (added 0010) is named by no skill; 2025 slot 3 q10 (opposite of a defined theory) filed under meaning-in-context, a loose fit.

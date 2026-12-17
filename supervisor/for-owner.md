@@ -33,6 +33,12 @@ Nothing yet.
 
 ## Taken in (no question)
 
+- **17 Dec 2026, 18:32 IST. The three papers of 2024 are solved (notes 0017–0019), one solve each, and checked by my read.** 72 questions: 63 sure, 9 not sure (slot 1: 3, slot 2: 4, slot 3: 2); each not sure names its rival and its case. The page marks a key for 1 question a paper; all 3 agree with ours.
+  - I read 34 of the 72 myself, my answer first. 0 to change. Where I lean to the rival (2024 slot 1 q13; 2024 slot 3 q07), it stays listed for a person.
+  - 116 tests and all checks pass; nothing fetched.
+  - Next: 2023 slots 1, 2, 3 (notes 0020–0022).
+  - **The key:** I have seen the new rules page and design copy (the second site, for the key). I write the key notes when the planning chat's entry 3 is in `from-owner.md`; it is not there yet.
+
 - **17 Dec 2026, 17:50 IST. The rate on three papers solved twice (CAT 2025 slots 1, 2, 3).** 72 questions.
   - The two solves agree on 65 and differ on 7.
   - Of the 7, one is a slip of keying (2025 slot 2 q12: its own steps give another order), now marked not sure. The real readings that differ: 6 of 72, one in twelve.
