@@ -9,7 +9,7 @@ import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import { BAR, MARGIN, matchPaper, readKeyPage, readKeys, type Ours } from "../scripts/pastpapers/read-keys.js";
 import { copyCheck } from "../scripts/pastpapers/check-copy.js";
-import { PARAS, SLOT, YEAR, fresh, solved } from "./bank_made_up.js";
+import { DIRECTION, PARAS, SLOT, YEAR, fresh, solved } from "./bank_made_up.js";
 import { EXPLANATION, EXPLANATION_WORDS, HEADING, SOUND_PAGE, THEIR_Q1, THEIR_Q2, THEIR_Q3, THEIR_Q4, THEIR_Q5, page } from "./keys_made_up.js";
 
 const made: string[] = [];
@@ -207,6 +207,13 @@ describe("the copy check (note 0028)", () => {
   it("passes when the same eight words are also in the paper's read file", () => {
     const root = ready(SOUND_PAGE);
     writeFileSync(join(root, "study", "notes.md"), `A note of ours. ${eight(PARAS[0])} and more.\n`);
+    commitAll(root);
+    expect(copyCheck(root)).toMatchObject({ code: 0, problems: [] });
+  });
+
+  it("passes when the eight words are in the read file's direction line (the paper's own words, kept apart from the passage's text)", () => {
+    const root = ready(page([{ passage: [DIRECTION, ...PARAS], questions: [THEIR_Q2, THEIR_Q1, THEIR_Q5, THEIR_Q4, THEIR_Q3] }]));
+    writeFileSync(join(root, "study", "notes.md"), `A note of ours. ${eight(DIRECTION)} and more.\n`);
     commitAll(root);
     expect(copyCheck(root)).toMatchObject({ code: 0, problems: [] });
   });

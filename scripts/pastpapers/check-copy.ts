@@ -4,7 +4,7 @@
  *   npx tsx scripts/pastpapers/check-copy.ts
  *
  * Every run of eight words in a row of a kept key page (each file in past_papers/raw-keys/, which git ignores) that is not also in the
- * past papers' own read files (past_papers/read/, the papers as CAT set them) must be in no file that git tracks, outside
+ * past papers' own read files (past_papers/read/, the papers as CAT set them: text, direction line and choices) must be in no file that git tracks, outside
  * past_papers/raw/ and past_papers/read/. It ends with 0, or with 1 and names each file that holds such a run (never the words).
  * Where past_papers/raw-keys/ is missing or holds no page it says so and ends with 0: a copy without the pages has nothing of them to copy.
  */
@@ -13,7 +13,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parse, HTMLElement, TextNode, type Node } from "node-html-parser";
-import { SHINGLE, pastShingles } from "../bank/check-records.js";
+import { SHINGLE } from "../bank/check-records.js";
 
 const RAW_KEYS = join("past_papers", "raw-keys");
 const NOT_LOOKED_AT = ["past_papers/raw/", "past_papers/read/"];
@@ -30,13 +30,33 @@ function pageWords(body: string): string[][] {
   return [words(parts.join(" ")), words(body.replace(/<[^>]*>/g, " "))];
 }
 
+/** Every 8-word run of the past papers' read files, as CAT set them: of each question's and passage's text, its direction line, and
+ *  its choices; each line apart and the whole together. (check-records' own set leaves the direction line out; this one needs it, since
+ *  the key pages print the paper's direction lines too.) */
+export function readRuns(root: string): Set<string> {
+  const out = new Set<string>();
+  const visit = (d: string): void => {
+    if (!existsSync(d)) return;
+    for (const f of readdirSync(d)) {
+      const p = join(d, f);
+      if (statSync(p).isDirectory()) { visit(p); continue; }
+      if (!f.endsWith(".json")) continue;
+      let v: any; try { v = JSON.parse(readFileSync(p, "utf8")); } catch { continue; }
+      const texts = [v.text, v.direction, ...(Array.isArray(v.choices) ? v.choices.map((c: any) => c?.text) : [])].filter((x): x is string => typeof x === "string");
+      for (const t of texts) { for (const line of t.split("\n")) for (const s of shingles(words(line))) out.add(s); for (const s of shingles(words(t))) out.add(s); }
+    }
+  };
+  visit(join(root, "past_papers", "read"));
+  return out;
+}
+
 /** The 8-word runs of the kept key pages that the past papers' read files do not hold; null where there is no kept page. */
 export function keyPageRuns(root: string): Set<string> | null {
   const dir = join(root, RAW_KEYS);
   if (!existsSync(dir)) return null;
   const files = readdirSync(dir).filter((f) => f.endsWith(".body")).sort();
   if (!files.length) return null;
-  const past = pastShingles(root), out = new Set<string>();
+  const past = readRuns(root), out = new Set<string>();
   for (const f of files) for (const ws of pageWords(readFileSync(join(dir, f), "utf8"))) for (const s of shingles(ws)) if (!past.has(s)) out.add(s);
   return out;
 }
