@@ -1,5 +1,28 @@
 # The supervisor's state
 
+**Written:** Thu 17 Dec 2026, 22:20 IST, round 44.
+
+- **Head of `main` last reviewed:** `7410074` (0050, the solve of 2019-1). **Sound.** Files: only `questions/2019-slot1/` (34 × 4), `passages/2019-slot1/` (5 × 2), `checks/2019-slot1/order-pairs.json`, BANK_STATUS. No code, test, study, package, config, raw or protected change. Also in it `344e3f9` (planning chat, docs).
+  - Ran in my copy on `7410074`: types; 190 tests; check.ts 0; `scripts/pastpapers/check-copy.ts` 0 (the path is pastpapers/, not bank/); `check-records --paper <y>-<s> --solved` 0 for all 19 papers; 8-word runs 2019-slot1 0.
+  - My count: 34 solved, 28 sure, 6 not sure (q01, q08, q10, q20, q27, q33); choice spread 11/4/7/5 of 27; 4 orders (q14, q21, q27, q28), 3 odd-one-out (q01, q09, q20). No key (page none, 2iim none yet). Matches the report.
+  - **My read, answer first (14: q01,02,05,08,10,11,14,17,20,21,23,27,28,33; rule: 8 by the 3-step + every not sure + every order):** agree all 14; q01 and q20 I could not settle either (both marked not sure: right). 0 to change.
+  - Report's "Queue" line at its end is stale (names 0047–0049); harmless.
+- **Found:** the reader cuts paragraphs mid-sentence at page breaks. Rule (prev ends without . ? ! : … or closing quote/bracket, next starts lower-case): 2019-1 p2 1/2, 3/4, 4/5; p3 5/6; p5 1/2, 3/4; 2023-3 p1 5/6; 2019-2 (scratch build `~/scratch-varc/r44/root`) p4 5/6, p5 1/2. Not joined: 2024-2 p1 3/4, 2024-3 p4 2/3 (ellipsis, next capital). After the joins 2019-1 p2's paragraph 3 is what q13's stem names: a sign the rule is right. **Decided (owner's to overrule):** join by the reader, renumber by code (0055). In for-owner.
+- **Sent round 44:** **0055** (reader joins cut paragraphs by the closed rule; check.ts fails on a pair left; renumber.ts learns the join; 2019-1 and 2023-3 records renumbered; no answer/status change; stops if 0052 not on main). **0056** (solve 2019-2, copy of 0050; 34 q, 5 passages, 24 tied, 10 alone, typed q16–q19, q29, q33, q34; may open one 2024 question not re-read by 0054; stops if 0055 not on main; `key.ts --note 0056`). **0057** (2iim page of 2019-2, copy of 0051; stops if 0056 not merged; ≤ 36 of 80). **0058** (key of 2019-2, copy of 0052; `--note 0058`).
+- **Queue (round 44):** 0051 (running since 22:14 IST), 0052, 0053, 0054, 0055, 0056, 0057, 0058.
+- **On 0051 merge look for:** only BANK_STATUS; ≤ 33 of 80; one page.
+- **On 0052 merge look for:** as 0049; only 2019-1's files; my count after (`node ~/scratch-varc/r33/count.js ~/dev/varc-bank`). Before 0053, key.ts validates only sure agrees.
+- **On 0053 merge look for:** check-records diff whole (rule 9 only; re-solved still only by person); key.ts diff whole; tests mended not loosened (count not falling); only metadata.json in questions; key-compare same bytes; my count: validated should rise by the not-sure agrees without a re-solved entry. Each new entry keeps doubt and rival.
+- **On 0054 merge look for:** each (a) names a thing in the passage (not the key); read all 10 myself, my answer first, then the record; only the 10 folders + pairs + compare + BANK_STATUS; none validated; 8-word runs 0. Then send 2023 differs (9: 2023-1 q05 q07 q21 q24; 2023-2 q12 q19 q21 q22; 2023-3 q12), then 2022 (11), 2021 (3), 2020 (5: 2020-1 q01 q12; 2020-2 q09 q15; 2020-3 q23), each after my read of the one before.
+- **On 0055 merge look for:** read.ts, check.ts, renumber.ts diffs whole; tests added not loosened; read/ changed only where joins (9 expected + any in 2017/2018/2019-3); raw untouched; in questions/passages only 2019-1 and 2023-3, and in solution/css/reading only paragraph numbers; 0 answer/sure/status lines changed; keys and key-compare unchanged; check.ts counts same; rerun my scan (0 pairs left).
+- **On 0056 merge look for:** as 0050; read 8 (q02,05,08,11,14,17,20,23 or nearest) + every not sure + every order, answer first (`~/scratch-varc/r41/show.sh`); not-sure share (stop above a quarter). Then send solve 2019-3 (scratch build first) + its page + key.
+- **Next notes:** solve 2019-3 after I read 0056; differs 2023 after I read 0054; 2017/2018 reader mend (gaps) before their builds; BANK_STATUS double 0039 line (low).
+- **Open with the owner:** none of mine. The planning chat asked the owner what a student sees from this bank; if past questions are held apart, step 7 moves up. Until then nothing of step 7.
+
+## Earlier rounds
+
+- **Round 43 (22:16 IST):**
+
 **Written:** Thu 17 Dec 2026, 22:16 IST, round 43.
 
 - **Head of `main` last reviewed:** `344e3f9` (planning chat, docs only: design copy v1.02, section 1: validated when the key agrees with our blind solve, sure or not sure; a record rewritten after the key was seen is validated only by a person). Before it `2aa5370` (0049), sound (round 42). No agent merge since. No tests run this round (no code change).
@@ -13,8 +36,6 @@
 - **On 0054 merge look for:** each (a) names a thing in the passage (not the key); read all 10 myself, my answer first, then the record; only the 10 folders + pairs + compare + BANK_STATUS; none validated; 8-word runs 0. Then send 2023 differs (9: 2023-1 q05 q07 q21 q24; 2023-2 q12 q19 q21 q22; 2023-3 q12), then 2022 (11), 2021 (3), 2020 (5: 2020-1 q01 q12; 2020-2 q09 q15; 2020-3 q23), each after my read of the one before.
 - **Next notes:** solve 2019-2 after I read 0050; differs 2023 after I read 0054; 2017/2018 reader mend before their builds; BANK_STATUS double 0039 line (low).
 - **Open with the owner:** none of mine. The planning chat asked the owner what a student sees from this bank (past questions held apart, as QA?); if yes, step 7 moves up. Until then nothing of step 7.
-
-## Earlier rounds
 
 - **Round 42 (22:04 IST):**
 

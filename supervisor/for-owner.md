@@ -8,6 +8,8 @@ Nothing.
 
 ## Taken in (no question)
 
+- **17 Dec 2026, 22:20 IST. CAT 2019 slot 1 is solved (note 0050) and checked by my read.** 34 questions: 28 sure, 6 not sure (q01, q08, q10, q20, q27, q33); each names its rival and its case. The page marks no key for this paper. I read 14 with my own answer first and agree with all 14. All checks pass (190 tests). 19 papers of 24 solved. Next: its key (0051 running, 0052), then the reader mend below (0055), CAT 2019 slot 2 solved (0056) and keyed (0057, 0058).
+
 - **17 Dec 2026, 22:15 IST. Your answer of 22:02 taken in.** Two notes sent: 0053 (the not-sure answers the key agrees with made "validated", doubt kept; about 50 records) and 0054 (the 10 differing answers of 2024 read again). They run after the solve and key of CAT 2019 slot 1 (0050, running; 0051, 0052). 2023, 2022, 2021 and 2020 follow, a year to a note, each after I read the one before. Nothing of step 7 is started.
 
 - **17 Dec 2026, 22:04 IST. CAT 2020 slot 3's key page kept and its key read and compared (notes 0048, 0049, merged and checked).** 3 requests, all fine (30 of the allowed 80 so far). 26 questions: 23 agree, 1 differs (q23, not sure), 2 without a key (q05, q21). 18 validated. All checks pass (190 tests); my count from the files is the same.
@@ -119,6 +121,8 @@ Nothing.
 Nothing. (Your answer of 22:02 closed the three; see Answered.)
 
 ## Decided for you (yours to overrule)
+
+- **17 Dec 2026, 22:20 IST. A paragraph the site's page cut mid-sentence is joined back into one, by the program.** In CAT 2019 slot 1 the reader split 6 paragraphs at page breaks; 2019 slot 2 has 2 more, 2023 slot 3 one. The rule is closed: the first part ends with no full stop and the next begins with a small letter. Then our paragraph numbers are mended by code (note 0055), so a student sees the passage's own paragraphs and our solution points to the right one. No answer changes. Nothing waits on you.
 
 - **17 Dec 2026, 22:04 IST. CAT 2020 slot 3 q05 and q21 stay without a key, for a person.** On q05 the site's mark carries extra words beside the order; on q21 the mark's letter names one choice while its words are another's (a misprint on their page). The program refused both, as it should. Keying them by hand would be a guess. With 2020 slot 1 q21 and 2020 slot 2 q10, that makes 4 questions with no key. Nothing waits on it.
 
