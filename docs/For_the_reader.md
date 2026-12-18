@@ -110,12 +110,13 @@ The blind answers of one blind session `<n>` to the made units, written from the
 - `[].sure`: string, closed: `sure` or `not sure`.
 - `[].doubt`: string or null. The other answer a careful reader could pick, and why; never null when `sure` is `not sure`.
 
-### `checks/made/compare-<n>.json` (by `made-blind.ts --compare --blind <n> --note <NNNN>`, note 0104; one file a blind session, in `checks/made/`)
+### `checks/made/compare-<n>.json` (by `made-blind.ts --compare --blind <n> --note <NNNN>`, note 0104, with `--draft` for the draft sheet, note 0142; one file a blind session, in `checks/made/`)
 
 Each made question's answer (its `solution.json`) set against the answers of blind session `<n>`. Each label is tied to its made id by the same code that prints the sheet. It changes no made file and makes no unit `"validated"`. **Not shown to a student.**
 
 - `note`: string. The note of the bank that made the compare, four digits.
 - `blind`: number. The blind session `<n>`.
+- `sheet`: string, closed: `draft` or `all`. `draft` when the compare was of the draft sheet (`--draft`, note 0142: only the made sets whose passage is `"draft"` and the standing-alone made questions whose metadata is `"draft"`); `all` when of the sheet of every made unit. A compare written before 0142 has no `sheet` and is read as `all`. `made-blind.ts --readers` takes only compares of its own sheet.
 - `items`: list, one entry a question of the sheet, in the sheet's order.
 - `items[].item`: string. The sheet's label, as in the blind file.
 - `items[].id`: string. The made question's id.

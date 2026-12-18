@@ -1,0 +1,51 @@
+[
+  {
+    "item": "set 1, question 1",
+    "answer": "1",
+    "why": "The quoted line says the joining is the route to a richer grasp of night's place in people's lives; choice 1 says just this. Choice 2 brings in dread, which the line does not name, and makes the fit of the two fields the thing understood. Choice 3 turns means and end around: the fuller grasp becomes the tool of the joining. Choice 4 scrambles the roles, making human life serve the history.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 2",
+    "answer": "2",
+    "why": "The second paragraph ends by saying the felt night completes the measured record and does not take its place, so choice 2, that it can stand in for that record, is the one not borne out. Choice 1 matches the claim that the lived night is just as real. Choice 3 matches the claim that we learn feelings about the dark by reading such writing. Choice 4 matches the claim that such writing keeps memory alive and lets a lost past go on.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 3",
+    "answer": "1",
+    "why": "The example's point is that the fisherman, watchman, child and sick woman each take the same night differently, so one night becomes four; choice 1. Choice 2 is a further remark added after the example with a 'moreover', not what the example shows. Choice 3 brings in geography mapping darkness, which the example never does, and geography is said to appear only now and then. Choice 4 ranks history over science, against the passage's claim that neither defers to the other.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 4",
+    "answer": "3",
+    "why": "The passage argues against the view that night is only a physical interval, so if choice 3 were false the argument would be helped, not weakened. Choice 1 is a premise: the lived night being as real is what makes the humanities' part worth adding. Choice 2 is a premise: the method rests on written accounts giving a true sense of past feeling. Choice 4 is a premise: neither field reaches the fuller knowledge alone, so science must add what history cannot.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 1",
+    "answer": "4",
+    "why": "Choice 4 keeps the whole: everyday writing, as apt to better a letter as to harm it, has made the hands varied, and the scribes' view fails on both of its counts. Choice 1 turns the records' finding into a contest between quick and formal hands, which the paragraph does not make. Choice 2 adds 'always' and 'any', a reach beyond one country's case. Choice 3 says no harm at all, though the paragraph grants some changes blur a letter, and it drops the point that the lettering would not have done better without ordinary writers.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 2",
+    "answer": "1",
+    "why": "Gap 3: the sentence speaks of the clerks of 'those centuries', which needs the fourteenth and fifteenth centuries named before it, and that comes only in the sentence ahead of gap 3; it also names a 'first gain', which must come just before the line that opens with a second gain; and its closing turn to the word for a scoundrel leads straight into the point about a legal word sinking into blame. Gap 1 comes before the historian's choice of word is set up, so 'the narrower word' has nothing to point to. Gap 4 would put the first gain after the second. Gap 2 follows the choice of word well, but 'those centuries' would point to nothing there.",
+    "sure": "not sure",
+    "doubt": "Gap 2 (choice 2) can be argued: the concession sits well right after the historian picks the narrower word, and the sentence brings in the bond with 'a', ahead of the next line's 'the bond'. I hold to gap 3 because 'those centuries' needs its dates first."
+  },
+  {
+    "item": "alone 3",
+    "answer": "4132",
+    "why": "Sentence 4 opens with the beach and leans on nothing. Sentence 1's 'that sand' needs the sandy beach of 4. Sentence 3's 'that process' needs the slow process of 1. Sentence 2's 'those kinds' needs the grains of many kinds at the end of 3. Each of 1, 3 and 2 points back to exactly one sentence, so no other order holds: 4 cannot stand later, and any order that moves 1, 3 or 2 leaves a 'that' or 'those' with nothing before it.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
