@@ -1,0 +1,86 @@
+[
+  {
+    "item": "set 1, question 1",
+    "answer": "2",
+    "why": "The last paragraph says the two sides shared a patron and habits, but what tied them and split them was one claim: the right to tell the navy where its ship stood. The other choices belong to one side only, or to onlookers.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 2",
+    "answer": "3",
+    "why": "The second paragraph names them as hired reckoners, paid for each piece of work done at home, who worked the almanac's sums by hand. No machine and no inspecting office is meant.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 3",
+    "answer": "2",
+    "why": "The whole is about finding a ship's east-west place, two rival ways of doing it, and whose word the navy would accept. The other sets lean on passing details, and one adds invention, which the opening sets aside.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 4",
+    "answer": "2",
+    "why": "The paragraph has just listed the city trades, each with its company, its apprentices and its mystery; the old sense of the word is a craft and the skill handed down within it.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 2, question 1",
+    "answer": "4",
+    "why": "That line speaks of ordinary green plants starving in the shade, not of anything the pale plant does. The fungal sheath, the dropped leaves and its life in the dark are all about the plant itself.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 2, question 2",
+    "answer": "2",
+    "why": "The scales are there because the family builds every shoot one joint at a time, each joint opening with a leaf; evolution halted the growth, not the start. So the cause is a shared body plan.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 2, question 3",
+    "answer": "3",
+    "why": "Her claim is that paleness and scales pass down apart. If the two always came together in the offspring, that would point to a link and overturn it. Mixed offspring of either kind would only back her up.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 2, question 4",
+    "answer": "1",
+    "why": "The deer test removes the grazing guess, and the last lines say a plant living among the forest's decomposers gains most from a defence against them. Blackening is what happens, not what it is for.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 1",
+    "answer": "1",
+    "why": "The motto sits best right after the picture of the party as one body, and before the drill in which everyone drops at once to hold the one who fell, which acts it out.",
+    "sure": "not sure",
+    "doubt": "Choice 2 (the second gap): the motto could also close the drill as a summing-up before the talk turns to slack in the rope, though the line about a simple drill already closes that part."
+  },
+  {
+    "item": "alone 2",
+    "answer": "1",
+    "why": "It keeps the chain: repeated loud sound kills the receptor cells, mammals never regrow them, the losses add up to lasting deafness. The others add wrong effects or keep only a detail.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 3",
+    "answer": "3",
+    "why": "The paragraph runs 5, 2, 4, 1: a game as a world apart, chess as the purest case, its place among pure contests, and why losing at it stings. The spread of chess across countries follows from none of these.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 4",
+    "answer": "3142",
+    "why": "The common view, then the concession that they are tired and snappy, then 'Yet' turning the blame to the hours, then the proof that the temper you saw fades on day work. I tried 3124, but 'Yet' after the day-work line has nothing to turn against.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
