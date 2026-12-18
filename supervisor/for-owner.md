@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 11:47 IST. The three made standalone questions are made again (0120), all draft. Checked: sound.** All checks pass (445 tests).
+  - I answered all 3 from the blind sheet before reading the records: 3 of 3 agree, all sure.
+  - The doubtful facts of the old ones are gone. One has a new subject (a choir); two keep theirs (barn raising; hearing lost to loud sound). The real facts I could check are true.
+  - Next: their fact lists (0121, running), two blind readings (0122, and 0123 sent this round).
+
 - **18 Dec 2026, 11:50 IST. The two made reading sets that held doubtful facts are made again (0119), 8 questions, all draft. Checked: sound.** All checks pass (445 tests).
   - The doubtful facts are gone. I read the named real facts myself: true.
   - I answered all 8 from the blind sheet before reading the records: 8 of 8 agree.
@@ -410,6 +415,8 @@ Nothing.
 Also open, asked by the planning chat: whether past VARC questions are held for a section of their own.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 11:47 IST. A gap question does not count in "the right choice is not the longest".** Its choices are only labels ("Gap 1" ... "Gap 4"), so they always tie and use up the one allowed slot for nothing. A small note will mend the check later. Nothing waits on it.
 
 - **18 Dec 2026, 11:27 IST. A "suppose it were found" choice that supposes the reverse of a real, named event goes on the fact list.** It is made again, unless it can be reworded so that it plainly supposes something about no real event.
   - Why: a student may remember the false version as a fact. One case so far: a wrong choice in the solar-storm set (2025 slot 1, made from q22).

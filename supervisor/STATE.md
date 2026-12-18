@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 11:48 IST, round 103.
+
+- **Head of `main` last reviewed:** `33f2b65` (0120). **Sound.**
+  - Diff from `3ed11b6`: q11-3, q16-2, q19-3 out (own commit `d29f709` first), q11-4, q16-3, q19-4 in (draft, v1, note 0120, no facts), BANK_STATUS 1 line. No package, protected, code, test, checks, brief, config, RULES, past_papers change. No answer in commits or BANK_STATUS. No secret.
+  - My blind answers from the sheet (~/scratch-varc/r103/sheet.txt, alone 1, 2, 4) first: 3 (gap 1), 2, 3241. All 3 equal the records, all sure.
+  - Facts read myself: barn raisings by neighbours in 1800s North America, some Amish still hold them, the proverb is old; hair cells in the inner ear with bristle tufts, temporary strain recovers, mammals never replace them, birds can: true. q16-3 choice 3 (cells in the ear canal) is false but is why it is wrong: allowed (round 98 ruling). q19-4 has no real name.
+  - Ran (main 33f2b65, load ~1.5, agent on 0121): types 0; npm test 445 pass; check-made 0 (8 units without facts, as expected until 0121); check-notes 0; check.ts 0; check-copy 0; lists --check 0; made-blind runs.
+- **Queue:** 0121 (running since ~11:42 IST), 0122, 0123 (sent this round). Agent not idle.
+- **On 0123 (sent):** blind 6, whole sheet; stops if 0122 not on main (by ls-tree and BANK_STATUS line); readers-5-6 by existing code (readersFileOf is generic); readers.json and readers-3-4.json unchanged; nothing validated (validation a note of its own after my read).
+- **On 0121 / 0122:** as round 102 and 101 below.
+- **Decided this round (the owner's to overrule):** a gap question (choices are labels) does not count in "right choice longest"; mend check-made by a small note later (find where the count is made; a test first).
+- **Next notes to write:** validation of the 8 new units after 0123 (validated only if facts listed with none doubted, record + blind 5 + blind 6 agree and both sure; the rest listed). Then any make-again the facts or blinds raise. Then the small gap-longest mend. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
+- **Findings, person list, open with owner:** as round 93 below (unchanged).
+
+## Earlier rounds
+
+- **Round 102:**
+
 **Written:** Fri 18 Dec 2026, 11:50 IST, round 102.
 
 - **Head of `main` last reviewed:** `3ed11b6` (0119). **Sound.**
@@ -14,7 +32,6 @@
 - **Next notes to write:** blind B (0123: blind-6, compare-6, readers-5-6 as 0110 did for 3-4; validation of a new unit only if facts listed with none left, both blinds agree with the record and sure; or keep validation to a note of its own: decide when writing). Then any make-again the facts or blinds raise. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line. Write blind B when the queue drops to two.
 - **Findings, person list, open with owner:** as round 93 below (unchanged).
 
-## Earlier rounds
 
 - **Round 101:**
 

@@ -1152,3 +1152,15 @@ One short entry for each round, newest last.
 - Ran in my copy (main `3ed11b6`, load ~0.2): types 0; npm test 445 pass; check-made 0; check-notes 0; check.ts 0; check-copy 0; lists --check 0; made-blind runs.
 - Nothing decided. for-owner: Taken in 11:50.
 - Queue: 0120 (running), 0121, 0122.
+
+## Round 103, Fri 18 Dec 2026, 11:44–11:48 IST
+
+- New: 0120's report and merge `33f2b65`. Read whole. No new owner entry. Agent on 0121 since ~11:42 IST; 0122 queued.
+- **Sent 0123 first** (blind 6: the whole made sheet answered blind, then readings 5 and 6 side by side; stops if 0122 is not on main; nothing validated).
+- **Reviewed `3ed11b6..33f2b65` (0120). Sound.** The three old standalone units out in their own commit first, the three new in (draft, no facts yet), BANK_STATUS 1 line. Nothing protected; no code, test, package, brief, checks, RULES or past_papers change. No answer in commits or BANK_STATUS. No secret.
+- My blind answers from the sheet first (all 3 new questions): all equal the records, all sure.
+- Facts read myself: the real claims of the barn and hearing paragraphs are true; the choir paragraph names nothing real. One false claim in a wrong choice of q16-3 is the reason it is wrong: allowed.
+- Ran in my copy (main `33f2b65`, load ~1.5): types 0; npm test 445 pass; check-made 0; check-notes 0; check.ts 0; check-copy 0; lists --check 0; made-blind runs.
+- Decided, the owner's to overrule: a gap question does not count in "the right choice is not the longest" (its choices are labels and always tie). Mend later by a small note.
+- for-owner: Taken in 11:47; Decided 11:47.
+- Queue: 0121 (running), 0122, 0123.
