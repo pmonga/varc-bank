@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 18:04 IST, round 146.
+
+- **Head of `main` last reviewed:** `326469d` (0185 merge; 0184 `a327f9e`). Reports 0184, 0185 read whole. **Both sound.**
+  - Diff `283366e..326469d`: only 5 briefs (2 new: 2025-s3-q06, q14; 3 said again: s2-q05, q06, q22; s3-q14 said again in 0185) + BANK_STATUS 2 lines. No code, test, package, protected, made unit or past_papers change; no secret.
+  - Read every line of all five against their parents (parents opened by me, not the agent): grain now sound. Lines name roles; no thing of the parent's world named. s3-q06 (coined term, witness, figures) is near its parent's shape but names no group or term; left as is (structure the unit must keep).
+  - Ran (main 326469d, load ~11, agent on 0186): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (23 active, 0 validated, 0 draft).
+- **Queue:** 0186 (running), 0187, 0188 (both sent this round).
+- **On 0186:** units made-2025-s2-q05-1, q06-1, q22-1. Check: only 3 units + BANK_STATUS; draft sheet holds the 3; right-longest count; subjects new; no doubtful fact; parent_close mark; read each unit, my answer first.
+- **On 0187 (sent):** fact lists of 0186's three (copy of 0173). Only metadata facts + BANK_STATUS; read every claim.
+- **On 0188 (sent):** units made-2025-s3-q06-1 (order, typed) and q14-1 (odd one out, typed), copy of 0186; witness and figures of q06 made up, plainly. Check as 0186.
+- **Next notes to write:** fact lists of 0188's two; blinds 20 and 21 + readers over the 5 drafts; validate/active. Then count by kind and skill when CAT 2025 done (from-owner entry 10.4 / 11); then CAT 2024. Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 145:**
+
 **Written:** Fri 18 Dec 2026, 17:55 IST, round 145.
 
 - **Head of `main` last reviewed:** `283366e` (0183 merge). Reports 0182, 0183 read whole.

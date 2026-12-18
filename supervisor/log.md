@@ -1596,3 +1596,13 @@ One short entry for each round, newest last.
 - **Sent 0185** (the five left-out briefs, slot 2's three and slot 3's two, said again at the grain; stops if 0184 not on main) and **0186** (units of 2025-s2-q05, q06, q22 from the mended briefs; copy of 0172; stops if 0185 not on main).
 - Decided nothing. for-owner: Taken in 17:56.
 - Queue: 0184 (running), 0185, 0186.
+
+## Round 146, Fri 18 Dec 2026, 18:01–18:05 IST
+
+- New: reports 0184, 0185 (read whole); merged `a327f9e` (0184), `326469d` (0185). No new owner entry. Agent on 0186.
+- **Reviewed `283366e..326469d`.** Only 5 briefs (2 new, 4 said again, s3-q06 left) + BANK_STATUS. No code, test, package, protected, made unit or past_papers change; no secret.
+- Read every line of the five briefs against their parents: grain now sound. Round 145's fault mended.
+- Ran in my copy (main `326469d`, load ~11): types 0; npm test 500 pass; check-made 0 (28 briefs); check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (23 active, 0 validated, 0 draft).
+- **Sent 0187** (fact lists of 0186's three; copy of 0173; stops if 0186 not on main) and **0188** (units of 2025-s3-q06, q14 from their briefs; copy of 0186; witness and figures made up, plainly).
+- Decided nothing. for-owner: Taken in 18:04.
+- Queue: 0186 (running), 0187, 0188.

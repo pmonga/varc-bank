@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 18:04 IST. The five briefs of the left-out questions are mended (0184, 0185). Checked: sound.** All checks pass (500 tests) on `main` `326469d`.
+  - Slot 3's two briefs written (0184); four of the five said again at the right grain, one already was (0185). I read every line against its parent: nothing of the parent's world is named now.
+  - **Sent:** 0187 (fact lists of slot 2's three new units); 0188 (slot 3's two units made).
+  - Queue: 0186 (running), 0187, 0188.
+
 - **18 Dec 2026, 17:56 IST. One more made question is live (0182); briefs for slot 2's three left-out questions are in (0183), but too close to their parents' world. Mended before use.** All checks pass (500 tests) on `main` `283366e`.
   - Made units: 23 active, 0 draft.
   - The three new briefs are sound in shape, but some lines tell what the parent is about, not only the role of each part. A maker could guess the parent back. Same fault as round 121's.
