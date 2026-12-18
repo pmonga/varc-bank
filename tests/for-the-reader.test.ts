@@ -58,6 +58,7 @@ export function kindOf(rel: string): string | null {
   if (/^checks\/made\/blind-\d+\.json$/.test(rel)) return "made-blind";
   if (/^checks\/made\/compare-\d+\.json$/.test(rel)) return "made-compare";
   if (rel === "checks/made/readers.json") return "made-readers";
+  if (/^checks\/made\/readers-\d+(-\d+)+\.json$/.test(rel)) return "made-readers";
   const name = rel.split("/").pop()!;
   return name in KINDS && !/^past_papers\//.test(rel) ? name : null;
 }
@@ -111,6 +112,11 @@ describe("the kind of a file (note 0096)", () => {
   it("knows the made units' readings side by side (note 0105)", () => {
     expect(kindOf("checks/made/readers.json")).toBe("made-readers");
     expect(kindOf("checks/made/readers-1.json")).toBeNull();
+  });
+  it("knows a side by side of any other blinds, readers-<n>-<m>.json, as the same kind (note 0110)", () => {
+    expect(kindOf("checks/made/readers-3-4.json")).toBe("made-readers");
+    expect(kindOf("checks/made/readers-3-4-5.json")).toBe("made-readers");
+    expect(kindOf("checks/made/readers-3-.json")).toBeNull();
   });
 });
 
