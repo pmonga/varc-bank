@@ -7,8 +7,9 @@ import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
+import { checkMade } from "../scripts/bank/check-made.js";
 import { compareMade, madeSheet, readersMade, sheetItems } from "../scripts/bank/made-blind.js";
-import { ALONE_ODD, ALONE_ORDER, ALONE_SUMMARY, MADE_PASSAGE, TIED, madeId, madeRepo, writeBriefs, writeSound } from "./made_made_up.js";
+import { ALONE_ODD, ALONE_ORDER, ALONE_SUMMARY, MADE_P, MADE_PASSAGE, TIED, madeId, madeRepo, writeBriefs, writeSound } from "./made_made_up.js";
 
 const REPO = join(import.meta.dirname, "..");
 const roots: string[] = [];
@@ -300,4 +301,168 @@ describe("made-blind: the readings side by side (note 0105)", () => {
     expect(get(pairPath(r, "readers-3-4.json")).note).toBe("0110");
     expect(existsSync(readersPath(r))).toBe(false);
   }, 60_000);
+});
+
+describe("made-blind: the sheet of the draft units only (note 0142)", () => {
+  const SET = TIED.map(madeId), ODD = madeId(ALONE_ODD), OTHERS = [madeId(ALONE_SUMMARY), madeId(ALONE_ORDER)];
+  const pFile = (r: string): string => join(r, "made", "passages", MADE_P, "passage.json");
+  const mFile = (r: string, id: string): string => join(r, "made", "questions", id, "metadata.json");
+  const edit = (p: string, f: (v: any) => void): void => { const v = get(p); f(v); writeFileSync(p, JSON.stringify(v, null, 2) + "\n"); };
+  /** A set's status is its passage's (its questions' too, as a set is validated whole); a standing-alone question's is its metadata's. */
+  function setStatus(r: string, set: boolean, alone: string[], status: string): void {
+    if (set) { edit(pFile(r), (p) => { p.status = status; }); for (const id of SET) edit(mFile(r, id), (m) => { m.status = status; }); }
+    for (const id of alone) edit(mFile(r, id), (m) => { m.status = status; });
+  }
+  /** The made-up bank with the set and two standing-alone questions "validated", and one standing-alone question (the odd one) "draft". */
+  function oneDraft(): string { const r = sound(); setStatus(r, true, OTHERS, "validated"); return r; }
+  /** A blind file of the draft sheet, every label answered as the record does, in our own made-up words. */
+  function putDraftBlind(r: string, n: number): void {
+    putBlind(r, sheetItems(r, true).map((x) => ({ item: x.label, answer: answerOf(r, x.id), why: "our made-up reason, short and plain", sure: "sure", doubt: null })), n);
+  }
+
+  it("(a) holds the draft unit only, its labels from 1; the whole sheet is as before", () => {
+    const r = oneDraft();
+    expect(sheetItems(r, true)).toEqual([{ label: "alone 1", id: ODD }]);
+    expect([...madeSheet(r, true).matchAll(/^--- (.+) ---$/gm)].map((m) => m[1])).toEqual(["alone 1"]);
+    expect(sheetItems(r).map((x) => x.label)).toEqual(LABELS);
+    expect(sheetItems(r).map((x) => x.id)).toEqual(IDS);
+    const r2 = sound();
+    setStatus(r2, false, [madeId(ALONE_SUMMARY), ODD], "validated");
+    expect(sheetItems(r2, true)).toEqual([...SET.map((id, i) => ({ label: `set 1, question ${i + 1}`, id })), { label: "alone 1", id: madeId(ALONE_ORDER) }]);
+    expect(madeSheet(r2, true)).toMatch(/^=== set 1 ===$/m);
+  });
+
+  it("(a) a sheet prints no made id and none of the words draft, validated", () => {
+    const r = sound();
+    setStatus(r, false, [madeId(ALONE_SUMMARY)], "validated");
+    for (const sheet of [madeSheet(r, true), madeSheet(r)]) {
+      for (const id of [...SET, madeId(ALONE_SUMMARY), madeId(ALONE_ORDER), ODD, MADE_P]) expect(sheet).not.toContain(id);
+      expect(sheet).not.toMatch(/\bdraft\b|\bvalidated\b/i);
+    }
+    expect(madeSheet(r, true).length).toBeGreaterThan(0);
+  });
+
+  it("(b) a draft compare ties its labels to the draft unit's ids and writes sheet draft; a whole compare writes sheet all", () => {
+    const r = oneDraft();
+    putDraftBlind(r, 1);
+    const res = compareMade(r, "1", "0142", true);
+    expect(res.problems).toEqual([]);
+    expect(res.code).toBe(0);
+    const c = get(comparePath(r, 1));
+    expect(c.sheet).toBe("draft");
+    expect(c.items).toEqual([{ item: "alone 1", id: ODD, made_answer: answerOf(r, ODD), blind_answer: answerOf(r, ODD), agree: true, blind_sure: "sure" }]);
+    expect(c.totals).toEqual({ items: 1, agree: 1, differ: 0, not_sure: 0 });
+    putBlind(r, blindAgreeing(r), 2);
+    expect(compareMade(r, "2", "0142").code).toBe(0);
+    expect(get(comparePath(r, 2)).sheet).toBe("all");
+    putBlind(r, blindAgreeing(r), 3);
+    expect(compareMade(r, "3", "0142", true).code).toBe(1);
+    expect(existsSync(comparePath(r, 3))).toBe(false);
+  });
+
+  it("(b) from the command line: --compare --draft writes sheet draft", () => {
+    const r = oneDraft();
+    putDraftBlind(r, 1);
+    const run = spawnSync(join(REPO, "node_modules", ".bin", "tsx"), [join(REPO, "scripts", "bank", "made-blind.ts"), "--root", r, "--compare", "--blind", "1", "--note", "0142", "--draft"], { encoding: "utf8" });
+    expect(run.status).toBe(0);
+    expect(run.stdout).toMatch(/items 1, agree 1, differ 0, not sure 0/);
+    expect(get(comparePath(r, 1)).sheet).toBe("draft");
+    const sheet = spawnSync(join(REPO, "node_modules", ".bin", "tsx"), [join(REPO, "scripts", "bank", "made-blind.ts"), "--root", r, "--draft"], { encoding: "utf8" });
+    expect(sheet.status).toBe(0);
+    expect([...sheet.stdout.matchAll(/^--- (.+) ---$/gm)].map((m) => m[1])).toEqual(["alone 1"]);
+  }, 60_000);
+
+  const readersOf = (r: string, name: string): string => join(r, "checks", "made", name);
+
+  it("(c) readers with --draft over two draft compares passes", () => {
+    const r = oneDraft();
+    putDraftBlind(r, 1); putDraftBlind(r, 2);
+    expect(compareMade(r, "1", "0142", true).code).toBe(0);
+    expect(compareMade(r, "2", "0142", true).code).toBe(0);
+    const res = readersMade(r, ["1", "2"], "0142", true);
+    expect(res.problems).toEqual([]);
+    expect(res.code).toBe(0);
+    const x = get(readersOf(r, "readers.json"));
+    expect(x.items.map((i: any) => i.id)).toEqual([ODD]);
+    expect(x.totals).toEqual({ items: 1, all_agree_and_sure: 1, part: 0, not_sure: 0 });
+  });
+
+  it("(d) readers with --draft over a whole-sheet compare fails, by file and number; one whose items are not the draft sheet's now fails too", () => {
+    const r = oneDraft();
+    putDraftBlind(r, 1);
+    expect(compareMade(r, "1", "0142", true).code).toBe(0);
+    putBlind(r, blindAgreeing(r), 2);
+    expect(compareMade(r, "2", "0142").code).toBe(0);
+    const res = readersMade(r, ["1", "2"], "0142", true);
+    expect(res.code).toBe(1);
+    expect(res.problems.join("\n")).toMatch(/compare-2\.json/);
+    expect(res.problems.join("\n")).not.toMatch(/compare-1\.json/);
+    expect(existsSync(readersOf(r, "readers.json"))).toBe(false);
+    // a compare with no sheet field (written before note 0142) is read as of the whole sheet
+    const c = get(comparePath(r, 2)); delete c.sheet; writeFileSync(comparePath(r, 2), JSON.stringify(c, null, 2) + "\n");
+    expect(readersMade(r, ["1", "2"], "0142", true).code).toBe(1);
+    // a draft compare whose items are no longer the draft sheet's: the odd question is validated since
+    const r2 = oneDraft();
+    putDraftBlind(r2, 1); putDraftBlind(r2, 2);
+    expect(compareMade(r2, "1", "0142", true).code).toBe(0);
+    expect(compareMade(r2, "2", "0142", true).code).toBe(0);
+    setStatus(r2, true, [], "draft");
+    expect(readersMade(r2, ["1", "2"], "0142", true).code).toBe(1);
+    expect(existsSync(readersOf(r2, "readers.json"))).toBe(false);
+  });
+
+  describe("(e) rule 8 of check-made.ts finds a question's blind readings by id, whichever sheet they came from", () => {
+    const facts = { checked_by: "fresh session", note: "0142", on: "2099-01-05", made_up: false, claims: [{ claim: "the hill farmers move sheep up in spring", mark: "true", why: "made-up reason", done: "kept" }] };
+    function withFacts(): string {
+      const r = sound();
+      edit(pFile(r), (p) => { p.facts = facts; });
+      for (const id of [madeId(ALONE_SUMMARY), madeId(ALONE_ORDER), ODD]) edit(mFile(r, id), (m) => { m.facts = facts; });
+      return r;
+    }
+    const passes = (r: string): void => { const res = checkMade(r); expect(res.problems).toEqual([]); expect(res.code).toBe(0); };
+    const fails = (r: string, id: string): void => { const res = checkMade(r); expect(res.code).toBe(1); expect(res.problems.join("\n")).toMatch(new RegExp(`questions/${id}: status is "validated", but`)); };
+
+    it("a standing-alone question read in two whole-sheet blinds, agree and sure, passes when validated", () => {
+      const r = withFacts();
+      putBlind(r, blindAgreeing(r), 1); putBlind(r, blindAgreeing(r), 2);
+      expect(compareMade(r, "1", "0142").code).toBe(0);
+      expect(compareMade(r, "2", "0142").code).toBe(0);
+      setStatus(r, false, [ODD], "validated");
+      passes(r);
+    });
+
+    it("the same question read in two draft-sheet blinds, agree and sure, passes when validated, exactly so; with no blinds it fails", () => {
+      const r = withFacts();
+      setStatus(r, false, [ODD], "validated");
+      fails(r, ODD);
+      setStatus(r, true, [...OTHERS], "validated");
+      setStatus(r, false, [ODD], "draft");
+      expect(sheetItems(r, true)).toEqual([{ label: "alone 1", id: ODD }]);
+      putDraftBlind(r, 1); putDraftBlind(r, 2);
+      expect(compareMade(r, "1", "0142", true).code).toBe(0);
+      expect(compareMade(r, "2", "0142", true).code).toBe(0);
+      setStatus(r, true, [...OTHERS], "draft");
+      setStatus(r, false, [ODD], "validated");
+      passes(r);
+    });
+
+    it("a set read in two draft-sheet blinds, agree and sure, passes when validated; one of the two not sure fails it", () => {
+      const r = withFacts();
+      setStatus(r, false, [madeId(ALONE_SUMMARY), madeId(ALONE_ORDER), ODD], "validated");
+      expect(sheetItems(r, true).map((x) => x.id)).toEqual(SET);
+      putDraftBlind(r, 1); putDraftBlind(r, 2);
+      expect(compareMade(r, "1", "0142", true).code).toBe(0);
+      expect(compareMade(r, "2", "0142", true).code).toBe(0);
+      setStatus(r, false, [madeId(ALONE_SUMMARY), madeId(ALONE_ORDER), ODD], "draft");
+      setStatus(r, true, [], "validated");
+      passes(r);
+      const b = get(blindPath(r, 2)); b[2].sure = "not sure"; b[2].doubt = "a made-up doubt of ours"; putBlind(r, b, 2);
+      setStatus(r, true, [], "draft");
+      setStatus(r, false, [madeId(ALONE_SUMMARY), madeId(ALONE_ORDER), ODD], "validated");
+      expect(compareMade(r, "2", "0142", true).code).toBe(0);
+      setStatus(r, false, [madeId(ALONE_SUMMARY), madeId(ALONE_ORDER), ODD], "draft");
+      setStatus(r, true, [], "validated");
+      fails(r, SET[2]);
+    });
+  });
 });
