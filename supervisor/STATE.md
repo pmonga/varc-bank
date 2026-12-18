@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 17:25 IST, round 141.
+
+- **Head of `main` last reviewed:** `84b11d5` (0176 merge; 0174 `ed5dd11`, 0175 `9382444`). All three reports read whole. **All sound.**
+  - Diff `013aa94..84b11d5`: 0174: p2-2 passage.json + 4 metadata.json (status, version, 2 review entries each: supervisor 0174, owner 0143; nothing else by diff count) + BANK_STATUS. 0175/0176: blind-16, blind-17 (each own commit, alone, first), compare-16, compare-17, readers-16-17 + BANK_STATUS. No code, test, package, protected, past_papers change; no secret; no skip/only/todo.
+  - readers-16-17 by file: s1-q10-1 and s1-q17-1 each record = blind 16 = blind 17, both sure (= report).
+  - Ran (main 84b11d5, load ~6, agent on 0177): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (21 active, 0 validated, 2 draft).
+- **Queue:** 0177 (running since ~17:20 IST), 0178, 0179 (sent this round).
+- **On 0177:** q10-1 made again as q10-2: paragraph, stem, choices 1-3 word for word; only choice 4 rewritten (25-40 words, outside the text, no forecast or doubtful fact as sure). Check by code: only choice 4 text differs; old unit out in own commit; solution only on choice 4; check-made 0 with no make-again; my own answer first.
+- **On 0178:** fact list of q10-2 (fresh session; copy of 0173). Only metadata + BANK_STATUS; read every claim, esp. choice 4.
+- **On 0179 (sent):** s1-q17-1 validated then active (copy of 0174, one standalone). Expect its metadata.json + BANK_STATUS only; review entry note 0179 blinds 16,17; owner entry "0143" by program; after: 22 active, 0 validated, 1 draft (q10-2); --dry no change; q10-1/q10-2 untouched.
+- **Next notes to write:** blinds 18/19 + readers for q10-2 — better batched with the next made units (briefs+units for s2-q05/q06/q22, s3-q06/q14, a paper at a time) to save sessions. Then count by kind and skill when CAT 2025 done; then CAT 2024. Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 140:**
+
+
 **Written:** Fri 18 Dec 2026, 17:19 IST, round 140.
 
 - **Head of `main` last reviewed:** `013aa94` (0173 merge). Report read whole. **Sound.**

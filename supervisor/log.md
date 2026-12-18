@@ -1545,3 +1545,13 @@ One short entry for each round, newest last.
 - 0175/0176 left as they are (unstarted, but they still fit: the sheet holds q10-1 and q17-1; q17-1 gets its blinds; q10-1's are spent).
 - **Sent 0177** (q10-1 made again as q10-2; stops if no 0176 line) and **0178** (fact list of q10-2).
 - Queue: 0174 (running), 0175, 0176, 0177, 0178.
+
+## Round 141, Fri 18 Dec 2026, 17:20–17:25 IST
+
+- New: reports of 0174, 0175, 0176 (each read whole); merged `ed5dd11`, `9382444`, `84b11d5`. No new owner entry.
+- **Reviewed `013aa94..84b11d5`.** 0174: p2-2's 5 files changed only in status, version, and the two review entries (supervisor 0174, owner 0143), by diff count; + BANK_STATUS. 0175/0176: blind-16 and blind-17 each in its own commit, alone, first; compare-16, compare-17, readers-16-17; BANK_STATUS. No code, test, package, protected, past_papers change; no secret; no skip/only/todo.
+- readers-16-17 by file: both draft items (s1-q10-1, s1-q17-1) record = both blinds, both sure. q10-1's readings are spent (it is made again in 0177); q17-1 is ready.
+- Ran in my copy (main `84b11d5`, load ~6, agent on 0177): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (21 active, 0 validated, 2 draft).
+- Decided: nothing.
+- **Sent 0179** (s1-q17-1 validated then active; copy of 0174; stops if no 0176 line).
+- Queue: 0177 (running), 0178, 0179.
