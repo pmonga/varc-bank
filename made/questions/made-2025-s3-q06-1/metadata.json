@@ -21,5 +21,31 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0189",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "People who keep and race pigeons are called fanciers, and also pigeon men.",
+        "mark": "true",
+        "why": "Pigeon fancier is the common English name for one who keeps pigeons, for racing or show; pigeon man is a plain everyday name for the same. Sentences 1, 2 and 4 use them of the imagined town's club; only the general use of the names is listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "Racing pigeons are kept in a loft and raced from it.",
+        "mark": "true",
+        "why": "A racing pigeon is homed to its loft and flies back to it in a race; keeping one loft for decades is common. Sentence 1; the woman, her years and her words are of the made-up case and are not listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "A name chosen for a group by others, out of their sight, rarely sticks when the group already has a name it likes.",
+        "mark": "true",
+        "why": "Given as the writer's suspicion ('I suspect'), hedged with 'rarely', not as a finding; as a view it is fair: names imposed from outside often fail against names people already use of themselves. Sentence 3.",
+        "done": "kept"
+      }
+    ]
+  }
 }

@@ -21,5 +21,37 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0189",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Water churned where a stream tumbles in can whip up foam.",
+        "mark": "true",
+        "why": "Falling, churning water draws air in, and where the water carries foaming matter the bubbles hold as foam below falls and inlets; well seen on streams and pools. Sentence 1 speaks of the imagined bog; only the general working is listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "A soapy film on water can make it froth.",
+        "mark": "true",
+        "why": "Natural foam on fresh water comes from soap-like matter (much of it from rotting plants) that lowers the water's surface tension so bubbles last. Sentence 5; that the imagined bog's banks shed such a film, and where it froths, is of the made-up case and is not listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "Shaking a sample of water in a flask and timing its froth is a way to gauge how readily it foams.",
+        "mark": "true",
+        "why": "A shake test of this kind is a common simple test of foaming: shake, then see how much froth forms and how long it lasts. Sentence 2; the team and its dawns are of the made-up case.",
+        "done": "kept"
+      },
+      {
+        "claim": "Low banks along a water's edges can slow the water draining past them.",
+        "mark": "true",
+        "why": "A raised bank or ridge holds back and slows water flowing off; plain hydrology. Sentence 4 says it of the imagined bog's banks; only the general working is listed.",
+        "done": "kept"
+      }
+    ]
+  }
 }
