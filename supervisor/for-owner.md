@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 08:45 IST. The two learning notes of `M-inference` are "validated" (note 0098, merged and checked).** All checks pass (387 tests).
+  - A fresh session answered their 8 items blind, from the sheet only, and committed that alone first: 8 of 8 agree with the notes, all sure. My own blind answers of 08:39 agree too.
+  - So 5 learning notes now stand validated: the three of `M-stated-detail` and the two of `M-inference`.
+  - Next: 0099 (running) and 0100 (our own sets made again), 0101 and 0102 (`M-main-idea`).
+
 - **18 Dec 2026, 08:39 IST. The two learning notes of `M-inference` are in, both "draft" (note 0097, merged and checked); 0093's blind answers are on `main` too (note 0096).** All checks pass (387 tests, up 27).
   - `study/notes/`: `S-supported-or-not` and `S-apply-idea`, new. Each: the idea, what to know, three examples, the usual mistakes, a try. 8 passages of our own, 165 to 196 words, each on its own subject, none a past paper's or another note's.
   - **I answered all 8 blind first: I agree with every answer.** The right choice is never the longest. No answer place used twice. The usual mistakes come from 12 and 13 of our records, chosen by rule; I re-derived the ids by code: the same.

@@ -951,3 +951,14 @@ One short entry for each round, newest last.
 - **Sent 0101** (learning notes of `M-main-idea`: `S-main-point`, `S-map-argument`, draft; mistakes every 10th of 125 and every 8th of 95) and **0102** (their blind answer).
 - for-owner: Taken in 08:39.
 - Queue: 0098 (running), 0099, 0100, 0101, 0102.
+
+## Round 85 — Fri 18 Dec 2026, 08:41–08:45 IST
+
+- New: the report on 0098 (merge `1e1b468`, the `M-inference` notes answered blind). Read whole. No new owner entry. Agent on 0099 since 08:35 IST.
+- **Merge reviewed: `1e1b468`. Sound.** Diff from `e278b8d`: 2 blind files (committed alone and first, `6fd28e2`), notes `compare.json` (+8 items), the 2 notes' status lines, BANK_STATUS. No code, test, package, protected, `past_papers/`, record, config or made/ change; no request; no skip/only/todo, address, secret.
+- Blind answers 8 of 8 the same as mine of round 84; all sure. Both notes "validated" by rule 13; 0093's 12 items unchanged.
+- Ran in my copy: types 0; npm test 387 pass; check-notes 0; notes-blind --compare 0 (no change); lists --check 0; for-a-person --check 0; check.ts 0; check-copy 0; check-made 0; eight-words over `study/` 0. Not run: check-records (no record changed).
+- Small: notes `compare.json` keeps `"note": "0093"` at its top (the code writes it). Cosmetic; to a later code note.
+- No note sent: queue holds four.
+- for-owner: Taken in 08:45.
+- Queue: 0099 (running), 0100, 0101, 0102.
