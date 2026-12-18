@@ -8,6 +8,15 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 10:35 IST. Your fact rule, run on the six made units (note 0111): it found doubtful facts in four of them. Not merged; a note to finish it is sent.**
+  - 71 checkable claims listed. 62 true, 9 not sure, 0 false. Nothing was cut: every doubted claim sits in a sentence a question rests on.
+  - Doubted: set 1 (one claim on who followed an event), set 2 (one claim on the fungi a plant lives with), the barn-raising gap question (3), the big-family order question (all 4 of its claims: they are common beliefs stated as fact).
+  - Two wrong choices also carry a doubtful fact (a folk account of a word's origin; what hair cells are). A student may keep what a wrong choice says.
+  - My note asked for two things that could not both pass (leave a claim that a question rests on, and fail any doubted claim). The agent stopped rightly and did not loosen the check. My fault.
+  - **0115 sent:** merges 0111's work, with the check kept strict for anything "validated"; a draft unit may hold a doubted claim only marked "make again". No text changed.
+  - So at least 5 of the 6 made units will be made again (all but `made-2025-s1-q18-2`), in a later note, under the fact rule from the start. The 7 new units of slot 1 get it from the start.
+  - Queue: 0112 (running), 0113, 0114, 0115.
+
 - **18 Dec 2026, 10:22 IST. The six made units, after the remake, answered blind by two more fresh sessions (notes 0109 and 0110, merged and checked).** All checks pass (427 tests, up 4).
   - Both sessions answered all 12 questions from the sheet alone, committed alone first. 12 of 12 agree with the made answers; every answer sure. No question parts.
   - So the made sample stands: 6 units, each answered blind and agreed on, all still "draft". It is ready for your read. They become "validated" only after the fact list (0111, running now).
@@ -366,6 +375,10 @@ Nothing.
 Also open, asked by the planning chat: whether past VARC questions are held for a section of their own.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 10:35 IST. A made unit with a doubtful fact is made again, not patched; until then it stays "draft" with the claim marked "make again"** (note 0115).
+  - Your rule holds as you wrote it for anything "validated" or "active": no doubted claim stands.
+  - The fact rule also covers wrong choices: a wrong choice may say what the passage does not, but not a false thing of the world, since a student may keep it.
 
 - **18 Dec 2026, 10:22 IST. An order question's list of wrong orders stays at one line for each of its parent's traps** (the agent asked, note 0108).
   - The nearer wrong orders are weighed in the solution's check, as 0108 did. A student sees the traps the real paper set; the check holds the rest. No code change.

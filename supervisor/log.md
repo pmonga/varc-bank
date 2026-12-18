@@ -1067,3 +1067,13 @@ One short entry for each round, newest last.
 - Decided, the owner's to overrule: an order question's `wrong` list stays one line per parent trap; nearer orders weighed in `check` (agent's ask in 0108). Goes to the agent in the maker note of the 7.
 - for-owner: Taken in 10:22; Decided 10:22.
 - Queue: 0111 (running), 0112, 0113, 0114.
+
+## Round 95 — Fri 18 Dec 2026, 10:29–10:36 IST
+
+- New: the report on 0111 (not merged; main still `721d1e3`). No new owner entry. Agent on 0112 since 10:25 IST; 0113, 0114 queued.
+- 0111 read whole: 71 claims over 6 units, 62 true, 9 not sure, 0 false; nothing cut. The gate failed at check-made (9 doubted claims kept): rules 4 and 6 of my note could not both pass. My fault; the agent stopped and did not loosen. Read the branch's check-made diff (rule 13): sound.
+- Decided, the owner's to overrule: the check stays strict for validated/active; a draft unit holds a doubted claim only as `"make again"`; such a unit is made again later, never patched; the fact rule covers wrong choices.
+- **Sent 0115:** merge 0111's branch, add `"make again"` (tests first), the two wrong-choice claims, a second read of every choice, RULES.md's five disagreements settled with sources.
+- Nothing run (no merge to review).
+- for-owner: Taken in 10:35; Decided 10:35.
+- Queue: 0112 (running), 0113, 0114, 0115.

@@ -1,5 +1,21 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 10:36 IST, round 95.
+
+- **Head of `main` last reviewed:** `721d1e3` (0110). Sound. No merge since.
+- **0111's report read whole. Not merged** (branch `work/0111-fact-lists` pushed: check rule 13, six lists, RULES.md 43 lines, reader line; 438 tests on branch). check-made failed: 9 not-sure claims kept (rule 4 vs 6 of my note: my fault). I read the check-made diff (factsProblems): sound.
+  - Not sure: p1-2 (1, onlookers' groups), s2-p1-2 (1, "rotters": the plant's partner fungi are root fungi, agent is right), q11-3 (3), q19-3 (4 of 4). Wrong choices with doubtful facts: set 1 question made from q05 (folk etymology), q16-2 (hair cells).
+- **Decided, the owner's to overrule:** check strict for validated/active; draft may hold doubted claim only as `done: "make again"`; unit made again later, not patched; fact rule covers wrong choices.
+- **Sent 0115** (merge 0111's branch + `make again` + the two wrong-choice claims + second read of all choices + RULES.md settles the 5 disagreements with sources).
+- **On 0115 merge, check:** 0111's branch merged as is (merge commit), then tests failing first; `make again` with mark true fails; doubted+make again passes only on draft; kept doubted still fails everywhere; no 0111 test loosened (a mended one named); no unit text change (git diff on text/word_count/version empty); checks/ unchanged; RULES.md lines sourced; read the 0111 claims lists in a sample (all 6 units' not-true lines, plus 10 true ones of p1-2 and s2-p1-2 by every 2nd claim) and judge facts myself; types, test, check-made 0 with "make again" ids printed, check-notes, lists --check, check.ts, check-copy.
+- **Queue:** 0112 (running since 10:25 IST), 0113, 0114, 0115. Agent not idle.
+- **Next notes to write:** the maker note for the 7 of slot 1 (after 0113; fact list by a fresh session after making, before blinds; wrong choices under the fact rule; `wrong`-list decision of round 94); then **the 5 (or more) made again** (`made-2025-s1-p1-2`, `made-2025-s2-p1-2`, `-q11-3`, `-q19-3`, `-q16-2`; whatever 0115 lists): a set's whole set or only its touched questions + passage said less, decide when writing (lean: standalones made again whole as -4/-3; sets: passage made again whole, new id -3, since its questions rest on it); then fact lists and blinds A/B for all new ones. Then slot 2 briefs, slot 3. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
+- **Findings, person list, open with owner:** as round 93 below (unchanged). My round-93 read that q11-3/q19-3 facts were "sound" was too easy: read made facts harder.
+
+## Earlier rounds
+
+- **Round 94:**
+
 **Written:** Fri 18 Dec 2026, 10:22 IST, round 94.
 
 - **Head of `main` last reviewed:** `721d1e3` (0110). **Sound.** Also `ac89f7d` (0109). Sound.
@@ -13,7 +29,6 @@
 - **Next notes to write:** after 0113: the maker note for the 7 (fresh session, briefs only, made/RULES.md; ids `made-<parent>-1`; include the `wrong`-list decision), then its fact list, then blind A, blind B (whole sheet, 28 items), then slot 2 briefs, slot 3. Notes after word-in-context: M-argument (S-test-argument), M-summary (S-judge-summary), M-sentence-order (S-sentence-links, S-order-sentences), M-paragraph-fit (S-odd-sentence, S-place-sentence). Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
 - **Findings, person list, open with owner:** as round 93 below (unchanged).
 
-## Earlier rounds
 
 - **Round 93:**
 
