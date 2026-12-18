@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s1-q01-1",
+  "answer_form": "choice",
+  "text": "One sentence has been taken out of the paragraph below. Pick the gap, 1 to 4, where it fits best.\nSentence: To grasp the part the rivet played is to make sense of feats far beyond the boiler shops where rivets were driven.\nParagraph: Rivets are usually filed among the least of parts, mere hardware; I would rank them among the true makers of the industrial age. ____(1)____ From its early years that age leaned on them, for the boilers of its steam engines were iron plates riveted along every seam. Rivets went on to hold iron ships, great bridges and the lattice of the Eiffel Tower; they fixed the frames of the first skyscrapers, the skins of aircraft and even the pocket corners of work trousers. ____(2)____ They carried harm too, for the din of driving them left many riveters deaf. ____(3)____ Seen whole, rivets were the stitches of the age of iron, joining plate to plate, girder to girder, keel to hull, and on and on. ____(4)____ Such a grasp reveals ties that a history told only through famous engines would miss.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Gap 1"
+    },
+    {
+      "id": "2",
+      "text": "Gap 2"
+    },
+    {
+      "id": "3",
+      "text": "Gap 3"
+    },
+    {
+      "id": "4",
+      "text": "Gap 4"
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}
