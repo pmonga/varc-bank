@@ -1129,3 +1129,15 @@ One short entry for each round, newest last.
 - Ran in my copy (main `1b600ec`): types 0; npm test 445 pass; check-notes 0; check-made 0; check.ts 0; check-copy 0; lists --check 0.
 - Nothing decided. No note sent (three queued).
 - Queue: 0118 (running), 0119, 0120.
+
+## Round 101, Fri 18 Dec 2026, 11:24–11:27 IST
+
+- New: 0118's report and merge `3346ed8`. Read whole. No new owner entry. Agent on 0119 since 11:23 IST; 0120 queued.
+- **Sent 0121 first** (fact lists of the 8 new units: 0118's 3 sets, 0119's 2 sets, 0120's 3 standing alone; fresh session; stops if 0120 not on main).
+- **Reviewed `1b600ec..3346ed8` (0118). Sound.** 52 files: 51 made files of the 3 sets + BANK_STATUS 1 line. Nothing protected; no code, test, package, brief, checks or past_papers change. No answer in commits or BANK_STATUS.
+- My blind answers from the sheet first (all 12 questions of sets 2-4): all equal the records, all sure. Right choice longest in at most 1 per set (report; matches the sheet).
+- Facts read myself: the named real claims of p3 and p4 are true; p2's research claims are general and hedged. Slips, not faults: a stray comma in p3; q22-1 choice 2 supposes the reverse of a real 2017 event.
+- Ran in my copy (main `3346ed8`, load ~1): types 0; npm test 445 pass; check-made 0; check-notes 0; check.ts 0; check-copy 0; lists --check 0; made-blind runs.
+- Decided, the owner's to overrule: a "suppose it were found" choice that supposes the reverse of a real named event is listed on the fact list, and is made again unless it can be made plainly a supposition about no real event (0121 rule 4).
+- for-owner: Taken in 11:27; Decided 11:27.
+- Queue: 0119 (running), 0120, 0121.

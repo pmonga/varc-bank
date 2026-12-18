@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 11:26 IST, round 101.
+
+- **Head of `main` last reviewed:** `3346ed8` (0118). **Sound.**
+  - Diff from `1b600ec`: 51 made files (3 passages, 12 questions: made-2025-s1-p2-1, p3-1, p4-1; q06-09, q12-15, q20-23 -1) + BANK_STATUS 1 line. No package, protected, code, test, checks, brief, past_papers change. No answer in commits or BANK_STATUS.
+  - My blind answers from the sheet (~/scratch-varc/r101/sheet.txt, sets 2-4) first: 2,4,2,4 / 4,2,2,1 / 3,1,1,4. All 12 equal the records, all sure.
+  - Facts read myself (to check 0121's list): p3 Tolstoy infection, Gabo 1920 manifesto, Smith welded steel, Moore truth to material: true. p4 flare classes x10, Sept 2017 two big flares 4 days apart, Oct-Nov 2003 run, Quebec Mar 1989 ~90 s: true; flood insurance rise-and-drift studies: true. p2 general research claims, hedged: sound.
+  - Small slips, not faults: p3 a stray comma ("the second, is that"); q22-1 choice 2 supposes the reverse of the real Sept 2017 event (0121 rule 4 judges it).
+  - Ran (main 3346ed8, load ~1): types 0; npm test 445 pass; check-made 0; check-notes 0; check.ts 0; check-copy 0; lists --check 0; made-blind runs (5 sets, 4 alone).
+- **Queue:** 0119 (running since 11:23 IST), 0120, 0121 (sent this round). Agent not idle.
+- **On 0119 / 0120:** as round 99 and 98 below.
+- **On 0121 (sent):** stops if 0120 not on main; facts for 8 units (p2-1, p3-1, p4-1, s1-p1-3, s2-p1-3 in passage.json; q11-4, q16-3, q19-4 in metadata.json); no brief/past opened; text changed only where nothing rests on it (version+1, word_count); q22-1 choice 2 judged (decided, the owner's to overrule: a supposition of the reverse of a real named event is listed and is make again unless plainly made a supposition of no real event); check-made 0 with no unit without a list; read every not-true claim and a sample of true ones myself.
+- **Next notes to write:** blind A, blind B for the 8 new units (whole sheet; blind-5, blind-6 files; compare; readers-5-6) after 0121; then any make-again the facts or blinds raise. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line. Write blind A when the queue drops to two.
+- **Findings, person list, open with owner:** as round 93 below (unchanged).
+
+## Earlier rounds
+
+- **Round 100:**
+
 **Written:** Fri 18 Dec 2026, 11:16 IST, round 100.
 
 - **Head of `main` last reviewed:** `1b600ec` (0117). **Sound.**
@@ -12,7 +30,7 @@
 - **Next notes to write:** as round 99 below (fact lists of 0118's 3 + 0119's 2 + 0120's 3 by a fresh session; then blind A, blind B; slot 2 briefs; slot 3; notes M-argument, M-summary, M-sentence-order, M-paragraph-fit; small: apply-idea-read, For_the_reader line). Write the fact-list note when the queue drops to two.
 - **Findings, person list, open with owner:** as round 93 below (unchanged).
 
-## Earlier rounds
+
 
 - **Round 99:**
 

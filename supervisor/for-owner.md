@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 11:27 IST. Three new made reading sets of 2025 slot 1 are in (0118), 12 questions, all draft. Checked: sound.** All checks pass (445 tests).
+  - I answered all 12 from the blind sheet before reading the records: 12 of 12 agree.
+  - Subjects: repeating a school year; welded metal sculpture; solar storms and power grids. Each is far from its parent and new to the bank.
+  - The real-world facts I could check (names, dates, events) are true. A fresh session still writes each fact list (0121, sent), then two blind readings.
+  - Queue: 0119 (running: the two older sets made again), 0120, 0121.
+
 - **18 Dec 2026, 11:16 IST. The learning note of `S-word-in-context` passed its second blind reading (0117) and is "validated". Checked.** 9 learning notes are validated now. A fresh session answered all 4 items from the sheet alone: 4 of 4 agree, all sure; I had the same. All checks pass (445 tests). Queue: 0118 (running: three reading sets of 2025 slot 1 made), 0119, 0120.
 
 - **18 Dec 2026, 11:05 IST. The `S-word-in-context` note passed its blind reading (0114), and the fact lists are merged (0115). Both checked. The two made reading sets go to be made again (0119).** All checks pass (445 tests, up 18).
@@ -399,6 +405,9 @@ Nothing.
 Also open, asked by the planning chat: whether past VARC questions are held for a section of their own.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 11:27 IST. A "suppose it were found" choice that supposes the reverse of a real, named event goes on the fact list.** It is made again, unless it can be reworded so that it plainly supposes something about no real event.
+  - Why: a student may remember the false version as a fact. One case so far: a wrong choice in the solar-storm set (2025 slot 1, made from q22).
 
 - **18 Dec 2026, 11:05 IST. A unit "made again" may keep its subject.** It still gets a new id, a new fact list and two new blind readings. What carried a doubted fact is left out, or says less.
   - Why: set 1's passage was sound and at CAT's weight. Only a sentence and a wrong choice held doubtful facts. Everything is read again anyway.
