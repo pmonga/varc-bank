@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q11-1",
+  "answer_form": "choice",
+  "text": "Which summary below best captures the argument of the passage as a whole?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "A written scheme for judging wine would speak in the very idiom of a seasoned taster, and that is its chief strength. Since it can reason from fixed premises at a scale no panel could match, calendars show how it could fairly judge every kind of wine."
+    },
+    {
+      "id": "2",
+      "text": "A written scheme for judging wine appeals by its fairness, yet may not grasp what it judges, and putting taste into rules would drain tasting of depth. It can reason from fixed premises, and calendars show many clashing theories of one shape, each fitting a part."
+    },
+    {
+      "id": "3",
+      "text": "A written scheme for judging wine appeals by its fairness, though some doubt that it can grasp what it judges. Putting taste into rules keeps all of its depth, and calendars suggest that one theory of tasting will in time come to judge every wine."
+    },
+    {
+      "id": "4",
+      "text": "A written scheme for judging wine is a mistake from the start, since no procedure can say anything true about what is in a glass. Tasting by rule should be given up in every case, for calendars show that no system of rules can ever be trusted."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s3-p2-1"
+}

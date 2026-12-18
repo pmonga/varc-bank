@@ -1,0 +1,38 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "Find the one the passage denies",
+      "steps": [
+        "Restate the stem: find the one choice the passage does not support.",
+        "Find the choice that has the argument foretell a single theory and drop context.",
+        "The passage keeps the theories many and says context keeps its worth; choose it."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "this can be inferred: the fourth paragraph says the calendars clash yet share one structure, and that theories of tasting may be similar, each suiting its own wines"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "this can be inferred: it restates the second paragraph's chain of if-then steps about rules draining tasting of its variety and depth"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "this can be inferred: the first paragraph's appeal (an end to quarrels, relief from famous palates) and the second's doubt (traces, not the experience) give it in substance"
+    }
+  ],
+  "check": "the fifth paragraph says the theories have not converged and that context keeps its worth; the chosen line says the reverse; each other line is given by the passage, in the fourth, second, or first and second paragraphs",
+  "sure": "sure",
+  "doubt": null
+}

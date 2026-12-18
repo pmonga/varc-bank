@@ -1,0 +1,62 @@
+{
+  "id": "made-2025-s3-p2-1",
+  "family": "2025-s3-p2",
+  "source": "our own writing",
+  "text": "Quarrels over the worth of a wine are old, and seldom settled. It is easy to see the appeal, then, of a scheme that would end them: a written procedure that would take any glass and return a verdict, the same in every cellar, owing nothing to the mood or fame of the one who tastes. Such a scheme promises fairness to unknown makers, constancy from year to year, and relief from the tyranny of famous palates. Its verdicts would even come in the idiom of expert tasting, a score beside a list of virtues and defects, and would read like a seasoned taster's. That likeness is part of the appeal, and part of the danger.\nThe first doubt is whether a procedure can grasp what it judges at all. A wine is not an inventory of measurable properties but an experience that unfolds in time, in a particular glass, beside a particular meal; what a scheme records are traces of that experience, not the experience itself. The second doubt concerns what is lost when judgement is codified. If verdicts follow fixed rules, makers will learn the rules; if makers learn the rules, they will make wines to satisfy them; and if every wine is made to satisfy the same rules, the variety that gave tasting its depth will drain away. And since the scheme speaks like a taster, it may be trusted most where nothing has been understood.\nThe scheme has a philosophy behind it. It suits most naturally what may be called the deductive school of tasting: the view that a wine's worth begins from one first rule, that a wine is good to the degree that it is free of faults, from which narrower rules follow, fixing how much a cloudy colour, a sour edge or a musty smell should cost. From such premises a procedure can reason tirelessly, at a scale no panel could match.\nCalendars offer a comparison. No calendar keeps every cycle at once: one that holds its months to the lunar cycle drifts against the seasons, one that holds to the solar year lets its months part from that cycle, and those that try to keep both must add a month from time to time. These systems clash, yet they share one structure, for each gathers whole days into months and years, and each is true to its own part of the sky. Theories of tasting may be similar. The deductive school suits wines meant to be blameless, a school that prizes the mark of the vineyard suits wines of a single plot, and a school of pleasure suits wines meant for the table. A procedure, then, might reason from the premises of whichever theory fits the wine before it.\nYet the comparison carries a condition that it leaves unspoken. A maker of calendars knows what a calendar is for, a harvest, a festival, a fast, and chooses accordingly; nothing in a glass of wine announces which theory ought to judge it. The theories of tasting have not converged, and show no sign of doing so. So long as that is so, the scheme can serve only as an instrument in a taster's hand, and context, the table, the occasion, the history of the plot, keeps its worth.",
+  "paragraphs": [
+    "Quarrels over the worth of a wine are old, and seldom settled. It is easy to see the appeal, then, of a scheme that would end them: a written procedure that would take any glass and return a verdict, the same in every cellar, owing nothing to the mood or fame of the one who tastes. Such a scheme promises fairness to unknown makers, constancy from year to year, and relief from the tyranny of famous palates. Its verdicts would even come in the idiom of expert tasting, a score beside a list of virtues and defects, and would read like a seasoned taster's. That likeness is part of the appeal, and part of the danger.",
+    "The first doubt is whether a procedure can grasp what it judges at all. A wine is not an inventory of measurable properties but an experience that unfolds in time, in a particular glass, beside a particular meal; what a scheme records are traces of that experience, not the experience itself. The second doubt concerns what is lost when judgement is codified. If verdicts follow fixed rules, makers will learn the rules; if makers learn the rules, they will make wines to satisfy them; and if every wine is made to satisfy the same rules, the variety that gave tasting its depth will drain away. And since the scheme speaks like a taster, it may be trusted most where nothing has been understood.",
+    "The scheme has a philosophy behind it. It suits most naturally what may be called the deductive school of tasting: the view that a wine's worth begins from one first rule, that a wine is good to the degree that it is free of faults, from which narrower rules follow, fixing how much a cloudy colour, a sour edge or a musty smell should cost. From such premises a procedure can reason tirelessly, at a scale no panel could match.",
+    "Calendars offer a comparison. No calendar keeps every cycle at once: one that holds its months to the lunar cycle drifts against the seasons, one that holds to the solar year lets its months part from that cycle, and those that try to keep both must add a month from time to time. These systems clash, yet they share one structure, for each gathers whole days into months and years, and each is true to its own part of the sky. Theories of tasting may be similar. The deductive school suits wines meant to be blameless, a school that prizes the mark of the vineyard suits wines of a single plot, and a school of pleasure suits wines meant for the table. A procedure, then, might reason from the premises of whichever theory fits the wine before it.",
+    "Yet the comparison carries a condition that it leaves unspoken. A maker of calendars knows what a calendar is for, a harvest, a festival, a fast, and chooses accordingly; nothing in a glass of wine announces which theory ought to judge it. The theories of tasting have not converged, and show no sign of doing so. So long as that is so, the scheme can serve only as an instrument in a taster's hand, and context, the table, the occasion, the history of the plot, keeps its worth."
+  ],
+  "word_count": 545,
+  "paragraph_count": 5,
+  "subject": "whether the worth of a wine could be judged by a fixed written scheme, weighed against its doubts, with the making of calendars set beside it",
+  "kind_of_writing": "an essay of philosophy on judging taste by rule: it weighs a hope against its doubts, then argues by comparing tasting with the making of calendars",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "the inviting picture: a written scheme that would judge any wine alike, with its merits; its likeness to a taster's judgement named as both appeal and danger"
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "two doubts: whether a procedure can grasp the wine it judges, and the warning that putting judgement into rules drains tasting of its depth, told as a chain of if-then steps; trust where nothing is understood"
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "the school the scheme suits, named once and glossed as a first rule (worth is freedom from faults) from which narrower rules follow; a procedure can reason from such premises at scale"
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "the comparison with calendars: many clashing systems of one structure, each true to its own part; theories of tasting may be the same, so a procedure might reason from whichever fits"
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "the stance held: nothing in the wine says which theory should judge it; the theories keep diverging, and context keeps its worth"
+    }
+  ],
+  "tone": "measured, questioning, analytical",
+  "questions": [
+    "made-2025-s3-q10-1",
+    "made-2025-s3-q11-1",
+    "made-2025-s3-q12-1",
+    "made-2025-s3-q13-1"
+  ],
+  "made": "written by AI",
+  "note": "0158",
+  "status": "draft",
+  "version": 1,
+  "created": "2026-12-18",
+  "updated": "2026-12-18"
+}

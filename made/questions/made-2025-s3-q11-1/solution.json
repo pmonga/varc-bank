@@ -1,0 +1,38 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Follow the whole run",
+      "steps": [
+        "Map the run: the appeal, the doubt and the loss of depth, premises the scheme can follow, many theories as with calendars.",
+        "Find the one choice that follows every step and keeps the many theories.",
+        "Choose it."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "the passage doubts and warns but does not reject the scheme outright; it leaves it a place as an instrument in a taster's hand, and the calendars are used to show many systems each true to a part"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "it begins as the passage does, then turns it round: the passage says rules drain tasting of depth, and it uses the calendars to show many theories that do not converge"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the passage calls the scheme's likeness to a taster a danger as well as an appeal, and it drops both doubts"
+    }
+  ],
+  "check": "the passage moves from the appeal, through the doubt and the warning about depth, to the school whose premises the scheme suits, to calendars showing many clashing systems of one structure; only the chosen summary carries every step and keeps the theories many",
+  "sure": "sure",
+  "doubt": null
+}
