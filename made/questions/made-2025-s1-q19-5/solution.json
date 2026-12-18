@@ -1,0 +1,41 @@
+{
+  "answer": "2143",
+  "right_order": [
+    2,
+    1,
+    4,
+    3
+  ],
+  "ways": [
+    {
+      "name": "Closer, claim and case, before and after, read off",
+      "steps": [
+        "Find the closer: it turns with 'Yet' and widens to anyone.",
+        "Put the writer's own case after the common view it bears out.",
+        "Put the sentence of the new pens after the messy first years it ends.",
+        "Read off the order."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3214",
+      "why_wrong": "it opens with 'Yet', which needs something before it to turn against, and 'our hands had not changed' needs a change already told; it cannot open"
+    },
+    {
+      "choice": "2413",
+      "why_wrong": "the writer's messy first years come before the pens that ended the mess, so told after it they run time backwards; and the closer's 'Yet our hands had not changed' must turn on the clean pages just told, not on the smeared ones"
+    }
+  ],
+  "check": "the common view of the family's left-handers names the group in full and is the only sentence that can open: the others open on 'Being one of those', on 'Yet', or on a change ('however') that needs a messy state before it. The writer's case bears out the common view ('every bit as messy as I was said to be'); the new pens end that mess ('however', 'came out as clean as anyone's within a month'), so they come after the first years; the closer turns on the clean pages ('our hands had not changed') and widens to anyone. Every other of the 24 orders breaks a mark: the nearest, with the pens before the writer's case, tells the mess after its end and leaves the closer turning on smeared pages; the one that opens on the closer starts on 'Yet' with nothing to turn against",
+  "sure": "sure",
+  "doubt": null
+}

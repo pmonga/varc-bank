@@ -1,0 +1,37 @@
+{
+  "answer": "3124",
+  "right_order": [
+    3,
+    1,
+    2,
+    4
+  ],
+  "ways": [
+    {
+      "name": "Coining, objection, witness, figures",
+      "steps": [
+        "The line whose opening pointer looks back to an act follows the line that tells of the renaming.",
+        "The boatman is asked about the new name, and 'Sure enough' bears out the objection, so that line comes after the pair.",
+        "The figures, with the new name least used and the boatman named as one already met, close the paragraph and back his refusal.",
+        "Read off the order."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4312",
+      "why_wrong": "the figures already count 'the Silver Breath' before the line that brings it in as a new name, and they name Ansel Dorrow before the line that brings him in as the lake's best-known boatman"
+    }
+  ],
+  "check": "the renaming line is the only one that can open: it brings 'the Silver Breath' in as new, and the others take it, or an act, or Ansel Dorrow as known. 'That renaming was kindly meant, but' grants and objects to that act; 'Sure enough' bears out its claim that a handed-down name does not take, so the boatman's refusal follows it; the poll names Ansel Dorrow bare, as one already brought in, counts the new name, and backs the refusal with the new name least used, so it closes. Every other of the 24 orders breaks a mark: the nearest, with the figures first, counts the new name before it is new and names the boatman before he is brought in; any order with 'Sure enough' straight after the renaming has no claim for it to bear out",
+  "sure": "sure",
+  "doubt": null
+}

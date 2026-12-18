@@ -1,0 +1,37 @@
+{
+  "asks": "the order of four sentences that makes one paragraph",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "what a grandmother says of her family's left-handers' writing, set against the right-handers'; the writer's own messy first years; what followed once quick-drying pens came in; and the turn that puts the cause in wet ink under any dragging hand"
+  },
+  "entry_point": "the closer's 'Yet' and its widening to anyone; then the common view and the writer's case of it, and the messy first years before the clean pages",
+  "ways": [
+    "Closer, claim and case, before and after, read off"
+  ],
+  "traps": [
+    {
+      "choice": "3214",
+      "why_tempting": "its broad claim that anyone's pages will smear over wet lines looks like a way to open",
+      "parent_choice": "1342",
+      "fault": "a closing line put first"
+    },
+    {
+      "choice": "2413",
+      "why_tempting": "the sentence of the new pens speaks of the same left-handers, so it seems to follow the common view at once",
+      "parent_choice": "3241",
+      "fault": "breaks a fixed pair"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "all four sentences",
+    "joins": "join 1 (opener to the writer's case): a claim and its case; the pointer 'those left-handers' could also land on the sentence of the new pens, so it does not settle it. join 2 (case to the new pens): an order in time, the messy first years before the change that ends them; no pointing word. join 3 (pens to closer): a turn ('Yet') against the clean pages and a widening to anyone; no pointer back",
+    "best_wrong": {
+      "choice": "2413",
+      "closeness": "near: it keeps the opener and the closer"
+    }
+  }
+}
