@@ -23,7 +23,12 @@ The notes themselves are not in this repo. Lines from a note are taken from what
 - A made passage is about the parent's length (within 15% of its words) and has its paragraphs; a standing-alone text is within 15% of its parent's words. (note 0095; `check-made.ts` 5)
 - Not too close: no five words in a row of a parent's sentence, and a likeness to the parent under 0.23. (note 0099; `check-made.ts` 11)
 - No eight words in a row of a past passage or question, a learning note or a kept key page. (note 0095; `check-made.ts` 10)
-- A made passage is our own writing, or a cut from a published source whose licence allows it; a cut from a modern work under copyright waits for the lawyer. The record names its source. No sentence of the parent's passage is in it. (design copy)
+- A made passage is of one of three kinds, and its record says which. (design copy v1.04, section 6; the owner, 18 Dec)
+  1. **Our own writing.** Used now. Its record has `source: "our own writing"`. (design copy v1.04, section 6; the owner, 18 Dec; `check-made.ts` 14)
+  2. **A cut from writing out of copyright, or under a licence that allows a cut and use in a paid product.** Used only from a site an entry of the owner's answers names; no site is named yet, so none is used, and the check fails it. When a site is named, a note opens this kind, with its source, author, work, year, licence and what was cut in the record. (design copy v1.04, section 6; the owner, 18 Dec; `check-made.ts` 14)
+  3. **A cut from a modern magazine or book under copyright: held.** Not fetched, not used; the check fails it. (design copy v1.04, section 6; the owner, 18 Dec; `check-made.ts` 14)
+- A made passage of the first kind is on a subject such essays treat, written afresh. It follows no one real essay's run of argument, and puts no real essay into other words. (design copy v1.04, section 6; the owner, 18 Dec)
+- No sentence of the parent's passage is in a made passage. (design copy)
 
 ## The subject
 
