@@ -1,5 +1,27 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 19:12 IST, round 153.
+
+- **Head of `main` last reviewed:** `ba1682e` (0196 merge; 0195 `a73e3d3`). Report 0195 read whole; **0196's report not yet in the mailbox: read it next round** (merge reviewed already). **Both sound.**
+  - Diff `1a8445f..a73e3d3`: 5 metadata.json (status active, 2 review lines, version) + BANK_STATUS 1 line. Diff `a73e3d3..ba1682e`: 3 new briefs (2024-s1-p1, p3, p4) + BANK_STATUS 1 line. No code, test, package, protected, made text or past_papers change; no secret.
+  - 0196 briefs read whole: lines by role; together each lets a maker guess the parent's broad field (p1 crafts vs mass production/guilds; p3 economics borrowing from psychology, model rational person; p4 species saved from near loss). Handled as 0158/0159 did: 0199 rule 5 names the worlds to stay out of. p4 q21 has parent_doubt (good). p3 q16 is a tone question (first made tone).
+  - Ran (main ba1682e, load ~4): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (28 active, 0 validated, 0 draft).
+- **Count by code (scratch-varc/count.py), CAT 2025 done:** 10 sets (40 q) + 18 alone. Kinds: inference 10, fact-stated 7, main-idea 6, summary 6, meaning 5, purpose 5, odd-one 5, place 4, strengthen 4, order 3, assumption 2, author-agrees 1, tone 0. Skills: under three: S-read-tone 0. Given in for-owner 19:11.
+- **Entry 12 (new this round) taken in:** read all 8 live order/odd-one. All 3 order (`made-2025-s1-q19-4`, `s2-q24-1`, `s3-q06-1`) are pure pointer chains → made again (0200); old stay active until new active, then the activating note takes the old out. 5 odd-one kept (odd sentence found by sense). Mountain years in `made-2025-s3-p4-1`: mend when a note next touches it (still owed).
+- **Queue:** 0197 (next/running), 0198, 0199, 0200 (all three sent this round).
+- **On 0197:** as round 152 says (briefs of 2024 s1 alone; no joins rule yet; 0198 mends the order/odd ones).
+- **On 0198:** two lines in made/RULES.md (≤1 pointer-alone join; brief says how parent makes each join); every order/odd-one brief's joins say how made + `pointer_joins`; maybe a tiny check-made change for the field (one test). Check: only those files; fixed parts unchanged; no parent words in briefs (read the mended joins); stops if 0197 not on main.
+- **On 0199:** 2024 s1 sets made (made-2024-s1-p1-1 q05-1..q08-1; p3-1 q15-1..q18-1; p4-1 q20-1..q23-1), draft. Check: my answers first; subjects outside the named worlds; no real story retold; invented dates; right-longest ≤1 per set; q21 parent_doubt met; q16 tone plain.
+- **On 0200:** order remade: made-2025-s1-q19-5, s2-q24-2, s3-q06-2, draft. Check: solve each with pointing words blanked; ≤1 pointer-alone join and ≤ brief's pointer_joins; old three untouched.
+- **Next notes to write:** units from 0197's briefs (copy of 0159, with the pointer rule for any order/odd one, after 0198); fact lists for 0199's three sets, 0200's three, 0197's units; blinds x2; validate/active (and take out the three old order units when their new are active). `docs/For_the_reader.md` note (entry 10: due now CAT 2025 is done; not urgent). Learning notes for skills with none (entry 10.3). Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small; mountain years.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 152:**
+
+
 **Written:** Fri 18 Dec 2026, 19:02 IST, round 152.
 
 - **Head of `main` last reviewed:** `1a8445f` (0194 merge). Report 0194 read whole. **Sound.**

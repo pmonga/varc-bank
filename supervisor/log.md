@@ -1670,3 +1670,15 @@ One short entry for each round, newest last.
 - **Sent 0197** (briefs of CAT 2024 slot 1's standing-alone questions: q01, q02, q04, q09, q10, q19, q24; q03 blocked; copy of 0149 with 0196's grain and whole-brief rules; parent_doubt says what made it close; stops if 0196 not on main).
 - Decided nothing. for-owner: Taken in 19:02.
 - Queue: 0195 (running), 0196, 0197.
+
+## Round 153, Fri 18 Dec 2026, 19:07–19:13 IST
+
+- New: report 0195 (read whole); merged `a73e3d3` (0195) and `ba1682e` (0196; its report not yet in). New owner entry 12. Agent between 0196 and 0197.
+- **Reviewed `1a8445f..ba1682e`.** 0195: 5 metadata.json made active by the program + BANK_STATUS. 0196: 3 briefs (2024-s1-p1, p3, p4) + BANK_STATUS. No code, test, package, protected, made text or past_papers change; no secret. **Sound.**
+- Read the 3 briefs whole: lines by role; each whole still hints the parent's broad field; 0199 names the worlds to avoid.
+- Ran in my copy (main `ba1682e`, load ~4): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (28 active, 0 validated, 0 draft).
+- Count by kind and skill of the 28 live units, by code: given in for-owner. Under three: tone/read-tone 0, author-agrees 1, assumption 2.
+- **Entry 12:** read all 8 live order/odd-one questions with the test "solved by pointing words alone?": 3 of 3 order questions yes (pure chains), 0 of 5 odd-one.
+- **Sent 0198** (pointer rule in made/RULES.md; order/odd-one briefs say how each join is made, `pointer_joins`; stops if 0197 not on main), **0199** (2024 s1 three sets made; worlds to avoid named; stops if 0196 not on main), **0200** (three order questions made again, old ones stay live; stops if 0198 not on main).
+- Decided nothing. for-owner: Taken in 19:11.
+- Queue: 0197, 0198, 0199, 0200.

@@ -8,6 +8,17 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 19:11 IST. CAT 2025 is done: 28 made units live (0195). The three briefs of CAT 2024 slot 1's reading sets are in (0196). Entry 12 taken in. Checked: sound.** All checks pass (500 tests) on `main` `ba1682e`.
+  - 0195: the five drafts made live by the program, each with both fresh readings agreeing, sure. 28 live, 0 draft.
+  - **The count, by code, of what is live:** 10 reading sets (40 questions) and 18 questions that stand alone.
+    - By kind: inference 10, fact-stated 7, main-idea 6, summary 6, meaning-in-context 5, purpose-of-part 5, odd-one-out 5, place-sentence 4, strengthen-weaken 4, order-sentences 3, assumption 2, author-agrees 1, **tone 0**.
+    - By skill (any way): locate-and-read 18, sentence-links 12, map-argument 11, main-point 10, judge-summary 8, supported-or-not 8, untangle-stem 8, test-argument 6, odd-sentence 5, place-sentence 4, word-in-context 4, apply-idea 3, eliminate 3, order-sentences 3, **read-tone 0**.
+    - Under three, made for first: tone / read-tone (0), author-agrees (1), assumption (2). CAT 2024 slot 1 brings the first tone question and an author-agrees one (0199).
+  - 0196: three briefs read whole. Each line is said by role. Read together, each still lets a maker guess the parent's broad field, so the making note names the fields to stay out of, as before.
+  - **Entry 12, the pointing-word chain:** I read all 8 live order and odd-one questions. **All 3 order questions are pure chains** (the choir, the beach sand, the pigeon club's names): each is made again. The 5 odd-one questions are not: the odd sentence must be found by sense. The three stay live until their new ones are live.
+  - **Sent:** 0198 (the rule in the makers' rules; each order and odd-one brief says how its parent makes each join), 0199 (CAT 2024 slot 1's three reading sets made), 0200 (the three order questions made again).
+  - Queue: 0197 (next; 0196 merged, its report not yet in), 0198, 0199, 0200.
+
 - **18 Dec 2026, 19:02 IST. A second fresh session has answered the five draft questions blind (0194). Checked: sound.** All checks pass (500 tests) on `main` `1a8445f`.
   - 0194: 5 of 5 agree with our records and with the first session, each sure. Its answers were committed alone, before the compare.
   - So all five may go live (0195, running now).
