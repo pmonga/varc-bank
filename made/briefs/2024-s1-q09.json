@@ -1,0 +1,50 @@
+{
+  "id": "2024-s1-q09",
+  "of": "question",
+  "note": "0197",
+  "status": "draft",
+  "kind_of_writing": "a field's practice, described: a short account of a craft whose makers turned to care for their users",
+  "kind": "summary",
+  "sentences": 6,
+  "words": 105,
+  "joins": [
+    "an opener that defines the craft by what its makers produce and the purpose it serves",
+    "a line set in former times: the makers seldom asked who their work was for",
+    "a concession line: a little checking went on, shown by a single instance, yet the makers held that they knew their trade",
+    "a turning line: that has shifted, driven by changes in society and in technology",
+    "a line set in the present: those who use the work expect more, chiefly owing to the devices in their hands",
+    "a closing line: the makers, swayed by those same shifts, now seek to learn if their output works for its users, judged by three tests"
+  ],
+  "skills": [
+    "S-judge-summary",
+    "S-main-point"
+  ],
+  "knowledge": [
+    "K-summary-tests"
+  ],
+  "steps": [
+    "Trace the arc: once the makers paid users little heed; change came; now they care whether their output works for users.",
+    "Name the point the text arrives at: that fresh care for users, brought on by change.",
+    "Pick the choice that states this and brings in nothing extra."
+  ],
+  "form": "four choices, each a one-sentence summary",
+  "asks": "the summary that best keeps the essence of a short text",
+  "right_answer": "the only choice that holds the makers' fresh care for whether their output works for users, along with the change that caused it, and brings in nothing extra",
+  "traps": [
+    {
+      "parent_choice": "2",
+      "trap": "the reader catches an echo of the closing line's three tests and accepts it; but it brings in a way of testing that the text nowhere sets out",
+      "fault": "outside the text"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader spots the users who expect more and accepts it; but it gives their demands a source the text never names, and leaves out the makers' fresh care",
+      "fault": "outside the text"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader spots the shift in technology and accepts it; but it moves the makers' care away from how users meet the work, onto building new inventions into it",
+      "fault": "twist or reversal"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "2024-s1-q24",
+  "of": "question",
+  "note": "0197",
+  "status": "draft",
+  "kind_of_writing": "history of an art: a paragraph that moves from a period's rise in one land to the traits of its style",
+  "kind": "place-sentence",
+  "sentences": 8,
+  "words": 150,
+  "joins": [
+    "an opener on a single event that woke public interest in a form from abroad",
+    "a line with a pointer back to that interest: it set off a surge of new local work of the form, and of work near it",
+    "a line on how long the surge lasted, set beside a high point of another field",
+    "a line on where the revival came from, and how the local form came to differ from its source",
+    "a line that turns to the style itself: its usual make-up",
+    "a line of denial: the style holds no extremes or sharp contrasts in three of its features",
+    "a closer on one more feature: an even flow rather than sharp marks",
+    "the given sentence: with a granting word, the style takes in a wide range of feeling yet renders all of it in balance; the general claim that the line of denial details",
+    "the gaps: one after the surge, one after the high point, one after the make-up line, one after the line of denial; the choices list them in a mixed order"
+  ],
+  "skills": [
+    "S-place-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-paragraph-unity",
+    "K-signal-words"
+  ],
+  "steps": [
+    "The given sentence says the style took in a wide range of feeling but kept it in balance.",
+    "The line after the third gap says the style holds no extremes in three features: the detail of that balance.",
+    "So the sentence goes in the third gap, before its detail; find the choice that names it."
+  ],
+  "form": "four choices, each naming a gap",
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "right_answer": "the third gap: after the paragraph turns to the style, and just before the line of denial, which gives the detail of the balance the sentence claims",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader sees the surge of new work just before and takes the sentence as a word on that work's feeling; but the gap sits in the account of the period, before the paragraph turns to the style",
+      "fault": "breaks a run on another point"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader sees this gap also sits among the lines on the style and accepts it; but there the general claim would come after its own detail",
+      "fault": "a general line put after its detail"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader sees the high point just before and takes the sentence as the praise it calls for; but the gap sits in the account of the period, before the style is spoken of",
+      "fault": "breaks a run on another point"
+    }
+  ]
+}
