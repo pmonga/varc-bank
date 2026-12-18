@@ -1,0 +1,339 @@
+{
+  "status": "draft",
+  "skill": "S-apply-idea",
+  "note": "0097",
+  "shape": "Decided by the planning chat, 18 Dec 2026: the shape of 0089 (idea, know, two or three examples, mistakes, try; each wrong choice with a line and one of the six faults; the try's answer, steps and wrong lines in kept_apart; shown_in; a subject for each passage) with its four changes: the last example at CAT's grade with one close wrong choice, named as the close one in its line, and the try no easier; a usual mistake may be a misread question; the right choice the longest in at most one item; the last passage in the kind of prose CAT uses. Its routine, the same steps in the same order in every example and in the try: name the passage's idea in one line of her own, before reading a choice; read the stem against that line (a case like it, its opposite, or its pattern in another field); test each choice's case against the line; take the case that passes, and check it is not one the passage names (the line note 0094 read by: if the case is in the passage, it is another skill). The items hold a new case like the idea (example 1 and the try), the idea's opposite (example 2) and an analogy (example 3). What I would still change: one opposite and one analogy are few; a later note could add a second of each.",
+  "pieces": [
+    {
+      "kind": "idea",
+      "lines": [
+        "Some questions ask you to carry the passage's idea to a case the passage never names: a new case like it, its opposite, or the same pattern in another field.",
+        "Before you read a choice, name the idea in one line of your own. If you read the cases first, the one with the passage's words will pull at you.",
+        "Then test each case against your line, not against the passage's subject: a case can share every word of the passage and miss its idea.",
+        "For the opposite, find the case that does what the idea forbids, not any case that merely differs.",
+        "For an analogy, match the pattern, the part each piece plays, not the look of the pieces.",
+        "The right case is one the passage does not name. If a choice's case is in the passage, check what the stem asks once more."
+      ]
+    },
+    {
+      "kind": "know",
+      "entries": [
+        {
+          "id": "K-question-stems",
+          "for_this": "Most like, best fits, would the author support, the opposite of, most similar to: each asks for a case outside the passage tested against its idea. Read which of the three it asks for, a case like the idea, its opposite, or its pattern elsewhere, before reading a choice."
+        },
+        {
+          "id": "K-choice-faults",
+          "for_this": "Wrong cases go wrong in set ways here too. Half right: one part of the idea, not the other. True but not what is asked: it matches another point of the passage, not its idea. Twist or reversal: it names the passage's factor but works the other way. Outside the text: it fits an idea of the reader's own, not the passage's."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 1,
+      "subject": "paths worn across grass",
+      "passage": "Walk across any park or campus and you will find them: bare, narrow tracks worn through the grass where people have chosen to cut a corner rather than follow the paved path. Planners call them desire lines. For a long time they were treated as damage. Fences went up, signs asked walkers to keep off the grass, and the tracks were sown again, only to reappear within weeks.\nSome designers now read them the other way. A desire line, they argue, is a survey that costs nothing: it records, step by step, where people actually need to go. On one new university site, the builders laid no paths at all for the first year. They let the students walk where they liked, then paved the tracks the students had worn. Those paths have needed no fences since.\nThe lesson these designers draw is a modest one. Before you fix a route for others, watch the route they take on their own, and build on that.",
+      "question": "Which of these cases best follows the lesson the designers draw?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "A town that finds its lawns worn bare puts up higher fences around them, so that walkers keep to the paths it has laid."
+        },
+        {
+          "id": "2",
+          "text": "A council asks a panel of engineers to plan the shortest route between every pair of its buildings before any are built."
+        },
+        {
+          "id": "3",
+          "text": "A new hospital watches which corridors its staff use most in the first months, then puts its signs along them."
+        },
+        {
+          "id": "4",
+          "text": "A city lays every new path in a straight line, since a straight line is the shortest way between two points."
+        }
+      ],
+      "answer": "3",
+      "steps": [
+        "Name the passage's idea in one line of your own, before reading a choice. The idea: watch the way people go on their own first, then build on it.",
+        "Read the stem against that line: a case like the idea, the idea's opposite, or its pattern in another field. A case like the idea: one that watches first and builds after.",
+        "Choice 1: test its case against the line. Fences to keep walkers off are the old way the passage says failed; the case does the reverse of watching and building on it.",
+        "Choice 2: test its case against the line. It aims at where people need to go, but plans it from a desk before anyone has walked; it has the aim without the watching.",
+        "Choice 3: test its case against the line. It watches where the staff actually go, then builds on it. It passes.",
+        "Choice 4: test its case against the line. The shortest line is the reader's own rule, not the passage's; the passage asks to watch, not to reckon.",
+        "Take the case that passes, and check it is not one the passage names. Choice 3. The passage names parks, a campus and a university site, not a hospital or its corridors."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "Fences to keep walkers to the laid paths are the old way the passage says failed; the case runs against the lesson.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "2",
+          "why": "It shares the aim, a route to where people need to go, but fixes it before anyone has walked: the watching half is missing.",
+          "fault": "half right"
+        },
+        {
+          "choice": "4",
+          "why": "The shortest line is a rule of the reader's own; the passage never says people take it, only that we should watch what they do take.",
+          "fault": "outside the text"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 2,
+      "subject": "old rules whose reasons are lost",
+      "passage": "Every old institution is cluttered with arrangements that no one can explain: a form that must be signed twice, a door that is locked at four, a gate across a lane that seems to lead nowhere. The reformer's first impulse is to clear them away. If no one can say what a thing is for, the reasoning goes, it is probably for nothing.\nThe reasoning is tempting and often wrong. An arrangement that has lasted for years was, as a rule, put there by someone for a reason, and the reason may have outlived the memory of it. The gate may keep cattle off a road that cannot be seen from where the reformer stands; the second signature may have been added after a fraud. Not knowing the purpose of a thing is a fact about us, not about the thing.\nThe sound rule, then, is not that nothing old may be changed. It is that no one should remove an arrangement until they have found out why it was made. Once that is known, it may well turn out to deserve removal.",
+      "question": "Which of these cases is the opposite of what the passage's rule asks?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "A new office manager ends a weekly report at once, because no one she asks knows why it began."
+        },
+        {
+          "id": "2",
+          "text": "A new office manager learns that a weekly report was begun for a department long since closed, and so ends it."
+        },
+        {
+          "id": "3",
+          "text": "A new office manager keeps a weekly report going while she looks into why it was first begun."
+        },
+        {
+          "id": "4",
+          "text": "A new office manager has every payment the office makes signed twice over, so as to guard against fraud."
+        }
+      ],
+      "answer": "1",
+      "steps": [
+        "Name the passage's idea in one line of your own, before reading a choice. The idea: do not remove an old arrangement until you have found out why it was made.",
+        "Read the stem against that line: a case like the idea, the idea's opposite, or its pattern in another field. The opposite: removing an arrangement without finding out why it was made. Not any case that differs from the rule, and not one of the passage's other points: the one that does what the rule forbids.",
+        "Choice 1: test its case against the line. She removes the report, and on the ground that no one knows its purpose, the very reasoning the passage calls tempting and often wrong. It is the rule reversed. It passes.",
+        "Choice 2: test its case against the line. She removes it, but only after finding out why it was made, which is what the rule asks. It shares the removing, not the not knowing.",
+        "Choice 3: test its case against the line. She keeps it while she finds out why it began: the rule itself, not its opposite.",
+        "Choice 4: test its case against the line. A second signature after fraud is the passage's own aside on why an arrangement may be there; adding one neither removes anything nor breaks the rule.",
+        "Take the case that passes, and check it is not one the passage names. Choice 1. The passage names a form, a door and a gate, not a weekly report."
+      ],
+      "wrong": [
+        {
+          "choice": "2",
+          "why": "It shares the removing, but she first finds out why the report was made, so she keeps the rule rather than reversing it.",
+          "fault": "half right"
+        },
+        {
+          "choice": "3",
+          "why": "Keeping the report while she finds out why it began is the rule itself, not its opposite.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "4",
+          "why": "It echoes the passage's own aside about a second signature added after a fraud, but adding a safeguard removes nothing; it says nothing of the rule.",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 3,
+      "subject": "the keystone of an arch",
+      "passage": "We tend to assume that what matters most in a structure is whatever bears the most weight. The arch is a standing rebuke to that assumption. Its keystone, the wedge at the crown, is often no larger than its neighbours and carries no more of the load; indeed, in a well-built arch the heaviest stresses fall near the feet, on stones nobody admires. Yet the keystone is the one stone that cannot be taken out. Until it is set, the two halves of the arch rest on the timber frame that holds them; once it is in place, each half leans on the other through it, and the frame can be struck away.\nThe keystone's importance, then, lies not in its strength but in its position: it is the single point through which the two halves meet. Remove a large stone at the foot and a skilled mason may replace it while the arch stands; remove the keystone and there is no arch left to repair. What makes a part indispensable, the arch suggests, is less what it holds up than what it alone connects.",
+      "question": "Which of these is most like the keystone, as the passage describes it?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "A quiet clerk whom few in the firm ever notice, though she handles more of its daily paperwork than all her colleagues put together."
+        },
+        {
+          "id": "2",
+          "text": "A scaffold that holds up the walls of a new building only until they can stand on their own."
+        },
+        {
+          "id": "3",
+          "text": "The founding principle on which, it is often said, the whole of a nation's law rests."
+        },
+        {
+          "id": "4",
+          "text": "A modest interpreter who is the only person through whom two trading firms can speak to each other."
+        }
+      ],
+      "answer": "4",
+      "steps": [
+        "Name the passage's idea in one line of your own, before reading a choice. The idea: a part is indispensable for what it alone connects, not for the weight it carries or its size.",
+        "Read the stem against that line: a case like the idea, the idea's opposite, or its pattern in another field. A pattern in another field: a part like the keystone, which matters because it is the one point where two sides meet.",
+        "Choice 1: test its case against the line. She is little noticed, like the stones at the feet; but her worth is the load she carries, which is just what the passage says does not make a part indispensable. It has the modest look without the joining.",
+        "Choice 2: test its case against the line. A frame that holds a structure up until it can stand is the timber frame of the passage, not the keystone.",
+        "Choice 3: test its case against the line. A principle on which everything rests is the common sense of the word keystone, a foundation; the passage's keystone sits at the crown and matters for what it joins.",
+        "Choice 4: test its case against the line. Modest, and the one point through which two sides meet: take the interpreter away and the two firms cannot speak at all. It passes.",
+        "Take the case that passes, and check it is not one the passage names. Choice 4. The passage speaks only of stones, a frame and a mason, not of interpreters or firms."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "The close one: she is unnoticed and modest, as the keystone may be; but her worth lies in the load she carries, like the stones at the feet, which the passage says can be replaced. It has the look of the keystone without its joining.",
+          "fault": "half right"
+        },
+        {
+          "choice": "2",
+          "why": "The passage has a part like this, but it is the timber frame that holds the halves until the keystone is set, not the keystone.",
+          "fault": "true but not what is asked"
+        },
+        {
+          "choice": "3",
+          "why": "It takes keystone in its everyday sense, a foundation on which all rests; the passage's keystone is at the crown and matters for what it alone connects.",
+          "fault": "outside the text"
+        }
+      ]
+    },
+    {
+      "kind": "mistakes",
+      "read": {
+        "rule": "Every question whose first way uses S-apply-idea (39, counted after note 0094), sorted by id; every third read, from the first: their css.json traps and solution.json wrong-choice lines only. One of the 13 (cases that are not the kind of loss the passage names) showed no mistake that fits here.",
+        "ids": [
+          "2017-s2-q30",
+          "2018-s2-q22",
+          "2019-s1-q30",
+          "2020-s1-q05",
+          "2020-s2-q16",
+          "2020-s3-q18",
+          "2021-s1-q07",
+          "2022-s1-q03",
+          "2022-s3-q16",
+          "2023-s2-q10",
+          "2024-s2-q09",
+          "2024-s3-q02",
+          "2025-s1-q09"
+        ]
+      },
+      "items": [
+        {
+          "mistake": "Taking a case that has one part of the idea but not the other: the pair with one of its two members gone, the inequality without the spur to effort, the buying without the virtue.",
+          "fault": "half right",
+          "seen_in": 5,
+          "ids": [
+            "2020-s1-q05",
+            "2021-s1-q07",
+            "2022-s1-q03",
+            "2022-s3-q16",
+            "2025-s1-q09"
+          ],
+          "shown_in": [
+            "example 1, choice 2",
+            "example 2, choice 2",
+            "example 3, choice 1",
+            "the try, choice 3"
+          ]
+        },
+        {
+          "mistake": "Taking a case that matches another point of the passage, a figure, a side argument or a means it names, rather than the idea the stem asks to apply.",
+          "fault": "true but not what is asked",
+          "seen_in": 4,
+          "ids": [
+            "2017-s2-q30",
+            "2020-s3-q18",
+            "2023-s2-q10",
+            "2025-s1-q09"
+          ],
+          "shown_in": [
+            "example 2, choice 4",
+            "example 3, choice 2",
+            "the try, choice 4"
+          ]
+        },
+        {
+          "mistake": "Taking a case that names the passage's own factor but works the other way: a change that lessens what the idea says it raises, or helps where the idea says it harms.",
+          "fault": "twist or reversal",
+          "seen_in": 3,
+          "ids": [
+            "2018-s2-q22",
+            "2022-s3-q16",
+            "2024-s2-q09"
+          ],
+          "shown_in": [
+            "example 1, choice 1",
+            "example 2, choice 3",
+            "the try, choice 1"
+          ]
+        },
+        {
+          "mistake": "Naming the idea from one's own sense of a word or of the world, a term's root or a usual concern, and so testing the cases against an idea the passage does not hold.",
+          "fault": "outside the text",
+          "seen_in": 3,
+          "ids": [
+            "2019-s1-q30",
+            "2020-s2-q16",
+            "2020-s3-q18"
+          ],
+          "shown_in": [
+            "example 1, choice 4",
+            "example 3, choice 3"
+          ]
+        },
+        {
+          "mistake": "Reading a stem that asks for the idea's opposite, or for what works against it, as asking for any case that differs from the passage or sounds harmful, not for the one that reverses the idea's own mark.",
+          "fault": "misread question",
+          "seen_in": 2,
+          "ids": [
+            "2018-s2-q22",
+            "2023-s2-q10"
+          ],
+          "shown_in": [
+            "example 2"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "subject": "why experts explain badly",
+      "passage": "It is a common complaint that the people who know a subject best are often the worst at explaining it, and the usual diagnosis is a failure of effort or of sympathy: the expert, we suppose, cannot be bothered to come down to the learner's level. The truth is less flattering to the rest of us and more forgiving to the expert. What the expert has lost is not the will to explain but the memory of not knowing. A step she once laboured over has been taken so often that it no longer feels like a step at all; it has sunk below the level at which she notices it, and so it drops out of her account without her being aware of any gap. The learner, meanwhile, meets a gap he cannot name, and concludes that the fault is his.\nThe remedy is not more goodwill, which the expert usually has in plenty, but a way of recovering what she can no longer see: watching a beginner try to follow her account, and noting precisely where he stalls.",
+      "question": "Which of these cases best fits the passage's account of why experts explain badly?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "A professor races through her lectures because she would much rather be back at work on her own research."
+        },
+        {
+          "id": "2",
+          "text": "A veteran pilot's notes for trainees say nothing of checking the fuel, a task he has done before every flight for thirty years."
+        },
+        {
+          "id": "3",
+          "text": "A new teacher, who learnt the subject himself only a month ago, skips a step in his lesson because he has not yet grasped it."
+        },
+        {
+          "id": "4",
+          "text": "A beginner who cannot follow the manual of a new machine blames himself rather than its writer."
+        }
+      ],
+      "kept_apart": {
+        "answer": "2",
+        "steps": [
+          "Name the passage's idea in one line of your own, before reading a choice. The idea: the expert leaves out a step because she has taken it so often that she no longer notices it, not for want of effort.",
+          "Read the stem against that line: a case like the idea, the idea's opposite, or its pattern in another field. A case like the idea: someone who knows a thing well and leaves out a step that habit has hidden from him.",
+          "Choice 1: test its case against the line. She skips because she would rather be elsewhere: a failure of will, the usual diagnosis that the passage sets aside.",
+          "Choice 2: test its case against the line. Thirty years of checking the fuel before every flight is a step taken so often it has sunk out of notice, and it drops out of his notes. It passes.",
+          "Choice 3: test its case against the line. He leaves a step out, as the expert does; but because he has not grasped it, which is the reverse of the expert's case: not too much knowing, too little.",
+          "Choice 4: test its case against the line. The learner who blames himself is in the passage, but as the one who meets the gap, not as a case of why experts explain badly.",
+          "Take the case that passes, and check it is not one the passage names. Choice 2. The passage names no pilot, no fuel and no flight."
+        ],
+        "wrong": [
+          {
+            "choice": "1",
+            "why": "She explains badly for want of will, the usual diagnosis that the passage says is wrong; the case turns the passage's account round.",
+            "fault": "twist or reversal"
+          },
+          {
+            "choice": "3",
+            "why": "The close one: he leaves a step out, as the expert does; but he does so because he has not grasped it, not because long practice has hidden it from him.",
+            "fault": "half right"
+          },
+          {
+            "choice": "4",
+            "why": "The passage does say the learner blames himself, but that is what follows the gap, not why the expert leaves it.",
+            "fault": "true but not what is asked"
+          }
+        ]
+      }
+    }
+  ]
+}
