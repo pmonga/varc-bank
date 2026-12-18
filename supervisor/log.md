@@ -1120,3 +1120,12 @@ One short entry for each round, newest last.
 - **Sent 0120** (the three standing-alone units made again as q11-4, q16-3, q19-4; q19 on a new subject, since all its claims were doubted).
 - Nothing decided this round. for-owner unchanged.
 - Queue: 0117 (running), 0118, 0119, 0120.
+
+## Round 100, Fri 18 Dec 2026, 11:16 IST
+
+- New: 0117's report and merge `1b600ec`. Read whole.
+- Reviewed `c1246ec..1b600ec`: blind file committed alone first; compare changed only its `note` line; note status to validated; BANK_STATUS 1 line. Nothing protected, no code, test or package change.
+- Blind answers equal the note and mine (try: choice 3), all sure. Validated rightly.
+- Ran in my copy (main `1b600ec`): types 0; npm test 445 pass; check-notes 0; check-made 0; check.ts 0; check-copy 0; lists --check 0.
+- Nothing decided. No note sent (three queued).
+- Queue: 0118 (running), 0119, 0120.

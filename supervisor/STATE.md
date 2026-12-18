@@ -1,5 +1,21 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 11:16 IST, round 100.
+
+- **Head of `main` last reviewed:** `1b600ec` (0117). **Sound.**
+  - Diff from `c1246ec`: blind file (`4358eff`, alone, first: only that file), compare.json `note` line only, note status draft -> validated, BANK_STATUS 1 line. No package, protected, code, tests, made, past_papers change.
+  - Blind answers 2,4,1,3, all sure = note = mine (try 3). Validated rightly (rule: 4 agree + sure).
+  - Ran (main 1b600ec, load ~1): types 0; npm test 445 pass; check-notes 0; check-made 0; check.ts 0; check-copy 0; lists --check 0.
+- **Validated learning notes:** 9. M-meaning-in-context done.
+- **Queue:** 0118 (running since 11:06 IST), 0119, 0120. Agent not idle.
+- **On 0118 / 0119 / 0120:** as round 99 below.
+- **Next notes to write:** as round 99 below (fact lists of 0118's 3 + 0119's 2 + 0120's 3 by a fresh session; then blind A, blind B; slot 2 briefs; slot 3; notes M-argument, M-summary, M-sentence-order, M-paragraph-fit; small: apply-idea-read, For_the_reader line). Write the fact-list note when the queue drops to two.
+- **Findings, person list, open with owner:** as round 93 below (unchanged).
+
+## Earlier rounds
+
+- **Round 99:**
+
 **Written:** Fri 18 Dec 2026, 11:08 IST, round 99.
 
 - **Head of `main` last reviewed:** `c1246ec` (0116). **Sound.**
@@ -14,7 +30,6 @@
 - **Next notes to write:** fact lists (fresh session) of 0118's 3 sets + 0119's 2 sets + 0120's 3; then blind A, blind B (whole sheet). Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
 - **Findings, person list, open with owner:** as round 93 below (unchanged).
 
-## Earlier rounds
 
 - **Round 98:**
 

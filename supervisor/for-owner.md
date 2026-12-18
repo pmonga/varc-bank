@@ -8,6 +8,8 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 11:16 IST. The learning note of `S-word-in-context` passed its second blind reading (0117) and is "validated". Checked.** 9 learning notes are validated now. A fresh session answered all 4 items from the sheet alone: 4 of 4 agree, all sure; I had the same. All checks pass (445 tests). Queue: 0118 (running: three reading sets of 2025 slot 1 made), 0119, 0120.
+
 - **18 Dec 2026, 11:05 IST. The `S-word-in-context` note passed its blind reading (0114), and the fact lists are merged (0115). Both checked. The two made reading sets go to be made again (0119).** All checks pass (445 tests, up 18).
   - 0114: a fresh session answered all 4 items from the sheet alone: 4 of 4 agree, all sure. I had the same 4 answers. The note is "validated" for now; 0116 (running) remakes its try on a new subject and sets it back to "draft"; 0117 reads it blind again.
   - 0115: 76 claims over the 6 made units: 62 true, 11 not sure, 3 false. The 3 false ones are all in wrong choices. No text changed (checked by code). The check fails any doubted claim in a "validated" unit, and marks a draft one "make again".
