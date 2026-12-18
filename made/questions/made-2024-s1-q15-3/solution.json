@@ -1,0 +1,38 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Earn the name from the lines around it",
+      "steps": [
+        "Find the third paragraph's picture of the guest: wants known before arrival come first, and every rule of the house follows from them.",
+        "Read the fourth paragraph: it names that figure the steady guest, settled in its wants and choosing by reason, and sets it against guests who act against their own good sense.",
+        "Choose the choice that names a guest who chooses by reason, according to wants already held."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the passage says the pictured guest takes whatever serves their wants best; it never says they give no thought to other guests"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "openness and taking lessons from guest houses mark the borrowing hotels of the second paragraph, the very opposite of the closed, settled picture of the third and fourth"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the hospital and the homes are the places beyond the trade where the first paragraph's hotel sent its ways; the pictured guest chooses among what the house offers, not by their standards"
+    }
+  ],
+  "check": "the fourth paragraph says the guest is steady because their wants were settled before they crossed the threshold and because they chose by reason alone; the third paragraph shows the same guest weighing what the house offers against those wants; the chosen choice says both and adds nothing",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,43 @@
+{
+  "asks": "what the trade's own name for its pictured guest means in the text",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4
+    ],
+    "in_our_words": "the guest who comes with settled wants and chooses by reason what serves them; the trade's own name for that figure, doubted by those outside"
+  },
+  "entry_point": "the line in the fourth paragraph that gives the name and the two reasons for it",
+  "ways": [
+    "Earn the name from the lines around it"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "taking whatever serves one's own wants best sounds like a guest who cares for no one else",
+      "parent_choice": "1",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the words are the passage's own, from the paragraph on what the hotels now do",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it names places the passage names, and the guest's choosing, which the passage speaks of",
+      "parent_choice": "4",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: it leans on the passage's 'whatever served them best'"
+    }
+  }
+}
