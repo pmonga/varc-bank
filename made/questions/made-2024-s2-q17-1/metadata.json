@@ -22,5 +22,31 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0222",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "A waterfall can carve a deep basin in the rock at its foot.",
+        "mark": "true",
+        "why": "Plunge pools are a common feature of falls: the falling water and what it carries hollow out the bed below; the valley, the keeper and her counts are a pictured case, said plainly to be invented.",
+        "done": "kept"
+      },
+      {
+        "claim": "Spring floods can roll boulders along a river and over a fall.",
+        "mark": "true",
+        "why": "A river in flood carries far heavier loads than at low water, boulders among them; this is how boulders reach the foot of falls.",
+        "done": "kept"
+      },
+      {
+        "claim": "Water swirling in such a basin grinds the stones in it, little by little, into fine grit, and soft stone goes the quickest.",
+        "mark": "true",
+        "why": "Abrasion in plunge pools and potholes is well known: stones whirled by the water wear each other and the bed down to sand and silt; soft stone wears faster than hard. How fast the pictured boulders went is the invented case's, not a claim of the world.",
+        "done": "kept"
+      }
+    ]
+  }
 }
