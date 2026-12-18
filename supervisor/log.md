@@ -1739,3 +1739,12 @@ One short entry for each round, newest last.
 - Ran on eb6d529: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0 files (28 active, 13 draft).
 - Decided, the owner's to overrule: a set with one doubted wrong choice is made again with that choice alone changed (as 0167); a set whose passage rests on a doubted claim is made again afresh. q06-2's made-up town and poll, told as a report, stand under the makers' rule (0203's question).
 - Sent 0205 (p1-2, q07 choice 3 only), 0206 (p3-2 afresh), 0207 (p4-2 afresh). Queue: 0204 (running), 0205, 0206, 0207.
+
+## Round 160 — Fri 18 Dec 2026, 20:37–20:40 IST
+
+- New: report 0204 (read whole). No new owner entry. Agent on 0205.
+- **Merge reviewed: `e201e65` (0204). Sound.** Only 7 facts lists + BANK_STATUS line; no text, code, test, protected or past_papers change; no secret; no skip/only/todo.
+- Facts: read all 32 (the whole batch, rule mine): I agree with every mark and every rule 5 left-off. q19-1 holds a "make again" (choice 1's added claim on whose interests a system serves).
+- Ran on e201e65: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0 files (28 active, 13 draft).
+- Decided, the owner's to overrule: q19-1 made again as q19-2, choice 1 alone written again (round 159's rule).
+- Sent 0208. Queue: 0205 (running), 0206, 0207, 0208.

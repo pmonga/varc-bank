@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 20:40 IST. The fact lists of CAT 2024 slot 1's seven questions that stand alone (0204) are in. Checked: sound.** All checks pass (500 tests) on `main` `e201e65`.
+  - 32 claims, 31 true, 1 not sure. I read all 32 and agree with every mark. Four of the seven are plainly made-up cases; none retells a real story.
+  - The one not sure: in the summary on systems of measure, a wrong choice adds a contested claim (that a system seems natural so as to hide whose interests it serves). **That question is made again** with only that choice written again (decided, as for the theatre set; yours to overrule).
+  - **Sent:** 0208. Queue: 0205 (running), 0206, 0207, 0208.
+
 - **18 Dec 2026, 20:35 IST. The fact lists of CAT 2024 slot 1's three reading sets (0202) and of the three order questions made again (0203) are in. Checked: sound.** All checks pass (500 tests) on `main` `eb6d529`.
   - 0203: 19 claims, all true (ink and left-handers; how a candle burns; how a wind's name takes). I agree with every mark.
   - 0202: 32 claims, 27 true, 5 not sure. **All three sets are to be made again.** I agree with each doubt: one set states as a rule how many players fill a hall (in a wrong choice); one tells a real field's history and its standard model in ways nobody can stand behind; one rests its whole story on a thing a quick modern yeast does not really do to an old one.

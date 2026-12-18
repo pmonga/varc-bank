@@ -1,5 +1,21 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 20:40 IST, round 160.
+
+- **Head of `main` last reviewed:** `e201e65` (0204 merge). Report 0204 read whole. **Sound.**
+  - Diff `eb6d529..e201e65`: only `facts` in 7 metadata.json (2024 s1 q01-1, q10-1, q24-1, q02-1, q09-1, q19-1, q04-1) + BANK_STATUS 1 line. No code, test, package, protected, text or past_papers change; no secret; no skip/only/todo.
+  - Facts read: all 32 (whole batch). I agree with every mark, and with the rule 5 left-offs (q02 choice 3's overstatement is the reason it is wrong; q19 choices 1, 2, 4 turn the paragraph round). q19-1 choice 1's added "hides whose interests" claim: rightly not sure, make again.
+  - Ran (main e201e65, load ~7, agent on 0205): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (28 active, 13 draft).
+- **Decided this round (in for-owner):** q19-1 made again as q19-2 with choice 1 alone changed (same as 0205's rule of round 159).
+- **Queue:** 0205 (running), 0206 (p3-2 afresh), 0207 (p4-2 afresh), 0208 (q19-2: stem, paragraph, choices 2-4 word for word; choice 1 drops the interests clause, keeps its fault, claims nothing more of the world; right not longest).
+- **On 0205/0206/0207:** as round 159 below.
+- **On 0208:** by code all but choice 1 word for word; new choice 1 adds no world claim beyond turning the paragraph round; right not longest; old unit out in own commit; check-made no longer lists q19-1.
+- **Next notes to write:** fact lists for 0205/0206/0207/0208 units (copy of 0202/0204) once they merge; then blinds x2 of the whole draft sheet (0200's three, 0201's six + q19-2, the three new sets). **Watch q24-2 (candle)** at its blind readings (round 157). Then validate/active (and take out old order units q19-4, q24-1, q06-1 when new are active). `docs/For_the_reader.md` note (entry 10; not urgent). Learning notes for skills with none (entry 10.3). Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small; mountain years (`made-2025-s3-p4-1`). Then CAT 2024 slot 2 briefs.
+- **Finding (round 156, not in a note):** a brief whose kind_of_writing fixes a field kind leaves the made passage near the parent's world (2024-s1-p3 -> demography). 0206 names worlds to avoid.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 20:37 IST, round 159.
 
 - **Head of `main` last reviewed:** `eb6d529` (0203 merge; 0202 merge `b08a06c` too). Reports 0202, 0203 read whole. **Both sound.**
