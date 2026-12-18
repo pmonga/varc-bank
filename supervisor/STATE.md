@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 07:25 IST, round 79.
+
+- **Head of `main` last reviewed:** `7aaa561` (0091, the lists settled). **Sound.**
+  - Diff from `0b66d61`: check-records.ts (readLists returns habits from `## Habits`), lists.ts (habits in counts.json), records.ts (complete-paragraph off KINDS; comments), study/ skills, knowledge, kinds, modules, lists-proposal, counts.json; 2025-3 q10 solution (K id x2) + metadata (review 0091, v3, updated); docs/For_the_reader.md (lists lines + 3 counts the record changed: accepted); tests/lists-settled.test.ts (+3, mkdtemp tmp dirs); BANK_STATUS. No package, protected, past_papers, checks, notes change; no skip/only/todo; no request.
+  - Ran in my copy: types 0; 282 tests; check.ts 0; check-copy 0; lists --check 0; for-a-person --check 0; check-notes 0; check-records --solved 0 all 24. grep K-ethics-terms|complete-paragraph: only kinds.md line 5 (allowed). counts.json: 13 kinds, 15 skills, habits [S-eliminate], 13 knowledge, missing/unused none. Versions 1:7, 2:600, 3:35 (as page).
+- **Queue:** 0092 (running since 07:21 IST), 0093, 0094, 0095. Agent not idle.
+- **On 0092 / 0093 / 0094 / 0095:** as round 78 below (kept here):
+  - **0092:** read all three notes whole; answer every example and try myself first, blind (use notes-blind.ts); check longest/answer-spread myself by code; passages not past subjects, not each other's; last example CAT-like prose with a close wrong choice; try no easier; mistakes ids by the stated rules (re-derive by code: untangle first-way every 20th; eliminate any-way every 40th); shown_in faults match; old status test mended not removed; eight-words over study/notes; no answer in BANK_STATUS/commit messages. Then to for-owner Taken in for the planning chat's look.
+  - **0093:** blind commit first and alone; nothing of study/notes opened before (report + git log order); compare.json totals; validated only per rule; differing items not mended. Then send the made-again note for any failing items, and the next module (M-inference: S-supported-or-not, S-apply-idea; S-untangle-stem already done) after 0094 lands.
+  - **0094:** my own sample of the 54 (every 5th by sorted id, plus all moved ones up to 10): judge fit; moved records change only skill ids (+knowledge where needed), version, review; answers/status unchanged; counts.
+  - **0095:** parents re-derived by code; read every made unit whole, answer blind first; subjects new; trap kept per wrong choice; length within 15%; place set by code; longest rule; eight-words. Then send 0096/0097 (two blind sessions on made-blind.ts, compare by code; a question two readers do not agree on is made again). Then to for-owner Taken in.
+- **Next notes to write:** 0096, 0097 (blind made, after 0095); made-again notes for failing items; learning notes for the next modules, one module a note, each followed by its blind note. Write the next module's note when the queue drops to one, so the agent never idles.
+- **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
+- **Open with the owner:** whether past VARC questions are held for a section of their own (planning chat asked him). Nothing of mine open.
+
+## Earlier rounds
+
+- **Round 78 (07:14 IST):**
 **Written:** Fri 18 Dec 2026, 07:14 IST, round 78.
 
 - **Head of `main` last reviewed:** `0b66d61` (0090). Sound (round 76). No merge since.
@@ -19,9 +37,6 @@
 - **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21. Planning chat tells the owner it is ready for a teacher.
 - **Open with the owner:** whether past VARC questions are held for a section of their own (planning chat asked him). Nothing of mine open.
 - BANK_STATUS double 0039 line: only one 0039 line found now; dropped from my list.
-
-
-## Earlier rounds
 
 - **Round 77 (06:07 IST):**
 **Written:** Fri 18 Dec 2026, 06:07 IST, round 77 (nothing new; all below as round 76).

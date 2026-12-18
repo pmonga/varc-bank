@@ -889,3 +889,11 @@ One short entry for each round, newest last.
 - Decided, the owner's to overrule: `S-eliminate`'s mistakes are drawn from every 40th of its any-way uses (570), not first-way (9); a note is validated only if the blind reader was also sure; the longest-choice rule applies to made sets too; the own-sets sample goes out now, before the learning notes are validated, so the agent does not wait.
 - for-owner: Taken in 07:13; Decided 07:13; the two Open questions moved to Answered.
 - Queue: 0091, 0092, 0093, 0094, 0095.
+
+## Round 79 — Fri 18 Dec 2026, 07:23–07:25 IST
+
+- New: the report on 0091 (merge `7aaa561`, the lists settled). Read whole. No new owner entry. Agent on 0092 since 07:21 IST.
+- **Merge reviewed: `7aaa561`. Sound.** Diff only the files the note named, plus `check-records.ts` (`readLists` returns the habits; the note allowed it) and three counts on the reader page that the one record changed (accepted). 2025-3 q10: knowledge id only, version 3, review 0091; answer, sure, status, key unchanged. Tests +3 (made-up bank in mkdtemp; fail-first per report); no skip/only/todo, no package, protected, `past_papers/` or `checks/` change, no request.
+- Ran in my copy: types 0; 282 tests; check.ts 0; check-copy 0; lists --check 0; for-a-person --check 0; check-notes 0; check-records --solved 0 for all 24. grep for the two dropped ids: only the allowed line of `kinds.md`. counts.json: 13 kinds, 15 skills (habit S-eliminate), 13 knowledge, none missing or unused.
+- No note sent: queue 0092 (running), 0093, 0094, 0095.
+- for-owner: Taken in 07:25.

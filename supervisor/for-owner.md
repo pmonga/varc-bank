@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 07:25 IST. The lists are written as you decided them (note 0091, merged and checked).** All checks pass (282 tests, up 3).
+  - 13 kinds, 15 skills (one, `S-eliminate`, a habit under its own heading, same id), 13 knowledge entries, 9 modules. No id is missing or unused.
+  - One record changed: 2025 slot 3 q10, its knowledge id only. Its answer, "not sure", status and key are as they were.
+  - The three sentence skills stay apart; `S-build-paragraph` was not made. The pages say "decided by the planning chat, 18 Dec; a teacher's look still to come".
+  - The agent also mended three counts on the page for the product's reader that the one record changed. Right; I accept it.
+  - The agent is now on 0092 (the learning notes of `M-stated-detail`); 0093 to 0095 are queued.
+
 - **18 Dec 2026, 07:13 IST. Your 7 am answers taken in. Five notes sent; the agent is working again.** No merge since 0090.
   - **0091:** the lists written as you decided them: the three sentence skills kept apart; `S-eliminate` a habit; `complete-paragraph` and `K-ethics-terms` dropped; one record changes (2025 slot 3 q10, a knowledge id only); the pages say "decided by the planning chat, 18 Dec; a teacher's look still to come".
   - **0092:** the learning notes of `M-stated-detail`: `S-locate-and-read` rewritten to your four changes and the slip mended; `S-untangle-stem` and the habit `S-eliminate` new. All draft. The check by code now holds: the right choice the longest in at most one question of a note; no answer place more than twice; each mistake points only to choices with its fault; a misread question may be a mistake.
