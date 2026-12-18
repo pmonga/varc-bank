@@ -1,5 +1,22 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 19:46 IST, round 156.
+
+- **Head of `main` last reviewed:** `5682c1b` (0199 merge). Report 0199 read whole. **Sound.**
+  - Diff `6db1a33..5682c1b`: 51 new files (3 passages, 12 questions x 4 files, all draft, no facts) + BANK_STATUS 1 line. No code, test, package, protected, brief, earlier made unit or past_papers change; no secret; no skip/only/todo.
+  - Read all 3 sets and 12 questions. p1 (theatre, invented country): my answers first, 4/4 agree, sure. p3, p4: I saw the recorded answers by a slip before solving (printed all 12); judged each on its own: each has one answer two careful readers agree on, wrong choices fail on a mark in the text. Right-longest by my count: 1/0/0 (matches report).
+  - Parents compared: p1 and p4 carry the run into plainly other worlds. **p3 stays near its parent's world:** a social science (demography) that conquered then borrows, and its neighbours are history and anthropology as in the parent. The brief's kind_of_writing fixes "a social science" and names no neighbour; rule 5 was kept; shared runs: only "a picture of the" (from the brief's own feature). Kept; a finding, below.
+  - Ran (main 5682c1b, load ~8, agent on 0200): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0 (24 papers); check-copy 0; made-active --dry: 28 active, 0 validated, 3 draft, no file.
+- **Queue:** 0200 (running), 0201, 0202 (sent this round).
+- **On 0200, 0201:** as rounds 153/154/155 below.
+- **On 0202:** fact lists of made-2024-s1-p1-1, p3-1, p4-1 (copy of 0162 + 0192's real-story rule). Check: only 3 passage.json facts (+ text where rule 6 allows) + BANK_STATUS; each `made_up`; general claims inside judged (p4: rye and a sour ferment; p1: hall rules; p3: life tables); rule 7 answer for p3 (trend vs real story).
+- **Finding (new, not in a note):** a brief whose kind_of_writing fixes a field kind ("a social science") leaves the made passage near the parent's world (2024-s1-p3 -> demography). If the planning chat reads made work, show it; for later briefs of essays on a discipline, consider "a field of study" rather than naming its kind. Not urgent; no note yet.
+- **Next notes to write:** fact lists for 0200's three and 0201's seven; blinds x2; validate/active (and take out old order units when new are active). `docs/For_the_reader.md` note (entry 10; not urgent). Learning notes for skills with none (entry 10.3). Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small; mountain years (`made-2025-s3-p4-1`).
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 19:27 IST, round 155.
 
 - **Head of `main` last reviewed:** `6db1a33` (0198 merge). Report 0198 read whole. **Sound.**
