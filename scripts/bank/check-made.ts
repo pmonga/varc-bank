@@ -14,7 +14,9 @@
  *      four-choice question's sentences, a standing-alone question's passage, a sure solve's doubt); a field named level, time or key;
  *      an id is not made-<family>-<n>, or not its folder's name;
  *   2. the parent is not there, or not as note 0095's rule 2: a parent question is "validated", not on checks/for-a-person.json, and its
- *      review holds no "re-solved after the key was read"; a parent of a standing-alone question also stands alone and was solved "sure";
+ *      review holds no "re-solved after the key was read"; a parent of a standing-alone question also stands alone; (note 0165; the
+ *      planning chat, 18 Dec 2026, 4:01 pm) the parent may have been solved "sure" or "not sure" (where "not sure", rule 12 asks its
+ *      brief for parent_close, and its unit's two blind readings must both be sure, as rule 8 asks of every unit);
  *      a parent passage has exactly four questions, each as above, and the made passage's four questions are made from those four, one
  *      each; a made question tied to a passage is tied to the made passage of its parent's passage;
  *   3. the kind (metadata and css), the first way's skills or knowledge (as sets), the form (choices or typed, how many choices, how many
@@ -68,7 +70,10 @@
  *      is there; misses a field, or one is empty; its kind, its words or paragraphs, or its questions are not its parent's; its traps
  *      do not carry each wrong choice of its parent, one each; or it holds five words in a row of its parent's passage or questions
  *      (their text, choices and sentences), or a word its parent writes as a name (with a capital letter inside a sentence, and never
- *      in lower case).
+ *      in lower case). (note 0165; the planning chat, 18 Dec 2026, 4:01 pm) A brief of a standing-alone question whose parent was
+ *      solved "not sure" has a field parent_close, not empty: in our own general words, what made the parent close (the two choices a
+ *      careful reader could part on, by their role, and why); it is held to the rules above, as every string of a brief. A brief whose
+ *      parent was "sure" needs none. A set's brief is not asked for one.
  *  13. (note 0111) a unit's fact list (`facts`: in passage.json for a set, in metadata.json for a standing-alone question) is not of
  *      its shape: checked_by "fresh session", a note of four digits, on a date, made_up true or false, and claims, a list of objects,
  *      each with a claim, a mark ("true", "not sure" or "false"), a why and a done ("kept", "cut", "said less" or "make again"); a list
@@ -326,7 +331,6 @@ function checkQuestion(root: string, id: string, listed: Set<string>, lists: { s
   if (!parent) return { problems, rec, parent: null, rightLongest: false };
   if (q.passage === null) {
     if (parent.q?.passage !== null) problems.push(`${at}: it stands alone, but its parent ${fam} is tied to a passage`);
-    if (parent.s?.sure !== "sure") problems.push(`${at}: its parent ${fam} stands alone and was not solved "sure"`);
   } else if (parent.q?.passage === null) problems.push(`${at}: it is tied to a passage, but its parent ${fam} stands alone`);
 
   // 3. kind, skills, knowledge, form, steps
@@ -571,6 +575,8 @@ function checkBrief(root: string, id: string, lists: { skills: Set<string>; know
     texts.push(...questionTexts(parent.q));
     const fields = where === "" ? BRIEF_ALONE : BRIEF_Q;
     for (const k of fields) if (!(k in x)) out.push(`${at}:${where} no field ${k}`); else if (empty(x[k])) out.push(`${at}:${where} field ${k} is empty`);
+    // (note 0165) a brief of a standing-alone parent solved "not sure" says what made it close; held to the brief's rules below
+    if (where === "" && parent.s?.sure !== "sure" && (typeof x.parent_close !== "string" || !x.parent_close.trim())) out.push(`${at}: its parent was solved "not sure" and it has no parent_close, or it is empty`);
     if (x.kind !== parent.m?.kind) out.push(`${at}:${where} its kind is not its parent's (${parent.m?.kind})`);
     for (const k of Array.isArray(x.skills) ? x.skills : []) if (!lists.skills.has(k)) out.push(`${at}:${where} names ${tag(k)}, which is not on study/skills.md`);
     for (const k of Array.isArray(x.knowledge) ? x.knowledge : []) if (!lists.knowledge.has(k)) out.push(`${at}:${where} names ${tag(k)}, which is not on study/knowledge.md`);
