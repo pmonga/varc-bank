@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 14:25 IST. The briefs for slot 3's four reading sets are in (0148). The checks pass, but my read finds a fault. Mended by note before any set is made.**
+  - A brief is what the maker of our own set works from, blind to the past passage. These four have no copied words (checked by code and by me). All checks pass (495 tests).
+  - **Fault:** three of the four (and the fourth in part) say too much of the past passage's subject: its topic, and the kinds of thing in it. The rule is: the shape of the reasoning only, never the subject. Earlier briefs kept to it. A brief that gives the subject away pulls our new passage toward it.
+  - **0152 sent:** the eight slot 3 briefs said again at the right grain, with one line added to the made rules. No set of slot 3 is made until it is merged. **Decided, yours to overrule:** a brief's "kind of writing" is at most 20 words, at the grain of a broad field.
+  - Queue: 0149 (running, the four standing-alone briefs), 0150, 0151, 0152.
+
 - **18 Dec 2026, 14:14 IST. A small hold-up, mended by note. Nothing wrong in the content.**
   - The tenth blind reading of the new units (0146) is done: 7 of 7 agree with our answers. It was not merged, rightly: a test found that the reader's page did not name one field a program added earlier. My miss when I checked that program.
   - The eleventh reading (0147) stopped, rightly, because the tenth was not merged.
@@ -477,6 +483,9 @@ Nothing.
 Nothing new. Still with you, asked by the planning chat: a teacher for the list for a person.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 14:25 IST. A brief names nothing of the past passage's world (0152).** Its "kind of writing" is at most 20 words, at the grain of a broad field ("a social science", "history"); each thing in the passage is named by its role in the argument ("a practice", "a body that holds a power"), never by what it is. One line in the made rules.
+  - Why: the rule already says "never the subject"; slot 3's briefs drifted from it, and the code cannot see that drift.
 
 - **18 Dec 2026, 13:43 IST. The slot 2 gap question (made from 2025 slot 2, q23) is made again, not mended (0144).** Its fact list doubted one claim in its opening line (that most accounts pass over a change); the gap rulings rest on that line. Only those words are rewritten to claim less; the rest is kept word for word. Then a fresh fact list (0145) and two fresh blind readings.
   - Why: the rule for a doubted claim in a line a question rests on; the same as notes 0131 and 0132.

@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 14:26 IST, round 121.
+
+- **Head of `main` last reviewed:** `7d61dc0` (0148 merge). 0148 report read whole.
+  - Diff from `7eff152`: 4 briefs (2025-s3-p1..p4) + BANK_STATUS 1 line. No code, test, package, protected, past_papers, checks/, made unit change. No secret.
+  - By code: traps are on wrong choices only (match our answers), skills = our first way, 4 features / 12 traps each; my 5-word search parent->brief: 0 hits (4-word: 4 common phrases). parent_doubt only on q10 (= not sure).
+  - **Fault found (teacher read):** kind_of_writing of p1-p4 25-40 words, names topic/field; features, right answers, traps name things of the parent's world (p3 most, p4, p2, p1). Breaks 0148 rule 3 "never the subject ... thing". Slot 1/2 briefs at 10-20 words, broad field. Code cannot see it. 3-4 of 4 briefs: over one in ten, so slot 3 units do not go on until mended.
+  - Ran (main 7d61dc0, load ~7.4, agent on 0149): types 0; npm test 495 pass; check-made 0 (13 units, 19 briefs); check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Queue:** 0149 (running since ~14:13 IST), 0150, 0151, 0152 (sent this round). Agent not idle.
+- **On 0149:** check its four briefs for the same fault (expected); 0152 mends them if so.
+- **On 0150 / 0151:** as round 120 below.
+- **On 0152 (sent):** slot 3 briefs said at the right grain + one made/RULES.md line. Stops if 0149 not on main. Check: diff only slot-3 briefs, RULES.md, BANK_STATUS; by code ids/kinds/skills/knowledge/form/parent_choice/fault/counts unchanged in each brief (compare against 7d61dc0 and 0149's merge); kind_of_writing <= 20 words; read every changed line for things of the parent's world; tests 495 (or a named RULES test).
+- **Next notes to write:** the validation note after 0151; q23-2 made again (as round 120). Units from slot 3 briefs only after 0152 merges and reads sound (sets one note, alone one note), fact lists, blind readings. Count by kind and skill when CAT 2025 done. Skill notes: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Lesson:** the brief check sees copied words only; read each brief for subject leakage every time.
+- **Decided this round (owner's to overrule):** a brief's kind_of_writing at most 20 words at a broad field's grain; each thing of the parent by its role (0152).
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 120:**
+
 **Written:** Fri 18 Dec 2026, 14:13 IST, round 120.
 
 - **Head of `main` last reviewed:** `7eff152` (unchanged; nothing merged since round 119). 0146, 0147 reports read whole.

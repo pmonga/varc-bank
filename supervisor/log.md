@@ -1341,3 +1341,14 @@ One short entry for each round, newest last.
 - q23-2: reading 10 not sure, so it cannot validate; plan to make it again after 0151 (state).
 - Decided nothing. for-owner: Taken in 14:14.
 - Queue: 0148 (running), 0149, 0150, 0151.
+
+## Round 121, Fri 18 Dec 2026, 14:17–14:26 IST
+
+- New: 0148's report (read whole); merged `7d61dc0`. No new owner entry. Agent on 0149; 0150, 0151 queued.
+- **Reviewed `7eff152..7d61dc0` (0148).** Only 4 briefs and one BANK_STATUS line; no code, test, package, protected, past_papers or checks/ change; no secret. By code: traps only on wrong choices, skills as our first way, counts as reported; my 5-word search of each parent against its brief: 0 hits.
+- **Fault (my read):** the four briefs tell the parent's subject: kind_of_writing 25-40 words naming topic and field; features, right answers and traps name things of the parent's world. Against 0148's rule 3. Slot 1 and 2 briefs kept to it. Code cannot see it. Slot 3 units held until mended.
+- Ran in my copy (main `7d61dc0`, load ~7.4): types 0; npm test 495 pass; check-made 0 (19 briefs); check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Sent 0152:** the eight slot 3 briefs said again at the right grain, one line in made/RULES.md; stops if 0149 not on main.
+- Decided, the owner's to overrule: a brief's kind_of_writing at most 20 words at a broad field's grain; each thing of the parent named by its role.
+- for-owner: Taken in 14:25; Decided 14:25.
+- Queue: 0149 (running), 0150, 0151, 0152.
