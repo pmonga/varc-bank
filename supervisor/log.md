@@ -1802,3 +1802,12 @@ One short entry for each round, newest last.
 - Report 0211 sound: compare-23 failed once on two eight-word runs in the agent's own whys; reworded in a commit of their own, answers and sure untouched; then passed. Not loosened.
 - The agent's ask (a person on 2025-s2 q24-2) is met by queued note 0214 (q24-3 afresh). Nothing decided; no note sent; ran nothing (no new merge).
 - Queue: 0212 (running), 0213, 0214, 0215.
+
+## Round 167 — Fri 18 Dec 2026, 21:38–21:43 IST
+
+- New: report 0212 (read whole); merge `ad32076`. No new owner entry. Agent on 0213.
+- **Merge reviewed: `ad32076` (0212). Sound.** Only 8 new briefs + BANK_STATUS line; no code, test, protected, made or past_papers change; no secret; no skip/only/todo.
+- Read all 8 briefs (whole batch, sample rule: all). No subject or phrase of a parent; q24 checked against its parent question: joins and pointer count right. q05 and q16 near guessable by role: their fields to be barred by name in the standalones note.
+- Ran on ad32076: types 0; npm test 500 pass; check-made 0 (46 briefs), check-notes, lists --check, check.ts, check-copy 0.
+- Decided, the owner's to overrule: the doubt field names stay as the code has them (`parent_doubt` in a set, `parent_close` alone).
+- Sent 0216 (the 2024-s2 reading set made from its brief). Queue: 0213 (running), 0214, 0215, 0216.

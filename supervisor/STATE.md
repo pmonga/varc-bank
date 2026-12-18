@@ -1,5 +1,21 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 21:43 IST, round 167.
+
+- **Head of `main` last reviewed:** `ad32076` (0212 merge). Report 0212 read whole. **Sound.**
+  - Diff `bd07307..ad32076`: 8 new briefs in `made/briefs/` (2024-s2-p1, q05, q15, q16, q17, q22, q23, q24) + BANK_STATUS 1 line. No code, test, package, protected, made unit or past_papers change; no secret; no skip/only/todo.
+  - Read all 8 briefs (whole batch). No subject named, no phrase copied (check-made brief check 0 on 46). q24 checked against its parent: order, one pointer join, odd one by sense: right.
+  - **Grain watch for the standalones note:** q05 (an actor's four-tool model, one tool's field, hired agents on a new medium) and q16 (an early exchange, a later group that did not start a long process) could let a well-read maker guess the field. In the note that makes them, bar by name: q05 not on states, war, propaganda, information or influence campaigns, media or online trolls; q16 not on trade, globalisation, empires, exploration or the age of sail. q17 not on biology of living things changing one stuff to another (chemistry/transmutation); q24 not on nature/nurture, genes, sex or gender; q22 not on comedy, speech limits or censorship; q23 not on a group of people's habit judged by a study (sleep, night owls, messiness etc.); q15 not on two kinds of scientists working together.
+  - Agent's ask (parent_doubt vs parent_close): code right; set questions keep `parent_doubt`, standalones `parent_close`. Told in 0216. Decided, in for-owner.
+  - Ran (main ad32076, load ~5.8, agent on 0213): types 0; npm test 500 pass; check-made 0 (46 briefs); check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Queue:** 0213 (running), 0214, 0215, 0216 (sent this round: set `made-2024-s2-p1-1`, q01-1..q04-1, from brief 2024-s2-p1; not on peer review/publishing/vetting panels; q02 parent_doubt: wrong choices each a motive the text gives for the task itself).
+- **On 0213/0214/0215:** as round 165 below.
+- **On 0216:** subject far from peer review/publishing; invented body for figures, study, names; right longest ≤1 of 4; solve the 4 first myself; only the new set + BANK_STATUS. Then a fact-list note for p1-1.
+- **Next notes to write:** the seven standalones of 2024 slot 2 from 0212's briefs, with the bars above (one note, after 0216 or beside it); fact list of q24-3 (after 0214); blinds 24 and 25 on the draft sheet (p3-2 with q16-3, q24-3, and the 2024-s2 units when made); then validate, take out old made-2025-s2-q24-1. `docs/For_the_reader.md` note (entry 10; not urgent). Learning notes for skills with none (entry 10.3). Count by kind and skill under "Taken in" after 0213 (entry 12). Small mends as round 113; brief 2025-s2-q21 step count small; mountain years (`made-2025-s3-p4-1`).
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 21:35 IST, round 166.
 
 - **Head of `main` last reviewed:** `bd07307` (0211 merge; unchanged on origin). Report 0211 now read whole. **Sound;** it matches my round 165 review.

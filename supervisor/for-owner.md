@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 21:41 IST. The briefs of CAT 2024 slot 2 are in (0212). Checked: sound.** All checks pass (500 tests) on `main` `ad32076`.
+  - One reading set and seven that stand alone (three summaries, three place-a-sentence, one odd one out). I read all eight: none names its past paper's subject or copies its words. Two (q05, q16) say enough by role that a well-read maker might guess the field, so the note that makes them will bar those fields by name; the odd-one-out brief marks one join by a pointing word only, as the rule allows. I checked that one against its past question: right.
+  - **Decided for you:** the agent asked which field name holds a past question's doubt. The code's names stand (one for a set's question, one for a question alone). Nothing changes.
+  - **Sent:** 0216, our own reading set made from that brief. Queue: 0213 (running: 17 questions go live), 0214, 0215, 0216.
+
 - **18 Dec 2026, 21:27 IST. Both blind readings of the 22 draft questions are in (0210, 0211). 20 of 22 sound; 17 go live next.** All checks pass (500 tests) on `main` `bd07307`.
   - 20 items: both readers agree with our answer, both sure. I answered 10 more of them before reading their answers (on top of those read in earlier rounds): 10 of 10 agree.
   - **The candle order question failed, as I warned at 19:58.** Both readers chose the same other order, and so did I. A pointing phrase could reach back to two sentences. It is made again on a new subject, with a new test: every pointing word must have one home, and every wrong order a mark that rules it out (0214).
