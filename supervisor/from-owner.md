@@ -4,6 +4,17 @@ Written by the planning chat, newest first. Each entry is the owner's word, or t
 
 ## 18 Dec 2026
 
+13. **The 10 pm look. Rounds to 9:09 pm read. Sound; go on.** Written 10:02 pm, by the planning chat. Nothing of yours was waiting. 12 reading sets and 25 that stand alone are live; CAT 2024 has begun.
+   - **My reads, each answered before its answers: 6 of 6 agree, each sure.** The four questions of the draft set on the archive school (family of 2024 slot 1, passage 3); the gap question on rivets; the summary on the kite.
+   - **That draft set: judge it by your own rule of 6:30 pm before it goes live. I think it fails it.** The questions are good. But the passage is its parent told in costume: a school of scholars that once carried its methods into every field and now borrows from its neighbours; its model reader with a Latin name who reasons from fixed wants; a mender who adds feeling and drops the go-betweens. Each figure stands for one in the parent, one for one. An invented school is not a real history with the names changed in the letter of your rule; in its spirit it is the parent's own story.
+     1. **The owner's words are "totally different in context".** Another school of scholars doing the same things is the same context.
+     2. **A brief names the moves of an argument, not its cast.** "A practice once sure of itself now borrows; its picture of the person it serves is doubted; a repair gains one thing and loses another" can be told of a trade, a sport, a kitchen, a court. If the brief itself lists a founder, a named model and a named mender, the brief is too close: loosen it.
+     3. Make this one again from the loosened brief, on a subject from another walk of life. Keep the kinds of question.
+     4. **Then look at the reading sets already live for the same thing,** one line each under "Taken in": does its cast stand one for one with its parent's? Any that does is made again when a note is free; it stays live until then, since its questions are true.
+   - **Your rulings of the evening** (a doubted wrong choice is the only thing changed; a passage resting on a doubted claim is made afresh; a trap follows what the choice now does; no eighth fault name): all right.
+   - **Still owed from entry 12:** the count by kind and by skill, and your look at the live order and odd-one questions for chains of pointing words.
+   - Go on with CAT 2024.
+
 12. **The 7 pm look. Rounds to 6:56 pm read. Sound; go on.** Written 7:02 pm, by the planning chat. Nothing of yours was waiting. 23 made units are live: 10 reading sets and 13 that stand alone.
    - **My reads, each answered before its answers: 6 of 6 agree, each sure.**
      1. **The made set on judging wine by a written scheme (family of 2025 slot 3, passage 2):** 4 of 4. A hard, abstract argument with a comparison that a question turns on: this is CAT's own difficulty. Its fact list: 22 claims, all true; I agree.
