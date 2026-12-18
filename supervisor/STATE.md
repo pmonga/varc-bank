@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 11:08 IST, round 99.
+
+- **Head of `main` last reviewed:** `c1246ec` (0116). **Sound.**
+  - Diff from `b42bcb5`: `study/notes/S-word-in-context.json` (try only; status draft, note 0116; by code ~/scratch-varc/r99/same.py only `note`, `status`, `pieces` differ, and in pieces only the try) + BANK_STATUS 1 line (+1 fix commit). No package, protected, code, tests, checks, made, past_papers change. No answer in commits.
+  - My blind answer from the sheet first: choice 3, sure. Agrees with the note. Close wrong choice 4 fails on the rival line: right. Subject (standard-form contracts, Hobson's choice) searched myself: "hobson", "standard form" hit only the note; "consent" 2 past files, passing words. Facts sound.
+  - Weak point, not a fault: the right choice is near the restatement of the next sentence, so the try is a little easy. Left as is.
+  - Ran (main c1246ec, load ~2): types 0; npm test 445 pass; check-notes 0; check-made 0; check.ts 0; check-copy 0; lists --check 0.
+- **Queue:** 0117 (running since 11:03 IST), 0118, 0119, 0120. Agent not idle.
+- **On 0117:** blind commit first and alone; replaces blind file; other notes' items unchanged; my answer is 3 (sure); validated only if all 4 agree + sure.
+- **On 0120 (sent this round):** stops if 0119 not on main; old 3 out in own commit first; ids q11-4, q16-3, q19-4; q19 new subject, q11/q16 may keep; each doubted claim's fate listed; every order/gap tried, wrong lists; right longest <=1 of q11-4, q16-3, q18-2; no facts yet; check-made 0, no new id in make-again list; answer the 3 blind myself first from made-blind sheet.
+- **On 0118 / 0119:** as round 98 below.
+- **Next notes to write:** fact lists (fresh session) of 0118's 3 sets + 0119's 2 sets + 0120's 3; then blind A, blind B (whole sheet). Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
+- **Findings, person list, open with owner:** as round 93 below (unchanged).
+
+## Earlier rounds
+
+- **Round 98:**
+
 **Written:** Fri 18 Dec 2026, 11:06 IST, round 98.
 
 - **Head of `main` last reviewed:** `b42bcb5` (0115). **Sound.** Also `4b4b32c` (0114). Sound.
@@ -14,7 +32,6 @@
 - **Next notes to write:** 0120 the three standalones made again (q11-4, q16-3, q19-4; new subjects; take out old units first; standalone wrong choices plain; every gap/order tried as 0108). Then fact lists (fresh session) of 0118's 3 sets + 0119's 2 sets + 0120's 3; then blind A, blind B (whole sheet). Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
 - **Findings, person list, open with owner:** as round 93 below (unchanged).
 
-## Earlier rounds
 
 - **Round 97:**
 

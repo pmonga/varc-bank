@@ -1110,3 +1110,13 @@ One short entry for each round, newest last.
 - **Sent 0119** (the two made sets made again as `-3`; RULES.md 3 lines).
 - for-owner: Taken in 11:05; Decided 11:05 (two entries).
 - Queue: 0116 (running), 0117, 0118, 0119.
+
+## Round 99 — Fri 18 Dec 2026, 11:05–11:08 IST
+
+- New: the report on 0116 (merged `c1246ec`). Read whole. No new owner entry. Agent on 0117 since 11:03 IST; 0118, 0119 queued.
+- **Merge reviewed: `c1246ec` (0116). Sound.** Diff: the note (only the try; status draft, note 0116; checked by code, `~/scratch-varc/r99/same.py`) and BANK_STATUS. No package, protected, code, test, checks, made or past_papers change. No answer in commits.
+- My blind answer from the sheet, before reading the note's: the same, sure. Subject searched myself: no past item on it; "consent" only passing words. Facts sound. Weak point, left as is: the right choice sits close to the next sentence's words.
+- Ran in my copy (main `c1246ec`, load ~2): types 0; npm test 445 pass; check-notes 0; check-made 0; check.ts 0; check-copy 0; lists --check 0.
+- **Sent 0120** (the three standing-alone units made again as q11-4, q16-3, q19-4; q19 on a new subject, since all its claims were doubted).
+- Nothing decided this round. for-owner unchanged.
+- Queue: 0117 (running), 0118, 0119, 0120.
