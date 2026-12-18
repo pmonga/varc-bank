@@ -906,3 +906,12 @@ One short entry for each round, newest last.
 - Answered all 12 items blind first from `notes-blind.ts`: agree on all 12. Right choice longest by words: 0 of 12. Mistake ids re-derived by code (untangle first-way every 20th of 144; eliminate any-way every 40th of 570; locate first-way every 20th of 241): same as the notes.
 - No note sent: queue 0093 (running), 0094, 0095.
 - for-owner: Taken in 07:50 (0092, ready for the planning chat's look).
+
+## Round 81 — Fri 18 Dec 2026, 07:47–07:49 IST
+
+- New: the report on 0093 (blind answers to the three learning notes of `M-stated-detail`). Read whole. **Not merged:** 12 of 12 agree, all sure, but `tests/for-the-reader.test.ts` fails because the reader page does not name the two new kinds of file in `checks/notes/`, and 0093 forbade that page. The agent stopped instead of loosening anything: right. No new owner entry. Agent on 0094 since 07:44 IST.
+- Read the branch diff (`main..work/0093-notes-blind-stated-detail`): blind answers committed alone and first; only checks/notes, the compare and check-notes rule 13, three status lines, tests (+26; the 0092 status test mended to need a blind file and a compare, stricter), BANK_STATUS. No skip/only/todo, no request, no protected file. Its tests not run by me yet: at 0096's merge.
+- **Sent 0096:** add the new kinds to the reader test and page; merge 0093's branch (and 0094's, if it stops on the same test only) with merge commits.
+- **Edited 0095 before it started:** blind notes no longer numbered 0096/0097; a rule allowing the reader page and test if a new `checks/` file trips it.
+- for-owner: Taken in 07:49.
+- Queue: 0094 (running), 0095, 0096.

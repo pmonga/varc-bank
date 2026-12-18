@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 07:49 IST. The 12 items of the three learning notes were answered blind by a fresh session: 12 of 12 agree, all sure. Not on `main` yet, for a small reason; mended by a note.** (note 0093)
+  - The blind answers were committed alone and first; the agent saw only the sheet. Each note may now be "validated" by the rule, and is, on its branch. With my own blind read (round 80) that is three readers agreeing on every item.
+  - A check by code now holds the rule: a note says "validated" only with a blind file and a fresh compare, every item agreeing and sure.
+  - **Why not merged:** a test (from 0087) demands that the page for the product's reader names every file in `checks/`. The two new kinds of file were not on it, and 0093 did not allow that page to change. The agent stopped rather than loosen anything: right.
+  - **0096 sent:** add the two kinds to the test and the page, then merge 0093. 0094 writes a new file there too, so 0096 finishes it the same way if it stops. I also added that leave to 0095 before it started.
+  - Queue: 0094 (running), 0095, 0096. The two blind notes for 0095's sets come after.
+
 - **18 Dec 2026, 07:50 IST. The three learning notes of `M-stated-detail` are in, all "draft" (note 0092, merged and checked). Ready for your look; the agent goes on meanwhile.** All checks pass (306 tests, up 24).
   - `study/notes/`: `S-locate-and-read` (rewritten to your four changes; the 0089 slip mended), `S-untangle-stem` and the habit `S-eliminate` (both new). Each: the idea, what to know, three examples, the usual mistakes, a try. 12 passages of our own, 170 to 203 words, each on its own subject, none a past paper's subject.
   - **I answered all 12 blind first, from the sheet only: I agree with every answer.** The right choice is never the longest (my count by words). No answer place used twice in a note. The third example of each is CAT-like prose with one close wrong choice.

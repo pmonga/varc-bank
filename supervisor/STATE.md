@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 07:49 IST, round 81.
+
+- **Head of `main` last reviewed:** `989267a` (0092). Sound (round 80). No merge since.
+- **0093 report read:** NOT merged. Branch `work/0093-notes-blind-stated-detail` (43f99e0 blind alone first, a03775b tests, 59ea595 compare + check-notes rule 13, 6cfad39 compare.json + 3 statuses validated, e714a11 BANK_STATUS). 12/12 agree, all sure. Fails only `tests/for-the-reader.test.ts`: page/test do not know `checks/notes/<skill>-blind.json` and `checks/notes/compare.json`; 0093 rule 12 forbade those files. Agent right to stop.
+  - I read the branch diff: only checks/notes, check-notes.ts, notes-blind.ts, 3 status lines, tests (notes-compare +26; check-notes status test mended to need blind+compare: stricter), BANK_STATUS. No skip/only/todo. Blind file lines our own. Did NOT run its tests (will run on 0096's merge).
+- **Sent 0096:** the reader page and its test name the new checks kinds (`<skill>-blind.json`; notes `compare.json` as its own kind apart from a paper's; `apply-idea-read.json` if 0094 merged in); merge 0093's branch (and 0094's if it stopped on the same test only) with merge commits; nothing loosened.
+- **Edited 0095 before it started:** blind notes no longer numbered (were 0096/0097); rule 12 added: may add a kind to the reader test + page if a new `checks/` file trips it; gate stat allows them.
+- **Queue:** 0094 (running since 07:44 IST), 0095, 0096. Agent not idle.
+- **On 0094:** likely stops on the same reader test (new `checks/apply-idea-read.json`; its gate stat forbids the page). If so, 0096 covers it; review both at 0096's merge. Otherwise: my own sample of the 54 (every 5th by sorted id, plus all moved ones up to 10): judge fit; moved records change only skill ids (+knowledge where needed), version, review; answers/status unchanged; counts.
+- **On 0095:** parents re-derived by code; read every made unit whole, answer blind first; subjects new; trap kept per wrong choice; length within 15%; place set by code; longest rule; eight-words; reader page only if rule 12. Then send the two blind made notes (next free numbers; two sessions on made-blind.ts, compare by code; a question two readers do not agree on is made again). Then to for-owner Taken in.
+- **On 0096:** merge commits keep 0093's (and 0094's) commits; test fails first on the old page; kinds added, none skipped; page sections by heading; compare.json same bytes; check-notes 0; all checks; types; full npm test in my copy (also covers 0093's tests); my blind-file read; status lines validated only for the 3 notes.
+- **Next notes to write:** the two blind made notes (after 0095); made-again notes for failing items; learning notes for M-inference (S-supported-or-not, S-apply-idea; S-untangle-stem done) once 0094 lands, then its blind note. Write the next module's note when the queue drops to one.
+- **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
+- **Open with the owner:** whether past VARC questions are held for a section of their own (planning chat asked him). Nothing of mine open.
+
+## Earlier rounds
+
+- **Round 80:**
+
 **Written:** Fri 18 Dec 2026, 07:50 IST, round 80.
 
 - **Head of `main` last reviewed:** `989267a` (0092, the learning notes of M-stated-detail). **Sound.**
