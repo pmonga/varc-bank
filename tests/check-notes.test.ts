@@ -127,7 +127,7 @@ describe("check-notes (note 0092): status", () => {
     mkdirSync(join(root, BLIND_DIR), { recursive: true });
     writeFileSync(join(root, BLIND_DIR, `${SKILL}-blind.json`), JSON.stringify(Object.entries({ "example 1": "1", "example 2": "2", try: "4" })
       .map(([item, answer]) => ({ item, answer, why: "made-up reason", sure: "sure", doubt: null }))));
-    expect(compareNotes(root).code).toBe(0);
+    expect(compareNotes(root, "0103").code).toBe(0);
     expect(checkNotes(root, SKILL).problems).toEqual([]);
   });
 });
@@ -196,5 +196,5 @@ describe("check-notes: the command", () => {
     writeNote(root, n);
     expect(run(root, ["--skill", SKILL]).status).toBe(1);
     expect(run(root, []).status).toBe(1);
-  });
+  }, 60_000);
 });

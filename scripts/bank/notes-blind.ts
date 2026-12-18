@@ -7,13 +7,15 @@
  * example 2, ..., the try), its passage, its question and its choices (id and text). Nothing else of the note: no answer, step, wrong
  * line, fault, kept_apart, shown_in, subject, mistake, idea or know. It ends with 1 if the note is not there or cannot be read.
  *
- *   npx tsx scripts/bank/notes-blind.ts --compare      (note 0093)
+ *   npx tsx scripts/bank/notes-blind.ts --compare --note <NNNN>      (note 0093; --note from note 0103)
  *
  * reads each note of study/notes/ and its blind answers, checks/notes/<id>-blind.json (readBlind of check-notes.ts), and writes
  * checks/notes/compare.json: for each item {skill, item, note_answer, blind_answer, agree, blind_sure}, the totals, and for each skill
  * its counts, the items that differ or were not sure, and whether the note may be "validated". It changes no note. It ends with 1, and
  * writes nothing, when a blind file is at fault or any string of it holds eight words in a row of a past passage, question or choice
- * (pastShingles of check-records.ts) or of a note's passage, question or choice (the same eight-words test).
+ * (pastShingles of check-records.ts) or of a note's passage, question or choice (the same eight-words test). --note is the bank's
+ * note that runs the compare, four digits; it is written as "note" at the top of compare.json. Without it, or with a value that is not
+ * four digits, it writes nothing and ends with 1.
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -50,7 +52,8 @@ function strings(v: unknown, out: string[] = []): string[] {
 }
 
 /** The compare of every note's answers with its blind answers; writes checks/notes/compare.json when no blind file is at fault. */
-export function compareNotes(rootIn: string): CompareResult {
+export function compareNotes(rootIn: string, noteNumber: string): CompareResult {
+  if (!/^\d{4}$/.test(noteNumber ?? "")) return { code: 1, problems: ["give --note <NNNN>: the bank's note that runs the compare, four digits"], rows: [] };
   const root = resolve(rootIn);
   const dir = join(root, NOTES_DIR);
   const skills = existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)).sort() : [];
@@ -93,14 +96,14 @@ export function compareNotes(rootIn: string): CompareResult {
   if (problems.length) return { code: 1, problems, rows };
   const totals = { items: rows.length, agree: rows.filter((r) => r.agree).length, differ: rows.filter((r) => !r.agree).length, not_sure: rows.filter((r) => r.blind_sure !== "sure").length };
   mkdirSync(join(root, BLIND_DIR), { recursive: true });
-  writeFileSync(join(root, BLIND_DIR, COMPARE_FILE), JSON.stringify({ note: "0093", items: rows, totals, by_skill: bySkill, not_answered: notAnswered }, null, 2) + "\n");
+  writeFileSync(join(root, BLIND_DIR, COMPARE_FILE), JSON.stringify({ note: noteNumber, items: rows, totals, by_skill: bySkill, not_answered: notAnswered }, null, 2) + "\n");
   return { code: 0, problems, rows };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const { values } = parseArgs({ options: { root: { type: "string", default: "." }, skill: { type: "string" }, compare: { type: "boolean", default: false } } });
+  const { values } = parseArgs({ options: { root: { type: "string", default: "." }, skill: { type: "string" }, note: { type: "string" }, compare: { type: "boolean", default: false } } });
   if (values.compare) {
-    const r = compareNotes(values.root!);
+    const r = compareNotes(values.root!, values.note ?? "");
     for (const p of r.problems) console.log(p);
     if (!r.code) {
       const c = JSON.parse(readFileSync(join(resolve(values.root!), BLIND_DIR, COMPARE_FILE), "utf8"));

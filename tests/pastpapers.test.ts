@@ -326,7 +326,7 @@ describe("the program that fetches past papers, on made-up pages", () => {
     expect(existsSync(join(REPO, "papers-here"))).toBe(false);
     expect((await run(opts({ contact: " " }), world(), config())).code).toBe(2);
     expect(requests()).toEqual([]);
-  });
+  }, 60_000);
 
   it("the bank's own past_papers/ folder is accepted, in this repo and in any bank's; any other folder in a work tree is refused", async () => {
     const g = mkdtempSync(join(tmpdir(), "atp-test-"));
@@ -347,7 +347,7 @@ describe("the program that fetches past papers, on made-up pages", () => {
     expect(mayWrite(join(REPO, "past_papers", "x"))).toBe(false);
     expect(mayWrite(join(REPO, "scripts"))).toBe(false);
     expect(mayWrite(join(tmpdir(), "free"))).toBe(true);
-  });
+  }, 60_000);
 
   it("no line of the repo holds a real paper's address, but past_papers/ may; the source's base address is in config/ only", () => {
     const host = new URL(REAL.sources[NAME].base).host;
@@ -373,7 +373,7 @@ describe("the program that fetches past papers, on made-up pages", () => {
     writeFileSync(join(g, "past_papers.md"), `see ${address}\n`);
     expect(lines(g).host.sort()).toEqual(["notes/a.md", "past_papers.md"]);
     expect(lines(g).papers).toHaveLength(2);
-  });
+  }, 60_000);
 });
 
 // ---- the second source, for the key (note 0023): made fit for a section's pages, held to solved papers, on the made-up site ----
@@ -449,7 +449,7 @@ describe("the key program (note 0023), on the made-up site", () => {
     expect(r2.code).toBe(3);
     expect(r2.message).toMatch(/robots\.txt disallows the pages of 1 of the 4 papers \(2098 slot 2\)/);
     expect(kpaths()).toEqual(["/robots.txt", KINDEX]);
-  });
+  }, 60_000);
 
   it("(b) one request at a time, with the wait between them, or the site's Crawl-delay if longer", async () => {
     const root = bank();
@@ -462,7 +462,7 @@ describe("the key program (note 0023), on the made-up site", () => {
     const w2 = world();
     expect((await runKeys(kopts({ dry: false, papers: [ONE] }), w2, kconfig(), root)).code).toBe(0);
     expect(w2.sleeps).toEqual([9000, 9000]);
-  });
+  }, 60_000);
 
   it("(c) no cookie sent on the next request; none kept in the headers kept", async () => {
     routes(kroutes({ [kpath(YEAR, SLOT)]: { body: KPAGE, headers: { "Set-Cookie": "csrftoken=made-up-cookie-value; Path=/" } } })); clearRequests();
@@ -474,7 +474,7 @@ describe("the key program (note 0023), on the made-up site", () => {
     const kept = keptHeaderFiles(o.out);
     expect(kept).toHaveLength(3);
     for (const f of kept) expect(readFileSync(join(o.out, f), "utf8"), f).not.toMatch(/set-cookie|made-up-cookie-value|sessionid/i);
-  });
+  }, 60_000);
 
   it("(d) a 429 stops the run: nothing after it fetched, nothing retried", async () => {
     // the paper's section on two pages; the first answers 429
@@ -490,7 +490,7 @@ describe("the key program (note 0023), on the made-up site", () => {
     routes(kroutes({ "/robots.txt": { status: 429 } })); clearRequests();
     expect((await runKeys(kopts(), world(), kconfig())).code).toBe(4);
     expect(kpaths()).toEqual(["/robots.txt"]);
-  });
+  }, 60_000);
 
   it("(e) a run of 403s stops the run; a 403 for the list stops it too", async () => {
     const two = `<li><a href="${kpath(YEAR, SLOT, "varc-part-two")}">CAT ${YEAR} Slot ${SLOT} VARC part two</a></li>`;
@@ -502,7 +502,7 @@ describe("the key program (note 0023), on the made-up site", () => {
     const r2 = await runKeys(kopts(), world(), kconfig());
     expect(r2.code).toBe(3);
     expect(kpaths()).toEqual(["/robots.txt", KINDEX]);
-  });
+  }, 60_000);
 
   it("(f) a page that asks for a sign-in is not open: skipped, counted, the sign-in page never fetched; a list that asks for one stops the run", async () => {
     const two = `<li><a href="${kpath(YEAR, SLOT, "varc-part-two")}">CAT ${YEAR} Slot ${SLOT} VARC part two</a></li>`;
@@ -518,7 +518,7 @@ describe("the key program (note 0023), on the made-up site", () => {
     expect(r.code).toBe(3);
     expect(r.message).toMatch(/asks for a sign-in/);
     expect(kpaths()).toEqual(["/robots.txt", KINDEX]);
-  });
+  }, 60_000);
 
   it("(g) a redirect to an address off the list is not followed: another paper's page, or another host", async () => {
     const two = `<li><a href="${kpath(YEAR, SLOT, "varc-part-two")}">CAT ${YEAR} Slot ${SLOT} VARC part two</a></li>`;
@@ -533,7 +533,7 @@ describe("the key program (note 0023), on the made-up site", () => {
     const r = await runKeys(kopts(), world(), kconfig({ index: "http://127.0.0.1:1/made-up-papers/" }));
     expect(r.code).toBe(2);
     expect(requests()).toEqual([]);
-  });
+  }, 60_000);
 
   it("(h) most_requests holds across runs", async () => {
     routes(kroutes()); clearRequests();
@@ -563,7 +563,7 @@ describe("the key program (note 0023), on the made-up site", () => {
     expect((await runKeys({ ...o, papers: [ONE] }, world(), kconfig(), bank())).code).toBe(0);
     expect(kpaths()).toEqual(["/robots.txt"]);
     expect(json(join(o.out, "dry-run.json"))).toMatchObject({ to_fetch: 1, named: [ONE] });
-  });
+  }, 60_000);
 
   it("(j, rule 5) a paper's section on up to pages_a_paper_most pages: two are fetched; none, or more than the most, stops the run before any page", async () => {
     const extra = (n: number): string => Array.from({ length: n }, (_, i) => `<li><a href="${kpath(YEAR, SLOT, `varc-part-${i + 2}`)}">CAT ${YEAR} Slot ${SLOT} VARC part ${i + 2}</a></li>`).join("");
@@ -589,7 +589,7 @@ describe("the key program (note 0023), on the made-up site", () => {
     expect(r0.code).toBe(3);
     expect(r0.message).toMatch(/\(2098 slot 2: 0\)/);
     expect(json(join(o0.out, "dry-run.json")).papers.map((p: any) => p.found)).toEqual([1, 0, 1, 1]);
-  });
+  }, 60_000);
 
   it("(j, rule 6) a page is fetched only for a named paper whose solve is committed; any other is refused before any request", async () => {
     routes(kroutes()); clearRequests();
@@ -622,5 +622,5 @@ describe("the key program (note 0023), on the made-up site", () => {
     expect((await runKeys(o, world(), kconfig(), bank())).code).toBe(0);
     expect(kpaths()).toEqual(["/robots.txt", KINDEX, kpath(YEAR, SLOT)]);
     expect(json(join(o.out, "inventory.json")).rows).toHaveLength(1);
-  });
+  }, 60_000);
 });

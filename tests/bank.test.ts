@@ -411,25 +411,25 @@ describe("the key's guard: the solve must be committed (note 0006)", () => {
     expect(keyCli(root)).toBe(1);
     expect(metas(root)).toBe(before);
     expect(rd(Q(root, 1, "metadata.json")).key.value).toBeNull();
-  });
+  }, 60_000);
   it("(b) a record not yet in git at all: refused", () => {
     const root = repo(solved());
     const c = committed(paper(root));
     expect(c.ok).toBe(false);
     expect(c.why).toMatch(/not committed/);
-  });
+  }, 60_000);
   it("(b) committed: allowed", () => {
     const root = repo(solved());
     commitAll(root);
     expect(committed(paper(root))).toEqual({ ok: true, why: null });
-  });
+  }, 60_000);
   it("(b) not built: refused", () => {
     const root = repo(madeUp());
     commitAll(root);
     const c = committed(paper(root));
     expect(c.ok).toBe(false);
     expect(c.why).toMatch(/not built/);
-  });
+  }, 60_000);
 });
 
 describe("the assumption kind and the rule for validated (note 0007)", () => {

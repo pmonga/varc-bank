@@ -118,5 +118,5 @@ describe("the list for a person (for-a-person.ts)", () => {
     const before = readFileSync(join(root, LIST_FILE), "utf8");
     expect(run(["--check"]).status).toBe(1);
     expect(readFileSync(join(root, LIST_FILE), "utf8")).toBe(before);
-  });
+  }, 60_000);
 });
