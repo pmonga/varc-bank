@@ -58,5 +58,103 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0121",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "a flare is a sudden burst of energy from a patch of the sun, and the largest often come with clouds of charged matter that can reach the earth within a few days",
+        "mark": "true",
+        "why": "large flares are often joined by coronal mass ejections, which reach the earth in one to a few days; 'surface' is the plain word for the region",
+        "done": "kept"
+      },
+      {
+        "claim": "flares are graded A, B, C, M and X, each class ten times stronger than the one before",
+        "mark": "true",
+        "why": "the classes are set by peak X-ray flux, each a factor of ten above the last",
+        "done": "kept"
+      },
+      {
+        "claim": "small flares are common and large ones rare",
+        "mark": "true",
+        "why": "flare counts fall steeply as size grows",
+        "done": "kept"
+      },
+      {
+        "claim": "when everyone in a packed hall makes for the nearest door, the rush itself can block it",
+        "mark": "true",
+        "why": "clogging at exits in a crowd's rush is a known finding of crowd studies",
+        "done": "kept"
+      },
+      {
+        "claim": "a sudden rise in demand from many households at once can strain a power grid",
+        "mark": "true",
+        "why": "a grid must match supply to demand at each moment, and sharp peaks strain it; the passage puts the alert case only as what might happen",
+        "done": "kept"
+      },
+      {
+        "claim": "flares rise from active regions, where the magnetic field is knotted above groups of sunspots",
+        "mark": "true",
+        "why": "flares come from active regions over sunspot groups",
+        "done": "kept"
+      },
+      {
+        "claim": "a region that has given one large flare often gives more before the sun's turning carries it out of view",
+        "mark": "true",
+        "why": "flare-productive regions often give several large flares in their passage across the disc",
+        "done": "kept"
+      },
+      {
+        "claim": "in September 2017 one region gave the largest flare in more than a decade, and another nearly as large four days later",
+        "mark": "true",
+        "why": "the same region gave an X9.3 flare on 6 September and an X8.2 on 10 September 2017, the largest since 2005",
+        "done": "kept"
+      },
+      {
+        "claim": "in late October and early November 2003 a run of large flares over about two weeks disturbed satellites and radio links",
+        "mark": "true",
+        "why": "the storms of late October 2003 and after, with several X flares, harmed satellites and blacked out radio",
+        "done": "kept"
+      },
+      {
+        "claim": "when a cloud of charged matter strikes the earth's magnetic field, the shaking field drives currents through long conductors: pipelines, railway signals and power lines",
+        "mark": "true",
+        "why": "geomagnetic storms induce currents in long conductors; all three are known to be hit",
+        "done": "kept"
+      },
+      {
+        "claim": "engineers call these geomagnetically induced currents, and they can overheat transformers",
+        "mark": "true",
+        "why": "the usual term; the currents saturate and heat transformer cores",
+        "done": "kept"
+      },
+      {
+        "claim": "in March 1989 a storm brought down the grid of Quebec in about a minute and a half, leaving millions without power for hours",
+        "mark": "true",
+        "why": "the Hydro-Quebec grid fell in about 90 seconds on 13 March 1989; about six million people were without power for some nine hours",
+        "done": "kept"
+      },
+      {
+        "claim": "psychologists speak of the availability heuristic: we judge an event likely by how easily an example comes to mind",
+        "mark": "true",
+        "why": "the term and its sense are Tversky and Kahneman's (1973)",
+        "done": "kept"
+      },
+      {
+        "claim": "studies of flood insurance in the United States have found that purchases rise after a flood and drift back toward their old level over the following years",
+        "mark": "true",
+        "why": "studies of take-up of flood insurance find a rise the year after a flood that falls back over some years",
+        "done": "kept"
+      },
+      {
+        "claim": "a wrong choice of made-2025-s1-q22-1 supposes that records show the region behind the large flare of September 2017 fell quiet after it, with no flare of note in the days that followed",
+        "mark": "false",
+        "why": "the same region gave another large flare four days later, as the passage says; the choice says 'records show', so a student could leave believing the false version; it cannot be made a supposition about no real event without touching what it turns on, the passage's own case; listed by note 0121 rule 4",
+        "done": "make again"
+      }
+    ]
+  }
 }

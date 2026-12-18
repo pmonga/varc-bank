@@ -58,5 +58,103 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0121",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "the ghost plant, or Indian pipe, grows a few inches high through the leaf litter of shady woods, waxy white from stem to nodding flower, with no green",
+        "mark": "true",
+        "why": "Monotropa uniflora: a white plant some inches tall with one nodding flower, found in shady woods",
+        "done": "kept"
+      },
+      {
+        "claim": "it is found in woods of beech or oak in summer",
+        "mark": "true",
+        "why": "it grows under beech and oak among other trees, and flowers in summer",
+        "done": "kept"
+      },
+      {
+        "claim": "the ghost plant has no chlorophyll and cannot make its own food",
+        "mark": "true",
+        "why": "it lacks chlorophyll and does not photosynthesise",
+        "done": "kept"
+      },
+      {
+        "claim": "its roots are wrapped in a sheath of fungus, and that fungus is joined to the roots of nearby trees",
+        "mark": "true",
+        "why": "its roots are sheathed by a mycorrhizal fungus that also forms mycorrhizae with trees",
+        "done": "kept"
+      },
+      {
+        "claim": "the trees pay the fungus in sugar for the water and minerals it gathers, and the ghost plant takes a share of that sugar through the fungus",
+        "mark": "true",
+        "why": "the tree-fungus trade is the usual mycorrhizal one; the ghost plant draws its carbon from the shared fungus",
+        "done": "kept"
+      },
+      {
+        "claim": "ecologists call this mycoheterotrophy",
+        "mark": "true",
+        "why": "the standard term for feeding on fungi in this way",
+        "done": "kept"
+      },
+      {
+        "claim": "other fungi, with bacteria, do the rotting of the forest floor, turning fallen leaves and dead wood into soil",
+        "mark": "true",
+        "why": "decomposer fungi and bacteria break down the litter",
+        "done": "kept"
+      },
+      {
+        "claim": "the usual answer to why it gave up green is that little light reaches a dense wood's floor and leaves are costly to build and keep",
+        "mark": "true",
+        "why": "this is the usual account of the loss of photosynthesis in plants of deep shade",
+        "done": "kept"
+      },
+      {
+        "claim": "under a closed canopy few green plants thrive",
+        "mark": "true",
+        "why": "the floor of a dense wood is poor in light and in green plants",
+        "done": "kept"
+      },
+      {
+        "claim": "its seeds are as fine as dust",
+        "mark": "true",
+        "why": "its seeds are tiny and dust-like",
+        "done": "kept"
+      },
+      {
+        "claim": "its stem bears small pale scales where leaves would be",
+        "mark": "true",
+        "why": "the stem bears scale leaves",
+        "done": "kept"
+      },
+      {
+        "claim": "the ghost plant belongs to the heath family, with blueberries and rhododendrons",
+        "mark": "true",
+        "why": "it is placed in the Ericaceae, as are blueberries and rhododendrons",
+        "done": "kept"
+      },
+      {
+        "claim": "a shoot is built joint by joint, each joint beginning with a leaf, and the scales are leaves whose growth was stopped, not their start",
+        "mark": "true",
+        "why": "a shoot grows as a run of units each with a leaf at its node; scale leaves are reduced leaves",
+        "done": "kept"
+      },
+      {
+        "claim": "a picked ghost plant soon turns black",
+        "mark": "true",
+        "why": "it blackens when picked or dried",
+        "done": "kept"
+      },
+      {
+        "claim": "its soft stems stand for weeks in damp litter among the agents that rot it",
+        "mark": "true",
+        "why": "the shoots stand some weeks in the litter, where decomposers work",
+        "done": "kept"
+      }
+    ]
+  }
 }

@@ -21,5 +21,49 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0121",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "'Many hands make light work' is an old proverb",
+        "mark": "true",
+        "why": "an English proverb in print since the 1500s",
+        "done": "kept"
+      },
+      {
+        "claim": "in many farming districts of North America in the 1800s, a new barn was often raised by the neighbours together",
+        "mark": "true",
+        "why": "the barn raising was a common custom of rural North America in that century",
+        "done": "kept"
+      },
+      {
+        "claim": "at a raising the neighbours lifted the timbers into place from first light, and often the whole frame stood by evening",
+        "mark": "true",
+        "why": "a timber frame was usually raised in one day",
+        "done": "kept"
+      },
+      {
+        "claim": "for weeks beforehand a skilled framer shaped the beams and cut the joints by which they would lock together",
+        "mark": "true",
+        "why": "a master framer prepared the timbers and cut the joints ahead of the raising",
+        "done": "kept"
+      },
+      {
+        "claim": "the framer marked each piece so that helpers could tell where it belonged",
+        "mark": "true",
+        "why": "framers cut carpenters' marks, often numerals, on matching pieces",
+        "done": "kept"
+      },
+      {
+        "claim": "such raisings are rare today, though some Amish communities still hold them",
+        "mark": "true",
+        "why": "the Amish are known for still holding barn raisings",
+        "done": "kept"
+      }
+    ]
+  }
 }
