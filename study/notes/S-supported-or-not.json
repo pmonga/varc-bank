@@ -1,0 +1,329 @@
+{
+  "status": "draft",
+  "skill": "S-supported-or-not",
+  "note": "0097",
+  "shape": "Decided by the planning chat, 18 Dec 2026: the shape of 0089 (idea, know, two or three examples, mistakes, try; each wrong choice with a line and one of the six faults; the try's answer, steps and wrong lines in kept_apart; shown_in; a subject for each passage) with its four changes: the last example at CAT's grade with one close wrong choice, named as the close one in its line, and the try no easier; a usual mistake may be a misread question; the right choice the longest in at most one item; the last passage in the kind of prose CAT uses. Its routine, the same steps in the same order in every example and in the try: read the stem and name its kind (can be inferred, or the author would agree); for each choice, find the line of the passage that bears on it and say whether the passage says it, supports it, or overstates, twists or never says it; keep only what the text carries. The items hold both kinds of stem, and at least one choice true of the world but not supported by the passage. What I would still change: a choice the passage says outright and one it supports by one step are both kept here; a later note could teach the step from said to supported on its own.",
+  "pieces": [
+    {
+      "kind": "idea",
+      "lines": [
+        "An inference question asks what the passage carries, not what is true, likely or wise.",
+        "A choice the passage carries is either said in other words or follows from its lines with no step of your own.",
+        "For each choice, find the line that bears on it, and say what the passage does with it: says it, supports it, overstates it, twists it, or never says it.",
+        "When the stem asks what the author would agree with, the author's view is the yardstick, not every view the passage reports.",
+        "Keep only what the text carries. A choice true of the world, but not of the passage, is struck."
+      ]
+    },
+    {
+      "kind": "know",
+      "entries": [
+        {
+          "id": "K-choice-faults",
+          "for_this": "Here the faults are what the passage does to a choice that it does not carry. Too strong: it says less than the choice. Twist or reversal: its pieces are there, turned round, or given to the wrong voice. Outside the text: it never says it, however true. Half right: one half carried, one not. True but not what is asked: carried, but about another thing than the stem names."
+        },
+        {
+          "id": "K-question-stems",
+          "for_this": "Can be inferred and the author would agree are the two stems of this skill. The first asks what the lines carry; the second asks for the author's own view, so a view the passage only reports, of planners, critics or sceptics, is not enough. Name the kind before reading a choice."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 1,
+      "subject": "a library that lends seeds",
+      "passage": "The public library in the market town of Hollin keeps, beside its books, a cabinet of small drawers filled with seeds. Anyone with a library card may take up to five packets in spring, free of charge. The only request is that borrowers let a few of their plants run to seed at the end of the summer and bring back a packet of what they have saved.\nThe librarians admit that fewer than half of the borrowers return anything. They do not mind much. The cabinet is filled again each winter from the gardens of a dozen keen members, who save far more seed than they need, and from gifts by a nearby farm.\nWhat pleases the librarians most is the shape the collection has taken. Kinds that thrive in the town's cold, wet summers come back in large numbers, while those that struggle there are seldom returned and are slowly vanishing from the drawers. Without anyone planning it, the cabinet has become a record of what grows well in Hollin.",
+      "question": "Which of these can be inferred from the passage?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Seeds saved at home and kept in a cool, dry place will usually stay alive for several years before they are sown."
+        },
+        {
+          "id": "2",
+          "text": "Which kinds fill the drawers depends in part on how each kind fares in the town's summers."
+        },
+        {
+          "id": "3",
+          "text": "Kinds that struggle in Hollin's summers are no longer found in the cabinet at all."
+        },
+        {
+          "id": "4",
+          "text": "The librarians are troubled that most of their borrowers bring nothing back."
+        }
+      ],
+      "answer": "2",
+      "steps": [
+        "Read the stem, and name its kind: can be inferred. What counts is what the lines carry, not what is true of seeds in general.",
+        "Choice 1: find the line of the passage that bears on it; say whether the passage says it, supports it, or overstates, twists or never says it. No line speaks of how long seed keeps. It may be true of seed in the world, but the passage never says it.",
+        "Choice 2: find the line of the passage that bears on it; say whether the passage says it, supports it, or overstates, twists or never says it. The third paragraph: kinds that thrive come back in large numbers, kinds that struggle are seldom returned and are vanishing. The passage supports it.",
+        "Choice 3: find the line of the passage that bears on it; say whether the passage says it, supports it, or overstates, twists or never says it. The same lines say the struggling kinds are slowly vanishing: still going, not gone. The choice overstates.",
+        "Choice 4: find the line of the passage that bears on it; say whether the passage says it, supports it, or overstates, twists or never says it. The second paragraph: the librarians do not mind much. The choice twists it round.",
+        "Keep only what the text carries. Choice 2. The third paragraph carries it: how a kind fares in the summers decides whether it comes back to the drawers."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "It may well be true of seed in the world, but no line of the passage speaks of how long seed keeps.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "3",
+          "why": "The lines say the struggling kinds are slowly vanishing; no longer found at all goes past them.",
+          "fault": "too strong"
+        },
+        {
+          "choice": "4",
+          "why": "The passage says the librarians do not mind much; troubled turns that round.",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 2,
+      "subject": "closing village post offices",
+      "passage": "When the postal service announced that it would close a third of its village branches, it gave a reason that is hard to fault on its own terms. Most villagers now pay their bills online and send few letters, and a branch that serves a dozen customers a day costs more than it earns. The planners added that a van calling twice a week would offer every service that matters.\nTheir figures are right, but they measure the wrong thing. In many villages the post office is the last public counter of any kind, the one place where an old person who lives alone is seen, and asked how she is, several times a week. Its staff notice when a regular fails to come in for her pension. None of this appears in a count of stamps sold, and no van that stops for twenty minutes can do it.\nI do not say that every branch should be kept whatever it costs. But a decision about them ought to weigh what they do, not only what they sell.",
+      "question": "The author of the passage would most likely agree with which of the following?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "A van calling twice a week can offer every service of a village branch that matters."
+        },
+        {
+          "id": "2",
+          "text": "The figures on how little the branches are used are wrong, and the branches do more than their sales show."
+        },
+        {
+          "id": "3",
+          "text": "A branch may be worth more to its village than its takings suggest."
+        },
+        {
+          "id": "4",
+          "text": "Villagers who now pay their bills online would welcome help from the branch staff in learning to do so."
+        }
+      ],
+      "answer": "3",
+      "steps": [
+        "Read the stem, and name its kind: the author would agree. What counts is the author's own view, not every view the passage reports: the planners speak in the first paragraph, the author from the second on.",
+        "Choice 1: find the line of the passage that bears on it; say whether the passage says it, supports it, or overstates, twists or never says it. The first paragraph gives this as the planners' claim; the second answers it: no van that stops for twenty minutes can do what the branch does. It twists the author's view round.",
+        "Choice 2: find the line of the passage that bears on it; say whether the passage says it, supports it, or overstates, twists or never says it. The second paragraph opens: their figures are right. The second half is the author's; the first half is not.",
+        "Choice 3: find the line of the passage that bears on it; say whether the passage says it, supports it, or overstates, twists or never says it. The second paragraph: the figures measure the wrong thing, and none of what the branch does appears in a count of stamps sold; the last line asks that what they do be weighed, not only what they sell. The passage supports it.",
+        "Choice 4: find the line of the passage that bears on it; say whether the passage says it, supports it, or overstates, twists or never says it. No line speaks of helping villagers to pay online. The passage never says it.",
+        "Keep only what the text carries. Choice 3. It is the author's own view, from the second paragraph and the last line."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "This is the planners' claim, which the author answers: no van that stops for twenty minutes can do what a branch does.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "2",
+          "why": "The second half is the author's view; the first is not, since the author says the figures are right but measure the wrong thing.",
+          "fault": "half right"
+        },
+        {
+          "choice": "4",
+          "why": "Nothing is said of the staff teaching anyone to pay online.",
+          "fault": "outside the text"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 3,
+      "subject": "why queues are obeyed",
+      "passage": "Few institutions are as widely obeyed, and as little enforced, as the queue. No law governs the line at a bus stop or a bakery counter; there is seldom anyone to eject the person who pushes in. Yet the queue holds, and those who break it meet a disapproval out of all proportion to the minutes they have taken. Economists, who like to explain conduct by interest, are puzzled: a stranger who slips ahead costs each person behind him only a moment.\nThe puzzle dissolves once we see what the queue protects. It is not chiefly time but a principle: that the order of arrival, which no one can buy or inherit, settles who is served first. Here the banker and the cleaner stand as equals, and the queue's authority rests on that rare and visible fairness. The offence of pushing in is therefore less a theft than a claim to exemption, a declaration that the rule binding everyone else does not bind oneself. It is the claim, more than the delay, that the line resents, which is why an intrusion of a few seconds can provoke an outrage that an hour of waiting does not.",
+      "question": "What can be inferred from the passage about why people resent someone who pushes into a queue?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "No law governs a queue, and there is seldom anyone on hand to eject a person who pushes in."
+        },
+        {
+          "id": "2",
+          "text": "Queues move faster when everyone keeps to a place than when people crowd around the counter."
+        },
+        {
+          "id": "3",
+          "text": "The time that a person who pushes in takes from those behind plays no part in the anger he provokes."
+        },
+        {
+          "id": "4",
+          "text": "The resentment that pushing in provokes does not grow in step with the time it costs others."
+        }
+      ],
+      "answer": "4",
+      "steps": [
+        "Read the stem, and name its kind: can be inferred, and about one thing: why the line resents the person who pushes in. A choice must be carried by the lines and answer that.",
+        "Choice 1: find the line of the passage that bears on it; say whether the passage says it, supports it, or overstates, twists or never says it. The first paragraph says so; but it tells how little the queue is enforced, not why the line resents the one who pushes in. Said, but not what is asked.",
+        "Choice 2: find the line of the passage that bears on it; say whether the passage says it, supports it, or overstates, twists or never says it. No line speaks of how fast a queue moves. It may be true of queues in the world, but the passage never says it.",
+        "Choice 3: find the line of the passage that bears on it; say whether the passage says it, supports it, or overstates, twists or never says it. The last sentence: it is the claim, more than the delay, that the line resents. More than allows the delay some part; no part at all overstates.",
+        "Choice 4: find the line of the passage that bears on it; say whether the passage says it, supports it, or overstates, twists or never says it. The first paragraph: a disapproval out of all proportion to the minutes taken; the last sentence: a few seconds can provoke an outrage that an hour of waiting does not. If the anger followed the time lost, neither could be so. The passage supports it.",
+        "Keep only what the text carries. Choice 4. Both lines show the anger out of step with the time lost, and the choice says no more than that."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "The first paragraph says it, but it tells how the queue is kept without force, not why the one who pushes in is resented.",
+          "fault": "true but not what is asked"
+        },
+        {
+          "choice": "2",
+          "why": "It may be true of queues in the world, but no line speaks of how fast a queue moves.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "3",
+          "why": "The close one: the passage does play the delay down; but it says the claim is resented more than the delay, not instead of it, so no part goes past the lines.",
+          "fault": "too strong"
+        }
+      ]
+    },
+    {
+      "kind": "mistakes",
+      "read": {
+        "rule": "Every question whose first way uses S-supported-or-not (120), sorted by id; every tenth read, from the first: their css.json traps and solution.json wrong-choice lines only. Three of the 12 showed no mistake that fits here: two under a turned stem (a statement not true by the passage) showed the mistake taught in the note of S-untangle-stem, and one asked which quoted line overstates.",
+        "ids": [
+          "2017-s1-q17",
+          "2018-s1-q13",
+          "2018-s2-q30",
+          "2019-s2-q14",
+          "2020-s2-q13",
+          "2021-s1-q10",
+          "2021-s2-q16",
+          "2022-s1-q17",
+          "2022-s2-q17",
+          "2023-s1-q12",
+          "2024-s2-q07",
+          "2025-s2-q11"
+        ]
+      },
+      "items": [
+        {
+          "mistake": "Keeping a choice because it sounds likely, is true of the world, or is a usual remark on the subject, when no line of the passage says or supports it.",
+          "fault": "outside the text",
+          "seen_in": 4,
+          "ids": [
+            "2020-s2-q13",
+            "2021-s1-q10",
+            "2023-s1-q12",
+            "2024-s2-q07"
+          ],
+          "shown_in": [
+            "example 1, choice 1",
+            "example 3, choice 2",
+            "the try, choice 4"
+          ]
+        },
+        {
+          "mistake": "Keeping a choice built of the passage's own words that turns what they say: a cause put as an effect, a regret put as approval, one person's view given to another.",
+          "fault": "twist or reversal",
+          "seen_in": 4,
+          "ids": [
+            "2018-s1-q13",
+            "2022-s1-q17",
+            "2023-s1-q12",
+            "2024-s2-q07"
+          ],
+          "shown_in": [
+            "example 1, choice 4",
+            "example 2, choice 1",
+            "the try, choice 2"
+          ]
+        },
+        {
+          "mistake": "Keeping a choice a step past the lines: an only, a no part, a gone where the lines say less, or one imagined case taken as what must happen.",
+          "fault": "too strong",
+          "seen_in": 2,
+          "ids": [
+            "2020-s2-q13",
+            "2022-s1-q17"
+          ],
+          "shown_in": [
+            "example 1, choice 3",
+            "example 3, choice 3",
+            "the try, choice 3"
+          ]
+        },
+        {
+          "mistake": "Keeping a choice the passage does say, when it is about another thing than the one the stem names: the remedy for the fault asked about, or a feature shared by all where the stem asks what sets one apart.",
+          "fault": "true but not what is asked",
+          "seen_in": 2,
+          "ids": [
+            "2018-s1-q13",
+            "2021-s1-q10"
+          ],
+          "shown_in": [
+            "example 3, choice 1"
+          ]
+        },
+        {
+          "mistake": "Reading the stem's whose view loosely: taking a point the author makes with doubt, in a mocking tone or as a plain truism as one the author would not hold, or a view the passage reports as the author's own.",
+          "fault": "misread question",
+          "seen_in": 3,
+          "ids": [
+            "2018-s2-q30",
+            "2019-s2-q14",
+            "2025-s2-q11"
+          ],
+          "shown_in": [
+            "example 2"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "subject": "official apologies for old wrongs",
+      "passage": "When a company or a government apologises for a wrong done long ago, sceptics are quick to call the gesture cheap. The officials who apologise did not commit the wrong, the victims are often dead, and words, they say, cost nothing. On this view, only money paid to descendants gives such an apology weight.\nThe sceptics are right that an apology can be hollow, but wrong about what makes it so. What empties an official apology is not the absence of payment; it is vagueness. A statement that mistakes were made names no one who made them and nothing that was done, and so commits the institution to nothing. An apology that sets out the wrong in particulars, who was harmed, by what decision, on whose authority, does something no cheque can do: it enters the wrong into the institution's own record, where it can be cited against it later. That is why lawyers resist such apologies so fiercely, and why their rarity tells us more than their cost.\nPayment may still be owed. But it completes an honest apology; it cannot stand in for one.",
+      "question": "The author of the passage would most likely agree with which of the following?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "An apology that sets out a wrong in detail binds an institution more than a vague one does."
+        },
+        {
+          "id": "2",
+          "text": "An apology for an old wrong carries weight only when money is paid to the descendants of those who were wronged."
+        },
+        {
+          "id": "3",
+          "text": "A detailed apology does all that a payment can do, and more."
+        },
+        {
+          "id": "4",
+          "text": "The families of victims are usually more moved by an apology spoken aloud than by one sent in writing."
+        }
+      ],
+      "kept_apart": {
+        "answer": "1",
+        "steps": [
+          "Read the stem, and name its kind: the author would agree. What counts is the author's own view: the sceptics speak in the first paragraph, the author from the second on.",
+          "Choice 1: find the line of the passage that bears on it; say whether the passage says it, supports it, or overstates, twists or never says it. The second paragraph: a vague statement commits the institution to nothing; a detailed one enters the wrong into its record, where it can be cited against it. The passage supports it.",
+          "Choice 2: find the line of the passage that bears on it; say whether the passage says it, supports it, or overstates, twists or never says it. This is the sceptics' view in the first paragraph, which the author answers: what empties an apology is vagueness, not the absence of payment. It twists the author's view round.",
+          "Choice 3: find the line of the passage that bears on it; say whether the passage says it, supports it, or overstates, twists or never says it. The lines say a detailed apology does something no cheque can do, and the last paragraph that payment may still be owed. Doing one thing a cheque cannot is not doing all that a payment does. It overstates.",
+          "Choice 4: find the line of the passage that bears on it; say whether the passage says it, supports it, or overstates, twists or never says it. No line compares spoken and written apologies, nor speaks of how families are moved. The passage never says it.",
+          "Keep only what the text carries. Choice 1. The second paragraph carries it: the vague apology commits to nothing, the detailed one can be cited against the institution."
+        ],
+        "wrong": [
+          {
+            "choice": "2",
+            "why": "This is the sceptics' view, which the author rejects: what empties an apology is vagueness, not the absence of payment.",
+            "fault": "twist or reversal"
+          },
+          {
+            "choice": "3",
+            "why": "The author says a detailed apology does something no cheque can do, and that payment may still be owed; all that a payment does, and more, goes past that.",
+            "fault": "too strong"
+          },
+          {
+            "choice": "4",
+            "why": "The passage never compares apologies spoken and written, nor says how families are moved.",
+            "fault": "outside the text"
+          }
+        ]
+      }
+    }
+  ]
+}
