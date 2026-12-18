@@ -1,0 +1,352 @@
+{
+  "status": "draft",
+  "skill": "S-map-argument",
+  "note": "0101",
+  "shape": "Decided by the planning chat, 18 Dec 2026: the shape of 0089 (idea, know, two or three examples, mistakes, try; each wrong choice with a line and one of the six faults; the try's answer, steps and wrong lines in kept_apart; shown_in; a subject for each passage) with its four changes: the last example at CAT's grade with one close wrong choice, named as the close one in its line, and the try no easier; a usual mistake may be a misread question; the right choice the longest in at most one item; the last passage in the kind of prose CAT uses. Its routine, the same steps in the same order in every example and in the try: name the role of each part (claim, example or evidence, objection, concession, answer, conclusion), using the signal words that mark the moves; answer from that map, finding on it the part the stem asks about; hold each choice against the map; take the choice the map bears out. The items hold a what does paragraph N do stem (example 1 and the try), a how the passage is built stem (example 3), and one whose right reading turns on a signal word a careless reader skips (example 2; the try turns on one too). S-map-argument is also a skill of M-purpose-and-tone; its one note is this one. What I would still change: the parts mapped here are paragraphs; a later note, for M-purpose-and-tone, could map the purpose of a single example or sentence, a kind the past papers ask often.",
+  "pieces": [
+    {
+      "kind": "idea",
+      "lines": [
+        "An argument moves in parts: a claim, an example or evidence, an objection, a concession, an answer, a conclusion.",
+        "Before reading a choice, name the role of each part, and use the signal words that mark the moves: 'however' and 'yet' turn, 'so' and 'it follows' conclude, 'there is something in this' concedes.",
+        "Then answer from that map: find on it the part the stem asks about, and what it does for the whole.",
+        "A choice can be true of the passage and still wrong: it may give the part another part's role, or the role turned round.",
+        "Watch the small words most: a turn word passed over turns the map the wrong way round."
+      ]
+    },
+    {
+      "kind": "know",
+      "entries": [
+        {
+          "id": "K-paragraph-roles",
+          "for_this": "These are the names the map uses: claim, example or evidence, objection, concession, answer, conclusion. Each has a usual place: the view to be answered early, the concession just before the turn, the conclusion at the end. A part is named by what it does for the whole, not by what it is about."
+        },
+        {
+          "id": "K-signal-words",
+          "for_this": "The signal words are the map's road signs. 'But', 'however' and 'yet' turn against what came before; 'so', 'then' and 'it follows' draw the conclusion; 'there is something in this' or 'so it is' concedes; 'too' and 'also' add. A short concession followed at once by 'yet' is the move most often misread."
+        },
+        {
+          "id": "K-choice-faults",
+          "for_this": "Here the faults are ways a choice misdescribes a part. Twist or reversal: the role turned round, a concession called an objection. Outside the text: a role no line gives it. True but not what is asked: another part's role. Part for the whole: one move taken for the paragraph's work. Half right: right for the first moves, wrong for the end."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 1,
+      "subject": "putting clocks forward in summer",
+      "passage": "In many countries the clocks are moved forward by an hour each spring and back again each autumn. The case for the custom is easy to state. Summer mornings bring light that most people sleep through; move the clock, and that hour of light is carried over to the evening, when people are awake to use it.\nThe change itself, however, has costs that the case leaves out. The spring shift takes an hour of sleep at a stroke, and for days afterwards bodies wake to an alarm they are not ready for. Twice a year, too, every clock that does not set itself must be found and changed, and someone always turns up an hour early or an hour late.\nIt follows, I think, that the question is not whether summer evenings should be light but whether the clocks should be moved to make them so. Settle on one time for the whole year, and the evenings can be arranged by the hours we keep, not by the clocks we change.",
+      "question": "What does the second paragraph do in the passage?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "It gives evidence that lighter summer evenings save a good deal of the energy used in homes."
+        },
+        {
+          "id": "2",
+          "text": "It sets against the case for the custom the costs of moving the clocks itself."
+        },
+        {
+          "id": "3",
+          "text": "It describes the custom of moving the clocks, and the reason first given for keeping it."
+        },
+        {
+          "id": "4",
+          "text": "It grants that the case for the custom is sound, before the writer gives an answer to it."
+        }
+      ],
+      "answer": "2",
+      "steps": [
+        "Name the role of each part (claim, example or evidence, objection, concession, answer, conclusion), using the signal words that mark the moves. Paragraph 1: the custom, and the case for it (the claim of its friends). Paragraph 2, marked by 'however': an objection, the costs of the change itself, with 'too' adding a second. Paragraph 3, marked by 'It follows': the writer's conclusion, keep one time all year.",
+        "Answer from that map: find on it the part the stem asks about. The stem asks about paragraph 2: on the map, the objection.",
+        "Choice 1: hold it against the map. Paragraph 2 speaks of lost sleep and clocks to change; energy is named nowhere in the passage.",
+        "Choice 2: hold it against the map. It matches the map: 'however' sets the costs of the change against the case of paragraph 1. It passes.",
+        "Choice 3: hold it against the map. True of the passage, but it is the work of paragraph 1, not of the paragraph the stem asks about.",
+        "Choice 4: hold it against the map. Paragraph 2 grants nothing; its 'however' turns against the case. The choice gives it the opposite role.",
+        "Take the choice the map bears out. Choice 2. The 'however' marks the paragraph as an objection to the case of paragraph 1."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "The second paragraph speaks of lost sleep and clocks to be changed; no line of the passage speaks of energy.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "3",
+          "why": "It is true of the passage, but it is what the first paragraph does, not the second, which the stem asks about.",
+          "fault": "true but not what is asked"
+        },
+        {
+          "choice": "4",
+          "why": "The second paragraph opens with 'however' and turns against the case; it concedes nothing. The choice gives it the reverse of its role.",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 2,
+      "subject": "school places drawn by lot",
+      "passage": "When a popular school has more applicants than places, someone must decide who gets in. Some towns leave part of that decision to a draw. The critics' complaint is easy to understand: a child's schooling, they say, is too important to be settled by the luck of a ballot. Chance is blind.\nSo it is. Yet that blindness is the very thing in its favour. Consider the other rules on offer. Give places to the children who live nearest, and the houses near the good school rise in price until only families who can pay for them live there. Give places by an entrance test, and the advantage goes to children whose parents can afford months of coaching. Each rule claims to look at the child and ends by looking at the parents' purse.\nA draw looks at nothing, and so it cannot be bought. That is not a perfect way to share out something scarce, and no one should pretend it is. But among the ways we have, it is the one that does not quietly reward those who already have the most.",
+      "question": "In the passage, the blindness of a draw is treated by the writer as",
+      "choices": [
+        {
+          "id": "1",
+          "text": "a fault, which the writer admits before turning to the other merits of a draw"
+        },
+        {
+          "id": "2",
+          "text": "the reason the critics give for preferring places by distance or by test"
+        },
+        {
+          "id": "3",
+          "text": "the feature that makes a draw a perfect way of sharing out places at a popular school"
+        },
+        {
+          "id": "4",
+          "text": "what makes a draw fair, since what it does not see includes money"
+        }
+      ],
+      "answer": "4",
+      "steps": [
+        "Name the role of each part (claim, example or evidence, objection, concession, answer, conclusion), using the signal words that mark the moves. Paragraph 1: the practice, and the critics' objection, ending 'Chance is blind'. Paragraph 2: 'So it is' grants the fact, and 'Yet' at once turns it into the writer's answer, blindness is in the draw's favour; then two examples, places by distance and by test, as evidence that the other rules look at money. Paragraph 3: the conclusion, marked by 'and so', a draw cannot be bought; a concession, not perfect; and 'But', the best of the ways we have.",
+        "Answer from that map: find on it the part the stem asks about. The stem asks how the writer treats blindness: on the map, the answer that 'Yet' opens in paragraph 2, carried to the conclusion in paragraph 3.",
+        "Choice 1: hold it against the map. It reads 'So it is' and skips the 'Yet' that follows. The writer grants that a draw is blind, but not that this is a fault: the next sentence calls it the very thing in its favour.",
+        "Choice 2: hold it against the map. The critics' complaint is that chance is blind; the passage never says they prefer places by distance or by test. Those rules are the writer's examples.",
+        "Choice 3: hold it against the map. The third paragraph says a draw is not a perfect way, and that no one should pretend it is. 'Perfect' goes past the map.",
+        "Choice 4: hold it against the map. It matches the map: after 'Yet', blindness is in the draw's favour, and the conclusion gives the reason, a draw looks at nothing and so cannot be bought.",
+        "Take the choice the map bears out. Choice 4. The 'Yet' after 'So it is' is the hinge: the blindness the critics name is the writer's reason for the draw."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "'So it is' grants only that a draw is blind; the 'Yet' that follows makes the blindness the thing in its favour. The choice skips the turn and makes the writer's reason a fault.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "2",
+          "why": "The passage never says what the critics would put in the draw's place; places by distance and by test are the writer's own examples.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "3",
+          "why": "The third paragraph says in so many words that a draw is not a perfect way; perfect goes past what the writer claims.",
+          "fault": "too strong"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 3,
+      "subject": "teaching children to write by hand",
+      "passage": "Few school subjects look as ripe for retirement as handwriting. Adults now type, tap or dictate most of what they write, and the case for dropping the lessons follows quickly: why spend hours of a crowded school week on a skill that working life has all but left behind?\nThere is something in this. Much of what once passed for teaching handwriting was drill in ornament: rows of looped capitals copied until they matched the model, as if the point of writing were to be admired. Few would mourn those hours, and a school that still spends them could spend them better.\nBut the case mistakes what is left when the ornament is gone. The hand is slow; it falls far behind a speaker, and further behind than a keyboard does. That slowness is not only a cost. A child taking notes by hand cannot set down everything said, and so must decide, as the lesson goes on, what is worth keeping and how to put it in fewer words. The deciding is a large part of the learning. What deserves to survive, then, is not penmanship but the slow hand as an instrument of thought, taught for what it makes a writer do rather than for how its letters look.",
+      "question": "Which of the following best describes how the passage is built?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "A proposal is set out, part of the case behind it is granted, and the rest is answered with a reason to keep the practice in another form."
+        },
+        {
+          "id": "2",
+          "text": "A proposal is set out, part of the case behind it is granted, and the passage ends by calling for the old practice to be brought back just as it once was."
+        },
+        {
+          "id": "3",
+          "text": "A practice is described, evidence from classrooms is given against it, and a new way of teaching it is put forward."
+        },
+        {
+          "id": "4",
+          "text": "Two views of a practice are set side by side, and the reader is left to choose between them."
+        }
+      ],
+      "answer": "1",
+      "steps": [
+        "Name the role of each part (claim, example or evidence, objection, concession, answer, conclusion), using the signal words that mark the moves. Paragraph 1: a proposal, drop handwriting, and the case for it. Paragraph 2, marked by 'There is something in this': a concession, the drill in ornament was wasted. Paragraph 3, marked by 'But': the answer, the slowness of the hand makes a writer choose; and, marked by 'then', the conclusion, keep the slow hand as a tool of thought, not penmanship.",
+        "Answer from that map: find on it the part the stem asks about. The stem asks how the whole is built: the map from the proposal to the conclusion, in order.",
+        "Choice 1: hold it against the map. It matches the map move for move: the proposal, the concession, the answer after 'But', and a conclusion that keeps handwriting in another form.",
+        "Choice 2: hold it against the map. Its first two moves match the map, but not its end: after 'then', the writer keeps the slow hand and lets the ornament go, not the old practice as it was. This is the close one.",
+        "Choice 3: hold it against the map. The passage offers a reason, not evidence from classrooms; no class or finding is reported.",
+        "Choice 4: hold it against the map. The writer takes a side: 'But' answers the proposal, and 'then' draws the writer's own conclusion. Nothing is left for the reader to choose.",
+        "Take the choice the map bears out. Choice 1. Choice 2 shares its first two moves; the 'then' of the last paragraph decides between them, for it keeps the hand and drops the ornament."
+      ],
+      "wrong": [
+        {
+          "choice": "2",
+          "why": "The close one: its first two moves are right, but the end is not. The conclusion keeps the slow hand and lets the drill in ornament go; it does not bring the old practice back as it was.",
+          "fault": "half right"
+        },
+        {
+          "choice": "3",
+          "why": "The writer argues from what slowness makes a child do; no evidence from classrooms is given.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "4",
+          "why": "The 'But' of the third paragraph answers the proposal and 'then' draws the writer's own conclusion; the passage takes a side, the reverse of leaving the choice open.",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "kind": "mistakes",
+      "read": {
+        "rule": "Every question whose first way uses S-map-argument (95), sorted by id; every eighth read, from the first: their css.json traps and solution.json wrong-choice lines only. One of the 12 showed no mistake that fits here: it asks what would make the argument fail, and its wrong choices fail that stem, not the map.",
+        "ids": [
+          "2017-s1-q01",
+          "2017-s1-q20",
+          "2018-s1-q24",
+          "2018-s2-q19",
+          "2019-s1-q16",
+          "2020-s2-q25",
+          "2021-s2-q13",
+          "2022-s1-q21",
+          "2023-s1-q10",
+          "2023-s3-q18",
+          "2024-s3-q14",
+          "2025-s1-q21"
+        ]
+      },
+      "items": [
+        {
+          "mistake": "Missing a turn: taking the view a passage sets up to answer for its own view, or reading a move the wrong way round, because a 'but', a 'yet' or a 'not' was passed over.",
+          "fault": "twist or reversal",
+          "seen_in": 7,
+          "ids": [
+            "2017-s1-q01",
+            "2018-s1-q24",
+            "2019-s1-q16",
+            "2020-s2-q25",
+            "2021-s2-q13",
+            "2022-s1-q21",
+            "2025-s1-q21"
+          ],
+          "shown_in": [
+            "example 1, choice 4",
+            "example 2, choice 1",
+            "example 3, choice 4",
+            "the try, choice 1"
+          ]
+        },
+        {
+          "mistake": "Giving a part a role the passage never gives it: evidence, a motive or a comparison that no line holds.",
+          "fault": "outside the text",
+          "seen_in": 5,
+          "ids": [
+            "2017-s1-q20",
+            "2020-s2-q25",
+            "2021-s2-q13",
+            "2023-s1-q10",
+            "2023-s3-q18"
+          ],
+          "shown_in": [
+            "example 1, choice 1",
+            "example 2, choice 2",
+            "example 3, choice 3",
+            "the try, choice 2"
+          ]
+        },
+        {
+          "mistake": "Asked what a part is there to do, keeping something true of the passage that is not that part's work: a detail of the example, how the example was chosen, or the point of a sentence nearby.",
+          "fault": "true but not what is asked",
+          "seen_in": 3,
+          "ids": [
+            "2019-s1-q16",
+            "2023-s1-q10",
+            "2023-s3-q18"
+          ],
+          "shown_in": [
+            "example 1, choice 3"
+          ]
+        },
+        {
+          "mistake": "Taking the work of one paragraph, or one field the idea is applied to, for what the whole passage does.",
+          "fault": "part for the whole",
+          "seen_in": 2,
+          "ids": [
+            "2017-s1-q20",
+            "2025-s1-q21"
+          ],
+          "shown_in": [
+            "the try, choice 4"
+          ]
+        },
+        {
+          "mistake": "Keeping a choice that says more of a part than the passage does: a hedged case made a rule, one belief made a set of them, a best-of-what-we-have made perfect.",
+          "fault": "too strong",
+          "seen_in": 2,
+          "ids": [
+            "2017-s1-q20",
+            "2025-s1-q21"
+          ],
+          "shown_in": [
+            "example 2, choice 3"
+          ]
+        },
+        {
+          "mistake": "Keeping a choice that fits one half of the map and not the other: one role of two, or the right first moves and the wrong end.",
+          "fault": "half right",
+          "seen_in": 1,
+          "ids": [
+            "2024-s3-q14"
+          ],
+          "shown_in": [
+            "example 3, choice 2"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "subject": "giving storms names",
+      "passage": "Weather services in many countries now give large storms personal names, drawn in turn from lists fixed before the season begins. The reason offered is practical. A name is easier to hear, remember and repeat than a set of coordinates or a number, and a warning that people can pass on by word of mouth travels further and faster than one they must look up.\nThe custom has its critics, and their worry is not idle. A name, they point out, does more than label: it lends a storm something like a character. A storm given a gentle, homely name may be pictured as gentler than it is, and those in its path may take its warnings less to heart.\nYet the worry, looked at closely, tells for the custom rather than against it. If a name can make people take a storm less seriously, then names plainly shape how people respond, and that is the very power the weather services hoped to use. A tool that can be misused is not thereby useless. What the critics have shown is not that storms should go unnamed but that their names deserve more care than a list in the order of the alphabet.",
+      "question": "What does the third paragraph do in the passage?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "It grants that the critics are right about gentle names, and proposes that storms go back to being known by numbers alone."
+        },
+        {
+          "id": "2",
+          "text": "It gives fresh evidence that storms with gentle names have done more harm than storms with harsh ones."
+        },
+        {
+          "id": "3",
+          "text": "It turns the critics' worry into support for the custom, and draws from it a lesson about choosing names."
+        },
+        {
+          "id": "4",
+          "text": "It advises that the names given to storms be chosen with more care than they are now."
+        }
+      ],
+      "kept_apart": {
+        "answer": "3",
+        "steps": [
+          "Name the role of each part (claim, example or evidence, objection, concession, answer, conclusion), using the signal words that mark the moves. Paragraph 1: the custom, and the reason given for it, names make warnings travel. Paragraph 2: the critics' objection, a gentle name may make a storm seem gentle; 'not idle' grants it some weight. Paragraph 3, marked by 'Yet': the writer's answer, the worry shows that names shape response, which is what the custom wants; then, marked by 'not that ... but that', the conclusion, names need more care.",
+          "Answer from that map: find on it the part the stem asks about. The stem asks about paragraph 3: on the map, the answer to the objection, and the conclusion drawn from it.",
+          "Choice 1: hold it against the map. It reads the objection as the writer's own view and skips the 'Yet' that opens the paragraph. The writer answers the critics and keeps the names; 'not that storms should go unnamed' rules out the numbers.",
+          "Choice 2: hold it against the map. The paragraph reasons from the critics' own worry; it reports no harm done by any storm, and no evidence of any kind.",
+          "Choice 3: hold it against the map. It matches the map: after 'Yet', the worry tells for the custom, and the paragraph ends with the lesson that names need care.",
+          "Choice 4: hold it against the map. This is the paragraph's last line only. It leaves out the paragraph's main move, the 'Yet' that turns the critics' worry into support for naming.",
+          "Take the choice the map bears out. Choice 3. The 'Yet' marks the paragraph as an answer, and the 'not that ... but that' of its end is the conclusion drawn from it."
+        ],
+        "wrong": [
+          {
+            "choice": "1",
+            "why": "The 'Yet' that opens the paragraph turns the worry into support for naming; 'not that storms should go unnamed' rules out a return to numbers. The choice gives the writer the critics' side.",
+            "fault": "twist or reversal"
+          },
+          {
+            "choice": "2",
+            "why": "The paragraph reasons from the critics' worry; it reports no harm done by any storm, and gives no evidence.",
+            "fault": "outside the text"
+          },
+          {
+            "choice": "4",
+            "why": "True of the paragraph's last line only; it leaves out the answer to the critics, the move that 'Yet' marks and the rest of the paragraph makes.",
+            "fault": "part for the whole"
+          }
+        ]
+      }
+    }
+  ]
+}
