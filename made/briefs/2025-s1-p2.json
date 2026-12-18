@@ -1,0 +1,171 @@
+{
+  "id": "2025-s1-p2",
+  "of": "passage",
+  "note": "0113",
+  "status": "draft",
+  "kind_of_writing": "a review of research in a social science, setting the findings of many studies on one question side by side",
+  "words": 509,
+  "paragraphs": 2,
+  "reading_weight": "dense: two very long paragraphs, cited studies with spans of years and figures, field terms, gaps where the text was cut; about ten hard words",
+  "tone": "neutral, reportorial",
+  "features": [
+    "two halves that take opposite sides of one question: the first gives the case for one answer, the second reports that most studies find the other; the text itself gives no verdict",
+    "the first half rests on three numbered reasons, each a different channel; studies cited with it find the gain holds for a time and turns later",
+    "the second reason is a mechanism of cause in a few lines, with a condition it needs; a question asks which arrangement fits that mechanism, and the third reason sits close by as a decoy",
+    "the third reason says one arrangement eases decisions and spread-out holding slows them; a wrong choice turns this round",
+    "near the end of the second half, an abstract process is glossed once in plain words; a question asks for its opposite, and two choices only carry labels for the opposite while their acts point the other way",
+    "the second half lists several channels for the other side; a summary choice says the text leaves out what it in fact names"
+  ],
+  "questions": [
+    {
+      "parent": "2025-s1-q06",
+      "kind": "main-idea",
+      "parent_doubt": "our first solve marked this not sure; the key holds the same answer. The right choice covers only one half of the text and is chosen because every other choice says something false; make the child's best summary plainly the best, true to the whole and with nothing added",
+      "skills": [
+        "S-judge-summary",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ],
+      "steps": [
+        "Map the two halves and the side each takes.",
+        "Ask of each choice whether it says only what the text says.",
+        "Strike each choice that adds a verdict, reverses a stance or says a topic is missing when it is there.",
+        "Choose the one left."
+      ],
+      "form": "four choices, each a one-sentence summary",
+      "asks": "the option that best sums up the text",
+      "right_answer": "names the three reasons of the first half and the time limit on the gain; it says nothing false, though it leaves the second half thin",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "picks up a contrast the text does draw, then turns it into a judgement the writer never makes",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "starts with two of the reasons rightly, then says the text overlooks matters it in fact discusses",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "lists the concerns of the second half accurately, so it seems to cover both halves, but it makes the writer argue for the side the text leans against",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s1-q07",
+      "kind": "meaning-in-context",
+      "skills": [
+        "S-apply-idea",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-question-stems"
+      ],
+      "steps": [
+        "Find how the text glosses the process.",
+        "Say its reverse in plain words.",
+        "Pick the case whose acts, not its labels, do that."
+      ],
+      "form": "four choices, each a one-sentence case from public life",
+      "asks": "which case comes nearest to the reverse of a process the text names",
+      "right_answer": "a case whose acts, not only its words, run plainly the other way from the text's gloss",
+      "traps": [
+        {
+          "parent_choice": "2",
+          "trap": "its acts run the same way as the process, but a voice in the case gives them a name for the reverse; the reader goes by the name, not the acts",
+          "fault": "a label taken for the thing"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the same move again, with a different name for the reverse pinned on acts that go the process's way",
+          "fault": "a label taken for the thing"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "ends on the plainest name for the reverse, as a stated aim, but the acts it lists work against that aim",
+          "fault": "a label taken for the thing"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s1-q08",
+      "kind": "purpose-of-part",
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ],
+      "steps": [
+        "Find the three reasons of the first half.",
+        "Note the limit the cited studies put on the gain.",
+        "Say what the three are there to show: a gain under some conditions, for a time.",
+        "Pick the choice that says that."
+      ],
+      "form": "four choices, each completing the stem",
+      "asks": "what the three-part case in the first half is there to show",
+      "right_answer": "the gain can come in the short run under three conditions, one for each reason, matched one to one",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "states the case with no limit of time or setting, as a hasty reader takes it; the studies limit it",
+          "fault": "too strong"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "borrows a term from the first reason, then adds a harm the text never names",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "uses the words of the third reason but turns its point round",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s1-q09",
+      "kind": "inference",
+      "skills": [
+        "S-apply-idea",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ],
+      "steps": [
+        "Say the condition the named reason needs.",
+        "Find the design that does that.",
+        "Choose it."
+      ],
+      "form": "four choices, each a short phrase naming a design",
+      "asks": "which design fits one named reason of the first half",
+      "right_answer": "the one arrangement that meets the reason's condition, the very thing the reason says makes it work",
+      "traps": [
+        {
+          "parent_choice": "2",
+          "trap": "produces the outcome the question seems to want, but without the condition the reason needs",
+          "fault": "half right"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "a fair-sounding aim, but it rests on the very thing the reason says fails",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "true to the text, but it is the next reason, not the one named",
+          "fault": "true but not what is asked"
+        }
+      ]
+    }
+  ]
+}
