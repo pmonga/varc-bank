@@ -25,6 +25,14 @@
  * sets the readings side by side: for each question, the made answer and each blind's answer and sure, from the compares; writes
  * checks/made/readers.json for blinds 1,2, or checks/made/readers-<n>-<m>.json for any other set (note 0110), with the totals (all
  * agree and every blind sure; any that part; any not sure). See readersMade.
+ *
+ *   --draft, on all three modes (note 0142): the sheet of the draft units only. A set is on it when its passage's status is "draft", a
+ * standing-alone question when its metadata's is; its labels run from 1 (set 1, set 2, then alone 1, ...) by the same order rule, over
+ * the draft units only. --compare --draft ties the labels by the draft sheet's walk and writes "sheet": "draft" in compare-<n>.json;
+ * without --draft a compare writes "sheet": "all" (a compare with no sheet field, written before 0142, is read as "all"). --readers
+ * --draft needs each compare to be of the draft sheet, its items the draft sheet's now; a compare of the other sheet fails, by file
+ * and number. Without --draft every mode works as before. check-made.ts rule 8 reads a question's readings by id from every compare,
+ * of either sheet.
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -52,26 +60,39 @@ export const compareFileOf = (n: string): string => `compare-${n}.json`;
 /** One step of the walk of the sheet: a set's passage, or a question with its label and its made id. */
 type Step = { set: number; passage: any } | { label: string; id: string; question: any };
 
-/** The walk the sheet is printed from: every made set (its passage, then its questions), then every standing-alone question. */
-function walk(rootIn: string): Step[] {
+/** The two sheets (note 0142): of every made unit, or of the draft units only. */
+export type Sheet = "all" | "draft";
+export const sheetOf = (draft: boolean): Sheet => (draft ? "draft" : "all");
+const isDraft = (v: any): boolean => v?.status === "draft";
+
+/**
+ * The walk the sheet is printed from: every made set (its passage, then its questions), then every standing-alone question; with draft
+ * (note 0142), only the sets whose passage is "draft" and the standing-alone questions whose metadata is "draft", numbered from 1.
+ */
+function walk(rootIn: string, draft = false): Step[] {
   const root = resolve(rootIn);
   const pRoot = join(root, MADE_DIR, "passages"), qRoot = join(root, MADE_DIR, "questions");
   if (!existsSync(join(root, MADE_DIR))) throw new Error(`${MADE_DIR}/ is not there`);
   const out: Step[] = [];
   const tied = new Set<string>();
-  dirs(pRoot).forEach((pid, i) => {
+  let s = 0;
+  for (const pid of dirs(pRoot)) {
     const p = read(join(pRoot, pid, "passage.json"));
-    out.push({ set: i + 1, passage: p });
-    (Array.isArray(p?.questions) ? p.questions : []).forEach((qid: string, j: number) => {
-      tied.add(qid);
-      out.push({ label: `set ${i + 1}, question ${j + 1}`, id: qid, question: read(join(qRoot, qid, "question.json")) });
+    const qs: string[] = Array.isArray(p?.questions) ? p.questions : [];
+    for (const qid of qs) tied.add(qid);
+    if (draft && !isDraft(p)) continue;
+    s++;
+    out.push({ set: s, passage: p });
+    qs.forEach((qid: string, j: number) => {
+      out.push({ label: `set ${s}, question ${j + 1}`, id: qid, question: read(join(qRoot, qid, "question.json")) });
     });
-  });
+  }
   let n = 0;
   for (const qid of dirs(qRoot)) {
     if (tied.has(qid)) continue;
     const q = read(join(qRoot, qid, "question.json"));
     if (q?.passage) continue;
+    if (draft && !isDraft(read(join(qRoot, qid, "metadata.json")))) continue;
     n++;
     out.push({ label: `alone ${n}`, id: qid, question: q });
   }
@@ -86,10 +107,10 @@ function questionLines(q: any, label: string): string[] {
   return out;
 }
 
-/** The sheet: every made set (its passage, then its questions), then every standing-alone question. */
-export function madeSheet(rootIn: string): string {
+/** The sheet: every made set (its passage, then its questions), then every standing-alone question; with draft, the draft units only. */
+export function madeSheet(rootIn: string, draft = false): string {
   const out: string[] = [];
-  for (const s of walk(rootIn)) {
+  for (const s of walk(rootIn, draft)) {
     if ("set" in s) out.push(`=== set ${s.set} ===`, "", str(s.passage?.text), "");
     else if (s.label.startsWith("alone ")) out.push(`=== ${s.label} ===`, "", ...questionLines(s.question, s.label));
     else out.push(...questionLines(s.question, s.label));
@@ -98,8 +119,8 @@ export function madeSheet(rootIn: string): string {
 }
 
 /** Each label of the sheet with its made question's id, in the sheet's order: from the walk that prints the sheet. */
-export function sheetItems(rootIn: string): { label: string; id: string }[] {
-  return walk(rootIn).flatMap((s) => ("label" in s ? [{ label: s.label, id: s.id }] : []));
+export function sheetItems(rootIn: string, draft = false): { label: string; id: string }[] {
+  return walk(rootIn, draft).flatMap((s) => ("label" in s ? [{ label: s.label, id: s.id }] : []));
 }
 
 export interface MadeCompareRow { item: string; id: string; made_answer: unknown; blind_answer: string; agree: boolean; blind_sure: string }
@@ -120,7 +141,7 @@ function bannedShingles(root: string): Set<string> {
 }
 
 /** The compare of the made answers with the blind answers of checks/made/blind-<n>.json; writes checks/made/compare-<n>.json. */
-export function compareMade(rootIn: string, blind: string, noteNumber: string): MadeCompareResult {
+export function compareMade(rootIn: string, blind: string, noteNumber: string, draft = false): MadeCompareResult {
   if (!/^\d{4}$/.test(noteNumber ?? "")) return { code: 1, problems: ["give --note <NNNN>: the bank's note that runs the compare, four digits"], rows: [] };
   if (!/^\d+$/.test(blind ?? "")) return { code: 1, problems: ["give --blind <n>: the number of the blind session"], rows: [] };
   const root = resolve(rootIn);
@@ -131,7 +152,7 @@ export function compareMade(rootIn: string, blind: string, noteNumber: string): 
   try { list = read(path); } catch { return { code: 1, problems: [`${at} is not JSON`], rows: [] }; }
   if (!Array.isArray(list)) return { code: 1, problems: [`${at} is not a list`], rows: [] };
   let items: { label: string; id: string }[];
-  try { items = sheetItems(root); } catch (e) { return { code: 1, problems: [e instanceof Error ? e.message : String(e)], rows: [] }; }
+  try { items = sheetItems(root, draft); } catch (e) { return { code: 1, problems: [e instanceof Error ? e.message : String(e)], rows: [] }; }
   const labels = new Set(items.map((x) => x.label));
   const problems: string[] = [];
   const answers = new Map<string, { answer: string; sure: string }>();
@@ -164,7 +185,7 @@ export function compareMade(rootIn: string, blind: string, noteNumber: string): 
   if (problems.length) return { code: 1, problems, rows };
   const totals = { items: rows.length, agree: rows.filter((r) => r.agree).length, differ: rows.filter((r) => !r.agree).length, not_sure: rows.filter((r) => r.blind_sure !== "sure").length };
   mkdirSync(join(root, MADE_CHECKS_DIR), { recursive: true });
-  writeFileSync(join(root, MADE_CHECKS_DIR, compareFileOf(blind)), JSON.stringify({ note: noteNumber, blind: Number(blind), items: rows, totals }, null, 2) + "\n");
+  writeFileSync(join(root, MADE_CHECKS_DIR, compareFileOf(blind)), JSON.stringify({ note: noteNumber, blind: Number(blind), sheet: sheetOf(draft), items: rows, totals }, null, 2) + "\n");
   return { code: 0, problems, rows };
 }
 
@@ -179,15 +200,16 @@ export interface MadeReadersResult { code: 0 | 1; problems: string[]; rows: Made
  * from checks/made/compare-<n>.json of each blind given; writes checks/made/readers.json for blinds 1,2, and readers-<n>-<m>.json for
  * any other set (readersFileOf, note 0110). Each compare must tie the sheet's labels to
  * the same ids, in the sheet's order, with the made answer the record gives now and the answer and sure its blind file gives now. It
- * changes no made file and no blind file. It ends with 1, and writes nothing, on any fault.
+ * changes no made file and no blind file. It ends with 1, and writes nothing, on any fault. With draft (note 0142), the sheet is the
+ * draft sheet, and each compare must be of it ("sheet": "draft"); without, each must be of the whole sheet ("all", or no field).
  */
-export function readersMade(rootIn: string, blinds: string[], noteNumber: string): MadeReadersResult {
+export function readersMade(rootIn: string, blinds: string[], noteNumber: string, draft = false): MadeReadersResult {
   if (!/^\d{4}$/.test(noteNumber ?? "")) return { code: 1, problems: ["give --note <NNNN>: the bank's note that runs the side by side, four digits"], rows: [] };
   if (!Array.isArray(blinds) || blinds.length < 2 || blinds.some((b) => !/^\d+$/.test(b)) || new Set(blinds).size !== blinds.length)
     return { code: 1, problems: ["give --blinds <n>,<m>: two or more blind sessions, numbers, each once"], rows: [] };
   const root = resolve(rootIn);
   let items: { label: string; id: string }[];
-  try { items = sheetItems(root); } catch (e) { return { code: 1, problems: [e instanceof Error ? e.message : String(e)], rows: [] }; }
+  try { items = sheetItems(root, draft); } catch (e) { return { code: 1, problems: [e instanceof Error ? e.message : String(e)], rows: [] }; }
   const problems: string[] = [];
   const made = new Map<string, string>();
   for (const x of items) {
@@ -205,6 +227,8 @@ export function readersMade(rootIn: string, blinds: string[], noteNumber: string
     try { bl = read(join(root, MADE_CHECKS_DIR, blindFileOf(b))); } catch { problems.push(`${atB} is not there or not JSON`); continue; }
     const rows: any[] = Array.isArray(c?.items) ? c.items : [];
     if (c?.blind !== Number(b)) problems.push(`${at}: its blind is not ${b}`);
+    const of: unknown = c?.sheet ?? "all";
+    if (of !== sheetOf(draft)) { problems.push(`${at}: it is a compare of the "${String(of)}" sheet, not of the "${sheetOf(draft)}" sheet`); continue; }
     if (rows.length !== items.length || rows.some((r, i) => r?.item !== items[i].label || r?.id !== items[i].id)) { problems.push(`${at}: its items are not the sheet's, in the sheet's order`); continue; }
     const given = new Map<string, any>((Array.isArray(bl) ? bl : []).map((e: any) => [e?.item, e]));
     rows.forEach((r) => {
@@ -229,10 +253,10 @@ export function readersMade(rootIn: string, blinds: string[], noteNumber: string
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const { values } = parseArgs({ options: { root: { type: "string", default: "." }, compare: { type: "boolean", default: false }, blind: { type: "string" }, note: { type: "string" }, readers: { type: "boolean", default: false }, blinds: { type: "string" } } });
+  const { values } = parseArgs({ options: { root: { type: "string", default: "." }, compare: { type: "boolean", default: false }, blind: { type: "string" }, note: { type: "string" }, readers: { type: "boolean", default: false }, blinds: { type: "string" }, draft: { type: "boolean", default: false } } });
   if (values.readers) {
     const given = (values.blinds ?? "").split(",").filter(Boolean);
-    const r = readersMade(values.root!, given, values.note ?? "");
+    const r = readersMade(values.root!, given, values.note ?? "", values.draft);
     for (const p of r.problems) console.log(p);
     if (!r.code) {
       const x = read(join(resolve(values.root!), MADE_CHECKS_DIR, readersFileOf(given)));
@@ -243,7 +267,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     process.exit(r.code);
   }
   if (values.compare) {
-    const r = compareMade(values.root!, values.blind ?? "", values.note ?? "");
+    const r = compareMade(values.root!, values.blind ?? "", values.note ?? "", values.draft);
     for (const p of r.problems) console.log(p);
     if (!r.code) {
       const c = read(join(resolve(values.root!), MADE_CHECKS_DIR, compareFileOf(values.blind!)));
@@ -253,6 +277,6 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     }
     process.exit(r.code);
   }
-  try { process.stdout.write(madeSheet(values.root!)); }
+  try { process.stdout.write(madeSheet(values.root!, values.draft)); }
   catch (e) { console.log(e instanceof Error ? e.message : String(e)); process.exit(1); }
 }
