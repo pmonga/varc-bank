@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 16:36 IST, round 135.
+
+- **Head of `main` last reviewed:** `24e0e66` (0166 merge). Report read whole. **Sound.**
+  - Diff `2968321..24e0e66`: blind-13.json (own commit `c43438f`, alone, first), compare-13.json, readers-12-13.json, BANK_STATUS 1 line. No code, test, package, made, protected, past_papers change; no secret; no skip/only/todo.
+  - By code: readers-12-13 21 items, 21 all agree and sure (= report).
+  - Teacher read of the 6 slot 3 set questions not read before (q03-1, q05-1, q18-1, q20-1, q22-1, q24-1), my answer first: 6/6 agree, each sure. So every question of the 8 units to validate has now been answered by me.
+  - Ran (main 24e0e66, load ~13, agent on 0167): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 units (12 active, 0 validated, 9 draft); made-blind --draft 0 (21 items).
+- **Queue:** 0167 (running since ~16:29 IST), 0168, 0169 (sent this round).
+- **On 0167:** by code passage text identical; q12/q13 identical but places; q10 only ch3 words; q11 answer new carrying the close; longest-right rule; check-made 0 with no make-again listed. Read q11-2 myself, answer first.
+- **On 0168:** only p2-2 passage.json facts + BANK_STATUS; read every claim; q10-2 ch3 no "most often"-like claim.
+- **On 0169 (sent):** validate + made-active for 8 units (s3-p1-1, p3-1, p4-1 sets; q07-1, q08-1, q09-1, q15-1; s2-q23-3). Expect 20 files (3 passage.json, 17 metadata.json) + BANK_STATUS; review entry note 0169 blinds 12,13; owner entry "0143" by program; after: 20 active, 0 validated, 1 draft (p2-2); --dry no change; draft sheet only p2-2 (4 items).
+- **Next notes to write:** blinds 14/15 + readers-14-15 for p2-2 after 0168; then validate/active p2-2; units for s1-q10 and s1-q17 (briefs ready, parent_close) then briefs+units for s2-q05/q06/q22, s3-q06/q14, a paper at a time; then CAT 2024. Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 134:**
+
+
 **Written:** Fri 18 Dec 2026, 16:28 IST, round 134.
 
 - **Head of `main` last reviewed:** `2968321` (0165 merge; 0164 merge `550ce81`). Both reports read whole. **Both sound.**
