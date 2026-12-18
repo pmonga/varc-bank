@@ -51,5 +51,49 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0162",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Great climbing expeditions of the early and mid twentieth century used hundreds of porters and tons of stores.",
+        "mark": "true",
+        "why": "The large national expeditions to the Himalaya hired hundreds of porters and carried many tons; the republic and its peaks are invented.",
+        "done": "kept"
+      },
+      {
+        "claim": "Such expeditions carried tinned food and lashed ladders across crevasses.",
+        "mark": "true",
+        "why": "Tinned food was the staple of expedition stores, and ladders bridge crevasses on icefalls to this day.",
+        "done": "kept"
+      },
+      {
+        "claim": "Most deaths on high-mountain expeditions come from avalanches and falls.",
+        "mark": "true",
+        "why": "Avalanches and falls are the leading causes of death in high mountaineering; altitude illness and cold follow.",
+        "done": "kept"
+      },
+      {
+        "claim": "Rope, tins and ladders left by expeditions stay on glaciers for many years.",
+        "mark": "true",
+        "why": "Expedition waste on high glaciers lasts for decades, as the litter on the most climbed peaks shows.",
+        "done": "kept"
+      },
+      {
+        "claim": "Permits to climb high peaks are dear.",
+        "mark": "true",
+        "why": "Where such permits are sold, as for the highest peaks, they cost a great deal; said here of the invented republic, true of the real practice.",
+        "done": "kept"
+      },
+      {
+        "claim": "'Avatar' can mean an embodiment or manifestation of an idea (also q23's choice 1).",
+        "mark": "true",
+        "why": "The sense given by the dictionaries, beside the first, religious sense of a god's coming in bodily form.",
+        "done": "kept"
+      }
+    ]
+  }
 }
