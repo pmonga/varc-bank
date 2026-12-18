@@ -1,0 +1,38 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "Read the model, then the name given to it",
+      "steps": [
+        "Find the paragraph that sets out the model: a person's stage of life comes first and settles the great choices.",
+        "Find the next paragraph's contrast of the timetable person with villagers who choose for other reasons.",
+        "Choose the choice that names one whose stage of life, in its fixed order, settles each choice."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "the kettles, bicycles and deans are where Quarrender carried the life table beyond his field; they are not the ground on which the model person chooses"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the passage says nothing of the figure's regard for others; it speaks only of stages of life settling choices"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "borrowing from other fields is the mark of Quarrender's successors in the second paragraph, the opposite of the closed old model the term names"
+    }
+  ],
+  "check": "the third paragraph says the model's person is moved through fixed stages by the calendar, the stage settling each great choice; the fourth names this figure the timetable person, arriving at each stage on time and in order; only the chosen line says this; the others add a want of care for others, give the borrowers' mark, or move Quarrender's outside uses onto the figure",
+  "sure": "sure",
+  "doubt": null
+}
