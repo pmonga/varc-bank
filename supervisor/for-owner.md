@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 12:27 IST. The welded-sculpture and ghost-plant sets are made again (0127), and their fact lists written (0128). Checked: sound.** All checks pass (456 tests).
+  - Passages kept word for word, and 6 of 8 questions too (checked by code). The two doubted questions are new; their doubted choices are gone.
+  - I answered all 8 from the blind sheet before reading the records: 8 of 8 agree, all sure.
+  - Fact lists: welded-sculpture set, 16 claims, all true. Ghost-plant set, 30 claims, 28 true, 2 doubted: two lines on the stem's small scales (that they serve no use; that the plant cannot help building them). One question rests on them, so the set is made again, not mended (Decided, 12:27).
+  - **0131 sent:** the ghost-plant set made again: those two lines said with care, that one question new, the rest kept. **0132 sent:** its fact list. Two blind readings after.
+  - Queue: 0129 (running), 0130 (blind reading 7), 0131, 0132.
+
 - **18 Dec 2026, 12:20 IST. "Validated" now set by rule and tested by code (0125), and fact lists of the school-year and solar-storm sets (0126). Checked: sound.** All checks pass (456 tests, up from 445).
   - 0125: the check now lets a made unit be "validated" only by my rule of 12:02. It found the 5 units I expected (1 set of 4 questions, 4 standalone). They are still never shown to a student. 11 new tests, each failing first.
   - 0126: school-year set, 15 claims, all true. Solar-storm set, 28 claims; one passage word cut ("surface"; a flare starts just above it); 3 doubted claims, all in the choices of one assumption question.
@@ -440,6 +447,9 @@ Nothing.
 Also open, asked by the planning chat: whether past VARC questions are held for a section of their own.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 12:27 IST. The ghost-plant set is made again around its two doubted lines,** not mended: the two lines written to claim only what a careful writer could stand behind (the scales seem to do little; the plant's way of building a shoot may be why it keeps them), the one question on them written afresh, the rest kept word for word.
+  - Why: the fact list (0128) doubted both lines, and a question rests on them. The rule (yours, 18 Dec) is that such a unit is made again, with a new fact list and two new blind readings.
 
 - **18 Dec 2026, 12:20 IST. The choices of an assumption question are not put on the fact list,** unless one states a general claim of the world or a named fact.
   - Why: the agent asked (0126). They are suppositions to be weighed ("what must the argument take for granted?"), about the passage's own pictured case; nothing in them is said to be true. Follows the 12:10 rule below.

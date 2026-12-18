@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 12:28 IST, round 108.
+
+- **Head of `main` last reviewed:** `ad6f9ec` (0128; 0127 `a39b240`). **Sound.** Both reports read whole.
+  - Diff from `7f78e3d`: old sets p3-1, s2-p1-3 out (own commit `5574b0e` first), p3-2, s2-p1-4 in, RULES.md 1 line (0127 ruling), facts of both (only key `facts` changed in 0128, by code), BANK_STATUS 2 lines (counts only). No package, protected, code, test, checks/, past_papers change. No .skip/.only/.todo; no secret; no answer in commits.
+  - By code (~/scratch-varc/r108/same.py, same2.py): both passages same as old (only id, note, questions, facts differ). q12, q14, q15, s2-q02..04: stem + 4 choices same. q13-2: stem + 4 choices new. s2-q01-4: stem new, 3 of 4 choices kept, 1 new.
+  - My blind answers from the sheet (~/scratch-varc/r108/sheet.txt, sets 3 and 5) first: 3,2,2,4 / 1,1,3,2. All 8 equal the report's table, all sure.
+  - Facts read whole myself (16 + 30): true ones true by my knowledge (Gabo 1920 manifesto, Moore truth to material, Indian pipe blackens, heath family). I agree with the 2 doubted (scales "built for nothing", "cannot be helped").
+  - Ran (main ad6f9ec, load ~1.6, agent on 0129): types 0; npm test 456 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Queue:** 0129 (running since ~12:24 IST), 0130, 0131 (sent), 0132 (sent). Agent not idle.
+- **On 0129 / 0130:** as round 107 below. Note 0130's blind 7 still reads s2-p1-4 (to be replaced by 0131): those 4 items are wasted; fine.
+- **On 0131 (sent):** s2-p1-4 -> s2-p1-5 (s2-q01-05-5); stops if no 0130 line; passage word for word except the 2 doubted sentences of para 4 (hedged); q02-5 afresh; q01, q03, q04 kept word for word (stop if one rests on the doubted lines); no RULES change; no facts; checks/made not opened. Check: passage diff by code only 2 sentences; my blind answer to q02-5 first; the new lines claim nothing doubtful.
+- **On 0132 (sent):** fact list of s2-p1-5, fresh session. Read every not-true claim and the 2 new lines myself.
+- **Decided this round (the owner's to overrule):** s2-p1-4 made again around its two doubted lines (0128's ask). for-owner Decided 12:27.
+- **Next notes to write:** blind 8 + readers-7-8 (`--readers --blinds 7,8`) after 0132 is queued/started (s2-p1-5 then gets its first blind in 8; it needs a 9th, or blind 9 of the whole sheet). Then validation run by 0125's rule (expect p2-2, p4-2, p3-2 if blinds 7/8 sure). Then the small gap-longest mend. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
+- **Findings, person list, open with owner:** as round 93 below (unchanged).
+
+## Earlier rounds
+
+- **Round 107:**
+
 **Written:** Fri 18 Dec 2026, 12:21 IST, round 107.
 
 - **Head of `main` last reviewed:** `7f78e3d` (0126; 0125 `14cbb2a`). **Sound.** Both reports read whole.
@@ -15,8 +35,6 @@
 - **Decided this round (the owner's to overrule):** assumption-question choices are not on the fact list unless one states a general claim or a named fact (0126's ask). for-owner Decided 12:20.
 - **Next notes to write:** blind 8 + readers-7-8 (`--readers --blinds 7,8`) after 0130 (write when 0130 starts). Then validation run by 0125's rule (the check finds who passes; expect p2-2, p4-2, p3-2, s2-p1-4 if blinds 7/8 sure). Then the small gap-longest mend. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
 - **Findings, person list, open with owner:** as round 93 below (unchanged).
-
-## Earlier rounds
 
 - **Round 106:**
 

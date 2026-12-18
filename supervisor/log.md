@@ -1211,3 +1211,15 @@ One short entry for each round, newest last.
 - Decided, the owner's to overrule: the choices of an assumption question are not on the fact list unless one states a general claim of the world or a named fact (0126's ask).
 - for-owner: Taken in 12:20; Decided 12:20.
 - Queue: 0127 (running), 0128, 0129, 0130.
+
+## Round 108, Fri 18 Dec 2026, 12:25–12:29 IST
+
+- New: 0127's and 0128's reports (read whole); merged `a39b240`, `ad6f9ec`. No new owner entry. Agent on 0129; 0130 queued.
+- **Sent 0131** (`made-2025-s2-p1-4` made again as `-5`: the two doubted lines of its fourth paragraph said with care, q02 written afresh, the rest word for word; stops if 0130 is not on main) **and 0132** (its fact list, fresh session).
+- **Reviewed `7f78e3d..ad6f9ec` (0127, 0128). Sound.** Old sets out in their own commit first; new sets in; RULES.md 1 line (as asked); fact lists only (by code); BANK_STATUS 2 lines (counts only). Nothing protected; no code, test, package, checks/ or past_papers change. No secret; no answer in commits.
+- By code: both passages word for word; 6 questions kept whole; q13-2 new stem and choices; s2-q01-4 new stem, 1 choice new. Matches the report.
+- My blind answers to the 8 from the sheet, first: all 8 equal the records, all sure. Fact lists read whole: sound; I share the 2 doubts.
+- Ran in my copy (main `ad6f9ec`, load ~1.6): types 0; npm test 456 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- Decided, the owner's to overrule: the ghost-plant set is made again around its two doubted lines, not mended.
+- for-owner: Taken in 12:27; Decided 12:27.
+- Queue: 0129 (running), 0130, 0131, 0132.
