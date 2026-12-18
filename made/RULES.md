@@ -39,6 +39,8 @@ The notes themselves are not in this repo. Lines from a note are taken from what
 - Before a doubted claim is changed, look at what the questions rest on. If the change would touch a sentence a question rests on, or a word a choice turns on, the text is left, the claim keeps its mark, and the unit is listed for the supervisor. A question is never mended by a fact change; it is made again. (note 0111)
 - The maker is not the fresh session: a new unit is made first, and its list is written by another session before its blind readings. (note 0111, decided by the supervisor)
 - `check-made.ts` fails a list not of its shape, a claim marked not sure or false and kept, and a `"validated"` or `"active"` unit with no list; it prints the draft units with no list yet. (note 0111; `check-made.ts` 13)
+- The fact rule covers wrong choices too. A wrong choice may say what the passage does not say; it may not state a false or doubtful thing of the real world as true where that is not the reason it is wrong, because a student reads it and may keep it. Such a claim goes on the unit's list. (the supervisor, note 0115; the owner's to overrule)
+- A doubted claim of a `"draft"` unit, where the text is left as it is, is marked `done` `"make again"`, never `"kept"`: the unit is made again in a later note, not mended. A claim marked true is never `"make again"`. Nothing `"validated"` or `"active"` holds a claim to be made again; `check-made.ts` fails one there, and prints the draft units that hold one. (the supervisor, note 0115; the owner's rule of 18 Dec for the second half; `check-made.ts` 13)
 
 ## The answer and the choices
 
@@ -69,10 +71,10 @@ The notes themselves are not in this repo. Lines from a note are taken from what
 - `"draft"`, then `"validated"` (the checks by code, the blind answer, the supervisor's read), then `"active"` (shown to a student), which needs a further word. (design copy)
 - Nothing is `"validated"` without the planning chat's or the supervisor's gate, and nothing `"active"` without the owner's word. (note 0111) Today `check-made.ts` fails any status but `"draft"`. (note 0095; `check-made.ts` 8)
 
-## Where the sources differ (not settled here)
+## Where the sources differed, and how each is settled
 
-- **How many blind readings.** The design copy: "a fresh session answers it blind". Notes 0095 and 0105: two blind sessions, set side by side.
-- **When the fact list is written.** The design copy: before the unit is "validated". Note 0111 (the supervisor): after the unit is made and before its blind readings.
-- **What the fact rule covers.** The design copy: a made passage. Note 0111 (the supervisor): also a standing-alone question's text, and a choice that states a fact as true.
-- **Who gates "validated".** The design copy: the checks by code, the blind answer and the supervisor's read. Note 0111: the planning chat's or the supervisor's gate.
-- **A doubted claim a question rests on.** Note 0111, rule 4: leave the text, keep the claim's mark, list the unit for the supervisor. Note 0111, rule 6: the check fails a claim marked not sure or false and kept. The two cannot both pass: a unit with such a claim fails the check until it is made again.
+- **How many blind readings.** Two fresh sessions, each blind, set side by side. (the planning chat's entry of 18 Dec, 7 am: "each answered blind by two fresh sessions"; notes 0095, 0105) The design copy says "a fresh session answers it blind"; the design copy is not changed.
+- **When the fact list is written.** By a fresh session, after the unit is made and before its blind readings; and in any case before "validated". (the owner's rule of 18 Dec, before validated; the supervisor, note 0111, before the blind readings)
+- **What the fact rule covers.** Made passages; standing-alone paragraphs and sentences; and choices, right and wrong. (the owner's rule of 18 Dec, passages; the supervisor, notes 0111 and 0115, the rest; the owner's to overrule)
+- **Who gates "validated".** For a new kind of work, the planning chat reads a sample first; after that, the supervisor's read is the gate. Nothing "active" without the owner's word. (the planning chat's entries of 18 Dec, 7 am and 10 am)
+- **A doubted claim a question rests on.** Note 0111's rule 4 (leave the text, keep the mark) and its rule 6 (the check fails a doubted claim kept) could not both pass. Settled by note 0115: the text is left, the claim keeps its mark and is marked `"make again"`, and the unit is made again in a later note; the check passes it on a draft unit only. (the supervisor, note 0115)
