@@ -1,0 +1,36 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "What the practice proves",
+      "steps": [
+        "Find the worn tracks in the third paragraph.",
+        "Note what they are given as proof of.",
+        "Choose the choice that names that aim."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "this tells where and how the tracks are made, not why the walkers make them"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the paving is a point the passage adds after the practice; it is not the walkers' reason for it"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the passage says the purposeful walkers judged this beyond anyone and gave it up; the tracks prove the other aim, mastering routes"
+    }
+  ],
+  "check": "the third paragraph says the walkers turned to mastering the city's routes and that the proof of that mastery is the worn tracks; only the chosen line names that aim; the others tell how, give the added point, or give the aim the walkers gave up",
+  "sure": "sure",
+  "doubt": null
+}

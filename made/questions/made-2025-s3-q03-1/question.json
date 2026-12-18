@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q03-1",
+  "answer_form": "choice",
+  "text": "According to the passage, what is the chief difference between the two powers of attention a walker may bring to a city?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The walker with somewhere to be leans almost wholly on the aiming power and lets the other slacken."
+    },
+    {
+      "id": "2",
+      "text": "The aiming power answers to the city's network of routes, while the drifting power is the older and gentler of the two."
+    },
+    {
+      "id": "3",
+      "text": "The aiming power cuts across corners by the quickest lines, while the drifting power keeps to the planners' paths."
+    },
+    {
+      "id": "4",
+      "text": "The aiming power answers to the city's network of routes, the drifting power to its surfaces and encounters."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s3-p1-1"
+}

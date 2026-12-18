@@ -1,0 +1,42 @@
+{
+  "asks": "the chief difference between the two powers of attention, as the passage draws it",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "the aiming power answers to the city's routes, the drifting power to its surfaces and encounters"
+  },
+  "entry_point": "the words 'The first answers to ... the second answers to' in the second paragraph",
+  "ways": [
+    "Keep both pairs"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "it opens with a pairing the passage does make",
+      "parent_choice": "1",
+      "fault": "half right"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "the passage says it almost in these words",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "its words are the passage's own, from the account of the worn tracks",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the second paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near: its first half is right, its second is not the passage's"
+    }
+  }
+}

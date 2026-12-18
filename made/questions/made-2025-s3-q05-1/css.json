@@ -1,0 +1,42 @@
+{
+  "asks": "the one fact, of four, that would not weaken the passage's account of the stroll",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "the stroll is not governed by calculation: it keeps no fixed order, it is woven into the rest of life, and its frame is loose"
+  },
+  "entry_point": "the EXCEPT of the stem, then the three marks of the fourth paragraph",
+  "ways": [
+    "Test each fact against the marks"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "it sounds like a harmless detail of when people walk",
+      "parent_choice": "1",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "many walkers do have a usual round, so it sounds ordinary",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "planning sounds neutral, a matter of habit",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "the fourth paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near: it reads as a detail of timing unless the mark of being woven into life is held in mind"
+    }
+  }
+}

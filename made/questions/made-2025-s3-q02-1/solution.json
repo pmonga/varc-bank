@@ -1,0 +1,39 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Find the cause the first paragraph gives",
+      "steps": [
+        "Find the first paragraph's account of how the stroll works.",
+        "Note what it says: the lines that sort a day grow faint, so kinds of activity shade into each other, and mood is bound to matter.",
+        "Pick the choice that names that free crossing between kinds of activity.",
+        "Choose it."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-context-clues"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "this is the mark of the walker with somewhere to be, whose attention aims at what lies ahead; the passage sets the stroll against it"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the passage says plainly that strolling is not lawless: it keeps its own decorum, a pace, a gaze, a readiness to yield the way"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the passage writes of the stroll with respect and never calls it a failing; the blurring is how the stroll works, not a lack in it"
+    }
+  ],
+  "check": "the sentence about the errand begins 'This is why', pointing back to the lines that sort a day growing faint; the chosen line says that in other words; the others give the other walker's mark, deny the decorum the passage keeps, or pass a judgement the passage never makes",
+  "sure": "sure",
+  "doubt": null
+}
