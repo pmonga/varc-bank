@@ -1,5 +1,20 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 19:20 IST, round 154.
+
+- **Head of `main` last reviewed:** `e8fa897` (0197 merge). Reports 0196 and 0197 read whole. **Both sound.**
+  - Diff `ba1682e..e8fa897`: 7 new briefs (2024-s1-q01, q02, q04, q09, q10, q19, q24) + BANK_STATUS 1 line. No code, test, package, protected, made unit or past_papers change; no secret. Briefs 38 (counted by `ls`).
+  - Read q01, q04, q10, q24 briefs whole, q02/q09/q19 kind, joins, right answer: lines by role; q24 whole hints "a form's rise from abroad, then its style" (broad, as 0196's); q10 hints a system shaped without plan (evolution-like). Handled by 0201 rule 5 (worlds to avoid named).
+  - Ran (main e8fa897, load ~2): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0 (24 papers); check-copy 0; made-active --dry 0 files (28 active, 0 validated, 0 draft).
+- **Queue:** 0198 (running), 0199, 0200, 0201 (sent this round).
+- **On 0198, 0199, 0200:** as round 153 below.
+- **On 0201:** the 7 standalones of 2024 s1 made (made-2024-s1-q01-1, q02-1, q04-1, q09-1, q10-1, q19-1, q24-1), draft. Stops if 0198 not on main. Check: my answers first; subjects outside rule 5's worlds; q04 pointer joins <= brief's pointer_joins and <= 1, odd one by sense; q01 gap pointer needs a thing only the given sentence names; right-longest count; q02 "research shows" only a sure real finding; invented dates.
+- **Next notes to write:** fact lists for 0199's three sets, 0200's three, 0201's seven; blinds x2; validate/active (and take out the three old order units when their new are active). `docs/For_the_reader.md` note (entry 10; not urgent). Learning notes for skills with none (entry 10.3). Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small; mountain years (`made-2025-s3-p4-1`).
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 19:12 IST, round 153.
 
 - **Head of `main` last reviewed:** `ba1682e` (0196 merge; 0195 `a73e3d3`). Report 0195 read whole; **0196's report not yet in the mailbox: read it next round** (merge reviewed already). **Both sound.**
