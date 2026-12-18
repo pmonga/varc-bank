@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s1-q05-1",
+  "answer_form": "choice",
+  "text": "On the evidence of the passage, what do the kit show and the old players' companies share?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Each keeps its doors shut to any player from outside its own families."
+    },
+    {
+      "id": "2",
+      "text": "Neither leaves its players room to bring in new ideas."
+    },
+    {
+      "id": "3",
+      "text": "Neither does anything to draw people into empty streets after dark."
+    },
+    {
+      "id": "4",
+      "text": "Each ranks its players by years served, from walk-on to lead."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2024-s1-p1-1"
+}
