@@ -1,0 +1,52 @@
+{
+  "id": "2024-s2-q17",
+  "of": "question",
+  "note": "0212",
+  "status": "draft",
+  "kind_of_writing": "science, told as a story: a short account of a puzzle someone noticed, and the claim that answered it years later",
+  "kind": "place-sentence",
+  "sentences": 4,
+  "words": 134,
+  "joins": [
+    "an opener: someone notices a strange fact about some living things in a setting they know well",
+    "a line that gives the first half of the fact: the living things keep taking in one stuff",
+    "a line: no one could explain why that stuff was chosen, nor why none of it was found inside them afterwards",
+    "a line: it took years to show that one stuff was being turned into another",
+    "the given sentence: opens on a turning word; the living things kept giving out a second stuff though none of it was taken in or to be had nearby; it is the second half of the puzzle",
+    "the gaps: one after the opener, one after the line on what is taken in, one after the line no one could explain, one after the last line; the choices list them out of their order"
+  ],
+  "skills": [
+    "S-place-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-signal-words",
+    "K-paragraph-unity"
+  ],
+  "steps": [
+    "The text builds a puzzle: one stuff goes in and vanishes, and years later the answer is that one became another.",
+    "That answer needs the strange output named before it: a second stuff given out with none taken in.",
+    "The given sentence turns, by its opening word, against the vanishing, and leads straight to the answer: it goes in the third gap; find the choice that names it."
+  ],
+  "form": "four choices, each naming a gap",
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "right_answer": "the third gap: after the stuff taken in is found to vanish, and just before the answer that one stuff became the other",
+  "parent_close": "Two gaps stood close: the third, chosen, and the second, right after the line on what is taken in. There the given sentence's turning word and its clause on what was never taken in read well against the intake itself, and the next line's question still makes sense after it. What settles it, in our reading and in the key's: in the third gap the strange output sits beside the vanishing of what went in, and leads at once to the answer that one became the other. Make the child so only one gap gives the turning word its foil and the answer its need, and so the gap after the intake line plainly breaks a run.",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader takes the given sentence for the strange fact the opener promises; but the first stuff is not yet named, so the turning word has nothing to turn on",
+      "fault": "too early: before what it rests on"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader sets what comes out against what goes in, right after the intake line, and the turn reads well there; but the sentence then parts the intake from the next line's question about it, and comes before the vanishing it pairs with",
+      "fault": "breaks a run on another point"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader takes the sentence as proof of the answer; but the puzzle would then be raised after it was solved",
+      "fault": "too late: after what it should lead to"
+    }
+  ]
+}

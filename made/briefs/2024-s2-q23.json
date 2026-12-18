@@ -1,0 +1,53 @@
+{
+  "id": "2024-s2-q23",
+  "of": "question",
+  "note": "0212",
+  "status": "draft",
+  "kind_of_writing": "comment, light and personal: a short piece that cheers a group of people with a new finding, then hedges",
+  "kind": "place-sentence",
+  "sentences": 11,
+  "words": 166,
+  "joins": [
+    "an opener: the writer calls a group of like people together for good news",
+    "a run of short lines, some of them fragments: the group has long been wrongly blamed, labelled and given advice",
+    "a turn with a contrast word: now the group has the last laugh",
+    "a hedge: it may be a little more complex than that; it needs a bold claim just before it to soften",
+    "a line: a recent study suggests the group's habit may help the mind, with an aside to the reader",
+    "a question and a short answer: is the study a sham? no, it is sound",
+    "a closer: who made the study, how large it was, and its finding, quoted",
+    "the given sentence: a bold claim that the group has been officially judged better than its rivals; it gives the hedge its target",
+    "the gaps: one after the opener, one after the last-laugh line, one after the study line, one after the short answer; the choices list them out of their order"
+  ],
+  "skills": [
+    "S-place-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-reference-words",
+    "K-signal-words"
+  ],
+  "steps": [
+    "The line after the second gap says it may be a little more complex than that; it needs a bold claim before it.",
+    "The given sentence is such a claim: it goes in the second gap; find the choice that names it."
+  ],
+  "form": "four choices, each naming a gap",
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "right_answer": "the second gap: after the last-laugh line and before the hedge, which softens a bold claim that only the given sentence makes",
+  "traps": [
+    {
+      "parent_choice": "3",
+      "trap": "the reader takes the bold claim for the good news the opener promises; but then the later hedge would have no bold claim to soften",
+      "fault": "too early: before what it rests on"
+    },
+    {
+      "parent_choice": "2",
+      "trap": "the reader takes the bold claim as the sum of the study; but the study's own claim is modest, and the next line doubts the study, not a verdict",
+      "fault": "a gap chosen by a shared theme, not by a link"
+    },
+    {
+      "parent_choice": "1",
+      "trap": "the reader takes the line calling the study sound as a lead-in to a verdict; but the gap parts that line from the figures that back it",
+      "fault": "breaks a run on another point"
+    }
+  ]
+}

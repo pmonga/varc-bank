@@ -1,0 +1,52 @@
+{
+  "id": "2024-s2-q22",
+  "of": "question",
+  "note": "0212",
+  "status": "draft",
+  "kind_of_writing": "comment on the arts: a short report of a speaker's view on what a creative craft needs and what now harms it",
+  "kind": "summary",
+  "sentences": 8,
+  "words": 147,
+  "joins": [
+    "an opener: a report that a speaker says those in a craft now lack a freedom they need",
+    "a quoted line: limits on what may be said have always existed",
+    "a turn: but now it is worse, because one can create only when free, not testing each step as one goes",
+    "a line that explains: one must build without knowing where one is going",
+    "a line that restates the point as a definition of creating",
+    "a line with an adding word: many in the craft now stop at each idea and ask whether it is safe, recalling others who got into trouble, given in their own broken voice",
+    "a short line asking the listener to agree",
+    "a closer: that habit is the end of creating"
+  ],
+  "skills": [
+    "S-judge-summary",
+    "S-eliminate"
+  ],
+  "knowledge": [
+    "K-summary-tests",
+    "K-choice-faults"
+  ],
+  "steps": [
+    "Trace the text: limits always existed but now are worse; creating needs freedom to build without testing each step; makers now hold back from fear, which ends creating.",
+    "Choose the summary that keeps freedom as needed and fear as what stifles fresh work, and adds nothing."
+  ],
+  "form": "four choices, each a summary of one or two short sentences",
+  "asks": "the summary that best keeps the essence of a short text",
+  "right_answer": "the only choice that keeps both halves: freedom as needed for the craft, and fear of giving offence as what holds back fresh work",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader hears the speaker's call to build without testing each step; but the choice turns an account into orders and drops the fear that causes the harm",
+      "fault": "half right"
+    },
+    {
+      "parent_choice": "2",
+      "trap": "the reader picks up the point on not testing while building; but the choice widens it into a firm general rule on two kinds of thought that the speaker never states",
+      "fault": "too strong"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader hears the speaker's own closing word for an end; but the choice has makers stopped by others, where the speaker blames their own fearful checking, and it ends the whole craft, not the act of creating",
+      "fault": "twist or reversal"
+    }
+  ]
+}

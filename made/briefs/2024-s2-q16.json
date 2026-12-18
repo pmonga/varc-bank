@@ -1,0 +1,53 @@
+{
+  "id": "2024-s2-q16",
+  "of": "question",
+  "note": "0212",
+  "status": "draft",
+  "kind_of_writing": "history, argued broadly: a text that moves the start of a long process far earlier than a common view puts it",
+  "kind": "place-sentence",
+  "sentences": 7,
+  "words": 151,
+  "joins": [
+    "an opener: the first phase of a long process came far earlier than the age usually given for it; the line trails off where the text was cut",
+    "two lines on one early exchange: the demand of one people, and suppliers far off who remade their work to meet it",
+    "a line with a pointer back to those early exchanges: they opened paths still in use after a later turning point",
+    "a turn with a contrast word: the early age differed from the later one in key ways; those who met then were nearer each other in their means",
+    "a line that opens on a bare pronoun needing a group named just before it: that group changed and added to what had stood since the early age",
+    "a closer: had the process not yet begun, the later group could not have entered so many places so fast",
+    "the given sentence: a later group did not start the process; it names the group the bare pronoun needs",
+    "the gaps: one after the early exchange, one after the line on paths, one after the turn, one before the closer; the choices list them out of their order"
+  ],
+  "skills": [
+    "S-place-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-reference-words",
+    "K-paragraph-unity"
+  ],
+  "steps": [
+    "The line after the third gap opens on a bare pronoun whose owners changed and added to what stood since the early age.",
+    "That pronoun cannot mean those who met in the early age; it needs the later group named just before it.",
+    "Only the given sentence names that group and says it did not start the process: it goes in the third gap; find the choice that names that gap."
+  ],
+  "form": "four choices, each naming a gap",
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "right_answer": "the third gap: just before the line whose bare pronoun needs the later group, which only the given sentence names",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader sees the move from the early exchange to the paths used later, and puts the claim there; but the later group has not yet come into the text, so the claim comes too soon",
+      "fault": "too early: before what it rests on"
+    },
+    {
+      "parent_choice": "2",
+      "trap": "the reader hears the closer's claim that the process had begun, which the given sentence seems to echo; but the line before this gap already needs the later group named, so the sentence comes too late",
+      "fault": "too late: after the line that needs it"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader takes the paths used after the turning point as a fit lead-in to a claim on the later group; but the turn to the early age comes next, and the bare pronoun would then fall to those who met in the early age",
+      "fault": "a gap chosen by a shared theme, not by a link"
+    }
+  ]
+}

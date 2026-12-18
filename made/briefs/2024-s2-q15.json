@@ -1,0 +1,50 @@
+{
+  "id": "2024-s2-q15",
+  "of": "question",
+  "note": "0212",
+  "status": "draft",
+  "kind_of_writing": "science, popular: a short text on two groups who work together, what it yields, where they clash, why they go on",
+  "kind": "summary",
+  "sentences": 6,
+  "words": 93,
+  "joins": [
+    "an opener: important results have come from crossing a boundary between kinds of work",
+    "a line that names who crosses it: one group working with several others",
+    "a turn with a contrast word: the groups' ways of working often clash",
+    "a line opening on a listing word: the first clash, a contrast in how each side treats what it gathers",
+    "a line with an adding word: a second clash, the unease of one side with the other's tools",
+    "a closer that turns again with a conceding word: the wish to work together is real, and the gains are clear"
+  ],
+  "skills": [
+    "S-judge-summary",
+    "S-eliminate"
+  ],
+  "knowledge": [
+    "K-summary-tests",
+    "K-choice-faults"
+  ],
+  "steps": [
+    "Trace the text: results from work across a boundary; clashes in how the groups work; yet the wish and the gains are real.",
+    "Choose the summary that keeps both the clash and the results, and adds nothing."
+  ],
+  "form": "four choices, each a one-sentence summary",
+  "asks": "the summary that best keeps the essence of a short text",
+  "right_answer": "the only choice that keeps the clash and the results, joined as a concession, and adds nothing",
+  "traps": [
+    {
+      "parent_choice": "2",
+      "trap": "the reader sees one group's tools named and accepts it; but it credits that group with a strength the text denies it, and drops the clash",
+      "fault": "twist or reversal"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader sees the wish and the open questions named and accepts it; but it narrows the partners to one kind and leaves out the clash",
+      "fault": "half right"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader likes a happy end to the clash; but it says the differences were settled, which the text never says",
+      "fault": "outside the text"
+    }
+  ]
+}
