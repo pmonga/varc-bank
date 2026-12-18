@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 12:12 IST, round 106.
+
+- **Head of `main` last reviewed:** `2ed2b76` (0124). **Sound.** Report read whole.
+  - Diff from `9cb6e9b`: p2-1, p4-1 sets out (own commit `5576d35` first), p2-2 (q06-09-2), p4-2 (q20-23-2) in, BANK_STATUS 1 line (counts only). Only made/ and BANK_STATUS. No package, protected, code, test, RULES, checks, past_papers change. No secret, no answer in commits.
+  - By code (~/scratch-varc/r106/same.py, same2.py): both passage texts same as -1 (only id, note, questions, facts keys differ; facts dropped as rule 6). q06, q07, q09, q20, q21: stem + all 4 choices same. q08, q22: stem and 4 choices new. q23: stem same, 1 choice kept (right), 3 new.
+  - My blind answers from the sheet (~/scratch-varc/r106/sheet.txt, sets 2 and 4) first: 1,3,4,2 / 1,4,3,4. All 8 equal the report, all sure.
+  - Read new choices: q08-2 c3 ("may be left out by older classmates") true as "may"; q22-2 c4 (small flares outnumber large) true; c2 is the pictured town. q23-2: right choice kept, wrong 1-2 are negations, 3 a trust claim: no giveaway I can see; watch blinds 7/8.
+  - Ran (main 2ed2b76, load ~2.1, agent on 0125): types 0; npm test 445 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0. No .skip/.only/.todo.
+- **Queue:** 0125 (running since ~12:03 IST), 0126, 0127 (sent), 0128 (sent). Agent not idle.
+- **On 0125 / 0126:** as round 105 below.
+- **On 0127 (sent):** p3-1 -> p3-2 (q12-15-2), s2-p1-3 -> s2-p1-4 (s2-q01-04-4); stops if no 0126 line in BANK_STATUS; passages + other questions word for word; q13-2 and s2-q01-4 afresh, doubted choice (q13 c1; s2-q01 c2) not back; may read blind-5/6 whys; one RULES line (rule-4 ruling below); no facts. Check: passage same by code, only the 2 questions new, RULES 1 line, my blind answers first.
+- **On 0128 (sent):** fact lists of p3-2, s2-p1-4; fresh session; old sets not opened. Read every not-true claim and a sample.
+- **Decided this round (the owner's to overrule):** a wrong choice speaking only of the passage's made-up case is not listed unless it also states a general claim of the world (0124's ask). for-owner Decided 12:10.
+- **Next notes to write:** blind 7, 8 (whole sheet; blind-7/8, compare-7/8, readers-7-8) after 0128. Then validation run by 0125's rule (whatever passes). Then the small gap-longest mend. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line. Write blind 7 when the queue drops to two.
+- **Findings, person list, open with owner:** as round 93 below (unchanged).
+
+## Earlier rounds
+
+- **Round 105:**
+
 **Written:** Fri 18 Dec 2026, 12:03 IST, round 105.
 
 - **Head of `main` last reviewed:** `9cb6e9b` (0123). **Sound.** 0122 report read whole too.
@@ -14,7 +34,6 @@
 - **Next notes to write:** blind 7, 8 (whole sheet) after 0126. Then make again q13 of p3-1 (as p3-2) and q01 of s2-p1-3 (as s2-p1-4): only the question with the not-sure, its rival choice made plainly wrong; then their facts + 2 blinds (can ride in blind 7/8 if made first: consider sending the make-again before blind 7). Then the small gap-longest mend. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
 - **Findings, person list, open with owner:** as round 93 below (unchanged).
 
-## Earlier rounds
 
 - **Round 104:**
 

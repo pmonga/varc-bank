@@ -1187,3 +1187,15 @@ One short entry for each round, newest last.
 - Decided, the owner's to overrule: a made unit is "validated" only when its fact list holds no doubted claim, each question has at least two blind readings, all agreeing and sure, and my read; a set whole or not at all.
 - for-owner: Taken in 12:02; Decided 12:02.
 - Queue: 0124 (running), 0125, 0126.
+
+## Round 106, Fri 18 Dec 2026, 12:07–12:13 IST
+
+- New: 0124's report (read whole); 0124 merged `2ed2b76`. No new owner entry. Agent on 0125; 0126 queued.
+- **Sent 0127** (the two questions readers were not sure of, q13-1 and s2-q01-3, made again in sets `made-2025-s1-p3-2` and `made-2025-s2-p1-4`; passages kept; stops if 0126 is not on main; one RULES line for the ruling below) **and 0128** (their fact lists, fresh session).
+- **Reviewed `9cb6e9b..2ed2b76` (0124). Sound.** Old sets out in their own commit first; new sets in; BANK_STATUS 1 line (counts only). Only made/ and BANK_STATUS. Nothing protected; no code, test, package, RULES, checks or past_papers change. No secret; no answer in commits or BANK_STATUS.
+- By code: both passages word for word; 5 questions kept whole; q08-2, q22-2 new; q23-2 three wrong choices new. Matches the report.
+- My blind answers to the 8 from the sheet, first: all 8 equal the records, all sure. New choices' world claims read: sound.
+- Ran in my copy (main `2ed2b76`, load ~2.1): types 0; npm test 445 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- Decided, the owner's to overrule: a wrong choice speaking only of the passage's own made-up case is not on the fact list unless it also states a general claim of the world.
+- for-owner: Taken in 12:10; Decided 12:10.
+- Queue: 0125 (running), 0126, 0127, 0128.

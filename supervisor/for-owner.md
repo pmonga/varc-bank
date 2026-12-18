@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 12:10 IST. The school-year and solar-storm sets are made again (0124), 8 questions, all draft. Checked: sound.** All checks pass (445 tests).
+  - Passages kept word for word (checked by code). The 2 faulty questions written afresh; 3 more wrong choices with doubtful world claims replaced; 5 questions kept as they were.
+  - I answered all 8 from the blind sheet before reading the records: 8 of 8 agree, all sure.
+  - **0127 sent:** the two questions readers were "not sure" of (welded-sculpture set, ghost-plant set) are made again, passages kept. **0128 sent:** their fact lists. Then two blind readings of the whole sheet.
+  - Queue: 0125 (running), 0126, 0127, 0128.
+
 - **18 Dec 2026, 12:02 IST. A sixth blind reading of the whole made sheet (0123). Checked: sound.** All checks pass (445 tests).
   - Readings 5 and 6 side by side: 24 questions, none where a reading differs from our answer. 22 of 24 agree with both readers sure.
   - 2 "not sure": one question of the welded-sculpture set (one reader of two), and the first question of the ghost-plant set (both readers). I had flagged the second myself (round 102). Both sets stay draft; their doubtful question will be made again.
@@ -427,6 +433,9 @@ Nothing.
 Also open, asked by the planning chat: whether past VARC questions are held for a section of their own.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 12:10 IST. A wrong choice that speaks only of the passage's own made-up case (a pictured town, a supposed alert) says nothing of the real world, and is not put on the fact list, unless it also states a general claim of how the world works.**
+  - Why: the agent asked (0124). A made-up case cannot teach a false fact; a general claim can, so that part is still checked.
 
 - **18 Dec 2026, 12:02 IST. When a made unit may be "validated".** A fact list with no doubted claim left; at least two blind readings of each question; every reading agrees with our answer and is "sure"; my own blind read. A set goes whole or not at all. The check tests it, so it cannot be set by hand.
   - Why: the design says "validated" needs the checks, the blind answer and my read, but gave no rule a check can test. One "not sure" keeps a question draft, as with past papers.
