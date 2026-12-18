@@ -71,7 +71,13 @@ The notes themselves are not in this repo. Lines from a note are taken from what
 ## Statuses
 
 - `"draft"`, then `"validated"` (the checks by code, the blind answer, the supervisor's read), then `"active"` (shown to a student), which needs a further word. (design copy)
-- Nothing is `"validated"` without the planning chat's or the supervisor's gate, and nothing `"active"` without the owner's word. (note 0111) Today `check-made.ts` fails any status but `"draft"`. (note 0095; `check-made.ts` 8)
+- Nothing is `"validated"` without the planning chat's or the supervisor's gate, and nothing `"active"` without the owner's word. (note 0111)
+- A made unit may be `"validated"` only when all of these hold (the supervisor's rule, the owner's to overrule; note 0125; `check-made.ts` 8):
+  - it passes every other rule of `check-made.ts`;
+  - it has a fact list, with no claim marked `"not sure"` or `"false"` whose `done` is `"kept"` or `"make again"`;
+  - each of its questions was answered by at least two blind sessions of `checks/made/`, and every one of them gave the record's answer and was `"sure"`; the answer and the sure are read from the blind files themselves, so an edited compare does not pass;
+  - a set is validated whole: its passage and its four questions, or none of them.
+- `"active"` still fails, always; `made` stays `"written by AI"`. (note 0125)
 
 ## Where the sources differed, and how each is settled
 
