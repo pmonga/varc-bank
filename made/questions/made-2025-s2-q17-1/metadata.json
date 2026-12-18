@@ -21,5 +21,19 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0141",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "A letter shape that is quicker to write yet still clear is worth more than one that blurs the letter into its neighbour.",
+        "mark": "true",
+        "why": "Handwriting is for reading: a quicker shape that stays legible helps, one that makes two letters look alike harms; the only general claim here, the country, its clerks, its guild of scribes and its records are a pictured case that borrows no real name, and the choices speak only of that case (choice 2's 'always' is the very reason it is wrong).",
+        "done": "kept"
+      }
+    ]
+  }
 }
