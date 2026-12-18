@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 18:17 IST. Slot 2's three left-out questions are made (0186). Checked: sound.** All checks pass (500 tests) on `main` `144397a`.
+  - I answered all three before reading their records: 3 of 3 agree, each sure. Subjects new (a bell, a bead frame, warm springs; all in imagined places). Right choice not the longest.
+  - Made units: 23 active, 3 draft.
+  - **Sent:** 0189 (fact lists of slot 3's two units, after 0188).
+  - Queue: 0187 (running), 0188, 0189.
+
 - **18 Dec 2026, 18:04 IST. The five briefs of the left-out questions are mended (0184, 0185). Checked: sound.** All checks pass (500 tests) on `main` `326469d`.
   - Slot 3's two briefs written (0184); four of the five said again at the right grain, one already was (0185). I read every line against its parent: nothing of the parent's world is named now.
   - **Sent:** 0187 (fact lists of slot 2's three new units); 0188 (slot 3's two units made).

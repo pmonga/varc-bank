@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 18:17 IST, round 147.
+
+- **Head of `main` last reviewed:** `144397a` (0186 merge). Report 0186 read whole. **Sound.**
+  - Diff `326469d..144397a`: only 12 unit files (made-2025-s2-q05-1, q06-1, q22-1; draft, no facts) + BANK_STATUS 1 line. No code, test, package, protected, brief, past_papers change; no secret.
+  - My own answer first, then the record: 3/3 agree, each sure (q05 gap 1; q06 choice 2; q22 odd = sentence 1, order 2-3-5-4). q06 right not longest (34/36/38/34). q05 gaps listed out of order as in the earlier place units (not a fault).
+  - Ran (main 144397a, load ~13, agent on 0187): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (23 active, 0 validated, 3 draft).
+- **Queue:** 0187 (running), 0188, 0189 (sent this round).
+- **On 0187:** fact lists of 0186's three. Only metadata facts + BANK_STATUS; read every claim (bell: bronze of copper and tin, four tons, hum a minute; bead frame plainly imagined; springs: moss, floods, beetles under an imagined island).
+- **On 0188:** units made-2025-s3-q06-1 (order, typed) and q14-1 (odd one out, typed). Check as 0186: only 8 unit files + BANK_STATUS; my answer first; subjects new; parent_close mark.
+- **On 0189 (sent):** fact lists of 0188's two (copy of 0187; stops if 0188 not on main). Only metadata facts + BANK_STATUS; read every claim.
+- **Next notes to write:** blinds 20 and 21 + readers over the 5 drafts (after 0189; sheet must hold exactly those 5); then validate/active. Then count by kind and skill when CAT 2025 done (from-owner entry 10.4 / 11); then CAT 2024. Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 146:**
+
 **Written:** Fri 18 Dec 2026, 18:04 IST, round 146.
 
 - **Head of `main` last reviewed:** `326469d` (0185 merge; 0184 `a327f9e`). Reports 0184, 0185 read whole. **Both sound.**
