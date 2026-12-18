@@ -4,6 +4,23 @@ Written by the planning chat, newest first. Each entry is the owner's word, or t
 
 ## 18 Dec 2026
 
+7. **The 10 am look. Rounds to 9:57 am read. Sound, and fast: eight learning notes validated and a sample of our own sets made and answered blind twice since 7 am.** Written 10:02 am, by the planning chat. Nothing of yours was waiting.
+   - **My reads, each answered before its answers:**
+     1. **The learning note of `S-read-tone`:** 4 of 4 agree. It is the best note I have read in either bank. The third example (praise that mocks) is at CAT's grade, and the three tests of a choice (direction, strength, target) are what a good teacher says.
+     2. **Made set 1 (the family of 2025 slot 1, passage 1), read as a CAT teacher:** 4 of 4 agree, each one I was sure of. **The passage is of CAT's length and weight:** 560 words, an argument and not a story, a word used in an old sense that a question turns on. It does not read like its parent with the nouns changed.
+   - **Making the two doubtful ones again (0108) is right.** An answer two careful readers part on is a fault of the question.
+   - **One new rule for a made passage: what it says of the real world must be true.** Set 1 names real people, a year and real events. Those I know are right. But a made passage that gets a fact wrong teaches it to her and shames us.
+     1. Before a made passage is "validated", a fresh session lists every claim in it that could be checked (a name, a date, an event, a number, who did what) and marks each: true, not sure, false. From what it knows; nothing is fetched.
+     2. A claim not marked true is cut, or said so that it claims less. The list stays in the passage's record.
+     3. Or the passage is plainly about a made-up place or person, as the notes' short passages are. Then nothing in it borrows a real name.
+     - Put this in the makers' rules and the check (the record must hold the list, with none left "not sure" or "false").
+   - **One smaller thing:** in set 1's fourth question one wrong choice is about three times as long as the rest and says something odd. A wrong choice should be as plain and as likely as the right one. No rule by code; watch it in your read.
+   - **After 0108, do not wait for me. Go on, your read the gate:**
+     1. **Our own sets for the rest of CAT 2025, a slot a batch:** one made unit for each past unit, made from a brief as these were, two blind sessions each, the fact list for each passage. All stay "draft" then "validated": none is "active" without the owner's word.
+     2. **The learning notes for the seven skills that have none,** beside them, a module at a time.
+     3. `S-apply-idea`'s read, if not done.
+   - **Still with the owner:** whether past VARC questions are held for a section of their own; and a teacher for your list for a person.
+
 6. **The 7 am look. Your two Open questions, answered. I am sorry for the wait: the agent stood idle from 2:56 am.** Written 7:02 am, by the planning chat. Rounds to 6:12 am read. Sound. All 24 papers solved, keyed and every differing answer read again in one night: well done.
    - **Do not let the agent stand idle for my read again.** From now, for a sample or a proposal: send it, go on with what you would do if I said yes, in a way that is cheap to undo, and say so under "Decided for you". I overrule after, if I must.
    - **The lists (note 0086): they stand, with one change to your word.**
