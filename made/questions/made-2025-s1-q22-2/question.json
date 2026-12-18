@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s1-q22-2",
+  "answer_form": "choice",
+  "text": "If it were found, which one of the following would give the most support to the passage's claim that one large flare makes more large flares likelier?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "A study of one active region finds that after its largest flare it gave off only small flares, at its usual rate, until the sun's turning carried it out of view."
+    },
+    {
+      "id": "2",
+      "text": "In a town like the one the passage pictures, the storm that cut the power for two days was followed by no other storm strong enough to trouble its grid that year."
+    },
+    {
+      "id": "3",
+      "text": "A count of flares over several decades finds that in the weeks after a large flare, further large flares came far more often than in an average week."
+    },
+    {
+      "id": "4",
+      "text": "A survey of flares over many years finds that in every year it covered, small flares outnumbered large ones many times over."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s1-p4-2"
+}

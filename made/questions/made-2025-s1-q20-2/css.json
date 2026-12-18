@@ -1,0 +1,42 @@
+{
+  "asks": "which of four inferences the passage does not support",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "part of the fall in sales is put down, with 'perhaps', to newcomers; most of it is said to be forgetting"
+  },
+  "entry_point": "the strongest words among the choices, 'chiefly' and 'outweighed all others'",
+  "ways": [
+    "Test the strongest claim first against the place it draws on"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "it joins ideas from two paragraphs, which can look like a stretch beyond either",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it uses a name the passage coins and sounds too exact to be safe",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "the passage never names this remedy, so it can look unsupported",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: its remedy is not named, but it follows from the first and last paragraphs"
+    }
+  }
+}

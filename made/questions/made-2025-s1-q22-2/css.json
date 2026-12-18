@@ -1,0 +1,42 @@
+{
+  "asks": "which finding would most support one claim the passage makes",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "large flares bunch: a region that has produced one large flare often produces more; two cases are given"
+  },
+  "entry_point": "the claim in the stem, made at the start of the second paragraph",
+  "ways": [
+    "State the claim, say what would back it, then find the finding that shows it"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "it is set in the passage's own active regions, so it feels on topic",
+      "parent_choice": "1",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it is about how often large flares come, and it agrees with the passage, so it seems to bear on the claim",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "it uses the town the passage itself pictures, which makes it feel close to the text",
+      "parent_choice": "4",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: it is set in an active region, and only its outcome tells against the claim"
+    }
+  }
+}

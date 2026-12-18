@@ -1,0 +1,36 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "State the claim, say what would back it, then find the finding that shows it",
+      "steps": [
+        "Say the claim: after a first large flare, more become likelier.",
+        "Say what would back it: large flares bunched in the time after a first one.",
+        "Pick the finding that shows that."
+      ],
+      "skills": [
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "it shows the region back to its usual small flares after the first large one, which tells against the claim, not for it"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "it repeats what the first paragraph says, that small flares are common and large ones rare; it has no first large flare and no later ones, so it says nothing of bunching, and the rarity it stresses leans away from it"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "it takes the passage's own pictured town and reports quiet after the first storm, the reverse of what the passage says follows a first large flare; so far as it bears on the claim at all, it tells against it"
+    }
+  ],
+  "check": "large flares coming far more often in the weeks after a large flare than in an average week is the bunching the claim needs; no other choice shows a first large flare followed by more",
+  "sure": "sure",
+  "doubt": null
+}
