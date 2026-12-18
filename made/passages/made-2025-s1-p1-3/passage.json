@@ -51,5 +51,133 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0121",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "through most of the 1700s a ship out of sight of land could fix its latitude from the noon sun and its longitude hardly at all",
+        "mark": "true",
+        "why": "latitude came from the sun's height at noon; a working way to longitude at sea came only late in that century",
+        "done": "kept"
+      },
+      {
+        "claim": "the two remedies offered were the astronomers' reading of the sky and the clockmakers' timekeeper carried aboard",
+        "mark": "true",
+        "why": "the lunar-distance method and the marine timekeeper were the two leading answers",
+        "done": "kept"
+      },
+      {
+        "claim": "Parliament sought Newton's opinion in 1714",
+        "mark": "true",
+        "why": "he gave evidence to the Commons committee before the Longitude Act of 1714",
+        "done": "kept"
+      },
+      {
+        "claim": "Newton allowed that a watch might serve in principle, but held that a ship's motion and changes of heat and damp had so far defeated every such machine",
+        "mark": "true",
+        "why": "that is the sense of his evidence, as it is usually reported",
+        "done": "kept"
+      },
+      {
+        "claim": "Newton leaned to the sky, which gave the astronomers an early authority",
+        "mark": "true",
+        "why": "he favoured the astronomical methods, and the board's early leaning was astronomical",
+        "done": "kept"
+      },
+      {
+        "claim": "the moon moves against the stars fast enough to serve as a clock's hand, so its measured distance from a bright star, looked up in a table of Greenwich times, gives Greenwich time and so longitude",
+        "mark": "true",
+        "why": "this is the lunar-distance method as every history of navigation gives it",
+        "done": "kept"
+      },
+      {
+        "claim": "from the 1760s a nautical almanac printed the moon's predicted places well in advance",
+        "mark": "true",
+        "why": "the Nautical Almanac, under Maskelyne, began with the year 1767 and was printed ahead",
+        "done": "kept"
+      },
+      {
+        "claim": "the almanac's sums were given out to reckoners at home, paid by the piece, called computers",
+        "mark": "true",
+        "why": "Maskelyne's computers worked in their own homes and were paid for the work done; 'computer' then meant a person",
+        "done": "kept"
+      },
+      {
+        "claim": "each sheet was worked twice by separate hands, so that a slip would show",
+        "mark": "true",
+        "why": "two computers worked each month apart and a comparer set them side by side",
+        "done": "kept"
+      },
+      {
+        "claim": "quadrants, telescopes and logarithm tables were tools of the method",
+        "mark": "true",
+        "why": "the reflecting quadrant and its telescope took the sight; logarithms eased the sums",
+        "done": "kept"
+      },
+      {
+        "claim": "the astronomers held that a printed method belonged to no one and could be checked by anyone",
+        "mark": "true",
+        "why": "the board's insistence that the timekeeper be disclosed and copied rested on this view of open method",
+        "done": "kept"
+      },
+      {
+        "claim": "the London trades, joiners, cutlers and clockmakers among them, each had a company, apprentices and its craft, and a bound boy learned by hand",
+        "mark": "true",
+        "why": "the livery companies of the Joiners, Cutlers and Clockmakers bound apprentices to masters",
+        "done": "kept"
+      },
+      {
+        "claim": "'mystery' once meant a trade or craft (the sense a set question's right choice gives)",
+        "mark": "true",
+        "why": "the old sense, kept in the 'mystery plays' of the guilds",
+        "done": "kept"
+      },
+      {
+        "claim": "John Harrison was a carpenter born in Yorkshire who taught himself clockmaking",
+        "mark": "true",
+        "why": "born in Yorkshire in 1693, a joiner and carpenter by trade, with no master in clockwork",
+        "done": "kept"
+      },
+      {
+        "claim": "Harrison gave the better part of forty years to a series of sea clocks",
+        "mark": "true",
+        "why": "from about 1730 to his last timekeepers about 1770",
+        "done": "kept"
+      },
+      {
+        "claim": "Harrison's side held that a machine which kept time at sea needed no further proof",
+        "mark": "true",
+        "why": "his case before the board rested on the sea trials of his watch",
+        "done": "kept"
+      },
+      {
+        "claim": "'dead reckoning' is a sailors' phrase",
+        "mark": "true",
+        "why": "the sailors' name for working out a ship's place from course, speed and time",
+        "done": "kept"
+      },
+      {
+        "claim": "finding the longitude was named beside perpetual motion among feats no sober person would promise, and the projectors who promised it were a stock figure of satire",
+        "mark": "true",
+        "why": "the two were paired as byword impossibilities (Swift names them together), and longitude-seekers are mocked in Hogarth and elsewhere",
+        "done": "kept"
+      },
+      {
+        "claim": "by the 1760s both sides had a patron in the Admiralty, a board that weighed their claims and a reliance on trials at sea",
+        "mark": "true",
+        "why": "the Board of Longitude weighed both; the Admiralty sat on it and the sea trials of the 1760s tested both methods",
+        "done": "kept"
+      },
+      {
+        "claim": "sea officers went on trusting their own dead reckoning until a method proved itself in their hands",
+        "mark": "true",
+        "why": "dead reckoning stayed the daily practice at sea well after both methods existed",
+        "done": "kept"
+      }
+    ]
+  }
 }

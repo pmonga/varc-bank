@@ -51,5 +51,85 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0121",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "welded metal sculpture, new in the middle of the last century, met complaints that it was not true sculpture and that it asked no skill",
+        "mark": "true",
+        "why": "said of the type; welded and assembled metal work was widely dismissed as junk or mere metalwork in its early years, and 'anyone could do that' is the commonest charge against new art",
+        "done": "kept"
+      },
+      {
+        "claim": "welded sculpture neither carves nor models: it is built by joining pieces",
+        "mark": "true",
+        "why": "welding is construction or assembly, not the cutting away of carving or the building up of modelling",
+        "done": "kept"
+      },
+      {
+        "claim": "Tolstoy held that art passes a feeling from the one who lived it to those who meet the work, and called this infection",
+        "mark": "true",
+        "why": "the central claim of his What Is Art? (1897), where 'infection' is his own word",
+        "done": "kept"
+      },
+      {
+        "claim": "Naum Gabo, in a manifesto of 1920, proposed that sculpture is made of space and movement, and renounced solid mass as its necessary element",
+        "mark": "true",
+        "why": "the Realistic Manifesto of 1920 renounces mass as a sculptural element and affirms depth and kinetic rhythms",
+        "done": "kept"
+      },
+      {
+        "claim": "the old academies set students to copy casts of ancient statues",
+        "mark": "true",
+        "why": "drawing and copying from plaster casts of antique sculpture was the core of academy training",
+        "done": "kept"
+      },
+      {
+        "claim": "David Smith was an American sculptor who worked in welded steel",
+        "mark": "true",
+        "why": "he is the best-known American sculptor in welded steel",
+        "done": "kept"
+      },
+      {
+        "claim": "'hors série' means out of the series, one of a kind (the sense a set question's right choice gives)",
+        "mark": "true",
+        "why": "the French phrase means outside the regular series, special, unique",
+        "done": "kept"
+      },
+      {
+        "claim": "Henry Moore carved and cast rather than welded",
+        "mark": "true",
+        "why": "his work is carved stone and wood and cast bronze",
+        "done": "kept"
+      },
+      {
+        "claim": "Henry Moore made truth to material a watchword",
+        "mark": "true",
+        "why": "'truth to material' is the phrase most tied to him, from his own statements of the 1930s",
+        "done": "kept"
+      },
+      {
+        "claim": "steel does well at spanning gaps and holding a thin edge, where stone does not",
+        "mark": "true",
+        "why": "steel is far stronger than stone in tension and bending, so it can span and stand thin where stone would break",
+        "done": "kept"
+      },
+      {
+        "claim": "a welding sculptor may tack two plates together, then cut one away and fix it at another angle",
+        "mark": "true",
+        "why": "tack welds hold parts for a trial, and a cutting torch takes them apart again",
+        "done": "kept"
+      },
+      {
+        "claim": "a shipyard welder joins what a drawing says to join",
+        "mark": "true",
+        "why": "shipyard work is done to plans and drawings",
+        "done": "kept"
+      }
+    ]
+  }
 }
