@@ -22,5 +22,37 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0204",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "A cheese can be aged under a coat of wax; a few months is a usual span for a mild young cheese.",
+        "mark": "true",
+        "why": "Waxed cheeses (of the Dutch kind, for one) are sealed in wax and often sold young, after weeks or a few months.",
+        "done": "kept"
+      },
+      {
+        "claim": "A cheese sealed in wax forms no strong-smelling rind.",
+        "mark": "true",
+        "why": "The wax keeps air and moulds off the surface, so no natural or washed rind of strong smell forms.",
+        "done": "kept"
+      },
+      {
+        "claim": "Cheese flavours range from nutty to grassy to sweet.",
+        "mark": "true",
+        "why": "Common words of cheese tasting; each is found in real cheeses.",
+        "done": "kept"
+      },
+      {
+        "claim": "The cheese of high pastures is often made as hard wheels, stronger than a young, mild cheese.",
+        "mark": "true",
+        "why": "Mountain cheeses of the Alpine kind are large hard wheels, aged long and stronger in taste; the valley, its fair, its makers and its forty years are a pictured case, plainly called imagined.",
+        "done": "kept"
+      }
+    ]
+  }
 }
