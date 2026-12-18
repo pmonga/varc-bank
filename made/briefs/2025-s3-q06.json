@@ -9,11 +9,12 @@
   "words": 120,
   "parent_close": "Two orders stood near each other: the right one, with the figures last, and one with the figures first. The sentence that brings in the coined term calls it one more of several, which seems to want the older terms named before it, and the figures do name them. What settles it: the figures also count the coined term, which cannot be counted before it is brought in as new; and as a close, the small share of the coined term backs the witness who turns it down.",
   "joins": [
-    "a line with a time marker that tells of a group coining a new term, one more of several, and brings that term in as new",
-    "a line that opens with a pointer back to that act and, with a granting join, sets a general objection against the reasoning behind it",
-    "a first-person line: the writer puts the coined term to a known witness, who turns it down for a term of their own; it needs the coined term already known",
-    "a closer of figures: the share who use each term, the coined one least, which backs the refusal"
+    "a line with a time marker that tells of a group coining a new term, one more of several, and brings that term in as new. It opens by sense: it brings the term in as new, and the other lines need it known; it points back to nothing.",
+    "a line that opens with a pointer back to that act and, with a granting join, sets a general objection against the reasoning behind it. Joined by a pointing word alone in the parent: its opening pointers need a group's act just told, and only the coining line tells one. The made one may keep this one join so.",
+    "a first-person line: the writer puts the coined term to a known witness, who turns it down for a term of their own; it needs the coined term already known. Joined by sense: a claim and its case (the general objection, then a witness who bears it out), and a term is brought in before it is put to anyone; no pointing word.",
+    "a closer of figures: the share who use each term, the coined one least, which backs the refusal. Joined by sense: a claim and its proof (the figures back the refusal), and the figures count the new term, so they cannot come before it is brought in; no pointing word."
   ],
+  "pointer_joins": 1,
   "skills": [
     "S-order-sentences",
     "S-sentence-links"

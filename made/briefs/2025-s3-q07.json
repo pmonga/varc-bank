@@ -7,12 +7,13 @@
   "sentences": 5,
   "words": 77,
   "joins": [
-    "an opener that calls a trait shared by all people, and says it draws on many inner resources",
-    "a line that goes with the opener on its two themes: the trait is among the hardest of tasks, and it is found in every society",
-    "a line that restates the spread: the urge behind the trait is inborn in all and runs through daily life",
-    "a closer that opens with a pointer back to that inborn urge, and ties it to who people are",
-    "the odd sentence: it turns to the trait's pull on feeling and the study that pull has set going; no link of the other four needs it, and it needs none of them"
+    "an opener that calls a trait shared by all people, and says it draws on many inner resources. It opens by sense: a general claim with two themes the rest take up; it points back to nothing.",
+    "a line that goes with the opener on its two themes: the trait is among the hardest of tasks, and it is found in every society. Joined by sense: it shares the opener's two themes (a claim and its restating); no pointing word.",
+    "a line that restates the spread: the urge behind the trait is inborn in all and runs through daily life. Joined by sense: a general point widened to daily life and to an urge in all; no pointing word.",
+    "a closer that opens with a pointer back to that inborn urge, and ties it to who people are. Joined by a pointing word alone in the parent: its pointing phrase renames the inborn urge just told. The made one may keep this one join so.",
+    "the odd sentence: it turns to the trait's pull on feeling and the study that pull has set going; no link of the other four needs it, and it needs none of them. Told apart by sense: a new topic no link takes up; no pointer is missing from it. The made one is told apart by sense as well."
   ],
+  "pointer_joins": 1,
   "skills": [
     "S-odd-sentence",
     "S-sentence-links"

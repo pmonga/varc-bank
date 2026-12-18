@@ -9,12 +9,13 @@
   "words": 120,
   "parent_close": "Two sentences could each be taken as the one left out: the true odd one, on a side trait of the group, and the background line on what the group is. The opener and the two lines on the findings are fixed, so one of the two background lines must go. The pointer word of the odd one fits best after the other background line, so a reader may keep the two together and look for the odd one elsewhere, or let the odd one follow the opener and drop the other. What settles it: a report of findings on the group needs to say what the group is, while the side trait bears on nothing the research found.",
   "joins": [
-    "the opener: the only line that spells out the full name of a group the others name by a short form, and reports new research tying the group to a first effect, and that effect to many others",
-    "a line on the worth of the findings: a step toward how the effect comes about, and a use for a party outside the research",
-    "a line with an adding word that carries the research further, to effects not yet known",
-    "a background line that says what the group is",
-    "the odd sentence: with a pointer word, on a side trait of the group; no line on the research needs it"
+    "the opener: the only line that spells out the full name of a group the others name by a short form, and reports new research tying the group to a first effect, and that effect to many others. It opens by sense: it alone spells the group out in full and states the research the rest take up; it points back to nothing.",
+    "a line on the worth of the findings: a step toward how the effect comes about, and a use for a party outside the research. Joined by sense, with a pointing word that does not settle it alone: a claim and its worth; its naming of the findings as known could also follow the line on further reach, and the reader must see that worth comes before reach.",
+    "a line with an adding word that carries the research further, to effects not yet known. Joined by sense: a general point and its widening (what was found, then what may yet be found); the adding word marks it, and its naming of the research as known does not settle it alone.",
+    "a background line that says what the group is. Joined by sense: a report of findings needs to say what its group is; no pointing word.",
+    "the odd sentence: with a pointer word, on a side trait of the group; no line on the research needs it. Told apart by sense: it bears on nothing the research found; its pointer is not missing, and even fits best beside the background line. The made one is told apart by sense as well."
   ],
+  "pointer_joins": 0,
   "skills": [
     "S-odd-sentence",
     "S-sentence-links"

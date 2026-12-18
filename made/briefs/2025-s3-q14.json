@@ -9,12 +9,13 @@
   "words": 103,
   "parent_close": "Two sentences could each be taken as the one left out: the true odd one, on how the team worked, and the background line on where most of a thing is usually made and by what. The closer also gives the usual view, so the background line can look like a repeat; drop it, and the line on method can seem to close the report. What settles it: the background line, the naming line, the finding and the surprise make a whole news opening, from the usual source to the new one to why it surprises, while the method starts a new step the four do not need.",
   "joins": [
-    "a background line on where most of a thing is usually made and by what: the usual view the finding turns from",
-    "a line that names a group of objects in full and says one thing they do, leaving open a second that must follow",
-    "a line with a pointer and an adding word: a team found the objects also do the second thing, in a place the usual view leaves out",
-    "a closer on why the finding surprises: it goes against the usual view",
-    "the odd sentence: on how the team worked; no line needs it, and it turns from what was found to how"
+    "a background line on where most of a thing is usually made and by what: the usual view the finding turns from. It opens by sense: it gives the usual view the finding turns from; it points back to nothing.",
+    "a line that names a group of objects in full and says one thing they do, leaving open a second that must follow. Joined by sense: a turn from the usual source to a new matter; it names the objects in full and points back to nothing.",
+    "a line with a pointer and an adding word: a team found the objects also do the second thing, in a place the usual view leaves out. Joined by sense, with a pointing word that does not settle it alone: the second deed the naming line leaves open is filled here, a paired frame opened and closed.",
+    "a closer on why the finding surprises: it goes against the usual view. Joined by a pointing word alone in the parent: it names the finding as a thing just said, and only the line before tells a finding. The made one may keep this one join so.",
+    "the odd sentence: on how the team worked; no line needs it, and it turns from what was found to how. Told apart by sense: it turns from what was found to how; no pointer is missing from it. The made one is told apart by sense as well."
   ],
+  "pointer_joins": 1,
   "skills": [
     "S-odd-sentence",
     "S-sentence-links"

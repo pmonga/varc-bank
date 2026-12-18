@@ -7,12 +7,13 @@
   "sentences": 5,
   "words": 128,
   "joins": [
-    "an opener that reports one expert's general claim about a whole class of things",
-    "a short sentence whose pointer word carries that claim over to one case",
-    "a sentence that opens with a join of consequence and adds a second expert's idea about the case, and what follows from it",
-    "a closer whose pointer refers back to that idea and draws the point",
-    "the odd sentence: about the same case but another side of it, and it opens on a conclusion word whose reason no other sentence gives"
+    "an opener that reports one expert's general claim about a whole class of things. It opens by sense: a general claim the rest narrow to one case; it points back to nothing.",
+    "a short sentence whose pointer word carries that claim over to one case. Joined by sense, with a pointing word that does not settle it alone: a general point and its narrowing to the case; the bare pointer could take up more than one idea, and the reader must see what the case serves.",
+    "a sentence that opens with a join of consequence and adds a second expert's idea about the case, and what follows from it. Joined by sense: a cause and its result (a second idea taken on because of what came before); its join of consequence is a signal word, not a pointer.",
+    "a closer whose pointer refers back to that idea and draws the point. Joined by sense, with a pointing word that does not settle it alone: a claim and what follows from it (the arrangement, then what it makes of the whole); the bare pointer needs the sense to find its idea.",
+    "the odd sentence: about the same case but another side of it, and it opens on a conclusion word whose reason no other sentence gives. Told apart by sense: another side of the case, which no link needs; its conclusion word with no reason in the set helps, but no pointer is missing from it. The made one is told apart by sense, by its side of the case, not by the missing reason alone."
   ],
+  "pointer_joins": 0,
   "skills": [
     "S-odd-sentence",
     "S-sentence-links"

@@ -9,12 +9,13 @@
   "parent_doubt": "our first solve marked this not sure; the key holds the same answer. A reader could take the general opener as the odd one and let the odd sentence open, with the turn word turning from it. Make the child so the odd sentence plainly uses the coined term before it is brought in, and the turn word plainly needs the general opener",
   "parent_close": "Two sentences could each be taken as the one left out: the true odd one, on how many people hold the narrower idea, and the broad opening line, which can look too general for the rest. If the broad line is dropped, the odd one can seem to open the paragraph and the next sentence's contrast word can seem to push against it. What settles it is order of terms: the odd one leans on a term not yet coined, and the contrast word needs the broad line before it.",
   "joins": [
-    "an opener that grants a broad idea is hard to pin down and says the writer will not settle it",
-    "a sentence that opens with a turn word and coins a narrower term for one kind of that idea, glossed in a dash aside",
-    "a sentence on how changes have already widened that kind, taken up with a pointer",
-    "a closer that calls one public measure a further step in the same direction, which needs the earlier steps before it",
-    "the odd sentence: on how many people back the narrower kind; it uses the coined term as already known, and no link of the other four needs it"
+    "an opener that grants a broad idea is hard to pin down and says the writer will not settle it. It opens by sense: a general point the next line narrows; it points back to nothing.",
+    "a sentence that opens with a turn word and coins a narrower term for one kind of that idea, glossed in a dash aside. Joined by sense, with a pointing word that does not settle it alone: a general point and its narrowing, marked by a turn; the turn word needs the broad idea before it, and its pointing phrase could land on more than one line.",
+    "a sentence on how changes have already widened that kind, taken up with a pointer. Joined by sense, with a pointing word that does not settle it alone: a term brought in, then taken up as known, with how it has already grown; other lines take up the term too.",
+    "a closer that calls one public measure a further step in the same direction, which needs the earlier steps before it. Joined by sense: an order in time a reader must work out (the earlier steps, then a further one); its pointing word, like the others', does not settle it alone.",
+    "the odd sentence: on how many people back the narrower kind; it uses the coined term as already known, and no link of the other four needs it. Told apart by sense: it uses the term before it is brought in and adds a point no link needs; no pointer is missing from it. The made one is told apart by sense as well."
   ],
+  "pointer_joins": 0,
   "skills": [
     "S-odd-sentence",
     "S-sentence-links"

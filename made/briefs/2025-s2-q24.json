@@ -7,11 +7,12 @@
   "sentences": 4,
   "words": 91,
   "joins": [
-    "an opener that brings in a common, well-liked experience with no pointer back",
-    "a sentence that points back to that experience and says its cause is a slow hidden process, not the plain one a reader would guess",
-    "a sentence that tells the process, ending on a set of things it gives off",
-    "a closer that points back to that set and lists its members, each with its own quality"
+    "an opener that brings in a common, well-liked experience with no pointer back. It opens by sense, and by having nothing to point back to: it brings in the subject the rest explain.",
+    "a sentence that points back to that experience and says its cause is a slow hidden process, not the plain one a reader would guess. Joined by a pointing word alone in the parent: its pointing phrase names the experience just brought in. The made one may keep this one join so.",
+    "a sentence that tells the process, ending on a set of things it gives off. Joined by sense: a general point and its narrowing (the claim of a hidden cause, then the process told step by step); no pointing word.",
+    "a closer that points back to that set and lists its members, each with its own quality. Joined by a pointing word alone in the parent: its pointing phrase names the set just given off. The made one must earn this join by sense instead: its pointer may stay but must not settle it alone (another sentence offers a set it could also land on), and the members must be what only the process could give off, so a reader places the list by what it says."
   ],
+  "pointer_joins": 2,
   "skills": [
     "S-order-sentences",
     "S-sentence-links"

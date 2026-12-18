@@ -63,6 +63,8 @@ The notes themselves are not in this repo. Lines from a note are taken from what
 - The right choice is the longest (by words, a tie counted) in at most one question of a set, and in at most one of the standing-alone questions with choices; a question whose choices all have the same number of words, such as a gap question, is not counted (note 0138). (note 0095; `check-made.ts` 6)
 - For an order or a gap, every other order or gap is tried, and each but one is ruled out on a mark in the text. (note 0108)
 - The place of the right choice, and of each wrong one, is set by `made.ts` from the id; it is not ours to pick. A typed question keeps `right_order`, its whole right order of labels. (design copy; notes 0095, 0100; `check-made.ts` 7)
+- In a made order or odd-one-out question, at most one join rests on a pointing word alone (a word such as this, that, these, those, such, it, they, or a 'the' that names a thing just said). Every other join is earned from what the sentences say: a cause and its result, a claim and its case, a general point and its narrowing, a turn against what came before, an order in time a reader must work out. Ask of each: could it be solved by pointing words alone? If so, it is made again. (the owner's side, 18 Dec, entry 12)
+- A brief of an order or odd-one-out question says, for each join, how the parent makes it: by a pointing word alone, or by sense (and which kind of sense). The made question is no easier than its parent: no more joins by a pointing word alone than the parent has, and never more than one. (the owner's side, 18 Dec, entry 12)
 
 ## The records
 
