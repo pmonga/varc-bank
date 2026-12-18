@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q21-1",
+  "answer_form": "choice",
+  "text": "Take each paragraph's chief idea in turn. Which set of four terms, drawn from the passage, follows them best?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "fever of summits – tinned meat – crevasses – 1890 to 1985"
+    },
+    {
+      "id": "2",
+      "text": "fever of summits – ledger of graves – arithmetic of glory – fever has cooled"
+    },
+    {
+      "id": "3",
+      "text": "fever of summits – ledger of graves – minister of education – poor summers"
+    },
+    {
+      "id": "4",
+      "text": "four hundred porters – ledger of graves – public loans – schoolchildren"
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s3-p4-1"
+}

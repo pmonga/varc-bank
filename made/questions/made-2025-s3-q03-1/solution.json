@@ -1,0 +1,36 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "Keep both pairs",
+      "steps": [
+        "Find the paragraph that sets out the two powers.",
+        "Note which face of the city each power answers to.",
+        "Choose the choice that keeps both pairs."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "its first half is the passage's, but the passage never calls the drifting power older or gentler; it pairs that power with the city's surfaces and encounters"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "this is true of one walker in the passage, but it tells which power that walker uses, not how the two powers differ"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "cutting corners and the planners' paths belong to the third paragraph's account of what purposeful walkers do on lawns; the passage never makes them the nature of the two powers"
+    }
+  ],
+  "check": "the second paragraph pairs the aiming power with the network of routes and the drifting power with surfaces and encounters; only the chosen line keeps both pairs; one keeps a half and adds a claim not made, one tells what one walker leans on, one borrows the third paragraph's words",
+  "sure": "sure",
+  "doubt": null
+}

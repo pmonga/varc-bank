@@ -1,0 +1,42 @@
+{
+  "asks": "the one of four inferences that the passage does not support",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "the small parties still matter: they do nearly all the climbing and shape the next climbers' habits; nothing is said of how safe they are"
+  },
+  "entry_point": "the 'only one is not supported' of the stem, then the last paragraph",
+  "ways": [
+    "Find the one the passage does not give"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "setting the slowing against the climbing that goes on may look like a stretch",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it is a pointed charge that may seem too bold for the passage",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "it sounds like a verdict the writer does not quite pass",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole passage",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "fair: it may look like a stretch"
+    }
+  }
+}

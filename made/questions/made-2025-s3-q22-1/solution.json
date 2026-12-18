@@ -1,0 +1,38 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "Follow the turn",
+      "steps": [
+        "Note that the two famous expeditions are given as only some fruits of the drive.",
+        "Follow the turn word, 'but', to the many smaller parties, also of the drive.",
+        "Choose the choice that says the drive shows in small ventures too."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the files of laden men and the pennants are said of every venture of the drive, not of the two named ones alone"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "tinned meat and ladders are separate items of a list of what the ventures carried; the passage makes no claim joining them to the porters"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "'most visible' is said of the two expeditions as fruits of the drive, not of the men who led them"
+    }
+  ],
+  "check": "the sentence names the two expeditions, then turns with 'but they were only the most visible fruits of a drive that also sent out' nine hundred smaller parties; the point is that the drive shows in the small as well as the great; the others lift an image, list items or an adjective and fix them to the wrong thing",
+  "sure": "sure",
+  "doubt": null
+}

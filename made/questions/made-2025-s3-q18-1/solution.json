@@ -1,0 +1,40 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "Test each finding against the account",
+      "steps": [
+        "Restate the stem: three findings cut against the account; find the one that does not.",
+        "Test the old names let fall by the Old Quarter's own people: it undercuts their claim and the passage's cause of loss.",
+        "Test the charter of 1702: it gives the ordinance's power a precedent the passage denies.",
+        "Test the postal act that kept every name: it removes the cause of loss the passage names.",
+        "The clerks who never saw the Old Quarter fit the picture of control set over it from outside; choose it."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "it makes the Old Quarter's own people the cause of the loss, against the passage's account of the loss and of their claim, so it weakens"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the passage says no earlier charter or statute had given the council that say; a charter of 1702 would be a precedent, so it weakens"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the passage lays the great loss of names on that act; if it kept every name, the one cause of loss the passage names is gone, so it weakens"
+    }
+  ],
+  "check": "the account rests on three points: the ordinance's power had no precedent, the postal act of 1924 drove the loss of names, and the Old Quarter holds the longest claim against an office set over it from outside; the chosen finding fits that picture; each other finding undoes one point",
+  "sure": "sure",
+  "doubt": null
+}

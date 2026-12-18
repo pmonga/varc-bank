@@ -1,0 +1,37 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "Read the word by what it joins",
+      "steps": [
+        "Note that the word joins each venture, with its men and its gear, to an abstract longing.",
+        "So it means a thing that embodies or shows that longing.",
+        "Choose the pair that gives that sense."
+      ],
+      "skills": [
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "'shape' comes near the sense of a solid form, but 'feasibility', being workable, is no part of it"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "lasting and being well timed have no bearing on a thing that embodies a longing"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "these name the act of mounting and sending a venture, not the venture as the form a longing takes"
+    }
+  ],
+  "check": "each venture, a thing of men and gear, 'was an avatar of one longing': the venture is the longing given a body and shown forth; only the chosen pair has that sense; the others are half of it, beside it, or the act of making",
+  "sure": "sure",
+  "doubt": null
+}

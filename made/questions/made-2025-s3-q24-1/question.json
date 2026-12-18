@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q24-1",
+  "answer_form": "choice",
+  "text": "Of the four inferences below, only one is not supported by the passage. Which is it? That:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the whole venture was very costly, and it may not have been worth what it cost the republic."
+    },
+    {
+      "id": "2",
+      "text": "the small parties that now do nearly all the climbing are safer than the great expeditions were."
+    },
+    {
+      "id": "3",
+      "text": "though the age of great expeditions has ended, climbing on the republic's high peaks has not stopped at all."
+    },
+    {
+      "id": "4",
+      "text": "the great expeditions did more to fill the capital's newspapers than to add to knowledge of the mountains."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s3-p4-1"
+}

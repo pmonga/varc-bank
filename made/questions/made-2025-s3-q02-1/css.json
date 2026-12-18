@@ -1,0 +1,42 @@
+{
+  "asks": "the cause, as the passage gives it, of the stroller's errand drifting into an outing",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "the stroll lets the lines between kinds of activity grow faint, and that is why an errand drifts into an outing; it still keeps its manners and binds mood to matter"
+  },
+  "entry_point": "the words 'This is why' in the first paragraph",
+  "ways": [
+    "Find the cause the first paragraph gives"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "it speaks of purpose and of the stretches of a walk, which the passage discusses",
+      "parent_choice": "1",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "the stroll keeps no fixed order, which can be stretched into keeping no rules at all",
+      "parent_choice": "3",
+      "fault": "too strong"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "the stroll does let tasks blur, and it has no destination, so 'aimless' sounds near",
+      "parent_choice": "4",
+      "fault": "outside the text"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "the first paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near: the stroll does keep no fixed order, but the passage says it keeps its rules"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "asks": "which set of terms best maps the main arguments of the passage",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "the scale of the drive, its costs, how they were excused, and its cooling now, each carried by a striking phrase"
+  },
+  "entry_point": "the striking phrase of each paragraph",
+  "ways": [
+    "Name each paragraph's chief idea"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "its first term is right, and the rest are all in the passage",
+      "parent_choice": "1",
+      "fault": "part for the whole"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "every term is from the passage and one is a key phrase",
+      "parent_choice": "2",
+      "fault": "half right"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "its first two terms are right, and poor summers are named in the last paragraph",
+      "parent_choice": "4",
+      "fault": "half right"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole passage",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: its first two terms are right"
+    }
+  }
+}

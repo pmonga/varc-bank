@@ -1,0 +1,42 @@
+{
+  "asks": "why purposeful walkers keep the practice of cutting worn tracks, as the passage explains it",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "taking in every surface was judged beyond reach, so the walkers turned to mastering routes; the worn tracks prove that mastery"
+  },
+  "entry_point": "the words 'the proof of their mastery is written on the ground'",
+  "ways": [
+    "What the practice proves"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "it is just what the passage reports of the tracks",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it is stated in the same paragraph, right after the tracks",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "taking in the streets is an aim the paragraph names",
+      "parent_choice": "4",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the third paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near for a quick reader: the paragraph names that aim, but as the one given up"
+    }
+  }
+}

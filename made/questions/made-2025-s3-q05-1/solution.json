@@ -1,0 +1,40 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "Test each fact against the marks",
+      "steps": [
+        "Restate the stem: find the one fact that does not cut against the account of the stroll.",
+        "Test the walks kept to set-apart hours against the passage's claim that the stroll is woven into the rest of life.",
+        "Test the same streets in the same order against the claim that the stroll keeps no fixed order.",
+        "Test the turns planned to save time against the claim that the stroll is not governed by calculation.",
+        "The street taken because it looks inviting repeats a practice the passage reports, so it cannot weaken; choose it."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "the passage has the stroll woven into the rest of life, taken between other things; walks kept to set-apart hours deny that mark, so this weakens"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the passage stresses that the stroll keeps no fixed order; the same streets in the same order deny it, so this weakens"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the passage says the stroll is not governed by calculation; turns planned to save time are calculation, so this weakens"
+    }
+  ],
+  "check": "the fourth paragraph rests the account on no fixed order, a place in the rest of life, a loose frame and no calculation; the chosen fact is one the passage itself gives (the stroller turns left because a street looks inviting); each other fact denies one mark",
+  "sure": "sure",
+  "doubt": null
+}

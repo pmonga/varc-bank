@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q17-1",
+  "answer_form": "choice",
+  "text": "The passage speaks of \"a local row\" that became \"a citywide one\". According to the passage, what brought this about?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The draft code was meant to scrub away the names honouring the leaders of the 1871 rising."
+    },
+    {
+      "id": "2",
+      "text": "The Old Quarter feared losing its oldest names, and it was right to fear the council's plans."
+    },
+    {
+      "id": "3",
+      "text": "The draft code followed the clauses of the Street Naming Ordinance of 1887."
+    },
+    {
+      "id": "4",
+      "text": "The assembly charged that the code would let the council sell street names to sponsors."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s3-p3-1"
+}

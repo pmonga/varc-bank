@@ -1,0 +1,38 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Read the ground given at once",
+      "steps": [
+        "Go to the opening of the second paragraph.",
+        "Note the ground given there for the wider quarrel: the draft copied an older ordinance.",
+        "Choose the choice that names that ground."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "it tells the first quarrel, not what widened it, and adds a verdict for one side that the passage never gives"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "this charge is in the passage, but it began the first quarrel; the second paragraph gives a different ground for its spreading"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the passage gives that aim to the sponsors of the ordinance of 1887, not to the draft of 2019"
+    }
+  ],
+  "check": "the second paragraph's first sentence names what made the row citywide, after the colon: the draft followed the ordinance of 1887 clause for clause; the chosen line says that; the others give the first quarrel, its charge, or the ordinance's aim",
+  "sure": "sure",
+  "doubt": null
+}
