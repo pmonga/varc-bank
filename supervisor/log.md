@@ -1503,3 +1503,12 @@ One short entry for each round, newest last.
 - **Sent 0170** (blind 14 on p2-2), **0171** (blind 15 and readings 14-15), **0172** (units s1-q10-1 and s1-q17-1 from briefs with parent_close).
 - Decided nothing. for-owner: nothing new.
 - Queue: 0169 (running), 0170, 0171, 0172.
+
+## Round 137, Fri 18 Dec 2026, 16:50–16:55 IST
+
+- New: 0169's and 0170's reports (read whole); merged `b928d04`, `ec839b6`. No new owner entry.
+- **Reviewed `a146263..ec839b6` (0169, 0170).** 0169: 8 units validated then active (20 files: status, version, updated, two review entries each; by code nothing else in made/ changed). 0170: blind-14 (alone, first), compare-14 (4/4 agree, all sure), one BANK_STATUS line each. No code, test, protected or past_papers change; no secret.
+- Ran in my copy (main `ec839b6`, load ~5): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 units (20 active, 0 validated, 1 draft).
+- **Sent 0173** (fact lists of s1-q10-1 and s1-q17-1, fresh session; stops if 0172 not on main).
+- Decided nothing. for-owner: nothing new.
+- Queue: 0171 (running), 0172, 0173.

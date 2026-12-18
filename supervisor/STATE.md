@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 16:55 IST, round 137.
+
+- **Head of `main` last reviewed:** `ec839b6` (0170 merge; 0169 merge `b928d04`). Both reports read whole. **Both sound.**
+  - Diff `a146263..ec839b6`: 0169: 3 passage.json + 17 metadata.json (status, version, updated, 2 review entries each: supervisor 0169, owner 0143) + BANK_STATUS. By code no other line in made/ changed. 0170: blind-14.json (own commit `22a4d00`, alone, first), compare-14.json (4/4 agree, all sure), BANK_STATUS. No code, test, package, protected, past_papers change; no secret; no skip/only/todo.
+  - Ran (main ec839b6, load ~5, agent on 0171): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 units (20 active, 0 validated, 1 draft).
+- **Queue:** 0171 (running since ~16:48 IST), 0172, 0173 (sent this round).
+- **On 0171:** blind 15 + readers-14-15. Only those 3 files + BANK_STATUS; blind commit alone first. If all 4 agree, both sure -> send validate/active note for p2-2 (copy of 0169, one set). Before it: my own read, answer first, of q10-2, q12-2, q13-2 (q11-2 read round 136).
+- **On 0172:** units made-2025-s1-q10-1 (summary) and s1-q17-1 (odd one out) from briefs with parent_close. Check: only 8 unit files + BANK_STATUS; check-made 0; my own 5-word search vs parent; read both, answer first; report's rule-4 line (mark that settles the parent's close) must hold in the text; right-longest count.
+- **On 0173 (sent):** fact lists of s1-q10-1, s1-q17-1 (fresh session; copy of 0163). Only the two metadata.json + BANK_STATUS; read every claim; no make-again or say which.
+- **Next notes to write:** validate/active p2-2 after 0171 read; blinds 16/17 + readers for s1-q10-1, s1-q17-1 after 0173; then briefs+units for s2-q05/q06/q22, s3-q06/q14, a paper at a time; then CAT 2024. Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 136:**
+
+
 **Written:** Fri 18 Dec 2026, 16:45 IST, round 136.
 
 - **Head of `main` last reviewed:** `a146263` (0168 merge; 0167 merge `e8ca26a`). Both reports read whole. **Both sound.**
