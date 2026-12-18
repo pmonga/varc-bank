@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 15:18 IST. The fact list of the remade place-the-sentence question (0157) is merged. Checked: sound.** All checks pass (495 tests).
+  - A fresh session listed 10 facts of the world in it; all 10 true. I read each and agree. No text changed.
+  - Still draft: two fresh blind readings come next, with slot 3's units.
+  - Queue: 0158 (running, slot 3's four reading sets), 0159, 0160, 0161.
+
 - **18 Dec 2026, 15:11 IST. Six more of our units are live (0155), and the place-the-sentence question is made again (0156). Both merged. Checked: sound.** All checks pass (495 tests).
   - 0155: one reading set of four and two standing alone, marked by the program. **Live now: 12 units** (my count by code: 36 files active). No past unit is active.
   - 0156: only the given sentence changed (by code: the lead line and the paragraph are the same). It now points back to the bond already told, so the rival gap fails on three plain grounds. I placed it myself first: the record's gap, sure. Draft until its fact list (0157, running) and two fresh readings.

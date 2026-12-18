@@ -1412,3 +1412,12 @@ One short entry for each round, newest last.
 - Ran in my copy (main `5df994d`, load ~5.4): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0. 12 units active (36 files).
 - Sent no note (queue of four behind 0157). Decided nothing. for-owner: Taken in 15:11.
 - Queue: 0157 (running), 0158, 0159, 0160, 0161.
+
+## Round 128, Fri 18 Dec 2026, 15:17–15:18 IST
+
+- New: 0157's report (read whole); merged `67ff617`. No new owner entry. Agent on 0158; 0159-0161 queued.
+- **Reviewed `5df994d..67ff617` (0157).** q23-3's fact list (10 claims, all true) and one BANK_STATUS line. No text, code, test, package, protected, past_papers or study change; no secret.
+- Read all 10 claims as a teacher: I agree each is true.
+- Ran in my copy (main `67ff617`, load ~5.9): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- Sent no note (queue of three behind 0158). Decided nothing. for-owner: Taken in 15:18.
+- Queue: 0158 (running), 0159, 0160, 0161.

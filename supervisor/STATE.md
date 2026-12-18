@@ -1,5 +1,21 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 15:18 IST, round 128.
+
+- **Head of `main` last reviewed:** `67ff617` (0157 merge). 0157 report read whole. **Sound.**
+  - Diff from `5df994d`: q23-3 metadata.json (facts list added, 10 claims, all true, made_up false, done kept) + BANK_STATUS 1 line. No text, code, test, package, protected, past_papers, study change. No secret.
+  - Teacher read of all 10 claims: each true (villein unfree, bound to manor; plague cut hands; bond loosened 14th-15th c., few left by 1500; villain from same word; pejoration; other country words e.g. churl/boor). Claims = q23-2's nine + the plague-years loosening, as expected.
+  - Ran (main 67ff617, load ~5.9, agent on 0158): types 0; npm test 495 pass; check-made 0 (13 units, all pass); check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Queue:** 0158 (running since ~15:10 IST), 0159, 0160, 0161. Agent not idle. Sent nothing this round.
+- **On 0158-0161:** as round 126 / 124 below.
+- **Next notes to write:** as round 126 (fact lists of the 8 slot 3 units after 0158/0159, fresh session, copy of 0141/0157; then blinds 12/13 on the draft sheet with q23-3 + slot 3 together; readers-12-13; validate/active; code look for typed-answer notes; count by kind and skill when CAT 2025 done; small mends as round 113).
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 127:**
+
 **Written:** Fri 18 Dec 2026, 15:11 IST, round 127.
 
 - **Head of `main` last reviewed:** `5df994d` (0156 merge; 0155 merge `d907442`). Both reports read whole. **Sound.**
@@ -13,8 +29,6 @@
 - **Next notes to write:** as round 126 (fact lists of the 8 slot 3 units after 0158/0159, fresh session, copy of 0141; then blinds 12/13 on the draft sheet with q23-3 + slot 3 together; readers-12-13; validate/active; code look for typed-answer notes; count by kind and skill when CAT 2025 done; small mends as round 113).
 - **Decided this round:** nothing.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
-
-## Earlier rounds
 
 - **Round 126:**
 
