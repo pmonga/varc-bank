@@ -1,0 +1,42 @@
+{
+  "asks": "the summary that best keeps the essence of a short paragraph",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "a maker's bead frame, made to teach counting in groups by two sets of rules set against each other; a later salesman's simpler copy sold to a supplier, which paid her a little, kept any share and named him maker; a closer on her name and lesson hidden behind his tale"
+  },
+  "entry_point": "the closer's 'Brannick's name and lesson were hidden'",
+  "ways": [
+    "Follow the run to the loss the paragraph ends on"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "the maker's work was taken and she was paid almost nothing, which the paragraph bears out",
+      "parent_choice": "2",
+      "fault": "too strong"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "the kitchen table, the older frame and the simpler one are all in the paragraph",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "checked fact by fact, the simpler copy, the small sum, the share held back and the salesman's name are all right",
+      "parent_choice": "4",
+      "fault": "outside the text"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: its facts are right, but it centres the buyer, adds a motive and a success, and drops the lesson"
+    }
+  }
+}

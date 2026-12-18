@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s2-q06-1",
+  "section": "VARC",
+  "area": "VA",
+  "kind": "summary",
+  "family": "2025-s2-q06",
+  "source": {
+    "from": "made in the bank, from its parent's brief",
+    "brief": "made/briefs/2025-s2-q06.json"
+  },
+  "made": "written by AI",
+  "note": "0186",
+  "status": "draft",
+  "review": [
+    {
+      "by": "agent",
+      "note": "0186",
+      "what": "made from the brief alone, blind to the parent; our own writing; no facts list yet",
+      "on": "2026-12-18"
+    }
+  ],
+  "version": 1,
+  "created": "2026-12-18",
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,39 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "The tale first, then the line that answers it",
+      "steps": [
+        "The given sentence raises a doubt that people made the bell, and tells a tale that gives it another maker, spirits.",
+        "Find the line that answers that doubt: the one that opens 'Not by spirits, then, but by people'.",
+        "Place the sentence just before it, after the bell is named and called the most sought-after.",
+        "Find the choice that names that gap."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "at gap 2 the sentence comes after 'Not by spirits, then', so the denial of the spirits stands before any tale of spirits is told; and it cuts the casting in bronze from 'That bronze was itself a making', which takes up that bronze as one account of the making"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "at gap 3 the denial of the spirits again comes before the tale it answers; and the sentence splits the account of the making, from the metal's source to the family that did the casting"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "at gap 4 the tale is told only after the line that answered it, far back, with 'Not by spirits, then' left with nothing before it; and the list of those who prized the bell, ending on our own day, already closes the paragraph"
+    }
+  ],
+  "check": "the opening pair names the bell and calls it the most sought-after of that country's bells; the given sentence's 'its voice' and 'made it' need the bell named, and its tale names spirits as the makers; the line after gap 1 opens 'Not by spirits, then, but by people', which denies that tale and needs it just before; then the bronze, the copper and tin it came from, the family that cast it, two measures of how fine it was, and those who prized it across the ages. Gaps 2, 3 and 4 each put the tale after its denial; gap 2 also cuts 'That bronze' from the bronze it takes up, gap 3 the source from the casting, and gap 4 adds the tale after the close. The sentence sums up no later part and does not close: it opens a question the next line answers",
+  "sure": "sure",
+  "doubt": null
+}

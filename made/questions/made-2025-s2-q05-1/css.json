@@ -1,0 +1,42 @@
+{
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "an opening pair names a much-loved bell; a line that is not a full sentence opens by denying spirits as its makers and tells how people cast it; the metal's source runs on from it; the family who cast it and two measures of its fineness; those who prized it across the ages"
+  },
+  "entry_point": "'spirits' in the given sentence's tale, and 'Not by spirits, then, but by people' after gap 1",
+  "ways": [
+    "The tale first, then the line that answers it"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "a far-off doubt and a tale share the air of renown of the list of admirers, so the sentence can look like a close",
+      "parent_choice": "1",
+      "fault": "a close chosen by a shared theme, not by a link"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "a small family that had cast nothing larger, and a bell of four tons, look like the very thing far-off doubters could not believe",
+      "parent_choice": "3",
+      "fault": "breaks a run on another point"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "casting in a pit under the earth sounds strange enough to have given rise to a tale of spirits working underground",
+      "parent_choice": "4",
+      "fault": "breaks a run on another point"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near in theme: the tale shares the air of renown of the list of admirers, but the line that answers it lies far back"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "asks": "which of five sentences does not belong in the paragraph the other four make",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "four sentences run from a survey that ties an imagined island's springs, named in full and in short, to a moss and the moss to other effects, to what the springs are and that their water is warm, to the worth of the findings with 'that warmth', to a further step with 'also'; the fifth is on the old names of the pools"
+  },
+  "entry_point": "the short form HUS, 'that warmth' and 'also'",
+  "ways": [
+    "Follow the short name and 'that warmth'"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "it is plain background with nothing on the findings, and the names sentence's 'Their' fits well after it, so the two can seem to go together while this one is dropped",
+      "parent_choice": "1",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "it is the longest, crowded with a list of effects, and can seem overloaded",
+      "parent_choice": "2",
+      "fault": "a general opener taken for a stray"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it speaks only of what may yet be found, so it can look like a loose end",
+      "parent_choice": "4",
+      "fault": "a closing line taken for one that stands alone"
+    },
+    {
+      "choice": "5",
+      "why_tempting": "it turns to road builders, a party outside the survey, and can look like a step away",
+      "parent_choice": "5",
+      "fault": "a needed link taken for a stray"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "all five sentences",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: background with nothing on the findings, beside which the odd sentence's pointer fits"
+    }
+  }
+}

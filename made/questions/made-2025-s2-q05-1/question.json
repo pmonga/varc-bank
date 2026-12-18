@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s2-q05-1",
+  "answer_form": "choice",
+  "text": "One sentence has been taken out of the paragraph below. Pick the gap, 1 to 4, where it fits best.\nSentence: So pure was its voice that in far-off cities many doubted any people could have made it, and a tale held that spirits had cast it underground and left it for the town to find.\nParagraph: In the imagined hill town of Merrowgate hung a bell its people called the Old Voice, and spoke of it as fondly as of a grandmother. Of all the bells in that country it was the most sought-after, the one travellers walked a day out of their way to hear. ____(1)____ Not by spirits, then, but by people: cast in bronze in a pit dug beside the tower, through a long run of steps, from the clay mould to the slow cooling under earth. ____(2)____ That bronze was itself a making, melted from copper and tin that carters brought up the hill from mines two valleys apart. ____(3)____ The casting was the work of one family, who had cast nothing larger than a cowbell. Yet their bell weighed close to four tons, and after one stroke its hum hung over the valley for a full minute. Pilgrims on the old roads stopped to hear it, poets of the next age set it in their verse, and in our own day people climb the hill with microphones to record it. ____(4)____",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Gap 1"
+    },
+    {
+      "id": "2",
+      "text": "Gap 3"
+    },
+    {
+      "id": "3",
+      "text": "Gap 4"
+    },
+    {
+      "id": "4",
+      "text": "Gap 2"
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}

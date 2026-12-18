@@ -1,0 +1,49 @@
+{
+  "answer": "1",
+  "right_order": [
+    2,
+    3,
+    5,
+    4
+  ],
+  "ways": [
+    {
+      "name": "Follow the short name and 'that warmth'",
+      "steps": [
+        "Find the opener: the only sentence that spells out the springs' full name beside its short form, and states what the survey found.",
+        "Place the two sentences on the findings after it: their worth, whose 'that warmth' needs the warm water told before it, then their reach, with 'also'.",
+        "Keep the background sentence that says what the HUS are and that their water comes up warm, which the worth sentence points back to.",
+        "The sentence on the pools' old names bears on nothing the survey found and is needed by no link: it is odd."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "it says what the HUS are, which a report of findings on them needs, and it alone says their water comes up warm, so the worth sentence's 'that warmth' points back to it"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "it alone spells out the full name that the others use in short (HUS) and states what the survey found, so it must open"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "its 'also' adds the team's next step to the findings and their worth, carrying the survey on to what may yet be found; it is where the paragraph ends"
+    },
+    {
+      "choice": "5",
+      "why_wrong": "'The findings' takes up what the opener reports, and 'that warmth' takes up the warm water of the background sentence; its turn to road builders gives the findings' worth right after they are stated"
+    }
+  ],
+  "check": "opener with the full name and the short form, the survey's tie of the springs to the moss and of the moss to several effects; the background sentence on what the HUS are, the only place their warmth is told; the worth sentence, whose 'that warmth' points back to it, with a use for road builders; the reach sentence with 'also', which ends. The names sentence, tried in each place: first, its 'Their' has nothing before it and the opener must open; after the opener, it speaks of 'one pool' before anything has said the springs are pools; after the background sentence, it cuts 'that warmth' from the warm water it points to; after the worth sentence, it leaves 'also' adding the team's plan to the pools' names; last, its 'Their' would fall on the effects nobody has looked for, after the paragraph has turned to what may yet be found. No tie of the four needs it, and no finding touches the names",
+  "sure": "sure",
+  "doubt": null
+}
