@@ -70,7 +70,8 @@
       "steps": [
         "Find how the text glosses the process.",
         "Say its reverse in plain words.",
-        "Pick the case whose acts, not its labels, do that."
+        "Look past each choice's labels to what its acts do.",
+        "Pick the one case whose acts do the reverse."
       ],
       "form": "four choices, each a one-sentence case from public life",
       "asks": "which case comes nearest to the reverse of a process the text names",
@@ -79,17 +80,17 @@
         {
           "parent_choice": "2",
           "trap": "its acts run the same way as the process, but a voice in the case gives them a name for the reverse; the reader goes by the name, not the acts",
-          "fault": "a label taken for the thing"
+          "fault": "twist or reversal"
         },
         {
           "parent_choice": "3",
           "trap": "the same move again, with a different name for the reverse pinned on acts that go the process's way",
-          "fault": "a label taken for the thing"
+          "fault": "twist or reversal"
         },
         {
           "parent_choice": "4",
           "trap": "ends on the plainest name for the reverse, as a stated aim, but the acts it lists work against that aim",
-          "fault": "a label taken for the thing"
+          "fault": "half right"
         }
       ]
     },

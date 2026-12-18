@@ -140,8 +140,7 @@
         "K-academic-vocabulary"
       ],
       "steps": [
-        "Find the phrase in the third paragraph.",
-        "See what it is set against: reusing old patterns.",
+        "Find the phrase in the third paragraph and see what it is set against: reusing old patterns.",
         "Take the sense that makes the forms the medium's own.",
         "Pick that word."
       ],
@@ -152,7 +151,7 @@
         {
           "parent_choice": "2",
           "trap": "looks like part of the phrase, so it seems to translate it, but it means the reverse",
-          "fault": "a look-alike word"
+          "fault": "twist or reversal"
         },
         {
           "parent_choice": "3",
