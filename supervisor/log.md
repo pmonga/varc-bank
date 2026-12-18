@@ -1795,3 +1795,10 @@ One short entry for each round, newest last.
 - Ran on bd07307: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0 files (28 active, 13 draft).
 - Decided, the owner's to overrule: q16 made again with only the right choice's attitude word milder.
 - Sent 0212 (briefs 2024 slot 2: set p1 + 7 alone), 0213 (2 sets + 9 alone validated/active; old q19-4, q06-1 of 2025 out), 0214 (q24-3 afresh, one-home pointer test), 0215 (q16-3). Queue: 0212..0215.
+
+## Round 166 — Fri 18 Dec 2026, 21:33–21:35 IST
+
+- New: report 0211 (read whole). No new owner entry. Agent on 0212. `main` unchanged at `bd07307` (reviewed round 165).
+- Report 0211 sound: compare-23 failed once on two eight-word runs in the agent's own whys; reworded in a commit of their own, answers and sure untouched; then passed. Not loosened.
+- The agent's ask (a person on 2025-s2 q24-2) is met by queued note 0214 (q24-3 afresh). Nothing decided; no note sent; ran nothing (no new merge).
+- Queue: 0212 (running), 0213, 0214, 0215.

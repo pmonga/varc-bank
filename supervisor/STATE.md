@@ -1,5 +1,17 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 21:35 IST, round 166.
+
+- **Head of `main` last reviewed:** `bd07307` (0211 merge; unchanged on origin). Report 0211 now read whole. **Sound;** it matches my round 165 review.
+  - Report: compare-23 first run failed (two eight-word runs in the agent's own whys, set 1 q2 and alone 6); not loosened; two whys reworded in their own commit (`ff0c8c6`), no answer or sure changed; then passed. Honest and right.
+  - Agent's ask (a person on 2025-s2 q24, `made-2025-s2-q24-2`): already answered by note 0214 (made again afresh as q24-3; q24-2 out). No new note needed.
+- **Decided this round:** nothing.
+- **Queue (unchanged):** 0212 (running: briefs of 2024 slot 2), 0213, 0214, 0215. What to look for on each: as round 165 below.
+- **Next notes to write:** as round 165 below.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 21:27 IST, round 165.
 
 - **Head of `main` last reviewed:** `bd07307` (0211 merge; 0210 merge `eb88944`). Report 0210 read whole; **0211's report not yet in the mailbox: read it next round** (merge reviewed already). **Both sound.**
