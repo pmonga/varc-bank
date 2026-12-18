@@ -1,0 +1,57 @@
+{
+  "id": "2025-s1-q17",
+  "of": "question",
+  "note": "0113",
+  "status": "draft",
+  "kind": "odd-one-out",
+  "sentences": 5,
+  "words": 134,
+  "parent_doubt": "our first solve marked this not sure; the key holds the same answer. A reader could take the general opener as the odd one and let the odd sentence open, with the turn word turning from it. Make the child so the odd sentence plainly uses the coined term before it is brought in, and the turn word plainly needs the general opener",
+  "joins": [
+    "an opener that grants a broad idea is hard to pin down and says the writer will not settle it",
+    "a sentence that opens with a turn word and coins a narrower term for one kind of that idea, glossed in a dash aside",
+    "a sentence on how changes have already widened that kind, taken up with a pointer",
+    "a closer that calls one public measure a further step in the same direction, which needs the earlier steps before it",
+    "the odd sentence: on how many people back the narrower kind; it uses the coined term as already known, and no link of the other four needs it"
+  ],
+  "skills": [
+    "S-odd-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-reference-words",
+    "K-signal-words",
+    "K-paragraph-unity"
+  ],
+  "steps": [
+    "Find the sentence that coins the term: it opens with a turn word, so something comes before it.",
+    "Place the general opener before it.",
+    "Then the earlier steps, then the further step the closer names.",
+    "The sentence that uses the term as known and is needed by no link is odd."
+  ],
+  "form": "typed: five numbered sentences, the answer the number of the odd one",
+  "asks": "which of five sentences does not belong in the paragraph the other four make",
+  "right_answer": "the sentence on how widely the idea is backed, which uses the coined term before it is brought in and adds a point no link needs",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "long, and brings in outside changes, so it looks like a side line; but the further step of the closer needs it",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "parent_choice": "2",
+      "trap": "reads like a thesis that could stand alone; but it coins the term the others rest on",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "narrower than the broad idea, so it seems off topic; but it is the step the paragraph builds to",
+      "fault": "a closing line taken for one that stands alone"
+    },
+    {
+      "parent_choice": "5",
+      "trap": "general and abstract, so it seems off the topic; but the turn word of the next sentence has nothing to turn from without it",
+      "fault": "a general opener taken for a stray"
+    }
+  ]
+}

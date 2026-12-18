@@ -1,0 +1,51 @@
+{
+  "id": "2025-s1-q10",
+  "of": "question",
+  "note": "0113",
+  "status": "draft",
+  "kind": "summary",
+  "sentences": 8,
+  "words": 154,
+  "parent_doubt": "our first solve marked this not sure; the key holds the same answer. The nearest wrong choice keeps more of the middle detail and drops only the closing point the text stresses. Make the child so the stressed closing point plainly decides, and the near choice plainly misses it",
+  "joins": [
+    "an opener that sets a tension between two ways of taking from others",
+    "two sentences in favour of the good way and what it brings",
+    "a turn word: the line between the two ways is thin",
+    "a sentence that defines the bad way by what it lacks",
+    "a sentence listing its harms within the field",
+    "a closer marked by the writer as essential that carries the harm beyond the field, into society at large"
+  ],
+  "skills": [
+    "S-judge-summary",
+    "S-main-point"
+  ],
+  "knowledge": [
+    "K-summary-tests"
+  ],
+  "steps": [
+    "Trace the run of the text to the point it marks as essential.",
+    "Keep the tension and that closing point as the essence.",
+    "Find the one choice that keeps both.",
+    "Between two near choices, keep the one with the stressed closing point."
+  ],
+  "form": "four choices, each a one-sentence summary",
+  "asks": "the summary that best keeps the essence of a short text",
+  "right_answer": "the only choice that keeps the tension of the two ways and the closing point on the wider harm",
+  "traps": [
+    {
+      "parent_choice": "2",
+      "trap": "recasts the thin line as a plain choice between two acts, and loses the harms",
+      "fault": "twist or reversal"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "opens on a setting the text names, then lays a duty and a result on the doers that the text never gives",
+      "fault": "outside the text"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "accurate and vivid on the middle, so it seems to carry the most, but it stops at the harms within the field and drops the point the text ends on and stresses",
+      "fault": "part for the whole"
+    }
+  ]
+}
