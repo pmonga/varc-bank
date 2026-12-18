@@ -1913,3 +1913,13 @@ One short entry for each round, newest last.
 - **Withdrew 0226 (unstarted)** to keep that pace; text kept in `~/scratch-varc/round178/`; to be sent again unchanged after 0225's report + 15 min.
 - Decided: nothing.
 - Sent: nothing. Queue: 0225 (running).
+
+## Round 179 — Sat 19 Dec 2026, 03:37–03:40 IST
+
+- New: reports 0225, 0226; merges to `fd63d222`. Agent idle. No new owner entry (newest is 15).
+- **Merges reviewed: `02c598a2` (0225), `fd63d222` (0226). Sound.** Only blind-25, compare-25, readers-24-25, brief 2025-s1-p3, BANK_STATUS 2 lines. readers-24-25: 16/16 all agree and sure (my count). Brief read whole: no arts word or cast; rule-4 fields equal to the old by my own code.
+- 0226 ran though I withdrew it last round: the loop put the deleted note back. Lesson in STATE.
+- Ran on fd63d222: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 files (37/0/10).
+- Decided: nothing.
+- Sent: nothing (entry 15: 0226's report finished 03:36 IST; next note no sooner than 03:52). 0227 (validate the 10 draft units, take out old q24-1) drafted in `~/scratch-varc/round179/`, to send next round.
+- Queue: empty.

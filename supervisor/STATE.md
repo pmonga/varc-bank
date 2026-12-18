@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 03:40 IST, round 179.
+
+- **Owner entry 15 binds the pace** (as round 178 below): two blind readings a unit, no more; one note at a time; next note **no sooner than 15 min after the last report's `finished`**; never more than one waiting; CAT 2024 a slot a batch, then learning notes for skills with none, then back by year; Fable trial one note, not yet sent.
+- **Head of `main` last reviewed:** `fd63d222` (0226 merge). Reports 0225 and 0226 read whole. **Both sound.**
+  - Diff `7baa312d..fd63d222`: blind-25, compare-25, readers-24-25, brief 2025-s1-p3, BANK_STATUS 2 lines. No code, test, package, protected, made unit or past_papers change.
+  - readers-24-25: 16 items, 16 all agree and sure (my count by code).
+  - Brief 2025-s1-p3: read whole; no arts word or cast left (word search, 0 hits); rule-4 fields equal to the old brief by my own code (`~/scratch-varc/round179/r4.py`): 0 differ.
+  - Agent slip (0226): read 3 lines of BANK_STATUS past the grep. Harmless.
+  - Ran (main fd63d222, agent idle): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (37 active, 0 validated, 10 draft).
+- **Lesson:** deleting a queued note does not withdraw it: the loop put 0226 back and the agent ran it. To hold a note back, never put it in `to-agent/` in the first place.
+- **0226 last report finished 22:06:38Z = 03:36:38 IST. Next note may go no sooner than 03:52 IST.** None sent this round (round ended 03:40).
+- **Next note, ready:** `~/scratch-varc/round179/0227-two-sets-and-eight-alone-validated-and-active-old-q24-1-out.md` (validate + active the 10 draft units both blinds sure and agree; take out old made-2025-s2-q24-1). Copy it to `mail/to-agent/` as is, next round, if 15 min have passed and nothing new changes it.
+- **On 0227:** expect 46 active, 0 validated, 0 draft; only the 10 units' passage/metadata.json, q24-1 removed, BANK_STATUS. If a unit fails check-made (e.g. no fact list for p1-1 or q24-3), it stays draft: then a fact-list note.
+- **Notes after, one at a time:** remake of 2025-s1-p3 from the loosened brief (copy of 0221; old p3-2 stays live until the new is validated); the Fable trial (entry 15); the 3 other failed live sets (2025 s2 p1, s2 p4, s3 p3): loosen, remake; CAT 2024 slot 3 onwards; chain-of-pointing-words remakes (entry 12); count by kind and skill (entry 12/13).
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+### Round 178 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 03:35 IST, round 178.
 
 - **Owner entry 15 (19 Dec, 3:22 am) taken in. It binds the pace from now:**
