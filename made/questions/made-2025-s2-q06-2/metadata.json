@@ -19,6 +19,38 @@
       "on": "2026-12-18"
     }
   ],
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0192",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Water can keep time: a bowl with a fine hole in its base, set on water, fills and sinks in a set time.",
+        "mark": "true",
+        "why": "The sinking-bowl water clock is a well-known old device, used in South Asia, Persia and North Africa; the time to sink is fixed by the bowl and its hole.",
+        "done": "kept"
+      },
+      {
+        "claim": "Such a clock can be used to share one water channel by turns, each user's turn timed by the bowl.",
+        "mark": "true",
+        "why": "Timing irrigation turns by a sinking bowl is a known practice of dry lands, as in the shares of Persian underground channels and the falaj of Oman.",
+        "done": "kept"
+      },
+      {
+        "claim": "Bowls made alike, with a like hole, sink in the same time, so turns timed by them are equal.",
+        "mark": "true",
+        "why": "The time to fill rests on the bowl's size and the hole's size; made alike, they take the same time, as near as the making allows. This is the point of keeping matched bowls.",
+        "done": "kept"
+      },
+      {
+        "claim": "A small glazed clay bowl can serve as such a clock: it floats, fills through its hole and sinks.",
+        "mark": "true",
+        "why": "An open bowl floats by what it displaces, of clay as of metal, as a light clay bowl floats in a basin; water coming in through the hole sinks it. Most such clocks were of metal, but the text says only that this one was clay.",
+        "done": "kept"
+      }
+    ]
+  },
   "version": 1,
   "created": "2026-12-18",
   "updated": "2026-12-18"
