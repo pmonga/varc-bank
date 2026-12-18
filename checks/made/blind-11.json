@@ -1,0 +1,51 @@
+[
+  {
+    "item": "set 1, question 1",
+    "answer": "1",
+    "why": "The quoted line says the joining is what produces a richer grasp of night's meaning; choice 1 restates that as a means to an end. Choice 2 brings in fear of the dark, which the line does not mention, and makes the joining the thing understood. Choice 3 turns means and end around: the fuller grasp becomes the tool that does the joining. Choice 4 scrambles the parts, making human life serve the history, which the line never says.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 2",
+    "answer": "2",
+    "why": "The second paragraph ends by saying the lived night completes the measured record and does not take its place, so a claim that the felt night can replace the measurements runs against it: choice 2. Choice 1 matches its claim that the lived night is just as real. Choice 3 matches its point that we learn past feelings about darkness by reading such writings. Choice 4 matches its remark that memory and imagination are kept alive in those writings.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 3",
+    "answer": "1",
+    "why": "The example sets four people in one town on one night, each reading it for a different need, and concludes that a single night becomes several; that is what it is built to show, and it is how the account spans weather, senses and sleep. Choice 2 is a further remark added after the example with a 'moreover', not what the example demonstrates. Choice 3 brings in geography mapping darkness, which the example never does, and the passage sets geography aside. Choice 4 ranks history above science, against the passage's insistence that neither defers.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 4",
+    "answer": "3",
+    "why": "The EXCEPT asks for the claim whose falsity would not hurt the argument. Choice 3 states the narrow physical view the passage sets out to correct; if that view were false, the passage would be helped, not harmed. Choice 1 is the core claim of the second paragraph; its falsity would undo the case. Choice 2 is needed because the passage rests the lived night on written accounts. Choice 4 underpins the claim that neither partner can reach the fuller knowledge alone; if the science of sleep added nothing, the joining would lose its point.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 1",
+    "answer": "4",
+    "why": "The paragraph's gist: everyday writers, whose changes help as often as they harm, have made the country's lettering varied, and the scribes were wrong both that such writers are enemies and that lettering would do better without them. Choice 4 holds all of that. Choice 1 misreads the early records, which compare an ordinary writer's change with no change, not quick hands with the scribes' formal ones. Choice 2 adds 'always' and 'any', a general rule the paragraph does not make. Choice 3 says no harm at all, yet the paragraph grants that changes spoil letters as often as they improve them, and it drops the variety.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 2",
+    "answer": "1",
+    "why": "Tried in each gap. Gap 1: the sentence speaks of a narrower and a wider word before either is named, so it cannot open. Gap 2: it would follow the historian's choice of term, and its legal bond would lead into the loosening of that bond, but its reference to 'those centuries' would then point at no centuries yet named. Gap 3: the centuries of plague have just been named, so the reference lands; the narrower word's first gain (it named the legal tie the loosening story turns on) then sits right before the paragraph's 'second gain', and its closing mention of the modern scoundrel word leads straight into the law-to-blame shift. Gap 4: a first gain cannot come after the second. So gap 3, which is choice 1.",
+    "sure": "sure",
+    "doubt": "Gap 2 (choice 2) is the nearest rival: it puts the bond before the sentence that speaks of the bond loosening; I set it aside because the centuries the sentence points back to are not yet named there."
+  },
+  {
+    "item": "alone 3",
+    "answer": "4132",
+    "why": "Sentence 4 is the only one that can open: it is general and it first brings in sand, which sentence 1 points back to with 'that sand'. Sentence 1 then names a slow process, which sentence 3 takes up ('that process') and ends with grains of many kinds, which sentence 2 takes up ('those kinds'). Other orders tried: 4 at the end leaves 'that sand' with nothing before it; 1 first has the same fault; 2 before 3 leaves 'those kinds' with nothing before it; 3 before 1 leaves 'that process' with nothing before it. Only 4-1-3-2 links every pointer.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
