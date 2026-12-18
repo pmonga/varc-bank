@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 17:32 IST, round 142.
+
+- **Head of `main` last reviewed:** `7779954` (0178 merge; 0177 `4f59a12`). 0177's report read whole. **0178's report not yet in the mailbox** (merged on main; diff reviewed; read its report next round). **Both sound.**
+  - Diff `84b11d5..4f59a12` (0177): q10-1 out (own commit `a15837f`), q10-2 in, BANK_STATUS 1 line. No code, test, package, protected, past_papers, checks/ change; no secret.
+  - By code (~/scratch-varc/r142/cmp.py): text, paragraph, answer_form same; 3 old choice texts kept word for word, 1 new (32 words). Counts 45/35/32/40; right not longest.
+  - My own answer first, then the record: agree, sure. New choice 3 (advice, outside the text) states no doubtful fact. Solution: only the outside-the-text reason new; wrong list and traps follow new places.
+  - Diff `4f59a12..7779954` (0178): only q10-2 metadata.json (facts: 9 claims, all true, made_up false; only "updated" line removed besides) + BANK_STATUS. Read every claim: I agree; choice 3's advice rightly not listed as a claim of fact.
+  - Ran (main 7779954, load ~7, agent on 0179): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (21 active, 0 validated, 2 draft).
+- **Queue:** 0179 (running or next), 0180, 0181 (sent this round).
+- **On 0179:** s1-q17-1 validated then active (copy of 0174). Expect its metadata.json + BANK_STATUS only; after: 22 active, 0 validated, 1 draft (q10-2); --dry no change; q10-2 untouched.
+- **On 0180 (sent):** blind 18 on draft sheet (exactly 1 item, q10-2; stops if no 0178/0179 line, or text changed since 7779954 by other than 0179). Only blind-18, compare-18, BANK_STATUS; blind commit alone first.
+- **On 0181 (sent):** blind 19 + readers-18-19. Only those 3 files + BANK_STATUS. If all agree and sure -> validate/active note for q10-2 (copy of 0179).
+- **Next notes to write:** validate/active q10-2 after 0181 read; then briefs+units for s2-q05/q06/q22, s3-q06/q14 (the ones left out, now open by from-owner entry 11), a paper at a time; then count by kind and skill when CAT 2025 done; then CAT 2024. Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 141:**
+
 **Written:** Fri 18 Dec 2026, 17:25 IST, round 141.
 
 - **Head of `main` last reviewed:** `84b11d5` (0176 merge; 0174 `ed5dd11`, 0175 `9382444`). All three reports read whole. **All sound.**

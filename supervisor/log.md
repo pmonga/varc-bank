@@ -1555,3 +1555,14 @@ One short entry for each round, newest last.
 - Decided: nothing.
 - **Sent 0179** (s1-q17-1 validated then active; copy of 0174; stops if no 0176 line).
 - Queue: 0177 (running), 0178, 0179.
+
+## Round 142, Fri 18 Dec 2026, 17:29–17:32 IST
+
+- New: 0177's report (read whole); merged `4f59a12`, and `7779954` (0178; its report not yet in the mailbox). No new owner entry.
+- **Reviewed `84b11d5..4f59a12` (0177).** Old unit out in its own commit; q10-2 in; one BANK_STATUS line. By code: paragraph, stem and three choices word for word; only one choice new (32 words); right not longest. No code, test, package, protected, checks or past_papers change; no secret.
+- Read q10-2, my answer first: agree with the record, sure. The new wrong choice is plain advice, outside the text; no doubtful fact.
+- **Reviewed `4f59a12..7779954` (0178)** by diff: only q10-2's facts (9 claims, all true) + BANK_STATUS. Read every claim; I agree.
+- Ran in my copy (main `7779954`, load ~7): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files.
+- **Sent 0180** (blind 18 on q10-2) and **0181** (blind 19 and readings 18-19).
+- Decided nothing. for-owner: nothing new.
+- Queue: 0179, 0180, 0181.
