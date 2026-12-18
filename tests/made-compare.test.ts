@@ -247,4 +247,57 @@ describe("made-blind: the readings side by side (note 0105)", () => {
     expect(ok.stdout).toMatch(/items 7, all agree and sure 5, part 1, not sure 1/);
     expect(get(readersPath(r)).note).toBe("0105");
   }, 60_000);
+
+  /** Blinds 3 and 4 beside blinds 1 and 2 (note 0110): blind 4 parts from the made answer on the second item, blind 3 is not sure of the sixth. */
+  function fourBlinds(): string {
+    const r = twoBlinds();
+    const b3 = blindAgreeing(r);
+    b3[5] = { ...b3[5], sure: "not sure", doubt: "another made-up doubt of ours" };
+    putBlind(r, b3, 3);
+    const b4 = blindAgreeing(r);
+    b4[1] = { ...b4[1], answer: ["1", "2", "3", "4"].find((c) => c !== b4[1].answer)! };
+    putBlind(r, b4, 4);
+    expect(compareMade(r, "3", "0109").code).toBe(0);
+    expect(compareMade(r, "4", "0110").code).toBe(0);
+    return r;
+  }
+  const pairPath = (root: string, name: string): string => join(root, "checks", "made", name);
+
+  it("blinds 3,4 write readers-3-4.json and leave readers.json as it was; blinds 1,2 still write readers.json (note 0110)", () => {
+    const r = fourBlinds();
+    expect(readersMade(r, ["1", "2"], "0105").code).toBe(0);
+    const old = readFileSync(readersPath(r), "utf8");
+    expect(existsSync(pairPath(r, "readers-1-2.json"))).toBe(false);
+    const res = readersMade(r, ["3", "4"], "0110");
+    expect(res.problems).toEqual([]);
+    expect(res.code).toBe(0);
+    expect(readFileSync(readersPath(r), "utf8")).toBe(old);
+    const x = get(pairPath(r, "readers-3-4.json"));
+    expect(x.note).toBe("0110");
+    expect(x.blinds).toEqual([3, 4]);
+    expect(x.items.map((i: any) => i.id)).toEqual(IDS);
+    expect(x.items[1]).toMatchObject({ all_agree: false, all_sure: true });
+    expect(x.items[5]).toMatchObject({ all_agree: true, all_sure: false });
+    expect(x.totals).toEqual({ items: 7, all_agree_and_sure: 5, part: 1, not_sure: 1 });
+    expect(x.part).toEqual([IDS[1]]);
+    expect(x.not_sure).toEqual([IDS[5]]);
+  });
+
+  it("a fault on blinds 3,4 writes neither readers-3-4.json nor readers.json", () => {
+    const r = fourBlinds();
+    rmSync(comparePath(r, 4));
+    expect(readersMade(r, ["3", "4"], "0110").code).toBe(1);
+    expect(existsSync(pairPath(r, "readers-3-4.json"))).toBe(false);
+    expect(existsSync(readersPath(r))).toBe(false);
+  });
+
+  it("from the command line: --readers --blinds 3,4 --note 0110 writes readers-3-4.json and prints its totals", () => {
+    const r = fourBlinds();
+    const run = (...a: string[]) => spawnSync(join(REPO, "node_modules", ".bin", "tsx"), [join(REPO, "scripts", "bank", "made-blind.ts"), "--root", r, "--readers", ...a], { encoding: "utf8" });
+    const ok = run("--blinds", "3,4", "--note", "0110");
+    expect(ok.status).toBe(0);
+    expect(ok.stdout).toMatch(/items 7, all agree and sure 5, part 1, not sure 1/);
+    expect(get(pairPath(r, "readers-3-4.json")).note).toBe("0110");
+    expect(existsSync(readersPath(r))).toBe(false);
+  }, 60_000);
 });
