@@ -19,6 +19,11 @@
  * string, a sure that is not "sure" or "not sure"), a label of the sheet is missing from it, a label is there twice or is not the
  * sheet's, or a why or a doubt holds eight words in a row of a made passage or question, a brief, a past passage or question, a
  * learning note or a kept key page (forbiddenShingles of check-made.ts and the same eight-words test).
+ *
+ *   npx tsx scripts/bank/made-blind.ts --readers --blinds <n>,<m> --note <NNNN>      (note 0105)
+ *
+ * sets the readings side by side: for each question, the made answer and each blind's answer and sure, from the compares; writes
+ * checks/made/readers.json with the totals (all agree and every blind sure; any that part; any not sure). See readersMade.
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -162,8 +167,76 @@ export function compareMade(rootIn: string, blind: string, noteNumber: string): 
   return { code: 0, problems, rows };
 }
 
+export const READERS_FILE = "readers.json";
+export interface MadeReadersRow { item: string; id: string; made_answer: string; blinds: { blind: number; answer: string; sure: string }[]; all_agree: boolean; all_sure: boolean }
+export interface MadeReadersResult { code: 0 | 1; problems: string[]; rows: MadeReadersRow[] }
+
+/**
+ * The readings side by side (note 0105): for each question of the sheet, the made answer and each blind session's answer and sure,
+ * from checks/made/compare-<n>.json of each blind given; writes checks/made/readers.json. Each compare must tie the sheet's labels to
+ * the same ids, in the sheet's order, with the made answer the record gives now and the answer and sure its blind file gives now. It
+ * changes no made file and no blind file. It ends with 1, and writes nothing, on any fault.
+ */
+export function readersMade(rootIn: string, blinds: string[], noteNumber: string): MadeReadersResult {
+  if (!/^\d{4}$/.test(noteNumber ?? "")) return { code: 1, problems: ["give --note <NNNN>: the bank's note that runs the side by side, four digits"], rows: [] };
+  if (!Array.isArray(blinds) || blinds.length < 2 || blinds.some((b) => !/^\d+$/.test(b)) || new Set(blinds).size !== blinds.length)
+    return { code: 1, problems: ["give --blinds <n>,<m>: two or more blind sessions, numbers, each once"], rows: [] };
+  const root = resolve(rootIn);
+  let items: { label: string; id: string }[];
+  try { items = sheetItems(root); } catch (e) { return { code: 1, problems: [e instanceof Error ? e.message : String(e)], rows: [] }; }
+  const problems: string[] = [];
+  const made = new Map<string, string>();
+  for (const x of items) {
+    try {
+      const a = read(join(root, MADE_DIR, "questions", x.id, "solution.json"))?.answer;
+      if (typeof a === "string") made.set(x.id, a); else problems.push(`${MADE_DIR}/questions/${x.id}/solution.json: the answer is not a string`);
+    } catch { problems.push(`${MADE_DIR}/questions/${x.id}/solution.json cannot be read`); }
+  }
+  const byBlind = new Map<string, any[]>();
+  for (const b of blinds) {
+    const at = `${MADE_CHECKS_DIR}/${compareFileOf(b)}`.split("\\").join("/");
+    const atB = `${MADE_CHECKS_DIR}/${blindFileOf(b)}`.split("\\").join("/");
+    let c: any, bl: any;
+    try { c = read(join(root, MADE_CHECKS_DIR, compareFileOf(b))); } catch { problems.push(`${at} is not there or not JSON`); continue; }
+    try { bl = read(join(root, MADE_CHECKS_DIR, blindFileOf(b))); } catch { problems.push(`${atB} is not there or not JSON`); continue; }
+    const rows: any[] = Array.isArray(c?.items) ? c.items : [];
+    if (c?.blind !== Number(b)) problems.push(`${at}: its blind is not ${b}`);
+    if (rows.length !== items.length || rows.some((r, i) => r?.item !== items[i].label || r?.id !== items[i].id)) { problems.push(`${at}: its items are not the sheet's, in the sheet's order`); continue; }
+    const given = new Map<string, any>((Array.isArray(bl) ? bl : []).map((e: any) => [e?.item, e]));
+    rows.forEach((r) => {
+      if (made.has(r.id) && r.made_answer !== made.get(r.id)) problems.push(`${at}: "${r.item}": its made answer is not the record's now`);
+      const e = given.get(r.item);
+      if (!e || e.answer !== r.blind_answer || e.sure !== r.blind_sure) problems.push(`${at}: "${r.item}": its blind answer or sure is not ${atB}'s now`);
+      if (!SURE.includes(r.blind_sure)) problems.push(`${at}: "${r.item}": blind_sure is not "sure" or "not sure"`);
+    });
+    byBlind.set(b, rows);
+  }
+  if (problems.length) return { code: 1, problems, rows: [] };
+  const rows: MadeReadersRow[] = items.map((x, i) => {
+    const bs = blinds.map((b) => ({ blind: Number(b), answer: String(byBlind.get(b)![i].blind_answer), sure: String(byBlind.get(b)![i].blind_sure) }));
+    const m = made.get(x.id)!;
+    return { item: x.label, id: x.id, made_answer: m, blinds: bs, all_agree: bs.every((y) => y.answer === m), all_sure: bs.every((y) => y.sure === "sure") };
+  });
+  const part = rows.filter((r) => !r.all_agree).map((r) => r.id), notSure = rows.filter((r) => !r.all_sure).map((r) => r.id);
+  const totals = { items: rows.length, all_agree_and_sure: rows.filter((r) => r.all_agree && r.all_sure).length, part: part.length, not_sure: notSure.length };
+  mkdirSync(join(root, MADE_CHECKS_DIR), { recursive: true });
+  writeFileSync(join(root, MADE_CHECKS_DIR, READERS_FILE), JSON.stringify({ note: noteNumber, blinds: blinds.map(Number), items: rows, totals, part, not_sure: notSure }, null, 2) + "\n");
+  return { code: 0, problems, rows };
+}
+
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const { values } = parseArgs({ options: { root: { type: "string", default: "." }, compare: { type: "boolean", default: false }, blind: { type: "string" }, note: { type: "string" } } });
+  const { values } = parseArgs({ options: { root: { type: "string", default: "." }, compare: { type: "boolean", default: false }, blind: { type: "string" }, note: { type: "string" }, readers: { type: "boolean", default: false }, blinds: { type: "string" } } });
+  if (values.readers) {
+    const r = readersMade(values.root!, (values.blinds ?? "").split(",").filter(Boolean), values.note ?? "");
+    for (const p of r.problems) console.log(p);
+    if (!r.code) {
+      const x = read(join(resolve(values.root!), MADE_CHECKS_DIR, READERS_FILE));
+      console.log(`items ${x.totals.items}, all agree and sure ${x.totals.all_agree_and_sure}, part ${x.totals.part}, not sure ${x.totals.not_sure}`);
+      if (x.part.length) console.log(`part: ${x.part.join(", ")}`);
+      if (x.not_sure.length) console.log(`not sure: ${x.not_sure.join(", ")}`);
+    }
+    process.exit(r.code);
+  }
   if (values.compare) {
     const r = compareMade(values.root!, values.blind ?? "", values.note ?? "");
     for (const p of r.problems) console.log(p);

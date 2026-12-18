@@ -31,6 +31,7 @@ How paths are written: fields joined by `.`; `[]` for each item of a list (`ways
 | `checks/notes/compare.json` | each learning note's answers set against its blind answers (note 0093), with counts and whether a note may be `"validated"`. Not a paper's `compare.json`: its fields differ. Not shown to a student | `notes-blind.ts --compare` |
 | `checks/made/blind-<n>.json` | the blind answers to the made units (note 0104), one file a blind session `<n>`, answered from the sheet of `made-blind.ts` only (passage, question, choices; never a made record). Not shown to a student | ours (the blind session) |
 | `checks/made/compare-<n>.json` | each made question's answer set against the answers of blind session `<n>` (note 0104), with the totals. It makes no unit `"validated"`. Not shown to a student | `made-blind.ts --compare` |
+| `checks/made/readers.json` | the readings side by side (note 0105): for each made question, the made answer and each blind session's answer and sure, with the totals. It makes no unit `"validated"`. Not shown to a student | `made-blind.ts --readers` |
 
 **Ids.** A question: `<year>-s<slot>-q<NN>` (made up: `2099-s1-q07`). A passage: `<year>-s<slot>-p<n>` (`2099-s1-p2`). A paper on the command line: `<year>-<slot>`; in a folder name: `<year>-slot<slot>`.
 
@@ -118,6 +119,23 @@ Each made question's answer (its `solution.json`) set against the answers of bli
 - `items[].agree`: boolean. The two answers are the same string.
 - `items[].blind_sure`: string, closed: `sure` or `not sure`. As the blind file says.
 - `totals`: object. `totals.items`, `totals.agree`, `totals.differ` (do not agree), `totals.not_sure` (the blind answer was not sure).
+
+### `checks/made/readers.json` (by `made-blind.ts --readers --blinds <n>,<m> --note <NNNN>`, note 0105; one file, in `checks/made/`)
+
+The readings side by side: for each question of the sheet, the made answer (its `solution.json`) and each blind session's answer and sure, taken from the compares, which must still match the made records and the blind files. It changes no made file and no blind file, and makes no unit `"validated"`. **Not shown to a student.**
+
+- `note`: string. The note of the bank that wrote it, four digits.
+- `blinds`: list of numbers. The blind sessions set side by side, in order.
+- `items`: list, one entry a question of the sheet, in the sheet's order.
+- `items[].item`: string. The sheet's label.
+- `items[].id`: string. The made question's id.
+- `items[].made_answer`: string. The answer the made question's `solution.json` gives.
+- `items[].blinds`: list, one entry a blind session, in the order of `blinds`. `items[].blinds[].blind` (number), `items[].blinds[].answer` (string), `items[].blinds[].sure` (string, closed: `sure` or `not sure`).
+- `items[].all_agree`: boolean. Every blind answer is the made answer, as the same string.
+- `items[].all_sure`: boolean. Every blind session was `sure`.
+- `totals`: object. `totals.items`, `totals.all_agree_and_sure` (all agree, every blind sure), `totals.part` (some blind answer is not the made answer), `totals.not_sure` (some blind session was not sure).
+- `part`: list of strings. The made ids whose readings part.
+- `not_sure`: list of strings. The made ids some blind session was not sure of.
 
 
 ## 3. The files of a question
