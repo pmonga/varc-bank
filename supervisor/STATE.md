@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 20:21 IST, round 158.
+
+- **Head of `main` last reviewed:** `84f4c7d` (0201 merge). Report 0201 read whole. **Sound.**
+  - Diff `f4d6403..84f4c7d`: 28 new files (7 standalone units x 4, draft, no facts) + BANK_STATUS 1 line. No code, test, package, protected, brief, old made unit or past_papers change; no secret; no skip/only/todo.
+  - Solved all 7 before their answers: 7/7 agree with records (q01, q02, q04, q09, q10, q19, q24), each sure. Right-longest: none of the three summaries (counted myself). q04: 1 pointer-alone join, as brief allows; odd one by sense.
+  - q10: all wrong gaps fail on one mark (the paragraph cannot open on its second line's link); easy, but the brief's parent is built the same way (opening gap, next line gives the plain sense). Kept.
+  - q19 vs its parent by code: one shared 3-word run, no 4-word run; shares one rare word and the shape (a made thing seems natural, hiding its making), as the brief fixes. Kept.
+  - Facts I judged on reading: q01 rivets' uses and riveters' deafness, q02 kites' feats, q19 metric system's origin: all true to my knowledge. q19 choice 4's "from nature": its false claim is the reason it is wrong; 0204 rule 5 decides.
+  - Ran (main 84f4c7d, load ~2.2, agent on 0202): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (28 active, 0 validated, 13 draft).
+- **Queue:** 0202 (running), 0203, 0204 (sent this round: fact lists of 0201's seven; copy of 0163 + 0192's real-story rule).
+- **On 0202, 0203:** as rounds 156/157 below. Watch q24-2 (candle) at its blind readings (round 157).
+- **On 0204:** check only 7 metadata.json facts (+ text where rule 6 allows) + BANK_STATUS; each `made_up` said; general claims judged (cars' self-gear/brake/park; cheese aged under wax; kites' feats; rivets' uses; metric system's origin); rule 5's left-off choice claims named; rule 7 answers.
+- **Next notes to write:** blinds x2 for 0199/0200/0201 units (after their fact lists); validate/active (and take out old order units q19-4, q24-1, q06-1 when new are active). `docs/For_the_reader.md` note (entry 10; not urgent). Learning notes for skills with none (entry 10.3). Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small; mountain years (`made-2025-s3-p4-1`). Then CAT 2024 slot 2 briefs.
+- **Finding (round 156, not in a note):** a brief whose kind_of_writing fixes a field kind leaves the made passage near the parent's world (2024-s1-p3 -> demography).
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 20:00 IST, round 157.
 
 - **Head of `main` last reviewed:** `f4d6403` (0200 merge). Report 0200 read whole. **Sound.**

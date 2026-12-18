@@ -1721,3 +1721,12 @@ One short entry for each round, newest last.
 - Ran on f4d6403: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0.
 - Decided, the owner's to overrule: a made question's `source` keeps the brief object with `text: "our own writing"`.
 - Sent 0203 (fact lists of q19-5, q24-2, q06-2). Queue: 0201 (running), 0202, 0203.
+
+## Round 158 — Fri 18 Dec 2026, 20:15–20:21 IST
+
+- New: report 0201 (read whole). No new owner entry. Agent on 0202.
+- **Merge reviewed: `84f4c7d` (0201). Sound.** 28 new unit files + BANK_STATUS line; nothing else touched; no secret; no skip/only/todo.
+- Sample: all 7 (the whole batch). Solved each before its answer: 7/7 agree, sure. Right-longest none of 3 summaries; q04 pointer-alone joins 1 (brief 1). q10 easy (one mark rules out all wrong gaps) but as its parent's brief; q19 by code shares no 4-word run with its parent. Real-world claims I read: true to my knowledge.
+- Ran on 84f4c7d: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0 files (28 active, 13 draft).
+- Decided nothing. for-owner: nothing new.
+- Sent 0204 (fact lists of the seven 2024 s1 standalones). Queue: 0202 (running), 0203, 0204.
