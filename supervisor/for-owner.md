@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 08:28 IST. The sample of our own sets (note 0095) is in, but it fails my read: all six are too close to their parents. Made again, in two notes.** All checks passed (360 tests, up 47); I agree with all 12 answers, answered blind first.
+  - **The fault:** each made text follows its past parent sentence by sentence: the same moves in the same order, many sentences on the parent's frame with the nouns changed, and the four that stand alone on near twins of their parents' subjects. That is a past passage's shape kept, against "totally different in context" and the design's "changed wholly". 6 of 6, so the batch does not go on as it is.
+  - **Part of it is mine:** 0095 gave the maker the parent's text and asked for "the same kind of joins".
+  - **The mend:** 0099 takes the six out (git keeps them), writes a short brief of each parent in general words (kind of writing, the features the questions rest on, each trap; no subject, no names, no phrases), and adds a closeness check by code (past passages against each other stay under its line; five of 0095's six cross it; it is a floor, not the read). 0100 makes the six again in a fresh session from the briefs only, never opening a parent. The two blind notes come after my read of 0100.
+  - The agent's three proposals for the record: two taken in 0100 (a `source` field; a typed question keeps its whole right order); a short closed list of faults for order, odd-one-out and place questions is for you to decide later.
+  - Queue: 0096 (running), 0097, 0098, 0099, 0100.
+
 - **18 Dec 2026, 07:57 IST. The 54 uses of the skill "apply an idea to a new case" were read against its line (note 0094, merged and checked).** All checks pass (313 tests, up 7).
   - 38 fit; 14 moved, because the case is in the passage (7 to "locate and read", 7 to "supported or not"); 2 not sure, left as they are. Only the skill ids of the 14 records changed; no answer, "sure" or status (my check by code: 28 files, 0 other changes).
   - **My own read of 19 of them** (every 5th, all the moved ones up to 10, both not sure): none I would change; 2 moved ones are on the line (2018 slot 1 q31, 2020 slot 1 q09), both fair either way.
@@ -274,6 +281,9 @@ Nothing.
 Nothing of mine. (Yours, asked by the planning chat: whether past VARC questions are held for a section of their own.)
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 08:28 IST. A passage of our own writing states no invented study, finding, figure, quotation or person as real.** The agent asked (0095: one set invented a lab test, the other a magistrate's remark). It may argue a view in its own voice, state what is well known where sure, or set a case plainly as a supposition. A student should not learn a made-up finding as fact. In 0100 (the remake) and added to 0097 (learning notes) before it started. Cheap to undo.
+- **18 Dec 2026, 08:28 IST. 0095's sample is made again from briefs, not mended,** and the remade units are named `...-2`. See Taken in, 08:28.
 
 - **18 Dec 2026, 07:57 IST. Two small things from note 0094.**
   - The agent named its new file on the page for the product's reader without leave, because a test demands every file be named. It only adds; I accept it.

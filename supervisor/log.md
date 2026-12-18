@@ -926,3 +926,16 @@ One short entry for each round, newest last.
 - **Edited 0096 before start:** 0094 is on main; leave it; only 0093's kinds. **Sent 0097** (M-inference notes: S-supported-or-not, S-apply-idea, draft) and **0098** (their blind answer).
 - for-owner: Taken in 07:57; Decided 07:57.
 - Queue: 0095 (running), 0096, 0097, 0098.
+
+## Round 83 — Fri 18 Dec 2026, 08:18–08:31 IST
+
+- New: the report on 0095 (merge `e17627b`, the own-sets sample: 2 reading sets, 4 standing alone, all draft). Read whole. No new owner entry. Agent on 0096 since 08:15 IST.
+- **Merge reviewed: `e17627b`. Checks sound; content fails my read.** Diff only made/, made.ts, check-made.ts, made-blind.ts, their tests and made-up bank, BANK_STATUS. No package, protected, `past_papers/`, record or config change; no request; no skip/only/todo, address, secret; no answer in commit messages or BANK_STATUS.
+- Ran in my copy: types 0; 360 tests; check-made 0; check-notes 0; lists --check 0; for-a-person --check 0; check.ts 0; check-copy 0. Not run: check-records (no record changed). Parents not re-derived.
+- Answered all 12 blind first from `made-blind.ts`: agree on all 12.
+- **Then read each made text beside its parent: all 6 follow the parent sentence by sentence** (same moves in order, parent's sentence frames with nouns swapped; lone ones on near-twin subjects). 6 of 6: the batch does not go on as it is. Partly my 0095 wording. By code (`~/scratch-varc/r83/lcs.py`, mean best LCS likeness per sentence): past controls max 0.221 (passages), 0.195 (lone); 0095's six 0.19 to 0.37; five cross 0.23.
+- **Sent 0099** (take out the six; briefs of the six parents in general words; closeness check at 0.23 + five-word runs; check-made messages ids only) and **0100** (make the six again as `-2` from briefs only, blind to parents). Blind made notes wait for my read of 0100.
+- **Edited 0097 before it started:** no invented study, finding, figure, quotation or person presented as real.
+- Decided, the owner's to overrule: the no-invented-findings rule (the agent's question); remake from briefs, not mend; ids `-2`; `source` field and typed full order in made records.
+- for-owner: Taken in 08:28; Decided 08:28 (two lines).
+- Queue: 0096 (running), 0097, 0098, 0099, 0100.

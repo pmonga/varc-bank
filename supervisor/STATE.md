@@ -1,5 +1,28 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 08:30 IST, round 83.
+
+- **Head of `main` last reviewed:** `e17627b` (0095, the own-sets sample). **Checks sound; content FAILS my read.**
+  - Diff from `f63b8a3`: only made/ (2 passages, 12 questions), made.ts, check-made.ts, made-blind.ts, tests/check-made.test.ts, tests/made_made_up.ts, BANK_STATUS. No package, protected, past_papers, records, config change; no skip/only/todo; no address.
+  - Ran in my copy: types 0; 360 tests; check-made 0; check-notes 0; lists --check 0; for-a-person --check 0; check.ts 0; check-copy 0. check-records not re-run (no record changed). Parents not re-derived by me.
+  - Blind first from made-blind.ts: all 12 agree with records (set1 2,3,4,2; set2 2,1,4,1; place gap 1; summary 2; odd 1; order 2314).
+  - **Fault:** all 6 are sentence-by-sentence rewrites of the parent (same moves, same order, parent's sentence frames, nouns swapped; lone ones on near-twin subjects). Against design s6 "changed wholly" and owner "totally different in context". Partly my 0095 wording (parent text given; "same kind of joins").
+  - Measure (`~/scratch-varc/r83/lcs.py`): unit likeness = mean over made sentences (6+ words) of best 2*LCS/(a+b) vs parent sentences. Controls: past passage pairs same paper max 0.221 (2018-s1 p2/p4); lone same kind same paper max 0.195. 0095: set1 0.25, set2 0.19, q11 0.37, q16 0.26, q18 0.24, q19 0.32. Line set at 0.23 in 0099 (a floor; set2 passes it).
+- **Queue:** 0096 (running since 08:15 IST), 0097 (edited before start: no invented findings rule), 0098, 0099 (take out 0095's six, briefs of six parents in general words, closeness check, check-made messages ids only), 0100 (make the six again as `-2` from briefs only, blind to parents; no invented findings; `source` field; typed full order). Agent not idle.
+- **On 0096:** as before: merge commit keeps 0093's commits; test fails first on the old page; two kinds added, none skipped; compare.json same bytes; check-notes 0; all checks; full npm test (covers 0093's tests); status lines validated only for the 3 notes.
+- **On 0097:** both draft; answer blind myself first from notes-blind; routines per rule 3; longest ≤1; answer place ≤2; subjects new; mistake ids re-derived; eight-words; no invented finding/quote presented as real; diff only 2 notes + BANK_STATUS.
+- **On 0098:** blind commit first and alone; compare keeps 0093 items same; validated only per rule 13.
+- **On 0099:** six units removed in their own commit; briefs: read all six whole: no subject, name, image, phrase or sentence frame of parent; features general; traps general; check-made messages carry no text (grep its problems.push strings); controls < 0.23 (else it stops); the old six numbers near mine; test for empty bank.
+- **On 0100:** session opened nothing forbidden (report + no `git show` of made/); subjects far from parents' world; my closeness feel by reading parent and made side by side (not only the code); no invented finding/quote; answer blind first from made-blind; longest rule; place by made.ts; ids -2. **Then write the two blind made notes** (two sessions on made-blind.ts, compare by code; a question two readers do not agree on is made again). Then for-owner Taken in for the planning chat's look.
+- **Findings not in a note:** 0092's 12 learning-note passages not yet read for invented findings presented as real (check at 0097's merge, both sets). Agent's proposal: a closed fault list for order/odd/place: left for the planning chat.
+- **Next notes to write:** blind made notes (after 0100 merges and my read); made-again notes for failing items; apply-idea-read "yes" for the 2 not sure (small); next module (study/modules.md order) when the queue drops to one.
+- **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
+- **Open with the owner:** whether past VARC questions are held for a section of their own (planning chat asked him). Nothing of mine open; two Decided lines of 08:28 (no invented findings; remake from briefs) for the planning chat to see.
+
+## Earlier rounds
+
+- **Round 82:**
+
 **Written:** Fri 18 Dec 2026, 07:58 IST, round 82.
 
 - **Head of `main` last reviewed:** `f63b8a3` (0094). **Sound.**
@@ -16,7 +39,7 @@
 - **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
 - **Open with the owner:** whether past VARC questions are held for a section of their own (planning chat asked him). Nothing of mine open.
 
-## Earlier rounds
+
 
 - **Round 81:**
 
