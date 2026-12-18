@@ -1,0 +1,134 @@
+{
+  "note": "0093",
+  "items": [
+    {
+      "skill": "S-eliminate",
+      "item": "example 1",
+      "note_answer": "3",
+      "blind_answer": "3",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-eliminate",
+      "item": "example 2",
+      "note_answer": "2",
+      "blind_answer": "2",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-eliminate",
+      "item": "example 3",
+      "note_answer": "1",
+      "blind_answer": "1",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-eliminate",
+      "item": "try",
+      "note_answer": "4",
+      "blind_answer": "4",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-locate-and-read",
+      "item": "example 1",
+      "note_answer": "2",
+      "blind_answer": "2",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-locate-and-read",
+      "item": "example 2",
+      "note_answer": "3",
+      "blind_answer": "3",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-locate-and-read",
+      "item": "example 3",
+      "note_answer": "4",
+      "blind_answer": "4",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-locate-and-read",
+      "item": "try",
+      "note_answer": "1",
+      "blind_answer": "1",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-untangle-stem",
+      "item": "example 1",
+      "note_answer": "3",
+      "blind_answer": "3",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-untangle-stem",
+      "item": "example 2",
+      "note_answer": "2",
+      "blind_answer": "2",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-untangle-stem",
+      "item": "example 3",
+      "note_answer": "1",
+      "blind_answer": "1",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-untangle-stem",
+      "item": "try",
+      "note_answer": "4",
+      "blind_answer": "4",
+      "agree": true,
+      "blind_sure": "sure"
+    }
+  ],
+  "totals": {
+    "items": 12,
+    "agree": 12,
+    "differ": 0,
+    "not_sure": 0
+  },
+  "by_skill": {
+    "S-eliminate": {
+      "items": 4,
+      "agree": 4,
+      "differ": 0,
+      "not_sure": 0,
+      "list": [],
+      "may_be_validated": true
+    },
+    "S-locate-and-read": {
+      "items": 4,
+      "agree": 4,
+      "differ": 0,
+      "not_sure": 0,
+      "list": [],
+      "may_be_validated": true
+    },
+    "S-untangle-stem": {
+      "items": 4,
+      "agree": 4,
+      "differ": 0,
+      "not_sure": 0,
+      "list": [],
+      "may_be_validated": true
+    }
+  },
+  "not_answered": []
+}
