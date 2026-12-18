@@ -1,0 +1,38 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "The line's note, then the paragraph's content",
+      "steps": [
+        "Read the line: it likens the once-mighty hotels to the linen they starched, folding as neatly; a dry note on a fall from power.",
+        "Read on: the hotels that would take no lesson from a nurse now copy spare rooms, guest houses and campsites, with a convert's zeal.",
+        "Choose the choice that joins that dry, mocking note to that content: the once-closed hotels now borrowing."
+      ],
+      "skills": [
+        "S-read-tone",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-tone-words",
+        "K-context-clues"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "the paragraph never says the hotels' rooms were badly kept; it gives no failing of the hotels' work as the cause of their fall"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the paragraph speaks of no hard years and no empty rooms; it does not say why the hotels fell, only what they now do"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "it keeps what the paragraph says the hotels do but sets the writer against it, when the fourth paragraph says the trade would be wiser for listening to those outside it"
+    }
+  ],
+  "check": "the line is a light, dry joke on the fall of hotels once proud, and the next line sets the hotels that would take no lesson from a nurse against their lessons now from a campsite; the paragraph closes on a trade that once lent to everyone now borrowing from almost anyone; the chosen choice joins the dry note to that turn from closed to borrowing, and claims no cause of the fall",
+  "sure": "sure",
+  "doubt": null
+}

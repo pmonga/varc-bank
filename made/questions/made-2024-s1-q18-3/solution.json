@@ -1,0 +1,38 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Both halves of the opening case",
+      "steps": [
+        "Read the first paragraph's two halves: the hotel's ways go out to the hospital and the homes; nothing comes back, not the open windows, not the soap.",
+        "Say its point: in that age the trade sent its ways out and took nothing in.",
+        "Choose the choice that keeps both halves."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the paragraph says the hotel lent out its ways; it never says the hotel gained anything by it"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "it names both directions the wrong way round: the hotel sent its housekeepers and its ranks out, and took in neither the open windows nor the plainer soap"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the paragraph has others copying the hotel freely, its whole ladder of ranks; the hotel refused only to take from them"
+    }
+  ],
+  "check": "the first half sends the housekeepers to the hospital and the ranks to the homes; the second, opening 'Nothing, though, came back', has the hotel refuse the nurse's open windows and the plainer soap; the chosen choice keeps both halves and adds no gain",
+  "sure": "sure",
+  "doubt": null
+}

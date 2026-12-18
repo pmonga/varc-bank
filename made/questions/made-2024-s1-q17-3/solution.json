@@ -1,0 +1,36 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Find the turn, then the fault",
+      "steps": [
+        "Go to the last paragraph and its word of contrast, after the credit.",
+        "Note the fault: the staff who once stood in the middle of the chain are dropped, and the guest's word is joined bare to the managers.",
+        "Choose the choice that names that leaving out."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "it names the staff the screens leave out, but the passage calls them the vital middle of the chain, never a small part"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the screens leave the staff out of the chain; the passage never says they scorn them"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the guest's written word is the new element the passage credits the screens for bringing in; the fault comes after the turn, and is about what they drop"
+    }
+  ],
+  "check": "the last paragraph credits the screens for closing the chain with the guest's written word; then, on 'Yet', says they join the first link to the last and drop what stood between, the staff it calls the vital middle; the chosen choice names that and nothing more",
+  "sure": "sure",
+  "doubt": null
+}

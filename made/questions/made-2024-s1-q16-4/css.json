@@ -1,0 +1,43 @@
+{
+  "asks": "the writer's attitude in a quoted line and the paragraph it opens",
+  "kind": "tone",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      4
+    ],
+    "in_our_words": "a dry line on the fall of the once-mighty hotels, then their borrowing from humbler lodgings; later, the writer would have the trade listen to outsiders"
+  },
+  "entry_point": "the opening line of the second paragraph, and the line after it",
+  "ways": [
+    "The line's note, then the paragraph's content"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "its first word fits the line's dry note, and a fall from standing is what the line is about",
+      "parent_choice": "2",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "its first word fits the line's dry note, and hard years are a likely-sounding cause of a fall",
+      "parent_choice": "3",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "every thing it names is in the paragraph, and the line does mock the hotels",
+      "parent_choice": "4",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: it keeps the paragraph's content and the line does mock"
+    }
+  }
+}

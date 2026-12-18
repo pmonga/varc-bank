@@ -1,21 +1,21 @@
 {
-  "id": "made-2024-s1-q16-3",
+  "id": "made-2024-s1-q17-3",
   "section": "VARC",
   "area": "RC",
-  "kind": "tone",
-  "family": "2024-s1-q16",
+  "kind": "fact-stated",
+  "family": "2024-s1-q17",
   "source": {
     "from": "made in the bank, from its parent's brief",
     "brief": "made/briefs/2024-s1-p3.json"
   },
   "made": "written by AI",
-  "note": "0215",
+  "note": "0221",
   "status": "draft",
   "review": [
     {
       "by": "agent",
-      "note": "0215",
-      "what": "made again from made-2024-s1-q16-2 by the supervisor's ruling: stem, wrong choices and the rest of the right choice word for word, the right choice's attitude word changed; places set by made.ts for the new id",
+      "note": "0221",
+      "what": "made from the brief alone, blind to the parent; our own writing; no facts list yet",
       "on": "2026-12-18"
     }
   ],

@@ -1,0 +1,42 @@
+{
+  "asks": "for what the writer faults the booking screens",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "the screens credited for closing the chain with the guest's own word, then faulted for dropping the staff in the middle, called vital"
+  },
+  "entry_point": "the word of contrast that opens the fault",
+  "ways": [
+    "Find the turn, then the fault"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "it names the very staff the paragraph says the screens drop",
+      "parent_choice": "1",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "leaving people out can feel like scorn, and the staff it names are the right ones",
+      "parent_choice": "2",
+      "fault": "too strong"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it is the one thing the screens add, and the paragraph does find fault with them",
+      "parent_choice": "4",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: it names the right staff"
+    }
+  }
+}
