@@ -151,9 +151,23 @@ describe("check-notes (note 0092): a mistake points only at choices that show it
   it("a place that names no choice ends with 1", () => fails((n) => { mistake(n).shown_in = ["the try"]; }, /shown_in/));
   it("a misread question pointing to a choice ends with 1", () => fails((n) => { mistake(n, 1).shown_in = ["example 2, choice 1"]; }, /misread question/));
   it("a misread question pointing to an example passes", () => expect(withFault((n) => { mistake(n, 1).shown_in = ["example 1", "example 2"]; }).code).toBe(0));
-  it("a fault name in mistakes that is neither of the six nor misread question ends with 1", () => fails((n) => { mistake(n).fault = "careless"; }, /careless/));
+  it("a fault name in mistakes that is neither of the seven nor misread question ends with 1", () => fails((n) => { mistake(n).fault = "careless"; }, /careless/));
   it("a mistake with no fault ends with 1", () => fails((n) => { mistake(n).fault = null; }, /fault/));
   it("misread question on a wrong choice ends with 1: it is allowed in mistakes only", () => fails((n) => { items(n)[0].wrong[0].fault = "misread question"; }, /fault/));
+});
+
+describe("check-notes (note 0136): too weak, the seventh fault", () => {
+  it("a wrong choice of a note with fault too weak passes", () => {
+    const r = withFault((n) => { items(n)[0].wrong.find((w: any) => w.choice === "3").fault = "too weak"; });
+    expect(r).toEqual({ code: 0, problems: [], checked: [SKILL] });
+  });
+  it("a mistake with fault too weak passes", () => {
+    const r = withFault((n) => {
+      items(n)[0].wrong.find((w: any) => w.choice === "3").fault = "too weak";
+      piece(n, "mistakes").items.push({ mistake: "taking a firm view for a mild one", fault: "too weak", seen_in: 1, ids: ["2099-s1-q01"], shown_in: ["example 1, choice 3"] });
+    });
+    expect(r).toEqual({ code: 0, problems: [], checked: [SKILL] });
+  });
 });
 
 describe("check-notes (note 0092): the habit names each of the six faults", () => {
@@ -170,6 +184,12 @@ describe("check-notes (note 0092): the habit names each of the six faults", () =
   };
   const check = (n: any, skill = HABIT) => { const root = repo(); writeNote(root, n, skill); return checkNotes(root, skill); };
   it("all six named passes", () => expect(check(habitNote(SIX))).toEqual({ code: 0, problems: [], checked: [HABIT] }));
+  // note 0136: the seventh fault, too weak, came after the habit's note was validated, so the habit is asked for the first six only.
+  it("the habit naming the six and not too weak passes (note 0136)", () => {
+    const n = habitNote(SIX);
+    expect(items(n).flatMap((it) => it.wrong.map((w: any) => w.fault))).not.toContain("too weak");
+    expect(check(n)).toEqual({ code: 0, problems: [], checked: [HABIT] });
+  });
   it("one of the six named on no wrong choice ends with 1, and names it", () => {
     const r = check(habitNote(SIX.slice(0, 5)));
     expect(r.code).toBe(1);
