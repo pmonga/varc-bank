@@ -1,5 +1,20 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 22:40 IST, round 174.
+
+- **Head of `main` last reviewed:** `3179eb4` (0219 merge). Reports 0218 and 0219 read whole. **Both sound.**
+  - Diff `1f90c56..3179eb4`: q24-3 metadata.json (facts), p1-1 passage.json (facts), BANK_STATUS 2 lines. No code, test, package, protected, brief or past_papers change; no secret; no skip/only/todo.
+  - q24-3: 13 claims, all true, not made up (pearls in nature): I agree with each. p1-1: 12 claims, all true, made up (harbour, count) and said so; I agree. Rule 5 left-offs reasonable. No text changed.
+  - Agent slip in 0218 (own words): printed 3 lines of BANK_STATUS by tail. Harmless; noted, no action (as round 161).
+  - Ran (main 3179eb4, load ~5, agent on 0220): types 0; npm test 500 pass; check-made 0 (7 without a list: the 2024 s2 standalones, as expected before 0222); check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (37 active, 0 validated, 10 draft).
+- **Queue:** 0220 (running), 0221, 0222, 0223 (sent this round: fact list of `made-2024-s1-p3-3`, copy of 0219; stops if 0221 not on main; old p3-2 set barred, git history included).
+- **On 0220 to 0222:** as round 173 below.
+- **On 0223:** only p3-3 passage.json facts (+ text where rule 6 allows) + BANK_STATUS; and judge the new subject against entry 13 (moves kept, cast other) at its merge myself.
+- **Next notes to write:** blinds 24 and 25 on the draft sheet (p1-1, the 7 standalones, q24-3, p3-3) after 0222 and 0223; then validate, take out old made-2025-s2-q24-1. Then the 4 failed live sets, rest as round 173 below.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 22:32 IST, round 173.
 
 - **Head of `main` last reviewed:** `1f90c56` (0217 merge). Report 0217 read whole. **Sound.**

@@ -1868,3 +1868,11 @@ One short entry for each round, newest last.
 - Decided: nothing.
 - Sent 0222 (fact lists of the 7 standalones of 2024 slot 2; copy of 0204).
 - Queue: 0218 (running), 0219, 0220, 0221, 0222.
+
+## Round 174 — Fri 18 Dec 2026, 22:38–22:40 IST
+
+- New: reports 0218, 0219; merges to `3179eb4`. Both read whole; diffs are facts lists + BANK_STATUS only. Claims read: all true to my knowledge; agree. **Sound.**
+- Ran on 3179eb4: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 files (37/0/10).
+- Decided: nothing.
+- Sent: 0223 (fact list of `made-2024-s1-p3-3`, after 0221).
+- Queue: 0220 (running), 0221, 0222, 0223.
