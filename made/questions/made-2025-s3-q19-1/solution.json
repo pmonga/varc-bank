@@ -1,0 +1,39 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Test each for both",
+      "steps": [
+        "Test the fierce debate: the draft's in 2019 and the ordinance's in 1886, so it is shared.",
+        "Test the controls: the draft followed the ordinance, so they are shared.",
+        "Test the council's hold: each widens it, so it is shared.",
+        "The loss of names is tied to the postal act of 1924, and the draft never took effect; choose it."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "the passage tells of both: the fierce argument of 2019 in the first paragraph, and the furious debate of 1886 in the fourth"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the passage says the draft followed the ordinance clause for clause, so both share their controls"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the ordinance claimed for the council a say no law had given, and the draft would give it sole power; both widen its hold, though the passage never says so in one place"
+    }
+  ],
+  "check": "the passage lays the loss of the Old Quarter's names on the postal act of 1924, and says the ordinance changed few names and the draft was never passed; so it is true of neither; the other three are given of both",
+  "sure": "sure",
+  "doubt": null
+}

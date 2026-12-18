@@ -1,0 +1,43 @@
+{
+  "asks": "the one finding, of four, that would not weaken the passage's account",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      4
+    ],
+    "in_our_words": "the ordinance took a power no earlier law had given; the loss of names came from the postal act of 1924; the Old Quarter's claim is the longest, and control over it came from outside"
+  },
+  "entry_point": "the 'Which one would not' of the stem, then the second and fourth paragraphs",
+  "ways": [
+    "Test each finding against the account"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "it reads like a side remark about how names fade with use",
+      "parent_choice": "1",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "it looks like a mere note on an earlier age",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "it seems a small detail of how the act worked",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "the second and fourth paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: it reads as a remark about names fading, unless the claim and the named cause are held in mind"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q18-1",
+  "answer_form": "choice",
+  "text": "Three of the following findings, if true, would cut against the account the passage gives of the city's street names. Which one would not? That:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "a city charter of 1702 had already given the council the power to name and rename the city's streets."
+    },
+    {
+      "id": "2",
+      "text": "the Postal Numbering Act of 1924 kept every informal name, and did no more than add a number to each address."
+    },
+    {
+      "id": "3",
+      "text": "the people of the Old Quarter had themselves let most of their old names fall out of use well before 1924."
+    },
+    {
+      "id": "4",
+      "text": "the names approved under the 1887 ordinance were chosen by clerks who had never set foot in the Old Quarter."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s3-p3-1"
+}

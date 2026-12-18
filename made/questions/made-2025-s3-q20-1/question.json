@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q20-1",
+  "answer_form": "choice",
+  "text": "Which one of the following is the reform that the Old Quarter Ward Assembly still awaits from the council?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the old names fixed on small plates below the official signs"
+    },
+    {
+      "id": "2",
+      "text": "the final word on each name kept with the Office of Streets"
+    },
+    {
+      "id": "3",
+      "text": "a ban on renaming any street anywhere in the whole country"
+    },
+    {
+      "id": "4",
+      "text": "a share for the ward assemblies in naming their own streets"
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s3-p3-1"
+}

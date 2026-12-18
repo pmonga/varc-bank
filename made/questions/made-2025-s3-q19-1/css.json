@@ -1,0 +1,45 @@
+{
+  "asks": "the one feature the passage does not give to both the ordinance and the draft",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "both met a fierce debate, the draft copies the ordinance's controls, and each widens the council's hold; the loss of names came from another act at another time"
+  },
+  "entry_point": "the NOT of the stem, then the fourth paragraph's account of the loss",
+  "ways": [
+    "Test each for both"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "the two debates sit far apart, so one is easily missed",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "it sounds like a charge made by the draft's opponents, not a fact of the passage",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "the passage never states it of both together",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "the whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: the debate of 1886 is easily missed"
+    }
+  }
+}
