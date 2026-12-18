@@ -1,5 +1,22 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 12:44 IST, round 110.
+
+- **Head of `main` last reviewed:** `212c5d5` (0132; 0131 `cbac424`). **Sound.** Both reports read whole.
+  - Diff from `294c7ea`: s2-p1-4 out (own commit `4d93eb3` first), s2-p1-5 in; 0132 changed only `facts` (by code); BANK_STATUS 2 lines (counts only). No package, protected, code, test, checks/, past_papers change. No secret; no answer in commits.
+  - By code (~/scratch-varc/r110/cmp.py, cmp2.py): passage only 2 of 32 sentences differ; q01/q03/q04 stem + choice texts same (ids reordered), q02-5 new stem, 3 choices kept, right kept. `run` para 4 outline rewritten (accepted; Decided 12:43).
+  - My blind answer to q02-5 first: equals record, sure. Facts 35/35 true, I agree.
+  - Ran (main 212c5d5, load ~1.6, agent on 0133): types 0; npm test 456 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Queue:** 0133 (running since ~12:39 IST), 0134, 0135 (sent). Agent not idle.
+- **On 0133 / 0134:** as round 109 below.
+- **On 0135 (sent):** set p2-2, p3-2, p4-2, s2-p1-5 "validated" where check-made rule 8 holds; stops if 0134 not on main; no code. Check: only status/version/updated/review changed (by code); review names blinds 7,8 (p2/p3/p4) and 8,9 (s2-p1-5); any set left draft named with blind and question; 5 earlier validated untouched.
+- **Next notes to write:** the small gap-longest mend. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line. Write the next when the queue drops to two (i.e. when 0134 starts).
+- **Findings, person list, open with owner:** as round 93 below (unchanged).
+
+## Earlier rounds
+
+- **Round 109:**
+
 **Written:** Fri 18 Dec 2026, 12:36 IST, round 109.
 
 - **Head of `main` last reviewed:** `294c7ea` (0130; 0129 `a564ec4`). **Sound.** Both reports read whole.
@@ -14,7 +31,6 @@
 - **Next notes to write:** validation run by 0125's rule after 0134 (expect p2-2, p3-2, p4-2, s2-p1-5 if blinds sure; check-made decides). Then the small gap-longest mend. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
 - **Findings, person list, open with owner:** as round 93 below (unchanged).
 
-## Earlier rounds
 
 - **Round 108:**
 

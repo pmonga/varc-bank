@@ -1232,3 +1232,15 @@ One short entry for each round, newest last.
 - Ran in my copy (main `294c7ea`, load ~1.3): types 0; npm test 456 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
 - Decided nothing new. for-owner: nothing new.
 - Queue: 0131 (running), 0132, 0133, 0134.
+
+## Round 110, Fri 18 Dec 2026, 12:41–12:44 IST
+
+- New: 0131's and 0132's reports (read whole); merged `cbac424`, `212c5d5`. No new owner entry. Agent on 0133; 0134 queued.
+- **Sent 0135** (the four sets made again, p2-2, p3-2, p4-2, s2-p1-5, set "validated" where check-made's rule 8 holds; stops if 0134 is not on main; no code change).
+- **Reviewed `294c7ea..212c5d5` (0131, 0132). Sound.** Old set out in its own commit first; new set in; fact list only (`facts` key alone changed in 0132, by code); BANK_STATUS 2 lines (counts only). Nothing protected; no code, test, package, checks/ or past_papers change. No secret; no answer in commits.
+- By code (~/scratch-varc/r110/cmp.py, cmp2.py): passage 32 sentences, only 2 differ (para 4); q01, q03, q04 stem and 4 choice texts same, right choice same text (ids reordered by made.ts); q02-5 new stem, 3 choices kept, right choice kept. The `run` outline of para 4 rewritten to fit (the agent asked).
+- My blind answer to q02-5 from the passage and choices only, first: equals the record, sure. The 2 new lines are hedged. Fact list (35) read whole: all true by my knowledge.
+- Ran in my copy (main `212c5d5`, load ~1.6): types 0; npm test 456 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- Decided, the owner's to overrule: the rewritten outline of para 4 stands.
+- for-owner: Taken in 12:43; Decided 12:43.
+- Queue: 0133 (running), 0134, 0135.

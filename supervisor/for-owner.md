@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 12:43 IST. The ghost-plant set is made again (0131) and its fact list written (0132). Checked: sound.** All checks pass (456 tests).
+  - By code: the passage is word for word but the two doubted lines, now said with care. Three questions kept whole (choices only reordered); one question new on the two lines.
+  - I answered the new question from the blind sheet before reading its record: agree, sure.
+  - Fact list: 35 claims, all true; I read them all and agree.
+  - **0135 sent:** the four sets made again (school year, welded sculpture, solar storm, ghost plant) set "validated" where the rule holds, after their blind readings (0133, 0134, both queued).
+  - Queue: 0133 (running), 0134, 0135.
+
 - **18 Dec 2026, 12:27 IST. The welded-sculpture and ghost-plant sets are made again (0127), and their fact lists written (0128). Checked: sound.** All checks pass (456 tests).
   - Passages kept word for word, and 6 of 8 questions too (checked by code). The two doubted questions are new; their doubted choices are gone.
   - I answered all 8 from the blind sheet before reading the records: 8 of 8 agree, all sure.
@@ -447,6 +454,9 @@ Nothing.
 Also open, asked by the planning chat: whether past VARC questions are held for a section of their own.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 12:43 IST. The ghost-plant set's own outline of its fourth paragraph is rewritten to fit the two new lines** (0131 did it, and asked).
+  - Why: the old outline said what the passage no longer says; a record that is false of its own text is worse than a changed line.
 
 - **18 Dec 2026, 12:27 IST. The ghost-plant set is made again around its two doubted lines,** not mended: the two lines written to claim only what a careful writer could stand behind (the scales seem to do little; the plant's way of building a shoot may be why it keeps them), the one question on them written afresh, the rest kept word for word.
   - Why: the fact list (0128) doubted both lines, and a question rests on them. The rule (yours, 18 Dec) is that such a unit is made again, with a new fact list and two new blind readings.
