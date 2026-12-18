@@ -1,5 +1,22 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 21:09 IST, round 163.
+
+- **Head of `main` last reviewed:** `94d2687` (0208 merge; 0207 merge `189065f`). Reports 0207, 0208 read whole. **Both sound.**
+  - Diff `d5448d3..94d2687`: old p4-1 set out, new p4-2 set in (passage + q20-2..q23-2); old q19-1 out, q19-2 in; BANK_STATUS 2 lines. No code, test, package, protected, brief, other made unit or past_papers change; no secret; no skip/only/todo.
+  - p4-2: an open web notice board in an invented hill town (says so), near lost to automated adverts, revived from a copy on the school's closed network, guarded pages. Far from the parent's world. Causes true of the real world to my knowledge (bots find open forms; closed network unreachable; a town question stops simple bots; broadband brings households online).
+  - Solved p4-2's 4 before their answers: 4/4 agree. q20, q22, q23 sure; q21 (all-but-one) fairly sure: choice 2's "as cluttered as a fridge door" rests on the nickname, which a strict reader might say the passage never states of the board. **Watch q21-2 at the blind readings.** Right longest 0/4 (agent's count; lengths look so to me).
+  - q19-2: solved first, agree, sure. New choice 3 only turns the paragraph round, claims nothing of the world.
+  - Ran (main 94d2687, load ~8, agent on 0209): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (28 active, 13 draft).
+- **Decided this round (in for-owner), the owner's to overrule:** 0208's question: q19-2 choice 3's fault label "twist or reversal" stands (it is what the choice now does); the brief stays, as it records the parent's trap. Told the agent in 0210 (one content-free line).
+- **Queue:** 0209 (running, fact lists of p1-2, p3-2, p4-2, q19-2), 0210 (blind 22 of the draft sheet, 22 items; stops if 0209 not on main or check-made lists a unit to make again or without facts), 0211 (blind 23 + readers-22-23).
+- **On 0209:** as round 162 below. If it marks a "make again", 0210 stops by itself; then write the remake note first.
+- **On 0210/0211:** only blind/compare/readers files + BANK_STATUS; sheet 22 items; answers committed alone first. Then my read: every item the blinds part on or are not sure of, and at least 8 more with my answer first. **Watch q24-2 (candle), q16-2 (tone), q21-2 (fridge door).**
+- **Next notes to write:** after 0211 and my read: validate/active the sound drafts (and take out old order units q19-4, q24-1, q06-1 of 2025 when new are active). `docs/For_the_reader.md` note (entry 10; not urgent). Learning notes for skills with none (entry 10.3). Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small; mountain years (`made-2025-s3-p4-1`). Then CAT 2024 slot 2 briefs.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 20:55 IST, round 162.
 
 - **Head of `main` last reviewed:** `d5448d3` (0206 merge). Report 0206 read whole. **Sound.**

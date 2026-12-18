@@ -1766,3 +1766,12 @@ One short entry for each round, newest last.
 - Ran on d5448d3: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0 files (28 active, 13 draft).
 - Decided nothing. for-owner: nothing new.
 - Sent 0209 (fact lists of p1-2, p3-2, p4-2, q19-2; stops if 0207 or 0208 not on main). Queue: 0207 (running), 0208, 0209.
+
+## Round 163 — Fri 18 Dec 2026, 21:06–21:09 IST
+
+- New: reports 0207, 0208 (read whole). No new owner entry. Agent on 0209.
+- **Merges reviewed: `189065f` (0207), `94d2687` (0208). Sound.** Old p4-1 set and q19-1 out, p4-2 set and q19-2 in, BANK_STATUS lines; nothing else touched; no secret; no skip/only/todo.
+- Read p4-2 whole (web notice board, invented town; causes true). Solved all 5 changed questions first (rule mine: every new or changed question): 5/5 agree; q21-2 only fairly sure, watched at the blinds.
+- Ran on 94d2687: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0 files (28 active, 13 draft).
+- Decided, the owner's to overrule: q19-2's rewritten choice keeps the label "twist or reversal"; the brief is not changed (0208's question).
+- Sent 0210 (blind 22, draft sheet of 22 items), 0211 (blind 23 + side by side). Queue: 0209 (running), 0210, 0211.

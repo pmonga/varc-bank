@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 21:09 IST. Two more CAT 2024 slot 1 units made again (0207, 0208). Checked: sound.** All checks pass (500 tests) on `main` `94d2687`.
+  - The fourth reading set is now on an open notice board website in a made-up hill town, nearly lost to junk adverts and saved from a copy at its school. Every cause in it works so in the real world. I answered its 4 questions before reading their answers: 4 of 4 agree.
+  - The summary on systems of measure: only the doubted wrong choice is written again. It now just turns the paragraph round. I agree with its answer.
+  - **Decided for you:** that rewritten choice's kind of trap is now "a twist" rather than "outside the text", since that is what it does; the brief, which records the past paper's own trap, stays as it is.
+  - **Sent:** 0210 and 0211, the two blind readings of all 22 draft questions. Queue: 0209 (fact lists, running), 0210, 0211.
+
 - **18 Dec 2026, 20:40 IST. The fact lists of CAT 2024 slot 1's seven questions that stand alone (0204) are in. Checked: sound.** All checks pass (500 tests) on `main` `e201e65`.
   - 32 claims, 31 true, 1 not sure. I read all 32 and agree with every mark. Four of the seven are plainly made-up cases; none retells a real story.
   - The one not sure: in the summary on systems of measure, a wrong choice adds a contested claim (that a system seems natural so as to hide whose interests it serves). **That question is made again** with only that choice written again (decided, as for the theatre set; yours to overrule).
@@ -645,6 +651,10 @@ Nothing.
 Nothing new. Still with you, asked by the planning chat: a teacher for the list for a person.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 21:09 IST. When a wrong choice is written again, its kind of trap follows what it now does; the brief stays as it is.** (The summary on systems of measure, 2024 slot 1 q19; the agent asked in 0208.)
+  - Why: the brief records the past paper's own trap; the made question only needs a trap as hard, not the same label.
+  - What waits: nothing.
 
 - **18 Dec 2026, 20:35 IST. A made set with one doubted wrong choice is made again with only that choice changed; a set whose passage rests on a doubted claim is made again afresh from its brief.** (0205; 0206, 0207.)
   - Why: as 0167 did. Keeping what rested on no doubt saves a whole making; a passage whose argument or story stands on a doubted claim cannot be kept.
