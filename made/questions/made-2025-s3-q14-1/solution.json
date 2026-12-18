@@ -1,0 +1,49 @@
+{
+  "answer": "2",
+  "right_order": [
+    1,
+    4,
+    5,
+    3
+  ],
+  "ways": [
+    {
+      "name": "The open second role, then the view it overturns",
+      "steps": [
+        "Fix the pair: the line on the pebble banks leaves a second role open, and 'They also' fills it with the finding.",
+        "'Such a finding' follows the finding.",
+        "The line on where the foam is held to come from opens, so 'The bog's' has its bog and 'that common view' has its view.",
+        "These four stand whole; the line on how the team worked is left out."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "it is the opener: 'The bog's' needs the bog it names, and the closer's 'that common view' points to the view it gives, the only view held in the paragraph"
+    },
+    {
+      "choice": "5",
+      "why_wrong": "its 'They' is the pebble banks and its 'also' fills the second of the 'two roles' the line before leaves open; it carries the finding the closer calls 'Such a finding'"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "its 'Such a finding' takes up the finding just told, and its 'that common view' sets it against the opener; it says why the news matters and closes the paragraph"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "it names the pebble banks that 'They' points to, and opens the 'two roles' the finding completes"
+    }
+  ],
+  "check": "the usual view of where the foam comes from, with the bog named; 'The bog's pebble banks', one of 'two roles'; 'They also' fills the second, the finding; 'Such a finding' against 'that common view'. The line on scooping and shaking water fits no place: first or after the opener, 'the team' and 'the banks' have nothing before them; after the banks line, 'the team' comes before 'a team now reports' brings one in, and it parts 'two roles' from 'They also', whose 'They' would then fall on the team; after the finding, it leaves 'Such a finding' on a method, which finds nothing; last, its 'To begin with' opens a run of steps that no line goes on with, after the closer has given the point. No link of the four needs it: it turns from what was found to how",
+  "sure": "sure",
+  "doubt": null
+}

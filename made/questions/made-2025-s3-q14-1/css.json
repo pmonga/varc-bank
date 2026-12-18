@@ -1,0 +1,48 @@
+{
+  "asks": "which of five sentences does not belong in the paragraph the other four make",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "four sentences run from where the foam on an imagined bog is held to come from, to the bog's pebble banks and the first of their two roles, to the second, a team's finding that they make foam, to why that surprises; the fifth is on how the team worked"
+  },
+  "entry_point": "'one of their two roles' and 'They also', and the closer's 'that common view'",
+  "ways": [
+    "The open second role, then the view it overturns"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "it speaks of the streams, not of the pebble banks, and the closer gives the common view again, so it can look like a repeat",
+      "parent_choice": "1",
+      "fault": "a general opener taken for a stray"
+    },
+    {
+      "choice": "5",
+      "why_tempting": "its 'They' can seem unclear at first sight, with the team named in the same line",
+      "parent_choice": "2",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it can read as a comment from outside the report, on what people believe",
+      "parent_choice": "4",
+      "fault": "a closing line taken for one that stands alone"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it is on the banks alone, how they slow the water, which can seem a side matter to the foam",
+      "parent_choice": "5",
+      "fault": "a needed link taken for a stray"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "all five sentences",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: the closer gives the common view again, so the opener can look like a repeat"
+    }
+  }
+}

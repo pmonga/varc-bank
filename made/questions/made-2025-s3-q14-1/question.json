@@ -1,0 +1,29 @@
+{
+  "id": "made-2025-s3-q14-1",
+  "answer_form": "typed",
+  "text": "Five sentences are given below, numbered 1 to 5. Four of them, put in order, make one paragraph. Key in the number of the sentence that does not belong.\n1. On the imagined Fendle Bog, most foam is held to be churned up where its streams tumble in.\n2. To begin with, the team scooped water beside the banks each dawn and shook it in flasks to time its froth.\n3. Such a finding surprises, for it goes against that common view: the foam, it seems, rises from the bog's edges too.\n4. The bog's pebble banks, low grey mounds along its edges, are known to slow its draining water, but that is only one of their two roles.\n5. They also, a team now reports, make foam, shedding a soapy skin that froths in still hollows far from any stream.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "On the imagined Fendle Bog, most foam is held to be churned up where its streams tumble in."
+    },
+    {
+      "number": 2,
+      "text": "To begin with, the team scooped water beside the banks each dawn and shook it in flasks to time its froth."
+    },
+    {
+      "number": 3,
+      "text": "Such a finding surprises, for it goes against that common view: the foam, it seems, rises from the bog's edges too."
+    },
+    {
+      "number": 4,
+      "text": "The bog's pebble banks, low grey mounds along its edges, are known to slow its draining water, but that is only one of their two roles."
+    },
+    {
+      "number": 5,
+      "text": "They also, a team now reports, make foam, shedding a soapy skin that froths in still hollows far from any stream."
+    }
+  ],
+  "passage": null
+}
