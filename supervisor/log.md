@@ -1141,3 +1141,14 @@ One short entry for each round, newest last.
 - Decided, the owner's to overrule: a "suppose it were found" choice that supposes the reverse of a real named event is listed on the fact list, and is made again unless it can be made plainly a supposition about no real event (0121 rule 4).
 - for-owner: Taken in 11:27; Decided 11:27.
 - Queue: 0119 (running), 0120, 0121.
+
+## Round 102, Fri 18 Dec 2026, 11:37–11:50 IST
+
+- New: 0119's report and merge `3ed11b6`. Read whole. No new owner entry. Agent on 0120 since ~11:32 IST; 0121 queued.
+- **Sent 0122 first** (blind 5: the whole made sheet answered blind; stops if 0121 is not on main; nothing validated).
+- **Reviewed `3346ed8..3ed11b6` (0119). Sound.** Only made files of the two sets (the -2 out in their own commit first, the -3 in), made/RULES.md (2 lines edited, 2 added, matching round 98's rulings; read whole) and BANK_STATUS 1 line. Nothing protected; no code, test, package, brief, checks or past_papers change. No answer in commits or BANK_STATUS.
+- My blind answers from the sheet first (all 8 questions): all equal the report, all sure. Right choice longest in none.
+- Facts read myself: the named real claims of both passages are true (longitude story; ghost plant). The doubted claims of the -2 lists are gone. Weak point, not a fault: in the ghost plant set, question 1, a second choice is arguably also "not an adaptation"; watched in the blinds.
+- Ran in my copy (main `3ed11b6`, load ~0.2): types 0; npm test 445 pass; check-made 0; check-notes 0; check.ts 0; check-copy 0; lists --check 0; made-blind runs.
+- Nothing decided. for-owner: Taken in 11:50.
+- Queue: 0120 (running), 0121, 0122.

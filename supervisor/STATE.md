@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 11:50 IST, round 102.
+
+- **Head of `main` last reviewed:** `3ed11b6` (0119). **Sound.**
+  - Diff from `3346ed8`: the two -2 sets out (own commit first), made-2025-s1-p1-3 (q02-q05-3) and made-2025-s2-p1-3 (q01-q04-3) in, made/RULES.md (2 lines edited, 2 added: the rulings of round 98; read whole, sound), BANK_STATUS 1 line. No package, protected, code, test, checks, brief, config, past_papers change. No answer in commits or BANK_STATUS.
+  - My blind answers from the sheet (~/scratch-varc/r102/sheet.txt, sets 1 and 5) first: 2,3,2,2 / 1,4,1,2. All 8 equal the report, all sure. Right choice longest in none.
+  - Facts read myself: Newton to Parliament 1714 (watch hard: motion, heat, damp), almanac from the 1760s with home computers paid by piece and each sheet worked twice, Harrison a self-taught Yorkshire carpenter ~40 years on sea clocks, longitude a byword beside perpetual motion, "mystery" = craft: true. Ghost plant: no chlorophyll, fungus joined to tree roots, heath family with blueberries and rhododendrons, dust seeds, scale leaves, blackens when picked: true. Crosses and the compound are suppositions (0121 judges them).
+  - Weak point, not a fault: set 5 q1 (s2-q01-3): choice 2 (where it grows) is also arguably not an adaptation; I chose 1 (about other plants), fairly sure. Watch the two blinds on it.
+  - Ran (main 3ed11b6, load ~0.2): types 0; npm test 445 pass; check-made 0; check-notes 0; check.ts 0; check-copy 0; lists --check 0; made-blind runs (sheet: 5 sets, 4 alone).
+- **Queue:** 0120 (running since ~11:32 IST), 0121, 0122 (sent this round). Agent not idle.
+- **On 0122 (sent):** blind 5, whole sheet; stops if no 0121 line in BANK_STATUS; opens nothing of made/ or checks/made/ before its answers are committed; blind-5.json alone first, then compare-5 (--note 0122); nothing validated; report counts for the 8 new units apart.
+- **On 0120 / 0121:** as round 101 and 99 below.
+- **Next notes to write:** blind B (0123: blind-6, compare-6, readers-5-6 as 0110 did for 3-4; validation of a new unit only if facts listed with none left, both blinds agree with the record and sure; or keep validation to a note of its own: decide when writing). Then any make-again the facts or blinds raise. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line. Write blind B when the queue drops to two.
+- **Findings, person list, open with owner:** as round 93 below (unchanged).
+
+## Earlier rounds
+
+- **Round 101:**
+
 **Written:** Fri 18 Dec 2026, 11:26 IST, round 101.
 
 - **Head of `main` last reviewed:** `3346ed8` (0118). **Sound.**
@@ -14,7 +32,6 @@
 - **Next notes to write:** blind A, blind B for the 8 new units (whole sheet; blind-5, blind-6 files; compare; readers-5-6) after 0121; then any make-again the facts or blinds raise. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line. Write blind A when the queue drops to two.
 - **Findings, person list, open with owner:** as round 93 below (unchanged).
 
-## Earlier rounds
 
 - **Round 100:**
 

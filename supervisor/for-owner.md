@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 11:50 IST. The two made reading sets that held doubtful facts are made again (0119), 8 questions, all draft. Checked: sound.** All checks pass (445 tests).
+  - The doubtful facts are gone. I read the named real facts myself: true.
+  - I answered all 8 from the blind sheet before reading the records: 8 of 8 agree.
+  - Next: their fact lists (0121), then two blind readings (0122 sent).
+
 - **18 Dec 2026, 11:27 IST. Three new made reading sets of 2025 slot 1 are in (0118), 12 questions, all draft. Checked: sound.** All checks pass (445 tests).
   - I answered all 12 from the blind sheet before reading the records: 12 of 12 agree.
   - Subjects: repeating a school year; welded metal sculpture; solar storms and power grids. Each is far from its parent and new to the bank.
