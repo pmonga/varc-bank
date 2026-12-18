@@ -2,6 +2,38 @@
   "note": "0093",
   "items": [
     {
+      "skill": "S-apply-idea",
+      "item": "example 1",
+      "note_answer": "3",
+      "blind_answer": "3",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-apply-idea",
+      "item": "example 2",
+      "note_answer": "1",
+      "blind_answer": "1",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-apply-idea",
+      "item": "example 3",
+      "note_answer": "4",
+      "blind_answer": "4",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-apply-idea",
+      "item": "try",
+      "note_answer": "2",
+      "blind_answer": "2",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
       "skill": "S-eliminate",
       "item": "example 1",
       "note_answer": "3",
@@ -59,6 +91,38 @@
     },
     {
       "skill": "S-locate-and-read",
+      "item": "try",
+      "note_answer": "1",
+      "blind_answer": "1",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-supported-or-not",
+      "item": "example 1",
+      "note_answer": "2",
+      "blind_answer": "2",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-supported-or-not",
+      "item": "example 2",
+      "note_answer": "3",
+      "blind_answer": "3",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-supported-or-not",
+      "item": "example 3",
+      "note_answer": "4",
+      "blind_answer": "4",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-supported-or-not",
       "item": "try",
       "note_answer": "1",
       "blind_answer": "1",
@@ -99,12 +163,20 @@
     }
   ],
   "totals": {
-    "items": 12,
-    "agree": 12,
+    "items": 20,
+    "agree": 20,
     "differ": 0,
     "not_sure": 0
   },
   "by_skill": {
+    "S-apply-idea": {
+      "items": 4,
+      "agree": 4,
+      "differ": 0,
+      "not_sure": 0,
+      "list": [],
+      "may_be_validated": true
+    },
     "S-eliminate": {
       "items": 4,
       "agree": 4,
@@ -114,6 +186,14 @@
       "may_be_validated": true
     },
     "S-locate-and-read": {
+      "items": 4,
+      "agree": 4,
+      "differ": 0,
+      "not_sure": 0,
+      "list": [],
+      "may_be_validated": true
+    },
+    "S-supported-or-not": {
       "items": 4,
       "agree": 4,
       "differ": 0,

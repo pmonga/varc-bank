@@ -1,0 +1,30 @@
+[
+  {
+    "item": "example 1",
+    "answer": "3",
+    "why": "The lesson is to watch where people go on their own before fixing a route, then build on it; the hospital watches the corridors used and puts its signs there. (1) is the old fencing the designers turned from; (2) and (4) fix routes in advance without watching anyone.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "example 2",
+    "answer": "1",
+    "why": "The rule is that nothing is removed until one has found out why it was made; ending the report because no one knows why it began is the exact reverse. (2) keeps the rule, since she found the reason first; (3) keeps it too; (4) adds a safeguard and does not touch the rule.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "example 3",
+    "answer": "4",
+    "why": "The keystone matters not for the load it bears but because it is the one point through which two halves meet; the interpreter is the only link between two firms. (1) is about carrying the most load; (2) is the timber frame, which is taken away; (3) is a foundation that everything rests on, the weight-bearing idea the passage sets aside.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "try",
+    "answer": "2",
+    "why": "The passage says experts leave out steps they have taken so often they no longer notice them; the pilot omits a check he has made before every flight for decades. (1) is a failure of will, the diagnosis the passage rejects; (3) is a beginner who has not grasped the step; (4) is the learner's side, not why the expert explains badly.",
+    "sure": "sure",
+    "doubt": null
+  }
+]

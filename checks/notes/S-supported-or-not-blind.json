@@ -1,0 +1,30 @@
+[
+  {
+    "item": "example 1",
+    "answer": "2",
+    "why": "The last paragraph says kinds that do well in the cold, wet summers come back in numbers and those that struggle fade, so how a kind fares shapes the drawers. (3) goes too far: they are slowly going, not gone; (4) runs against 'they do not mind much'; (1) is about seed keeping, which the passage never touches.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "example 2",
+    "answer": "3",
+    "why": "The author holds that a branch does things no count of sales shows and that a decision should weigh what it does, not only what it sells. (2) says the figures are wrong, when the author grants they are right; (1) is the planners' claim the author disputes; (4) is never raised.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "example 3",
+    "answer": "4",
+    "why": "A few seconds of intrusion can draw an outrage an hour of waiting does not, so the anger does not rise with the time lost. (3) goes too far: the claim is resented 'more than' the delay, not that the delay counts for nothing; (1) is stated but says nothing of why people resent; (2) is not in the passage.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "try",
+    "answer": "1",
+    "why": "A vague apology commits to nothing, while one that names the wrong in particulars enters it into the record where it can be cited later, so it binds more. (3) clashes with the close, where payment may still be owed and completes the apology; (2) is the sceptics' view the author rejects; (4) is not raised.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
