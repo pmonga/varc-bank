@@ -1,0 +1,30 @@
+[
+  {
+    "item": "example 1",
+    "answer": "3",
+    "why": "The claim is a cause: the fare cut brought the riders. The writer's gap is that something else, such as a new market or road works, could have raised the count. A choice that puts the rise in the very week of the cut, with nothing else changed, closes that gap; a new market opens it wider, and a fuller autumn only repeats the count.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "example 2",
+    "answer": "1",
+    "why": "The newsletter rests on the one change being the only cause. If nearby gardens that got no compost had the same best summer, something they share, likely the weather, can account for the crops, and the one-change reasoning fails. Two members doing worse is too few to tell, and members who refused the compost doing no better helps the newsletter.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "example 3",
+    "answer": "4",
+    "why": "The conclusion is that a window does more than rules, because the chance of being seen keeps cooks careful. That works only if the cooks know a diner might see a lapse; deny it and the sense of an audience is gone. Diners need not watch most of the time, since a chance is enough; the other two either run the wrong way or only repeat the praise for theatre.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "try",
+    "answer": "2",
+    "why": "The account puts the cause in the riders at the stops, not in the drivers. Holidays keep the same drivers and routes but take away the riders, and the pairs mostly vanish, so the cause follows the riders. Pairs being common on busy routes only restates what is to be explained, and new drivers causing more pairs points back at the drivers.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
