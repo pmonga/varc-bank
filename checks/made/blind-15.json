@@ -1,0 +1,30 @@
+[
+  {
+    "item": "set 1, question 1",
+    "answer": "3",
+    "why": "The school the passage names judges worth as freedom from faults, with rules that price each fault. The opposite judges a wine by what it has, on its own terms. Choice 3 rates by depth and charm and only notes a fault on the side, so it is the reverse. Choice 1 has the right label but in the end ranks by fewest faults, which is the school itself. Choice 2 starts at full marks and subtracts per fault: the school again under a new name. Choice 4 is of another school by name, yet scores by the cost of faults first, so its method is the deductive one.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 2",
+    "answer": "4",
+    "why": "Choice 4 holds each part: the appeal of fairness (first paragraph), the two doubts of grasp and lost variety (second), reasoning from premises (third), clashing theories set beside calendars (fourth), and, since no wine shows which theory fits, the scheme as a tool in a taster's hand (last). Choice 1 is too strong: the passage keeps the scheme as an instrument, and says nothing that no rule can be trusted. Choice 2 says codified taste keeps its depth, against the second paragraph, and that one theory will judge all, against the last. Choice 3 makes the taster's idiom a strength, where the passage calls it a danger, and drops the closing limit.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 3",
+    "answer": "1",
+    "why": "The comparison works only if one can tell which theory belongs to the wine in front of the procedure, as a calendar maker knows the calendar's use; the last paragraph names just this as the unspoken condition. Choice 1 states it. Choice 2 would make the plan of picking among theories needless, and the passage says they have not converged. Choice 3 is stronger than needed: a wine fitting two kinds would make the choice harder, but the plan does not require that no wine ever does. Choice 4 would make the choice of premises pointless, and the passage says the theories clash.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 4",
+    "answer": "2",
+    "why": "Choice 2 has no support: the last paragraph says the theories have not converged and show no sign of it, and that context keeps its worth, so neither the merging nor the end of setting follows. Choice 1 joins the fairness and freedom from famous names of the first paragraph with the traces of the second. Choice 3 is the chain of the second paragraph: makers learn the rules, wines are made to them, variety and depth drain. Choice 4 restates the fourth paragraph: calendars clash yet share a structure, and each theory may suit its own kind of wine.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
