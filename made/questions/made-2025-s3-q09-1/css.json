@@ -1,0 +1,42 @@
+{
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "a pictured city's survey of its trams finds eleven of a batch that shudder on curves, lists the signs, then narrows the cause from a broad part of the frame to one short-wound spring"
+  },
+  "entry_point": "the given sentence's 'all eleven', and 'Within that part' just after gap 3",
+  "ways": [
+    "Known trams, broad part, exact spring"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "the end can seem the place for one more finding",
+      "parent_choice": "2",
+      "fault": "runs from exact back to broad"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it sits just after the eleven trams are named, so it looks like the next step",
+      "parent_choice": "3",
+      "fault": "breaks a fixed pair"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "a finding can seem to follow the survey at once",
+      "parent_choice": "4",
+      "fault": "a pointer with nothing before it"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: the eleven are just named"
+    }
+  }
+}
