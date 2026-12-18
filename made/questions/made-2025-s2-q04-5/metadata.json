@@ -10,16 +10,22 @@
   },
   "made": "written by AI",
   "note": "0131",
-  "status": "draft",
+  "status": "validated",
   "review": [
     {
       "by": "agent",
       "note": "0131",
       "what": "made again from the brief alone, blind to the parent: kept from made-2025-s2-q04-4 word for word, the choices placed by made.ts for the new id; the passage made again in two sentences of its fourth paragraph, on which this question does not rest",
       "on": "2026-12-18"
+    },
+    {
+      "by": "supervisor",
+      "note": "0135",
+      "what": "validated: fact list holds no doubted claim; blinds 8,9 agree and sure; the supervisor's read",
+      "on": "2026-12-18"
     }
   ],
-  "version": 1,
+  "version": 2,
   "created": "2026-12-18",
   "updated": "2026-12-18"
 }
