@@ -564,6 +564,10 @@ Nothing new. Still with you, asked by the planning chat: a teacher for the list 
 
 ## Decided for you (yours to overrule)
 
+- **18 Dec 2026, 17:18 IST. The knitting summary of slot 1 (made from 2025 slot 1, q10) is made again, not mended: paragraph and three choices kept word for word; only one wrong choice written again, so it no longer states a forecast as fact.** From 0173's fact list, which marked that forecast not sure; I agree.
+  - Why: the rule says a draft unit with a doubted line is made again; the choice keeps its fault (it says what the paragraph never says).
+  - What waits: its fact list and two blind readings (notes 0177, 0178, then blinds).
+
 - **18 Dec 2026, 16:20 IST. The wine-scheme set of slot 3 is made again, not mended: passage kept word for word; one wrong choice loses "most often"; the summary question's answer is written again to carry the passage's conclusion.** From 0162's fact list and my own read.
   - Why: the rule says a draft unit with a doubted line is made again; and your watch point asks the right choice to carry what a passage says in so many words.
   - What waits: its fact list and two blind readings, after 0167.

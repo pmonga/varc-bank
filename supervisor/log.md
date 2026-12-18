@@ -1533,3 +1533,15 @@ One short entry for each round, newest last.
 - **Sent 0175** (blind 16 on the two, stops if 0173 or 0174 not on main) and **0176** (blind 17 and readings 16-17).
 - Decided nothing. for-owner: nothing new.
 - Queue: 0173 (running), 0174, 0175, 0176.
+
+## Round 140, Fri 18 Dec 2026, 17:13–17:19 IST
+
+- New: 0173's report (read whole); merged `013aa94`. No new owner entry.
+- **Reviewed `63e0842..013aa94` (0173).** Only the two metadata.json (facts added) + one BANK_STATUS line; no text, code, test, package, protected, past_papers change; no secret; no skip/only/todo.
+- Read every claim myself: q10-1 10 claims, I agree with every mark; the one not sure (wrong choice 4, a forecast stated as fact) rightly "make again". q17-1 made up, 1 claim, true; the other 4 sentences speak only of the imagined town, rightly not listed.
+- The agent printed ~40 characters of each draft-sheet line while counting; it saw opening words of one other draft set's choices (p2-2, already through its blinds). No harm; 0177/0178 tell it to count only.
+- Ran in my copy (main `013aa94`, load ~8, agent on 0174): types 0; npm test 500 pass; check-made 0 (prints q10-1 as to be made again); check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- Decided, the owner's to overrule: q10-1 made again as q10-2, only wrong choice 4 rewritten (no forecast as fact). In for-owner under "Decided for you".
+- 0175/0176 left as they are (unstarted, but they still fit: the sheet holds q10-1 and q17-1; q17-1 gets its blinds; q10-1's are spent).
+- **Sent 0177** (q10-1 made again as q10-2; stops if no 0176 line) and **0178** (fact list of q10-2).
+- Queue: 0174 (running), 0175, 0176, 0177, 0178.

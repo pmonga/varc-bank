@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 17:19 IST, round 140.
+
+- **Head of `main` last reviewed:** `013aa94` (0173 merge). Report read whole. **Sound.**
+  - Diff `63e0842..013aa94`: 2 metadata.json (facts) + BANK_STATUS 1 line. No text, code, test, package, protected, past_papers change; no secret.
+  - Every claim read: q10-1 10 claims (9 true; 1 not sure = wrong choice 4's forecast, "make again"; I agree). q17-1 made_up, 1 claim true.
+  - Ran (main 013aa94, load ~8, agent on 0174): types 0; npm test 500 pass; check-made 0 (prints q10-1 make again); check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Queue:** 0174 (running since ~17:08 IST), 0175, 0176, 0177, 0178 (0177, 0178 sent this round).
+- **On 0174:** p2-2 validated then active. Expect 5 files + BANK_STATUS; after: 21 active, 0 validated, 2 draft; --dry no change; s1-q10-1, s1-q17-1 untouched.
+- **On 0175/0176:** blinds 16, 17 + readers-16-17 on the 2 draft items (q10-1, q17-1). Left unchanged on purpose: q10-1's readings are spent (it is made again in 0177); only q17-1's count. Only those files + BANK_STATUS; blind commit alone first.
+- **On 0177 (sent):** q10-1 made again as q10-2: paragraph, stem, choices 1-3 word for word; only choice 4 rewritten (25-40 words, outside the text, no forecast or doubtful fact as sure). Stops if no 0176 line. Check by code: only choice 4 text differs; old unit out in own commit; solution only on choice 4; check-made 0 with no make-again; my own answer first.
+- **On 0178 (sent):** fact list of q10-2 (fresh session; copy of 0173). Only metadata + BANK_STATUS; read every claim, esp. choice 4.
+- **Next notes to write:** after 0176 read: validate/active of s1-q17-1 alone (if both blinds agree and sure; copy of 0174/0169). After 0178: blinds 18/19 + readers for q10-2 — better batched with the next made units (briefs+units for s2-q05/q06/q22, s3-q06/q14, a paper at a time) to save sessions. Then count by kind and skill when CAT 2025 done; then CAT 2024. Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** q10-1 made again as q10-2, only choice 4 (in for-owner).
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 139:**
+
 **Written:** Fri 18 Dec 2026, 17:08 IST, round 139.
 
 - **Head of `main` last reviewed:** `63e0842` (0172 merge). Report read whole. **Sound.**
@@ -16,7 +35,7 @@
 - **Decided this round:** nothing.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
 
-## Earlier rounds
+
 
 - **Round 138:**
 
