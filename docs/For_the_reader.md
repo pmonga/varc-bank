@@ -32,6 +32,7 @@ How paths are written: fields joined by `.`; `[]` for each item of a list (`ways
 | `checks/made/blind-<n>.json` | the blind answers to the made units (note 0104), one file a blind session `<n>`, answered from the sheet of `made-blind.ts` only (passage, question, choices; never a made record). Not shown to a student | ours (the blind session) |
 | `checks/made/compare-<n>.json` | each made question's answer set against the answers of blind session `<n>` (note 0104), with the totals. It makes no unit `"validated"`. Not shown to a student | `made-blind.ts --compare` |
 | `checks/made/readers.json` | the readings side by side (note 0105): for each made question, the made answer and each blind session's answer and sure, with the totals. It makes no unit `"validated"`. Not shown to a student | `made-blind.ts --readers` |
+| `checks/made/readers-<n>-<m>.json` | the readings side by side of any blinds but 1 and 2 (note 0110), in the shape of `checks/made/readers.json`; `readers.json` stays the record of blinds 1 and 2. It makes no unit `"validated"`. Not shown to a student | `made-blind.ts --readers` |
 
 **Ids.** A question: `<year>-s<slot>-q<NN>` (made up: `2099-s1-q07`). A passage: `<year>-s<slot>-p<n>` (`2099-s1-p2`). A paper on the command line: `<year>-<slot>`; in a folder name: `<year>-slot<slot>`.
 

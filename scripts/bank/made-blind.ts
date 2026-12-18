@@ -23,7 +23,8 @@
  *   npx tsx scripts/bank/made-blind.ts --readers --blinds <n>,<m> --note <NNNN>      (note 0105)
  *
  * sets the readings side by side: for each question, the made answer and each blind's answer and sure, from the compares; writes
- * checks/made/readers.json with the totals (all agree and every blind sure; any that part; any not sure). See readersMade.
+ * checks/made/readers.json for blinds 1,2, or checks/made/readers-<n>-<m>.json for any other set (note 0110), with the totals (all
+ * agree and every blind sure; any that part; any not sure). See readersMade.
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -168,12 +169,15 @@ export function compareMade(rootIn: string, blind: string, noteNumber: string): 
 }
 
 export const READERS_FILE = "readers.json";
+/** The file of a side by side (note 0110): blinds 1,2 keep readers.json, the record of note 0105; any other set is readers-<n>-<m>.json. */
+export const readersFileOf = (blinds: string[]): string => (blinds.join(",") === "1,2" ? READERS_FILE : `readers-${blinds.join("-")}.json`);
 export interface MadeReadersRow { item: string; id: string; made_answer: string; blinds: { blind: number; answer: string; sure: string }[]; all_agree: boolean; all_sure: boolean }
 export interface MadeReadersResult { code: 0 | 1; problems: string[]; rows: MadeReadersRow[] }
 
 /**
  * The readings side by side (note 0105): for each question of the sheet, the made answer and each blind session's answer and sure,
- * from checks/made/compare-<n>.json of each blind given; writes checks/made/readers.json. Each compare must tie the sheet's labels to
+ * from checks/made/compare-<n>.json of each blind given; writes checks/made/readers.json for blinds 1,2, and readers-<n>-<m>.json for
+ * any other set (readersFileOf, note 0110). Each compare must tie the sheet's labels to
  * the same ids, in the sheet's order, with the made answer the record gives now and the answer and sure its blind file gives now. It
  * changes no made file and no blind file. It ends with 1, and writes nothing, on any fault.
  */
@@ -220,17 +224,18 @@ export function readersMade(rootIn: string, blinds: string[], noteNumber: string
   const part = rows.filter((r) => !r.all_agree).map((r) => r.id), notSure = rows.filter((r) => !r.all_sure).map((r) => r.id);
   const totals = { items: rows.length, all_agree_and_sure: rows.filter((r) => r.all_agree && r.all_sure).length, part: part.length, not_sure: notSure.length };
   mkdirSync(join(root, MADE_CHECKS_DIR), { recursive: true });
-  writeFileSync(join(root, MADE_CHECKS_DIR, READERS_FILE), JSON.stringify({ note: noteNumber, blinds: blinds.map(Number), items: rows, totals, part, not_sure: notSure }, null, 2) + "\n");
+  writeFileSync(join(root, MADE_CHECKS_DIR, readersFileOf(blinds)), JSON.stringify({ note: noteNumber, blinds: blinds.map(Number), items: rows, totals, part, not_sure: notSure }, null, 2) + "\n");
   return { code: 0, problems, rows };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const { values } = parseArgs({ options: { root: { type: "string", default: "." }, compare: { type: "boolean", default: false }, blind: { type: "string" }, note: { type: "string" }, readers: { type: "boolean", default: false }, blinds: { type: "string" } } });
   if (values.readers) {
-    const r = readersMade(values.root!, (values.blinds ?? "").split(",").filter(Boolean), values.note ?? "");
+    const given = (values.blinds ?? "").split(",").filter(Boolean);
+    const r = readersMade(values.root!, given, values.note ?? "");
     for (const p of r.problems) console.log(p);
     if (!r.code) {
-      const x = read(join(resolve(values.root!), MADE_CHECKS_DIR, READERS_FILE));
+      const x = read(join(resolve(values.root!), MADE_CHECKS_DIR, readersFileOf(given)));
       console.log(`items ${x.totals.items}, all agree and sure ${x.totals.all_agree_and_sure}, part ${x.totals.part}, not sure ${x.totals.not_sure}`);
       if (x.part.length) console.log(`part: ${x.part.join(", ")}`);
       if (x.not_sure.length) console.log(`not sure: ${x.not_sure.join(", ")}`);

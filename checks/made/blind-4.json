@@ -1,0 +1,86 @@
+[
+  {
+    "item": "set 1, question 1",
+    "answer": "2",
+    "why": "The closing paragraph says the one thing that joined the two camps was also what divided them: the claim to tell the navy where its ships were. Choice 2 names that claim. Choice 3 is the astronomers' side alone, choice 4 belongs to the sea officers, and choice 1 is the onlookers.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 2",
+    "answer": "3",
+    "why": "The second paragraph uses the word for home workers paid per sheet to do the almanac sums, each sheet done twice. They were people, not machines or officials, and they had nothing to do with the clockmakers.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 3",
+    "answer": "2",
+    "why": "The whole piece turns on finding longitude, the two rival methods, and whose say the navy would trust. Choice 3 brings in joiners, a passing detail, and invention, which the opening explicitly puts aside; choices 1 and 4 are made of side details.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 4",
+    "answer": "2",
+    "why": "The third paragraph uses the word for what each London trade guarded, beside its company and its apprentices, and for skill learned by hand from a master. That is the old sense of a craft and its know-how. No hidden event, puzzle or private secret between the two camps is meant.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 2, question 1",
+    "answer": "4",
+    "why": "Three of the lines tell what this plant does: lives off fungus at its roots, gave up leaves, grows in deep shade. The line about starving under the canopy is about ordinary green plants, the reason for the change, not the plant's own way of living.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 2, question 2",
+    "answer": "2",
+    "why": "The scales cannot be avoided because in its family every shoot is built joint by joint and each joint starts as a leaf; evolution halted their growth but not their start. That is choice 2. Choices 1 and 3 are about the savings, and choice 4 is not said.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 2, question 3",
+    "answer": "3",
+    "why": "Her conclusion is that the two losses are passed on apart. If paleness and scales always came together in the grandchildren, they would look linked, which undoes it. Choices 2 and 4 are mixed types that support her; choice 1 alone does not exclude mixed types.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 2, question 4",
+    "answer": "1",
+    "why": "The deer trial rules out a guard against grazing, and the last lines point to the fungi the plant lives among, the rotters, as what it most needs guarding from. The blackening on picking is an effect, not a purpose, and insects are never mentioned.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 1",
+    "answer": "3",
+    "why": "Tried in each gap. The sentence brings in the raising day, and the next sentence after gap 1 speaks of that day as already named, so it needs the sentence just before it. In gaps 2, 3 and 4 it breaks the run from the day itself to the weeks of preparation and the fading of the custom. Gap 1 is choice 3.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 2",
+    "answer": "1",
+    "why": "The core: repeated loud sound kills the receptor cells, mammals never regrow them, and the losses add up to lasting deafness. Choice 1 keeps all of that. Choice 2 adds dizziness, choice 3 adds the brain giving up, and choice 4 only describes the cells.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 3",
+    "answer": "3",
+    "why": "The four that join: the historian's fenced world of rules, then chess as its purest case, then the later scholar placing chess among pure contests, then that label explaining why a loss leaves only oneself to blame. The sentence on chess spreading worldwide does not follow from any of it.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 4",
+    "answer": "3241",
+    "why": "Tried each order. The common belief must open, since such a family needs it. The lunch scene follows it. Leaving home has to come before the line that calls it that move, and the lunch must be named before that lunch is recalled. Only 3, 2, 4, 1 meets every tie.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
