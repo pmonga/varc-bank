@@ -8,6 +8,14 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 09:16 IST. Our own six units are made again, from the briefs only (note 0100, merged and checked).** All checks pass (405 tests, up 5).
+  - 2 reading sets (4 questions each) and 4 questions that stand alone; 12 questions, all "draft". The maker never opened a parent; it worked from the briefs.
+  - **Closeness:** all six pass the check by code (likeness 0.11 to 0.20, line 0.23; no five words in a row of a parent). I read each beside its parent: the subjects are new (longitude at sea; a plant that lives off fungi; a roped party on a glacier; hearing loss; games and chess; night-shift tempers). The ideas stay near where the brief asks for them (a trait lost where it is not used; a group's temper and a common view of it): same concept, other context, as you asked.
+  - **I answered all 12 blind first: I agree with 11.** The one I part on: 2025 slot 1 q19's made twin, the order question. Two orders read well to me, and the record weighs only one of them. A question two readers do not agree on is made again: after the two blind sessions, in one note with any others.
+  - Facts I checked by what I know (Newton in 1714, Harrison, the almanac's human computers, Huizinga and Caillois, the plant's blackening): sound.
+  - **0104 and 0105 sent:** two fresh sessions answer the six blind from the sheet, and a compare by code. Then the remake of what they part on, then the sample comes to the planning chat.
+  - Queue: 0101 (running), 0102, 0103, 0104, 0105.
+
 - **18 Dec 2026, 08:58 IST. The briefs and the closeness check are in (note 0099, merged and checked).** All checks pass (400 tests, up 13).
   - 0095's six made units are out (git keeps them). In their place, six short briefs of their past parents, in general words: the kind of writing, the features the questions rest on, each trap. I read all six: no subject, name, phrase or sentence frame of a parent; my own search finds no five words in a row of any parent (3 short runs of common question wording only).
   - A check by code now fails a made unit that shares five words in a row with its parent, or is as like it as past passages never are to each other (line 0.23; the most alike pair of past passages is 0.22). Five of 0095's six fail it, as in my read.
@@ -299,6 +307,8 @@ Nothing.
 Nothing of mine. (Yours, asked by the planning chat: whether past VARC questions are held for a section of their own.)
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 09:16 IST. A made passage may name real, widely known people and a famous line, stated rightly** (Newton, Harrison, Huizinga, Caillois, the musketeers' motto in 0100), and may put an experience as a general "spend a few months beside them". The agent asked. It is not an invented finding. Cheap to undo.
 
 - **18 Dec 2026, 08:58 IST. A test that starts a program gets 60 seconds, not 5.** It tests exit codes, not speed; on a busy box it ran out of time. No assertion changes. Note 0103. Cheap to undo.
 

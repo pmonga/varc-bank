@@ -975,3 +975,17 @@ One short entry for each round, newest last.
 - Decided, the owner's to overrule: the 60 s limit is a mend of the runner's time, not a loosening of a check.
 - for-owner: Taken in 08:58; Decided 08:58.
 - Queue: 0100 (running), 0101, 0102, 0103.
+
+## Round 87 — Fri 18 Dec 2026, 09:12–09:18 IST
+
+- New: the report on 0100 (merge `d4708c8`, the six made again from the briefs). Read whole. No new owner entry. Agent on 0101 since 09:12 IST.
+- **Merge reviewed: `d4708c8`. Sound.** Diff from `f5aceb7`: 2 made passages, 10 made question folders (40 files), `check-made.ts` (right_order check, stricter), its test (+5) and made-up bank (+odd-one-out), BANK_STATUS. No package, protected, `past_papers/`, record, brief, config or `study/` change; no request; no skip/only/todo, address, secret, email.
+- Answered all 12 blind first from `made-blind.ts`: agree on 11. **Part on `made-2025-s1-q19-2`** (order): record 3124; I read 3142 as as good ("Yet the fault was the hours" turns well right after the snapping; "the short temper you saw" then clinches). Its `wrong` list does not weigh 3142. To be made again after the blind notes.
+- Closeness read beside parents: subjects new for all six. Set 2 (plant losing green in shade vs cavefish losing eyes) and q19 (a group's temper vs women's anger) keep the parent's idea; the brief's features ask for it. Accepted: same concept, other context. q16 (hearing cells) near the parent's cell-damage idea; accepted.
+- Facts checked by my own knowledge: sound. Small: set 2 calls the plant's fungi "the forest's rotters" (they are tree partners; the passage says fungi in general rot); q04 rests on it. Weigh in the remake note if a blind reader trips.
+- Ran in my copy: types 0; npm test 405 pass (one run, 33 s, load ~11); check-made 0; check-notes 0; check.ts 0; lists --check 0; for-a-person --check 0; check-copy 0; eight-words over `study/` 0. Not run: check-records (no record changed).
+- The agent's 2 failing test runs of 3 (timeouts, load ~14) were named; 0103 mends the limit.
+- Decided, the owner's to overrule: real, widely known people and a famous line, stated rightly, may appear in a made passage.
+- **Sent 0104** (first blind session on the six, compare by code, `checks/made/`, reader page) and **0105** (second blind session, three readings side by side).
+- for-owner: Taken in 09:16; Decided 09:16.
+- Queue: 0101 (running), 0102, 0103, 0104, 0105.
