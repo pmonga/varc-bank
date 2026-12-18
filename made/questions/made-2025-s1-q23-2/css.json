@@ -1,0 +1,42 @@
+{
+  "asks": "which assumption a warning in the passage most needs",
+  "kind": "assumption",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "if every household, warned, hurries to charge and cook before the storm, the sudden demand could bring on the cut"
+  },
+  "entry_point": "the warning named in the stem, the last sentence of the first paragraph",
+  "ways": [
+    "Lay out the chain, then find the link it leaves unsaid"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "it is about households and the alert, the passage's own concern",
+      "parent_choice": "1",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the alert runs on a forecast, so good data seems to be needed",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "it speaks of households watching one another, in the spirit of the crowd finding",
+      "parent_choice": "4",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near: it starts on households watching one another, and only its second half denies the link"
+    }
+  }
+}

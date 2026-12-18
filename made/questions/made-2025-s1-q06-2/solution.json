@@ -1,0 +1,39 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "Map the two halves, then strike what each summary adds or turns",
+      "steps": [
+        "Map the two paragraphs: the first gives the case for repeating a year and its fading gain; the second reports that most longer studies find little lasting benefit, and gives no verdict.",
+        "Ask of each choice whether it says only what the passage says.",
+        "Strike the choice that adds a ruling the writer never gives, the one that makes the writer argue for one side, and the one that calls a matter the passage discusses left out.",
+        "Choose the one left."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "the passage does set short gains beside later costs, but it never concludes that schools should stop; it ends on the critics of the alternative, with no ruling"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the first half is put rightly, but the second paragraph does speak of lost friends, so the claim that the passage leaves them out is false"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the risks are named rightly, but the writer reports both sides and argues for neither; the second half leans away from holding pupils back, not toward it"
+    }
+  ],
+  "check": "each part of the chosen summary has its place: the three channels in the first paragraph, the fading gain at its end, and the second paragraph's opening on most longer studies; it adds no ruling",
+  "sure": "sure",
+  "doubt": null
+}

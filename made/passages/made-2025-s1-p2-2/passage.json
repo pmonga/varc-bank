@@ -1,0 +1,41 @@
+{
+  "id": "made-2025-s1-p2-2",
+  "family": "2025-s1-p2",
+  "source": "our own writing",
+  "text": "Whether a pupil who falls behind should repeat a school year, or move up with classmates of the same age, is among the oldest questions in the study of schooling, and the research on it, gathered over many decades and in many countries, does not speak with one voice. The case for holding a pupil back, as its defenders put it, rests on three distinct channels. The first is maturation: some pupils who struggle are not slow but simply young for their class, and a further year lets them grow into work that was set a little before they were ready for it. The second concerns the material itself. A pupil who has missed the foundations of reading or arithmetic cannot build on them, the argument runs, and a second pass through the year gives the gaps a chance to close; but this works, its defenders concede, only where the repeated year is not the same lessons over again and is planned around what the pupil missed the first time. The third concerns the class rather than the child: holding back those who are far behind keeps each room closer in readiness, which lets a teacher pitch a lesson to most of it at once, whereas readiness spread widely drags the pace down and splits the work into many strands. Studies that follow retained pupils through the year or two after the decision often find some of the gain this case predicts; the same studies, when they follow the pupils further, commonly find the advantage fading within a few years, and some find the retained pupils slipping behind their promoted peers once more.\nAgainst this, most studies that follow pupils into their teens find little lasting benefit from repeating a year, and several channels are offered for the result. One is the pupil's view of themselves: a child held back tends to read the decision as a verdict, and the label of having failed can become a description the child accepts. Another is the loss of friends, since the retained pupil is parted from the group with which they began and placed among younger children in whose company they may never feel at home. A third is age itself. A pupil held back once is a year older than classmates for the rest of their schooling, and in adolescence that gap has been linked, in many studies, with leaving school early, though whether it is a cause or only a marker remains disputed. A fourth is cost: each repeated year is a year of schooling paid for twice, money that might instead have bought the targeted teaching on which the second channel above depends. And some researchers point to a quieter process, a lowering of expectations, in which teachers, and in time the pupil, come to ask less of a child because of what the record shows. The plain alternative, moving every pupil up with the age group, known as social promotion, has critics of its own, who say that it only postpones the reckoning.",
+  "paragraphs": [
+    "Whether a pupil who falls behind should repeat a school year, or move up with classmates of the same age, is among the oldest questions in the study of schooling, and the research on it, gathered over many decades and in many countries, does not speak with one voice. The case for holding a pupil back, as its defenders put it, rests on three distinct channels. The first is maturation: some pupils who struggle are not slow but simply young for their class, and a further year lets them grow into work that was set a little before they were ready for it. The second concerns the material itself. A pupil who has missed the foundations of reading or arithmetic cannot build on them, the argument runs, and a second pass through the year gives the gaps a chance to close; but this works, its defenders concede, only where the repeated year is not the same lessons over again and is planned around what the pupil missed the first time. The third concerns the class rather than the child: holding back those who are far behind keeps each room closer in readiness, which lets a teacher pitch a lesson to most of it at once, whereas readiness spread widely drags the pace down and splits the work into many strands. Studies that follow retained pupils through the year or two after the decision often find some of the gain this case predicts; the same studies, when they follow the pupils further, commonly find the advantage fading within a few years, and some find the retained pupils slipping behind their promoted peers once more.",
+    "Against this, most studies that follow pupils into their teens find little lasting benefit from repeating a year, and several channels are offered for the result. One is the pupil's view of themselves: a child held back tends to read the decision as a verdict, and the label of having failed can become a description the child accepts. Another is the loss of friends, since the retained pupil is parted from the group with which they began and placed among younger children in whose company they may never feel at home. A third is age itself. A pupil held back once is a year older than classmates for the rest of their schooling, and in adolescence that gap has been linked, in many studies, with leaving school early, though whether it is a cause or only a marker remains disputed. A fourth is cost: each repeated year is a year of schooling paid for twice, money that might instead have bought the targeted teaching on which the second channel above depends. And some researchers point to a quieter process, a lowering of expectations, in which teachers, and in time the pupil, come to ask less of a child because of what the record shows. The plain alternative, moving every pupil up with the age group, known as social promotion, has critics of its own, who say that it only postpones the reckoning."
+  ],
+  "word_count": 505,
+  "paragraph_count": 2,
+  "subject": "whether pupils who fall behind should repeat a school year: the case for it, its short-lived gains, and the studies that find little lasting benefit",
+  "kind_of_writing": "a review of research in a social science, setting the findings of many studies on one question side by side",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "poses the question; gives the defenders' three channels (maturation, a second pass that works only when the year is planned around the gaps, classes closer in readiness); reports that the gain found in the first year or two fades and sometimes turns"
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "reports that most longer studies find little lasting benefit, and lists the channels offered: self-view and label, lost friends, being older in adolescence and leaving school early, cost, and a lowering of expectations, glossed once; ends on the critics of the plain alternative, with no verdict"
+    }
+  ],
+  "tone": "neutral and reportorial",
+  "questions": [
+    "made-2025-s1-q06-2",
+    "made-2025-s1-q07-2",
+    "made-2025-s1-q08-2",
+    "made-2025-s1-q09-2"
+  ],
+  "made": "written by AI",
+  "note": "0124",
+  "status": "draft",
+  "version": 1,
+  "created": "2026-12-18",
+  "updated": "2026-12-18"
+}
