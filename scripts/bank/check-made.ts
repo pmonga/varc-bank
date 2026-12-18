@@ -31,7 +31,18 @@
  *      labels, or one label, by the form; (note 0100) a typed question's solution.json has no right_order, the whole right order of its
  *      labels beside the answer (for an order, every label; for the odd sentence, the four kept sentences' labels in their order, not the
  *      odd one), or any label of it is not the one made.ts gives for that place, or (an order) it is not the answer read out;
- *   8. a status is not "draft", or made is not "written by AI";
+ *   8. a status is not "draft" or "validated" ("active" always fails: it needs the owner's word), or made is not "written by AI";
+ *      (note 0125) a unit is "validated" when one of these does not hold:
+ *        - it passes every other rule of this check (a fault named by its ids, or, for a standing-alone question, a fault of the
+ *          standing-alone questions together, fails it);
+ *        - it has a fact list (rule 13) with no claim marked "not sure" or "false" whose done is "kept" or "make again";
+ *        - each of its questions was answered by at least two blind sessions of checks/made/; every one of them gave the record's answer
+ *          and was "sure". A blind session answered a question when checks/made/compare-<n>.json has a row with its id; the answer and
+ *          the sure are read from checks/made/blind-<n>.json itself, at the row's label, so an edited compare does not pass: the compare
+ *          must name blind <n>, hold the id once, its blind answer and sure must be the blind file's, its made answer the record's and
+ *          its agree what they give; and its label must be of the question's place (a set's question j at "question j" of a set, a
+ *          standing-alone question at "alone k"), as the sheet ties them;
+ *        - a set is "validated" whole: its passage and its four questions, or none of them.
  *   9. a skill or knowledge id is not on study/skills.md or study/knowledge.md;
  *  10. any string of a made file holds eight words in a row of a passage or question of the bank (past_papers/read), of a learning note
  *      (study/notes), or of a kept key page (past_papers/raw-keys/*.body, its tags taken out; this folder is on the box only, and where
@@ -54,7 +65,8 @@
  *      each with a claim, a mark ("true", "not sure" or "false"), a why and a done ("kept", "cut", "said less" or "make again"); a list
  *      with no claims that is not made up has a line "none". It fails on a claim marked "not sure" or "false" whose done is "kept": a
  *      doubted claim is never left standing. A unit whose status is "validated" or "active" without a fact list fails. A "draft" unit
- *      without one passes, and the check prints, as a count with ids, the units with no list yet.
+ *      without one passes, and the check prints, as a count with ids, the units with no list yet. (note 0125) A "validated" unit needs
+ *      the rest of rule 8 too.
  *      (note 0115) "make again" marks a doubted claim of a draft unit: the unit is to be made again in a later note, never mended. A
  *      claim marked "true" and to be made again fails (a true claim needs no remake). A claim marked "not sure" or "false" and to be
  *      made again passes on a "draft" unit and fails on a "validated" or "active" one; the check prints, as a count with ids, the units
@@ -73,6 +85,12 @@ import { MADE_DIR, oddAnswer, orderAnswer, placesOf } from "./made.js";
 import { KINDS, RESOLVED_AFTER_KEY, paragraphsOf, wordCount } from "./records.js";
 
 export const STATUS_MADE = "draft";
+/** The one status past "draft" a made unit may hold (note 0125), by the rule of rule 8; "active" needs the owner's word. */
+export const STATUS_VALIDATED = "validated";
+export const STATUSES_MADE = [STATUS_MADE, STATUS_VALIDATED];
+/** The fewest blind sessions that must have answered each question of a "validated" unit (note 0125). */
+export const MIN_BLINDS = 2;
+const CHECKS_MADE = "checks/made";
 export const MADE_HOW = "written by AI";
 export const WORDS_WITHIN = 0.15;
 export const MOST_RIGHT_LONGEST = 1;
@@ -271,7 +289,7 @@ function checkQuestion(root: string, id: string, listed: Set<string>, lists: { s
   if (!new RegExp(`^made-${fam.replace(/[-]/g, "\\-")}-\\d+$`).test(id)) problems.push(`${at}: its id is not made-<family>-<n> (family ${fam ? tag(fam) : "none"})`);
 
   // 8. status and how made
-  if (m.status !== STATUS_MADE) problems.push(`${at}: status is not "${STATUS_MADE}"`);
+  if (!STATUSES_MADE.includes(m.status)) problems.push(`${at}: status is not "${STATUS_MADE}" or "${STATUS_VALIDATED}"`);
   if (m.made !== MADE_HOW) problems.push(`${at}: made is not "${MADE_HOW}"`);
 
   // 2. the parent
@@ -429,6 +447,66 @@ export function holdsMakeAgain(facts: unknown): boolean {
   return Array.isArray(claims) && claims.some((c: any) => c && typeof c === "object" && MARKS.includes(c.mark) && c.mark !== "true" && c.done === MAKE_AGAIN);
 }
 
+/** One blind session's reading of one made question, as checks/made/ holds it (note 0125). */
+export interface BlindReading { blind: number; answer: string; sure: string; faults: string[] }
+
+/**
+ * Every blind session's reading of each made question (note 0125): from each checks/made/compare-<n>.json, the rows tied to an id; the
+ * answer and the sure are read from checks/made/blind-<n>.json at the row's label. A reading's faults (by file names and numbers only)
+ * say where the compare does not match its blind file, the record, or the question's place.
+ */
+export function blindReadings(root: string, answers: Map<string, unknown>, places: Map<string, { set: boolean; at: number }>): Map<string, BlindReading[]> {
+  const out = new Map<string, BlindReading[]>();
+  const dir = join(root, CHECKS_MADE);
+  if (!existsSync(dir)) return out;
+  const ns = readdirSync(dir).map((f) => /^compare-(\d+)\.json$/.exec(f)?.[1]).filter((x): x is string => !!x).map(Number).sort((a, b) => a - b);
+  for (const n of ns) {
+    const cAt = `${CHECKS_MADE}/compare-${n}.json`, bAt = `${CHECKS_MADE}/blind-${n}.json`;
+    let c: any; try { c = read(join(dir, `compare-${n}.json`)); } catch { c = null; }
+    const rows: any[] = Array.isArray(c?.items) ? c.items : [];
+    let b: unknown = null; try { b = read(join(dir, `blind-${n}.json`)); } catch { b = null; }
+    const entries = new Map<string, any>();
+    if (Array.isArray(b)) for (const e of b) if (typeof e?.item === "string" && !entries.has(e.item)) entries.set(e.item, e);
+    const seen = new Map<string, number>();
+    for (const row of rows) if (typeof row?.id === "string") seen.set(row.id, (seen.get(row.id) ?? 0) + 1);
+    for (const row of rows) {
+      const id = typeof row?.id === "string" ? row.id : "";
+      if (!id || !answers.has(id)) continue;
+      const faults: string[] = [];
+      if (c?.blind !== n) faults.push(`${cAt} is stale: it does not name blind ${n}`);
+      if (seen.get(id)! > 1) faults.push(`${cAt} holds it more than once`);
+      const e = entries.get(String(row?.item));
+      if (!Array.isArray(b)) faults.push(`${bAt} is not there or not a list`);
+      else if (!e) faults.push(`${cAt} ties it to a label that ${bAt} does not answer`);
+      else if (e.answer !== row.blind_answer || e.sure !== row.blind_sure) faults.push(`${cAt} does not match ${bAt}`);
+      const made = answers.get(id);
+      if (String(row?.made_answer) !== String(made)) faults.push(`${cAt} is stale: its made answer is not the record's`);
+      if (row?.agree !== (row?.made_answer === row?.blind_answer)) faults.push(`${cAt} is stale: its agree is not what its answers give`);
+      const place = places.get(id), label = String(row?.item ?? "");
+      const m = /^set \d+, question (\d+)$/.exec(label);
+      if (!place || (place.set ? !m || Number(m[1]) !== place.at : !/^alone \d+$/.test(label))) faults.push(`${cAt} ties it to a label not of its place`);
+      const list = out.get(id) ?? [];
+      list.push({ blind: n, answer: e && typeof e.answer === "string" ? e.answer : "", sure: e && typeof e.sure === "string" ? e.sure : "", faults });
+      out.set(id, list);
+    }
+  }
+  return out;
+}
+
+/** The blind part of rule 8 for one question of a "validated" unit (note 0125), by ids and numbers only, never an answer. */
+export function blindProblems(at: string, made: unknown, readings: BlindReading[]): string[] {
+  const out: string[] = [];
+  const v = `${at}: status is "${STATUS_VALIDATED}", but`;
+  const sessions = new Set(readings.map((r) => r.blind));
+  if (sessions.size < MIN_BLINDS) out.push(`${v} ${sessions.size} blind session(s) answered it, fewer than ${MIN_BLINDS}`);
+  for (const r of readings) {
+    for (const f of r.faults) out.push(`${v} ${f}`);
+    if (r.answer !== String(made)) out.push(`${v} blind ${r.blind} gave another answer`);
+    else if (r.sure !== "sure") out.push(`${v} blind ${r.blind} was not sure`);
+  }
+  return out;
+}
+
 /** The texts of a past question: its text, its choices and its sentences. */
 const questionTexts = (q: any): string[] => [
   ...(typeof q?.text === "string" ? [q.text] : []),
@@ -518,6 +596,8 @@ export function checkMade(rootIn: string): MadeResult {
   const closeOf: Record<string, { likeness: number; runs: number }> = {};
   for (const id of qIds) { const r = checkQuestion(root, id, listed, lists, forbidden); results.set(id, r); problems.push(...r.problems); }
   const tied = new Set<string>();
+  /** The units for the validated rule (note 0125): each set's passage status and questions, each standing-alone question. */
+  const units: { at: string; ids: string[]; passageStatus: unknown; questions: string[] }[] = [];
 
   for (const id of pIds) {
     const at = `${MADE_DIR}/passages/${tag(id)}`;
@@ -534,7 +614,7 @@ export function checkMade(rootIn: string): MadeResult {
     if (p.id !== id) problems.push(`${at}: its id is not its folder's name`);
     const fam = typeof p.family === "string" ? p.family : "";
     if (!new RegExp(`^made-${fam.replace(/[-]/g, "\\-")}-\\d+$`).test(id)) problems.push(`${at}: its id is not made-<family>-<n> (family ${fam ? tag(fam) : "none"})`);
-    if (p.status !== STATUS_MADE) problems.push(`${at}: status is not "${STATUS_MADE}"`);
+    if (!STATUSES_MADE.includes(p.status)) problems.push(`${at}: status is not "${STATUS_MADE}" or "${STATUS_VALIDATED}"`);
     if (p.made !== MADE_HOW) problems.push(`${at}: made is not "${MADE_HOW}"`);
     problems.push(...factsProblems(at, p.facts, p.status));
     if (p.facts === undefined) noFacts.push(id);
@@ -576,6 +656,7 @@ export function checkMade(rootIn: string): MadeResult {
       if (r.rightLongest) longest++;
     }
     if (longest > MOST_RIGHT_LONGEST) problems.push(`${at}: the right choice is the longest (by words, ties counted) in ${longest} of its questions, more than ${MOST_RIGHT_LONGEST}`);
+    units.push({ at, ids: [id, ...mine], passageStatus: p.status, questions: mine.filter((x) => results.get(x)?.rec) });
 
     let runs = 0;
     for (const x of strings(p)) runs += shingles(words(x)).filter((y) => forbidden.has(y)).length;
@@ -589,12 +670,32 @@ export function checkMade(rootIn: string): MadeResult {
     const ps = r.rec?.["question.json"]?.passage;
     if (ps === null || ps === undefined) {
       checked.push(id); if (r.rightLongest) aloneLongest++; if (r.close) closeOf[id] = r.close;
+      if (r.rec) units.push({ at: `${MADE_DIR}/questions/${tag(id)}`, ids: [id], passageStatus: undefined, questions: [id] });
       const m = r.rec?.["metadata.json"];
       if (m) { problems.push(...factsProblems(`${MADE_DIR}/questions/${tag(id)}`, m.facts, m.status)); if (m.facts === undefined) noFacts.push(id); if (holdsMakeAgain(m.facts)) makeAgain.push(id); }
     }
     else if (!tied.has(id)) problems.push(`${MADE_DIR}/questions/${tag(id)}: it points to the passage ${tag(ps)}, which does not list it`);
   }
   if (aloneLongest > MOST_RIGHT_LONGEST) problems.push(`${MADE_DIR}/questions: the right choice is the longest (by words, ties counted) in ${aloneLongest} of the standing-alone questions, more than ${MOST_RIGHT_LONGEST}`);
+
+  // 8. (note 0125) a "validated" unit: whole, passing every other rule, and each question read by two blinds, agreeing and sure
+  const before = [...problems];
+  const answers = new Map<string, unknown>(), places = new Map<string, { set: boolean; at: number }>();
+  for (const [id, r] of results) if (r.rec) answers.set(id, r.rec["solution.json"]?.answer);
+  for (const u of units) u.questions.forEach((q, i) => places.set(q, u.passageStatus === undefined ? { set: false, at: 0 } : { set: true, at: i + 1 }));
+  let readings: Map<string, BlindReading[]> | null = null;
+  for (const u of units) {
+    const statuses = [...(u.passageStatus === undefined ? [] : [u.passageStatus]), ...u.questions.map((q) => results.get(q)?.rec?.["metadata.json"]?.status)];
+    const valid = statuses.filter((x) => x === STATUS_VALIDATED).length;
+    if (!valid) continue;
+    if (u.passageStatus !== undefined && (valid !== statuses.length || u.questions.length !== 4))
+      { problems.push(`${u.at}: a set is "${STATUS_VALIDATED}" whole or not at all: its passage and its four questions (${valid} of ${statuses.length} are)`); continue; }
+    const alone = u.passageStatus === undefined;
+    const others = before.filter((x) => u.ids.some((id) => x.includes(`/${id}:`)) || (alone && x.startsWith(`${MADE_DIR}/questions:`))).length;
+    if (others) problems.push(`${u.at}: status is "${STATUS_VALIDATED}", but it fails ${others} other rule(s) of the check`);
+    readings ??= blindReadings(root, answers, places);
+    for (const q of u.questions) problems.push(...blindProblems(`${MADE_DIR}/questions/${tag(q)}`, answers.get(q), readings.get(q) ?? []));
+  }
 
   if (noFacts.length) notes.push(`${noFacts.length} made unit(s) without a facts list yet: ${noFacts.map(tag).join(", ")}`);
   makeAgain.sort();
