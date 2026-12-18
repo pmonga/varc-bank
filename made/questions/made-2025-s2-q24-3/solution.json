@@ -1,0 +1,30 @@
+{
+  "answer": "3412",
+  "right_order": [3, 4, 1, 2],
+  "ways": [
+    {
+      "name": "Opener, claim, process, list",
+      "steps": [
+        "Sentence 3 opens: it brings in the pearl and the old story of its making, and has nothing to point back to; sentence 4 opens on 'Yet' and 'this jewel', sentence 2 names aragonite and conchiolin before anything brings them in, and sentence 1 speaks of a shellfish's work with no subject yet set.",
+        "Sentence 4 follows sentence 3: its 'Yet' turns against the story of the grain of sand, which only sentence 3 tells, and 'this jewel' can land only on the pearl of sentence 3.",
+        "Sentence 2 describes aragonite and conchiolin, each with its own quality, and only sentence 1 brings them in, as what the mantle cells give off; so sentence 1 comes just before sentence 2, at the end.",
+        "Sentence 4 claims the jewel is grown slowly from within, not begun with sand; sentence 1 tells that growing and what it begins with instead, so it follows the claim: 3, 4, 1, 2."
+      ],
+      "skills": ["S-order-sentences", "S-sentence-links"],
+      "knowledge": ["K-reference-words"]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3142",
+      "why_wrong": "Sentence 1 cannot follow sentence 3 at once: it says the pearl begins with a parasite or tissue while sentence 3 has just said sand, a turn with no word to mark it; and sentence 4's 'Yet' then has nothing to turn against, since sentence 1 says nothing of sand, while the account sits before the claim it bears out and is split from the list of what it gives off."
+    },
+    {
+      "choice": "3124",
+      "why_wrong": "Sentence 4 cannot close: its 'Yet ... seldom begins with sand' turns against the grain-of-sand story of sentence 3, three sentences back, and against nothing in sentence 2; it states as news a claim that sentences 1 and 2 have already shown, so the frame comes after the picture."
+    }
+  ],
+  "check": "Every order that keeps 3 first was tried. 3412 holds. 3421 puts the qualities of aragonite and conchiolin before anything names them. 3142 leaves 'Yet' with nothing to turn against and splits the account from its list. 3124 sets the claim of the opener's story last, far from the sand it answers. 3241 and 3214 put sentence 2 straight after the opener, describing two materials no sentence has named. Orders that do not open on 3 fail too: 4 opens on 'Yet', 2 names materials not yet brought in, and 1 tells a shellfish's work before any jewel or claim is set, leaving 3 to bring in the pearl as new after its making is told.",
+  "sure": "sure",
+  "doubt": null
+}

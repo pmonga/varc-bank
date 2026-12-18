@@ -1,0 +1,33 @@
+{
+  "asks": "the order of four sentences that makes one paragraph",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [1],
+    "in_our_words": "the pearl as a loved jewel with an old story of its making; the claim, against that story, that it is grown slowly from within; how a shellfish walls off an intruder for years with two materials its mantle gives off; and those two materials, each with its own quality"
+  },
+  "entry_point": "the opener brings in the pearl with nothing before it; 'Yet' in the claim turns only against the opener's story of sand, and the two materials are described only after the sentence that brings them in",
+  "ways": ["Opener, claim, process, list"],
+  "traps": [
+    {
+      "choice": "3142",
+      "why_tempting": "the account of the shellfish walling off a parasite can seem to follow the pearl at once, as the cause of its making",
+      "parent_choice": "2143",
+      "fault": "breaks a fixed pair"
+    },
+    {
+      "choice": "3124",
+      "why_tempting": "it keeps the account and the two materials together, and a line on how the jewel is grown can look like a close",
+      "parent_choice": "2134",
+      "fault": "a framing line put last"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "all four sentences",
+    "joins": "join 1 (opener to claim): a turn against what came before, 'Yet' answering the opener's story of the grain of sand, with 'this jewel' naming the pearl of the opener (its one home); the pointing words agree with the turn but do not carry the join alone. join 2 (claim to process): a general point and its narrowing, the claim of slow growth from within, then the growing told step by step and what it starts from instead of sand; no pointing word. join 3 (process to list): earned by sense, a whole and its parts: the process ends on two materials the mantle gives off, and the closer gives each its own quality by name; no pointing word joins it. Joins resting on a pointing word alone: none.",
+    "best_wrong": {
+      "choice": "3142",
+      "closeness": "near: it keeps the opener first and the account just before the list"
+    }
+  }
+}
