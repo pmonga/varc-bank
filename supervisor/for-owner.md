@@ -8,6 +8,14 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 09:53 IST. Our six made units answered blind by a second fresh session (note 0105, merged and checked).** All checks pass (423 tests, up 6).
+  - It saw only the sheet and committed its answers alone, first. `checks/made/readers.json` now sets the made answer and both blind answers side by side, by code.
+  - **10 of 12 stand:** all three readings agree, both blind readers sure.
+  - **q19's twin (order):** both blind sessions, and I, read the same other order, all sure. Two orders can be defended.
+  - **q11's twin (which gap):** all agree; the first session was not sure (a second gap as a summing-up).
+  - **0108 sent:** those two made again from their briefs, on new subjects, ids `-3`; the maker must rule out every other order or gap on a mark in the text. Then two blind sessions on them; then the sample comes to you.
+  - Queue: 0106 (running), 0107, 0108.
+
 - **18 Dec 2026, 09:50 IST. Our six made units answered blind by a first fresh session (note 0104, merged and checked).** All checks pass (417 tests, up 10).
   - The session saw only the sheet (passage, question, choices) and committed its answers alone, first. A compare by code ties each label to its made question.
   - **11 of 12 agree; 1 "not sure".** The one that differs is 2025 slot 1 q19's made twin (the order question): the session read the same other order I did. The one not sure is q11's twin (which gap a sentence fills): it agrees, but saw a second gap it could defend.
@@ -328,6 +336,8 @@ Nothing.
 Nothing of mine. (Yours, asked by the planning chat: whether past VARC questions are held for a section of their own.)
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 09:53 IST. A made question a blind reader is not sure of is made again too,** not only one the readers part on (q11's twin, note 0108). The answer must be one two careful readers agree on, sure. Cheap to undo.
 
 - **18 Dec 2026, 09:16 IST. A made passage may name real, widely known people and a famous line, stated rightly** (Newton, Harrison, Huizinga, Caillois, the musketeers' motto in 0100), and may put an experience as a general "spend a few months beside them". The agent asked. It is not an invented finding. Cheap to undo.
 

@@ -1023,3 +1023,14 @@ One short entry for each round, newest last.
 - **Sent 0107:** `S-read-tone` note answered blind (compare `--note 0107`).
 - for-owner: Taken in 09:50.
 - Queue: 0105 (running), 0106, 0107.
+
+## Round 91 — Fri 18 Dec 2026, 09:49–09:53 IST
+
+- New: the report on 0105 (merge `c0e85ba`, the six made units answered blind by a second session, and the readings side by side). Read whole. No new owner entry. Agent on 0106 since 09:45 IST.
+- **Merge reviewed: `c0e85ba`. Sound.** Blind file `be37b8c` committed alone, first. Diff: blind-2, compare-2, readers.json, `made-blind.ts` (+`--readers --blinds`), 5 new tests + 1 reader-page test, reader page (+`readers.json`), BANK_STATUS. Read the new code whole: it checks each compare against the sheet, the records and the blind files, and writes nothing on a fault. No `made/`, package, protected, `past_papers/`, config change; no skip/only/todo, no expect removed; no address or secret.
+- Blind-2 answers equal mine of round 87, all 12. readers.json: 10 all agree and sure; `made-2025-s1-q19-2` parts (both blind sessions 3142, sure; record 3124); `made-2025-s1-q11-2` agrees, one reader not sure.
+- Ran in my copy (main `c0e85ba`, load ~5): types 0; npm test 423 pass; check-made 0; check-notes 0; check.ts 0; check-copy 0; lists --check 0. Not run: check-records (no record changed).
+- Decided, the owner's to overrule: a made question a blind reader is not sure of is made again too (q11's twin).
+- **Sent 0108:** `q19` and `q11` made again from their briefs as `-3`, new subjects; every other order or gap ruled out on a mark in the text; the `-2` pair taken out in a commit of its own; `checks/made/` unchanged.
+- for-owner: Taken in 09:53; Decided 09:53.
+- Queue: 0106 (running), 0107, 0108.
