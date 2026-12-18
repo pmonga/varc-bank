@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s1-q03-3",
+  "answer_form": "choice",
+  "text": "According to the passage, the 'computers' were:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "devices that the clockmakers sold to sea officers for finding longitude"
+    },
+    {
+      "id": "2",
+      "text": "clerks charged with checking every table that the navy's sea officers relied on"
+    },
+    {
+      "id": "3",
+      "text": "people paid by the piece to work the almanac's sums at home"
+    },
+    {
+      "id": "4",
+      "text": "calculating machines that instrument makers built to do the astronomers' sums"
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s1-p1-3"
+}

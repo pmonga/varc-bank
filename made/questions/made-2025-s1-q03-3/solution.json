@@ -1,0 +1,36 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Find the term's gloss",
+      "steps": [
+        "Find where the term is used.",
+        "Read what the text gives it as there.",
+        "Pick the choice that says the same."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "the text says each sheet was worked twice so that a slip would show, a check of their own sums; the choice swells that into a duty over every table the navy's officers used, which the text never gives them"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the text names no machine and no instrument makers; it gives the computers as reckoners who worked at home and were paid by the piece"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the computers belong to the astronomers' method, not to the clockmakers' trade, and the text gives them as people, not devices"
+    }
+  ],
+  "check": "the second paragraph gives the computers as the day's name for reckoners who worked the almanac's sums in their own homes, paid by the piece; the chosen choice says this",
+  "sure": "sure",
+  "doubt": null
+}

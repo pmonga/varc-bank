@@ -1,0 +1,40 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Read the last paragraph's ties and its turn",
+      "steps": [
+        "Go to the last paragraph and find what it says ties the two parties and what splits them.",
+        "Note the list of things they share, then the turn that follows it.",
+        "Keep the one choice that comes from that paragraph and holds for both parties at once.",
+        "Choose it."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-signal-words",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "a method open to anyone's check is the astronomers' boast in the second paragraph; the last paragraph sets it against the clockmakers' wish for an instrument only a master could make, so it is what divides them, not what binds them"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the trust in their own dead reckoning belongs to the sea officers, who watch both parties; the text does not say it of the keepers of the hour"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the text gives the satire to the projectors who promised the impossible, outside both camps; it never says the two parties were scorned, or that anything of the sort joined them"
+    }
+  ],
+  "check": "the last paragraph says that what bound the two was the very thing that divided them, the right to tell the navy where a ship lay and be believed; the chosen choice names that and nothing else",
+  "sure": "sure",
+  "doubt": null
+}

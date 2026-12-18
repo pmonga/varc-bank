@@ -1,0 +1,37 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Read the word by its list",
+      "steps": [
+        "Find the word in its sentence: it is one item of a list.",
+        "See what kind of thing the other items are.",
+        "Take the sense that makes this item the same kind.",
+        "Pick the choice that gives that sense."
+      ],
+      "skills": [
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "the list is of kinds of difference, beside schooling and rank, not of things each side held; and the astronomers' boast was that their method belonged to no one, so a secret on their side has no ground in the text"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the sailors' phrase is a figure for each side keeping to its own way; the list names ways the two sides differed, and the text never makes the word mean a ship's place"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the sentence speaks of what made the two sides differ, not of anything moved apart; it reports no event"
+    }
+  ],
+  "check": "schooling and rank are sides of a person's training and standing; earlier in the same paragraph each London trade kept its company, its apprentices and its mystery, so the word names a craft; the chosen choice says so",
+  "sure": "sure",
+  "doubt": null
+}

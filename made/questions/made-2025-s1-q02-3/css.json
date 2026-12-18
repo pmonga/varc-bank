@@ -1,0 +1,42 @@
+{
+  "asks": "what the text gives as the link between the two rival parties of the last paragraph",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "after a short list of what the two share, the paragraph turns and names the one thing both want and contend over: the trusted say on where a ship is"
+  },
+  "entry_point": "the label in the stem, found in the first sentence of the last paragraph",
+  "ways": [
+    "Read the last paragraph's ties and its turn"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "the list of shared things ends on a reliance on trials at sea, and a method anyone could check sounds like one more kind of proof they both relied on",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it stands in the same last paragraph, a line or two after the turn",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "satire and the byword are the text's other theme, at the end of the third paragraph, and a shared scorn sounds like a bond",
+      "parent_choice": "4",
+      "fault": "outside the text"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: it sounds like one more shared kind of proof"
+    }
+  }
+}
