@@ -22,5 +22,67 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0203",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "A candle at dusk is widely enjoyed for its soft light, and a lit candle gives off some warmth.",
+        "mark": "true",
+        "why": "Sentence 2 gives the first half as the writer's view; as a view of a common pleasure it is fair. A candle flame does give off heat.",
+        "done": "kept"
+      },
+      {
+        "claim": "The heat of a candle's flame melts the wax below it.",
+        "mark": "true",
+        "why": "Plain working of a candle: a pool of molten wax forms round the wick. Sentence 1.",
+        "done": "kept"
+      },
+      {
+        "claim": "Molten wax creeps up the wick.",
+        "mark": "true",
+        "why": "Drawn up by capillary action through the wick's threads. Sentence 1.",
+        "done": "kept"
+      },
+      {
+        "claim": "Near the flame the wax turns to a gas, and it is this gas that burns.",
+        "mark": "true",
+        "why": "A candle burns wax vapour; the solid and liquid wax do not burn as such. Sentence 1.",
+        "done": "kept"
+      },
+      {
+        "claim": "A burning candle gives off specks of carbon (soot), water vapour and carbon dioxide.",
+        "mark": "true",
+        "why": "Wax is a hydrocarbon; it burns to carbon dioxide and water, and the flame forms specks of carbon on the way. Sentence 1.",
+        "done": "kept"
+      },
+      {
+        "claim": "Of those three, only the carbon specks can be seen; water vapour and carbon dioxide are unseen.",
+        "mark": "true",
+        "why": "Water vapour and carbon dioxide are clear gases. The faint blue at the flame's base comes from other short-lived molecules, not from these three, so the claim as made holds. Sentence 3.",
+        "done": "kept"
+      },
+      {
+        "claim": "The yellow light of a candle flame is carbon specks glowing in the heat.",
+        "mark": "true",
+        "why": "The bright yellow of a candle is glowing soot. Sentence 3.",
+        "done": "kept"
+      },
+      {
+        "claim": "The carbon specks mostly burn away in the flame before they leave it.",
+        "mark": "true",
+        "why": "In a steady flame the soot is burnt up in the outer part; a smoking flame is the exception. Sentence 3.",
+        "done": "kept"
+      },
+      {
+        "claim": "The flame's fuel is the wax, not the wick.",
+        "mark": "true",
+        "why": "The wick only carries the wax up; a wick alone burns down fast, and in a candle it is burnt only slowly at its tip. Sentence 4.",
+        "done": "kept"
+      }
+    ]
+  }
 }
