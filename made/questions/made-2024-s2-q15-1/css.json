@@ -1,0 +1,42 @@
+{
+  "asks": "the summary that best keeps the essence of a short text",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "makers and designers of a made-up town's firework shows: good results, two clashes, and a wish to go on together"
+  },
+  "entry_point": "the turn 'Yet their ways of working often clash', and the closing 'Still'",
+  "ways": [
+    "The clash and the gains"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "it names the designers' firing computers, which the paragraph names",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "every part of it is in the paragraph: the makers, the crews, the wish and the gains",
+      "parent_choice": "3",
+      "fault": "half right"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "it names both clashes and ends happily, as the paragraph's last line seems to",
+      "parent_choice": "4",
+      "fault": "outside the text"
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: every part of it is true by the paragraph"
+    }
+  }
+}

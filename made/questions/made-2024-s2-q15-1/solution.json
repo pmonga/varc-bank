@@ -1,0 +1,37 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "The clash and the gains",
+      "steps": [
+        "Trace the paragraph: fine shows from work across a line; two clashes in how makers and designers work; yet the wish and the gains are real.",
+        "Choose the summary that keeps both the clash and the gains, joined as a concession, and adds nothing."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "the paragraph says many makers distrust the designers' computers; this choice gives them a trust the paragraph denies them, and it drops the clash"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "it keeps the wish and the gains but narrows the makers' partners to the crews alone, where the paragraph names designers, crews and riggers, and it leaves out the clash"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the paragraph says the ways of working often clash, now; it never says the differences were settled"
+    }
+  ],
+  "check": "the paragraph opens on shows that came from crossing a line between kinds of work, names the makers and their several partners, turns to a clash, gives two clashes (secret against shared notes; distrust of the firing computers), and closes with a concession: the wish is real and the gains plain; the chosen summary keeps the clash and the gains, joined by 'but', and adds nothing",
+  "sure": "sure",
+  "doubt": null
+}
