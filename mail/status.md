@@ -1,1 +1,1 @@
-2026-12-18T11:31:43Z  finished 0172-two-standalones-of-2025-slot-1-made.md (exit 0); waiting for notes
+2026-12-18T11:31:50Z  working on 0173-the-fact-lists-of-s1-q10-1-and-s1-q17-1.md
