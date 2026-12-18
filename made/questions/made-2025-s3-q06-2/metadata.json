@@ -22,5 +22,37 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0203",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "The names of local winds grow up in the speech of the people who live with them.",
+        "mark": "true",
+        "why": "The named local winds known the world over took their names from local speech. Sentence 1, given as the writer's argument; the general working is listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "A name given to a wind from above, by a trade or an office, and not taken up in speech, tends to stay in print only.",
+        "mark": "true",
+        "why": "Given as the writer's argument, read as a tendency, not a law: names take hold by use, and a name set for selling seldom displaces the ones in use. Named storms of weather offices are one-off storms, not a standing local wind. Sentence 1.",
+        "done": "kept"
+      },
+      {
+        "claim": "One local wind may have several names in use at once.",
+        "mark": "true",
+        "why": "Common: many local winds carry more than one name among those who live with them. Sentences 3 and 4 say it of the imagined lake; the general point is listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "A lake shore can have a regular cold wind at dusk.",
+        "mark": "true",
+        "why": "As the land cools in the evening, cool air flows down and across lakes and valleys; evening winds of this kind are common. Sentence 3 says it of the imagined town; only the general point is listed.",
+        "done": "kept"
+      }
+    ]
+  }
 }
