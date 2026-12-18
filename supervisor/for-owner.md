@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 13:32 IST. Your entry 10 ("Yes only our sets are shown") taken in.**
+  - **0143 sent:** a program marks every "validated" made unit "active" (9 units today: 5 reading sets, 4 standing alone), with one review line giving your word. The check then allows "active" only with two agreeing sure blind readings, the fact list, my read on record and our own writing; a set whole or not at all. Past records may never be "active"; none is (0 of 642, by code). Made rules and the reader's page brought in line.
+  - It runs after 0141 and 0142, which were already queued and are small (a fact list; the draft-only blind sheet).
+  - Then, as you set: our sets for the rest of CAT 2025, then 2024; notes for the skills without one; a count by kind and skill under "Taken in" after each paper.
+  - Queue: 0140 (running), 0141, 0142, 0143.
+
 - **18 Dec 2026, 13:08 IST. The made-passage check (0137) and the gap rule (0138) are merged. Your entry 9 taken in. Checked: sound.** All checks pass (469 tests, up from 460).
   - 0137: the check fails any made passage that is not our own writing. All 5 made passages are; nothing changed in them.
   - 0138: a question whose choices all have the same length is no longer counted as "right choice longest". Two made questions fit: the gap one, and a one-word meaning question. I agree with both (Decided, 13:08).
@@ -461,9 +467,15 @@ Nothing.
 
 ## Open
 
-Also open, asked by the planning chat: whether past VARC questions are held for a section of their own.
+Nothing new. Still with you, asked by the planning chat: a teacher for the list for a person.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 13:32 IST. "My read on record" means a review entry by the supervisor, beginning "validated", on each question of the unit** (as notes 0125 and 0135 wrote them). A passage carries none; its set's questions do.
+  - Why: it is already there for all 9 validated units, and a check can see it.
+
+- **18 Dec 2026, 13:32 IST. "Validated" stays a status the check allows, for a unit the program could not mark "active";** the program names it and fails, so it does not sit unseen.
+  - Why: a unit that meets the rule is marked in the same step; one that does not needs a person to look, not a silent skip.
 
 - **18 Dec 2026, 13:08 IST. From now, blind readings of made units are of the new (draft) units only** (0142). A settled unit is not read again unless a note asks.
   - Why: your entry 9; two fresh readings of each new unit is the rule, and the whole sheet grows with every slot.
@@ -599,6 +611,8 @@ Also open, asked by the planning chat: whether past VARC questions are held for 
 - **17 Dec 2026, 15:05 IST. The shape of a question's records, for the sample.** Note 0002 builds it as I proposed from the design copy, section 4: one folder for each question (question, solution, structure, metadata) and one for each passage (its text as it was, by code; and our reading of it, in our words). The page's key is kept out of every record until our solve is committed, then filled by code and compared. It is a proposal: the planning chat reads it with the sample paper (CAT 2025 slot 1) and may change it.
 
 ## Answered
+
+- **Whether past VARC questions are held for a section of their own** (asked by the planning chat): yes, held; only our sets are shown (entry 10, 18 Dec, 1:22 pm).
 
 - **18 Dec 2026, 10:00 IST. "Too weak" as a seventh fault: yes** (entry 8, 12:47). Note 0136 does it.
 

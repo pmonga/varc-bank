@@ -1283,3 +1283,12 @@ One short entry for each round, newest last.
 - Ran in my copy (main `38a474f`, load ~4.4): types 0; npm test 469 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
 - Decided nothing. Sent nothing (queue two behind the running note). for-owner: nothing new.
 - Queue: 0140 (running), 0141, 0142.
+
+## Round 115, Fri 18 Dec 2026, 13:27–13:33 IST
+
+- New: owner entry 10 (1:22 pm, "Yes only our sets are shown"); docs v1.06 on main (`d9a6c3e`, planning chat's). No new report. Agent on 0140; 0141, 0142 queued.
+- No agent merge since `38a474f`; nothing run. By code: 0 past records "active"; 29 made files "validated" (9 units).
+- **Sent 0143:** a program marks every validated made unit "active" (one review line, the owner's word); check-made allows "active" only on rule 8's terms plus the supervisor's review entry and a set whole; check-records fails a past record "active"; tests first; made/RULES.md and docs/For_the_reader.md in line. Runs after 0141, 0142 (already queued, small).
+- Decided, the owner's to overrule: the supervisor's read on record is a review entry by the supervisor beginning "validated" on each question; "validated" stays allowed, and the program names and fails one it cannot mark.
+- for-owner: Taken in 13:32; Decided 13:32 (two); past-VARC question moved to Answered.
+- Queue: 0140 (running), 0141, 0142, 0143.

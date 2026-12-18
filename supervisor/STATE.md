@@ -1,5 +1,20 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 13:33 IST, round 115.
+
+- **Head of `main` last reviewed:** `38a474f` (0139 merge). Since then only `d9a6c3e`, the planning chat's docs v1.06 (design copy: past VARC held; validated made unit fit to show). Not a merge of the agent's; read, nothing to check.
+- **Owner entry 10 (1:22 pm, "Yes only our sets are shown") taken in:** past units held (never "active"); validated made units -> "active" by a program; check changes; from now a unit is marked active in the same step it is validated. Then CAT 2025 sets, then 2024, back by year; notes for skills without one; a count by code under "Taken in" after each paper (active sets and alone questions by kind and skill; under three made for first). For_the_reader page for made units: one note after CAT 2025 sets (it exists already, docs/For_the_reader.md; 0143 brings status lines in line).
+- **Queue:** 0140 (running since ~13:10 IST), 0141, 0142, 0143 (sent this round). Agent not idle.
+- **On 0140 / 0141 / 0142:** as round 113 below.
+- **On 0143 (sent):** made-active.ts marks validated units active (status, version+1, updated, review entry by "owner", note 0143); check-made rule 8 allows active only with rule-8 terms + supervisor review entry ("validated...") on each question + own-writing source + set whole; check-records fails a past record active (0 today); tests a-o first, the "active always fails" test mended not removed; RULES.md lines 80/81/87/94 and For_the_reader lines 45/235 in line. Expect 9 units (29 files) active. Check: only rule 9's files; diff of the 29 files = status/version/updated + one review entry (by code); no blind/compare/facts change; made-active --dry no change after; draft sheet excludes active.
+- **Next notes to write (when the queue drops to one):** blind 10 of draft sheet (alone, committed first), blind 11 + readers-10-11 --draft (use 0142's CLI); then validation by rule 8 **and made-active in the same note** (or remake where readers part). Then the count by kind and skill for CAT 2025 so far (by code, read only; maybe a small script) to see which kinds/skills have under three. Then slot 3 briefs: p1-p4, alone q07 q08 q09 q15 (re-check rule 2 by code first). Skill notes: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small mends as round 113.
+- **Decided this round (the owner's to overrule):** "supervisor's read on record" = review entry by supervisor beginning "validated" on each question; "validated" stays allowed, the program prints and fails on one it cannot mark. for-owner Decided 13:32; Taken in 13:32; Open past-VARC question moved to Answered.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 114:**
+
 **Written:** Fri 18 Dec 2026, 13:16 IST, round 114.
 
 - **Head of `main` last reviewed:** `38a474f` (0139 merge). **Sound.** 0139 report read whole.
@@ -11,8 +26,6 @@
 - **Next notes to write (when the queue drops to one):** as round 113 below: blind 10 of draft sheet (alone, committed first), blind 11 + readers-10-11 --draft (use 0142's actual CLI); then validation by rule 8 (or remake where readers part). Then slot 3 briefs: p1-p4, alone q07 q08 q09 q15 (re-check rule 2 by code first). Skill notes: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small mends as round 113.
 - **Decided this round:** nothing.
 - **Findings, person list, open with owner:** as round 93 below. Open: past VARC held for own section; teacher for person list.
-
-## Earlier rounds
 
 - **Round 113:**
 
