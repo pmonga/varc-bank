@@ -1,0 +1,26 @@
+{
+  "id": "made-2025-s2-q24-3",
+  "section": "VARC",
+  "area": "VA",
+  "kind": "order-sentences",
+  "family": "2025-s2-q24",
+  "source": {
+    "from": "made in the bank, from its parent's brief",
+    "brief": "made/briefs/2025-s2-q24.json",
+    "text": "our own writing"
+  },
+  "made": "written by AI",
+  "note": "0214",
+  "status": "draft",
+  "review": [
+    {
+      "by": "agent",
+      "note": "0214",
+      "what": "made afresh from the brief alone, blind to the parent, on a new subject; no join on a pointing word alone; every pointing word has one home",
+      "on": "2026-12-18"
+    }
+  ],
+  "version": 1,
+  "created": "2026-12-18",
+  "updated": "2026-12-18"
+}
