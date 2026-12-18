@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 09:29 IST. The two learning notes of `M-main-idea` are in, both "draft" (note 0101, merged and checked).** All checks pass (405 tests).
+  - `S-main-point` and `S-map-argument`: 3 examples and a try each, 8 passages of our own on new subjects (none near a past passage, a made one or another note's), 172 to 213 words.
+  - I answered all 8 blind first: I agree with all 8. The right choice is never the longest; no answer place repeats. The usual mistakes come from 13 and 12 of our records, picked by the rule; I picked the same ids.
+  - One item the agent was least sure of (`S-map-argument` example 2): I find it sound.
+  - 0102 (their blind answer) is already merged; I read it next round. Queue: 0103, 0104, 0105.
+
 - **18 Dec 2026, 09:16 IST. Our own six units are made again, from the briefs only (note 0100, merged and checked).** All checks pass (405 tests, up 5).
   - 2 reading sets (4 questions each) and 4 questions that stand alone; 12 questions, all "draft". The maker never opened a parent; it worked from the briefs.
   - **Closeness:** all six pass the check by code (likeness 0.11 to 0.20, line 0.23; no five words in a row of a parent). I read each beside its parent: the subjects are new (longitude at sea; a plant that lives off fungi; a roped party on a glacier; hearing loss; games and chess; night-shift tempers). The ideas stay near where the brief asks for them (a trait lost where it is not used; a group's temper and a common view of it): same concept, other context, as you asked.

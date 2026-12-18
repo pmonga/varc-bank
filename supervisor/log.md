@@ -989,3 +989,16 @@ One short entry for each round, newest last.
 - **Sent 0104** (first blind session on the six, compare by code, `checks/made/`, reader page) and **0105** (second blind session, three readings side by side).
 - for-owner: Taken in 09:16; Decided 09:16.
 - Queue: 0101 (running), 0102, 0103, 0104, 0105.
+
+## Round 88 — Fri 18 Dec 2026, 09:27–09:32 IST
+
+- New: the report on 0101 (merge `607400c`, the two learning notes of `M-main-idea`, draft). Read whole. No new owner entry. Agent on 0102 since 09:24 IST; 0102 already merged (`38f1344`), its report not out: next round.
+- **Merge reviewed: `607400c`. Sound.** Diff from `d4708c8`: 2 new notes and 1 line of BANK_STATUS, nothing else. No package, protected, `past_papers/`, record, config, code or test change; no request; no answer in commit messages or BANK_STATUS; no address, secret.
+- Answered all 8 items blind first from `notes-blind.ts`: agree on all 8. Right choice longest in 0 of the examples; no answer place twice. The item the agent was least sure of (map example 2): sound to me.
+- Mistake ids re-derived by code (`~/scratch-varc/r88/ids.py`): same 13 and 12 as the report.
+- Subjects: keyword search of past passages, made/ and other notes: none near; the one past storm passage is on warming and rainfall.
+- Ran in my copy: types 0; npm test 405 pass; check-notes 0; check.ts 0; check-copy 0; lists --check 0; check-made 0; eight-words over `study/` 0. Not run: check-records (no record changed).
+- The agent's one failing start run was named, as rule 10 asks (the 5 s timeout; 0103 mends).
+- No note sent: queue holds three after 0102.
+- for-owner: Taken in 09:29.
+- Queue: 0102 (finishing), 0103, 0104, 0105.

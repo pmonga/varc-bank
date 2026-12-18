@@ -1,5 +1,29 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 09:31 IST, round 88.
+
+- **Head of `main` last reviewed:** `607400c` (0101). **Sound.** `38f1344` (0102) is on main, its report not yet out: review next round.
+  - Diff from `d4708c8`: 2 new notes (`study/notes/S-main-point.json`, `S-map-argument.json`) + BANK_STATUS 1 line. Nothing else; no answer in commit messages or BANK_STATUS; no address, secret.
+  - My blind answers (from notes-blind, before opening 0102's files): main-point 3,1,4,2; map 2,4,1,3. Same as the notes, all 8. Right choice longest 0 of 6 examples (try held by check-notes). Places distinct.
+  - Mistake ids re-derived (`~/scratch-varc/r88/ids.py`): 125/every 10th = 13, 95/every 8th = 12; same as report.
+  - Subjects: keyword grep of past_papers/read, made/, other notes: 0 hits for each; storms only in 2017-s1 q07 (warming and rainfall, not naming). New.
+  - Ran (main 38f1344, load ~5): types 0; npm test 405 pass; check-notes 0; check.ts 0; check-copy 0; lists --check 0; check-made 0; eight-words over study/ 0. Not run: check-records (no record changed).
+  - The agent's failing start run (check-notes "the command" timeout 5 s) named, as rule 10 asks; 0103 mends.
+- **Queue:** 0102 (running/finishing, merged as `38f1344`), 0103, 0104, 0105. Agent not idle.
+- **On 0102:** as 0098; blind commit first and alone (`1fa7373` before `53c90f4`: looks so); compare 28 items, earlier 20 unchanged; validated only per rule 13; its answers vs mine above (blind files already match mine, glanced).
+- **On 0103:** only `it`s that spawn get 60 s (check by grep: each has spawnSync/execFileSync); no expect changed (diff of tests: only timeout args + new --note tests); compare.json diff only the "note" line; three whole test runs.
+- **On 0104:** blind commit first and alone; session opened no made/ file (report); compare ties labels by the sheet's code; no made file changed; all stay draft; reader page only +checks/made; my answers (round 87) vs blind-1: set1 2,3,2,2; set2 4,2,3,1; alone gap-choice 1, summary 1, odd 3, order 3142 (record 3124).
+- **On 0105:** blind-2 committed first; opened no checks/made before; readers.json; no blind-1 change.
+- **Then write:** remake note (as -3) for q19-2 + every question the readers part on or mark not sure; then the two blind notes for the remade; then for-owner Taken in for the planning chat's look at the sample (send, and go on cheaply as if yes: from-owner entry 6).
+- **Next notes to write (other):** M-purpose-and-tone notes (S-read-tone new; S-map-argument done) + their blind note when the queue drops to one; apply-idea-read "yes" for the 2 not sure (small).
+- **Findings not in a note:** agent's proposal of a closed fault list for order/odd/place (planning chat's). Untracked scratch folders in the agent's copy: harmless.
+- **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
+- **Open with the owner:** whether past VARC questions are held for a section of their own (planning chat asked him). Nothing of mine open.
+
+## Earlier rounds
+
+- **Round 87:**
+
 **Written:** Fri 18 Dec 2026, 09:18 IST, round 87.
 
 - **Head of `main` last reviewed:** `d4708c8` (0100). **Sound.**
@@ -19,7 +43,6 @@
 - **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
 - **Open with the owner:** whether past VARC questions are held for a section of their own (planning chat asked him). Nothing of mine open; Decided 09:16 (real well-known people in made passages) for the planning chat to see.
 
-## Earlier rounds
 
 - **Round 86:**
 
