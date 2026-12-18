@@ -21,5 +21,55 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0163",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "Dancing is found in every known human society.",
+        "mark": "true",
+        "why": "Dance is on the standard lists of human universals in anthropology; no people is known to lack it. Sentences 1 and 5 both say it.",
+        "done": "kept"
+      },
+      {
+        "claim": "Dancing calls on balance, timing and memory.",
+        "mark": "true",
+        "why": "Moving to a beat in set steps plainly needs balance, timing and memory of the steps; a plain fact of the activity.",
+        "done": "kept"
+      },
+      {
+        "claim": "Done well, dancing is among the hardest skills to learn.",
+        "mark": "true",
+        "why": "Given as the writer's view and hedged by 'done well'; high dance takes many years of daily training, so the view is fair.",
+        "done": "kept"
+      },
+      {
+        "claim": "Dancing is not kept only for feast days; people dance in daily life too.",
+        "mark": "true",
+        "why": "Across societies dance belongs to work, play, courtship and worship as well as to festivals; the general claim holds.",
+        "done": "kept"
+      },
+      {
+        "claim": "The urge to dance seems inborn: babies move to music.",
+        "mark": "true",
+        "why": "Hedged by 'seems'; studies of infants show them moving rhythmically to music more than to speech, before any teaching.",
+        "done": "kept"
+      },
+      {
+        "claim": "The urge to dance says something of what kind of creature humans are.",
+        "mark": "true",
+        "why": "The writer's view, given as a view; a common and fair reading, not a claim of fact passed off as one.",
+        "done": "kept"
+      },
+      {
+        "claim": "Scholars have asked why watching others dance moves us.",
+        "mark": "true",
+        "why": "Research on dance and the brain (watching movement, felt sympathy with a mover) and on the aesthetics of dance asks just this.",
+        "done": "kept"
+      }
+    ]
+  }
 }

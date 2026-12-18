@@ -21,5 +21,55 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0163",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "A print in mud has a depth, an outline and a ridge at its edge.",
+        "mark": "true",
+        "why": "A foot pressed into soft mud pushes mud up round the print, leaving a raised rim; depth and outline plainly belong to a print. Tracks are studied by just these marks.",
+        "done": "kept"
+      },
+      {
+        "claim": "In logic, a print in mud does not need its maker ever to have been real.",
+        "mark": "true",
+        "why": "A claim of logical possibility, and true: no contradiction lies in mud shaped like a print with no animal behind it. The paragraph says plainly it is speaking 'in logic'.",
+        "done": "kept"
+      },
+      {
+        "claim": "Nothing in logic rules out a riverbank of fresh prints of a deer that never walked there or never lived.",
+        "mark": "true",
+        "why": "True as a claim of what logic allows: that a print came from an animal is a matter of cause, known by experience, not a tie of logic.",
+        "done": "kept"
+      },
+      {
+        "claim": "The mud and the animal are not tied to one another in logic.",
+        "mark": "true",
+        "why": "The common view since Hume: a cause and its effect are tied in fact, not in logic, so the one can be thought without the other.",
+        "done": "kept"
+      },
+      {
+        "claim": "A print's being the trace of an animal is, in logic, free of the animal and breaks down wholly into the mud's present shape.",
+        "mark": "true",
+        "why": "The writer's conclusion, given as an argument and judged as one: it follows from the premises above as the paragraph frames them, and is a known kind of sceptical argument. It is not offered as a finding of how tracks are read in practice, where the cause is what counts.",
+        "done": "kept"
+      },
+      {
+        "claim": "Prints that look like an animal's might be found where no animal walked.",
+        "mark": "true",
+        "why": "From choice 1, a bare 'might': prints can be made by other means (a carved form, a hoax), so the possibility is real. That choice is wrong for what it drops, not for this.",
+        "done": "kept"
+      },
+      {
+        "claim": "A print is pressed into mud by the weight of the foot and is kept as the mud dries and sets.",
+        "mark": "true",
+        "why": "From choice 3, which is wrong because the paragraph never says how a print forms, not because of this; and it is true: a foot's weight presses the print, and drying hardens the mud and keeps it.",
+        "done": "kept"
+      }
+    ]
+  }
 }

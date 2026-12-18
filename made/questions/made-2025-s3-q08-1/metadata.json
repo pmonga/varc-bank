@@ -21,5 +21,61 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0163",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "Building walls of earth is one of the oldest ways to build.",
+        "mark": "true",
+        "why": "Mud brick, rammed earth and cob go back thousands of years and are still in use; the standard account.",
+        "done": "kept"
+      },
+      {
+        "claim": "On new housing estates the same cheap block house designs repeat street after street.",
+        "mark": "true",
+        "why": "A common and fair observation of volume house building on new estates. Choice 2's 'all alike' restates the paragraph's own sameness of those estates (and that choice is wrong for its 'every' and its 'dearer'), so it adds no claim of its own.",
+        "done": "kept"
+      },
+      {
+        "claim": "Cement binds the concrete blocks such houses are built of.",
+        "mark": "true",
+        "why": "Concrete blocks are aggregate bound with cement, and are laid in a mortar that holds cement; the claim holds either way.",
+        "done": "kept"
+      },
+      {
+        "claim": "Cement is made at a heavy cost in carbon.",
+        "mark": "true",
+        "why": "Making cement (burning limestone, and the fuel that heats the kiln) gives some 7 to 8 per cent of the world's carbon dioxide; well known. Choice 2 says it too.",
+        "done": "kept"
+      },
+      {
+        "claim": "Earth can be shaped by hand into curves and features such as a deep window seat.",
+        "mark": "true",
+        "why": "Cob and similar earth walls are built and shaped by hand, and rounded forms and built-in seats are typical of them. Choice 3 says it too.",
+        "done": "kept"
+      },
+      {
+        "claim": "The earth for such walls often comes from soil dug on the building plot.",
+        "mark": "true",
+        "why": "Hedged by 'often'; earth builders commonly use the site's own subsoil, sometimes with sand or straw added. Choice 3 says it too.",
+        "done": "kept"
+      },
+      {
+        "claim": "For a self-builder, earth walls can be built at little cost.",
+        "mark": "true",
+        "why": "The material is cheap or free where the soil suits; the cost is mostly labour, which a self-builder gives; the paragraph speaks of a self-builder. Choices 3 and 4 say it too ('cheaply', 'at a fair price').",
+        "done": "kept"
+      },
+      {
+        "claim": "An architect's one-off design costs much more than a standard house design.",
+        "mark": "true",
+        "why": "A bespoke design carries the architect's fees and is dearer than a stock plan; plain and well known.",
+        "done": "kept"
+      }
+    ]
+  }
 }
