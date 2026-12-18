@@ -14,19 +14,19 @@
   ],
   "traps": [
     {
-      "choice": "1",
+      "choice": "3",
       "why_tempting": "closed doors are the plainest mark of the old companies, and the kit show is also shown as rigid",
       "parent_choice": "2",
       "fault": "half right"
     },
     {
-      "choice": "3",
+      "choice": "4",
       "why_tempting": "it borrows a theme the passage does raise, in the paragraph on buyers",
       "parent_choice": "4",
       "fault": "outside the text"
     },
     {
-      "choice": "4",
+      "choice": "2",
       "why_tempting": "the ranks are stated in the last paragraph, so the choice seems to rest on the text",
       "parent_choice": "3",
       "fault": "half right"
@@ -36,7 +36,7 @@
     "steps": 3,
     "reading_needed": "the second and last paragraphs",
     "best_wrong": {
-      "choice": "1",
+      "choice": "3",
       "closeness": "near: closed doors fit the old companies well, and a reader may take the kit show's rigidity for the same thing"
     }
   }

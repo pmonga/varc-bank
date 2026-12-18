@@ -20,12 +20,12 @@
     },
     {
       "choice": "3",
-      "why_tempting": "it sounds like common sense, and the passage does say companies are small",
+      "why_tempting": "it names buyers the passage does speak of, in the paragraph on buyers, and so seems to rest on the text",
       "parent_choice": "1",
       "fault": "outside the text"
     },
     {
-      "choice": "4",
+      "choice": "2",
       "why_tempting": "it is stated in the passage, and it is a mark against the practice",
       "parent_choice": "4",
       "fault": "true but not what is asked"

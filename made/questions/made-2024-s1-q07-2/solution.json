@@ -1,5 +1,5 @@
 {
-  "answer": "2",
+  "answer": "4",
   "ways": [
     {
       "name": "Find the paragraph of doubt and its reasons",
@@ -23,10 +23,10 @@
     },
     {
       "choice": "3",
-      "why_wrong": "the paragraph of doubt gives no such reason; it speaks of retraining players and of the rules for halls, not of the size of the audience a company can draw"
+      "why_wrong": "the paragraph of doubt gives no such reason, and the passage never says the councils will stop paying; it speaks of retraining players and of the rules for halls, not of the buyers"
     },
     {
-      "choice": "4",
+      "choice": "2",
       "why_wrong": "this is true of the old companies two centuries ago, in the last paragraph, but it is not given as a reason for the doubt about today's form"
     }
   ],

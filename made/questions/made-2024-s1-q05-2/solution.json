@@ -1,5 +1,5 @@
 {
-  "answer": "2",
+  "answer": "1",
   "ways": [
     {
       "name": "Find what the text says of each, then the overlap",
@@ -20,15 +20,15 @@
   ],
   "wrong": [
     {
-      "choice": "1",
+      "choice": "3",
       "why_wrong": "the passage says only of the old companies that they took in no one but their members' children; it says nothing of whom the kit show takes on"
     },
     {
-      "choice": "3",
+      "choice": "4",
       "why_wrong": "lit windows and people about after dark are what the councils want from company plays; the passage never finds this lack in the kit show or in the old companies"
     },
     {
-      "choice": "4",
+      "choice": "2",
       "why_wrong": "ranking by years served is said only of the old companies; the passage gives the kit show no ranks at all"
     }
   ],

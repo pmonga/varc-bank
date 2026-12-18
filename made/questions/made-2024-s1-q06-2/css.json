@@ -15,13 +15,13 @@
   ],
   "traps": [
     {
-      "choice": "2",
+      "choice": "3",
       "why_tempting": "it echoes the praise of the early paragraphs, where the players judge the house each night",
       "parent_choice": "1",
       "fault": "twist or reversal"
     },
     {
-      "choice": "3",
+      "choice": "1",
       "why_tempting": "the two are named in the same sentence, with the same date",
       "parent_choice": "3",
       "fault": "twist or reversal"
@@ -37,7 +37,7 @@
     "steps": 3,
     "reading_needed": "the third, fifth and last paragraphs",
     "best_wrong": {
-      "choice": "2",
+      "choice": "3",
       "closeness": "near: it sounds like the passage's own praise, until the close is read"
     }
   }

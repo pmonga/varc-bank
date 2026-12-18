@@ -1,5 +1,5 @@
 {
-  "id": "made-2024-s1-q05-1",
+  "id": "made-2024-s1-q05-2",
   "section": "VARC",
   "area": "RC",
   "kind": "inference",
@@ -9,13 +9,13 @@
     "brief": "made/briefs/2024-s1-p1.json"
   },
   "made": "written by AI",
-  "note": "0199",
+  "note": "0205",
   "status": "draft",
   "review": [
     {
       "by": "agent",
-      "note": "0199",
-      "what": "made from the brief alone, blind to the parent",
+      "note": "0205",
+      "what": "made again from the brief alone, blind to the parent: kept from made-2024-s1-q05-1 word for word, the choices placed by made.ts for the new id",
       "on": "2026-12-18"
     }
   ],

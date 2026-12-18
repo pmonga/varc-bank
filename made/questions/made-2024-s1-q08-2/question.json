@@ -1,5 +1,5 @@
 {
-  "id": "made-2024-s1-q08-1",
+  "id": "made-2024-s1-q08-2",
   "answer_form": "choice",
   "text": "The passage presents each of the following as having helped bring about the company play's latest revival EXCEPT:",
   "choices": [
@@ -9,11 +9,11 @@
     },
     {
       "id": "2",
-      "text": "audiences' wish to help decide how a play ends"
+      "text": "councils' wish for life in their emptied streets"
     },
     {
       "id": "3",
-      "text": "councils' wish for life in their emptied streets"
+      "text": "audiences' wish to help decide how a play ends"
     },
     {
       "id": "4",
@@ -21,5 +21,5 @@
     }
   ],
   "sentences": [],
-  "passage": "made-2024-s1-p1-1"
+  "passage": "made-2024-s1-p1-2"
 }

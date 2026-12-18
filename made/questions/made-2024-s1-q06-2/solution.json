@@ -1,5 +1,5 @@
 {
-  "answer": "1",
+  "answer": "2",
   "ways": [
     {
       "name": "Turn the double negative, then test each statement",
@@ -20,11 +20,11 @@
   ],
   "wrong": [
     {
-      "choice": "2",
+      "choice": "3",
       "why_wrong": "the last paragraph says the opposite: smallness brings no new thinking of itself, as the old companies show"
     },
     {
-      "choice": "3",
+      "choice": "1",
       "why_wrong": "the passage names the railway's crated shows and the first companies side by side, but the companies were formed as a reaction against those shows, not in their image"
     },
     {
