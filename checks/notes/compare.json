@@ -1,5 +1,5 @@
 {
-  "note": "0117",
+  "note": "0154",
   "items": [
     {
       "skill": "S-apply-idea",
@@ -226,6 +226,38 @@
       "blind_sure": "sure"
     },
     {
+      "skill": "S-test-argument",
+      "item": "example 1",
+      "note_answer": "3",
+      "blind_answer": "3",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-test-argument",
+      "item": "example 2",
+      "note_answer": "1",
+      "blind_answer": "1",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-test-argument",
+      "item": "example 3",
+      "note_answer": "4",
+      "blind_answer": "4",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-test-argument",
+      "item": "try",
+      "note_answer": "2",
+      "blind_answer": "2",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
       "skill": "S-untangle-stem",
       "item": "example 1",
       "note_answer": "3",
@@ -291,8 +323,8 @@
     }
   ],
   "totals": {
-    "items": 36,
-    "agree": 36,
+    "items": 40,
+    "agree": 40,
     "differ": 0,
     "not_sure": 0
   },
@@ -346,6 +378,14 @@
       "may_be_validated": true
     },
     "S-supported-or-not": {
+      "items": 4,
+      "agree": 4,
+      "differ": 0,
+      "not_sure": 0,
+      "list": [],
+      "may_be_validated": true
+    },
+    "S-test-argument": {
       "items": 4,
       "agree": 4,
       "differ": 0,
