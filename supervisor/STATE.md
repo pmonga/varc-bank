@@ -1,5 +1,21 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 13:56 IST, round 118.
+
+- **Head of `main` last reviewed:** `d11225b` (0143 merge). **Sound.** 0143 report read whole.
+  - Diff from `006979b`: check-made.ts (rule 8 allows "active" on validated terms + supervisor "validated" entry on each question + set whole), check-records.ts rule 11 (past record "active" fails), new made-active.ts (read whole: reads check-made's own result; writes only status/version/updated + one owner review entry; --dry), tests +17 (478 -> 495; 3 mended, none removed; no .skip/.only/.todo), made/RULES.md and docs/For_the_reader.md status lines, 29 made files, BANK_STATUS 1 line. No package, protected, past_papers, checks/ change. No secret.
+  - By code: 5 passages + 24 questions active (= 9 units, 29 files); every active question has the supervisor "validated" entry and the owner entry last; 1 passage draft (s2-p4-1); past records 566 validated, 76 solved, 0 active. made-active --dry: 0 to change.
+  - Ran (main d11225b, load ~6.7, agent on 0144): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy (scripts/pastpapers/check-copy.ts) 0.
+- **Queue:** 0144 (running since ~13:51 IST), 0145, 0146. Agent not idle.
+- **On 0144 / 0145 / 0146:** as round 117 below. Note: 0144's unit is made-2025-**s2**-q23-2 (made-2025-s1-q23-2 already exists and is active; check 0144 did not touch it).
+- **Next notes to write (when the queue drops to one):** as round 117 below (0147 blind 11 + readers-10-11 --draft; 0148 validation by rule 8 with made-active in the same note; then the count by kind and skill for CAT 2025; then slot 3 briefs; skill notes; small mends).
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 117:**
+
 **Written:** Fri 18 Dec 2026, 13:47 IST, round 117.
 
 - **Head of `main` last reviewed:** `006979b` (0142 merge; 0141 `1e14000`). **Sound.** 0141, 0142 reports read whole.
@@ -15,7 +31,6 @@
 - **Decided this round (the owner's to overrule):** q23-1 made again, not mended (as 0131). for-owner Decided 13:43.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
 
-## Earlier rounds
 
 - **Round 116:**
 

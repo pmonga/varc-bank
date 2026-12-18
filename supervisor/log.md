@@ -1312,3 +1312,12 @@ One short entry for each round, newest last.
 - Decided, the owner's to overrule: q23-1 made again, not mended (as 0131).
 - for-owner: Decided 13:43.
 - Queue: 0143 (running), 0144, 0145, 0146.
+
+## Round 118, Fri 18 Dec 2026, 13:54–13:56 IST
+
+- New: 0143's report (read whole); merged `d11225b`. No new owner entry. Agent on 0144; 0145, 0146 queued.
+- **Reviewed `006979b..d11225b` (0143). Sound.** check-made rule 8 allows "active" only on validated terms plus the supervisor's entry and a set whole; check-records rule 11 fails a past record "active"; made-active.ts read whole (writes only status, version, updated and one owner review entry). Tests 478 -> 495 (17 added, 3 mended, none removed). RULES.md and For_the_reader in line. No package, protected, past_papers or checks/ change. No secret.
+- By code: 9 units active (5 passages, 24 questions, 29 files), each active question with the supervisor's "validated" entry; past records 0 active (566 validated, 76 solved); made-active --dry changes nothing.
+- Ran in my copy (main `d11225b`, load ~6.7): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- Decided nothing. Sent nothing (two notes queued behind the running one). for-owner: nothing new.
+- Queue: 0144 (running), 0145, 0146.
