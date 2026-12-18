@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 17:55 IST, round 145.
+
+- **Head of `main` last reviewed:** `283366e` (0183 merge). Reports 0182, 0183 read whole.
+  - 0182 (`670f202`): only q10-2 metadata (validated, then active by made-active.ts; owner entry note "0143" as the earlier units) + BANK_STATUS. **Sound.** Agent printed q10-2's fact list on its own screen and said so; nothing kept.
+  - 0183 (`283366e`): only 3 briefs (2025-s2-q05, q06, q22) + BANK_STATUS. Shape, steps, traps, parent_close sound; check-made passes. **Fault (my read): grain.** Lines name what things of the parent are (q05: worn by the great, unearthly makers, yearly growth, lightness; q22: body, illnesses, the exposed, popular label, uses; q06: warning against a harm, rules harsh/sharing, firm, pay). Finer than 0152's grain. Units held until mended (0185).
+  - No parent_doubt in 0183's three (keys agree); s1-q10/q17 briefs carry one though keys agreed. Left as is, not worth a note.
+  - Ran (main 283366e, load ~9, agent on 0184): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (23 active, 0 validated, 0 draft).
+- **Queue:** 0184 (running), 0185, 0186.
+- **On 0184:** briefs of 2025-s3-q06 (order), q14 (odd one out). Expect the same grain fault; 0185 mends it too. Check 2 briefs + BANK_STATUS only; 28 briefs.
+- **On 0185:** the five briefs said again at the grain (stops if 0184 not on main). Read every line of all five by the test "could a maker guess the parent's world". Fixed parts unchanged (joins/steps/traps counts, skills, knowledge, form, parent choices). No new field. Only briefs + BANK_STATUS.
+- **On 0186:** units made-2025-s2-q05-1, q06-1, q22-1 from the mended briefs (copy of 0172; stops if 0185 not on main). Check: draft sheet holds the 3; right-longest count; subjects new; no doubtful fact; parent_close mark; read each unit, my answer first.
+- **Next notes to write:** fact lists of 0186's three (copy of 0173); blinds 20 and 21 + readers; validate/active. Units of slot 3's two (q06, q14) after 0185. Then count by kind and skill when CAT 2025 done (entry 10.4 / 11); then CAT 2024. Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing new (grain rule is round 121's).
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 144:**
+
 **Written:** Fri 18 Dec 2026, 17:47 IST, round 144.
 
 - **Head of `main` last reviewed:** `92b70ea` (0181 merge). Report 0181 read whole. **Sound.**
@@ -13,7 +32,7 @@
 - **Decided this round:** nothing.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
 
-## Earlier rounds
+
 
 - **Round 143:**
 

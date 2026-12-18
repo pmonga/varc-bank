@@ -1586,3 +1586,13 @@ One short entry for each round, newest last.
 - Sent nothing: queue holds 0182 (running), 0183, 0184. Next notes wait on my read of 0183's briefs.
 - Decided nothing. for-owner: nothing new.
 - Queue: 0182, 0183, 0184.
+
+## Round 145, Fri 18 Dec 2026, 17:52–17:56 IST
+
+- New: reports 0182, 0183 (read whole); merged `670f202` (0182), `283366e` (0183). No new owner entry. Agent on 0184 (last queued).
+- **Reviewed `92b70ea..283366e`.** 0182: only q10-2's metadata (validated, active by program) + BANK_STATUS; sound. 0183: only 3 briefs + BANK_STATUS; no code, test, package, protected, made unit or past_papers change; no secret.
+- **Fault (my read), 0183's briefs:** lines name what things of the parent's world are (q05, q22 plainly; q06 in part), finer than the grain of 0152. Code cannot see it. Units held until mended. 0184's two likely the same.
+- Ran in my copy (main `283366e`, load ~9): types 0; npm test 500 pass; check-made 0 (26 briefs); check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (23 active, 0 validated, 0 draft).
+- **Sent 0185** (the five left-out briefs, slot 2's three and slot 3's two, said again at the grain; stops if 0184 not on main) and **0186** (units of 2025-s2-q05, q06, q22 from the mended briefs; copy of 0172; stops if 0185 not on main).
+- Decided nothing. for-owner: Taken in 17:56.
+- Queue: 0184 (running), 0185, 0186.

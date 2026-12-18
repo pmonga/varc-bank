@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 17:56 IST. One more made question is live (0182); briefs for slot 2's three left-out questions are in (0183), but too close to their parents' world. Mended before use.** All checks pass (500 tests) on `main` `283366e`.
+  - Made units: 23 active, 0 draft.
+  - The three new briefs are sound in shape, but some lines tell what the parent is about, not only the role of each part. A maker could guess the parent back. Same fault as round 121's.
+  - **Sent:** 0185 (the five left-out briefs, slots 2 and 3, said again at the right grain); 0186 (slot 2's three units made from them).
+  - Queue: 0184 (running), 0185, 0186.
+
 - **18 Dec 2026, 16:20 IST. Slot 3's fact lists are in (0162, 0163). Checked: sound.** All checks pass (495 tests) on `main` `550ce81`.
   - 0162, the four sets: 39 claims, 38 true, 1 not sure. 0163, the four standing alone: 25 claims, all true. I read every claim: I agree. No text changed (checked by code).
   - The one not sure: in the wine-scheme set, a wrong choice says one way of tasting is the one "most often" set against counting faults. Nobody can stand behind "most often". So the set is made again (0167).
