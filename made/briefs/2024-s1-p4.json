@@ -1,0 +1,163 @@
+{
+  "id": "2024-s1-p4",
+  "of": "passage",
+  "note": "0196",
+  "status": "draft",
+  "kind_of_writing": "a feature article of popular science that tells a story of near loss and an attempted revival, with quoted voices",
+  "words": 467,
+  "paragraphs": 8,
+  "reading_weight": "light: short paragraphs, plain story-telling, a few names, figures and quotations; about six hard words",
+  "tone": "warm, lightly humorous, hopeful",
+  "features": [
+    "the subject's traits are laid out across the first two paragraphs, partly by a mocking label given early on and partly by what let it endure; under a NOT stem, the reader must spot which of four rewordings is unfaithful, and the unfaithful one widens a superlative the text keeps inside a narrow group to a larger class",
+    "a coined word in quotation marks, the reverse of a familiar word by its first part, used for set-apart areas cleared of what harmed the subject; a question asks why the word is used",
+    "a closing pair of paragraphs: a rise in numbers after a turn in conditions, then the subject's own work setting right a harm done to its setting, which earns it a new and flattering name; a question asks the reason for the name",
+    "a run from early scorn to near loss to a rescue begun from a small remnant; a question asks for the gist, and wrong choices stop at the loss, overstate it, widen it to a whole class, or make the early scorn its cause"
+  ],
+  "questions": [
+    {
+      "parent": "2024-s1-q20",
+      "kind": "fact-stated",
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ],
+      "steps": [
+        "Find the new name in the last paragraph, then the paragraph before it, which says what the subject's own work does to its harmed setting.",
+        "Choose the choice that names that change to its setting."
+      ],
+      "form": "four choices, each a short phrase completing the stem",
+      "asks": "why, as the text says, the subject now has a flattering name",
+      "right_answer": "names the subject's own work in changing its harsh setting, as the paragraph before the name says",
+      "traps": [
+        {
+          "parent_choice": "2",
+          "trap": "gives the lead of the rescue to the subject itself, when the text has people leading it",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "gives the rise in numbers as the reason, with a size of rise the text never states",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "turns cause and effect round: the turn in conditions brought the rise, the subject did not bring the turn",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2024-s1-q21",
+      "kind": "fact-stated",
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ],
+      "steps": [
+        "Turn the stem: three choices give traits the text gives; find the one that does not.",
+        "List the traits of the two opening paragraphs, with the limits the text puts on each.",
+        "Choose the choice that stretches a superlative past the narrow group the text limits it to."
+      ],
+      "form": "four choices, each a short list of traits; the stem asks for the one that does not fit",
+      "asks": "the one of four descriptions that does not fit the subject as the text describes it",
+      "right_answer": "the one that takes a superlative the text gives within a narrow group and makes it a claim on a wider class",
+      "parent_doubt": "our first solve marked this not sure; the key holds the same answer. The rival is the choice that puts a stated trait on a wider area than the text names; our reading takes that as a looser but fair restatement, and takes the right choice as the one that stretches a superlative past the group the text limits it to. Make the child so the right choice's stretch is plain, and no wrong choice moves a trait to a place other than the one the text gives",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "two stated traits put in new words, which a reader may take for a twist of the text",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "draws a likeness from the early nickname and joins it to two stated traits, which may look like a stretch but is fair",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "three stated traits, one of them placed on a wider area than the text names; a strict reader may count it as the one not given, but it is a looser, fair wording",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "parent": "2024-s1-q22",
+      "kind": "meaning-in-context",
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ],
+      "steps": [
+        "Find the paragraph of the set-apart areas: they have been cleared of what harmed the subject.",
+        "Read the coined word by its first part: a guard that keeps things out, not in.",
+        "Choose the choice that names keeping the harmful outsiders out."
+      ],
+      "form": "four choices, each a short phrase completing the stem",
+      "asks": "what measure the coined word in quotation marks points to",
+      "right_answer": "keeping harmful outsiders from getting in",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "names the setting right of a harm, which the text credits to the subject's own work, not to the set-apart areas",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "lumps a protected kind in with the harmful ones, and stretches the cleared areas to the whole region",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "echoes the word's sense of shutting out, but places the measure where the remnant had lasted, which was free of the harm already",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2024-s1-q23",
+      "kind": "main-idea",
+      "skills": [
+        "S-main-point",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ],
+      "steps": [
+        "Say the run of the text in a line: nearly lost to harmful outsiders, kept in a remnant, now being brought back from it.",
+        "Choose the choice that holds both the near loss and the hope placed in the remnant."
+      ],
+      "form": "four choices, each one sentence",
+      "asks": "which statement gives the gist of the text",
+      "right_answer": "holds both halves: the near loss to harmful outsiders and the rescue that rests its hopes on the small remnant",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "gets the cause of the decline right but says the subject was lost entirely, when a remnant lived on, and drops the revival",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "makes the early scorn the cause of the loss, a link the text never draws",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "widens the loss to a whole class and stops there, leaving out the revival that fills most of the text",
+          "fault": "part for the whole"
+        }
+      ]
+    }
+  ]
+}
