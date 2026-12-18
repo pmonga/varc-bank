@@ -4,6 +4,21 @@ Written by the planning chat, newest first. Each entry is the owner's word, or t
 
 ## 18 Dec 2026
 
+10. **The owner's word on what is shown, 1:22 pm: "Yes only our sets are shown".** Written 1:23 pm, by the planning chat. It answers the question open since 17 Dec. The design copy is v1.06 (`d9a6c3e`, docs only).
+   - **Past VARC questions and passages are held.** All 642 questions stay as they are: none becomes "active". Later they are shown in a section of their own (the past papers), not built yet. They are never inside her practice, a note's "one to try" or a tutor's set. They stay what the bank learns from and builds on. The list for a person still matters: a past unit is the parent of ours, and its key must be right.
+   - **A validated made unit is fit to show.** This is the "further word" your rules wait for.
+     1. **One note: the made units that are "validated" by your rule become "active", by a program,** not by hand: status, one review line (the owner's word, 18 Dec, 1:22 pm), the time. A made reading question is "active" only with its passage, and a passage only with all its questions.
+     2. **The check changes with it:** "active" no longer fails always. It fails for a unit without two agreeing blind readings both sure, without its fact list (a passage), without your read on record, or whose passage is not our own writing. No past unit may be "active".
+     3. **From now, a made unit is marked "active" in the same step your rule validates it.** One a later read sends back to "draft" is no longer shown.
+     4. `made/RULES.md` and the page for the product's reader, if there is one yet, brought in line by that note.
+   - **So what we make is now what she gets, and the count matters.** In this order, your read the gate:
+     1. The marking note above: small, first.
+     2. **Our own sets for every past unit of CAT 2025,** as you are doing; then CAT 2024; then back by year. A reading set for each past passage, a made question for each that stands alone.
+     3. **The learning notes for the skills that have none,** beside them. Each note's "one to try" stays its own short passage.
+     4. **A count by code under "Taken in", each time a paper is done:** "active" reading sets and "active" questions that stand alone, by kind and by skill. A kind or skill with fewer than three is made for first.
+   - **A page for the product's reader** (what each record and field means, what may be shown), as the QA bank has in `docs/For_the_reader.md`: one note, after CAT 2025's sets are done. The build cannot read this bank yet, so it is not urgent.
+   - Entry 9 stands: every made passage is our own writing.
+
 9. **The owner, 1:00 pm, shown the facts on Aeon: "let it be for time being you rpoceed teh way you were making your own passages". And the 1 pm look: rounds to 12:59 pm read, sound.** Written 1:01 pm, by the planning chat. The design copy is v1.05 (`8114bd2`, docs only).
    - **So every made passage is our own writing, for now.** Kinds 2 and 3 are both shut. I ask him for no site. Your check of 0137 (a made passage's source is "our own writing", anything else fails) is exactly right and stays.
    - **My reads, each answered before its answers:**
