@@ -7,7 +7,7 @@ import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
-import { compareMade, madeSheet, sheetItems } from "../scripts/bank/made-blind.js";
+import { compareMade, madeSheet, readersMade, sheetItems } from "../scripts/bank/made-blind.js";
 import { ALONE_ODD, ALONE_ORDER, ALONE_SUMMARY, MADE_PASSAGE, TIED, madeId, madeRepo, writeBriefs, writeSound } from "./made_made_up.js";
 
 const REPO = join(import.meta.dirname, "..");
@@ -158,5 +158,93 @@ describe("made-blind: the compare", () => {
     expect(ok.status).toBe(0);
     expect(get(comparePath(r)).note).toBe("0104");
     expect(ok.stdout).toMatch(/items 7, agree 7, differ 0, not sure 0/);
+  }, 60_000);
+});
+
+describe("made-blind: the readings side by side (note 0105)", () => {
+  const readersPath = (root: string): string => join(root, "checks", "made", "readers.json");
+  /** Two blind sessions and their compares, on the made-up bank: blind 2 parts from the made answer on the first item, blind 1 is not sure of the fifth. */
+  function twoBlinds(): string {
+    const r = sound();
+    const b1 = blindAgreeing(r);
+    b1[4] = { ...b1[4], sure: "not sure", doubt: "a made-up doubt of our own" };
+    putBlind(r, b1, 1);
+    const b2 = blindAgreeing(r);
+    const other = ["1", "2", "3", "4"].find((c) => c !== b2[0].answer)!;
+    b2[0] = { ...b2[0], answer: other };
+    putBlind(r, b2, 2);
+    expect(compareMade(r, "1", "0104").code).toBe(0);
+    expect(compareMade(r, "2", "0105").code).toBe(0);
+    return r;
+  }
+
+  it("writes each item with the made answer, each blind's answer and sure, whether all agree, and the totals; changes no made file", () => {
+    const r = twoBlinds();
+    const before = madeFiles(r);
+    const blindsBefore = [readFileSync(blindPath(r, 1), "utf8"), readFileSync(blindPath(r, 2), "utf8")];
+    const res = readersMade(r, ["1", "2"], "0105");
+    expect(res.problems).toEqual([]);
+    expect(res.code).toBe(0);
+    const x = get(readersPath(r));
+    expect(x.note).toBe("0105");
+    expect(x.blinds).toEqual([1, 2]);
+    expect(x.items.map((i: any) => i.item)).toEqual(LABELS);
+    expect(x.items.map((i: any) => i.id)).toEqual(IDS);
+    const made0 = answerOf(r, IDS[0]);
+    expect(x.items[0]).toEqual({
+      item: LABELS[0], id: IDS[0], made_answer: made0,
+      blinds: [{ blind: 1, answer: made0, sure: "sure" }, { blind: 2, answer: get(blindPath(r, 2))[0].answer, sure: "sure" }],
+      all_agree: false, all_sure: true,
+    });
+    expect(x.items[4]).toMatchObject({ all_agree: true, all_sure: false });
+    expect(x.items[1]).toMatchObject({ all_agree: true, all_sure: true });
+    expect(x.totals).toEqual({ items: 7, all_agree_and_sure: 5, part: 1, not_sure: 1 });
+    expect(x.part).toEqual([IDS[0]]);
+    expect(x.not_sure).toEqual([IDS[4]]);
+    expect(madeFiles(r)).toEqual(before);
+    expect([readFileSync(blindPath(r, 1), "utf8"), readFileSync(blindPath(r, 2), "utf8")]).toEqual(blindsBefore);
+  });
+
+  it("a compare that is not there, or whose made answer is no longer the made record's, is a fault: it writes nothing and ends with 1", () => {
+    const r = twoBlinds();
+    rmSync(comparePath(r, 2));
+    const res = readersMade(r, ["1", "2"], "0105");
+    expect(res.code).toBe(1);
+    expect(res.problems.join("\n")).toMatch(/compare-2\.json/);
+    expect(existsSync(readersPath(r))).toBe(false);
+    const r2 = twoBlinds();
+    const c = get(comparePath(r2, 1));
+    c.items[1].made_answer = "9";
+    writeFileSync(comparePath(r2, 1), JSON.stringify(c, null, 2) + "\n");
+    expect(readersMade(r2, ["1", "2"], "0105").code).toBe(1);
+    expect(existsSync(readersPath(r2))).toBe(false);
+  });
+
+  it("a compare whose items are not the sheet's, in its order, is a fault", () => {
+    const r = twoBlinds();
+    const c = get(comparePath(r, 2));
+    c.items.reverse();
+    writeFileSync(comparePath(r, 2), JSON.stringify(c, null, 2) + "\n");
+    expect(readersMade(r, ["1", "2"], "0105").code).toBe(1);
+    expect(existsSync(readersPath(r))).toBe(false);
+  });
+
+  it("fewer than two blinds, a blind that is not a number, or a note that is not four digits is a fault", () => {
+    const r = twoBlinds();
+    expect(readersMade(r, ["1"], "0105").code).toBe(1);
+    expect(readersMade(r, ["1", "x"], "0105").code).toBe(1);
+    expect(readersMade(r, ["1", "2"], "105").code).toBe(1);
+    expect(existsSync(readersPath(r))).toBe(false);
+  });
+
+  it("from the command line: --readers --blinds 1,2 --note 0105 ends with 0 and writes the file", () => {
+    const r = twoBlinds();
+    const run = (...a: string[]) => spawnSync(join(REPO, "node_modules", ".bin", "tsx"), [join(REPO, "scripts", "bank", "made-blind.ts"), "--root", r, "--readers", ...a], { encoding: "utf8" });
+    expect(run("--blinds", "1,2").status).toBe(1);
+    expect(existsSync(readersPath(r))).toBe(false);
+    const ok = run("--blinds", "1,2", "--note", "0105");
+    expect(ok.status).toBe(0);
+    expect(ok.stdout).toMatch(/items 7, all agree and sure 5, part 1, not sure 1/);
+    expect(get(readersPath(r)).note).toBe("0105");
   }, 60_000);
 });
