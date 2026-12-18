@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 22:47 IST, round 175.
+
+- **Head of `main` last reviewed:** `cc8d0e5` (0220 merge). Report 0220 read whole. **Sound.**
+  - Diff `3179eb4..cc8d0e5`: `made/briefs/2024-s1-p3.json`, `made/RULES.md` (1 line, entry 13, as the note gave it), BANK_STATUS 1 line. No code, test, package, protected, unit or past_papers change; no secret.
+  - Brief read whole: no cast, no learning word, no image; moves only (practice once sure now borrows; its picture of whom it serves doubted; a repair credited then faulted). Could be told of a kitchen or a bus service: passes entry 13.
+  - Rule 4 checked by my own code against the old brief (keys, id/of/status/words/paragraphs/tone, feature count, each question's parent/kind/skills/knowledge/form, trap pairs): all equal. kind_of_writing 20 words.
+  - Agent slip (own words): read 3 lines of BANK_STATUS by tail again. Harmless; no action.
+  - Ran (main cc8d0e5, agent on 0221): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0 (24 papers); check-copy 0; made-active --dry 0 files (37 active, 0 validated, 10 draft).
+- **Queue:** 0221 (running), 0222, 0223.
+- **On 0221:** p3-2 and its 4 questions out; p3-3 made from the loosened brief on another walk of life. At its merge: solve its 4 first; judge the subject against entry 13 (moves kept, cast other, not scholars); check p3-2 gone whole.
+- **On 0222, 0223:** as round 173/174 below.
+- **Next notes to write:** blinds 24 and 25 on the draft sheet (p1-1, the 7 standalones, q24-3, p3-3) after 0222 and 0223; then validate, take out old made-2025-s2-q24-1. Then the 4 failed live sets (entry 13 look), the chain-of-pointing-words remakes (entry 12), rest as round 173 below.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+### Round 174 (the top of state then)
+
 **Written:** Fri 18 Dec 2026, 22:40 IST, round 174.
 
 - **Head of `main` last reviewed:** `3179eb4` (0219 merge). Reports 0218 and 0219 read whole. **Both sound.**
@@ -13,7 +31,6 @@
 - **Next notes to write:** blinds 24 and 25 on the draft sheet (p1-1, the 7 standalones, q24-3, p3-3) after 0222 and 0223; then validate, take out old made-2025-s2-q24-1. Then the 4 failed live sets, rest as round 173 below.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
 
-## Earlier rounds
 
 **Written:** Fri 18 Dec 2026, 22:32 IST, round 173.
 
