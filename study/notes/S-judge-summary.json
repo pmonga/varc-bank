@@ -1,0 +1,611 @@
+{
+  "status": "draft",
+  "skill": "S-judge-summary",
+  "note": "0160",
+  "shape": "Decided by the planning chat, 18 Dec 2026: the shape of 0089 (idea, know, two or three examples, mistakes, try; each wrong choice with a line and one fault of K-choice-faults; the try's answer, steps and wrong lines in kept_apart; shown_in; a subject for each passage) with its four changes: the last example at CAT's grade with one close wrong choice, named as the close one in its line, and the try no easier; a usual mistake may be a misread question; the right choice the longest in at most one item; the last passage in the kind of prose CAT uses; and the seventh fault, too weak (the planning chat, 18 Dec, entry 8), used here on the try's close wrong choice and for one usual mistake. Unlike the note of S-main-point, which reads a text of three paragraphs for what the whole builds to, this note works on the CAT summary question: one paragraph and four choices close to one another, each tested part by part. Its routine, the same steps in the same order in every example and in the try: read the stem, which asks for the summary that holds the whole paragraph, not a line merely true of part of it; mark the paragraph's parts in a few words each, the claim, its support and any turn or qualifier; put what the paragraph comes to in one line of one's own, turn and qualifier kept, before reading a choice; test each choice against that line, part by part, for what it keeps, drops, adds, turns round, and how far it goes; take the choice that keeps every part, adds nothing and goes as far as the paragraph and no further. Each passage is one paragraph with a point, its support and a turn. Where each kind of wrong choice sits: one that keeps only one side of the turn is in example 1 and the try; one that holds a detail of the support is in example 2; one that adds a claim (advice) is in examples 1 and 3; one that turns a relation round is in examples 1 and 2 and the try; one that goes too far is in example 2 and in example 3, as its close one, which keeps every part and goes one step further; one that goes less far, hedging what the paragraph says firmly, is the try's close one; one right in its first half only is in example 3. Examples 1 and 2 are set in a plainly invented town and works; example 3 and the try are general essays in CAT's kind of prose.",
+  "pieces": [
+    {
+      "kind": "idea",
+      "lines": [
+        "A summary question gives one short paragraph and four choices that each sound like a fair account of it. Most of them use its words; the test is what each does with its parts.",
+        "So first mark the parts: the claim, what holds it up, and any turn (a but, a yet) or qualifier (often, some, by itself).",
+        "Then, before reading a choice, put what the paragraph comes to in one line of your own, turn and qualifier kept.",
+        "Hold each choice against that line, part by part: does it drop a part, add a claim, turn a relation round, or go further or less far than the paragraph?",
+        "A choice can be true word for word and still fail: it holds only one side of the turn, or one detail of the support.",
+        "The right choice keeps every part, adds nothing, and goes exactly as far as the paragraph does."
+      ]
+    },
+    {
+      "kind": "know",
+      "entries": [
+        {
+          "id": "K-summary-tests",
+          "for_this": "A sound summary of a paragraph keeps its claim and where it ends up, after any turn; it adds nothing the paragraph does not say; and it is not one part, such as the side the writer grants before a but, or one supporting detail, offered as the whole. Its relations (what causes what, what is set against what) run the way the paragraph's do."
+        },
+        {
+          "id": "K-choice-faults",
+          "for_this": "The wrong summaries fail in the usual ways: a part taken for the whole; a claim from outside the text, often advice or a verdict; a twist or reversal of a cause or a contrast; half right, one half of the choice sound and the other not; too strong, a 'some' or an 'often' made into 'all' or 'only'; too weak, a firm claim hedged with a 'may'. Name the fault and the words that show it."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 1,
+      "subject": "hens kept in back gardens",
+      "passage": "When the council of Wendle, a small town invented for this example, allowed households to keep a few hens in their back gardens, most of the families who took up the offer said they wanted cheaper eggs. They did not get them. Once the feed, the straw, the wire and the hen house were paid for, an egg from the garden cost more than one from the shop, and the hens laid little through the dark months of winter. Yet two years later most of the families still keep hens, and when they are asked why, they seldom mention eggs. They talk of the children who now go out each morning to collect them, of kitchen scraps that no longer go in the bin, and of neighbours who lean over the fence to ask after the birds. The hens were taken on for the eggs; for most of the households that keep them, they have stayed for other reasons.",
+      "question": "Which of these summaries holds the paragraph best?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "In Wendle, eggs laid in a back garden cost more than eggs from the shop, once the feed, the straw and the hen house were paid for."
+        },
+        {
+          "id": "2",
+          "text": "Wendle's families took on hens for cheap eggs, which they did not get, yet most keep them for what else the birds bring."
+        },
+        {
+          "id": "3",
+          "text": "Wendle's families found that hens give a household far more than eggs, so every town ought to let its people keep a few hens in their gardens."
+        },
+        {
+          "id": "4",
+          "text": "Wendle's families took on hens for their children and their neighbours, and most have kept them for the eggs they lay."
+        }
+      ],
+      "answer": "2",
+      "steps": [
+        "Read the stem: it asks for the summary that holds the whole paragraph, every part of it, and not for a line that is merely true of some part. 'Which of these summaries holds the paragraph best' asks for the whole: a choice whose every word is true of the paragraph can still be wrong, if it holds only a part.",
+        "Mark the paragraph's parts, a few words each: the claim, what supports it, and any turn (a but, a yet) or qualifier (an often, a some, a by itself). The first claim: the families took on hens for cheaper eggs. Its support: feed, straw, wire and the hen house made garden eggs dearer, and winter cut the laying. The turn, at 'Yet': most still keep hens, for the children, the scraps and the neighbours. The qualifiers: 'most' of the families, and they 'seldom' mention eggs.",
+        "Before reading a choice, put what the paragraph comes to in one line of your own, with its turn and its qualifier. Wendle's families wanted cheap eggs and did not get them, but most have kept their hens for other things the birds bring.",
+        "Choice 1, part by part against that line: what it keeps, what it drops, what it adds, what it turns round, how far it goes. It keeps the support for the first claim, the cost of the eggs, and drops the turn and all that follows it. It is true of the paragraph, but it is one side of the turn taken for the whole.",
+        "Choice 2, part by part against that line: what it keeps, what it drops, what it adds, what it turns round, how far it goes. It keeps the reason the hens were taken on, that the reason failed, the turn at 'yet', and 'most'. It adds nothing and claims no more than the paragraph does.",
+        "Choice 3, part by part against that line: what it keeps, what it drops, what it adds, what it turns round, how far it goes. It keeps the turn, roughly, then adds a claim the paragraph never makes: that every town ought to allow hens. The paragraph tells what happened in one town; it gives no advice.",
+        "Choice 4, part by part against that line: what it keeps, what it drops, what it adds, what it turns round, how far it goes. It turns the relation round. The paragraph says the hens were taken on for the eggs and kept for other reasons; this choice says they were taken on for the other reasons and kept for the eggs.",
+        "Take the choice that keeps every part, adds nothing, and goes as far as the paragraph and no further. Choice 2. Choice 1 is true but holds one side of the turn; choice 3 adds advice; choice 4 swaps the reason for starting with the reason for staying."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "Every word of it is in the paragraph, but it holds only the side before 'Yet', the cost of the eggs, and drops the turn the paragraph builds to: the families kept their hens all the same.",
+          "fault": "part for the whole"
+        },
+        {
+          "choice": "3",
+          "why": "The paragraph reports one town's hens and draws no lesson for other towns; 'every town ought to' is a claim it does not make.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "4",
+          "why": "It swaps the two reasons: in the paragraph the eggs were why the hens came and the children, scraps and neighbours are why they stayed; here it is the other way round.",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 2,
+      "subject": "a suggestion box at a works",
+      "passage": "At Pennick and Daw, a glass works invented for this example, a wooden suggestion box has hung by the canteen door for thirty years. The managers are proud of it, and with some reason: it has brought them a better rota for the night shift, a safer rule for stacking sheets in the yard, and more good ideas than any meeting has. But the box can hold only what people are willing to put in it, and not everyone is equally willing. A worker with a small idea about the kettle writes it down without a second thought. A worker with a grievance against a foreman often keeps it to herself, since the works is small and a hand can be known. So the box is fullest on the matters that cost least to raise, and thinnest on those that most need raising. The managers are right to read it. They are wrong if they take its silence on hard matters as proof that there are none.",
+      "question": "Which of these best sums up the paragraph?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "The suggestion box at Pennick and Daw has given its managers a better night rota and a safer rule for stacking glass."
+        },
+        {
+          "id": "2",
+          "text": "The box at Pennick and Daw holds only small matters such as the kettle, so its managers can learn nothing of any worth from what is put in it."
+        },
+        {
+          "id": "3",
+          "text": "Because the workers at Pennick and Daw fear being known by their hand, the box is fullest on the grievances they would not raise aloud."
+        },
+        {
+          "id": "4",
+          "text": "Pennick and Daw's suggestion box is worth reading, but it hears least about what is hardest to raise, so its silence proves little."
+        }
+      ],
+      "answer": "4",
+      "steps": [
+        "Read the stem: it asks for the summary that holds the whole paragraph, every part of it, and not for a line that is merely true of some part. 'Which of these best sums up the paragraph': the whole paragraph, with its turn.",
+        "Mark the paragraph's parts, a few words each: the claim, what supports it, and any turn (a but, a yet) or qualifier (an often, a some, a by itself). The claim granted first: the box is useful, with its rota, its stacking rule and its ideas. The turn, at 'But': the box holds only what people dare to put in. The support for the turn: small ideas go in freely, grievances 'often' stay out for fear of being known. Where it ends: read the box, but its silence on hard matters is no proof.",
+        "Before reading a choice, put what the paragraph comes to in one line of your own, with its turn and its qualifier. The box is worth reading, but it hears least about what is hardest to say, so its silence on hard matters proves nothing.",
+        "Choice 1, part by part against that line: what it keeps, what it drops, what it adds, what it turns round, how far it goes. It keeps two of the good things the box has brought, a detail of the first claim, and drops the turn that the rest of the paragraph is about.",
+        "Choice 2, part by part against that line: what it keeps, what it drops, what it adds, what it turns round, how far it goes. It keeps the turn but goes too far. The paragraph says the box is thinnest on hard matters and that the managers are right to read it; 'only small matters' and 'nothing of any worth' go well past both.",
+        "Choice 3, part by part against that line: what it keeps, what it drops, what it adds, what it turns round, how far it goes. It turns the relation round. In the paragraph the fear of being known keeps grievances out of the box; here the same fear fills the box with them.",
+        "Choice 4, part by part against that line: what it keeps, what it drops, what it adds, what it turns round, how far it goes. It keeps the worth of the box, the turn, the reason (what is hard to raise stays out) and where the paragraph ends, and it goes no further.",
+        "Take the choice that keeps every part, adds nothing, and goes as far as the paragraph and no further. Choice 4. Choice 1 holds a detail, choice 2 hardens the turn into a dismissal, choice 3 turns a cause round."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "The rota and the stacking rule are the support for the first claim, two details of it; the turn at 'But' and the point the paragraph ends on are gone.",
+          "fault": "part for the whole"
+        },
+        {
+          "choice": "2",
+          "why": "The paragraph says the box is thinnest on hard matters, not that it holds only small ones, and it says the managers are right to read it; 'nothing of any worth' goes much further than the lines.",
+          "fault": "too strong"
+        },
+        {
+          "choice": "3",
+          "why": "The paragraph has fear keeping grievances out of the box; this choice has the same fear filling the box with them, the relation turned round.",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 3,
+      "subject": "the praise of the amateur",
+      "passage": "It has become a commonplace that the amateur, whose very name comes down from the Latin for a lover, brings to an art a devotion that the professional has lost somewhere along the road to being paid. There is something in this. A village company putting on a play in its hall does so because it wants to, and the pleasure of the cast often reaches the back row in a way that a weary touring production's does not. But the praise, pressed further, mistakes what devotion can supply. Love will bring an actor to rehearsal on a wet Tuesday night; it will not, by itself, teach her to be heard at the back of the hall without shouting. That is the work of years of correction, most of it dull, and it is exactly what the professional is paid to have done. The amateur's gift is real, but it is a gift of motive rather than of skill. To ask devotion to stand in for training is to flatter the amateur and short-change the audience in the same breath.",
+      "question": "Which of the following best captures what the paragraph says?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "The amateur's devotion is real and can show, but it gives the will to work at an art rather than the skill, which comes from long training."
+        },
+        {
+          "id": "2",
+          "text": "The amateur's love of an art is real, but it supplies motive and not skill, so only those who are paid to train can ever perform an art well."
+        },
+        {
+          "id": "3",
+          "text": "Since devotion cannot teach an actor to be heard, village companies ought to hire trained coaches for the plays they put on."
+        },
+        {
+          "id": "4",
+          "text": "The amateur brings a devotion that the paid professional has lost, and that devotion, kept up long enough, gives the amateur the skill as well."
+        }
+      ],
+      "answer": "1",
+      "steps": [
+        "Read the stem: it asks for the summary that holds the whole paragraph, every part of it, and not for a line that is merely true of some part. 'Best captures what the paragraph says': the summary that holds all of it.",
+        "Mark the paragraph's parts, a few words each: the claim, what supports it, and any turn (a but, a yet) or qualifier (an often, a some, a by itself). The view granted first: the amateur brings a devotion the professional has lost, and 'There is something in this': the cast's pleasure 'often' shows. The turn, at 'But': the praise, 'pressed further', mistakes what devotion supplies. The support: love brings the actor to rehearsal but will not, 'by itself', teach her to be heard; that is years of dull correction, what the professional is paid to have done. The claim: a gift of motive, not of skill; devotion cannot stand in for training.",
+        "Before reading a choice, put what the paragraph comes to in one line of your own, with its turn and its qualifier. The amateur's devotion is real, but it gives motive, not skill; skill comes from long correction, and devotion cannot take its place.",
+        "Choice 1, part by part against that line: what it keeps, what it drops, what it adds, what it turns round, how far it goes. It keeps the grant (the devotion is real and can show), the turn, the claim (will, not skill) and the support (skill comes from long training). It adds nothing.",
+        "Choice 2, part by part against that line: what it keeps, what it drops, what it adds, what it turns round, how far it goes. The close one. It keeps every part, the real love, motive and not skill, and training, then goes one step past the paragraph: 'only those who are paid to train can ever perform an art well'. The paragraph says skill takes years of correction and that the professional is paid to have had them; it never says that an unpaid performer cannot get them, or that only the paid perform well.",
+        "Choice 3, part by part against that line: what it keeps, what it drops, what it adds, what it turns round, how far it goes. It takes the actor who cannot be heard, a piece of the support, and adds a remedy the paragraph never gives: that village companies ought to hire coaches.",
+        "Choice 4, part by part against that line: what it keeps, what it drops, what it adds, what it turns round, how far it goes. Its first half is the commonplace the paragraph grants; its second half says devotion, kept up, gives skill too, which is just what the paragraph denies. Right in one half, wrong in the other.",
+        "Take the choice that keeps every part, adds nothing, and goes as far as the paragraph and no further. Choice 1. Choice 2 holds every part but goes one step too far; choice 3 adds advice; choice 4 is right only in its first half."
+      ],
+      "wrong": [
+        {
+          "choice": "2",
+          "why": "The close one: every part of the paragraph is in it, but 'only those who are paid to train can ever perform an art well' goes one step further than the lines, which say skill takes long correction, not that only the paid can get it.",
+          "fault": "too strong"
+        },
+        {
+          "choice": "3",
+          "why": "The paragraph gives no advice to village companies; hiring coaches is a claim it does not make.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "4",
+          "why": "Its first half is the view the paragraph grants; its second half, that devotion kept up gives skill as well, is what the paragraph says devotion cannot do by itself.",
+          "fault": "half right"
+        }
+      ]
+    },
+    {
+      "kind": "mistakes",
+      "read": {
+        "rule": "Every question whose first way uses S-judge-summary (69 on main at the start of note 0160, found by code from each solution.json's first way, the same count the supervisor gave), sorted by id, all read: their css.json traps and solution.json wrong-choice lines only, no kept page, key page or site's explanation. A question may show more than one mistake. A choice that holds only part of the paragraph is counted under one of two mistakes by what it holds: one side of the turn, or one piece of the support.",
+        "ids": [
+          "2017-s1-q07",
+          "2017-s1-q28",
+          "2017-s1-q34",
+          "2017-s2-q02",
+          "2017-s2-q18",
+          "2017-s2-q20",
+          "2018-s1-q01",
+          "2018-s1-q03",
+          "2018-s1-q29",
+          "2018-s2-q07",
+          "2018-s2-q18",
+          "2018-s2-q29",
+          "2019-s1-q02",
+          "2019-s1-q03",
+          "2019-s1-q34",
+          "2019-s2-q30",
+          "2019-s2-q31",
+          "2019-s2-q32",
+          "2020-s1-q01",
+          "2020-s1-q02",
+          "2020-s1-q15",
+          "2020-s2-q11",
+          "2020-s2-q21",
+          "2020-s2-q22",
+          "2020-s3-q08",
+          "2020-s3-q24",
+          "2020-s3-q25",
+          "2021-s1-q17",
+          "2021-s1-q18",
+          "2021-s1-q24",
+          "2021-s2-q11",
+          "2021-s2-q17",
+          "2021-s2-q23",
+          "2021-s3-q07",
+          "2021-s3-q13",
+          "2021-s3-q23",
+          "2022-s1-q02",
+          "2022-s1-q09",
+          "2022-s1-q10",
+          "2022-s2-q07",
+          "2022-s2-q09",
+          "2022-s2-q19",
+          "2022-s3-q10",
+          "2022-s3-q12",
+          "2022-s3-q23",
+          "2023-s1-q06",
+          "2023-s1-q17",
+          "2023-s2-q06",
+          "2023-s2-q12",
+          "2023-s3-q01",
+          "2023-s3-q13",
+          "2024-s1-q02",
+          "2024-s1-q09",
+          "2024-s1-q19",
+          "2024-s1-q23",
+          "2024-s2-q05",
+          "2024-s2-q15",
+          "2024-s2-q22",
+          "2024-s3-q01",
+          "2024-s3-q07",
+          "2024-s3-q18",
+          "2025-s1-q06",
+          "2025-s1-q10",
+          "2025-s1-q16",
+          "2025-s1-q21",
+          "2025-s2-q06",
+          "2025-s2-q17",
+          "2025-s3-q08",
+          "2025-s3-q15"
+        ]
+      },
+      "items": [
+        {
+          "mistake": "Keeping a choice built of the paragraph's own terms that turns a relation round: an effect made the cause, a contrast made a match, the view the text corrects given as its own, or one side's part handed to the other.",
+          "fault": "twist or reversal",
+          "seen_in": 50,
+          "ids": [
+            "2017-s1-q07",
+            "2017-s1-q28",
+            "2017-s1-q34",
+            "2017-s2-q02",
+            "2017-s2-q18",
+            "2017-s2-q20",
+            "2018-s1-q03",
+            "2018-s1-q29",
+            "2019-s1-q02",
+            "2019-s2-q30",
+            "2019-s2-q31",
+            "2019-s2-q32",
+            "2020-s1-q01",
+            "2020-s1-q15",
+            "2020-s2-q21",
+            "2020-s2-q22",
+            "2020-s3-q08",
+            "2020-s3-q24",
+            "2021-s1-q17",
+            "2021-s1-q18",
+            "2021-s1-q24",
+            "2021-s2-q11",
+            "2021-s2-q17",
+            "2021-s2-q23",
+            "2021-s3-q07",
+            "2021-s3-q13",
+            "2021-s3-q23",
+            "2022-s1-q10",
+            "2022-s2-q07",
+            "2022-s3-q10",
+            "2023-s1-q06",
+            "2023-s2-q06",
+            "2023-s2-q12",
+            "2023-s3-q13",
+            "2024-s1-q09",
+            "2024-s1-q19",
+            "2024-s1-q23",
+            "2024-s2-q05",
+            "2024-s2-q15",
+            "2024-s2-q22",
+            "2024-s3-q07",
+            "2024-s3-q18",
+            "2025-s1-q06",
+            "2025-s1-q10",
+            "2025-s1-q16",
+            "2025-s1-q21",
+            "2025-s2-q06",
+            "2025-s2-q17",
+            "2025-s3-q08",
+            "2025-s3-q15"
+          ],
+          "shown_in": [
+            "example 1, choice 4",
+            "example 2, choice 3",
+            "the try, choice 2"
+          ]
+        },
+        {
+          "mistake": "Keeping a choice that adds what the paragraph does not say: a cause, a verdict on which side is better, a call or remedy, a forecast, or a detail of its own, often joined to parts that are in the text.",
+          "fault": "outside the text",
+          "seen_in": 49,
+          "ids": [
+            "2017-s1-q07",
+            "2017-s1-q28",
+            "2017-s2-q02",
+            "2018-s1-q01",
+            "2018-s2-q07",
+            "2018-s2-q18",
+            "2018-s2-q29",
+            "2019-s1-q03",
+            "2019-s1-q34",
+            "2019-s2-q31",
+            "2020-s1-q01",
+            "2020-s1-q02",
+            "2020-s2-q11",
+            "2020-s2-q21",
+            "2020-s3-q08",
+            "2020-s3-q24",
+            "2020-s3-q25",
+            "2021-s1-q17",
+            "2021-s1-q18",
+            "2021-s1-q24",
+            "2021-s2-q17",
+            "2021-s3-q07",
+            "2021-s3-q13",
+            "2021-s3-q23",
+            "2022-s1-q02",
+            "2022-s2-q07",
+            "2022-s2-q19",
+            "2022-s3-q12",
+            "2022-s3-q23",
+            "2023-s1-q17",
+            "2023-s2-q06",
+            "2023-s2-q12",
+            "2023-s3-q01",
+            "2023-s3-q13",
+            "2024-s1-q02",
+            "2024-s1-q09",
+            "2024-s1-q19",
+            "2024-s1-q23",
+            "2024-s2-q05",
+            "2024-s2-q15",
+            "2024-s2-q22",
+            "2024-s3-q01",
+            "2024-s3-q07",
+            "2024-s3-q18",
+            "2025-s1-q06",
+            "2025-s1-q10",
+            "2025-s1-q16",
+            "2025-s2-q06",
+            "2025-s3-q15"
+          ],
+          "shown_in": [
+            "example 1, choice 3",
+            "example 3, choice 3"
+          ]
+        },
+        {
+          "mistake": "Keeping a choice that holds one piece of the paragraph, a detail of its support, an example, its opening or its backdrop, and drops the point it builds to.",
+          "fault": "part for the whole",
+          "seen_in": 41,
+          "ids": [
+            "2017-s1-q28",
+            "2017-s2-q02",
+            "2017-s2-q18",
+            "2017-s2-q20",
+            "2018-s1-q01",
+            "2018-s1-q03",
+            "2018-s1-q29",
+            "2018-s2-q18",
+            "2018-s2-q29",
+            "2019-s1-q03",
+            "2019-s1-q34",
+            "2019-s2-q31",
+            "2019-s2-q32",
+            "2020-s1-q01",
+            "2020-s1-q02",
+            "2020-s2-q21",
+            "2020-s2-q22",
+            "2020-s3-q24",
+            "2020-s3-q25",
+            "2021-s1-q17",
+            "2021-s1-q18",
+            "2021-s1-q24",
+            "2021-s2-q17",
+            "2022-s1-q09",
+            "2022-s2-q09",
+            "2022-s2-q19",
+            "2022-s3-q10",
+            "2022-s3-q12",
+            "2022-s3-q23",
+            "2023-s1-q06",
+            "2023-s1-q17",
+            "2023-s2-q06",
+            "2023-s3-q13",
+            "2024-s1-q02",
+            "2024-s1-q23",
+            "2024-s2-q22",
+            "2025-s1-q10",
+            "2025-s1-q16",
+            "2025-s1-q21",
+            "2025-s3-q08",
+            "2025-s3-q15"
+          ],
+          "shown_in": [
+            "example 2, choice 1"
+          ]
+        },
+        {
+          "mistake": "Keeping a choice that goes further than the paragraph: a 'some' or 'a few' made 'all' or 'everyone', a hope made a demand, a fear it reports made a fact, one finding widened into a rule.",
+          "fault": "too strong",
+          "seen_in": 28,
+          "ids": [
+            "2017-s2-q20",
+            "2018-s1-q29",
+            "2018-s2-q07",
+            "2018-s2-q18",
+            "2019-s1-q03",
+            "2019-s1-q34",
+            "2019-s2-q31",
+            "2020-s2-q21",
+            "2020-s3-q24",
+            "2020-s3-q25",
+            "2021-s2-q17",
+            "2021-s2-q23",
+            "2021-s3-q23",
+            "2022-s1-q02",
+            "2022-s1-q09",
+            "2022-s2-q09",
+            "2022-s2-q19",
+            "2022-s3-q12",
+            "2022-s3-q23",
+            "2023-s3-q01",
+            "2024-s1-q19",
+            "2024-s1-q23",
+            "2024-s2-q15",
+            "2024-s3-q01",
+            "2025-s1-q21",
+            "2025-s2-q06",
+            "2025-s2-q17",
+            "2025-s3-q08"
+          ],
+          "shown_in": [
+            "example 2, choice 2",
+            "example 3, choice 2"
+          ]
+        },
+        {
+          "mistake": "Keeping a choice that holds only one side of the paragraph's turn: the view it grants or the old view it argues against, or the problem without the answer it gives, while the side the turn leads to is dropped.",
+          "fault": "part for the whole",
+          "seen_in": 15,
+          "ids": [
+            "2018-s2-q29",
+            "2019-s2-q30",
+            "2019-s2-q32",
+            "2020-s1-q15",
+            "2020-s2-q11",
+            "2020-s3-q08",
+            "2021-s3-q07",
+            "2022-s1-q10",
+            "2023-s1-q17",
+            "2023-s2-q12",
+            "2023-s3-q01",
+            "2024-s2-q15",
+            "2024-s3-q01",
+            "2024-s3-q07",
+            "2025-s2-q17"
+          ],
+          "shown_in": [
+            "example 1, choice 1",
+            "the try, choice 1"
+          ]
+        },
+        {
+          "mistake": "Reading 'the best summary' as 'a line true of the paragraph': keeping a choice because every word of it is accurate, or it sounds fair and careful, when it holds only part of what the paragraph says.",
+          "fault": "misread question",
+          "seen_in": 9,
+          "ids": [
+            "2018-s1-q29",
+            "2018-s2-q29",
+            "2020-s1-q02",
+            "2020-s2-q11",
+            "2020-s2-q22",
+            "2021-s2-q17",
+            "2024-s1-q02",
+            "2025-s1-q10",
+            "2025-s1-q16"
+          ],
+          "shown_in": [
+            "example 1"
+          ]
+        },
+        {
+          "mistake": "Trusting a choice because its first half matches the paragraph, without testing the rest, where it adds, turns or overstates.",
+          "fault": "half right",
+          "seen_in": 8,
+          "ids": [
+            "2017-s1-q07",
+            "2020-s3-q08",
+            "2021-s2-q23",
+            "2023-s2-q06",
+            "2024-s3-q07",
+            "2025-s1-q06",
+            "2025-s1-q16",
+            "2025-s2-q06"
+          ],
+          "shown_in": [
+            "example 3, choice 4"
+          ]
+        },
+        {
+          "mistake": "Keeping a choice that says less than the paragraph: a general claim hedged to some cases, or a firm one softened to a likeness or a 'may'.",
+          "fault": "too weak",
+          "seen_in": 2,
+          "ids": [
+            "2017-s1-q07",
+            "2018-s1-q03"
+          ],
+          "shown_in": [
+            "the try, choice 4"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "subject": "not keeping score in children's games",
+      "passage": "When a junior league stops recording the scores of its youngest teams, the reason given is kindness: a child of seven, the argument runs, should be free to play without the sting of a heavy defeat. The intention is decent, and the rule does some good, though chiefly to the adults on the touchline, who find it harder to rage over a result that does not officially exist. For the children it does less than its makers suppose. Children are apt to keep score whether or not anyone writes it down; at the final whistle most of them can say who won, and by how much. What the rule takes away is not the knowledge of losing but the public record of it, and with that record goes a lesson a child could learn early and cheaply: that a defeat can be named, borne and forgotten by the next week's game. A league that wishes to spare its youngest players would do better to look at the adults around the pitch than at the scoreboard.",
+      "question": "Which of these summaries holds the paragraph best?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Junior leagues stop recording scores out of kindness, so that young children can play without the sting of a heavy defeat."
+        },
+        {
+          "id": "2",
+          "text": "Since young children know the result anyway, a league that keeps no score teaches them that a defeat can be borne and forgotten."
+        },
+        {
+          "id": "3",
+          "text": "Unrecorded scores help the adults more than the children, who mostly know the result anyway and lose an early lesson in bearing defeat."
+        },
+        {
+          "id": "4",
+          "text": "Leaving scores unrecorded may help the adults more than the children, who mostly know the result anyway, and so may cost them a lesson in defeat."
+        }
+      ],
+      "kept_apart": {
+        "answer": "3",
+        "steps": [
+          "Read the stem: it asks for the summary that holds the whole paragraph, every part of it, and not for a line that is merely true of some part. 'Which of these summaries holds the paragraph best': the whole, with its turn.",
+          "Mark the paragraph's parts, a few words each: the claim, what supports it, and any turn (a but, a yet) or qualifier (an often, a some, a by itself). The view granted first: the rule is kindly meant and does some good, 'chiefly' to the adults. The turn: for the children it does 'less than its makers suppose'. The support, with its qualifier: children are 'apt to' keep score, and 'most of them' can say the result; the rule takes away only the record, and with it a lesson in bearing defeat. Where it ends: look to the adults, not the scoreboard.",
+          "Before reading a choice, put what the paragraph comes to in one line of your own, with its turn and its qualifier. Not recording scores is kindly meant but helps the adults more than the children, who mostly know the result anyway and lose, with the record, an early lesson in defeat.",
+          "Choice 1, part by part against that line: what it keeps, what it drops, what it adds, what it turns round, how far it goes. It keeps the reason given for the rule, the side before the turn, and drops everything the paragraph goes on to say about what the rule does.",
+          "Choice 2, part by part against that line: what it keeps, what it drops, what it adds, what it turns round, how far it goes. It turns the relation round. The paragraph says the rule takes away the lesson that a defeat can be borne; this choice says the rule teaches it.",
+          "Choice 3, part by part against that line: what it keeps, what it drops, what it adds, what it turns round, how far it goes. It keeps who gains (the adults more than the children), why the children gain little (most of them know the result) and what they lose (the lesson), each as firmly as the paragraph says it.",
+          "Choice 4, part by part against that line: what it keeps, what it drops, what it adds, what it turns round, how far it goes. The close one. It keeps every part, even 'mostly', but hedges the two claims the paragraph makes firmly: 'may help', 'may cost'. The paragraph says firmly that the rule does less than its makers suppose and that the lesson goes with the record. Right in direction, less than the lines say.",
+          "Take the choice that keeps every part, adds nothing, and goes as far as the paragraph and no further. Choice 3. Choice 1 holds one side of the turn, choice 2 turns the lesson round, choice 4 softens what the paragraph says firmly."
+        ],
+        "wrong": [
+          {
+            "choice": "1",
+            "why": "It is the reason given for the rule, the side before the turn; it drops what the paragraph builds to, that the rule does the children less good than supposed.",
+            "fault": "part for the whole"
+          },
+          {
+            "choice": "2",
+            "why": "The paragraph says the lesson that a defeat can be borne goes with the record; this choice says the rule teaches that lesson, the relation turned round.",
+            "fault": "twist or reversal"
+          },
+          {
+            "choice": "4",
+            "why": "The close one: it has every part, but 'may help' and 'may cost' hedge what the paragraph says firmly; right in direction, it says less than the lines.",
+            "fault": "too weak"
+          }
+        ]
+      }
+    }
+  ]
+}
