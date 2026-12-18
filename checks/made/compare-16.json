@@ -1,0 +1,29 @@
+{
+  "note": "0175",
+  "blind": 16,
+  "sheet": "draft",
+  "items": [
+    {
+      "item": "alone 1",
+      "id": "made-2025-s1-q10-1",
+      "made_answer": "2",
+      "blind_answer": "2",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "item": "alone 2",
+      "id": "made-2025-s1-q17-1",
+      "made_answer": "2",
+      "blind_answer": "2",
+      "agree": true,
+      "blind_sure": "sure"
+    }
+  ],
+  "totals": {
+    "items": 2,
+    "agree": 2,
+    "differ": 0,
+    "not_sure": 0
+  }
+}
