@@ -217,7 +217,7 @@
         "2025-slot3": 0
       },
       "skills": {
-        "S-apply-idea": 9,
+        "S-apply-idea": 7,
         "S-eliminate": 33,
         "S-locate-and-read": 17,
         "S-main-point": 8,
@@ -379,13 +379,13 @@
         "2025-slot3": 4
       },
       "skills": {
-        "S-apply-idea": 41,
+        "S-apply-idea": 29,
         "S-eliminate": 104,
         "S-locate-and-read": 80,
         "S-main-point": 4,
         "S-map-argument": 10,
         "S-read-tone": 2,
-        "S-supported-or-not": 72,
+        "S-supported-or-not": 74,
         "S-test-argument": 1,
         "S-untangle-stem": 44,
         "S-word-in-context": 4
@@ -1095,23 +1095,23 @@
   },
   "skills": {
     "S-apply-idea": {
-      "any": 54,
-      "first": 50,
+      "any": 40,
+      "first": 39,
       "by_kind": {
-        "author-agrees": 9,
-        "inference": 41,
+        "author-agrees": 7,
+        "inference": 29,
         "meaning-in-context": 2,
         "strengthen-weaken": 2
       },
       "by_year": {
-        "2017": 3,
-        "2018": 5,
-        "2019": 7,
-        "2020": 9,
-        "2021": 8,
-        "2022": 8,
+        "2017": 1,
+        "2018": 4,
+        "2019": 4,
+        "2020": 7,
+        "2021": 5,
+        "2022": 6,
         "2023": 4,
-        "2024": 6,
+        "2024": 5,
         "2025": 4
       }
     },
@@ -1166,7 +1166,7 @@
     },
     "S-locate-and-read": {
       "any": 287,
-      "first": 241,
+      "first": 242,
       "by_kind": {
         "author-agrees": 17,
         "fact-stated": 108,
@@ -1331,12 +1331,12 @@
       }
     },
     "S-supported-or-not": {
-      "any": 205,
-      "first": 117,
+      "any": 207,
+      "first": 120,
       "by_kind": {
         "author-agrees": 26,
         "fact-stated": 73,
-        "inference": 72,
+        "inference": 74,
         "main-idea": 7,
         "meaning-in-context": 8,
         "purpose-of-part": 9,
@@ -1348,10 +1348,10 @@
         "2018": 21,
         "2019": 21,
         "2020": 26,
-        "2021": 22,
+        "2021": 23,
         "2022": 26,
         "2023": 23,
-        "2024": 27,
+        "2024": 28,
         "2025": 24
       }
     },

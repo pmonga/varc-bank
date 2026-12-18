@@ -30,10 +30,16 @@
       "note": "0072",
       "what": "the 2iim key agrees with a sure solve",
       "on": "2026-12-17"
+    },
+    {
+      "by": "agent",
+      "note": "0094",
+      "what": "S-apply-idea read against its line: the case is in the passage, so the skill of the work is S-locate-and-read (way 1: removed (S-locate-and-read already there)); the reading, the answer and the knowledge are not changed",
+      "on": "2026-12-18"
     }
   ],
   "made": "taken as it is",
   "created": "2026-12-17",
-  "updated": "2026-12-17",
-  "version": 2
+  "updated": "2026-12-18",
+  "version": 3
 }
