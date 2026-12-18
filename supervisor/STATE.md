@@ -1,5 +1,29 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 07:14 IST, round 78.
+
+- **Head of `main` last reviewed:** `0b66d61` (0090). Sound (round 76). No merge since.
+- **New this round:** from-owner entry 6 (18 Dec 07:02): lists stand with changes (3 sentence skills NOT merged; complete-paragraph and K-ethics-terms dropped; S-eliminate a habit; pages to "decided by the planning chat, 18 Dec; a teacher's look still to come"). Learning-note shape stands + 4 changes (last example CAT grade with one close wrong choice; try no easier; mistake may be a misread question; right choice longest in at most one, by code; last passage in CAT prose). Order: lists note; learning notes a module at a time (M-stated-detail first), each item answered blind by a fresh session before "validated"; S-apply-idea read; own-sets sample (hold of entry 5 lifted for this sample only). **Never let the agent idle for a read: send, go on, say so under Decided.**
+- **Queue (round 78, all sent now):**
+  - **0091** lists settled: skills.md (Habits heading for S-eliminate), knowledge.md (K-ethics-terms out, K-academic-vocabulary widened), 2025-3 q10 record (K id only; answer/sure/status/key unchanged), complete-paragraph out of records.ts/kinds.md/modules.md/counts.json, status lines, lists-proposal.md head says what was decided (merge NOT taken), For_the_reader lines on lists.
+  - **0092** M-stated-detail notes: S-locate-and-read rewritten, S-untangle-stem and S-eliminate new, all "draft"; check-notes stricter (status draft|validated; longest right choice ≤1; answer id ≤2 times; shown_in fault matches; "misread question" mistakes; S-eliminate names all six faults); notes-blind.ts sheet.
+  - **0093** blind answer of 0092's items by a fresh session (sheet only), checks/notes/<skill>-blind.json, compare.json; "validated" only if every item agrees and blind sure; check-notes holds it.
+  - **0094** S-apply-idea's uses read against its line; moved ones change skill ids only; checks/apply-idea-read.json; a check.
+  - **0095** own-sets sample: 2 reading sets + 4 lone (order, odd, place, summary), parents by rule (all validated, none for-a-person, none re-solved; newest first); made/ folder; made.ts (place by code), check-made.ts, made-blind.ts; all "draft".
+- **On 0091:** diff only the named files; `grep K-ethics-terms|complete-paragraph` clean outside lists-proposal and kinds.md dropped line; 2025-3 q10 only K id + version + review line; lists --check 0 and same bytes; test fails first; S-eliminate still valid id (habit); no 3-skill merge done.
+- **On 0092:** read all three notes whole; answer every example and try myself first, blind (use notes-blind.ts); check longest/answer-spread myself by code; passages not past subjects, not each other's; last example CAT-like prose with a close wrong choice; try no easier; mistakes ids by the stated rules (re-derive by code: untangle first-way every 20th; eliminate any-way every 40th); shown_in faults match; old status test mended not removed; eight-words over study/notes; no answer in BANK_STATUS/commit messages.
+- **On 0093:** blind commit first and alone; nothing of study/notes opened before (report + git log order); compare.json totals; validated only per rule; differing items not mended. Then send the made-again note for any failing items, and the next module (M-inference: S-supported-or-not, S-apply-idea, S-untangle-stem already done) after 0094 lands.
+- **On 0094:** my own sample of the 54 (every 5th by sorted id, plus all moved ones up to 10): judge fit; moved records change only skill ids (+knowledge where needed), version, review; answers/status unchanged; counts.
+- **On 0095:** parents re-derived by code; read every made unit whole, answer blind first; subjects new; trap kept per wrong choice; length within 15%; place set by code; longest rule; eight-words. Then send 0096/0097 (two blind sessions on made-blind.ts, compare by code; a question two readers do not agree on is made again). Then to for-owner Taken in for the planning chat.
+- **Next notes to write:** 0096, 0097 (blind made, after 0095); made-again notes for any failing items; learning notes for the next modules, one module a note, each followed by its blind note.
+- **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21. Planning chat tells the owner it is ready for a teacher.
+- **Open with the owner:** whether past VARC questions are held for a section of their own (planning chat asked him). Nothing of mine open.
+- BANK_STATUS double 0039 line: only one 0039 line found now; dropped from my list.
+
+
+## Earlier rounds
+
+- **Round 77 (06:07 IST):**
 **Written:** Fri 18 Dec 2026, 06:07 IST, round 77 (nothing new; all below as round 76).
 
 - **Head of `main` last reviewed:** `0b66d61` (0090, the two page mends). **Sound.**
@@ -10,8 +34,6 @@
 - **Next notes, when from-owner answers:** lists decided -> note mending records to decided ids (139 if as proposed) and skills.md/knowledge.md (+ docs/For_the_reader.md section 8 line on lists). Shape stands -> learning notes in batches (a few skills a note), with whatever changes it rules; mend the 0089 slip (mistake "borrows a word" points to ex3 choice 4 whose line says "outside the text") in the first batch. BANK_STATUS double 0039 line (low; fold into a later note). Any future fetch note's gate names check-copy.
 - **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
 - **Open with the owner:** the lists (02:36 IST); the learning-note shape (02:58 IST).
-
-## Earlier rounds
 
 - **Round 75 (02:58 IST):**
 # The supervisor's state

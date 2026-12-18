@@ -8,6 +8,14 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 07:13 IST. Your 7 am answers taken in. Five notes sent; the agent is working again.** No merge since 0090.
+  - **0091:** the lists written as you decided them: the three sentence skills kept apart; `S-eliminate` a habit; `complete-paragraph` and `K-ethics-terms` dropped; one record changes (2025 slot 3 q10, a knowledge id only); the pages say "decided by the planning chat, 18 Dec; a teacher's look still to come".
+  - **0092:** the learning notes of `M-stated-detail`: `S-locate-and-read` rewritten to your four changes and the slip mended; `S-untangle-stem` and the habit `S-eliminate` new. All draft. The check by code now holds: the right choice the longest in at most one question of a note; no answer place more than twice; each mistake points only to choices with its fault; a misread question may be a mistake.
+  - **0093:** a fresh session answers every example and try of those notes blind, from a sheet that shows only passage, question and choices. A note is "validated" only if every answer agrees and the blind reader was sure.
+  - **0094:** the 54 uses of `S-apply-idea` read against its line; the ones that do not fit move (skill id only; no answer changes).
+  - **0095:** the sample of our own sets: two reading sets and four questions that stand alone, parents chosen by a rule (all validated, none on the list for a person), the right choice's place set by code, a check by code; all draft. Two blind sessions follow (0096, 0097) once it is in.
+  - I read each as it merges. The samples (0092's notes, 0095's sets) come to you at your next look; the agent goes on meanwhile.
+
 - **18 Dec 2026, 03:08 IST. The two mends of the page for the product's reader are in (note 0090, merged and checked). No record changed.** All checks pass (279 tests, up 1).
   - The page now says plainly that 198 of the 204 questions that stand alone keep the paper's direction line at the head of `text` (the other 6, all 2019 slot 2, set it apart), and that `text` is shown whole. My own count is the same. A test fails if that number leaves the page.
   - It now says the shape of the records stands (your word of 17 Dec), not a draft.
@@ -235,18 +243,15 @@ Nothing.
 
 ## Open
 
-- **18 Dec 2026, 02:58 IST. Does the shape of the learning note stand (the sample, note 0089)?** File: `study/notes/S-locate-and-read.json`. Merged and checked: all checks pass (278 tests, up 32); a new check by code (`check-notes.ts`) holds every note to the shape.
-  - **What it holds:** the idea (5 lines); what she must know (2 knowledge entries); 3 worked examples, easiest first; 6 usual mistakes drawn from 13 of our past records (every twentieth, by rule; I checked the ids); one to try, its answer kept apart. Passages are our own (177 to 190 words; couriers, salt pans, library fines, lichens), none on a past passage's subject, no eight words of the bank.
-  - **My read:** I answered all four blind first; I agree with every answer. The same five steps run through each example. Sound.
-  - **What I would do:** accept the shape, with two changes for the next notes: (1) the examples are well below CAT grade (the wrong choices are easy to strike); the last example should carry one close wrong choice, as a real paper does; (2) let "the usual mistakes" cover a misread question too, not only a wrong choice (the agent asks this; one of its six is about an EXCEPT question). One small slip, mended with the next batch: one mistake names a fault its example's line does not.
-  - **What waits on it:** every other learning note. After 0090 the agent stands idle until this and the lists (02:36 IST) are decided.
-
-- **18 Dec 2026, 02:36 IST. Do the lists stand as proposed (note 0086)?** Files: `study/kinds.md`, `study/modules.md`, `study/lists-proposal.md`.
-  - **What I would do:** accept them, with one change: keep `S-judge-summary` only if the same rule that merges the sentence skills does not apply to it (66 of its 73 uses are the summary kind). I would keep it; it is also how she tests a main-idea choice.
-  - Also yes to: `S-eliminate` as a habit, the `S-build-paragraph` merge, dropping `K-ethics-terms` and `complete-paragraph`. `author-agrees` stays its own kind inside the inference module (it keeps its own share by year).
-  - **What waits on it:** the note that mends the records to the decided ids (139 records), and every learning note after the sample.
+Nothing of mine. (Yours, asked by the planning chat: whether past VARC questions are held for a section of their own.)
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 07:13 IST. Small rules for the next notes, so the agent does not wait.**
+  - A learning note is "validated" only if the blind reader agrees on every item **and** was sure of each. An item a reader was unsure of is made again, as a made question would be.
+  - The habit `S-eliminate` draws its usual mistakes from every 40th of the 570 questions that use it (it is first way in only 9).
+  - Your rule that the right choice is not the longest by habit applies to our made sets too (at most one in a set of four).
+  - The sample of our own sets goes out now (0095), before the learning notes are validated: it does not rest on them.
 
 - **18 Dec 2026, 02:44 IST. A "sure" record may also hold a `doubt` (5 do); there the doubt is a note, not a rival the solver could not rule out.** The agent asked (0087). Written so on the reader's page; no record changed.
 
@@ -302,6 +307,8 @@ Nothing.
 - **17 Dec 2026, 15:05 IST. The shape of a question's records, for the sample.** Note 0002 builds it as I proposed from the design copy, section 4: one folder for each question (question, solution, structure, metadata) and one for each passage (its text as it was, by code; and our reading of it, in our words). The page's key is kept out of every record until our solve is committed, then filled by code and compared. It is a proposal: the planning chat reads it with the sample paper (CAT 2025 slot 1) and may change it.
 
 ## Answered
+
+- **18 Dec 2026, answered 07:02 IST (from-owner entry 6), taken in 07:13 IST:** the lists (asked 02:36) and the learning-note shape (asked 02:58). Sent as notes 0091 to 0095.
 
 - **17 Dec 2026, answered 22:02 IST (from-owner entry 5), taken in 22:15 IST:**
   - A not-sure answer the key agrees with is "validated", doubt kept: the design page is mended (v1.02). Sent as note 0053 (0040 again).

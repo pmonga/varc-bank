@@ -875,3 +875,17 @@ One short entry for each round, newest last.
 ## Round 77 — Fri 18 Dec 2026, 06:07 IST
 
 - Nothing new: no report since 0090, no new entry in from-owner (last changed 17 Dec 22:04 IST), `main` still `0b66d61`. Agent idle; queue empty; still waiting on the lists (Open 02:36) and the learning-note shape (Open 02:58). No note sent.
+
+## Round 78 — Fri 18 Dec 2026, 07:07–07:14 IST
+
+- New: from-owner entry 6 (the 7 am look): the lists stand with changes (the three sentence skills are not merged; `complete-paragraph` and `K-ethics-terms` dropped; `S-eliminate` a habit); the learning-note shape stands with four changes; the order of the next work; never let the agent idle for a read. No new report; `main` still `0b66d61`; agent idle since 02:56.
+- No merge to review.
+- **Sent five notes, in the planning chat's order:**
+  - **0091** the lists settled in the pages, the one record (2025-3 q10, knowledge id only), `complete-paragraph` out of the code and pages.
+  - **0092** the learning notes of `M-stated-detail` (`S-locate-and-read` rewritten; `S-untangle-stem`, `S-eliminate` new; all draft); `check-notes.ts` made stricter (longest right choice at most once, answers spread, mistakes' faults match, misread-question mistakes, the habit names all six faults); a blind sheet.
+  - **0093** those notes answered blind by a fresh session from the sheet only; compare by code; "validated" only when every item agrees and the blind reader was sure.
+  - **0094** the uses of `S-apply-idea` read against its line; moved ones change skill ids only.
+  - **0095** a sample of our own sets (2 reading sets, 4 lone questions), parents by a rule, place of the right choice by code, `check-made.ts`, a blind sheet; all draft.
+- Decided, the owner's to overrule: `S-eliminate`'s mistakes are drawn from every 40th of its any-way uses (570), not first-way (9); a note is validated only if the blind reader was also sure; the longest-choice rule applies to made sets too; the own-sets sample goes out now, before the learning notes are validated, so the agent does not wait.
+- for-owner: Taken in 07:13; Decided 07:13; the two Open questions moved to Answered.
+- Queue: 0091, 0092, 0093, 0094, 0095.
