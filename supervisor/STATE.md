@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 13:37 IST, round 116.
+
+- **Head of `main` last reviewed:** `922a04c` (0140 merge). **Sound.** 0140 report read whole.
+  - Diff from `38a474f`: 4 new draft units (set `made-2025-s2-p4-1` + q18-1..q21-1; alone q17-1, q23-1, q24-1; 29 files) + BANK_STATUS 1 line; docs v1.06 is the planning chat's (`d9a6c3e`). No package, protected, code, test, brief, past_papers, checks/ change. No secret.
+  - My blind solve of all 7 first, from question files only: 7 of 7 agree with the unit's answer, each one I was sure of.
+  - By code: right longest 0 of 4 in set; q17-1 (summary) right longest, 1 over all counted alone (allowed); all 7 draft, family = parent, note 0140; passage "our own writing", 515 words, no facts yet (0141's job).
+  - Parent 2025-s2-p4 (by its subject field): place in literature joined to geography. Child: night's history joined to sciences of darkness. Same frame by the brief, new world; passes. Watch: the child names geography once in passing.
+  - Ran (main 922a04c, load ~6.5, agent on 0141): types 0; npm test 469 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+  - Agent noted: brief 2025-s2-q21 gives 3 steps, parent 4; unit given 4. Small; no mend needed now (briefs are made once). Listed as a small mend.
+- **Queue:** 0141 (running since ~13:30 IST), 0142, 0143. Agent not idle.
+- **On 0141 / 0142 / 0143:** as rounds 113 and 115 below. For 0141: read the 4 fact lists whole; my own facts read of the 4 units found nothing false (villein/serfdom, sand kinds, light and moths/birds).
+- **Next notes to write (when the queue drops to one):** as round 115 below.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 115:**
+
 **Written:** Fri 18 Dec 2026, 13:33 IST, round 115.
 
 - **Head of `main` last reviewed:** `38a474f` (0139 merge). Since then only `d9a6c3e`, the planning chat's docs v1.06 (design copy: past VARC held; validated made unit fit to show). Not a merge of the agent's; read, nothing to check.
@@ -11,7 +30,6 @@
 - **Decided this round (the owner's to overrule):** "supervisor's read on record" = review entry by supervisor beginning "validated" on each question; "validated" stays allowed, the program prints and fails on one it cannot mark. for-owner Decided 13:32; Taken in 13:32; Open past-VARC question moved to Answered.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
 
-## Earlier rounds
 
 - **Round 114:**
 

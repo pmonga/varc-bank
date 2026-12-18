@@ -1292,3 +1292,13 @@ One short entry for each round, newest last.
 - Decided, the owner's to overrule: the supervisor's read on record is a review entry by the supervisor beginning "validated" on each question; "validated" stays allowed, and the program names and fails one it cannot mark.
 - for-owner: Taken in 13:32; Decided 13:32 (two); past-VARC question moved to Answered.
 - Queue: 0140 (running), 0141, 0142, 0143.
+
+## Round 116, Fri 18 Dec 2026, 13:34–13:37 IST
+
+- New: 0140's report (read whole); merged `922a04c`. No new owner entry. Agent on 0141; 0142, 0143 queued.
+- **Reviewed `38a474f..922a04c` (0140, plus the planning chat's docs v1.06). Sound.** Only 4 draft units (29 files) and one BANK_STATUS line. No package, protected, code, test, brief, past_papers or checks/ change. No secret.
+- My blind solve of all 7 new questions first (set q18-1..q21-1; q17-1, q23-1, q24-1): 7 of 7 agree with the units, each sure.
+- By code: right longest 0 of 4 in the set, 1 over counted alone (q17-1, allowed); all draft, family and note right; passage "our own writing", no fact list yet (0141).
+- Ran in my copy (main `922a04c`, load ~6.5): types 0; npm test 469 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- Decided nothing. Sent nothing (queue two behind the running note). for-owner: nothing new.
+- Queue: 0141 (running), 0142, 0143.
