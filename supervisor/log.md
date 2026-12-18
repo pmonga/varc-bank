@@ -1199,3 +1199,15 @@ One short entry for each round, newest last.
 - Decided, the owner's to overrule: a wrong choice speaking only of the passage's own made-up case is not on the fact list unless it also states a general claim of the world.
 - for-owner: Taken in 12:10; Decided 12:10.
 - Queue: 0125 (running), 0126, 0127, 0128.
+
+## Round 107, Fri 18 Dec 2026, 12:16–12:22 IST
+
+- New: 0125's and 0126's reports (read whole); merged `14cbb2a`, `7f78e3d`. No new owner entry. Agent on 0127; 0128 queued.
+- **Sent 0129** (the five claims drawn from the choices of assumption question q23-2 come off the solar-storm set's fact list; one RULES line; stops if 0128 or 0127's RULES line is missing) **and 0130** (blind reading 7 of the whole made sheet; stops if 0129 is not on main).
+- **Reviewed `2ed2b76..7f78e3d` (0125, 0126). Sound.** 0125: tests commit before code, 11 tests added (445 -> 456), none removed or loosened; check-made.ts rule 8 read whole (validated read from the blind files, a set whole, active fails); 9 records set validated, only status, version and one supervisor review entry changed (by code). 0126: only the two fact lists, one word of the solar-storm passage cut (said less), BANK_STATUS. Nothing protected; no package, past_papers, checks/ or config change. No secret; no answer in commits.
+- Fact lists read whole myself: the true claims are true by my knowledge.
+- Ran in my copy (main `7f78e3d`, load ~1.1): types 0; npm test 456 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- Confirmed 0125's reading of "the compare's id must still match" (label of the question's place; answers equal the blind file and the record).
+- Decided, the owner's to overrule: the choices of an assumption question are not on the fact list unless one states a general claim of the world or a named fact (0126's ask).
+- for-owner: Taken in 12:20; Decided 12:20.
+- Queue: 0127 (running), 0128, 0129, 0130.

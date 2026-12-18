@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 12:21 IST, round 107.
+
+- **Head of `main` last reviewed:** `7f78e3d` (0126; 0125 `14cbb2a`). **Sound.** Both reports read whole.
+  - Diff from `2ed2b76`: check-made.ts rule 8 (validated by rule), tests +11 (445 -> 456; tests commit `0db9482` before code `b6fbcf5`), 8 question metadata + p1-3 passage set validated (only status, version, a supervisor review entry: by code), RULES.md (rule 8 lines replace line 74), For_the_reader 1 para, p2-2/p4-2 facts (p4-2: one word cut, wc 570->569, v2), BANK_STATUS 2 lines. No package, protected, past_papers, checks/, config, study change. No .skip/.only/.todo, no test removed. No secret, no answer in commits.
+  - Read check-made.ts change whole: reads blind files themselves, set whole, active fails. Sound.
+  - Facts: all 15 of p2-2 and all 28 of p4-2 read myself; the true ones true by my knowledge (Quebec 1989, Sept 2017 X flares, flare classes, retention research).
+  - Ran (main 7f78e3d, load ~1.1, agent on 0127): types 0; npm test 456 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+  - 0125 asked to confirm its reading of "the compare's id must still match" (label fits the question's place; compare names its blind, holds id once; answers equal blind file and record): **confirmed**, in this state; no note needed.
+- **Queue:** 0127 (running since ~12:15 IST), 0128, 0129 (sent), 0130 (sent). Agent not idle.
+- **On 0127 / 0128:** as round 106 below.
+- **On 0129 (sent):** take the 5 "Supposed:" claims of q23-2's choices off p4-2's list (3 make again + 2 true); stops if no 0128 line or no 0127 RULES line; one RULES line (assumption choices not listed); version +1. Check by code: only those 5 claims, version, updated changed; check-made no longer prints p4-2 make again.
+- **On 0130 (sent):** blind 7 of whole sheet (24 items expected: sets p1-3, p2-2, p3-2, p4-2, s2-p1-4, alone q11-4, q16-3, q18-2, q19-4); stops if no 0129 line; blind-7.json alone first, compare-7. Check: blind commit alone first; only 2 new files in checks/made; my own answers for the new q13-2 (p3-2) and s2-q01-4 first.
+- **Decided this round (the owner's to overrule):** assumption-question choices are not on the fact list unless one states a general claim or a named fact (0126's ask). for-owner Decided 12:20.
+- **Next notes to write:** blind 8 + readers-7-8 (`--readers --blinds 7,8`) after 0130 (write when 0130 starts). Then validation run by 0125's rule (the check finds who passes; expect p2-2, p4-2, p3-2, s2-p1-4 if blinds 7/8 sure). Then the small gap-longest mend. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
+- **Findings, person list, open with owner:** as round 93 below (unchanged).
+
+## Earlier rounds
+
+- **Round 106:**
+
 **Written:** Fri 18 Dec 2026, 12:12 IST, round 106.
 
 - **Head of `main` last reviewed:** `2ed2b76` (0124). **Sound.** Report read whole.
@@ -16,7 +36,6 @@
 - **Next notes to write:** blind 7, 8 (whole sheet; blind-7/8, compare-7/8, readers-7-8) after 0128. Then validation run by 0125's rule (whatever passes). Then the small gap-longest mend. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line. Write blind 7 when the queue drops to two.
 - **Findings, person list, open with owner:** as round 93 below (unchanged).
 
-## Earlier rounds
 
 - **Round 105:**
 

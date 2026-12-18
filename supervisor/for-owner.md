@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 12:20 IST. "Validated" now set by rule and tested by code (0125), and fact lists of the school-year and solar-storm sets (0126). Checked: sound.** All checks pass (456 tests, up from 445).
+  - 0125: the check now lets a made unit be "validated" only by my rule of 12:02. It found the 5 units I expected (1 set of 4 questions, 4 standalone). They are still never shown to a student. 11 new tests, each failing first.
+  - 0126: school-year set, 15 claims, all true. Solar-storm set, 28 claims; one passage word cut ("surface"; a flare starts just above it); 3 doubted claims, all in the choices of one assumption question.
+  - I ruled those choices are not claims of the world (Decided, 12:20). **0129 sent:** they come off the list; nothing of the question changes.
+  - **0130 sent:** a seventh blind reading of the whole made sheet, the first for the 16 questions made again today. Blind 8 follows.
+  - Queue: 0127 (running), 0128, 0129, 0130.
+
 - **18 Dec 2026, 12:10 IST. The school-year and solar-storm sets are made again (0124), 8 questions, all draft. Checked: sound.** All checks pass (445 tests).
   - Passages kept word for word (checked by code). The 2 faulty questions written afresh; 3 more wrong choices with doubtful world claims replaced; 5 questions kept as they were.
   - I answered all 8 from the blind sheet before reading the records: 8 of 8 agree, all sure.
@@ -433,6 +440,9 @@ Nothing.
 Also open, asked by the planning chat: whether past VARC questions are held for a section of their own.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 12:20 IST. The choices of an assumption question are not put on the fact list,** unless one states a general claim of the world or a named fact.
+  - Why: the agent asked (0126). They are suppositions to be weighed ("what must the argument take for granted?"), about the passage's own pictured case; nothing in them is said to be true. Follows the 12:10 rule below.
 
 - **18 Dec 2026, 12:10 IST. A wrong choice that speaks only of the passage's own made-up case (a pictured town, a supposed alert) says nothing of the real world, and is not put on the fact list, unless it also states a general claim of how the world works.**
   - Why: the agent asked (0124). A made-up case cannot teach a false fact; a general claim can, so that part is still checked.
