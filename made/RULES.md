@@ -53,6 +53,7 @@ The notes themselves are not in this repo. Lines from a note are taken from what
 - A wrong choice that speaks only of the passage's own made-up case (a supposed alert, a pictured town) states nothing of the real world, and is not listed, so long as it does not also state a general claim of how the world works; where it does, that general claim is judged as any other. (the supervisor, note 0127; the owner's to overrule)
 - The choices of an assumption question are suppositions about the passage's own case, offered to be weighed, not stated as true; they are not listed, unless one also states a general claim of how the world works or a named fact, which is listed and judged as any other. (the supervisor, note 0129; the owner's to overrule)
 - A made-up case is made up whole: it does not retell a real event, history or person's life with the names changed. A brief is read as a whole as well as line by line: its lines together must not spell out one real story. (the supervisor, note 0190; the owner's to overrule)
+- A brief names the moves of an argument, not its cast. A brief that lists a leading figure, a named model and a named mender of the parent's kind is too close, and is loosened. A made passage set in the same kind of world as its parent, doing the same things (another school of scholars for a school of scholars), is the same context, invented or not; it is made again. (the planning chat, on the owner's behalf, 18 Dec 2026, 10:02 pm, entry 13; note 0220)
 
 ## The answer and the choices
 

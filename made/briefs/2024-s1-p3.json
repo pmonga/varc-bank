@@ -1,18 +1,18 @@
 {
   "id": "2024-s1-p3",
   "of": "passage",
-  "note": "0196",
+  "note": "0220",
   "status": "draft",
-  "kind_of_writing": "an essay on ideas in a social science: a field once closed now borrows, and one recent account is faulted",
+  "kind_of_writing": "a practice once self-sure now borrows; its picture of those it serves is doubted; a repair is credited, then faulted",
   "words": 507,
   "paragraphs": 5,
-  "reading_weight": "heavy: long sentences, field terms and borrowed phrases, several names, images of war and empire; about ten hard words",
+  "reading_weight": "heavy: long sentences, terms of the practice's own and a few borrowed phrases, some figurative language; about ten hard words",
   "tone": "wry at the start, then analytic, ending critical",
   "features": [
-    "an opening paragraph in two halves: a leading figure carries the field's own tools outward into areas of life beyond it, yet lets nothing of other fields in; the figure is called a picture of the field's proud age; a question asks the point the paragraph makes about such figures",
-    "a second paragraph that opens on a dry, mocking line about the fall of a once all-powerful field, then gives cases of its members reaching out and borrowing from other fields; a question asks the writer's attitude in that line and its paragraph",
-    "a paragraph setting out the field's model of a person, whose wants come first and decide the choices made, followed by one that calls this model the field's textbook figure and says another field doubts it; a question asks what a term for this figure means in the text",
-    "a closing paragraph that credits a named scholar's account for closing a chain of three links with a new element, then turns, on a word of contrast, to fault it for stripping out the go-betweens that once stood inside the chain, which the text calls vital; a question asks what the account is faulted for"
+    "an opening paragraph in two halves: a case from the practice's proud age carries the practice's own ways out into ground beyond it, yet takes nothing in from outside; who or what the case is, and whether it is a person at all, is the maker's; a question asks the point the paragraph makes about the practice in that age",
+    "a second paragraph that opens on a dry, mocking line about the fall of a practice once all-powerful, then shows the practice now reaching out and taking in ways from outside; a question asks the writer's attitude in that line and its paragraph",
+    "a paragraph setting out the practice's picture of the person it serves or works on, whose wants come first and decide the choices made, followed by one that names this picture by a term of the practice's own and says those outside the practice doubt it; a question asks what that term means in the text",
+    "a closing paragraph that credits a later repair for closing a chain of three links with a new element, then turns, on a word of contrast, to fault it for dropping the middle links that once stood inside the chain, which the text calls vital; a question asks what the repair is faulted for"
   ],
   "questions": [
     {
@@ -27,27 +27,27 @@
         "K-academic-vocabulary"
       ],
       "steps": [
-        "Find the paragraph that sets out the model: wants come first and drive choices.",
-        "Find the next paragraph's contrast of the textbook figure with people who act against reason.",
+        "Find the paragraph that sets out the practice's picture of the person it serves: wants come first and drive choices.",
+        "Find the next paragraph's contrast of that picture, named by the practice's own term, with people who act against reason.",
         "Choose the choice that names one who chooses by reason to serve their own wants."
       ],
       "form": "four choices, each a clause completing the stem",
-      "asks": "what a borrowed term for the field's model person refers to, as inferred from the text",
+      "asks": "what the practice's term for its picture of the person it serves refers to, as inferred from the text",
       "right_answer": "a person who decides by reason, according to the wants they already hold",
       "traps": [
         {
           "parent_choice": "1",
-          "trap": "adds a claim about the figure's indifference to others, which sounds like self-interest but the text never says",
+          "trap": "adds a claim about the pictured person's indifference to others, which sounds like self-interest but the text never says",
           "fault": "outside the text"
         },
         {
           "parent_choice": "2",
-          "trap": "gives the mark of the open, borrowing members of the second paragraph, the very opposite of the closed model",
+          "trap": "gives the mark of the open, borrowing practice of the second paragraph, the very opposite of the closed picture",
           "fault": "twist or reversal"
         },
         {
           "parent_choice": "4",
-          "trap": "takes the areas beyond the field, where the leading figure used its tools, and makes them the figure's own ground of choice",
+          "trap": "takes the ground beyond the practice, where the opening case carried its ways, and makes it the pictured person's own ground of choice",
           "fault": "twist or reversal"
         }
       ]
@@ -64,27 +64,27 @@
         "K-context-clues"
       ],
       "steps": [
-        "Read the line: it calls the field once all-powerful and says that age is past, a dry, mocking note.",
-        "Read on: the paragraph says members once closed now borrow from other fields.",
+        "Read the line: it calls the practice once all-powerful and says that age is past, a dry, mocking note.",
+        "Read on: the paragraph says a practice once closed now takes in ways from outside.",
         "Choose the choice that joins a mocking tone to that content."
       ],
       "form": "four choices, each a clause completing the stem: an attitude word, then what it is about",
       "asks": "the writer's attitude in a quoted line and the paragraph it opens",
-      "right_answer": "a mocking note about members of the field who once shunned other fields and now take them in",
+      "right_answer": "a mocking note about those in the practice who once shunned outside ways and now take them in",
       "traps": [
         {
           "parent_choice": "2",
-          "trap": "reads the fall from power as a failure to forecast, which the paragraph never mentions",
+          "trap": "blames the fall from power on a failing of the practice at one of its tasks, which the paragraph never mentions",
           "fault": "outside the text"
         },
         {
           "parent_choice": "3",
-          "trap": "reads the fall from power as a failure in times of crisis, which the paragraph never mentions",
+          "trap": "blames the fall from power on a failing of the practice in hard times, which the paragraph never mentions",
           "fault": "outside the text"
         },
         {
           "parent_choice": "4",
-          "trap": "keeps the paragraph's content but sets the writer against the borrowing, when a later paragraph welcomes help from another field",
+          "trap": "keeps the paragraph's content but sets the writer against the borrowing, when a later paragraph welcomes help from outside the practice",
           "fault": "twist or reversal"
         }
       ]
@@ -100,26 +100,26 @@
       ],
       "steps": [
         "Go to the closing paragraph and its word of contrast.",
-        "Note the fault: the go-betweens that once stood inside the chain are stripped out, leaving a bare link of feeling and behaviour.",
+        "Note the fault: the middle links that once stood inside the chain are dropped, leaving its first and last links joined bare.",
         "Choose the choice that names that leaving out."
       ],
       "form": "four choices, each a clause completing the stem",
-      "asks": "for what the writer faults a named scholar's approach",
-      "right_answer": "joining feeling to the field's own kind of behaviour while leaving out the bodies that stand between them",
+      "asks": "for what the writer faults the repair",
+      "right_answer": "joining the chain's first link to the practice's own last link while leaving out what stands between them",
       "traps": [
         {
           "parent_choice": "1",
-          "trap": "names the right go-betweens but calls their part small, the reverse of the weight the text gives them",
+          "trap": "names the right middle links but calls their part small, the reverse of the weight the text gives them",
           "fault": "twist or reversal"
         },
         {
           "parent_choice": "2",
-          "trap": "turns leaving the go-betweens out into actively belittling them, a stronger charge than the text makes",
+          "trap": "turns leaving the middle links out into actively belittling them, a stronger charge than the text makes",
           "fault": "too strong"
         },
         {
           "parent_choice": "4",
-          "trap": "faults the new element that the text credits the account for bringing in",
+          "trap": "faults the new element that the text credits the repair for bringing in",
           "fault": "twist or reversal"
         }
       ]
@@ -136,27 +136,27 @@
         "K-question-stems"
       ],
       "steps": [
-        "Read the opening paragraph's two halves: tools carried out, nothing let in.",
-        "Say its point: such figures exported their method and imported nothing.",
+        "Read the opening paragraph's two halves: the practice's ways carried out, nothing let in.",
+        "Say its point: in that age the practice sent its ways out and took nothing in.",
         "Choose the choice that keeps both halves."
       ],
       "form": "four choices, each a clause completing the stem",
-      "asks": "the point the first paragraph makes about members of the field like the figure it names",
-      "right_answer": "keeps both halves: they used the field's tools on matters beyond it, and took in nothing from other fields",
+      "asks": "the point the first paragraph makes about the practice in its proud age, as its opening case shows",
+      "right_answer": "keeps both halves: the practice's ways were used on matters beyond it, and nothing was taken in from outside",
       "traps": [
         {
           "parent_choice": "1",
-          "trap": "says they gained from carrying their tools outward, which sounds like the praise of a proud age but the paragraph never says",
+          "trap": "says the practice gained from carrying its ways outward, which sounds like the praise of a proud age but the paragraph never says",
           "fault": "outside the text"
         },
         {
           "parent_choice": "2",
-          "trap": "names both directions of travel, but the wrong way round: borrowing in, and refusing to lend out",
+          "trap": "names both directions of travel, but the wrong way round: taking in, and refusing to send out",
           "fault": "twist or reversal"
         },
         {
           "parent_choice": "4",
-          "trap": "reads keeping others' ideas out as guarding against raids by others, when the paragraph has the field doing the raiding",
+          "trap": "reads keeping outside ways out as guarding against others taking from it, when the paragraph has the practice doing the taking",
           "fault": "twist or reversal"
         }
       ]
