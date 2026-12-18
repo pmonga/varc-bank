@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 14:47 IST. Slot 3's briefs mended (0152) are merged. Checked: sound. Slot 3's own sets can now be made.** All checks pass (495 tests).
+  - Six of the eight briefs said again; two were already right. Each now names the past passage's things by their role, not by what they are; the "kind of writing" is at most 18-19 words. By code: every trap, count and field other than the wording is the same as before.
+  - My read: one brief (a summary) still carries its argument in its own field's terms; I judged that acceptable, since it is the reasoning the maker must keep, and told the maker plainly to take a far subject.
+  - **0158 sent:** the four reading sets of slot 3 made from their briefs (16 questions). **0159 sent:** the four standing-alone questions of slot 3. Both blind to the past texts, all "draft"; fact lists and two blind readings follow.
+  - Queue: 0153 (running, learning note "test an argument"), 0154, 0155, 0156, 0157, 0158, 0159.
+
 - **18 Dec 2026, 14:42 IST. The eleventh blind reading (0151) is merged. Checked: sound. Six more of our units can go live.** All checks pass (495 tests).
   - Readings 10 and 11 agree with our answers on all 7 new slot 2 questions, both sure on 6.
   - **0155 sent:** those 6 questions (one reading set of four, two standing alone) marked "validated" by the check's rule, then "active" by the program, as your entry 10 says. That brings our live units from 9 to 12.

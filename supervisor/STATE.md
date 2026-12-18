@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 14:50 IST, round 124.
+
+- **Head of `main` last reviewed:** `213edd2` (0152 merge). 0152 report read whole. **Sound.**
+  - Diff from `7f0fbcb`: 6 slot 3 briefs (p1-p4, q08, q15), made/RULES.md 1 line (as the note's words), BANK_STATUS 1 line. No code, test, package, protected, past_papers, checks/, made unit change. No secret.
+  - By code (~/scratch-varc/r124/cmp.mjs): all 8 briefs same skeleton (every non-prose field, trap parent_choice/fault, counts of features/traps/steps) before and after; kind_of_writing 18/17/18/19 words.
+  - Teacher read of every added line: things said by role. Borderline only q15 (summary): its joins/right answer still in its own field's terms (belief, the moment held, its object): judged acceptable (the reasoning is what is kept); 0159 rule 5 tells the maker to stay off that field. q07, q09 left: agree with agent.
+  - Ran (main 213edd2, load ~4.4, agent on 0153): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Queue:** 0153 (running since ~14:37 IST), 0154, 0155, 0156, 0157, 0158, 0159 (0158, 0159 sent this round). Agent not idle.
+- **On 0153-0157:** as round 123 / 122 below.
+- **On 0158 (sent):** four slot 3 sets made (made-2025-s3-p1-1 +q02-1..q05-1; p2-1 +q10-1..q13-1 (q10 parent_doubt); p3-1 +q17-1..q20-1; p4-1 +q21-1..q24-1), shape made-2025-s2-p4-1; right longest <=1 per set; whole sets only if short of time. Check: diff only 4 sets + BANK_STATUS; check-made 0; subjects far (read each passage), my 5-word search parent->child; sample-read >= 8 questions answer first; made-blind --draft sheet.
+- **On 0159 (sent):** four slot 3 standalones (q07-1 odd, q08-1 summary, q09-1 gap, q15-1 summary); shapes s1-q18-2, s2-q17-1, s1-q11-4; right-longest over standalones with choices <=1 (q17-1 may already be 1 -> neither summary longest). Check: as 0158; q15-1 subject off belief/mind.
+- **Next notes to write:** fact lists of the 8 slot 3 units (after 0158/0159, fresh session, copy of 0141), then blinds 12/13 on the draft sheet (q23-3 + slot 3 together), readers-12-13, validate/active. S-judge-summary note + blind. Count by kind and skill when CAT 2025 done. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing new (0158/0159 follow standing rules).
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 123:**
+
 **Written:** Fri 18 Dec 2026, 14:43 IST, round 123.
 
 - **Head of `main` last reviewed:** `7f0fbcb` (0151 merge). 0151 report read whole. **Sound.**

@@ -1372,3 +1372,14 @@ One short entry for each round, newest last.
 - **Sent 0155** (set made-2025-s2-p4-1, q17-1, q24-1 validated by rule 8 and made active by made-active.ts; 12 active after), **0156** (q23-2 made again as q23-3, only the sentence's bond words, pointing back), **0157** (its fact list).
 - Decided, the owner's to overrule: q23-2 made again, not read more. for-owner: Taken in 14:42; Decided 14:42.
 - Queue: 0152 (running), 0153, 0154, 0155, 0156, 0157.
+
+## Round 124, Fri 18 Dec 2026, 14:44–14:50 IST
+
+- New: 0152's report (read whole); merged `213edd2`. No new owner entry. Agent on 0153; 0154-0157 queued.
+- **Reviewed `7f0fbcb..213edd2` (0152).** Six slot 3 briefs, one made/RULES.md line (the note's words), one BANK_STATUS line. No code, test, package, protected, past_papers, checks/ or made unit change; no secret.
+- By code: all eight briefs keep the same skeleton (every field but the wording, each trap's parent_choice and fault, counts) before and after; kind_of_writing 17-19 words.
+- My read of every added line: things said by role. q15 still in its own field's terms; judged acceptable, and 0159 keeps the maker off that field. Fault of round 121 mended.
+- Ran in my copy (main `213edd2`, load ~4.4): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Sent 0158** (the four slot 3 reading sets made from briefs) and **0159** (the four slot 3 standing-alone questions).
+- Decided nothing. for-owner: Taken in 14:47.
+- Queue: 0153 (running), 0154, 0155, 0156, 0157, 0158, 0159.
