@@ -1,5 +1,22 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 20:37 IST, round 159.
+
+- **Head of `main` last reviewed:** `eb6d529` (0203 merge; 0202 merge `b08a06c` too). Reports 0202, 0203 read whole. **Both sound.**
+  - Diff `84f4c7d..eb6d529`: only `facts` in 3 passage.json (p1-1, p3-1, p4-1) and 3 metadata.json (q19-5, q24-2, q06-2) + BANK_STATUS 2 lines. No code, test, package, protected, text or past_papers change; no secret; no skip/only/todo.
+  - Facts read: all 19 of 0203 (true, I agree); every third of 0202 (11) + all 5 not sure: I agree with every mark. Doubts: p1 q07-1 choice 3 (players to fill a hall); p3 real demography's "proud age" + textbook person + q17 choice "no table can count"; p4 quick yeast stopping the old ferment (story's spine).
+  - Ran (main eb6d529, load ~9, agent on 0204): types 0; npm test 500 pass; check-made 0 (lists 7 without facts = 0201's, 3 make again = p1-1, p3-1, p4-1); check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (28 active, 13 draft).
+- **Decided this round (in for-owner):** (1) set remake rule: one doubted choice -> only it changed (0167 way); doubted passage -> afresh from brief. (2) q06-2's made-up town/boatman/poll as first-person report allowed by RULES ("made-up place or person borrowing no real name"); told the agent in 0205.
+- **Queue:** 0204 (running), 0205 (p1-2: passage + q05, q06, q08 word for word; q07-2 choice 3 claims nothing of the world), 0206 (p3-2 afresh; not demography/population/stages of life; real field claims only if sure, invented school), 0207 (p4-2 afresh; not living kind/microbe/ferment/conservation/bread; every cause true of the real world).
+- **On 0204:** as round 158 below.
+- **On 0205:** by code passage + q05/q06/q08 word for word but for places; q07-2 choice 3 speaks only of the invented case; right-longest <=1; old set out in own commit; check-made no longer lists p1-1.
+- **On 0206/0207:** subject outside rule 5's worlds (search hits); rule 6 answered (0206: what is invented, real-field claims; 0207: each cause, sure); my answers first; right-longest <=1; q16-2 tone (0206), q21-2 parent_doubt (0207); old set out.
+- **Next notes to write:** fact lists for 0205/0206/0207 sets (copy of 0202) once they merge; then blinds x2 of the whole draft sheet (0200's three, 0201's seven, the three new sets). **Watch q24-2 (candle)** at its blind readings (round 157: if either gives the claim-last trap or is not sure, made again). Then validate/active (and take out old order units q19-4, q24-1, q06-1 when new are active). `docs/For_the_reader.md` note (entry 10; not urgent). Learning notes for skills with none (entry 10.3). Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small; mountain years (`made-2025-s3-p4-1`). Then CAT 2024 slot 2 briefs.
+- **Finding (round 156, not in a note):** a brief whose kind_of_writing fixes a field kind leaves the made passage near the parent's world (2024-s1-p3 -> demography). 0206 names worlds to avoid.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 20:21 IST, round 158.
 
 - **Head of `main` last reviewed:** `84f4c7d` (0201 merge). Report 0201 read whole. **Sound.**

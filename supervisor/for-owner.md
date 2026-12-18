@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 20:35 IST. The fact lists of CAT 2024 slot 1's three reading sets (0202) and of the three order questions made again (0203) are in. Checked: sound.** All checks pass (500 tests) on `main` `eb6d529`.
+  - 0203: 19 claims, all true (ink and left-handers; how a candle burns; how a wind's name takes). I agree with every mark.
+  - 0202: 32 claims, 27 true, 5 not sure. **All three sets are to be made again.** I agree with each doubt: one set states as a rule how many players fill a hall (in a wrong choice); one tells a real field's history and its standard model in ways nobody can stand behind; one rests its whole story on a thing a quick modern yeast does not really do to an old one.
+  - None retells a real story.
+  - **Sent:** 0205 (the theatre set: only that one wrong choice written again), 0206 and 0207 (the other two made afresh from their briefs, in other worlds, with a new rule each: claims of a real field only where sure; every cause in the story one that works so in the real world). Queue: 0204 (running), 0205, 0206, 0207.
+
 - **18 Dec 2026, 19:58 IST. The three order questions of CAT 2025 are made again (0200), each with at most one join on a pointing word alone. Checked: sound.** All checks pass (500 tests) on `main` `f4d6403`.
   - Joins on a pointing word alone: 0, 1, 1 (the briefs allow 0, 1, 1). Subjects: left-handers' smeared pages; how a candle's light is made; a lake town's wind given a new name. All draft; the old three stay live until the new are.
   - I solved all three before reading their answers: 3 of 3 agree.
@@ -634,6 +640,14 @@ Nothing.
 Nothing new. Still with you, asked by the planning chat: a teacher for the list for a person.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 20:35 IST. A made set with one doubted wrong choice is made again with only that choice changed; a set whose passage rests on a doubted claim is made again afresh from its brief.** (0205; 0206, 0207.)
+  - Why: as 0167 did. Keeping what rested on no doubt saves a whole making; a passage whose argument or story stands on a doubted claim cannot be kept.
+  - What waits: nothing.
+
+- **18 Dec 2026, 20:35 IST. A made-up place, person, year and poll, told as a first-person report, is allowed without the words "imagined" or "invented"** (the lake town's wind, 2025 slot 3 q06). The makers' rules already allow a case "set with a made-up place or person borrowing no real name", made up whole.
+  - Why: the agent asked (0203). The rule is plain; nothing in it is real.
+  - What waits: nothing.
 
 - **18 Dec 2026, 19:58 IST. A made question's source says "our own writing" inside the record that names its brief** (`source.text`), as 0200 did. A made passage keeps `source: "our own writing"` as before.
   - Why: a made question's source must name its brief; this keeps both, and changes no code.

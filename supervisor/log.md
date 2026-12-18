@@ -1730,3 +1730,12 @@ One short entry for each round, newest last.
 - Ran on 84f4c7d: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0 files (28 active, 13 draft).
 - Decided nothing. for-owner: nothing new.
 - Sent 0204 (fact lists of the seven 2024 s1 standalones). Queue: 0202 (running), 0203, 0204.
+
+## Round 159 — Fri 18 Dec 2026, 20:27–20:37 IST
+
+- New: reports 0202, 0203 (read whole). No new owner entry. Agent on 0204.
+- **Merges reviewed: `b08a06c` (0202), `eb6d529` (0203). Sound.** Only facts lists + BANK_STATUS lines; no text, code, test, protected or past_papers change; no secret.
+- Facts: read all 19 of 0203 and every third claim of 0202 (11, rule mine) plus its 5 not sure: I agree with every mark. All three 2024 s1 sets hold a "make again".
+- Ran on eb6d529: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0 files (28 active, 13 draft).
+- Decided, the owner's to overrule: a set with one doubted wrong choice is made again with that choice alone changed (as 0167); a set whose passage rests on a doubted claim is made again afresh. q06-2's made-up town and poll, told as a report, stand under the makers' rule (0203's question).
+- Sent 0205 (p1-2, q07 choice 3 only), 0206 (p3-2 afresh), 0207 (p4-2 afresh). Queue: 0204 (running), 0205, 0206, 0207.
