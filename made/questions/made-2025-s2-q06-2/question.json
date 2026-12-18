@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s2-q06-2",
+  "answer_form": "choice",
+  "text": "Read the paragraph, which tells a made-up history, then pick the summary of it that keeps its essence best.\nIn the dry hill village of Kessaval, a potter, Ena Torvel, made a clock that kept time with water. She meant it to share the village's one channel fairly, giving every farm, rich or poor, an equal turn. Each clock was a small glazed bowl painted with blue rings. The bowls, made alike and kept by the channel-keeper, each filled through a fine hole in the base and sank in the same time, so no turn could outlast another. Years later a merchant bought one and sold it, with its method, to brass-workers in the capital. He paid Torvel a few coins for showing how the hole was made and kept a large fee, and the brass-workers sold the clocks far and wide. For two generations the merchant's tale that he had devised the clock went unquestioned, and the potter and her aim of fair turns were forgotten.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "A merchant devised a water clock that gave each farm an equal turn at a village's channel, paid a local potter a few coins for help with its hole, and sold it to brass-workers in the capital for a large fee."
+    },
+    {
+      "id": "2",
+      "text": "A potter's water clock, made to give each farm an equal turn at the channel, was stolen by a merchant and by famous brass-workers, who knowingly cheated her of her due and carried her clock to every country in the world."
+    },
+    {
+      "id": "3",
+      "text": "A potter made a water clock to give each farm an equal turn; a merchant paid her a few coins and sold it on for a large fee, and while his claim to have made it stood, she and her aim were forgotten."
+    },
+    {
+      "id": "4",
+      "text": "Brass-workers in the capital, keen to sell to every dry district, bought a village's water clock from a merchant who had paid its potter a few coins and taken a large fee, and they grew rich on the clocks they sold far and wide."
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}

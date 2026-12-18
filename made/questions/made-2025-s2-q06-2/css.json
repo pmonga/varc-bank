@@ -1,0 +1,42 @@
+{
+  "asks": "the summary that best keeps the essence of a short text",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "a maker and her water clock, its aim of equal turns, its look, how it was built for that aim, a later merchant taking it to brass-workers, what each got, and a closer on her loss and her aim forgotten while his tale stood"
+  },
+  "entry_point": "the closing sentence: whose loss the text ends on",
+  "ways": [
+    "Ask whose loss the text ends on"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "it sees rightly that the potter lost out to the merchant and the brass-workers",
+      "parent_choice": "2",
+      "fault": "too strong"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "it tells the merchant's own account of the clock, which the paragraph does give",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "each of its facts on what passed between the merchant, the potter and the brass-workers checks out against the paragraph",
+      "parent_choice": "4",
+      "fault": "outside the text"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: its facts check out one by one, but it centres the brass-workers, adds a motive and a success, and drops the aim and the potter's loss"
+    }
+  }
+}

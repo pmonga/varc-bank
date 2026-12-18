@@ -1,0 +1,38 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Ask whose loss the text ends on",
+      "steps": [
+        "State the essence: a potter makes a water clock to give every farm an equal turn; years later a merchant takes it on and sells it to brass-workers; she gets a few coins and is forgotten.",
+        "Find the choice that keeps the potter, the clock and its aim, the merchant's taking and her loss.",
+        "Set aside the choices that add claims of their own or put the merchant or the brass-workers at the centre.",
+        "Choose the one left."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the paragraph says the potter made the clock, and gives the merchant's tale that he devised it as the very story that went unquestioned while she was forgotten; this choice takes that tale as true and turns the point round"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the paragraph says the merchant bought a bowl and paid her for showing how the hole was made; it calls nothing stolen, gives no fame and no knowing cheat, and says the clocks sold far and wide, not in every country in the world"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "its facts of what changed hands are right, but it puts the brass-workers at the centre, adds a motive (to sell to every dry district) and a success (growing rich) the paragraph never gives, and drops the clock's aim and the potter being forgotten, the point the paragraph ends on"
+    }
+  ],
+  "check": "the paragraph names a potter and her water clock, states its aim (an equal turn for every farm), gives its look, shows how it was built to keep turns equal, then moves years on to a merchant who sells it to brass-workers, says what each got, and closes on the merchant's tale standing while the potter and her aim were forgotten; the chosen summary keeps the maker, the aim, the taking, her small share and that closing loss",
+  "sure": "sure",
+  "doubt": null
+}
