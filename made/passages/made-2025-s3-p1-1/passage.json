@@ -51,5 +51,67 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0162",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "Where a paved path in a park or on a lawn bends, walkers often wear a line of bare earth across the corner (also q04's choice 2).",
+        "mark": "true",
+        "why": "Such worn short cuts (desire paths) are common and well known on lawns, campuses and parks.",
+        "done": "kept"
+      },
+      {
+        "claim": "Walkers wear such tracks to save a few steps over the way the planners laid down.",
+        "mark": "true",
+        "why": "The plain cause of a desire path: the shorter line is walked until the grass dies.",
+        "done": "kept"
+      },
+      {
+        "claim": "Planners sometimes pave such worn tracks over in the end.",
+        "mark": "true",
+        "why": "Paving a desire path once it has formed is a known practice of campus and park planners; 'sometimes' claims no more.",
+        "done": "kept"
+      },
+      {
+        "claim": "In a large city no one can take in every street one passes; there is too much.",
+        "mark": "true",
+        "why": "A plain general truth of attention and of a city's size.",
+        "done": "kept"
+      },
+      {
+        "claim": "Aimless walking in streets has had detractors who took it for disorder.",
+        "mark": "true",
+        "why": "Laws against loitering and vagrancy long treated idle walking as suspect, and idlers were often scorned; 'sometimes' claims no more.",
+        "done": "kept"
+      },
+      {
+        "claim": "A walker's attention may be fixed on a goal ahead or open to what lies around (the writer's own 'roughly' two powers).",
+        "mark": "true",
+        "why": "Psychology distinguishes directed, goal-led attention from open, wandering attention; the passage gives the split as rough and as its own.",
+        "done": "kept"
+      },
+      {
+        "claim": "Attention fixed on one aim misses much of what lies around it.",
+        "mark": "true",
+        "why": "A well-known finding of the study of attention (inattentional blindness).",
+        "done": "kept"
+      },
+      {
+        "claim": "Weather and mood make the same streets a different walk.",
+        "mark": "true",
+        "why": "A plain truth of experience, given as such.",
+        "done": "kept"
+      },
+      {
+        "claim": "Present-day culture asks people to account for how they spend their time.",
+        "mark": "true",
+        "why": "Given as the writer's view of the age, and a widely held one; judged as a view.",
+        "done": "kept"
+      }
+    ]
+  }
 }
