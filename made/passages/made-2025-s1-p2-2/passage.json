@@ -37,5 +37,118 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0126",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "Whether to hold back a pupil who falls behind or move the pupil up is a long-standing question in research on schooling.",
+        "mark": "true",
+        "why": "Studies of grade retention go back to the first years of the twentieth century, near the start of research on schooling.",
+        "done": "kept",
+        "where": "passage, paragraph 1"
+      },
+      {
+        "claim": "Research on holding pupils back, from many decades and countries, gives mixed results.",
+        "mark": "true",
+        "why": "Reviews and meta-analyses of retention over decades disagree in size and sign of the effect.",
+        "done": "kept",
+        "where": "passage, paragraph 1"
+      },
+      {
+        "claim": "Defenders of holding pupils back argue that some who struggle are only young for their class and gain from a further year to mature.",
+        "mark": "true",
+        "why": "The 'gift of time' and relative-age arguments are standard in the case for retention.",
+        "done": "kept",
+        "where": "passage, paragraph 1"
+      },
+      {
+        "claim": "Defenders argue a repeated year lets gaps in the basics close, and grant this needs a year planned around what was missed, not the same lessons again.",
+        "mark": "true",
+        "why": "Supporters of retention policies commonly tie it to targeted help in the repeated year; plain repetition is widely granted to do little.",
+        "done": "kept",
+        "where": "passage, paragraph 1"
+      },
+      {
+        "claim": "A third argument for holding pupils back: classes closer in readiness let a teacher pitch lessons to most of the room, and wide spread slows the pace.",
+        "mark": "true",
+        "why": "The class-homogeneity argument is one made for retention; the passage gives it as the defenders' view.",
+        "done": "kept",
+        "where": "passage, paragraph 1"
+      },
+      {
+        "claim": "Studies often find a gain for retained pupils in the first year or two, which commonly fades within a few years; some find them falling behind promoted peers again.",
+        "mark": "true",
+        "why": "Short-term gains that fade, and later lags, are a well-known pattern in the retention literature.",
+        "done": "kept",
+        "where": "passage, paragraph 1"
+      },
+      {
+        "claim": "Most studies that follow retained pupils into their teens find little lasting benefit.",
+        "mark": "true",
+        "why": "Major reviews of retention reach this conclusion.",
+        "done": "kept",
+        "where": "passage, paragraph 2"
+      },
+      {
+        "claim": "Stigma and the pupil's view of themselves are offered as a reason retention does little good.",
+        "mark": "true",
+        "why": "Self-concept and the label of failure are standard explanations in the literature.",
+        "done": "kept",
+        "where": "passage, paragraph 2"
+      },
+      {
+        "claim": "Being parted from friends and placed with younger children is offered as a reason retention does little good.",
+        "mark": "true",
+        "why": "Loss of peer group is a standard explanation offered in the literature.",
+        "done": "kept",
+        "where": "passage, paragraph 2"
+      },
+      {
+        "claim": "Being over-age in adolescence after retention has been linked in many studies with leaving school early, and whether it causes it is disputed.",
+        "mark": "true",
+        "why": "Retention is among the best-known predictors of dropping out; whether the link is causal is debated.",
+        "done": "kept",
+        "where": "passage, paragraph 2"
+      },
+      {
+        "claim": "A repeated year costs a further year of schooling, money that could go to targeted teaching instead.",
+        "mark": "true",
+        "why": "A retained pupil is schooled for an extra year; the cost argument is commonly made.",
+        "done": "kept",
+        "where": "passage, paragraph 2"
+      },
+      {
+        "claim": "Some researchers point to lowered expectations of teachers, and later the pupil, as a way retention does harm.",
+        "mark": "true",
+        "why": "Teacher-expectation effects tied to a pupil's record are discussed in the retention literature; the claim is only that some point to it.",
+        "done": "kept",
+        "where": "passage, paragraph 2"
+      },
+      {
+        "claim": "Moving every pupil up with the age group is known as social promotion.",
+        "mark": "true",
+        "why": "This is the standard term.",
+        "done": "kept",
+        "where": "passage, paragraph 2"
+      },
+      {
+        "claim": "Social promotion has critics who say it only puts off the problem.",
+        "mark": "true",
+        "why": "Ending social promotion has been a policy aim of its critics, on just this argument.",
+        "done": "kept",
+        "where": "passage, paragraph 2"
+      },
+      {
+        "claim": "A pupil young for the class who is moved up may be left out by older classmates.",
+        "mark": "true",
+        "why": "Said with 'may'; relative-age studies find the youngest in a class somewhat more often bullied or less at ease socially.",
+        "done": "kept",
+        "where": "made-2025-s1-q08-2, choice 3"
+      }
+    ]
+  }
 }
