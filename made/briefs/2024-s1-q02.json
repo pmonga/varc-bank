@@ -1,0 +1,49 @@
+{
+  "id": "2024-s1-q02",
+  "of": "question",
+  "note": "0197",
+  "status": "draft",
+  "kind_of_writing": "science, popular: a short text that lists what one group can do, then gives a cause for a trait it shares",
+  "kind": "summary",
+  "sentences": 5,
+  "words": 100,
+  "joins": [
+    "an opener: research shows a group has many strong powers, some greater than a second group's",
+    "two lines of examples of those powers, each with a list",
+    "a turn with an adding word: the group also shows a wide range of a second kind of trait, given in a list",
+    "a closer: it is no surprise that the group shares that trait with the second, because both have the part that seats it; the cause the text ends on"
+  ],
+  "skills": [
+    "S-judge-summary",
+    "S-main-point"
+  ],
+  "knowledge": [
+    "K-summary-tests",
+    "K-paragraph-roles"
+  ],
+  "steps": [
+    "The text lists the group's powers, then a trait shared with a second group, and ends on why that is no surprise: a shared part that seats it.",
+    "The point it builds to is the shared trait, with its cause.",
+    "Find the choice that holds both the trait and its cause."
+  ],
+  "form": "four choices, each a one-sentence summary",
+  "asks": "the summary that best keeps the essence of a short text",
+  "right_answer": "the only choice that keeps both the shared trait and the cause the text ends on, and adds nothing",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader sees two things the text names, the powers and the trait, joined in one line and accepts the link; but the text never makes the powers the cause of the trait, and gives another cause",
+      "fault": "outside the text"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader finds it plainly true and so safe; but it keeps the trait and drops the cause the text closes on",
+      "fault": "half right"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader recalls the vivid first examples and accepts a claim built on them; but it keeps only the opening and stretches it past what the text says",
+      "fault": "part for the whole"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "2024-s1-q19",
+  "of": "question",
+  "note": "0197",
+  "status": "draft",
+  "kind_of_writing": "theory, academic and dense: a paragraph on how a learned habit comes to seem natural, and what that hides",
+  "kind": "summary",
+  "sentences": 6,
+  "words": 130,
+  "joins": [
+    "an opener with a granting word: some learned systems are so widespread, and learned so early, that they seem not made but given",
+    "a line with a case of near-universal reach, and a rider that even these are tied to one culture",
+    "a turn word: this does not mean nothing made them; they have been made to seem natural",
+    "a line that sets what their working shows (depth, habit, reach) against what it only seems to show",
+    "a short line: they bring about recognitions that seem natural",
+    "a closer: this hides the making that is at work, an effect the text names by a loaded term in a bracket"
+  ],
+  "skills": [
+    "S-judge-summary",
+    "S-main-point"
+  ],
+  "knowledge": [
+    "K-summary-tests",
+    "K-academic-vocabulary"
+  ],
+  "steps": [
+    "The text: some learned systems are so widespread and learned so early that they seem natural; they are still made, only made to seem natural; and this hides the making.",
+    "The point: these systems are made; some seem natural, and that hides the making.",
+    "Find the choice that keeps all three steps and adds nothing."
+  ],
+  "form": "four choices, each a summary of one or two sentences",
+  "asks": "the summary that best keeps the essence of a short text",
+  "right_answer": "the only choice that keeps all three: the systems are made, some seem natural through reach and habit, and that hides the making",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader finds the early learning and the loaded term of the text in it and accepts it; but it widens the claim to every such system, and turns round which is cause and which is effect",
+      "fault": "twist or reversal"
+    },
+    {
+      "parent_choice": "2",
+      "trap": "the reader finds the text's terms for seeming natural and for wide reach, and the hiding at the end; but it implies some systems truly are natural, and gives the hidden force an aim the text never gives",
+      "fault": "outside the text"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader finds wide reach and the hiding in it; but it says the systems come from nature, the very thing the text denies",
+      "fault": "twist or reversal"
+    }
+  ]
+}

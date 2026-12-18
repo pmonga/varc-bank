@@ -1,0 +1,53 @@
+{
+  "id": "2024-s1-q01",
+  "of": "question",
+  "note": "0197",
+  "status": "draft",
+  "kind_of_writing": "history, argued broadly: an opening that lifts a group others rank low to the core of events",
+  "kind": "place-sentence",
+  "sentences": 7,
+  "words": 165,
+  "joins": [
+    "an opener that sets a common label for a group against the writer's stronger counter-claim of its standing",
+    "a line that says the group has stood at the core of events from the start",
+    "a long line on the group's many ties to others, with lists",
+    "a short line that adds the harm those ties also carried",
+    "a line with an image that calls the group the core joining far parts, trailing off",
+    "a closer that opens on a pointer word needing a thing named just before it, and says that thing shows links a narrow view misses",
+    "the given sentence: grasping the group's role makes sense of events far beyond its own area; it supplies the thing the closer's pointer needs",
+    "the gaps: one after the opener, one after the long line of ties, one after the line on harm, one before the closer; the choices list them out of their order"
+  ],
+  "skills": [
+    "S-place-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-reference-words",
+    "K-paragraph-unity"
+  ],
+  "steps": [
+    "The given sentence says that grasping the group's role makes sense of events far beyond it.",
+    "The closer opens on a pointer word that needs a thing named just before it, and says that thing reveals links a narrow view misses.",
+    "Only the given sentence names such a thing: it goes in the last gap; find the choice that names that gap."
+  ],
+  "form": "four choices, each naming a gap",
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "right_answer": "the last gap: just before the closer, whose pointer word needs the act of grasping that only the given sentence supplies",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader sees the next line call the group the core that joins far parts, and puts a sentence on its role just before it; but the gap falls between the line on harm and the image, and no line after it leans on an act of grasping",
+      "fault": "a gap chosen by a shared theme, not by a link"
+    },
+    {
+      "parent_choice": "2",
+      "trap": "the reader takes the wide reach of the links as the set-up for a claim on the wide world beyond; but the gap cuts the account of the ties, and the sentence has nothing there to tie to",
+      "fault": "breaks a run on another point"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader takes the sentence as backing for the opener's counter-claim; but the group's role has not yet been shown, so the sentence comes too early, and the closer's pointer is left with nothing",
+      "fault": "too early: before what it rests on"
+    }
+  ]
+}

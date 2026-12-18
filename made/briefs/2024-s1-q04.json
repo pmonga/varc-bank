@@ -1,0 +1,56 @@
+{
+  "id": "2024-s1-q04",
+  "of": "question",
+  "note": "0197",
+  "status": "draft",
+  "kind_of_writing": "comment on current affairs: a short piece that weighs the causes of a puzzling fall",
+  "kind": "odd-one-out",
+  "sentences": 5,
+  "words": 120,
+  "joins": [
+    "an opener that names a fall as a puzzle, set against two trends that should have pushed the other way",
+    "a line with a pointer back to the fall, giving the common blame: three causes in a list",
+    "a line that weighs that blame and offers a likelier, deeper cause, with a list of what brought it",
+    "a line with an adding word: a further cause, more choices for the people concerned, in a list",
+    "the odd sentence: a general rule on what follows when use rises; true, but of the opposite movement, and it explains no part of the fall"
+  ],
+  "skills": [
+    "S-odd-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-paragraph-unity",
+    "K-reference-words"
+  ],
+  "steps": [
+    "The opener states the fall as a puzzle.",
+    "The line with the pointer gives the common blame; the next weighs it and offers a likelier cause.",
+    "The line with the adding word gives one more cause.",
+    "These four all explain the fall; the general rule on rising use is left out."
+  ],
+  "form": "typed: five numbered sentences, the answer the number of the odd one",
+  "asks": "which of five sentences does not belong in the paragraph the other four make",
+  "right_answer": "the general rule on what follows when use rises: it speaks of the opposite movement and explains no part of the fall",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader sees its list of new choices and takes it for a side topic; but its adding word ties it to the likelier cause, as one more cause of the fall",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader sees its blame set aside by the next line and takes it as dropped; but its pointer needs the opener, and the next line is its answer",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader takes its list of what brought the change for a new topic; but the paragraph turns on it: it weighs the common blame and gives the likelier cause",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "parent_choice": "5",
+      "trap": "the reader sees it name two trends no other line takes up, and drops it; but it states the puzzle the others try to explain",
+      "fault": "a general opener taken for a stray"
+    }
+  ]
+}

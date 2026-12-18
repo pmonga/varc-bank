@@ -1,0 +1,52 @@
+{
+  "id": "2024-s1-q10",
+  "of": "question",
+  "note": "0197",
+  "status": "draft",
+  "kind_of_writing": "science, popular: a short text that argues a system grown by stages, not by plan, is untidy",
+  "kind": "place-sentence",
+  "sentences": 6,
+  "words": 105,
+  "joins": [
+    "the given sentence: a negative comparison, saying the system is not arranged the way one arranges a familiar, ordered thing; it opens the paragraph",
+    "a short line on its plain sense: you cannot place parts wherever you like",
+    "a line on how the system is built: haphazard, of many parts, each going its own way",
+    "a line on the force that shaped it: it does not plan; it keeps what once helped",
+    "a line with a denial: no planner made the parts work together",
+    "a closer: a comparison that sums up the point, of the same familiar kind as the given sentence's",
+    "the gaps: one before the first line, one after the line on how it is built, one after the denial, one at the close; the choices list them out of their order"
+  ],
+  "skills": [
+    "S-place-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-paragraph-unity",
+    "K-reference-words"
+  ],
+  "steps": [
+    "The given sentence says the system is not laid out the way one arranges a familiar, ordered thing.",
+    "The line after the first gap says you cannot place parts as you like: the plain sense of that comparison, which needs it just before.",
+    "So the sentence opens the paragraph; find the choice that names the first gap."
+  ],
+  "form": "four choices, each naming a gap",
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "right_answer": "the first gap: the sentence opens the paragraph, and the next line gives the plain sense of its comparison",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader sees the closing comparison is of the same familiar kind and lets the sentence follow it as a close; but it would come back to a point already made, and the second line would have nothing to answer",
+      "fault": "a close chosen by a shared theme, not by a link"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader takes the sentence as a sum of the haphazard build just before; but the gap cuts the account of the shaping force, and the second line is left with nothing to answer",
+      "fault": "breaks a run on another point"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader sees the gap just before the closing comparison and pairs two comparisons of one kind; it could almost go there, but then the second line has nothing to answer",
+      "fault": "a gap chosen by a shared theme, not by a link"
+    }
+  ]
+}
