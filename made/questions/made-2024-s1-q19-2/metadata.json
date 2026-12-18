@@ -11,16 +11,28 @@
   },
   "made": "written by AI",
   "note": "0208",
-  "status": "draft",
+  "status": "active",
   "review": [
     {
       "by": "agent",
       "note": "0208",
       "what": "made again from made-2024-s1-q19-1 (note 0204's doubted claim): stem, paragraph and three choices kept word for word; one wrong choice written again with no claim of the real world beyond its fault; places by made.ts; our own writing; no facts list yet",
       "on": "2026-12-18"
+    },
+    {
+      "by": "supervisor",
+      "note": "0213",
+      "what": "validated: fact list holds no doubted claim; blinds 22,23 agree and sure; the supervisor's read",
+      "on": "2026-12-18"
+    },
+    {
+      "by": "owner",
+      "note": "0143",
+      "what": "active: the owner's word, 18 Dec 2026, 1:22 pm: only our sets are shown",
+      "on": "2026-12-18"
     }
   ],
-  "version": 1,
+  "version": 3,
   "created": "2026-12-18",
   "updated": "2026-12-18",
   "facts": {

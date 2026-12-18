@@ -11,16 +11,28 @@
   },
   "made": "written by AI",
   "note": "0201",
-  "status": "draft",
+  "status": "active",
   "review": [
     {
       "by": "agent",
       "note": "0201",
       "what": "made from the brief alone, blind to the parent; our own writing; no facts list yet",
       "on": "2026-12-18"
+    },
+    {
+      "by": "supervisor",
+      "note": "0213",
+      "what": "validated: fact list holds no doubted claim; blinds 22,23 agree and sure; the supervisor's read",
+      "on": "2026-12-18"
+    },
+    {
+      "by": "owner",
+      "note": "0143",
+      "what": "active: the owner's word, 18 Dec 2026, 1:22 pm: only our sets are shown",
+      "on": "2026-12-18"
     }
   ],
-  "version": 1,
+  "version": 3,
   "created": "2026-12-18",
   "updated": "2026-12-18",
   "facts": {
