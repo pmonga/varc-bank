@@ -163,7 +163,7 @@ function writeOdd(root: string): void {
 export function writeSound(root: string): void {
   const paragraphs = MADE_PASSAGE.split("\n");
   json(join(root, "made", "passages", MADE_P, "passage.json"), {
-    id: MADE_P, family: PARENT_P, text: MADE_PASSAGE, paragraphs, word_count: MADE_PASSAGE.split(/\s+/).length, paragraph_count: paragraphs.length,
+    id: MADE_P, family: PARENT_P, source: "our own writing", text: MADE_PASSAGE, paragraphs, word_count: MADE_PASSAGE.split(/\s+/).length, paragraph_count: paragraphs.length,
     subject: "made-up: hill sheep", kind_of_writing: "made-up", run: [{ paragraphs: [1], what_it_does: "made-up" }, { paragraphs: [2], what_it_does: "made-up" }],
     tone: "made-up", questions: TIED.map(madeId), made: "written by AI", note: "0095", status: "draft", version: 1, created: "2099-01-02", updated: "2099-01-02",
   });

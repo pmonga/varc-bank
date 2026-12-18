@@ -232,6 +232,28 @@ describe("check-made: each fault", () => {
   });
 });
 
+describe("check-made: the kind of a made passage (note 0137)", () => {
+  it("passes a passage whose source is \"our own writing\" (kind 1)", () => {
+    const r = sound();
+    expect(get(pFile(r)).source).toBe("our own writing");
+    const res = checkMade(r);
+    expect(res.code, res.problems.join("\n")).toBe(0);
+  });
+  it("fails a passage with no source", () => { const r = sound(); edit(pFile(r), (p) => { delete p.source; }); fails(r, /source is not "our own writing".*kind 2 waits.*kind 3 is held/); });
+  it("fails a passage whose source is another string", () => { const r = sound(); edit(pFile(r), (p) => { p.source = "a cut from a published essay"; }); fails(r, /source is not "our own writing".*kind 2 waits.*kind 3 is held/); });
+  it("fails a passage whose source is an object, as a cut would carry", () => {
+    const r = sound();
+    edit(pFile(r), (p) => { p.source = { kind: 2, site: "made-up", author: "made-up", work: "made-up", year: 1900, licence: "made-up", cut: "made-up" }; });
+    fails(r, /source is not "our own writing".*kind 2 waits.*kind 3 is held/);
+  });
+  it("names no word of the source in its message", () => {
+    const r = sound();
+    edit(pFile(r), (p) => { p.source = "hidden made-up source"; });
+    const res = checkMade(r);
+    expect(res.problems.join("\n")).not.toMatch(/hidden/);
+  });
+});
+
 describe("check-made: the closeness to the parent (note 0099)", () => {
   it("measures likeness as 2 x LCS / the words of both, and the unit as the mean of each long sentence's best", () => {
     expect(lcs(["a", "b", "c", "d"], ["a", "c", "d", "x"])).toBe(3);
