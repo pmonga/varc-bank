@@ -25,6 +25,14 @@
  *   - Knowledge: `K-..` (or none)
  *   - Needs first: `M-..` (or none)
  *   - Share: <p>% (<n> of <total>)
+ *
+ * --check also reads checks/apply-idea-read.json (note 0094: the uses of S-apply-idea read against its line), in this form:
+ *
+ *   { "skill": "S-apply-idea", "read": [{ "id", "fits": "yes" | "no" | "not sure", "to": a skill id or null, "why": at most 25 words }],
+ *     "totals": { "read", "yes", "no", "not_sure", "to": { <skill>: n } } }
+ *
+ * It fails when a question that names S-apply-idea in any way is not in the list (the list may be absent only when none names it), when
+ * a question marked "no" still names it, or when an entry is not in shape (to is a skill of the list exactly when fits is "no").
  */
 import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -35,6 +43,8 @@ import { ALL_KINDS, KINDS } from "./records.js";
 
 export const COUNTS_FILE = join("study", "counts.json");
 export const MODULES_FILE = join("study", "modules.md");
+export const APPLY_IDEA_FILE = "checks/apply-idea-read.json";
+const APPLY_IDEA = "S-apply-idea";
 
 /** A share as a percent with one decimal. */
 export const share = (n: number, of: number): number => (of === 0 ? 0 : Math.round((n * 1000) / of) / 10);
@@ -164,13 +174,53 @@ export function counts(root: string) {
 export const countsText = (root: string): string => JSON.stringify(counts(root), null, 2) + "\n";
 export function writeCounts(root: string): void { writeFileSync(join(root, COUNTS_FILE), countsText(root)); }
 
+/** The check of checks/apply-idea-read.json against the records (note 0094); the problems found, none when it holds. */
+export function checkApplyIdeaRead(root: string): string[] {
+  const { records } = readRecords(root);
+  const lists = readLists(root);
+  const naming = records.filter((r) => r.any.skills.has(APPLY_IDEA)).map((r) => r.id);
+  const file = join(root, APPLY_IDEA_FILE);
+  if (!existsSync(file)) return naming.length ? [`${APPLY_IDEA_FILE} is not there, and ${naming.length} questions name ${APPLY_IDEA}`] : [];
+  let doc: any;
+  try { doc = JSON.parse(readFileSync(file, "utf8")); } catch { return [`${APPLY_IDEA_FILE} is not JSON`]; }
+  const read: any[] = Array.isArray(doc?.read) ? doc.read : [];
+  if (!Array.isArray(doc?.read)) return [`${APPLY_IDEA_FILE}: no list of what was read`];
+  const problems: string[] = [];
+  const byId = new Map(records.map((r) => [r.id, r]));
+  const seen = new Set<string>();
+  const to: Record<string, number> = {};
+  for (const e of read) {
+    const id = String(e?.id);
+    if (seen.has(id)) problems.push(`${id}: listed twice`);
+    seen.add(id);
+    const rec = byId.get(id);
+    if (!rec) problems.push(`${id}: not a question of the bank`);
+    if (!["yes", "no", "not sure"].includes(e?.fits)) problems.push(`${id}: fits is not "yes", "no" or "not sure"`);
+    if (e?.fits === "no") {
+      if (typeof e.to !== "string") problems.push(`${id}: marked "no" with no skill to move to`);
+      else if (!lists.skills.has(e.to) || e.to === APPLY_IDEA) problems.push(`${id}: to ${e.to} is not in study/skills.md`);
+      if (rec?.any.skills.has(APPLY_IDEA)) problems.push(`${id}: marked "no" in ${APPLY_IDEA_FILE} and still names ${APPLY_IDEA}`);
+    } else if (e?.to !== null) problems.push(`${id}: to is set, but fits is not "no"`);
+    if (typeof e?.to === "string") bump(to, e.to);
+    if (typeof e?.why !== "string" || !e.why.trim()) problems.push(`${id}: why is empty`);
+    else if (e.why.trim().split(/\s+/).length > 25) problems.push(`${id}: why is more than 25 words`);
+  }
+  for (const id of naming) if (!seen.has(id)) problems.push(`${id}: names ${APPLY_IDEA} and is not in ${APPLY_IDEA_FILE}`);
+  const want = { read: read.length, yes: read.filter((e) => e?.fits === "yes").length, no: read.filter((e) => e?.fits === "no").length,
+    not_sure: read.filter((e) => e?.fits === "not sure").length, to: sortObj(to) };
+  const got = doc?.totals ?? {};
+  if (JSON.stringify({ read: got.read, yes: got.yes, no: got.no, not_sure: got.not_sure, to: sortObj(got.to ?? {}) }) !== JSON.stringify(want))
+    problems.push(`${APPLY_IDEA_FILE}: totals are not the count of the entries`);
+  return problems;
+}
+
 /** The check of study/modules.md: every kind taught by a module, every skill of the list in a module, every module names a kind, and
  *  every module, kind, skill and knowledge entry named exists; the share on the page is the share by code; counts.json is current. */
 export function checkModules(root: string): { code: 0 | 1; problems: string[] } {
   const mods = readModules(root);
   if (!mods.present) return { code: 1, problems: ["study/modules.md is not there"] };
   const c = counts(root), lists = readLists(root);
-  const problems: string[] = [...mods.problems, ...c.problems];
+  const problems: string[] = [...mods.problems, ...c.problems, ...checkApplyIdeaRead(root)];
   const kindIds = new Set(Object.keys(c.kinds)), modIds = new Set<string>();
   for (const m of mods.modules) {
     if (modIds.has(m.id)) problems.push(`${m.id}: named twice`);
