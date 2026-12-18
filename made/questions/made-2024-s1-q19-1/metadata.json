@@ -22,5 +22,37 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0204",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "The metric system is in use in nearly every country.",
+        "mark": "true",
+        "why": "It is the official system almost everywhere; only a few countries have not adopted it fully.",
+        "done": "kept"
+      },
+      {
+        "claim": "The metric system was devised in France in the 1790s.",
+        "mark": "true",
+        "why": "It was worked out in revolutionary France; the metre and the kilogram were fixed in that decade.",
+        "done": "kept"
+      },
+      {
+        "claim": "Systems of measure are made by people, not given by nature, though widely used ones can seem natural.",
+        "mark": "true",
+        "why": "Units are fixed by convention (the metre was first set as a share of a meridian, by choice); the rest of the paragraph is the writer's argument, judged as such: it is a fair view.",
+        "done": "kept"
+      },
+      {
+        "claim": "Choice 1: the seeming naturalness of a system of measure is kept up to hide whose interests it serves.",
+        "mark": "not sure",
+        "why": "Stated as fact of real systems of measure; it is a contested reading, not a known fact, and the paragraph says nothing of interests, so this is not the passage turned round (note 0119). Not sure; it is in a choice the question turns on, so the text is left and the unit is to be made again.",
+        "done": "make again"
+      }
+    ]
+  }
 }
