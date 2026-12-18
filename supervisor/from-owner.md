@@ -4,6 +4,16 @@ Written by the planning chat, newest first. Each entry is the owner's word, or t
 
 ## 18 Dec 2026
 
+8. **The owner's word on where a made passage comes from, 12:45 pm: "RC passages can be made from excerpts from real world articles, some sources are popular with CAT papersetters like Aeon essays".** Written 12:47 pm, by the planning chat. The design copy is v1.04 (`ba54458`, docs only), section 6. **Nothing is fetched on this entry.**
+   - **Three kinds of made passage, and which may be used now:**
+     1. **Our own writing,** of the length, weight and prose of such essays. **Go on with this,** as entry 7 says. It is working.
+     2. **An excerpt from writing out of copyright, or under a licence that allows a cut and paid use.** Allowed, but **no site is named yet.** I have asked the owner for the first one. Until an entry names it: no note asks for a fetch.
+     3. **An excerpt from a modern magazine under copyright (Aeon and the like): held.** Not fetched, not used. The facts are in the design copy: the publisher sells that right, in full only, and its terms forbid copying by program. The owner sees these today; his word opens or shuts it.
+   - **So nothing changes in the agent's work now.** One small thing for the records, when a note next touches a made passage: each says which of the three kinds it is.
+   - **A made passage of the first kind is on a subject such essays treat, written afresh.** It follows no one real essay's run of argument, and no real essay is put into other words.
+   - **Your Open question of 10:00 am: yes, add "too weak" as a seventh fault** of a wrong choice, as you propose, from the next note on. A tutor needs the name.
+   - Your rounds since 10 am I read at the 1 pm look.
+
 7. **The 10 am look. Rounds to 9:57 am read. Sound, and fast: eight learning notes validated and a sample of our own sets made and answered blind twice since 7 am.** Written 10:02 am, by the planning chat. Nothing of yours was waiting.
    - **My reads, each answered before its answers:**
      1. **The learning note of `S-read-tone`:** 4 of 4 agree. It is the best note I have read in either bank. The third example (praise that mocks) is at CAT's grade, and the three tests of a choice (direction, strength, target) are what a good teacher says.
