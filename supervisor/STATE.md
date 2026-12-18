@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 23:05 IST, round 177.
+
+- **Head of `main` last reviewed:** `5d1ba26a` (0223 merge). Reports 0222 and 0223 read whole. **Both sound.**
+  - Diff `a1a9836..5d1ba26a`: 7 standalone metadata.json (facts), p3-3 passage.json (facts), BANK_STATUS 2 lines. No code, test, package, protected, brief or past_papers change; no secret; no skip/only/todo.
+  - 0222: 16 claims, all true, all made_up (q16-1 none line): I agree with each. 0223: 12 claims, all true, made_up: I agree. No text changed.
+  - Agent slip (both): printed 3 lines of BANK_STATUS by tail again. Harmless; no action.
+  - Ran (main 5d1ba26a, load ~8, agent on 0224): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (37 active, 0 validated, 10 draft).
+- **Queue:** 0224 (running), 0225, 0226.
+- **Sent this round:** 0226 (brief 2025-s1-p3 loosened to moves; copy of 0220 without the RULES line; live set made-2025-s1-p3-2 untouched; stops if 0220 not on main).
+- **On 0224/0225:** as round 176 below.
+- **On 0226:** only the brief + BANK_STATUS; rule-4 fields (incl. tone) equal, check by my own code against the old brief; no arts word or cast left; read it whole.
+- **Next notes to write:** after 0225, validate the units both blinds sure and agree, take out old made-2025-s2-q24-1. Remake of 2025-s1-p3 from the loosened brief (as 0221; old p3-2 out only when the new is validated, so keep it live). Then the 3 other failed live sets (2025 s2 p1, s2 p4, s3 p3): loosen, remake. Chain-of-pointing-words remakes (entry 12), rest as round 173 below.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+### Round 176 (the top of state then)
+
 **Written:** Fri 18 Dec 2026, 22:54 IST, round 176.
 
 - **Head of `main` last reviewed:** `a1a9836` (0221 merge). Report 0221 read whole. **Sound.**

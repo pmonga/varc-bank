@@ -1894,3 +1894,12 @@ One short entry for each round, newest last.
 - Decided: nothing.
 - Sent: 0224 (blind 24, draft sheet of 16), 0225 (blind 25 + readers-24-25).
 - Queue: 0222 (running), 0223, 0224, 0225.
+
+## Round 177 — Fri 18 Dec 2026, 23:00–23:05 IST
+
+- New: reports 0222, 0223; merges to `5d1ba26a`. Agent on 0224. No new owner entry (newest is 13).
+- **Merges reviewed: `63100dc5` (0222), `5d1ba26a` (0223). Sound.** Only facts lists (7 standalones, set p3-3) + BANK_STATUS lines. Claims read, all 28: true to my knowledge; agree. No text changed.
+- Ran on 5d1ba26a: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 files (37/0/10).
+- Decided: nothing.
+- Sent: 0226 (brief 2025-s1-p3 loosened to moves, first of the 4 failed live sets).
+- Queue: 0224 (running), 0225, 0226.
