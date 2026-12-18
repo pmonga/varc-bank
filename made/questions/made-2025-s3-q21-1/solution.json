@@ -1,0 +1,37 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Name each paragraph's chief idea",
+      "steps": [
+        "Name each paragraph's chief idea in a word or two: the drive, its costs, their excuse, where things stand now.",
+        "Find the set of four terms that names those ideas, in order.",
+        "Choose it."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "it starts on the first paragraph's chief idea, then fills the set with small details and a span of years, which carry none of the argument"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "only one term, the ledger of graves, carries a paragraph's chief idea; the others are passing points"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "it keeps the first two chief ideas, but takes the speaker of the third paragraph for its point, and ends on one passing cause of the slowing in place of the last paragraph's point that the fever has cooled"
+    }
+  ],
+  "check": "the four paragraphs carry their chief ideas in four phrases: a fever of summits, a ledger of graves, an arithmetic of glory, the fever has cooled; only the chosen set holds all four, in order; the others mix a key phrase or two with details",
+  "sure": "sure",
+  "doubt": null
+}

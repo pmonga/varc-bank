@@ -1,0 +1,38 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Find the one the passage does not give",
+      "steps": [
+        "Restate the stem: find the one choice the passage does not back.",
+        "Find the choice that compares the safety of small parties and great expeditions; the passage only says the small parties matter.",
+        "Choose it."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "this is supported: the last paragraph gives both the end of the great expeditions and the climbing that goes on"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "this is supported: the second paragraph says they served the newspapers far better than knowledge of the mountains"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "this is supported: the second paragraph counts the costs and the third asks whether the glory was worth its price"
+    }
+  ],
+  "check": "the last paragraph says the small parties matter as much as the famous ventures did and do nearly all the climbing; it says nothing of their safety, and the deaths are counted over the whole drive; each other line is said in the passage",
+  "sure": "sure",
+  "doubt": null
+}
