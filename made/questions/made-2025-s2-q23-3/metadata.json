@@ -21,5 +21,73 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0157",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "In medieval England a villein was an unfree peasant, so every villein was a peasant but not every peasant a villein.",
+        "mark": "true",
+        "why": "The standard account of the English manor: villeins were the unfree part of the peasantry; free peasants were peasants too.",
+        "done": "kept"
+      },
+      {
+        "claim": "The word peasant is the wider one and does not mark whether a man was bound or free.",
+        "mark": "true",
+        "why": "Peasant names a way of life on the land, not a legal status; it covers free and unfree alike.",
+        "done": "kept"
+      },
+      {
+        "claim": "A villein was bound in law to his lord's manor and its land.",
+        "mark": "true",
+        "why": "The textbook account of villeinage: the villein owed labour on the manor and could not leave it freely; some were bound to the lord's person, but the tie to the manor is the common case.",
+        "done": "kept"
+      },
+      {
+        "claim": "In the fourteenth century plague cut the number of people, and so of hands to work the land.",
+        "mark": "true",
+        "why": "The Black Death of 1348 and 1349, and later outbreaks, cut England's people by a third or more; the shortage of labour is well known.",
+        "done": "kept"
+      },
+      {
+        "claim": "After the plague, through the fourteenth and fifteenth centuries, the villein's bond slowly loosened.",
+        "mark": "true",
+        "why": "The common account: labour was short, lords had to bargain, labour service was turned into rent, and villein tenure gave way to copyhold, slowly.",
+        "done": "kept"
+      },
+      {
+        "claim": "By the end of the fifteenth century few villein bonds were left in England.",
+        "mark": "true",
+        "why": "Villeinage had largely died out by about 1500; only scattered cases lingered into the sixteenth century, which fits 'few'.",
+        "done": "kept"
+      },
+      {
+        "claim": "Lawyers and clerks of those centuries used the word villein for that legal status.",
+        "mark": "true",
+        "why": "Villein and villeinage are the terms of the common law and its law French books of the time; the status was a matter the courts ruled on.",
+        "done": "kept"
+      },
+      {
+        "claim": "Today's word villain, meaning a scoundrel, comes from the same word as villein and no longer carries the legal bond.",
+        "mark": "true",
+        "why": "Both come through French from Latin villanus; the modern sense is of a bad man, with no tie to land or lord.",
+        "done": "kept"
+      },
+      {
+        "claim": "A word of law can sink into a word of blame, and villein to villain is a case of it.",
+        "mark": "true",
+        "why": "A common example of a word's meaning worsening over time, given in books on the history of English words.",
+        "done": "kept"
+      },
+      {
+        "claim": "Other words for country people have gone the same way, a matter worth looking into.",
+        "mark": "true",
+        "why": "Given as a matter to look into, and fair: churl and boor are known cases of words for country people that became words of blame.",
+        "done": "kept"
+      }
+    ]
+  }
 }
