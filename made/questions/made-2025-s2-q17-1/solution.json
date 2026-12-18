@@ -1,0 +1,37 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "The finding, and both halves of the view it overturns",
+      "steps": [
+        "State the point: everyday writing has made a varied and rich stock of hands, as likely to improve as to spoil, and the scribes' old view is wrong in both its halves.",
+        "Find the choice that keeps the finding and both halves of the view it overturns.",
+        "Choose it."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "it takes the one comparison of business hands with the scribes' hands and makes it a rule for every hand ('always', 'any'), and it drops the scribes' view the paragraph argues against"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "it keeps the clash with the scribes, but only the half about enemies, not the half that lettering would thrive without ordinary writers; it drops the variety of hands, and 'no harm at all' blurs 'as likely to improve as to spoil'"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "it joins two separate findings: the earliest records speak of changes by ordinary writers, improving or spoiling as often as not; the business hands are set against the scribes' hands in another finding, where they kept more shapes alive, not where they were as likely to improve"
+    }
+  ],
+  "check": "the paragraph opens on the crowd of hands that ordinary writing has made, grants it was never meant and says it enriched the lettering, gives two findings (business hands kept more shapes alive than the scribes' set-aside hands; from the earliest days, a change was as likely to improve as to spoil), grants that not every change is worth the same, and closes that the scribes' view fails on both counts; the chosen summary keeps the variety, the even chance, and both halves of the view",
+  "sure": "sure",
+  "doubt": null
+}

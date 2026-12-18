@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s2-q17-1",
+  "answer_form": "choice",
+  "text": "Read the paragraph, then pick the summary of it that keeps its essence best.\nPicture a country where, for centuries, ordinary people have written by hand as their work required, each bending the letters a little: the result is a crowd of hands, no two towns writing quite alike. No clerk or shopkeeper meant to enrich the country's lettering, yet that is what their writing has done. The quick hands made for plain business, for ledgers and bills, have kept more letter shapes alive than the formal hands a guild of scribes once set aside to preserve them. Records from the country's earliest days tell the same story: a change an ordinary writer made to a letter was as likely to improve it as to spoil it. Not every change is worth the same. A shape that makes a letter quicker to write yet still clear gives more than one that blurs it into its neighbour. Still, the scribes' old view fails on both counts: ordinary writers are not the enemies of fine lettering, and it would not have thrived better without them.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The country's earliest records show that the quick hands made for ledgers and bills were as likely to improve the letters as the formal hands of the scribes."
+    },
+    {
+      "id": "2",
+      "text": "Hands made for plain business, such as those of ledgers and bills, always keep more letter shapes alive than any formal hand that is set aside to preserve them."
+    },
+    {
+      "id": "3",
+      "text": "Over the centuries ordinary writers have done the country's lettering no harm at all, so the scribes were wrong to look on them as its enemies."
+    },
+    {
+      "id": "4",
+      "text": "Everyday writing, as likely to improve a letter as to spoil it, has made the country's hands richly varied; ordinary writers are not fine lettering's enemies, nor would it thrive better without them."
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}
