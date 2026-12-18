@@ -53,7 +53,7 @@ const FORBIDDEN = /^(level|time|key)$|(^|_)(level|time)(_|$)/i;
 /** The fields that may be empty, by file and path, and when. */
 const MAY_BE_EMPTY: Record<string, (rec: any, all: Record<string, any>) => boolean> = {
   "question.json:choices": (_r, a) => a["question.json"]?.answer_form === "typed",
-  "question.json:sentences": (_r, a) => a["question.json"]?.answer_form === "choices",
+  "question.json:sentences": (_r, a) => a["question.json"]?.answer_form === "choice",
   "question.json:passage": () => true,
   "solution.json:doubt": (_r, a) => a["solution.json"]?.sure === "sure",
 };
@@ -203,11 +203,11 @@ function checkQuestion(root: string, id: string, listed: Set<string>, lists: { s
   }
 
   // 4. wrong choices and their traps
-  const ids: string[] = q.answer_form === "choices" ? (Array.isArray(q.choices) ? q.choices.map((x: any) => x?.id) : []) : (Array.isArray(q.sentences) ? q.sentences.map((x: any) => String(x?.number)) : []);
+  const ids: string[] = q.answer_form === "choice" ? (Array.isArray(q.choices) ? q.choices.map((x: any) => x?.id) : []) : (Array.isArray(q.sentences) ? q.sentences.map((x: any) => String(x?.number)) : []);
   const wrong: any[] = Array.isArray(s.wrong) ? s.wrong : [], traps: any[] = Array.isArray(c.traps) ? c.traps : [];
   const parentWrong = new Set((Array.isArray(parent.s?.wrong) ? parent.s.wrong : []).map((x: any) => String(x?.choice)));
   const wrongIds = wrong.map((x) => String(x?.choice));
-  if (q.answer_form === "choices" || parent.m?.kind === "odd-one-out") {
+  if (q.answer_form === "choice" || parent.m?.kind === "odd-one-out") {
     const expected = ids.filter((x) => x !== String(s.answer)).sort();
     if (JSON.stringify([...wrongIds].sort()) !== JSON.stringify(expected)) problems.push(`${at}: the wrong lines are not one for each choice but the answer`);
   } else if (wrong.length < parentWrong.size) problems.push(`${at}: fewer wrong orders (${wrong.length}) than its parent's (${parentWrong.size})`);
@@ -230,7 +230,7 @@ function checkQuestion(root: string, id: string, listed: Set<string>, lists: { s
 
   // 7. the answer, and its place by made.ts
   if (ids.length < 2 || ids.length > 9) problems.push(`${at}: ${ids.length} choices or sentences, so no place can be checked`);
-  else if (q.answer_form === "choices") {
+  else if (q.answer_form === "choice") {
     if (!ids.includes(String(s.answer))) problems.push(`${at}: the answer is not one of its choices`);
     const places = placesOf(id, ids.length);
     if (String(s.answer) !== String(places[0])) problems.push(`${at}: the right choice is not in the place made.ts gives`);
@@ -256,7 +256,7 @@ function checkQuestion(root: string, id: string, listed: Set<string>, lists: { s
   for (const f of FILES) for (const x of strings(rec[f])) runs += shingles(words(x)).filter((y) => forbidden.has(y)).length;
   if (runs) problems.push(`${at}: holds eight words in a row of a past passage or question, a learning note or a kept key page (${runs} runs)`);
 
-  return { problems, rec, parent, rightLongest: q.answer_form === "choices" && longestIsRight(q, s.answer) };
+  return { problems, rec, parent, rightLongest: q.answer_form === "choice" && longestIsRight(q, s.answer) };
 }
 
 /** Every made unit. */

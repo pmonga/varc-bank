@@ -32,7 +32,7 @@ function parent(root: string, id: string, kind: string, passage: string | null, 
   const n = id.slice(-2), dir = join(root, "questions", "2099-slot1", `q${n}`);
   const q = typed
     ? { id, answer_form: "typed", text: PARENT_ORDER_TEXT, choices: [], sentences: [1, 2, 3, 4].map((x) => ({ number: x, text: "made-up sentence" })), passage }
-    : { id, answer_form: "choices", text: passage ? "Made-up parent question?" : PARENT_SUMMARY_TEXT, choices: ["1", "2", "3", "4"].map((x) => ({ id: x, text: `made-up choice ${x}` })), sentences: [], passage };
+    : { id, answer_form: "choice", text: passage ? "Made-up parent question?" : PARENT_SUMMARY_TEXT, choices: ["1", "2", "3", "4"].map((x) => ({ id: x, text: `made-up choice ${x}` })), sentences: [], passage };
   const wrong = typed ? [{ choice: "2134", why_wrong: "made-up" }, { choice: "1243", why_wrong: "made-up" }] : ["2", "3", "4"].map((x) => ({ choice: x, why_wrong: "made-up" }));
   json(join(dir, "question.json"), q);
   json(join(dir, "solution.json"), { answer: typed ? "1234" : "1", ways: [{ name: "made-up way", steps: ["one", "two", "three"], skills: SKILLS, knowledge: KNOW }], wrong, check: "made-up", sure: "sure", doubt: null });
@@ -77,7 +77,7 @@ function writeQuestion(root: string, parentId: string, kind: string, passage: st
   const choices = TEXTS.map((t, i) => ({ id: String(places[i]), text: t })).sort((a, b) => Number(a.id) - Number(b.id));
   const answer = String(places[0]);
   const wrongIds = [1, 2, 3].map((i) => String(places[i]));
-  json(join(dir, "question.json"), { id, answer_form: "choices", text, choices, sentences: [], passage });
+  json(join(dir, "question.json"), { id, answer_form: "choice", text, choices, sentences: [], passage });
   json(join(dir, "solution.json"), {
     answer, ways: [{ name: "made-up way", steps: ["first", "second", "third"], skills: SKILLS, knowledge: KNOW }],
     wrong: wrongIds.map((c) => ({ choice: c, why_wrong: `made-up line for choice ${c}` })), check: "made-up check", sure: "sure", doubt: null,
