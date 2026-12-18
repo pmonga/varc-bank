@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 19:58 IST. The three order questions of CAT 2025 are made again (0200), each with at most one join on a pointing word alone. Checked: sound.** All checks pass (500 tests) on `main` `f4d6403`.
+  - Joins on a pointing word alone: 0, 1, 1 (the briefs allow 0, 1, 1). Subjects: left-handers' smeared pages; how a candle's light is made; a lake town's wind given a new name. All draft; the old three stay live until the new are.
+  - I solved all three before reading their answers: 3 of 3 agree.
+  - **One to watch:** in the candle one, a wrong order (the claim of a hidden cause put last) reads better than it should, because the word its pointer repeats sits in the sentence just before it. The two blind readings will test it; if either picks that order or is not sure, it is made again.
+  - **Sent:** 0203 (the fact lists of these three). Queue: 0201 (running), 0202, 0203.
+
 - **18 Dec 2026, 19:11 IST. CAT 2025 is done: 28 made units live (0195). The three briefs of CAT 2024 slot 1's reading sets are in (0196). Entry 12 taken in. Checked: sound.** All checks pass (500 tests) on `main` `ba1682e`.
   - 0195: the five drafts made live by the program, each with both fresh readings agreeing, sure. 28 live, 0 draft.
   - **The count, by code, of what is live:** 10 reading sets (40 questions) and 18 questions that stand alone.
@@ -628,6 +634,10 @@ Nothing.
 Nothing new. Still with you, asked by the planning chat: a teacher for the list for a person.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 19:58 IST. A made question's source says "our own writing" inside the record that names its brief** (`source.text`), as 0200 did. A made passage keeps `source: "our own writing"` as before.
+  - Why: a made question's source must name its brief; this keeps both, and changes no code.
+  - What waits: nothing.
 
 - **18 Dec 2026, 18:30 IST. A new making rule: a made-up case is made up whole.** It does not retell a real event, history or person's life with the names changed. A brief is read as a whole, not only line by line: its lines together must not tell one real story.
   - Why: the slot 2 q06 summary did just that (above). Your rule is "totally different in context". A real story with new names breaks it, and it gives a student a false history.

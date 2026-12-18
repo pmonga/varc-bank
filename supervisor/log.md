@@ -1713,3 +1713,11 @@ One short entry for each round, newest last.
 - **Sent 0202** (fact lists of the three 2024 s1 sets; copy of 0162 with 0192's real-story rule; stops if 0199 not on main or a list exists).
 - Decided nothing. for-owner: nothing new.
 - Queue: 0200 (running), 0201, 0202.
+
+## Round 157 — Fri 18 Dec 2026, 19:56–20:00 IST
+
+- New: report 0200. Agent on 0201.
+- **Merge reviewed: `f4d6403` (0200). Sound.** 12 new files + BANK_STATUS line; nothing else touched. Solved the 3 order questions first: 3/3 agree with records. Pointer-alone joins 0/1/1 as briefs allow. q24-2's trap 2134 is stronger than it should be ("That glow" echoes sentence 3); left to the blind readings: made again if either reader gives it or is not sure.
+- Ran on f4d6403: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0.
+- Decided, the owner's to overrule: a made question's `source` keeps the brief object with `text: "our own writing"`.
+- Sent 0203 (fact lists of q19-5, q24-2, q06-2). Queue: 0201 (running), 0202, 0203.

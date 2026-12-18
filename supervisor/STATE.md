@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 20:00 IST, round 157.
+
+- **Head of `main` last reviewed:** `f4d6403` (0200 merge). Report 0200 read whole. **Sound.**
+  - Diff `5682c1b..f4d6403`: 12 new files (3 order questions x 4, draft, no facts) + BANK_STATUS 1 line. No code, test, package, protected, brief, old made unit or past_papers change; no secret; invented names only.
+  - Solved all 3 before their answers: 3/3 agree (q19-5, q24-2, q06-2). Joins by pointer alone 0/1/1 (briefs 0/1/1), checked myself.
+  - **Watch q24-2 (candle):** the trap 2134 (claim last) is stronger than it should be: "That glow" echoes "glow" in sentence 3, so it can seem to point there; the solution's mark ("sits far from the light it names") is weak; the "as it seems ... unseen relay" set-up is the real mark. **When its blind readings come: if either gives 2134 or is not sure, it is made again** (e.g. sentence 3 not saying "glow"). Do not tell the blind note.
+  - Ran (main f4d6403, load ~4, agent on 0201): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0.
+- **Decided this round (owner's to overrule, in for-owner):** made question `source` = object naming its brief + `text: "our own writing"` (0200's form).
+- **0200's other note:** q24-2's trap orders are the same digits as the parent's (2143, 2134). Allowed; nothing to do.
+- **Queue:** 0201 (running), 0202, 0203 (sent this round: fact lists of q19-5, q24-2, q06-2; shape units s3-q14-1, s2-q23-3; old order units forbidden).
+- **On 0201, 0202:** as rounds 154/156 below.
+- **On 0203:** check only 3 metadata.json facts (+ text where rule 6 allows) + BANK_STATUS; each `made_up` said; general claims judged (ink drying/quick-dry pens and left-hand smear; candle chemistry: wax vapour burns, soot glows, CO2 + water; how a wind's name takes); rule 7 answers.
+- **Next notes to write:** fact lists for 0201's seven; blinds x2 for 0199/0200/0201 units; validate/active (and take out old order units q19-4, q24-1, q06-1 when new are active). `docs/For_the_reader.md` note (entry 10; not urgent). Learning notes for skills with none (entry 10.3). Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small; mountain years (`made-2025-s3-p4-1`). Then CAT 2024 slot 2 briefs.
+- **Finding (round 156, not in a note):** a brief whose kind_of_writing fixes a field kind leaves the made passage near the parent's world (2024-s1-p3 -> demography).
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 19:46 IST, round 156.
 
 - **Head of `main` last reviewed:** `5682c1b` (0199 merge). Report 0199 read whole. **Sound.**
