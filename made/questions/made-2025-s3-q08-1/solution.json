@@ -1,0 +1,38 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "Two pushes away, one pull toward, at a fair price",
+      "steps": [
+        "List the parts: away from sameness, away from the carbon, toward a home shaped to one's own idea, at no steep price.",
+        "Find the choice that keeps all four.",
+        "Strike the one that keeps only the shaping and the low cost, and the ones that stretch the claim to every builder or twist what causes the carbon.",
+        "Choose the one that stands."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "it keeps only the shaping and the low cost, and makes cheapness the aim; it drops both wishes to get away, from the sameness of block houses and from the carbon of cement"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the paragraph speaks of a careful builder of taste, not of every self-builder, and it calls the block houses cheap; this makes them the dear option and earth a duty"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the paragraph lays the carbon on how cement is made, not on what block houses cost, which it calls cheap; and it drops the wish for a home shaped to one's own idea and the escape from sameness"
+    }
+  ],
+  "check": "the paragraph names the return to earth walls as the meeting point of three wishes, gives each (away from the sameness of block houses, away from the carbon of cement, toward a home shaped to one's own idea at little cost), and closes that for the builder of taste who wants out of both and will not pay for a one-off design, earth is the middle path; the chosen summary keeps both pushes away and the pull toward a fitted home at a fair price; its 'may' only softens the opener's 'answers', and does not change the point",
+  "sure": "sure",
+  "doubt": null
+}
