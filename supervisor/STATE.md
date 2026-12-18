@@ -1,6 +1,23 @@
 # The supervisor's state
 
-**Written:** Fri 18 Dec 2026, 16:55 IST, round 137.
+**Written:** Fri 18 Dec 2026, 16:59 IST, round 138.
+
+- **Head of `main` last reviewed:** `02afb75` (0171 merge). Report read whole. **Sound.**
+  - Diff `ec839b6..02afb75`: blind-15.json (own commit `6e48e81`, alone, first; one more commit `c409940` changes one `why` of question 4 only, to clear an eight-word run the compare refused; no answer or sure changed, checked by diff), compare-15.json (4/4 agree, 0 not sure), readers-14-15.json (4/4 all agree and sure), BANK_STATUS 1 line. No code, test, package, protected, past_papers, made/ change; no secret; no skip/only/todo.
+  - My own answer first, then the record: q10-2, q12-2, q13-2: 3/3 agree, each sure (q11-2 read round 136). So all 4 of p2-2 read by me.
+  - Ran (main 02afb75, load ~2.6, agent on 0172): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 units (20 active, 0 validated, 1 draft).
+- **Queue:** 0172 (running since ~16:52 IST), 0173, 0174 (sent this round).
+- **On 0172:** units made-2025-s1-q10-1 (summary) and s1-q17-1 (odd one out) from briefs with parent_close. Check: only 8 unit files + BANK_STATUS; check-made 0; my own 5-word search vs parent; read both, answer first; report's rule-4 line (mark that settles the parent's close) must hold in the text; right-longest count.
+- **On 0173:** fact lists of s1-q10-1, s1-q17-1 (fresh session; copy of 0163). Only the two metadata.json + BANK_STATUS; read every claim; no make-again or say which.
+- **On 0174 (sent):** p2-2 validated then active (copy of 0169, one set). Expect 5 files (1 passage.json, 4 metadata.json) + BANK_STATUS; review note 0174 blinds 14,15; owner entry "0143" by program; after: 21 active, 0 validated, draft = the 2 of 0172; --dry no change; s1-q10-1, s1-q17-1 untouched.
+- **Next notes to write:** blinds 16/17 + readers for s1-q10-1, s1-q17-1 after 0173 (sheet must hold only those 2 items, after 0174); then their validate/active; then briefs+units for s2-q05/q06/q22, s3-q06/q14, a paper at a time; then count by kind and skill when CAT 2025 done; then CAT 2024. Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 137:**
+
 
 - **Head of `main` last reviewed:** `ec839b6` (0170 merge; 0169 merge `b928d04`). Both reports read whole. **Both sound.**
   - Diff `a146263..ec839b6`: 0169: 3 passage.json + 17 metadata.json (status, version, updated, 2 review entries each: supervisor 0169, owner 0143) + BANK_STATUS. By code no other line in made/ changed. 0170: blind-14.json (own commit `22a4d00`, alone, first), compare-14.json (4/4 agree, all sure), BANK_STATUS. No code, test, package, protected, past_papers change; no secret; no skip/only/todo.

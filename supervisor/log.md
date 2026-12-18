@@ -1512,3 +1512,13 @@ One short entry for each round, newest last.
 - **Sent 0173** (fact lists of s1-q10-1 and s1-q17-1, fresh session; stops if 0172 not on main).
 - Decided nothing. for-owner: nothing new.
 - Queue: 0171 (running), 0172, 0173.
+
+## Round 138, Fri 18 Dec 2026, 16:57–16:59 IST
+
+- New: 0171's report (read whole); merged `02afb75`. No new owner entry.
+- **Reviewed `ec839b6..02afb75` (0171).** blind-15 (alone, first; a second commit changed one `why` only, to clear an eight-word run; no answer or sure changed, by diff), compare-15 (4/4 agree), readers-14-15 (4/4 all agree and sure). One BANK_STATUS line. No code, test, made, protected or past_papers change; no secret.
+- Read as a teacher, my answer first: q10-2, q12-2, q13-2 of set p2-2. 3/3 agree, each sure.
+- Ran in my copy (main `02afb75`, load ~2.6): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 units.
+- **Sent 0174** (set made-2025-s3-p2-2 validated and made active).
+- Decided nothing. for-owner: nothing new.
+- Queue: 0172 (running), 0173, 0174.
