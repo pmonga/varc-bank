@@ -8,6 +8,14 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 16:20 IST. Slot 3's fact lists are in (0162, 0163). Checked: sound.** All checks pass (495 tests) on `main` `550ce81`.
+  - 0162, the four sets: 39 claims, 38 true, 1 not sure. 0163, the four standing alone: 25 claims, all true. I read every claim: I agree. No text changed (checked by code).
+  - The one not sure: in the wine-scheme set, a wrong choice says one way of tasting is the one "most often" set against counting faults. Nobody can stand behind "most often". So the set is made again (0167).
+  - **Your watch point found one in the same set:** its summary question's answer leaves out what the last paragraph plainly concludes. The best of four, not a whole summary. The remake writes that answer again so it carries the conclusion.
+  - 0164 (blind reading 12 of the 21 draft questions) is merged: 21 agree, none not sure. Its report is not in yet; I read it next round.
+  - **Sent:** 0166 (blind reading 13, and 12 and 13 side by side); 0167 (the wine-scheme set made again).
+  - Queue: 0165 (your parent rule), 0166, 0167.
+
 - **18 Dec 2026, 16:20 IST. Your entry 11 (4:01 pm) taken in. The note "judge a summary" is validated (0161). Checked: sound.** All checks pass (495 tests) on `main` `8904e62`.
   - 0161: a fresh session answered the note's 4 items blind: 4 of 4 agree, all sure. The same 4 answers as mine. 11 notes, 44 items, all agree.
   - **0165 sent (your loosened parent rule):** any validated past question may be a parent, sure or not; one on the person list still may not. A brief of a "not sure" parent must say what made it close (a new field, checked by code), and the made unit still needs two sure blind readings. Check, its tests and `made/RULES.md` only; the two slot 1 briefs already there get the field. The units it lets in come paper by paper after.
@@ -555,6 +563,10 @@ Nothing.
 Nothing new. Still with you, asked by the planning chat: a teacher for the list for a person.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 16:20 IST. The wine-scheme set of slot 3 is made again, not mended: passage kept word for word; one wrong choice loses "most often"; the summary question's answer is written again to carry the passage's conclusion.** From 0162's fact list and my own read.
+  - Why: the rule says a draft unit with a doubted line is made again; and your watch point asks the right choice to carry what a passage says in so many words.
+  - What waits: its fact list and two blind readings, after 0167.
 
 - **18 Dec 2026, 14:58 IST. A wrong choice that acts the wrong way (it weakens when the question asks what strengthens) keeps the fault name "twist or reversal". No eighth fault.** The agent asked (0153).
   - Why: the list's "twist or reversal of what is said" already covers it, and a tutor needs few names, not more.

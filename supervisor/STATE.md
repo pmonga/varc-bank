@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 16:21 IST, round 133.
+
+- **Head of `main` last reviewed:** `9f778c0` (0163 merge); 0162 (`8904e62`) and 0163 reports read whole. **Both sound.** `main` is now `550ce81` (0164 merged: 21 items, 21 agree, 0 not sure by its subject; **its report not in yet: review 0164 next round**).
+  - Diff `9e0b5b7..9f778c0`: 4 passage.json + 4 metadata.json (facts only; by code ~/scratch-varc/r133/nofacts.sh every other key the same) + 2 BANK_STATUS lines. No code, test, protected, past_papers change; no secret.
+  - Read all 64 claims (39 sets + 25 alone): I agree with every mark. Agree with the agent's two choices left off (s3-q03-1 ch2 writer's own division; s3-q04-1 ch3 its fault is the claim).
+  - Ran (main 550ce81, load ~4, agent between notes): types 0; npm test 495 pass; check-made 0 (21 units, 23 briefs); check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+  - Watch point found: s3-q11-1 (summary) right choice omits the last paragraph's stated conclusion (condition unspoken; scheme only an instrument). Put into 0167.
+- **Queue:** 0165 (parent rule), 0166 (blind 13 + readers-12-13; stops if 0164 not on main), 0167 (s3-p2-1 made again as p2-2; passage word for word; q10 ch3 drops "most often"; q11 answer carries the close; q12/q13 word for word; stops if readers-12-13 not on main).
+- **On 0164 when its report is in:** only blind-12, compare-12, BANK_STATUS. Read the why of p2-1's q11 too (did the blind miss the close?).
+- **On 0165:** as round 132 below.
+- **On 0166:** only blind-13, compare-13, readers-12-13, BANK_STATUS. Count units with record+12+13 agree, both sure. p2-1 cannot validate (make again) and goes in 0167.
+- **On 0167:** by code passage text identical; q12/q13 identical but places; q10 only ch3 words; q11 answer new carrying the close; longest-right rule; check-made 0 with no make-again listed. Read q11-2 myself, answer first.
+- **Next notes to write:** fact list of p2-2 (copy of 0162 for one set); validate/active (copy of 0155) for the units record+12+13 agree both sure (q23-3, s3-p1/p3/p4, q07/q08/q09/q15) after 0166 is read; blinds 14/15 for p2-2 after its facts; briefs+units for standalones 0165 lets in, a paper at a time; then CAT 2024. Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** s3-p2-1 made again with the q11 mend (for-owner, Decided for you, 16:20).
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 132:**
+
 **Written:** Fri 18 Dec 2026, 16:21 IST, round 132.
 
 - **Head of `main` last reviewed:** `9e0b5b7` (0161 merge). 0161 report read whole. **Sound.** `main` is now `8904e62` (0162 merged; **its report not in yet: review 0162 next round**).

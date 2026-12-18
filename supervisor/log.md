@@ -1463,3 +1463,14 @@ One short entry for each round, newest last.
 - Noted: 0162 marks one claim of s3-p2-1 "make again"; remake note after its report is read.
 - Decided nothing. for-owner: Taken in 16:20.
 - Queue: 0163, 0164, 0165.
+
+## Round 133, Fri 18 Dec 2026, 16:16–16:21 IST
+
+- New: 0162's and 0163's reports (read whole); merged `8904e62`, `9f778c0`. 0164 merged `550ce81`, report not in yet. No new owner entry.
+- **Reviewed `9e0b5b7..9f778c0` (0162, 0163).** Facts only in 8 made files (checked by code: every other key unchanged), two BANK_STATUS lines. No code, test, protected or past_papers change; no secret.
+- My read: all 64 claims; I agree with every mark, and with the two choices left off. One claim not sure (s3-p2-1, q10 choice 3), marked make again.
+- Watch point of entry 11 found: s3-q11-1's answer leaves out the passage's stated conclusion.
+- Ran in my copy (main `550ce81`, load ~4): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Sent 0166** (blind 13 and readings 12-13 side by side) and **0167** (s3-p2-1 made again as p2-2).
+- Decided (the owner's to overrule): the remake's shape, with q11's answer written again. for-owner: Taken in and Decided, 16:20.
+- Queue: 0165, 0166, 0167.
