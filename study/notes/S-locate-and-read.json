@@ -1,8 +1,8 @@
 {
-  "status": "a proposal, until the planning chat decides it",
+  "status": "draft",
   "skill": "S-locate-and-read",
-  "note": "0089",
-  "shape": "One file, its pieces in the order of rule 2, so a message can show one at a time. The same five steps in every example and in the try, so she meets one routine three times over. Each wrong line names its fault by one of the six names of K-choice-faults (too strong; outside the text; part for the whole; twist or reversal; half right; true but not what is asked), which the check holds to. The try keeps its answer, steps and wrong lines in kept_apart. Proposed beyond rule 2: each usual mistake points (shown_in) to the choices of the examples that show it, so a tutor can turn from a mistake to a case; and each example and the try say their subject, so a tutor can tell the passages apart.",
+  "note": "0092",
+  "shape": "Decided by the planning chat, 18 Dec 2026: the shape of 0089 (idea, know, two or three examples, mistakes, try; each wrong choice with a line and one of the six faults; the try's answer, steps and wrong lines in kept_apart; shown_in; a subject for each passage) with its four changes: the last example at CAT's grade with one close wrong choice, named as the close one in its line, and the try no easier; a usual mistake may be a misread question; the right choice the longest in at most one item; the last passage in the kind of prose CAT uses. Rewritten from 0089: examples 1 and 2 keep their passages and questions with new choices; example 3 and the try are new. The same five steps in every example and in the try. What I would still change: shown_in names a place in words (\"example N, choice C\"); a pair of fields would be easier for a reader of the bank.",
   "pieces": [
     {
       "kind": "idea",
@@ -36,15 +36,15 @@
       "choices": [
         {
           "id": "1",
-          "text": "They spend the morning sorting the parcels and planning their routes."
+          "text": "They spend the morning sorting the parcels and planning each of the day's routes on the map in their shed."
         },
         {
           "id": "2",
-          "text": "Ice lies on the steps through the early morning, and by noon the sun has reached the lanes and melted it."
+          "text": "By noon the sun has melted the ice that forms on the steps overnight."
         },
         {
           "id": "3",
-          "text": "Fewer parcels are sent in winter, so a shorter day is enough."
+          "text": "Fewer parcels are sent in winter, so a shorter day is enough for the work."
         },
         {
           "id": "4",
@@ -57,7 +57,7 @@
         "Go to the lines. The second paragraph, where winter and noon are named.",
         "Read around them. The sentence before says the work is harder in winter; the sentence after says how they make up for the shorter day.",
         "Say the answer in your own words, before the choices. The steps are icy in the morning; by noon the sun has melted the ice.",
-        "Test each choice against the lines, and strike each wrong one by its fault. Choice 2 says just that. Choice 1 turns the order round; choice 3 is never said; choice 4 is true but answers another question."
+        "Test each choice against the lines, and strike each wrong one by its fault. Choice 2 says just that. Choice 1 turns the order of the day round; choice 3 is never said; choice 4 is true but answers another question."
       ],
       "wrong": [
         {
@@ -86,7 +86,7 @@
       "choices": [
         {
           "id": "1",
-          "text": "So that less of the water rises into the air."
+          "text": "So that less of the water rises into the air while it stands in the sun."
         },
         {
           "id": "2",
@@ -94,11 +94,11 @@
         },
         {
           "id": "3",
-          "text": "So that the water, spread thinner at each step, grows salty more quickly."
+          "text": "So that a thinner layer of water turns salty faster."
         },
         {
           "id": "4",
-          "text": "So that the whole chain can make its salt within a single day."
+          "text": "So that the whole chain, from the first pan to the last, makes its salt within a single day."
         }
       ],
       "answer": "3",
@@ -130,57 +130,57 @@
     {
       "kind": "example",
       "order": 3,
-      "subject": "libraries ending late fines",
-      "passage": "For most of the last century, public libraries charged a small fine for every day a book came back late. The sums were tiny, but librarians defended them as a lesson in keeping promises. Lately a number of city libraries have dropped the fines altogether, and their records make an odd case against the old lesson.\nWhen the fines ended, the share of books returned late barely moved. What changed was who came through the doors. Families who had stayed away for years, often because a child owed a few coins and was ashamed to come back, began borrowing again. One library found that most of the cards it had blocked for unpaid fines belonged to readers under twelve.\nSupporters of the fines have a fair point: a library that asks for nothing may find its shelves thinning. Yet the records do not show this happening. Books still come back, if not always on time, and the staff hours once spent collecting coins now go to reading groups. The fine, it seems, taught less about promises than about who was welcome.",
-      "question": "In the second paragraph, what does the author present as the main change that followed the end of the fines?",
+      "subject": "video review of referees' calls",
+      "passage": "Few reforms in sport have been greeted as warmly as the video review. Its champions argue, with some justice, that a match ought not to turn on an error that millions of viewers can see at once and the referee alone cannot. Yet the enthusiasm rests on a premise that deserves scrutiny: that every decision is a fact waiting to be recovered, and that a camera recovers it better than an eye.\nMany rulings are nothing of the kind. Whether a challenge was reckless, or a handball deliberate, is a judgment about intent and degree, and slowing the footage down does not settle it; it distorts it. A collision that lasts a fraction of a second, replayed frame by frame, acquires a deliberateness it never had, so that ordinary clumsiness begins to look like malice. The machine, in short, does not abolish interpretation; it moves it to a booth and feeds it pictures that no player on the field ever saw.\nNone of this is an argument for scrapping review. Offside, which is a matter of where bodies stood at one instant, suits the camera well. The error lies in treating every contested moment as though it were offside.",
+      "question": "According to the passage, why is slowed footage a poor guide to whether a challenge was reckless?",
       "choices": [
         {
           "id": "1",
-          "text": "Readers who had long stayed away, many of them children, began to borrow again."
+          "text": "Seen frame by frame, a reckless challenge comes to look like mere clumsiness, and so goes unpunished."
         },
         {
           "id": "2",
-          "text": "Books came back on time far more often than before."
+          "text": "The camera in the booth often catches a collision from a worse angle than the referee had on the field."
         },
         {
           "id": "3",
-          "text": "Most of the blocked cards turned out to belong to readers under twelve."
+          "text": "The officials in the booth judge too deliberately, and take longer over each call than a match can spare."
         },
         {
           "id": "4",
-          "text": "Readers learned at last to keep their promises to the library."
+          "text": "Slowed down, a collision of a fraction of a second takes on a look of intent it never had."
         }
       ],
-      "answer": "1",
+      "answer": "4",
       "steps": [
-        "Read the stem. It asks for what the author presents as the main change, and points to the second paragraph.",
-        "Go to the lines. The second paragraph, whole: it is short.",
-        "Read around them. Its second sentence names the change outright (who came through the doors); the sentences after it say who these people were and why they had stayed away.",
-        "Say the answer in your own words, before the choices. People who had kept away, often for a child's small debt, came back.",
-        "Test each choice against the lines, and strike each wrong one by its fault. Choice 1 says this. Choice 2 reverses the first sentence; choice 3 is a detail of the paragraph, not the change; choice 4 borrows the word promises from the first paragraph, where the author sets that lesson aside."
+        "Read the stem. It asks for a reason the author gives (why), about one thing only: slowed footage as a guide to recklessness. It does not ask whether review is good or bad as a whole.",
+        "Go to the lines. The second paragraph, where reckless challenges and slowed footage are named.",
+        "Read around them. The sentence after says what the slowing does: a brief collision, replayed frame by frame, gains a deliberateness it never had, and clumsiness looks like malice.",
+        "Say the answer in your own words, before the choices. Slowing a quick collision makes it look meant, when it was not.",
+        "Test each choice against the lines, and strike each wrong one by its fault. Choice 4 says this. Choice 1 runs the change the wrong way; choice 2 brings in camera angles, never named; choice 3 takes the word deliberate from the collision and pins it on the officials."
       ],
       "wrong": [
         {
-          "choice": "2",
-          "why": "The paragraph opens by saying the share of late books barely moved; the choice says the reverse.",
+          "choice": "1",
+          "why": "The close one: it uses the lines' own pair, clumsiness and recklessness, but runs the change backwards. The lines say clumsiness comes to look like malice, not that recklessness comes to look like clumsiness.",
           "fault": "twist or reversal"
         },
         {
-          "choice": "3",
-          "why": "This is stated, but it is a finding about the cards blocked under the fines, given to explain who had stayed away; it is not the change itself.",
-          "fault": "true but not what is asked"
+          "choice": "2",
+          "why": "The passage never speaks of the camera's angle, nor compares it with the referee's view.",
+          "fault": "outside the text"
         },
         {
-          "choice": "4",
-          "why": "Promises come from the first paragraph, as the old defence of fines; nothing says readers learned this, and the last line says the fine taught less about promises than about who was welcome.",
-          "fault": "outside the text"
+          "choice": "3",
+          "why": "It borrows deliberate from the lines, where the replay lends the collision a look of deliberateness, and moves it to the officials' way of working. The lines say nothing of how long a review takes.",
+          "fault": "twist or reversal"
         }
       ]
     },
     {
       "kind": "mistakes",
       "read": {
-        "rule": "Every question whose first way uses S-locate-and-read (241), sorted by id; every twentieth read, from the first: their css.json traps and solution.json wrong-choice lines only.",
+        "rule": "Every question whose first way uses S-locate-and-read (241), sorted by id; every twentieth read, from the first: their css.json traps and solution.json wrong-choice lines only. The same 13 as note 0089.",
         "ids": [
           "2017-s1-q02",
           "2017-s2-q13",
@@ -214,7 +214,7 @@
           "shown_in": [
             "example 1, choice 3",
             "example 2, choice 2",
-            "the try"
+            "example 3, choice 2"
           ]
         },
         {
@@ -229,7 +229,7 @@
             "2025-s3-q22"
           ],
           "shown_in": [
-            "example 3, choice 4"
+            "example 3, choice 3"
           ]
         },
         {
@@ -245,8 +245,7 @@
           ],
           "shown_in": [
             "example 1, choice 4",
-            "example 3, choice 3",
-            "the try"
+            "the try, choice 4"
           ]
         },
         {
@@ -263,8 +262,8 @@
           "shown_in": [
             "example 1, choice 1",
             "example 2, choice 1",
-            "example 3, choice 2",
-            "the try"
+            "example 3, choice 1",
+            "the try, choice 3"
           ]
         },
         {
@@ -280,64 +279,68 @@
           ]
         },
         {
-          "mistake": "Under a turned stem (all EXCEPT, or which cannot be said), striking a choice because it sounds odd, not because the lines fail to support it. Turn the stem first (S-untangle-stem, K-negative-stems), then go to the lines for each choice.",
-          "fault": null,
-          "seen_in": 2,
+          "mistake": "Reading the stem loosely: missing a word that turns it (not, EXCEPT) or narrows it (the main difficulty, why the author mentions a thing), so the choice taken answers another question. Read the whole stem first; under a turned stem, turn it first (S-untangle-stem, K-negative-stems).",
+          "fault": "misread question",
+          "seen_in": 4,
           "ids": [
+            "2017-s1-q02",
             "2017-s2-q13",
-            "2022-s1-q04"
+            "2022-s1-q04",
+            "2023-s3-q02"
           ],
-          "shown_in": []
+          "shown_in": [
+            "example 3"
+          ]
         }
       ]
     },
     {
       "kind": "try",
-      "subject": "lichens and city air",
-      "passage": "Walk through an old city park and look closely at the bark of the trees. The pale crusts and small leafy tufts growing there are lichens, each a partnership between a fungus and a tiny green partner that makes food from light. Lichens have no roots. They take in water, and everything dissolved in it, straight from rain and mist across their whole surface.\nThis habit makes them useful to people who study the air. A lichen cannot shut out what falls on it, so when the air carries much sulphur from burning coal, the most sensitive kinds sicken and vanish first. Hardier crusts may survive where the leafy and bushy kinds are gone. By noting which kinds grow on the trees of a street, a careful observer can draw a rough map of how clean its air has been over several years.\nSuch a map is slow and cheap. It will not tell you what the air held yesterday, as a machine can, but it records the long average that a single day's reading may miss.",
-      "question": "According to the passage, why can the lichens on a street's trees show how clean its air has been?",
+      "subject": "the index at the back of a book",
+      "passage": "We tend to regard the index at the back of a serious book as clerical work, a list compiled by someone who need not have understood the argument. The assumption is understandable, since an index looks mechanical: names, topics and page numbers in alphabetical order. It is nonetheless mistaken. Every entry is a small decision about what the book is about, and those decisions are anything but neutral.\nConsider an author who discusses a disputed treaty in three places, each time obliquely. A program that harvests every word will list the treaty wherever its name appears, and miss the long passage in which it is weighed without being named. A human indexer who has grasped the argument will gather all three, and perhaps add a cross-reference to the rival treaty the author is quietly comparing it with. The second index is shorter than the first and far more useful, because it records concepts rather than strings of letters.\nThis is why publishers who replace indexers with software save less than they imagine. The cost reappears, unrecorded, in the hours readers spend hunting for what the book plainly contains.",
+      "question": "According to the passage, why is the index made by an indexer who has grasped the argument more useful than the one the program makes?",
       "choices": [
         {
           "id": "1",
-          "text": "They grow fastest where the air holds the most sulphur."
+          "text": "It brings together every place a subject is discussed, even where the subject is never named."
         },
         {
           "id": "2",
-          "text": "Each lichen is a partnership between a fungus and a green partner."
+          "text": "It is shorter, so a reader can run an eye down it more quickly than down a longer list."
         },
         {
           "id": "3",
-          "text": "A machine costs too much for most streets to use."
+          "text": "It keeps to the exact strings of letters on the page, where a program would guess at concepts."
         },
         {
           "id": "4",
-          "text": "They cannot keep out what falls on them, so the more sensitive kinds die off where the air is dirty."
+          "text": "Publishers who replace indexers with software save less money than they imagine."
         }
       ],
       "kept_apart": {
-        "answer": "4",
+        "answer": "1",
         "steps": [
-          "Read the stem. It asks for a reason (why), and points to what the lichens show about the air.",
-          "Go to the lines. The second paragraph, which opens on their use to people who study the air.",
-          "Read around them. The sentence before it says they take in what rain and mist bring across their whole surface; the paragraph then says the sensitive kinds vanish first where there is much sulphur.",
-          "Say the answer in your own words, before the choices. They cannot shut out what is in the air, so which kinds survive tells how dirty it has been.",
-          "Test each choice against the lines, and strike each wrong one by its fault. Choice 4 says this. Choice 1 reverses it; choice 2 is true but answers another question; choice 3 is never said."
+          "Read the stem. It asks for a reason (why), and points to the two indexes: the indexer's and the program's.",
+          "Go to the lines. The second paragraph, which sets the program's index beside the indexer's.",
+          "Read around them. Its last sentence gives the reason outright, with because: the indexer's index records concepts rather than strings of letters; the sentences before show it gathering all three places, the unnamed one too.",
+          "Say the answer in your own words, before the choices. The indexer finds a subject wherever it is discussed, named or not.",
+          "Test each choice against the lines, and strike each wrong one by its fault. Choice 1 says this. Choice 2 keeps the shortness but gives it as the reason; choice 3 turns the two indexes round; choice 4 is said, but answers another question."
         ],
         "wrong": [
           {
-            "choice": "1",
-            "why": "Where there is much sulphur the sensitive kinds sicken and vanish; the choice says the reverse.",
-            "fault": "twist or reversal"
-          },
-          {
             "choice": "2",
-            "why": "This is stated in the first paragraph, but it says what a lichen is, not why it can show the state of the air.",
-            "fault": "true but not what is asked"
+            "why": "The close one: the passage does say the indexer's index is shorter, but it gives the reason it is more useful as the concepts it records, not its length.",
+            "fault": "half right"
           },
           {
             "choice": "3",
-            "why": "The passage calls the lichen map cheap, but says nothing about what a machine costs.",
-            "fault": "outside the text"
+            "why": "The passage says the reverse: it is the program that follows strings of letters, and the indexer who records concepts.",
+            "fault": "twist or reversal"
+          },
+          {
+            "choice": "4",
+            "why": "This is stated in the last paragraph, but it is about what publishers save, not why one index is more useful than the other.",
+            "fault": "true but not what is asked"
           }
         ]
       }
