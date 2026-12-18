@@ -1,0 +1,350 @@
+{
+  "status": "draft",
+  "skill": "S-read-tone",
+  "note": "0106",
+  "shape": "Decided by the planning chat, 18 Dec 2026: the shape of 0089 (idea, know, two or three examples, mistakes, try; each wrong choice with a line and one of the six faults; the try's answer, steps and wrong lines in kept_apart; shown_in; a subject for each passage) with its four changes: the last example at CAT's grade with one close wrong choice, named as the close one in its line, and the try no easier; a usual mistake may be a misread question; the right choice the longest in at most one item; the last passage in the kind of prose CAT uses. Its routine, the same steps in the same order in every example and in the try: find what the stem asks the attitude towards (the whole subject, one view, one person, or one claim); mark the loaded words, images and turns aimed at that target, each as for, against or mixed, and say if one is meant the other way round; say the stance in a few words of one's own, with its strength (mild, firm, strong), before reading a choice; test each choice for its direction, its strength and its target; take the choice that fits all three. The items hold an attitude towards X stem (example 1, example 3 and the try), a tone of the passage stem (example 2), and readings that turn on words meant the other way round (example 2, example 3 and the try). A wrong choice right in direction but too strong is in example 1, example 2 and the try; one that names the writer's feeling about another target in the passage is in example 1, example 3 and the try. In the faults of K-choice-faults, a wrong direction is a twist or reversal, a wrong strength is too strong, a wrong target is true but not what is asked, and a pair of words with one that fails is half right. What I would still change: the six faults have no name for a reading that is too weak (a firm stance called balanced or indifferent); the past papers show it once, and a later note could give it one.",
+  "pieces": [
+    {
+      "kind": "idea",
+      "lines": [
+        "A tone question asks how the writer feels, and always about something: the whole subject, one view, one person or one claim.",
+        "First find that target; a writer can admire one thing in a passage and mock another.",
+        "Then read the loaded words, images and turns aimed at it, for or against, and watch for one meant the other way round: praise that mocks, a question that answers itself.",
+        "Say the stance in your own few words, with its strength, before you read a choice.",
+        "Hold each choice to three tests: its direction, its strength, its target. The right one passes all three, and a near miss usually fails one that you can point to in the passage."
+      ]
+    },
+    {
+      "kind": "know",
+      "entries": [
+        {
+          "id": "K-tone-words",
+          "for_this": "These are the names a choice uses for a stance, and each carries a direction and a strength: 'appreciative' is for and mild, 'reverent' is for and strong; 'sceptical' is against and mild, 'scathing' against and strong; 'wry' and 'amused' are light, 'contemptuous' is heavy. A choice is often a pair of words, such as guarded admiration or amused scepticism: both words must fit. One word that fits does not carry the other."
+        },
+        {
+          "id": "K-context-clues",
+          "for_this": "A word's tone, like its sense, comes from what is around it. Praise followed by a turn that undoes it ('if so, their care has a curious way of...') is meant the other way round; a fine word set beside a plain failure is mock praise. Read the sentence after a loaded word before you decide which way it leans."
+        },
+        {
+          "id": "K-choice-faults",
+          "for_this": "Here the faults are the ways a tone choice misses. Twist or reversal: the wrong direction, often from praise that mocks read straight. Too strong: right direction, more heat than the words carry. True but not what is asked: a feeling the writer does have, but about another target. Half right: a pair of words of which one fails. Outside the text: a feeling no line shows."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 1,
+      "subject": "the humble pencil",
+      "passage": "Of all the tools on my desk, the one I would give up last is the pencil. It asks for nothing. It needs no charging, no signal and no update, and it does not dry up because its cap was left off overnight. When it grows blunt, a few turns of a sharpener make it new, and it goes on working until it is too short to hold.\nIt is also a forgiving tool. A pencil line can be rubbed out, which makes it the friend of anyone who is still thinking: the draft, the sum not yet checked, the sketch that may need a second try. Ink commits you; a pencil lets you change your mind.\nI do not claim it is the right tool for everything. A signature belongs in ink, and no one would want a contract that could be quietly altered. I confess, too, some impatience with the gadgets sold as its replacement, pens of glass and plastic that must be paired and charged before they will make a mark. But for the slow work of finding out what one thinks, nothing I have used is as patient, as cheap or as ready.",
+      "question": "The author's attitude towards the pencil is best described as",
+      "choices": [
+        {
+          "id": "1",
+          "text": "grudging respect, given only because nothing better has yet been made"
+        },
+        {
+          "id": "2",
+          "text": "reverence, as for a tool that is right for every task"
+        },
+        {
+          "id": "3",
+          "text": "warm appreciation"
+        },
+        {
+          "id": "4",
+          "text": "mild impatience"
+        }
+      ],
+      "answer": "3",
+      "steps": [
+        "Find what the stem asks the attitude towards: the whole subject, one view, one person, or one claim. Here one thing, the pencil; not the gadgets sold to replace it, which the passage also names.",
+        "Mark the loaded words, images and turns aimed at that target; say for each whether it leans for, against or mixed, and whether one is meant the other way round. 'The one I would give up last', 'asks for nothing', 'forgiving', 'the friend of anyone who is still thinking', 'patient': all for. 'I do not claim it is the right tool for everything': a limit, which keeps the praise from going too far. None is meant the other way round.",
+        "Say the stance in a few words of your own, with its strength (mild, firm, strong), before reading a choice: a firm, warm liking, with a limit set to it.",
+        "Choice 1: test its direction, its strength and its target. 'Respect' points the right way, but 'grudging' does not: the praise is given freely, and the writer would give the pencil up last of all. One word of the pair fails.",
+        "Choice 2: test its direction, its strength and its target. Right in direction, but too strong: the third paragraph says in so many words that the pencil is not the right tool for everything.",
+        "Choice 3: test its direction, its strength and its target. For, warm but not worshipful, and aimed at the pencil. It passes all three.",
+        "Choice 4: test its direction, its strength and its target. The writer does confess impatience, but with the gadgets sold as the pencil's replacement. The feeling is real; its target is not the one the stem asks about.",
+        "Take the choice that fits all three. Choice 3. Choice 4 is the trap of the wrong target: a feeling in the passage, aimed at something else."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "Respect fits, grudging does not: the writer praises the pencil freely and would give it up last of all. One word of the pair fails, so the pair fails.",
+          "fault": "half right"
+        },
+        {
+          "choice": "2",
+          "why": "Right in direction, but stronger than the words: the third paragraph says the pencil is not the right tool for everything, and names a signature as a job for ink.",
+          "fault": "too strong"
+        },
+        {
+          "choice": "4",
+          "why": "The impatience in the passage is aimed at the gadgets sold as the pencil's replacement, not at the pencil the stem asks about.",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 2,
+      "subject": "needless warnings printed on goods",
+      "passage": "Somewhere along the way, the things we buy began to speak to us as if we were very young. My cup of takeaway coffee reminds me that its contents are hot, which is, after all, why I bought it. A packet of peanuts warns that it may contain nuts. I half expect the iron in the cupboard to ask me, any day now, not to press my shirt while I am wearing it, and I like to picture the meeting at which that sentence would be agreed.\nNone of this does much harm, and I would not want every warning gone. The leaflet folded into a box of pills, with its doses and its cautions, is worth having, and I read it to the end. But a warning is worth something only while it is rare enough to be heard. Print one on every lid and packet and the eye learns to slide past them all, the useful with the absurd.\nPerhaps the makers mean only to be careful. If so, their care has a curious way of treating every customer as the least sensible person they can imagine.",
+      "question": "The tone of the passage is best described as",
+      "choices": [
+        {
+          "id": "1",
+          "text": "wry and gently mocking"
+        },
+        {
+          "id": "2",
+          "text": "angry, and contemptuous of the firms that make what we buy"
+        },
+        {
+          "id": "3",
+          "text": "admiring of the care that makers take over their customers' safety"
+        },
+        {
+          "id": "4",
+          "text": "anxious about the harm that hot drinks and nuts can do"
+        }
+      ],
+      "answer": "1",
+      "steps": [
+        "Find what the stem asks the attitude towards: the whole subject, one view, one person, or one claim. Here the tone of the whole passage: how the writer speaks of needless warnings from first line to last. Not whether the writer is right about them, and not the feeling of one sentence alone.",
+        "Mark the loaded words, images and turns aimed at that target; say for each whether it leans for, against or mixed, and whether one is meant the other way round. 'As if we were very young', 'which is, after all, why I bought it', the meeting the writer likes to picture: against, and light, a joke. 'None of this does much harm': it keeps the heat low. 'The useful with the absurd': against. The last two sentences are meant the other way round: 'perhaps the makers mean only to be careful' grants a care that the next sentence turns into a slight.",
+        "Say the stance in a few words of your own, with its strength (mild, firm, strong), before reading a choice: amused, mildly mocking, never angry.",
+        "Choice 1: test its direction, its strength and its target. Against, light, and true of the whole passage, from the coffee cup to the last line. It passes all three.",
+        "Choice 2: test its direction, its strength and its target. Right in direction, but far too strong: the writer says none of this does much harm, and grants that the makers may mean only to be careful.",
+        "Choice 3: test its direction, its strength and its target. It reads the last two sentences straight. The care is granted only to be turned: it treats every customer as the least sensible person the makers can imagine. Wrong way round.",
+        "Choice 4: test its direction, its strength and its target. No line shows fear of hot coffee or nuts; the writer laughs at being warned of them.",
+        "Take the choice that fits all three. Choice 1. The trap is choice 3, which a reader takes who reads 'their care' as praise."
+      ],
+      "wrong": [
+        {
+          "choice": "2",
+          "why": "Right in direction, but more heat than the words carry: the writer says none of this does much harm, keeps the warnings on pills, and grants that the makers may mean only to be careful.",
+          "fault": "too strong"
+        },
+        {
+          "choice": "3",
+          "why": "The care is granted only to be turned in the next sentence, which says it treats every customer as the least sensible person imaginable. The choice reads mock praise as praise.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "4",
+          "why": "No line shows any fear of hot drinks or nuts; the writer laughs at being warned of them.",
+          "fault": "outside the text"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 3,
+      "subject": "company mission statements",
+      "passage": "There is a literary form of our time that receives too little critical attention: the mission statement of a company. Its achievement deserves to be described with precision. To compose a paragraph that pledges a firm to excellence, integrity, innovation and the customer, all at once, without pledging it to anything a customer could hold it to, is a feat of construction comparable to a bridge that carries no traffic and so can never be said to fail. Every word is chosen for its power to please and its inability to bind. 'We strive', such a paragraph begins, and the reader knows at once that nothing will be promised that striving could fail to deliver.\nOne might suppose that these statements are harmless, a kind of ornamental verse hung in the lobby. I am less sure. A sentence that cannot be broken teaches those who repeat it that words need not mean anything, and that lesson does not stay in the lobby.\nSet beside it the kind of notice one finds in the window of a small repair shop: ready in two days, or no charge. Its author may never have heard of a mission. But it is a promise; it can be broken; and for that reason it is worth a great deal more.",
+      "question": "The author's attitude towards company mission statements is best described as",
+      "choices": [
+        {
+          "id": "1",
+          "text": "sincere admiration for the skill of those who write them"
+        },
+        {
+          "id": "2",
+          "text": "amused tolerance of a harmless piece of decoration"
+        },
+        {
+          "id": "3",
+          "text": "warm respect for words that bind the one who writes them"
+        },
+        {
+          "id": "4",
+          "text": "disapproval, dressed as praise"
+        }
+      ],
+      "answer": "4",
+      "steps": [
+        "Find what the stem asks the attitude towards: the whole subject, one view, one person, or one claim. Here the mission statements themselves; not the notice of the repair shop, which the last paragraph sets beside them.",
+        "Mark the loaded words, images and turns aimed at that target; say for each whether it leans for, against or mixed, and whether one is meant the other way round. 'Achievement', 'feat of construction', 'deserves to be described with precision': praise on the surface, meant the other way round, for the feat is to promise nothing. The bridge that carries no traffic: against, an image of something built to be useless. 'Its power to please and its inability to bind': against. 'I am less sure' turns from harmless to harmful: against, and firm. 'Worth a great deal more' is said of the notice, so the statements are worth less.",
+        "Say the stance in a few words of your own, with its strength (mild, firm, strong), before reading a choice: firm disapproval, spoken as mock praise.",
+        "Choice 1: test its direction, its strength and its target. It takes the praise of the first paragraph at its word. The feat praised is a paragraph that binds the firm to nothing, and the second paragraph calls the habit harmful. Wrong way round.",
+        "Choice 2: test its direction, its strength and its target. 'Amused' fits the light, mocking surface of the first paragraph, and this is what makes the choice close. But 'tolerance' leans for, and 'harmless' is the very view the writer raises in order to doubt it: 'I am less sure'. It fails on direction.",
+        "Choice 3: test its direction, its strength and its target. The writer does feel warm respect, for the shop's notice, a promise that can be broken. That is another target; the stem asks about the mission statements.",
+        "Choice 4: test its direction, its strength and its target. Against, firm, aimed at the statements, and it names the mock praise the first paragraph is built of. It passes all three.",
+        "Take the choice that fits all three. Choice 4. Choice 2 is the close one: half of its pair fits the tone of the surface, and the turn at 'I am less sure' is what rules it out."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "It reads the praise straight. The feat praised is a paragraph that pledges the firm to nothing, and the second paragraph says the habit it teaches is harmful.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "2",
+          "why": "The close one: 'amused' fits the mocking surface of the first paragraph, but 'tolerance of a harmless' thing fails on direction. The writer raises the view that the statements are harmless only to doubt it ('I am less sure') and says the lesson they teach spreads.",
+          "fault": "half right"
+        },
+        {
+          "choice": "3",
+          "why": "The warm respect in the passage is for the repair shop's notice, a promise that can be broken; the stem asks about the mission statements, which bind no one.",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "kind": "mistakes",
+      "read": {
+        "rule": "Every question whose first way uses S-read-tone (12 on main at the start of note 0106, as study/counts.json has it), sorted by id, all read: their css.json traps and solution.json wrong-choice lines only. Two wrong lines fit no mistake here: one reads a writer who plainly takes a side as balanced (too weak; the six faults have no name for it), and one calls a question asked for effect an analysis.",
+        "ids": [
+          "2017-s1-q02",
+          "2017-s1-q06",
+          "2017-s2-q17",
+          "2018-s1-q14",
+          "2018-s1-q17",
+          "2018-s1-q30",
+          "2020-s2-q17",
+          "2023-s2-q20",
+          "2024-s1-q16",
+          "2024-s3-q11",
+          "2024-s3-q13",
+          "2024-s3-q24"
+        ]
+      },
+      "items": [
+        {
+          "mistake": "Getting the direction wrong: keeping praise the writer does not give, or the reverse of the writer's wish, most often because mockery, mock praise, a joke or a question asked for effect was read straight.",
+          "fault": "twist or reversal",
+          "seen_in": 8,
+          "ids": [
+            "2018-s1-q14",
+            "2018-s1-q17",
+            "2018-s1-q30",
+            "2023-s2-q20",
+            "2024-s1-q16",
+            "2024-s3-q11",
+            "2024-s3-q13",
+            "2024-s3-q24"
+          ],
+          "shown_in": [
+            "example 2, choice 3",
+            "example 3, choice 1",
+            "the try, choice 4"
+          ]
+        },
+        {
+          "mistake": "Keeping a feeling or a reason that no line of the passage shows: a motive, a cause, a fear or a forecast the writer never gives.",
+          "fault": "outside the text",
+          "seen_in": 8,
+          "ids": [
+            "2017-s1-q02",
+            "2017-s1-q06",
+            "2017-s2-q17",
+            "2018-s1-q14",
+            "2018-s1-q17",
+            "2023-s2-q20",
+            "2024-s1-q16",
+            "2024-s3-q13"
+          ],
+          "shown_in": [
+            "example 2, choice 4"
+          ]
+        },
+        {
+          "mistake": "Answering about the wrong target: the writer's feeling about something else in the passage, the plain content of a line instead of why it is there or how it is meant, or the subject of another paragraph.",
+          "fault": "true but not what is asked",
+          "seen_in": 6,
+          "ids": [
+            "2017-s1-q02",
+            "2017-s1-q06",
+            "2017-s2-q17",
+            "2018-s1-q14",
+            "2020-s2-q17",
+            "2024-s3-q13"
+          ],
+          "shown_in": [
+            "example 1, choice 4",
+            "example 3, choice 3",
+            "the try, choice 3"
+          ]
+        },
+        {
+          "mistake": "Keeping a label stronger than the writing: calling a writer who argues a case and offers a remedy alarmist.",
+          "fault": "too strong",
+          "seen_in": 1,
+          "ids": [
+            "2024-s3-q24"
+          ],
+          "shown_in": [
+            "example 1, choice 2",
+            "example 2, choice 2",
+            "the try, choice 1"
+          ]
+        },
+        {
+          "mistake": "Reading a tone stem as asking whether the writer is right: keeping a word that judges the view (a verdict on a forecast) instead of one that names how the writer speaks.",
+          "fault": "misread question",
+          "seen_in": 1,
+          "ids": [
+            "2024-s3-q24"
+          ],
+          "shown_in": [
+            "example 2"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "subject": "cooks who never measure",
+      "passage": "Every kitchen seems to have its scorner of scales. Recipes, this cook will tell you, are for people who do not really cook; a true cook works by feel, a pinch of this and a handful of that, until the dish is right. It is a fine speech, and I have heard it many times, usually just before a cake that did not rise.\nI have some sympathy with the speech. A recipe can be followed so closely that the cook stops tasting, and a soup made only by the numbers may come out exactly as written and still want salt. Weighing does not teach anyone to cook. On that point the scorner is right.\nBut the feel the scorner boasts of was not given at birth. It was learned, over years, by making the same dish again and again, which is to say by following a recipe, only one kept in the head instead of on a card. What is called instinct is memory that has forgotten where it came from. So I keep my scales, and use them more for cakes than for soup; and when the speech about the heart of cooking begins, I listen to it with a straight face and a measuring spoon close at hand.",
+      "question": "The author's attitude towards cooks who refuse to measure is best described as",
+      "choices": [
+        {
+          "id": "1",
+          "text": "scathing contempt for their vanity"
+        },
+        {
+          "id": "2",
+          "text": "amused scepticism"
+        },
+        {
+          "id": "3",
+          "text": "qualified approval"
+        },
+        {
+          "id": "4",
+          "text": "admiration for a gift that no recipe can teach"
+        }
+      ],
+      "kept_apart": {
+        "answer": "2",
+        "steps": [
+          "Find what the stem asks the attitude towards: the whole subject, one view, one person, or one claim. Here one kind of person: the cooks who scorn scales. Not recipes and scales, about which the writer feels something else.",
+          "Mark the loaded words, images and turns aimed at that target; say for each whether it leans for, against or mixed, and whether one is meant the other way round. 'A fine speech' is meant the other way round: the next words set it just before a cake that did not rise. 'I have some sympathy' and 'on that point the scorner is right': for, a real concession. 'Was not given at birth', 'memory that has forgotten where it came from': against the claim of instinct. 'A straight face and a measuring spoon close at hand': light, a joke kept hidden.",
+          "Say the stance in a few words of your own, with its strength (mild, firm, strong), before reading a choice: the writer doubts their claim and smiles at it, with some sympathy; mild, not hostile.",
+          "Choice 1: test its direction, its strength and its target. Right in direction, but far too strong: the writer grants the scorner a point and has some sympathy with the speech.",
+          "Choice 2: test its direction, its strength and its target. Amused: the cake that did not rise, the straight face. Sceptical: the claim of instinct doubted, since the feel was learned. Both words fit, and they are aimed at the cooks. It passes all three.",
+          "Choice 3: test its direction, its strength and its target. The writer's qualified approval is for recipes and scales: kept, and used more for cakes than for soup, though weighing does not teach anyone to cook. That is another target. Of the cooks themselves, the writer grants one point of their speech and doubts its main claim; that is not approval.",
+          "Choice 4: test its direction, its strength and its target. It takes 'a fine speech' and 'the heart of cooking' at their word. The third paragraph says the feel was learned, by making the same dish again and again, which a gift no recipe can teach is not. Wrong way round.",
+          "Take the choice that fits all three. Choice 2. Choice 3 names a stance the passage does hold, about the wrong target."
+        ],
+        "wrong": [
+          {
+            "choice": "1",
+            "why": "Right in direction, but more heat than the words carry: the writer has some sympathy with the speech and grants that the scorner is right on one point.",
+            "fault": "too strong"
+          },
+          {
+            "choice": "3",
+            "why": "The writer's qualified approval is for recipes and scales, kept and used more for cakes than for soup; the stem asks about the cooks who refuse them, whose main claim the writer doubts.",
+            "fault": "true but not what is asked"
+          },
+          {
+            "choice": "4",
+            "why": "It reads 'a fine speech' straight. The third paragraph says the feel was learned by making the same dish again and again, not given at birth: the writer doubts the gift this choice admires.",
+            "fault": "twist or reversal"
+          }
+        ]
+      }
+    }
+  ]
+}
