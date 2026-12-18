@@ -58,5 +58,85 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0223",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Hospitals, like hotels, care how a bed is made and how quiet a corridor is kept.",
+        "mark": "true",
+        "why": "Bed-making and quiet wards are long-standing concerns of hospital nursing and housekeeping; the hotel that taught them is made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "Fresh air from an open window has long been urged in nursing as good for the sick.",
+        "mark": "true",
+        "why": "The text gives it only as a nurse's suggestion; airing the sickroom is an old teaching of nursing, so the suggestion is a fair one to put.",
+        "done": "kept"
+      },
+      {
+        "claim": "A plain soap can clean as well as a costlier or finer one.",
+        "mark": "true",
+        "why": "Soap cleans by the same action whatever its price or scent; the home's soap is made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "Spare rooms let by families may offer a shared table and a key left out for the guest instead of a front desk.",
+        "mark": "true",
+        "why": "Shared meals and self check-in with a left key are common in rooms let in private homes.",
+        "done": "kept"
+      },
+      {
+        "claim": "A small guest house can be run by its owner without a ranked staff under them.",
+        "mark": "true",
+        "why": "Many small guest houses are owner-run with little or no staff; the one in the text is made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "Large hotels have long run with a staff ordered in ranks.",
+        "mark": "true",
+        "why": "The ranked staff of the grand hotel (managers, heads of department, staff under them) is well known; the city's hotels are made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "'Front of house' is the hotel trade's name for the work done in sight of the guest.",
+        "mark": "true",
+        "why": "A standard term in hotels and restaurants for guest-facing work and staff.",
+        "done": "kept"
+      },
+      {
+        "claim": "Hotels may offer a turn-down of the bed in the evening.",
+        "mark": "true",
+        "why": "Evening turn-down service is a common practice of better hotels.",
+        "done": "kept"
+      },
+      {
+        "claim": "Good service, in the trade's own view, lies in meeting a guest's wants before they are asked.",
+        "mark": "true",
+        "why": "Given as the trade's ideal; anticipating needs is a widely stated ideal of hospitality.",
+        "done": "kept"
+      },
+      {
+        "claim": "People often choose against their own better judgment, from habit or by copying those near them.",
+        "mark": "true",
+        "why": "Given as the doubt of those outside the trade; habit and imitation in choice are well attested in the study of how people decide.",
+        "done": "kept"
+      },
+      {
+        "claim": "Hotels' booking and review systems now carry guests' ratings and complaints straight to managers.",
+        "mark": "true",
+        "why": "Online booking and review platforms do pass guest ratings and complaints to hotel managers; the city's screens are made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "Staff who meet guests face to face can notice wants that a written rating does not catch.",
+        "mark": "true",
+        "why": "The writer's argument, given as such; a fair and widely held view of front-line staff, here set in the made-up city.",
+        "done": "kept"
+      }
+    ]
+  }
 }
