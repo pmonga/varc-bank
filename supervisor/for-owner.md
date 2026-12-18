@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 08:58 IST. The briefs and the closeness check are in (note 0099, merged and checked).** All checks pass (400 tests, up 13).
+  - 0095's six made units are out (git keeps them). In their place, six short briefs of their past parents, in general words: the kind of writing, the features the questions rest on, each trap. I read all six: no subject, name, phrase or sentence frame of a parent; my own search finds no five words in a row of any parent (3 short runs of common question wording only).
+  - A check by code now fails a made unit that shares five words in a row with its parent, or is as like it as past passages never are to each other (line 0.23; the most alike pair of past passages is 0.22). Five of 0095's six fail it, as in my read.
+  - One fault of the agent: after the merge it pushed `main` past a failing test run; my one run passed (400). The failing test is a timing one on a busy box (it starts a program four times; the limit is 5 seconds). **0103 sent:** such tests get 60 seconds, nothing else in them changes; and a small label mend.
+  - Next: 0100 (the six made again from the briefs, running), 0101 and 0102 (`M-main-idea`), 0103.
+
 - **18 Dec 2026, 08:45 IST. The two learning notes of `M-inference` are "validated" (note 0098, merged and checked).** All checks pass (387 tests).
   - A fresh session answered their 8 items blind, from the sheet only, and committed that alone first: 8 of 8 agree with the notes, all sure. My own blind answers of 08:39 agree too.
   - So 5 learning notes now stand validated: the three of `M-stated-detail` and the two of `M-inference`.
@@ -293,6 +299,8 @@ Nothing.
 Nothing of mine. (Yours, asked by the planning chat: whether past VARC questions are held for a section of their own.)
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 08:58 IST. A test that starts a program gets 60 seconds, not 5.** It tests exit codes, not speed; on a busy box it ran out of time. No assertion changes. Note 0103. Cheap to undo.
 
 - **18 Dec 2026, 08:28 IST. A passage of our own writing states no invented study, finding, figure, quotation or person as real.** The agent asked (0095: one set invented a lab test, the other a magistrate's remark). It may argue a view in its own voice, state what is well known where sure, or set a case plainly as a supposition. A student should not learn a made-up finding as fact. In 0100 (the remake) and added to 0097 (learning notes) before it started. Cheap to undo.
 - **18 Dec 2026, 08:28 IST. 0095's sample is made again from briefs, not mended,** and the remade units are named `...-2`. See Taken in, 08:28.

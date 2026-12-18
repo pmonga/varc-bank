@@ -962,3 +962,16 @@ One short entry for each round, newest last.
 - No note sent: queue holds four.
 - for-owner: Taken in 08:45.
 - Queue: 0099 (running), 0100, 0101, 0102.
+
+## Round 86 — Fri 18 Dec 2026, 08:55–08:59 IST
+
+- New: the report on 0099 (merge `f5aceb7`, 0095's six out, six briefs, the closeness check). Read whole. No new owner entry. Agent on 0100 since 08:51 IST.
+- **Merge reviewed: `f5aceb7`. Sound.** Diff from `1e1b468`: the six units removed in their own commit, 6 briefs, `check-made.ts`, its test and made-up bank, BANK_STATUS. No package, protected, `past_papers/`, record, config or `study/` change; no request; no skip/only/todo, address, secret. check-made messages: values pass through tag()/key(), ids only.
+- Read all six briefs whole: general words, no names; the genre line is general but near the parent's world: watch 0100's subjects. My five-word check of the briefs against all past text: 3 runs, stock stem wording of other questions, none from a parent.
+- The agent's likeness numbers (controls and the old six) match mine of round 83 to within 0.01.
+- Ran in my copy: types 0; npm test 400 pass; check-made 0; check-notes 0; check.ts 0; lists --check 0; for-a-person --check 0; check-copy 0; eight-words over `study/` 0. Not run: check-records (no record changed).
+- Fault: the agent pushed `main` after a failing test run (its pipe to grep hid it). The test: check-notes "the command", 5 s timeout under load. Not reproduced in my run.
+- **Sent 0103:** a 60 s limit on each test that starts a process, nothing else in them changed; `notes-blind --compare --note NNNN` so `compare.json` names its note. Needs 0102 on main.
+- Decided, the owner's to overrule: the 60 s limit is a mend of the runner's time, not a loosening of a check.
+- for-owner: Taken in 08:58; Decided 08:58.
+- Queue: 0100 (running), 0101, 0102, 0103.

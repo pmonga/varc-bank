@@ -1,5 +1,27 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 08:58 IST, round 86.
+
+- **Head of `main` last reviewed:** `f5aceb7` (0099). **Sound.**
+  - Diff from `1e1b468`: 0095's six units removed (own commit `633462d`), 6 briefs in `made/briefs/`, check-made.ts (closeness: 5-word runs, likeness 0.23; brief check; messages ids only via tag()/key()), tests/check-made.test.ts, tests/made_made_up.ts, BANK_STATUS. No package, protected, past_papers, record, config, study change; no skip/only/todo; no address, secret.
+  - Briefs read all six: general words; no names. kind_of_writing names the genre (p1 "two professions overlapping", s2-p1 "adaptation in nature"): a genre, accepted, but watch that 0100 picks subjects far from it. My 5-word check of briefs vs all past text (`~/scratch-varc/r86/five_which.py`): 3 runs, all stock stem wording from other questions, none from a parent.
+  - Agent's numbers near mine: controls 0.220/0.200 (mine 0.221/0.195); old six 0.254, 0.196, 0.325, 0.240, 0.362, 0.258 (mine 0.25, 0.19, 0.32, 0.24, 0.37, 0.26).
+  - Ran in my copy: types 0; npm test 400 pass (one run, 25 s); check-made 0; check-notes 0; check.ts 0; lists --check 0; for-a-person --check 0; check-copy 0; eight-words over study/ 0. check-records not run (no record changed).
+  - Fault: agent pushed main after a failing run (`npm test | grep`). Failing test: check-notes "the command" timeout 5 s under load ~11. 0101/0102 already forbid; 0103 mends the timeout.
+- **Queue:** 0100 (running since 08:51 IST), 0101, 0102, 0103 (60 s limit on the tests that start a process; `--note NNNN` for notes-blind --compare; needs 0102 on main). Agent not idle.
+- **On 0100:** session opened nothing forbidden (report + no `git show` of made/); subjects far from parents' world and from the brief's genre line; my closeness feel by reading parent and made side by side (not only the code); no invented finding/quote; answer blind first from made-blind; longest rule; place by made.ts; ids -2. **Then write the two blind made notes** (two sessions on made-blind.ts, compare by code; a question two readers do not agree on is made again). Then for-owner Taken in for the planning chat's look.
+- **On 0101:** both draft; answer blind myself first from notes-blind; routines per rule 3 (main-point: roles per paragraph, gist line before choices, three faults; map: roles + signal words; stems as listed); longest ≤1; place ≤2; subjects new (vs 20 note passages, made/, past); mistake ids re-derived (main-point first-way every 10th of 125 = 13; map every 8th of 95 = 12); no invented findings; diff only 2 notes + BANK_STATUS; failing test runs named (rule 10).
+- **On 0102:** as 0098; earlier compared items unchanged.
+- **On 0103:** only `it`s that spawn get 60 s (check by grep: each has spawnSync/execFileSync); no expect changed (diff of tests: only timeout args + new --note tests); compare.json diff only the "note" line; three whole test runs.
+- **Findings not in a note:** the 0096 flaky run (likely the same timeout; 0103 covers); agent's proposal of a closed fault list for order/odd/place (planning chat's). Untracked scratch-0095/0097/0098/0099 in the agent's copy: harmless, its own.
+- **Next notes to write:** blind made notes (after 0100 and my read); made-again notes for failing items; apply-idea-read "yes" for the 2 not sure (small); next module after M-main-idea: M-purpose-and-tone (S-read-tone new) when the queue drops to one.
+- **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
+- **Open with the owner:** whether past VARC questions are held for a section of their own (planning chat asked him). Nothing of mine open; Decided 08:58 (60 s test limit) for the planning chat to see.
+
+## Earlier rounds
+
+- **Round 85:**
+
 **Written:** Fri 18 Dec 2026, 08:44 IST, round 85.
 
 - **Head of `main` last reviewed:** `1e1b468` (0098). **Sound.**
@@ -18,7 +40,6 @@
 - **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
 - **Open with the owner:** whether past VARC questions are held for a section of their own (planning chat asked him). Nothing of mine open.
 
-## Earlier rounds
 
 - **Round 84:**
 
