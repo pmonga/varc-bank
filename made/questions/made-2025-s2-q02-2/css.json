@@ -1,0 +1,42 @@
+{
+  "asks": "why a waste the text names cannot be avoided; the stem quotes the text's two words for it",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "after naming the waste, the text gives the family's way of laying out a shoot, a leaf begun at each joint, and says only the growing was stopped"
+  },
+  "entry_point": "the quoted words, early in the fourth paragraph",
+  "ways": [
+    "Read the reason that follows the waste"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "it is the text's main reason for giving up leaves, so it feels like the reason for any loss",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it is the cause anyone would guess for keeping a leaf-like part",
+      "parent_choice": "2",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "the text does say the savings go into flower and seed",
+      "parent_choice": "3",
+      "fault": "half right"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "four sentences",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: the text's own main reason"
+    }
+  }
+}
