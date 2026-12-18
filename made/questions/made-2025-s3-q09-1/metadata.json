@@ -21,5 +21,31 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0163",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "A rough ride in a vehicle can come from a flaw in how it was built.",
+        "mark": "true",
+        "why": "Plainly so: a fault of build in the running gear can make a ride rough. A general claim inside the pictured case; the city, its 1931 survey, its forty trams and their faults are made up and borrow no real name, and the choices are gap numbers.",
+        "done": "kept"
+      },
+      {
+        "claim": "A tram's axles sit in axle boxes that carry springs.",
+        "mark": "true",
+        "why": "Rail vehicles of the time, trams among them, had sprung axle boxes: the springs over the axle boxes carry the frame; the textbook layout of a tram truck.",
+        "done": "kept"
+      },
+      {
+        "claim": "A coil spring is made to a set number of turns, and one wound short of it does not behave as planned.",
+        "mark": "true",
+        "why": "A coil spring's length and stiffness turn on its number of turns; a spring short of turns is shorter and stiffer than designed. The text says only that it was the cause, of its own trams.",
+        "done": "kept"
+      }
+    ]
+  }
 }
