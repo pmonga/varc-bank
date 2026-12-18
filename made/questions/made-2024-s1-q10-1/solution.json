@@ -1,0 +1,38 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "What the first line puts simply",
+      "steps": [
+        "Read the given sentence: the airport's halls bear no likeness to a neat bank of numbered lockers.",
+        "The line after the first gap puts that comparison simply: nobody there can slot a new gate into the next number, as one hangs a coat in any empty locker; it needs the comparison and the place just before it.",
+        "So the sentence opens the paragraph; find the choice that names the first gap."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "at gap 4 the sentence would bring in Brannock and its airport as new after the whole paragraph has spoken of them, and come back to the lockers the closer has just used; the first line's 'Put simply' would then open the paragraph with nothing to put simply, its 'there' with no place named, and its 'number' and 'empty locker' with no lockers before them"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "gap 2 parts the sprawl from the growth that shaped 'all this', and brings Brannock in as new after the paragraph has already spoken of its halls; the first line's 'Put simply' would open the paragraph with nothing to put simply, and its 'there' with no place named"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "gap 3 would set two locker comparisons side by side, but the sentence would bring Brannock in as new near the end; the first line's 'Put simply' would still open the paragraph with nothing to put simply, its 'there' with no place named, and its 'empty locker' with no lockers before it"
+    }
+  ],
+  "check": "the first line opens 'Put simply', speaks of 'there', of the next number and of any empty locker; all lean on the given sentence, which alone names the town, its airport and the bank of numbered lockers. The sentence also brings the town in as new ('an invented town'), so it must come first. At gap 2, 3 or 4 the paragraph would open on a simple restatement of nothing, with 'there' naming no place, and the town would be brought in as new after its halls have been spoken of; gap 2 also parts the sprawl from the growth that shaped 'all this', and gaps 3 and 4 would only repeat the closer's lockers. The sentence makes a first claim that later lines explain, so it cannot sum up any later part",
+  "sure": "sure",
+  "doubt": null
+}

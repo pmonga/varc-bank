@@ -1,0 +1,42 @@
+{
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "an invented town's airport, its halls set against a neat bank of numbered lockers; a simple restatement; the sprawl; growth with no foresight; a denial of any design; a closing comparison of the same kind"
+  },
+  "entry_point": "the first line's 'Put simply', 'there' and 'any empty locker'",
+  "ways": [
+    "What the first line puts simply"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "the closer is also a comparison with lockers, and the sentence can seem to round it off",
+      "parent_choice": "1",
+      "fault": "a close chosen by a shared theme, not by a link"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "after the sprawl of halls, piers, footbridges and tunnels, a line saying the halls are not like a neat bank of lockers seems to sum it up",
+      "parent_choice": "3",
+      "fault": "breaks a run on another point"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "the closer just after it is a comparison of the same kind, and the two seem to pair",
+      "parent_choice": "4",
+      "fault": "a gap chosen by a shared theme, not by a link"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: two comparisons of one kind seem to pair"
+    }
+  }
+}
