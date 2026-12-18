@@ -51,5 +51,145 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0111",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "for most of the 1700s a ship out of sight of land could find its latitude well and its longitude hardly at all",
+        "mark": "true",
+        "why": "latitude came from the sun or the pole star; a working way to longitude at sea came only late in that century",
+        "done": "kept"
+      },
+      {
+        "claim": "the two remedies sought were the astronomers' reading of the sky and the clockmakers' timekeeper carried aboard",
+        "mark": "true",
+        "why": "the lunar-distance method and the marine timekeeper were the two leading answers of that century",
+        "done": "kept"
+      },
+      {
+        "claim": "Newton was consulted by Parliament in 1714",
+        "mark": "true",
+        "why": "he gave evidence to the Commons committee that came before the Longitude Act of that year",
+        "done": "kept"
+      },
+      {
+        "claim": "Newton allowed that a watch might serve, but said a ship's motion and changes of heat and damp had so far beaten every such device",
+        "mark": "true",
+        "why": "that is the sense of his evidence to the committee, as it is usually reported",
+        "done": "kept"
+      },
+      {
+        "claim": "Newton leaned to the sky, which gave the astronomers an early edge of authority",
+        "mark": "true",
+        "why": "he favoured the astronomical methods, and the early leaning of the longitude board was astronomical",
+        "done": "kept"
+      },
+      {
+        "claim": "the astronomer of the day was a salaried servant of learning",
+        "mark": "true",
+        "why": "said of the type; the Astronomer Royal held a paid post",
+        "done": "kept"
+      },
+      {
+        "claim": "an officer could find Greenwich time, and so his longitude, by measuring the moon's distance from a bright star and looking up when that distance was predicted for Greenwich",
+        "mark": "true",
+        "why": "this is the lunar-distance method as it is described in every history of navigation",
+        "done": "kept"
+      },
+      {
+        "claim": "from the 1760s a nautical almanac printed the moon's predicted places well ahead",
+        "mark": "true",
+        "why": "the Nautical Almanac, under Maskelyne, began with the year 1767 and was printed years ahead",
+        "done": "kept"
+      },
+      {
+        "claim": "the almanac's sums were worked by reckoners at home, paid by the piece, called computers",
+        "mark": "true",
+        "why": "Maskelyne's computers worked from their own homes, paid for each month of tables; 'computer' then meant a person who computed",
+        "done": "kept"
+      },
+      {
+        "claim": "each sheet was worked twice by different hands so that a slip would show",
+        "mark": "true",
+        "why": "two computers worked each month apart and a comparer set their results side by side",
+        "done": "kept"
+      },
+      {
+        "claim": "quadrants, telescopes and tables of logarithms were tools of the method",
+        "mark": "true",
+        "why": "reflecting quadrants took the sight and logarithms eased the long sums",
+        "done": "kept"
+      },
+      {
+        "claim": "the London trades, joiners, cutlers and watchmakers among them, each had a company, apprentices and its craft",
+        "mark": "true",
+        "why": "the livery companies (the Joiners, the Cutlers, the Clockmakers) bound apprentices; 'mystery' is an old word for a trade",
+        "done": "kept"
+      },
+      {
+        "claim": "'mystery' once meant a trade or craft (the sense a set question's right choice gives)",
+        "mark": "true",
+        "why": "the old sense, from the Latin for a service or office, survives in the 'mystery plays' of the guilds",
+        "done": "kept"
+      },
+      {
+        "claim": "John Harrison was born in Yorkshire, a carpenter by trade, and taught himself clockmaking",
+        "mark": "true",
+        "why": "born in Yorkshire in 1693, he trained as a joiner and carpenter and had no master in clockwork",
+        "done": "kept"
+      },
+      {
+        "claim": "Harrison spent the better part of forty years on a series of sea clocks",
+        "mark": "true",
+        "why": "from about 1730 to his last timekeeper about 1770, through H1 to H4 and after",
+        "done": "kept"
+      },
+      {
+        "claim": "Harrison's side held that a clock that kept time at sea proved itself",
+        "mark": "true",
+        "why": "his case before the longitude board rested on the sea trials of his watch",
+        "done": "kept"
+      },
+      {
+        "claim": "coffee-house lecturers and fashionable buyers of orreries followed the contest as a curiosity, and a public fond of scandal relished it",
+        "mark": "not sure",
+        "why": "public talk of the longitude prize and of Harrison's quarrel with the board is well known, but that these two groups followed it I cannot stake; left standing by rule 4: lines of wrong choices of set questions 1 and 3 turn on the onlookers and their curiosity",
+        "done": "kept"
+      },
+      {
+        "claim": "by the century's end both sides had a patron in the Admiralty and a board that weighed their claims",
+        "mark": "true",
+        "why": "the Board of Longitude weighed both; the Admiralty sat on it and paid for sea trials",
+        "done": "kept"
+      },
+      {
+        "claim": "both sides printed their results",
+        "mark": "true",
+        "why": "the astronomers printed the almanac; Harrison's side printed accounts and pamphlets of his case",
+        "done": "kept"
+      },
+      {
+        "claim": "the astronomers wanted the say in a table any careful clerk could check; the clockmakers in an instrument only a master could make",
+        "mark": "true",
+        "why": "the quarrel over making Harrison's watch known and copied by others turned on just this",
+        "done": "kept"
+      },
+      {
+        "claim": "sea officers went on trusting their own dead reckoning until a method was proved in their hands",
+        "mark": "true",
+        "why": "dead reckoning stayed the daily practice at sea well after both methods existed",
+        "done": "kept"
+      },
+      {
+        "claim": "'dead reckoning' is a sailors' phrase",
+        "mark": "true",
+        "why": "it is the sailors' name for working out a ship's place from course, speed and time",
+        "done": "kept"
+      }
+    ]
+  }
 }
