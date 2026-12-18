@@ -51,5 +51,115 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0141",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "Astronomy explains night as the earth turning away from the sun.",
+        "mark": "true",
+        "why": "Night is the side of the earth turned away from the sun as the earth spins; the handbook that speaks is made up, the fields it names are real.",
+        "done": "kept"
+      },
+      {
+        "claim": "The study of sleep follows a clock within the body that daily light and darkness keep in time.",
+        "mark": "true",
+        "why": "Sleep science studies the circadian clock, which light and dark each day set (entrain) to the solar day.",
+        "done": "kept"
+      },
+      {
+        "claim": "A field studies the creatures, from moths to migrating birds, that artificial light leads astray.",
+        "mark": "true",
+        "why": "The ecology of artificial light at night is an established field; moths are drawn to lamps and night-migrating birds are drawn off course by lit buildings and towers.",
+        "done": "kept"
+      },
+      {
+        "claim": "Physically, night is the hours in which one half of the planet faces away from its star, the sun.",
+        "mark": "true",
+        "why": "At any moment about half the earth is turned from the sun, and the sun is a star; the passage sets this as the bare view it widens, and q21's choice 3 repeats that view as a supposition to be weighed.",
+        "done": "kept"
+      },
+      {
+        "claim": "Instruments can record the hours of darkness and the light falling on a patch of ground.",
+        "mark": "true",
+        "why": "Night length is reckoned from sunset and sunrise, and light meters measure the light falling on a surface.",
+        "done": "kept"
+      },
+      {
+        "claim": "Before lighting, travel on unlit roads was feared, households gathered round one flame, and the sick lay long awake at night.",
+        "mark": "true",
+        "why": "Night travel was dangerous and dreaded, light was costly so a household shared one candle or fire, and illness keeps people wakeful at night; given as plain kinds of experience, not as any one record.",
+        "done": "kept"
+      },
+      {
+        "claim": "How people of the past felt about the dark survives chiefly in written accounts: diaries, letters, sermons and poems.",
+        "mark": "true",
+        "why": "The history of the night is built mainly from such writings; pictures and folklore add to them, and 'chiefly' leaves room for that.",
+        "done": "kept"
+      },
+      {
+        "claim": "Through written accounts the memories and imaginings of people long dead are kept (also q19's choice 4).",
+        "mark": "true",
+        "why": "A general truth of written records; said in the passage and in a choice.",
+        "done": "kept"
+      },
+      {
+        "claim": "The history of the night is a branch of the humanities that can be joined to the sciences of darkness.",
+        "mark": "true",
+        "why": "The history of the night is a real field of historians; it draws on the sciences in the way the passage proposes, and the passage names no person or work in it.",
+        "done": "kept"
+      },
+      {
+        "claim": "In a harbour town before street lighting, a winter night smelled of tar and woodsmoke, with lanterns at the quay.",
+        "mark": "true",
+        "why": "Tar was used on boats and ropes, wood was burned for heat, and lanterns were the light carried at night; the town itself is a pictured case and names no real place.",
+        "done": "kept"
+      },
+      {
+        "claim": "Without street lighting, many more stars can be seen over a town.",
+        "mark": "true",
+        "why": "Artificial light brightens the night sky and hides fainter stars; an unlit town's sky shows far more of them.",
+        "done": "kept"
+      },
+      {
+        "claim": "Fishermen read the night sky for the next day's weather.",
+        "mark": "true",
+        "why": "Reading cloud, wind, haze and stars for the coming weather is old seafaring practice.",
+        "done": "kept"
+      },
+      {
+        "claim": "Towns kept night watchmen who listened for thieves.",
+        "mark": "true",
+        "why": "Before modern police, towns kept watchmen who walked the streets at night against crime and fire.",
+        "done": "kept"
+      },
+      {
+        "claim": "Since streets were first lit, deep darkness has retreated from most towns (also q20's choice 2).",
+        "mark": "true",
+        "why": "Street lighting spread from the 1600s on, with gas and then electric light, and most towns now have no truly dark night; in q20 the line is wrong only because it is not part of the example.",
+        "done": "kept"
+      },
+      {
+        "claim": "Geography can map the night by charting where its darkness is deepest (q20's choice 3).",
+        "mark": "true",
+        "why": "Maps of night-sky brightness and of night light seen from space are made and used in geography; the choice is wrong only because the example does not speak of it.",
+        "done": "kept"
+      },
+      {
+        "claim": "Written accounts such as diaries and letters can give a true sense of how the night was once felt (q21's choice 2).",
+        "mark": "true",
+        "why": "Such writings are first-hand witness of feeling; 'can give' claims no more than that.",
+        "done": "kept"
+      },
+      {
+        "claim": "The study of sleep can tell things about the night that its history could not tell alone (q21's choice 4).",
+        "mark": "true",
+        "why": "Sleep science measures the body's rhythms and sleep stages, which old writings cannot show.",
+        "done": "kept"
+      }
+    ]
+  }
 }
