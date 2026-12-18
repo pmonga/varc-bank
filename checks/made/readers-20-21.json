@@ -1,0 +1,112 @@
+{
+  "note": "0194",
+  "blinds": [
+    20,
+    21
+  ],
+  "items": [
+    {
+      "item": "alone 1",
+      "id": "made-2025-s2-q05-1",
+      "made_answer": "1",
+      "blinds": [
+        {
+          "blind": 20,
+          "answer": "1",
+          "sure": "sure"
+        },
+        {
+          "blind": 21,
+          "answer": "1",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "alone 2",
+      "id": "made-2025-s2-q06-2",
+      "made_answer": "3",
+      "blinds": [
+        {
+          "blind": 20,
+          "answer": "3",
+          "sure": "sure"
+        },
+        {
+          "blind": 21,
+          "answer": "3",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "alone 3",
+      "id": "made-2025-s2-q22-1",
+      "made_answer": "1",
+      "blinds": [
+        {
+          "blind": 20,
+          "answer": "1",
+          "sure": "sure"
+        },
+        {
+          "blind": 21,
+          "answer": "1",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "alone 4",
+      "id": "made-2025-s3-q06-1",
+      "made_answer": "2314",
+      "blinds": [
+        {
+          "blind": 20,
+          "answer": "2314",
+          "sure": "sure"
+        },
+        {
+          "blind": 21,
+          "answer": "2314",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "alone 5",
+      "id": "made-2025-s3-q14-1",
+      "made_answer": "2",
+      "blinds": [
+        {
+          "blind": 20,
+          "answer": "2",
+          "sure": "sure"
+        },
+        {
+          "blind": 21,
+          "answer": "2",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    }
+  ],
+  "totals": {
+    "items": 5,
+    "all_agree_and_sure": 5,
+    "part": 0,
+    "not_sure": 0
+  },
+  "part": [],
+  "not_sure": []
+}

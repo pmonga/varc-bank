@@ -1,0 +1,37 @@
+[
+  {
+    "item": "alone 1",
+    "answer": "1",
+    "why": "The lifted line speaks of the bell's pure sound and of a story that spirits made it. Gap 1 fits: before it, the text says the bell was the most wanted and that travellers went out of their way for it, which the purity of its sound picks up; after it, the next line opens by denying the spirits and naming people as the makers, which only makes sense once the spirit story has been told. Gap 3 (choice 2) falls after the line on metal carted up the hill; the spirit story there would come after the denial already made, so the denial would answer nothing. Gap 4 (choice 3) is the close, after the record of today's visitors; a tale of spirits there would undo the point just settled, that a family cast it. Gap 2 (choice 4) sits after the casting in the pit and before the bronze line; the doubt about human making would cut between two lines on the making itself.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 2",
+    "answer": "3",
+    "why": "Tested against each line: the potter made the clock (3 keeps it), her aim was fair and equal turns for every farm (kept), the bowls were alike and sank in the same time (a detail of how; may go), later a trader got hold of one and passed it, and how it worked, on to metal-workers in the capital (kept as selling it on), he paid her a few coins and kept a big fee (kept), the brass-workers sold widely (a detail; may go), and the last line: his claim stood for two generations and she and her aim were forgotten (kept). Choice 1 makes the merchant the maker, which the paragraph says was only his tale. Choice 2 says stolen, says the brass-workers knowingly cheated her and were famous, and sends the clocks to every country: none of that is said. Choice 4 puts the weight on the brass-workers getting rich, which the paragraph never says, and drops her aim and the forgetting, the point of the last line.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 3",
+    "answer": "1",
+    "why": "The line the four make: 2 names the survey and what it ties the springs to; 3 says what the springs are, pools fed from deep rock with warm water; 5 picks up that warmth and calls the findings a first step, with a use for road builders; 4 adds, with 'also', the team's next plan, to follow the water to the coast. So 2-3-5-4 runs from what was found to what comes next. Sentence 1, on the pools' old names from songs and how they vary by village, is about naming, not about the survey, the moss or its effects; and placed after 3 it would push 'that warmth' in 5 away from the warmth it points back to.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 4",
+    "answer": "2314",
+    "why": "2 opens: the club coined a new name for its members, after two older ones. 2 to 3: 'that coinage' picks up the new name, and 3 grants it was kindly meant but voices a suspicion that such names do not stick. 3 to 1: 'that doubt' picks up the suspicion, and 1 tests it on one long-standing member, who keeps the old name. 1 to 4: 'after her' picks up that member, and 4 gives the count from fifty others, closing with the new name nearly unused.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 5",
+    "answer": "2",
+    "why": "The line the four make: 1 gives the held view, that the bog's foam comes from where streams come in; 4 brings in the pebble banks and says slowing water is only one of two roles; 5 gives the second role, with 'also': they make foam far from any stream; 3 calls that finding a surprise against 'that common view', which points back to 1. So 1-4-5-3. Sentence 2 is a step of method, the team's dawn sampling by the banks, opened with 'to begin with'; the paragraph reports a finding and sets it against a belief, and never goes into how the work was done. It cannot sit before 3 either, since 3 needs a finding, not a method, just before it.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
