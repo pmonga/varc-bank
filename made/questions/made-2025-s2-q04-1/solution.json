@@ -1,0 +1,53 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "go to the lines named",
+      "steps": [
+        "Find the brown pad in paragraphs 4 and 5.",
+        "Read the researchers' view at the end of paragraph 5: the pad is a furnace that turns fat straight into heat.",
+        "Tie it to what the heat may be for: climbing back to full warmth each time the squirrel wakes, the bouts of paragraph 2.",
+        "Choose rewarming."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "strike out the unsupported",
+      "steps": [
+        "The diet test rules out the pad holding food pigments.",
+        "Nothing gives the pad a part in making fat.",
+        "The colour is what the pad looks like, not what it does.",
+        "The one left is rewarming."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "The passage never gives the pad a part in laying down fat; it is said to burn fat, not to make it."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "The brown colour is a sign of the pad, not its use."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The diet test found no link between food and the pad's colour, so this is the guess the passage sets aside."
+    }
+  ],
+  "check": "The last sentences of the passage: a furnace that turns fat into heat, which may let the squirrel warm back up each time it wakes.",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,56 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "test each choice for whether it is about the squirrel",
+      "steps": [
+        "Restate the stem: find the one sentence that is about neither the squirrel nor its tundra home.",
+        "Check each sentence's subject: three speak of the squirrel, its food or its fat.",
+        "The sentence about a hospital bed speaks of people in general: muscle lost when it is not used, the loss the squirrel escapes.",
+        "Choose that sentence."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    },
+    {
+      "name": "place each choice in the run of the passage",
+      "steps": [
+        "Find each sentence: three are in the third paragraph, on why cooling pays and how the squirrel stores fat.",
+        "The fourth is the quoted line at the head of the fourth paragraph.",
+        "That paragraph uses the line as a contrast: people lose muscle, the squirrel does not.",
+        "So the quoted line is the one about neither the squirrel nor its home."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-negative-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It is about the squirrel: why cooling its body pays."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It describes the squirrel laying down fat in late summer, part of how it lives through the winter."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "It describes the scant, buried food of the tundra, the squirrel's home."
+    }
+  ],
+  "check": "Read the hospital line again: its subject is 'you', a person; the other three are about the squirrel and its winter.",
+  "sure": "sure",
+  "doubt": null
+}

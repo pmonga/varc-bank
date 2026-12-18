@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s2-q04-1",
+  "answer_form": "choice",
+  "text": "On the basis of the passage, what is the most likely use of the brown pad to the Arctic ground squirrel?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "To warm the body back up each time the squirrel wakes."
+    },
+    {
+      "id": "2",
+      "text": "To help the squirrel turn the food of late summer into fat."
+    },
+    {
+      "id": "3",
+      "text": "To give the fat between its shoulders a deep brown colour."
+    },
+    {
+      "id": "4",
+      "text": "To hold the pigments of the seeds and berries it eats in summer."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s2-p1-1"
+}
