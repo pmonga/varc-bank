@@ -1,0 +1,38 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "Find what the text says of each, then the overlap",
+      "steps": [
+        "Read the last paragraph: the old companies acted the same pieces the same way for generations, and smallness brings no new thinking of itself.",
+        "Read the second paragraph: the kit show buys its virtues with the player's judgment, every choice made long ago by a distant director.",
+        "Choose the one trait the passage gives to both: no room for the players' own new ideas."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "the passage says only of the old companies that they took in no one but their members' children; it says nothing of whom the kit show takes on"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "lit windows and people about after dark are what the councils want from company plays; the passage never finds this lack in the kit show or in the old companies"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "ranking by years served is said only of the old companies; the passage gives the kit show no ranks at all"
+    }
+  ],
+  "check": "the old companies kept the same pieces in the same way, and the kit show fixes every move and pause; so neither lets its players bring new ideas; closed doors and ranks are said only of the old companies, and the empty streets are the councils' concern, said of neither",
+  "sure": "sure",
+  "doubt": null
+}

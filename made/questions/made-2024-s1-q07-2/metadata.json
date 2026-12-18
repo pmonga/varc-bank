@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s1-q07-2",
+  "section": "VARC",
+  "area": "RC",
+  "kind": "fact-stated",
+  "family": "2024-s1-q07",
+  "source": {
+    "from": "made in the bank, from its parent's brief",
+    "brief": "made/briefs/2024-s1-p1.json"
+  },
+  "made": "written by AI",
+  "note": "0205",
+  "status": "draft",
+  "review": [
+    {
+      "by": "agent",
+      "note": "0205",
+      "what": "made again from the brief alone, blind to the parent: kept from made-2024-s1-q07-1 but for one wrong choice, which now speaks only of the passage's own invented councils, not of how many players it takes to fill a hall; the choices placed by made.ts for the new id",
+      "on": "2026-12-18"
+    }
+  ],
+  "version": 1,
+  "created": "2026-12-18",
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,42 @@
+{
+  "asks": "why, as the passage says, the writer doubts the company play can replace the kit show in most towns",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      6
+    ],
+    "in_our_words": "two things stand in the way: kit-show players are slow and costly to retrain, and the rules for halls fall as heavily on the small as on the large"
+  },
+  "entry_point": "the words 'two things stand in the way' in the sixth paragraph",
+  "ways": [
+    "Find the paragraph of doubt and its reasons"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "it names the right group of players from the paragraph of doubt",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it names buyers the passage does speak of, in the paragraph on buyers, and so seems to rest on the text",
+      "parent_choice": "1",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "it is stated in the passage, and it is a mark against the practice",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the sixth paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: it names the right players and only changes what the passage says of them"
+    }
+  }
+}

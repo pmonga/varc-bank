@@ -1,0 +1,39 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Turn the stem, then tick off the stated causes",
+      "steps": [
+        "Turn the stem: three choices are stated causes of the latest revival; find the one that is not.",
+        "Tie one choice to the newer worry at the end of the history paragraph.",
+        "Tie two choices to the two kinds of buyer in the next paragraph.",
+        "The choice left matches no stated cause; choose it."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the fourth paragraph names schools as the second kind of buyer helping the revival, so that pupils see a story argued over and changed"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the fourth paragraph names councils as buyers who have helped this revival along, wanting lit windows and people about after dark"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the third paragraph says this newer worry spurred the latest revival"
+    }
+  ],
+  "check": "the worry about evenings alone is in the third paragraph, and the councils and schools are the two buyers the fourth paragraph says have helped the revival along; nowhere does the passage say audiences want to decide how a play ends: the players, not the audience, shape the evening",
+  "sure": "sure",
+  "doubt": null
+}
