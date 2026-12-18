@@ -1,0 +1,38 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Follow the run to the point the writer marks as most important",
+      "steps": [
+        "Trace the paragraph from the two ways of taking, through the thin line and the harms within knitting, to the sentence marked 'Most important of all'.",
+        "Keep as the essence the tension of the two ways and that closing harm to trust in the wider public.",
+        "Look for the choice that keeps both the tension and the closing harm.",
+        "Between it and the fuller account of the middle, keep the one that reaches the closing point."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "the paragraph says the line between borrowing and theft is thin; this makes it a plain choice that is always easy to tell, and it drops every harm"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the paragraph lays no duty on designers to publish free, and never says copying would die out if they did; both are brought in from outside"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "it gives the middle well and at length, but stops at beginners, inside knitting; it drops the sentence the writer marks as most important, the harm to trust in the wider public"
+    }
+  ],
+  "check": "the paragraph sets two ways of taking against each other, praises the first, turns on 'Yet' to say the line is thin, defines theft by what it lacks, lists its harms within knitting, and closes, marked 'Most important of all', on the harm to trust beyond knitting; the chosen summary keeps the tension, the thin line and that closing harm",
+  "sure": "sure",
+  "doubt": null
+}
