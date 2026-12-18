@@ -1,0 +1,48 @@
+{
+  "asks": "which of five sentences does not belong in the paragraph the other four make",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "four sentences run from a broad question about street sellers, to a named part of it, to two widenings of that part in an imagined town, to a planned third step; the fifth is on how many back that part"
+  },
+  "entry_point": "the turn word 'But', the dash aside that coins the name, and 'third step'",
+  "ways": [
+    "Follow the coined term and the turn word"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "it is long and brings in outside changes, a road and a closed hall, so it looks like a side line",
+      "parent_choice": "1",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "choice": "5",
+      "why_tempting": "it reads like a thesis that could stand alone",
+      "parent_choice": "2",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it is about one plan of one council, narrower than the broad question, so it seems off topic",
+      "parent_choice": "3",
+      "fault": "a closing line taken for one that stands alone"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "it is general and settles nothing, so it seems off the topic",
+      "parent_choice": "5",
+      "fault": "a general opener taken for a stray"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "all five sentences",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: a general opener"
+    }
+  }
+}

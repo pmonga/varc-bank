@@ -1,0 +1,50 @@
+{
+  "answer": "2",
+  "right_order": [
+    1,
+    5,
+    4,
+    3
+  ],
+  "ways": [
+    {
+      "name": "Follow the coined term and the turn word",
+      "steps": [
+        "Find the sentence that coins the name in a dash aside: it opens with 'But', so something comes before it.",
+        "Put the broad question before it: the 'But' turns from it, and 'one part of it' points back to it; the part is to be traced as it grows.",
+        "Then the two widenings that 'that freedom' takes up, then the plan the closer calls a third step.",
+        "The sentence that uses the name and the town before either is brought in, is no step of that growth, and is needed by no link, is odd."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words",
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "it brings in the town and its two widenings; its 'that freedom' takes up the freedom named in the dash aside, and the closer's 'third step' counts its two"
+    },
+    {
+      "choice": "5",
+      "why_wrong": "it coins the name 'hawker's right' that the others rest on, and its 'But' and 'it' need the broad question before it"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "its 'third step in the same direction' needs the two widenings just before it; it is where the paragraph ends"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "it is the opener: the next sentence's 'But' has nothing to turn from without it, and 'one part of it' points to its question"
+    }
+  ],
+  "check": "broad question left open; 'But one part of it' coins hawker's right in a dash aside; 'that freedom' in the imagined town, widened twice; the plan called a third step in the same direction; the poll sentence uses the name and the town as known, fits before neither is brought in, breaks the tie of 'that freedom' to the aside and of 'third step' to the widenings, and after the closer adds a point that is no step of the growth the 'But' sentence promises to trace, which no link needs",
+  "sure": "sure",
+  "doubt": null
+}

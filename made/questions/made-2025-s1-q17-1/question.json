@@ -1,0 +1,29 @@
+{
+  "id": "made-2025-s1-q17-1",
+  "answer_form": "typed",
+  "text": "Five sentences are given below, numbered 1 to 5. Four of them, put in order, make one paragraph. Key in the number of the sentence that does not belong.\n1. What a town owes those who sell in its streets is a broad question with no agreed answer; I shall leave it open.\n2. Most people in Vellamoor, asked in a street poll, said they backed hawker's right, though few had ever bought from a barrow.\n3. The council's plan to let hawkers sell after dark would be a third step in the same direction, and perhaps not the last.\n4. In the imagined town of Vellamoor, that freedom has been widened twice by changes made for other ends: a new road brought weekday crowds, stretching it beyond market day, and the covered hall's closing carried it into the side lanes.\n5. But one part of it can be traced as it grows — call it hawker's right, the freedom of anyone to sell from a barrow in a public street without a licence.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "What a town owes those who sell in its streets is a broad question with no agreed answer; I shall leave it open."
+    },
+    {
+      "number": 2,
+      "text": "Most people in Vellamoor, asked in a street poll, said they backed hawker's right, though few had ever bought from a barrow."
+    },
+    {
+      "number": 3,
+      "text": "The council's plan to let hawkers sell after dark would be a third step in the same direction, and perhaps not the last."
+    },
+    {
+      "number": 4,
+      "text": "In the imagined town of Vellamoor, that freedom has been widened twice by changes made for other ends: a new road brought weekday crowds, stretching it beyond market day, and the covered hall's closing carried it into the side lanes."
+    },
+    {
+      "number": 5,
+      "text": "But one part of it can be traced as it grows — call it hawker's right, the freedom of anyone to sell from a barrow in a public street without a licence."
+    }
+  ],
+  "passage": null
+}
