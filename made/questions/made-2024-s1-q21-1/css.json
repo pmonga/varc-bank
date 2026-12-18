@@ -1,0 +1,43 @@
+{
+  "asks": "the one of four descriptions that does not fit the Sulk as the passage describes it",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "the Sulk is slow, sour and idle in a warm kitchen, and of the valley's nine ferments the hardiest in a winter cellar"
+  },
+  "entry_point": "the NOT in the stem, then the words 'Of the nine ferments' in the second paragraph",
+  "ways": [
+    "List the traits and their limits, then test each"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "calling it sullen may look like a judgment the passage does not make",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the traits are put in new words, which a reader may take for a twist of the text",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it rewords the superlative as a comparison, so a strict reader may count it as not given",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the first two paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "fair: it rewords the superlative loosely, though it keeps it within the valley and in the cellar"
+    }
+  }
+}

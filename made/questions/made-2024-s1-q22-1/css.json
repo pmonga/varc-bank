@@ -1,0 +1,43 @@
+{
+  "asks": "what measure the coined word in quotation marks points to",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      4,
+      6
+    ],
+    "in_our_words": "three lanes were scrubbed and closed to quick yeast so the old ferment could live there; the bakers' word turns round the inroads the road brought"
+  },
+  "entry_point": "the quoted word 'outroads' in the sixth paragraph",
+  "ways": [
+    "Read the coined word by its first part"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "it keeps the sense of shutting out, and the farm is where the ferment lasted",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it echoes the barring the passage describes",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it is a real good the passage reports, and it follows from the revival",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the sixth paragraph, and the fourth for the farm",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: it keeps the sense of shutting out, in the wrong place"
+    }
+  }
+}
