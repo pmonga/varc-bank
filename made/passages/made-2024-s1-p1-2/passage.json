@@ -72,5 +72,79 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0209",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Whether a theatre company should make its own piece afresh or stage a show copied exactly from a central design is a real question of how theatre is made.",
+        "mark": "true",
+        "why": "The text's first line says its country is invented but its question real; devised work by small ensembles and replica touring productions, staged the same everywhere, are both real ways of making theatre.",
+        "done": "kept"
+      },
+      {
+        "claim": "Players on a stage can sense a house, quiet or noisy, and play to it differently from night to night.",
+        "mark": "true",
+        "why": "A plain fact of live performance: actors feel an audience's response and adjust pace and playing to it.",
+        "done": "kept"
+      },
+      {
+        "claim": "A staged show can fix where its players stand by marks taped on the stage floor, set by its director.",
+        "mark": "true",
+        "why": "Spike marks of tape on the floor are standard stage practice, and the director sets the moves (the blocking).",
+        "done": "kept"
+      },
+      {
+        "claim": "A worry is voiced in public life that people spend their evenings alone before a screen (also q08's choice 4).",
+        "mark": "true",
+        "why": "Given of the invented country's papers and parliament; the same worry about screen time and isolation is widely voiced in the real world, so the general claim holds.",
+        "done": "kept"
+      },
+      {
+        "claim": "Empty shops on a high street can be used for performances so that a town centre has lit windows and people about after dark.",
+        "mark": "true",
+        "why": "Given as the invented councils' reason; real councils do put arts into empty shops (meanwhile use) to bring life to town centres in the evening.",
+        "done": "kept"
+      },
+      {
+        "claim": "Pupils who watch a story being made can learn that a story can be argued over and changed.",
+        "mark": "true",
+        "why": "Given as the schools' reason, a view of what children learn; it is a fair and modest claim of how watching a work in the making teaches, and is judged as such.",
+        "done": "kept"
+      },
+      {
+        "claim": "Small studios that make games sketch a game fast, try it on strangers within days, and drop what bores them.",
+        "mark": "true",
+        "why": "Quick rough versions and play tests on people new to the game are standard practice in game making; that the smallest studios are the liveliest is given as admirers' view of the invented capital's trade, and the studio head quoted is made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "Players trained only to repeat set moves are slow to learn to make a piece together, and teaching them costs money.",
+        "mark": "true",
+        "why": "Making a piece as a group is a skill of its own, taught in drama schools and workshops; training takes time and is paid for. Given of the invented players as a general point.",
+        "done": "kept"
+      },
+      {
+        "claim": "Rules for public halls (fire, licences, insurance) whose cost is much the same for a small company as a large one favour the large (also q07's choice 4).",
+        "mark": "true",
+        "why": "The rules are the invented country's; the general claim, that a fixed cost of meeting rules weighs more on the small and so favours the large, is a standard point of economics.",
+        "done": "kept"
+      },
+      {
+        "claim": "Being small does not of itself bring new thinking (q06's choice 3 states the reverse and is wrong for it).",
+        "mark": "true",
+        "why": "The writer's argument, borne out by many small closed bodies (family workshops, guilds) that kept old ways for generations; judged as an argument, it holds.",
+        "done": "kept"
+      },
+      {
+        "claim": "A loose, grass-roots practice given a national board, grades and an approved list tends to become like the order it rose against (also q06's choice 2).",
+        "mark": "true",
+        "why": "The writer's view of the invented form, resting on a well-known pattern: a movement made formal takes on the rules and rigidity it once opposed. Judged as an argument, it holds.",
+        "done": "kept"
+      }
+    ]
+  }
 }
