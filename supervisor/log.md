@@ -1383,3 +1383,13 @@ One short entry for each round, newest last.
 - **Sent 0158** (the four slot 3 reading sets made from briefs) and **0159** (the four slot 3 standing-alone questions).
 - Decided nothing. for-owner: Taken in 14:47.
 - Queue: 0153 (running), 0154, 0155, 0156, 0157, 0158, 0159.
+
+## Round 125, Fri 18 Dec 2026, 14:52–14:58 IST
+
+- New: 0153's report (read whole); merged `7e0ab76`. No new owner entry. Agent on 0154; 0155-0159 queued.
+- **Reviewed `213edd2..7e0ab76` (0153).** One new note (S-test-argument, draft) and one BANK_STATUS line. No code, test, package, protected, past_papers, made or checks/ change; no secret.
+- My read: answered all four items blind first; all four agree with the note, each sure. Wrong choices fail for reasons in the lines; right never longest; facts true. Mistake counts as reported (43 read).
+- Ran in my copy (main `7e0ab76`, load ~11): types 0; npm test 495 pass; check-notes 0; check-made 0; check.ts 0; check-copy 0; lists --check 0.
+- Sent no note (queue of six).
+- Decided, the owner's to overrule: a choice acting the wrong way keeps the fault "twist or reversal"; no eighth fault. for-owner: Taken in 14:58; Decided 14:58.
+- Queue: 0154 (running), 0155, 0156, 0157, 0158, 0159.

@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 14:58 IST. The learning note of the skill "test an argument" (0153) is merged, draft. Checked: sound.** All checks pass (495 tests).
+  - Three examples and a try, each on a passage of our own (156-203 words): a ferry fare cut, free compost, open kitchens, why buses come in pairs. The stems cover what adds, what takes, and what a claim takes for granted (with a double turn).
+  - I answered all four blind before reading its answers: I agree with all four, each sure. Every wrong choice fails for a reason a student can point to. The right choice is never the longest. The facts of the world it states are true.
+  - The usual mistakes are drawn from all 43 past questions of this skill; the counts match the report.
+  - Next: its blind reading (0154, running now). Queue: 0154, 0155, 0156, 0157, 0158, 0159.
+
 - **18 Dec 2026, 14:47 IST. Slot 3's briefs mended (0152) are merged. Checked: sound. Slot 3's own sets can now be made.** All checks pass (495 tests).
   - Six of the eight briefs said again; two were already right. Each now names the past passage's things by their role, not by what they are; the "kind of writing" is at most 18-19 words. By code: every trap, count and field other than the wording is the same as before.
   - My read: one brief (a summary) still carries its argument in its own field's terms; I judged that acceptable, since it is the reasoning the maker must keep, and told the maker plainly to take a far subject.
@@ -501,6 +507,9 @@ Nothing.
 Nothing new. Still with you, asked by the planning chat: a teacher for the list for a person.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 14:58 IST. A wrong choice that acts the wrong way (it weakens when the question asks what strengthens) keeps the fault name "twist or reversal". No eighth fault.** The agent asked (0153).
+  - Why: the list's "twist or reversal of what is said" already covers it, and a tutor needs few names, not more.
 
 - **18 Dec 2026, 14:42 IST. The slot 2 gap question is made again a second time, not read more times (0156).** Both readings named the same rival gap; one was not sure. Only the words of the given sentence that bring in its key idea are rewritten, so the sentence points back to what the paragraph has already said and the rival gap fails on two grounds, not one. The paragraph and the choices stay word for word.
   - Why: more readings of the same text cannot make a doubtful gap sure; the rule is to make again, not mend.

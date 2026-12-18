@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 14:58 IST, round 125.
+
+- **Head of `main` last reviewed:** `7e0ab76` (0153 merge). 0153 report read whole. **Sound.**
+  - Diff from `213edd2`: study/notes/S-test-argument.json (new, draft) + BANK_STATUS 1 line. No code, test, package, protected, past_papers, made, checks/ change. No secret.
+  - Teacher read: answered all 4 items blind before the answers (ex1, ex2, ex3, try): all 4 agree, each sure. Wrong choices each fail by a pointable reason; right never longest; answer ids all different. Facts (open kitchens praised; hygiene rules; bus bunching and holding timetables) true.
+  - Mistakes: 8 items, counts 20/15/14/7/6/4/2/1 as reported; read rule names all 43. Two items shown in no item (the "not weaken" one, "too weak"): allowed.
+  - Ran (main 7e0ab76, load ~11, agent on 0154): types 0; npm test 495 pass; check-notes 0; check-made 0; check.ts 0; check-copy 0; lists --check 0.
+- **Queue:** 0154 (running since ~14:50 IST), 0155, 0156, 0157, 0158, 0159. Agent not idle.
+- **On 0154:** blind reading of S-test-argument; expect 4/4 agree (mine did). Then validate note (as 0116-style) if both sure.
+- **On 0155-0159:** as round 124 below.
+- **Next notes to write:** S-test-argument validated (after 0154 reads sound); fact lists of the 8 slot 3 units (after 0158/0159, fresh session, copy of 0141), then blinds 12/13 on the draft sheet (q23-3 + slot 3 together), readers-12-13, validate/active. S-judge-summary note + blind. Count by kind and skill when CAT 2025 done. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round (owner's to overrule):** wrong-direction choice keeps fault "twist or reversal"; no eighth fault (for-owner Decided 14:58).
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 124:**
+
 **Written:** Fri 18 Dec 2026, 14:50 IST, round 124.
 
 - **Head of `main` last reviewed:** `213edd2` (0152 merge). 0152 report read whole. **Sound.**
