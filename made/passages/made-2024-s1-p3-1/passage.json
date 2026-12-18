@@ -58,5 +58,74 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0202",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Demography's chief tool is the life table, from which survival curves are computed.",
+        "mark": "true",
+        "why": "The life table is the core method of formal demography, and survival curves are read from it.",
+        "done": "kept"
+      },
+      {
+        "claim": "The method of the life table can be turned on how long things other than people last: machines, terms of office, engagements.",
+        "mark": "true",
+        "why": "Survival analysis is used for the life of machines and goods, for how long people hold posts, and for how long unions last.",
+        "done": "kept"
+      },
+      {
+        "claim": "Demography had a proud age when it sent its method out into other fields and took nothing in from them.",
+        "mark": "not sure",
+        "why": "Given as the field's real history, not the invented university's. Formal demography was long inward-looking, but it is not known for sending its method out to conquer, and it borrowed from history (parish-register studies) in its confident mid-century years. The sentence closes the first paragraph, which q18 asks about, and the 'empire' of q16's line rests on it.",
+        "done": "make again"
+      },
+      {
+        "claim": "Demography now borrows from history and anthropology: old parish records, fieldwork in villages, and words for feeling from the history of emotions.",
+        "mark": "true",
+        "why": "Historical demography and anthropological demography are established branches, and recent work on fertility draws on hopes, fears and imagined futures; the history of emotions is a real field.",
+        "done": "kept"
+      },
+      {
+        "claim": "No census records people's hopes and dread.",
+        "mark": "true",
+        "why": "A census counts people and their circumstances, not their feelings.",
+        "done": "kept"
+      },
+      {
+        "claim": "Tables of who moved do not tell why the young leave villages for cities; asking them does.",
+        "mark": "true",
+        "why": "Counts and tables give the flows, not the reasons; motives come from interviews and fieldwork.",
+        "done": "kept"
+      },
+      {
+        "claim": "Demography's textbook person lives a life of stages fixed in advance, each entered at a predictable age, the stage settling when to marry, how many children to have, when to leave home and stop work.",
+        "mark": "not sure",
+        "why": "Given as the real field's textbook model. Older family life-cycle models did set ordered stages, but demography's textbooks do not hold that the stage of life settles such choices, and the life-course approach has long allowed for varied and disordered lives; as a portrait of the field it is a caricature. q15 rests on it.",
+        "done": "make again"
+      },
+      {
+        "claim": "People marry late after a failed harvest, move because kin write from the city, and so on: the great choices of life follow events, not a calendar.",
+        "mark": "true",
+        "why": "Historical demography finds marriage put off in bad harvest years, and migration studies find moves follow letters and help from kin who went before.",
+        "done": "kept"
+      },
+      {
+        "claim": "Households, kin and local bodies such as a parish school shape and often overrule a person's feelings about marrying, moving or having children.",
+        "mark": "true",
+        "why": "Given as the writer's argument; that family, kin networks and local institutions bear on such choices is a settled finding of demography and sociology.",
+        "done": "kept"
+      },
+      {
+        "claim": "Hope and fear are things no table can count (q17's choice 3).",
+        "mark": "not sure",
+        "why": "Stated as a general truth, it is doubtful: surveys measure hopes, fears and intentions, and their answers are counted in tables. The passage says only that no census recorded them. The choice cannot be changed without changing the question.",
+        "done": "make again",
+        "from": "made-2024-s1-q17-1 choice 3"
+      }
+    ]
+  }
 }
