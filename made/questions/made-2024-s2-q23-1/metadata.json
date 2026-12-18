@@ -22,5 +22,31 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0222",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "People who talk to themselves aloud have long been teased as odd and told to keep their thinking silent.",
+        "mark": "true",
+        "why": "A common view, as old as the jokes about it: talking to oneself is widely taken as a sign of being a little strange, and silent thought as the grown-up way.",
+        "done": "kept"
+      },
+      {
+        "claim": "Naming a chore, or its steps, aloud may help the mind keep track of it.",
+        "mark": "true",
+        "why": "Said only as 'may help', and that is borne out: work on self-directed speech finds that saying a task or its next step aloud can help one hold it in mind and switch between steps. The institute, its study, its team, its figures and its quotation are said plainly to be imaginary, and are not listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "The bright verdict that those who talk to themselves are cleverer than the silent says more than such work shows.",
+        "mark": "true",
+        "why": "The text gives the verdict as a joking headline and says at once that it is more tangled than it sounds, then claims only a 'may help'; that framing is right: no such work shows that self-talkers are cleverer.",
+        "done": "kept"
+      }
+    ]
+  }
 }
