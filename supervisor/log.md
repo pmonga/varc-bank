@@ -1775,3 +1775,13 @@ One short entry for each round, newest last.
 - Ran on 94d2687: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0 files (28 active, 13 draft).
 - Decided, the owner's to overrule: q19-2's rewritten choice keeps the label "twist or reversal"; the brief is not changed (0208's question).
 - Sent 0210 (blind 22, draft sheet of 22 items), 0211 (blind 23 + side by side). Queue: 0209 (running), 0210, 0211.
+
+## Round 164 — Fri 18 Dec 2026, 21:17 IST
+
+- New: report 0209 (read whole). No new owner entry. Agent on 0210.
+- **Merge reviewed: `630b0eb` (0209). Sound.** Only facts in the four units + BANK_STATUS line; no text, code, test, protected or past_papers change; no secret; no skip/only/todo.
+- Read all 32 claims (whole batch): agree with every mark and every rule 5 left-off.
+- Agent's question (p3-2 under rule 7): kept, by round 158's test (parent's run in an invented world is what a brief asks; no real story retold).
+- Ran on 630b0eb: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0 files (28 active, 13 draft).
+- Decided nothing new. for-owner: one "Taken in" line. No note sent: 0211 still queued.
+- Queue: 0210 (running), 0211.

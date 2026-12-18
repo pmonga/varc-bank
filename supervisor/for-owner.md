@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 21:17 IST. The fact lists of the four CAT 2024 slot 1 units made again (0209) are in. Checked: sound.** All checks pass (500 tests) on `main` `630b0eb`.
+  - 32 claims, all true. I read all 32 and agree. Nothing to make again.
+  - The agent asked whether the archives set follows its past paper's run of argument too closely. It does follow it, in a made-up university; that is what a brief asks, and it retells no real story. Kept, by the test already in use.
+  - **Next:** the two blind readings of all 22 draft questions (0210 running, 0211 queued).
+
 - **18 Dec 2026, 21:09 IST. Two more CAT 2024 slot 1 units made again (0207, 0208). Checked: sound.** All checks pass (500 tests) on `main` `94d2687`.
   - The fourth reading set is now on an open notice board website in a made-up hill town, nearly lost to junk adverts and saved from a copy at its school. Every cause in it works so in the real world. I answered its 4 questions before reading their answers: 4 of 4 agree.
   - The summary on systems of measure: only the doubted wrong choice is written again. It now just turns the paragraph round. I agree with its answer.

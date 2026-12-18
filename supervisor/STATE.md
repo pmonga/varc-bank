@@ -1,5 +1,20 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 21:17 IST, round 164.
+
+- **Head of `main` last reviewed:** `630b0eb` (0209 merge). Report 0209 read whole. **Sound.**
+  - Diff `94d2687..630b0eb`: only `facts` (+ `updated` line moved) in 3 passage.json (2024-s1 p1-2, p3-2, p4-2) and q19-2 metadata.json; BANK_STATUS 1 line. No code, test, package, protected, text or past_papers change; no secret; no skip/only/todo.
+  - Facts read: all 32 (whole batch). I agree with every mark (q19-2's "metric system bears the mark of the one culture that devised it" is an argued claim, fairly held; true). Rule 5 left-offs right.
+  - **Agent's question, rule 7 on p3-2:** its run follows the parent's (a field that annexed others now borrows; a model of the sure chooser; one recent account faulted for dropping the go-betweens), set in an invented university. **Judged: kept.** By the standing test of round 158: a parent's run carried into a new, invented world is what a brief asks (the design copy keeps "the steps"); it retells no real event, history or life with the names changed. Told the owner under "Taken in"; no new rule.
+  - Ran (main 630b0eb, load ~7.5, agent on 0210): types 0; npm test 500 pass; check-made 0 (all checks pass; no unit without facts, none make again); check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (28 active, 13 draft).
+- **Decided this round:** nothing new (rule 7 judged by round 158's test).
+- **Queue:** 0210 (running, blind 22 of the draft sheet), 0211 (blind 23 + readers-22-23).
+- **On 0210/0211:** only blind/compare/readers files + BANK_STATUS; sheet 22 items; answers committed alone first. Then my read: every item the blinds part on or are not sure of, and at least 8 more with my answer first. **Watch q24-2 (candle), q16-2 (tone), q21-2 (fridge door).**
+- **Next notes to write:** after 0211 and my read: validate/active the sound drafts (and take out old order units q19-4, q24-1, q06-1 of 2025 when new are active). `docs/For_the_reader.md` note (entry 10; not urgent). Learning notes for skills with none (entry 10.3). Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small; mountain years (`made-2025-s3-p4-1`). Then CAT 2024 slot 2 briefs.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 21:09 IST, round 163.
 
 - **Head of `main` last reviewed:** `94d2687` (0208 merge; 0207 merge `189065f`). Reports 0207, 0208 read whole. **Both sound.**
