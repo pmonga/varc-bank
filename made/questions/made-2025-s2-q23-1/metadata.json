@@ -21,5 +21,61 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0141",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "Every English villein was a peasant.",
+        "mark": "true",
+        "why": "A villein was an unfree tenant who worked the land; the villeins were a part of the peasantry, the wider word.",
+        "done": "kept"
+      },
+      {
+        "claim": "To lawyers and clerks of the 1300s and 1400s, 'villein' named a legal bond to a lord's land.",
+        "mark": "true",
+        "why": "Villeinage was a status of English law in those centuries, written of in manor court rolls and law books; the villein held his land of the lord and was tied to the manor.",
+        "done": "kept"
+      },
+      {
+        "claim": "Today's word for a scoundrel comes from that word and has lost the legal tie.",
+        "mark": "true",
+        "why": "Modern 'villain' comes from the same Old French word as 'villein' and means only a wrongdoer; the tie to the land is gone.",
+        "done": "kept"
+      },
+      {
+        "claim": "Most accounts of rural life pass over the change in the villein's bond.",
+        "mark": "not sure",
+        "why": "The end of villeinage after the Black Death is one of the best-known turns in English rural history and is treated in most histories of it; that most accounts pass it over is doubtful. It is said in the opening sentence, which names the two words and the change that the gap question's rulings on gaps 1 and 2 rest on, so it is not changed here.",
+        "done": "make again"
+      },
+      {
+        "claim": "In the 1300s and 1400s, after plague had cut the number of workers, the villein's bond to the manor slowly loosened.",
+        "mark": "true",
+        "why": "The Black Death of 1348 to 1349 and later plagues left labour scarce, and lords had to grant better terms; villeinage wore away over the next century and a half.",
+        "done": "kept"
+      },
+      {
+        "claim": "By the end of that age few such bonds were left.",
+        "mark": "true",
+        "why": "By about 1500 villeinage in England was rare; a few bondmen were still freed in the 1500s, which 'few' allows.",
+        "done": "kept"
+      },
+      {
+        "claim": "The word sank from a word of law into a word of blame.",
+        "mark": "true",
+        "why": "The villein to villain shift is a standard case of a word's meaning worsening.",
+        "done": "kept"
+      },
+      {
+        "claim": "Other words for country people may have gone the same way.",
+        "mark": "true",
+        "why": "Raised as a matter to look into; and some did, such as 'churl' and 'boor', once words for a countryman.",
+        "done": "kept"
+      }
+    ]
+  }
 }
