@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s1-q23-2",
+  "answer_form": "choice",
+  "text": "Of these four sentences, which gives the fullest account of what the passage tells?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Automated adverts overran every one of Pellingrove's websites in turn, and the town was left with no place of its own on the web."
+    },
+    {
+      "id": "2",
+      "text": "Overrun by automated adverts, the open notice board nearly died; its revival rests on a copy kept safe at the school."
+    },
+    {
+      "id": "3",
+      "text": "Mocked by the town's teenagers from its earliest days, the notice board lost its readers and came close to being shut for good."
+    },
+    {
+      "id": "4",
+      "text": "Automated adverts buried the town's open notice board so deeply that in the end nothing of it was left anywhere at all."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2024-s1-p4-2"
+}

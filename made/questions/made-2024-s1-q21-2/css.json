@@ -1,0 +1,43 @@
+{
+  "asks": "the one of four descriptions that does not fit the board as the passage gives it",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "the opening two paragraphs give the board's traits: plain, unpictured, open, cheap, quick, nicknamed in scorn, and the oldest of the town's websites but younger than the cards in the post office window"
+  },
+  "entry_point": "the one superlative of the opening, and the limit set on it in the same sentence",
+  "ways": [
+    "Traits with their limits"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "the new words, cheap and open to any poster, may read like a change of what the passage says",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "the likeness is drawn from a nickname meant unkindly, so it may look like a stretch",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it leaves out the shy, so a strict reader may count it as not quite what the passage says",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the first two paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: it drops one word of the passage's group, the shy, but stays fair"
+    }
+  }
+}

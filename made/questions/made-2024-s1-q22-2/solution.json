@@ -1,0 +1,38 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Read the word against the one it turns round",
+      "steps": [
+        "Find the paragraph of the guarded pages: each was scrubbed of adverts and given a question a roaming program would not know.",
+        "Read the coined word against the familiar one: a welcome mat asks people in; an unwelcome one keeps something out.",
+        "Choose the choice that names keeping the programs from posting."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "the passage gives that work to the board as a whole, in its last paragraph; the guarded pages are a measure against the programs"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the passage says anyone may still read the guarded pages, and the guard is on the rebuilt pages, not on every page there is; readers are lumped in with the programs"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the school's network was closed already, and nothing roaming the web could reach it; the guards were put on the public pages being rebuilt"
+    }
+  ],
+  "check": "the fifth paragraph says each rebuilt page was scrubbed and given a guard a roaming program would not pass, that anyone may read and only those who know the answer may post, and names the pages unwelcome mats; the chosen line is that measure; the others give the board's later work, shut out readers too on every page, or put the guard where no program could reach",
+  "sure": "sure",
+  "doubt": null
+}
