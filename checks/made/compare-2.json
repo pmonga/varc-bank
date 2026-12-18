@@ -1,0 +1,108 @@
+{
+  "note": "0105",
+  "blind": 2,
+  "items": [
+    {
+      "item": "set 1, question 1",
+      "id": "made-2025-s1-q02-2",
+      "made_answer": "2",
+      "blind_answer": "2",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "item": "set 1, question 2",
+      "id": "made-2025-s1-q03-2",
+      "made_answer": "3",
+      "blind_answer": "3",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "item": "set 1, question 3",
+      "id": "made-2025-s1-q04-2",
+      "made_answer": "2",
+      "blind_answer": "2",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "item": "set 1, question 4",
+      "id": "made-2025-s1-q05-2",
+      "made_answer": "2",
+      "blind_answer": "2",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "item": "set 2, question 1",
+      "id": "made-2025-s2-q01-2",
+      "made_answer": "4",
+      "blind_answer": "4",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "item": "set 2, question 2",
+      "id": "made-2025-s2-q02-2",
+      "made_answer": "2",
+      "blind_answer": "2",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "item": "set 2, question 3",
+      "id": "made-2025-s2-q03-2",
+      "made_answer": "3",
+      "blind_answer": "3",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "item": "set 2, question 4",
+      "id": "made-2025-s2-q04-2",
+      "made_answer": "1",
+      "blind_answer": "1",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "item": "alone 1",
+      "id": "made-2025-s1-q11-2",
+      "made_answer": "1",
+      "blind_answer": "1",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "item": "alone 2",
+      "id": "made-2025-s1-q16-2",
+      "made_answer": "1",
+      "blind_answer": "1",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "item": "alone 3",
+      "id": "made-2025-s1-q18-2",
+      "made_answer": "3",
+      "blind_answer": "3",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "item": "alone 4",
+      "id": "made-2025-s1-q19-2",
+      "made_answer": "3124",
+      "blind_answer": "3142",
+      "agree": false,
+      "blind_sure": "sure"
+    }
+  ],
+  "totals": {
+    "items": 12,
+    "agree": 11,
+    "differ": 1,
+    "not_sure": 0
+  }
+}
