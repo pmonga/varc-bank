@@ -1,0 +1,167 @@
+{
+  "id": "2024-s1-p1",
+  "of": "passage",
+  "note": "0196",
+  "status": "draft",
+  "kind_of_writing": "a commentary on work and the economy that defines a practice, traces its revivals, weighs its promise, then doubts it",
+  "words": 505,
+  "paragraphs": 7,
+  "reading_weight": "light to middling: plain sentences, a few dates, names and quoted phrases, gaps where the text was cut; about five hard words",
+  "tone": "measured and fair, turning mildly sceptical at the close",
+  "features": [
+    "early paragraphs set a rival system, prized for speed and sameness, against the practice's room for judgment; a later question must infer from this what the rival system lacks",
+    "a closing paragraph that turns on the earlier praise: an older form of the practice is shown as closed and rigid, so the practice does not bring fresh thinking of itself, and the text ends on a condition, that it thrives only if it is not too organised; one question asks what that older form shares with the rival system, another asks which statement agrees with the text",
+    "a paragraph of history in which each revival of the practice is a reaction against the rival system, the latest spurred by a newer public worry, followed by a paragraph naming two groups who would pay for the practice's work, each for its own reason; a question asks for the one choice not given as a cause of the latest revival",
+    "a paragraph of doubt about the practice's power to make many jobs, giving two reasons: those put out of work elsewhere are hard to retrain, and rules favour the large; a question asks for the reason",
+    "a modern case from a new industry offered as a model of the practice's creative spirit, which a wrong choice ties to the closed older form"
+  ],
+  "questions": [
+    {
+      "parent": "2024-s1-q05",
+      "kind": "inference",
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ],
+      "steps": [
+        "Read the closing paragraph: the older form is said not to bring fresh thinking.",
+        "Read the earlier paragraphs: the rival system is built for sameness and leaves no room for the worker's own ideas.",
+        "Choose the one trait the text gives to both."
+      ],
+      "form": "four choices, each a clause completing the stem",
+      "asks": "what, by inference, two things the text describes apart have in common",
+      "right_answer": "the one trait the text gives to both, though in different paragraphs: neither, of itself, fosters fresh thinking",
+      "traps": [
+        {
+          "parent_choice": "2",
+          "trap": "names a trait the text stresses for the older form only, closing its doors to newcomers, and nothing says it of the rival system",
+          "fault": "half right"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "names the unequal ranks of the older form, but the text says nothing of ranks in the rival system",
+          "fault": "half right"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "borrows a theme the text gives only to one group of buyers and fixes it on both as a fault, which the text never finds in either",
+          "fault": "outside the text"
+        }
+      ]
+    },
+    {
+      "parent": "2024-s1-q06",
+      "kind": "author-agrees",
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ],
+      "steps": [
+        "Turn the double negative: look for the one statement the text supports.",
+        "Find the closing condition: the practice thrives only if it is not too organised.",
+        "Choose the statement that says too much order could choke its fresh thinking."
+      ],
+      "form": "four choices, each one sentence; the stem is a double negative",
+      "asks": "which one statement agrees with the views of the text, asked through a double negative",
+      "right_answer": "restates the closing warning: too much organisation could stifle the practice's fresh thinking",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "sounds like the praise the text gives, but makes fresh thinking built into the practice, which the close denies",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "joins two things named side by side in the history paragraph, and turns a reaction against the rival system into an inspiration by it",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "links the modern case, offered as fresh and creative, to the closed older form, a tie the text never makes",
+          "fault": "outside the text"
+        }
+      ]
+    },
+    {
+      "parent": "2024-s1-q07",
+      "kind": "fact-stated",
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ],
+      "steps": [
+        "Find the paragraph that raises the doubt about jobs.",
+        "Note its two reasons: retraining is hard, and rules favour big firms.",
+        "Choose the choice that gives the second reason."
+      ],
+      "form": "four choices, each a clause completing the stem",
+      "asks": "why, as the text says, the writer doubts the practice can make many jobs now",
+      "right_answer": "gives the stated reason that rules and their demands favour the large over the small",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "offers a common-sense reason, the small scale of the practice, which the paragraph of doubt does not give",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "turns the text's point that displaced workers are hard to retrain into a claim that they would not want the work",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "brings in the closed older form, a point of past history from the last paragraph, as the reason for today's doubt",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "parent": "2024-s1-q08",
+      "kind": "fact-stated",
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ],
+      "steps": [
+        "Turn the stem: three choices are stated causes of the latest revival; find the one that is not.",
+        "Tie one choice to the newer public worry at the end of the history paragraph.",
+        "Tie two choices to the two groups of buyers in the next paragraph.",
+        "The choice left matches no stated cause; choose it."
+      ],
+      "form": "four choices, each a short phrase completing the stem; the stem asks for the exception",
+      "asks": "the one of four that the text does not give as a cause of the latest revival",
+      "right_answer": "a preference that sounds close to the practice's spirit but is nowhere named as a cause",
+      "traps": [
+        {
+          "parent_choice": "2",
+          "trap": "stated, but in the history paragraph, apart from the buyers; a reader who looks only at the buyers' paragraph may think it missing",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "given as one of the two groups of buyers, not in so many words as a cause, so it can look like the one left out",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "also given as a group of buyers rather than as a cause, and its own angle is not in the history paragraph",
+          "fault": "true but not what is asked"
+        }
+      ]
+    }
+  ]
+}

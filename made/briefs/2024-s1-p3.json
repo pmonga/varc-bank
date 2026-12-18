@@ -1,0 +1,165 @@
+{
+  "id": "2024-s1-p3",
+  "of": "passage",
+  "note": "0196",
+  "status": "draft",
+  "kind_of_writing": "an essay on ideas in a social science: a field once closed now borrows, and one recent account is faulted",
+  "words": 507,
+  "paragraphs": 5,
+  "reading_weight": "heavy: long sentences, field terms and borrowed phrases, several names, images of war and empire; about ten hard words",
+  "tone": "wry at the start, then analytic, ending critical",
+  "features": [
+    "an opening paragraph in two halves: a leading figure carries the field's own tools outward into areas of life beyond it, yet lets nothing of other fields in; the figure is called a picture of the field's proud age; a question asks the point the paragraph makes about such figures",
+    "a second paragraph that opens on a dry, mocking line about the fall of a once all-powerful field, then gives cases of its members reaching out and borrowing from other fields; a question asks the writer's attitude in that line and its paragraph",
+    "a paragraph setting out the field's model of a person, whose wants come first and decide the choices made, followed by one that calls this model the field's textbook figure and says another field doubts it; a question asks what a term for this figure means in the text",
+    "a closing paragraph that credits a named scholar's account for closing a chain of three links with a new element, then turns, on a word of contrast, to fault it for stripping out the go-betweens that once stood inside the chain, which the text calls vital; a question asks what the account is faulted for"
+  ],
+  "questions": [
+    {
+      "parent": "2024-s1-q15",
+      "kind": "meaning-in-context",
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ],
+      "steps": [
+        "Find the paragraph that sets out the model: wants come first and drive choices.",
+        "Find the next paragraph's contrast of the textbook figure with people who act against reason.",
+        "Choose the choice that names one who chooses by reason to serve their own wants."
+      ],
+      "form": "four choices, each a clause completing the stem",
+      "asks": "what a borrowed term for the field's model person refers to, as inferred from the text",
+      "right_answer": "a person who decides by reason, according to the wants they already hold",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "adds a claim about the figure's indifference to others, which sounds like self-interest but the text never says",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "gives the mark of the open, borrowing members of the second paragraph, the very opposite of the closed model",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "takes the areas beyond the field, where the leading figure used its tools, and makes them the figure's own ground of choice",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2024-s1-q16",
+      "kind": "tone",
+      "skills": [
+        "S-read-tone",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-tone-words",
+        "K-context-clues"
+      ],
+      "steps": [
+        "Read the line: it calls the field once all-powerful and says that age is past, a dry, mocking note.",
+        "Read on: the paragraph says members once closed now borrow from other fields.",
+        "Choose the choice that joins a mocking tone to that content."
+      ],
+      "form": "four choices, each a clause completing the stem: an attitude word, then what it is about",
+      "asks": "the writer's attitude in a quoted line and the paragraph it opens",
+      "right_answer": "a mocking note about members of the field who once shunned other fields and now take them in",
+      "traps": [
+        {
+          "parent_choice": "2",
+          "trap": "reads the fall from power as a failure to forecast, which the paragraph never mentions",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "reads the fall from power as a failure in times of crisis, which the paragraph never mentions",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "keeps the paragraph's content but sets the writer against the borrowing, when a later paragraph welcomes help from another field",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2024-s1-q17",
+      "kind": "fact-stated",
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ],
+      "steps": [
+        "Go to the closing paragraph and its word of contrast.",
+        "Note the fault: the go-betweens that once stood inside the chain are stripped out, leaving a bare link of feeling and behaviour.",
+        "Choose the choice that names that leaving out."
+      ],
+      "form": "four choices, each a clause completing the stem",
+      "asks": "for what the writer faults a named scholar's approach",
+      "right_answer": "joining feeling to the field's own kind of behaviour while leaving out the bodies that stand between them",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "names the right go-betweens but calls their part small, the reverse of the weight the text gives them",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "turns leaving the go-betweens out into actively belittling them, a stronger charge than the text makes",
+          "fault": "too strong"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "faults the new element that the text credits the account for bringing in",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2024-s1-q18",
+      "kind": "purpose-of-part",
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ],
+      "steps": [
+        "Read the opening paragraph's two halves: tools carried out, nothing let in.",
+        "Say its point: such figures exported their method and imported nothing.",
+        "Choose the choice that keeps both halves."
+      ],
+      "form": "four choices, each a clause completing the stem",
+      "asks": "the point the first paragraph makes about members of the field like the figure it names",
+      "right_answer": "keeps both halves: they used the field's tools on matters beyond it, and took in nothing from other fields",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "says they gained from carrying their tools outward, which sounds like the praise of a proud age but the paragraph never says",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "names both directions of travel, but the wrong way round: borrowing in, and refusing to lend out",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "reads keeping others' ideas out as guarding against raids by others, when the paragraph has the field doing the raiding",
+          "fault": "twist or reversal"
+        }
+      ]
+    }
+  ]
+}
