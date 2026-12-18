@@ -1,0 +1,168 @@
+{
+  "id": "2025-s2-p4",
+  "of": "passage",
+  "note": "0139",
+  "status": "draft",
+  "kind_of_writing": "the opening of a scholarly reference work, which argues for its own approach: joining a branch of the humanities to a group of sciences that study the same object",
+  "words": 485,
+  "paragraphs": 4,
+  "reading_weight": "middling: long academic sentences full of abstract nouns, no figures, about six hard words",
+  "tone": "earnest, persuasive, academic",
+  "features": [
+    "a line in the third paragraph claiming that joining two kinds of study yields knowledge that serves a wider understanding; a question asks what follows from it, and wrong choices scramble its key words or swap its means and its end",
+    "a paragraph holding that the felt, subjective side of the object is every bit as real as a measured record of it, set beside that record, not in its place; a question asks what is not true of that paragraph",
+    "an example in the last paragraph, given to show that the humanities can span several sciences: it lists sensory details and how different groups meet one object differently; the next sentence adds a further point with an adding word, which a wrong choice takes for the example",
+    "other fields named once in passing in the third paragraph, which a wrong choice borrows and credits with a method the text never gives",
+    "a stance held to the end: both approaches are needed together and neither is ranked above the other; a wrong choice ranks one higher",
+    "a view the text rejects (that the object is no more than its bare physical form), set against three views it holds; a question with a stem of two turns asks for the one whose denial would not clash with the text"
+  ],
+  "questions": [
+    {
+      "parent": "2025-s2-q18",
+      "kind": "inference",
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ],
+      "steps": [
+        "Restate the quoted line in plain words: the joining is the means, the wider understanding is the end.",
+        "Find the choice that keeps that means and that end, in that order.",
+        "Choose it."
+      ],
+      "form": "four choices, each one sentence; the stem quotes a line of the text",
+      "asks": "which conclusion may validly be drawn from a line the stem quotes",
+      "right_answer": "keeps the line's own order: joining the two kinds of study is the way, a fuller understanding the goal",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "reuses the line's key words in a jumbled order, so it sounds familiar, yet the result means nothing the line says",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "keeps the line's parts but swaps means and end: what the line aims at becomes the method, and the method becomes the aim",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "narrows the line to one felt part of the object, and makes the joined fields themselves the thing to be understood",
+          "fault": "part for the whole"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s2-q19",
+      "kind": "fact-stated",
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ],
+      "steps": [
+        "Restate the stem: find the one statement that the paragraph does not bear out.",
+        "Read the paragraph's claims: the felt side is supplied by the humanities and counts as fully real, beside the measured record.",
+        "The choice that turns equally real into able to stand in for the record is the one; choose it."
+      ],
+      "form": "four choices, each one sentence; the stem asks for the one not true",
+      "asks": "the one statement that the reasoning of a single paragraph fails to bear out",
+      "right_answer": "the one that turns a claim of equal standing into a claim that the felt side can take the measured record's place",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "speaks of reading written accounts to learn how people feel, which may seem a step beyond the paragraph, but the paragraph says it",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "puts the inner side level with the physical, which sounds bold enough to be false, yet it is the paragraph's own claim",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "ties memory and imagination to written accounts, which may seem to add a link, but the paragraph says the past lives on in them",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s2-q20",
+      "kind": "purpose-of-part",
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ],
+      "steps": [
+        "Find the example in the last paragraph and what it lists.",
+        "Read the point stated just before it: the humanities span several sciences.",
+        "Of the choices, keep the one that is part of what the example itself holds.",
+        "Choose it."
+      ],
+      "form": "four choices, each a clause that completes the stem",
+      "asks": "what an example in the text is used to show",
+      "right_answer": "one of the things the example itself holds: that different groups meet the same object in different ways",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "ranks one approach above the other, when the text holds both needed together and ranks neither",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "takes a field named only in passing in an earlier paragraph and credits it with a method the text never mentions",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "a point the text does make, but in the next sentence, brought in with an adding word as a further point; it is not what the example shows",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s2-q21",
+      "kind": "author-agrees",
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ],
+      "steps": [
+        "Restate the stem of two turns: for three choices, denying them clashes with the text; find the one whose denial does not.",
+        "Deny each choice and test it against the text.",
+        "The choice that states the view the text rejects, denied, agrees with the text; choose it."
+      ],
+      "form": "four choices, each one sentence completing the stem; the stem stacks two turns",
+      "asks": "the one statement whose denial would not go against the text's argument",
+      "right_answer": "the statement of the view the text rejects, that the object is no more than its bare physical form; denied, it lands on the text's own view",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "says a written account needs no outside aid to give a true sense of the object, which the text never states outright, so its denial can seem harmless; yet that denial goes against the text's claim that the felt side is real",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "names a concern the text gives to one science, not to the humanities, so it can seem outside the text; its denial still clashes with the claim that the humanities add to that science",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "echoes the text closely, so a reader who loses one of the two turns picks it as the one that fits",
+          "fault": "true but not what is asked"
+        }
+      ]
+    }
+  ]
+}

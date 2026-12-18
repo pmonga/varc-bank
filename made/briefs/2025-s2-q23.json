@@ -1,0 +1,50 @@
+{
+  "id": "2025-s2-q23",
+  "of": "question",
+  "note": "0139",
+  "status": "draft",
+  "kind": "place-sentence",
+  "sentences": 4,
+  "words": 170,
+  "joins": [
+    "the given sentence: a long one that grants a narrower term is tied to a wider one, then holds that the narrower keeps a link later thought let slip; it speaks of writers of a period, so the period must be named before it",
+    "the paragraph's opener: why one writer chose the narrower term over the wider one, to bring out a change that has been overlooked",
+    "a sentence that says what that change was and when it came, naming the period",
+    "a sentence with an adding word that gives a second gain of tracing the term's past, and turns to a further matter",
+    "the gaps: one before the opener, one between the opener and the line that names the change, one after that line, one at the close; the choices list them out of their order"
+  ],
+  "skills": [
+    "S-place-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-reference-words",
+    "K-signal-words"
+  ],
+  "steps": [
+    "The given sentence points to a period, so a period must be named before it.",
+    "Find the line that names the period and the change in the term.",
+    "Place the sentence after it: it says why the narrower term mattered, and the adding word of the next line gives a second gain.",
+    "Find the choice that names that gap."
+  ],
+  "form": "four choices, each naming a gap",
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "right_answer": "the gap just after the line that names the period and the change in the term, and before the line that adds a second gain",
+  "traps": [
+    {
+      "parent_choice": "2",
+      "trap": "a broad sentence can look like an opener, but at the start no period has been named, so its pointer to one has nothing to point to",
+      "fault": "a pointer with nothing before it"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "it seems to explain the writer's choice of term at once, but it would split the overlooked change from the line that says what that change was",
+      "fault": "breaks a fixed pair"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "a long weighty sentence can look like a close, but by then the paragraph has moved on to that further matter, far from the period it speaks of",
+      "fault": "no tie to the lines around it"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "2025-s2-q17",
+  "of": "question",
+  "note": "0139",
+  "status": "draft",
+  "kind": "summary",
+  "sentences": 7,
+  "words": 155,
+  "joins": [
+    "an opener on how a long run of ordinary practice made a mixed result, glossed in a colon",
+    "a sentence that grants the result was never aimed at, then says it did much good all the same",
+    "a first finding: what was made for a plain practical end did better at that good than what was set aside for it",
+    "a second finding, from a far earlier time: the practice was as likely to help as to harm",
+    "a concession: not every such result is worth the same, shown by a pair of cases set side by side",
+    "a closer opened with a turn word, which names an old view now shown wrong in two halves: that the doers are set against the good, and that it would thrive without them"
+  ],
+  "skills": [
+    "S-judge-summary",
+    "S-main-point"
+  ],
+  "knowledge": [
+    "K-summary-tests"
+  ],
+  "steps": [
+    "State the point: the practice has often made a mixed and rich result, as likely to help as to harm, and the old view in both its halves is wrong.",
+    "Find the choice that keeps the finding and both halves of the view it overturns.",
+    "Choose it."
+  ],
+  "form": "four choices, each a one-sentence summary",
+  "asks": "the summary that best keeps the essence of a short text",
+  "right_answer": "the only choice that keeps the even chance of help or harm, the mixed result, and both halves of the old view the closer overturns",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "takes one finding from one plain practical case and makes it a general rule, and drops the old view the text argues against",
+      "fault": "too strong"
+    },
+    {
+      "parent_choice": "2",
+      "trap": "close to the point and keeps the clash with the old view, but holds only one of its two halves, drops the mixed result, and blurs what is kept safe",
+      "fault": "half right"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "joins two separate findings, putting the result of one study into the other, so it reads as one neat claim",
+      "fault": "twist or reversal"
+    }
+  ]
+}
