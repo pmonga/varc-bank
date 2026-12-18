@@ -33,7 +33,23 @@
  *   9. a skill or knowledge id is not on study/skills.md or study/knowledge.md;
  *  10. any string of a made file holds eight words in a row of a passage or question of the bank (past_papers/read), of a learning note
  *      (study/notes), or of a kept key page (past_papers/raw-keys/*.body, its tags taken out; this folder is on the box only, and where
- *      it is not there the check says so and goes on).
+ *      it is not there the check says so and goes on);
+ *  11. (note 0099) a made unit is too close to its parent. The text compared is a made passage's text, or a standing-alone question's
+ *      text with its direction line (the first line) set aside, against the same of its parent. Both are cut into sentences (at . ! ?
+ *      and at line ends; a line's label, "1." or "Sentence:", and a gap mark, "____(1)____", taken out); a sentence is its words, lower
+ *      case, letters and digits only. It fails when
+ *        - any five words in a row of one of its sentences are five words in a row of a sentence of its parent; or
+ *        - its likeness to its parent is 0.23 or more. The likeness of two sentences is 2 x (the longest common subsequence of their
+ *          word lists) / (the words of both). The likeness of a unit is the mean, over its sentences of six words or more, of each
+ *          one's highest likeness to any parent sentence of six words or more;
+ *  12. (note 0099) a brief (made/briefs/<parent id>.json: what the maker of a unit has in place of its parent) is not of a parent that
+ *      is there; misses a field, or one is empty; its kind, its words or paragraphs, or its questions are not its parent's; its traps
+ *      do not carry each wrong choice of its parent, one each; or it holds five words in a row of its parent's passage or questions
+ *      (their text, choices and sentences), or a word its parent writes as a name (with a capital letter inside a sentence, and never
+ *      in lower case).
+ *
+ * Every message names ids and numbers only, never a word of a text, so the maker of a unit can run it blind (note 0099): a value read
+ * from a made file is printed only when it looks like an id, else as "(not an id)".
  */
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -48,6 +64,11 @@ export const STATUS_MADE = "draft";
 export const MADE_HOW = "written by AI";
 export const WORDS_WITHIN = 0.15;
 export const MOST_RIGHT_LONGEST = 1;
+/** The closeness check (note 0099): the run of words that may not be shared, the likeness line, and the shortest sentence counted. */
+export const RUN = 5;
+export const LIKENESS_LINE = 0.23;
+export const MIN_SENTENCE = 6;
+export const BRIEF_DIR = "briefs";
 const FILES = ["question.json", "solution.json", "css.json", "metadata.json"];
 const FORBIDDEN = /^(level|time|key)$|(^|_)(level|time)(_|$)/i;
 /** The fields that may be empty, by file and path, and when. */
@@ -58,7 +79,7 @@ const MAY_BE_EMPTY: Record<string, (rec: any, all: Record<string, any>) => boole
   "solution.json:doubt": (_r, a) => a["solution.json"]?.sure === "sure",
 };
 
-export interface MadeResult { code: 0 | 1; problems: string[]; checked: string[]; notes: string[] }
+export interface MadeResult { code: 0 | 1; problems: string[]; checked: string[]; notes: string[]; briefs: string[]; closeness: Record<string, { likeness: number; runs: number }> }
 
 const words = (s: string): string[] => s.toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
 function shingles(w: string[], n = SHINGLE): string[] { const out: string[] = []; for (let i = 0; i + n <= w.length; i++) out.push(w.slice(i, i + n).join(" ")); return out; }
@@ -76,6 +97,65 @@ const setEq = (a: unknown, b: unknown): boolean => {
 };
 const within = (n: number, of: number): boolean => of > 0 && Math.abs(n - of) <= WORDS_WITHIN * of;
 const body = (text: string): string => text.split("\n").slice(1).join("\n");
+/** A value read from a made file, printed only when it looks like an id (never a word of a text). */
+const tag = (v: unknown): string => { const x = String(v); return /^[A-Za-z0-9_.-]{1,40}$/.test(x) && /[\d-]/.test(x) ? x : "(not an id)"; };
+/** A field's name, printed only when it looks like one. */
+const key = (k: string): string => (/^[A-Za-z0-9_.[\]]{1,60}$/.test(k) ? k : "(a field)");
+
+/** A text cut into sentences, each kept as it is written (rule 11): at . ! ? and at line ends, labels and gap marks taken out. */
+export function sentenceTexts(text: string): string[] {
+  const out: string[] = [];
+  for (const raw of text.replace(/_+\s*\(\s*\d+\s*\)\s*_*/g, "\n").split("\n")) {
+    const line = raw.replace(/^\s*(\d+\s*[.)]|(sentence|paragraph|passage)\s*[-:–—])\s*/i, "");
+    for (const s of line.split(/[.!?…]+(?=[\s"'’”)\]]|$)/)) if (words(s).length) out.push(s.trim());
+  }
+  return out;
+}
+/** A text's sentences, each as its list of words (lower case, letters and digits only). */
+export const sentencesOf = (text: string): string[][] => sentenceTexts(text).map(words);
+/** The length of the longest common subsequence of two word lists. */
+export function lcs(a: string[], b: string[]): number {
+  let prev = new Array(b.length + 1).fill(0);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = new Array(b.length + 1).fill(0);
+    for (let j = 1; j <= b.length; j++) cur[j] = a[i - 1] === b[j - 1] ? prev[j - 1] + 1 : Math.max(prev[j], cur[j - 1]);
+    prev = cur;
+  }
+  return prev[b.length];
+}
+/** The likeness of two sentences: 2 x LCS / (the words of both). */
+export const likeness = (a: string[], b: string[]): number => (a.length + b.length ? (2 * lcs(a, b)) / (a.length + b.length) : 0);
+/** The likeness of a unit's sentences to its parent's: the mean, over its sentences of six words or more, of each one's best. */
+export function unitLikeness(unit: string[][], parent: string[][]): number {
+  const us = unit.filter((x) => x.length >= MIN_SENTENCE), ps = parent.filter((x) => x.length >= MIN_SENTENCE);
+  if (!us.length || !ps.length) return 0;
+  let sum = 0;
+  for (const u of us) { let best = 0; for (const p of ps) best = Math.max(best, likeness(u, p)); sum += best; }
+  return sum / us.length;
+}
+/** How many runs of five words in a row of the unit's sentences are runs of the parent's sentences. */
+export function sharedRuns(unit: string[][], parent: string[][]): number {
+  const set = new Set(parent.flatMap((x) => shingles(x, RUN)));
+  return unit.reduce((n, x) => n + shingles(x, RUN).filter((y) => set.has(y)).length, 0);
+}
+/** The closeness of a made text to its parent's text (rule 11). */
+export function closeness(unitText: string, parentText: string): { likeness: number; runs: number } {
+  const u = sentencesOf(unitText), p = sentencesOf(parentText);
+  return { likeness: unitLikeness(u, p), runs: sharedRuns(u, p) };
+}
+/** The words a text writes as a name: with a capital letter inside a sentence, and never in lower case (rule 12). */
+export function namesOf(texts: string[]): Set<string> {
+  const caps = new Set<string>(), lower = new Set<string>();
+  for (const t of texts) for (const s of sentenceTexts(t)) {
+    const toks = s.match(/[\p{L}\p{N}]+/gu) ?? [];
+    toks.forEach((w, i) => {
+      if (w === w.toLowerCase()) lower.add(w);
+      else if (i > 0 && /^\p{Lu}/u.test(w) && w !== "I") caps.add(w.toLowerCase());
+    });
+  }
+  return new Set([...caps].filter((w) => !lower.has(w)));
+}
+const LIKE = (x: number): string => x.toFixed(3);
 
 /** The shingles a made file must not hold: past passages and questions, learning notes, and kept key pages where they are. */
 export function forbiddenShingles(root: string): { set: Set<string>; keyPages: number } {
@@ -112,14 +192,14 @@ function onList(root: string): Set<string> {
 /** A parent question as rule 2 has it, or the reasons it is not. */
 function parentQuestion(root: string, id: string, listed: Set<string>): { parent: Parent | null; why: string[] } {
   const dir = parentQDir(root, id);
-  if (!dir || !FILES.every((f) => existsSync(join(dir, f)))) return { parent: null, why: [`the parent ${id} is not there`] };
+  if (!dir || !FILES.every((f) => existsSync(join(dir, f)))) return { parent: null, why: [`the parent ${tag(id)} is not there`] };
   let parent: Parent;
   try { parent = { id, q: read(join(dir, "question.json")), s: read(join(dir, "solution.json")), c: read(join(dir, "css.json")), m: read(join(dir, "metadata.json")) }; }
-  catch { return { parent: null, why: [`the parent ${id} cannot be read`] }; }
+  catch { return { parent: null, why: [`the parent ${tag(id)} cannot be read`] }; }
   const why: string[] = [];
-  if (parent.m?.status !== "validated") why.push(`the parent ${id} is not validated`);
-  if (listed.has(id)) why.push(`the parent ${id} is on checks/for-a-person.json`);
-  if ((Array.isArray(parent.m?.review) ? parent.m.review : []).some((r: any) => r?.what === RESOLVED_AFTER_KEY)) why.push(`the parent ${id} was re-solved after its key`);
+  if (parent.m?.status !== "validated") why.push(`the parent ${tag(id)} is not validated`);
+  if (listed.has(id)) why.push(`the parent ${tag(id)} is on checks/for-a-person.json`);
+  if ((Array.isArray(parent.m?.review) ? parent.m.review : []).some((r: any) => r?.what === RESOLVED_AFTER_KEY)) why.push(`the parent ${tag(id)} was re-solved after its key`);
   return { parent, why };
 }
 
@@ -131,8 +211,8 @@ const longestIsRight = (q: any, answer: unknown): boolean => {
 
 /** Check one made question; returns its problems, and whether its right choice is its longest. */
 function checkQuestion(root: string, id: string, listed: Set<string>, lists: { skills: Set<string>; knowledge: Set<string> }, forbidden: Set<string>):
-  { problems: string[]; rec: Record<string, any> | null; parent: Parent | null; rightLongest: boolean } {
-  const at = `${MADE_DIR}/questions/${id}`;
+  { problems: string[]; rec: Record<string, any> | null; parent: Parent | null; rightLongest: boolean; close?: { likeness: number; runs: number } | null } {
+  const at = `${MADE_DIR}/questions/${tag(id)}`;
   const dir = join(root, MADE_DIR, "questions", id);
   const problems: string[] = [];
   const rec: Record<string, any> = {};
@@ -158,8 +238,8 @@ function checkQuestion(root: string, id: string, listed: Set<string>, lists: { s
     const walk = (v: unknown, path: string): void => {
       if (Array.isArray(v)) v.forEach((x, i) => walk(x, `${path}[${i}]`));
       else if (v && typeof v === "object") for (const [k, x] of Object.entries(v)) {
-        if (FORBIDDEN.test(k)) problems.push(`${at}: ${f} holds a field named ${k}`);
-        if (path && (x === null || (typeof x === "string" && !x.trim()))) problems.push(`${at}: ${f} field ${path.slice(1)}.${k} is empty`);
+        if (FORBIDDEN.test(k)) problems.push(`${at}: ${f} holds a field named ${key(k)}`);
+        if (path && (x === null || (typeof x === "string" && !x.trim()))) problems.push(`${at}: ${f} field ${key(`${path.slice(1)}.${k}`)} is empty`);
         walk(x, `${path}.${k}`);
       }
     };
@@ -169,7 +249,7 @@ function checkQuestion(root: string, id: string, listed: Set<string>, lists: { s
   if (empty(c.rests_on?.paragraphs) || empty(c.rests_on?.in_our_words)) problems.push(`${at}: css rests_on is empty`);
   if (q.id !== id || m.id !== id) problems.push(`${at}: an id is not its folder's name`);
   const fam = typeof m.family === "string" ? m.family : "";
-  if (!new RegExp(`^made-${fam.replace(/[-]/g, "\\-")}-\\d+$`).test(id)) problems.push(`${at}: its id is not made-<family>-<n> (family ${fam || "none"})`);
+  if (!new RegExp(`^made-${fam.replace(/[-]/g, "\\-")}-\\d+$`).test(id)) problems.push(`${at}: its id is not made-<family>-<n> (family ${fam ? tag(fam) : "none"})`);
 
   // 8. status and how made
   if (m.status !== STATUS_MADE) problems.push(`${at}: status is not "${STATUS_MADE}"`);
@@ -198,8 +278,8 @@ function checkQuestion(root: string, id: string, listed: Set<string>, lists: { s
 
   // 9. ids on the lists
   for (const w of Array.isArray(s.ways) ? s.ways : []) {
-    for (const k of Array.isArray(w?.skills) ? w.skills : []) if (!lists.skills.has(k)) problems.push(`${at}: names ${k}, which is not on study/skills.md`);
-    for (const k of Array.isArray(w?.knowledge) ? w.knowledge : []) if (!lists.knowledge.has(k)) problems.push(`${at}: names ${k}, which is not on study/knowledge.md`);
+    for (const k of Array.isArray(w?.skills) ? w.skills : []) if (!lists.skills.has(k)) problems.push(`${at}: names ${tag(k)}, which is not on study/skills.md`);
+    for (const k of Array.isArray(w?.knowledge) ? w.knowledge : []) if (!lists.knowledge.has(k)) problems.push(`${at}: names ${tag(k)}, which is not on study/knowledge.md`);
   }
 
   // 4. wrong choices and their traps
@@ -211,17 +291,17 @@ function checkQuestion(root: string, id: string, listed: Set<string>, lists: { s
     const expected = ids.filter((x) => x !== String(s.answer)).sort();
     if (JSON.stringify([...wrongIds].sort()) !== JSON.stringify(expected)) problems.push(`${at}: the wrong lines are not one for each choice but the answer`);
   } else if (wrong.length < parentWrong.size) problems.push(`${at}: fewer wrong orders (${wrong.length}) than its parent's (${parentWrong.size})`);
-  for (const x of wrong) if (empty(x?.why_wrong)) problems.push(`${at}: wrong choice ${String(x?.choice)} has no why_wrong`);
+  for (const x of wrong) if (empty(x?.why_wrong)) problems.push(`${at}: wrong choice ${tag(x?.choice)} has no why_wrong`);
   if (JSON.stringify(traps.map((x) => String(x?.choice)).sort()) !== JSON.stringify([...wrongIds].sort())) problems.push(`${at}: the traps are not one for each wrong choice`);
   const fromSix = (KINDS.RC as readonly string[]).includes(parent.m?.kind) || parent.m?.kind === "summary";
   const named: string[] = [];
   for (const t of traps) {
-    const tc = String(t?.choice);
+    const tc = tag(t?.choice);
     if (empty(t?.why_tempting)) problems.push(`${at}: trap ${tc} has no why_tempting`);
     if (empty(t?.parent_choice)) { problems.push(`${at}: trap ${tc} names no parent choice`); continue; }
     const pc = String(t.parent_choice);
-    if (!parentWrong.has(pc)) problems.push(`${at}: trap ${tc} names ${pc}, which is not a wrong choice of its parent`);
-    if (named.includes(pc)) problems.push(`${at}: the parent choice ${pc} is named by two traps`);
+    if (!parentWrong.has(pc)) problems.push(`${at}: trap ${tc} names ${tag(pc)}, which is not a wrong choice of its parent`);
+    if (named.includes(pc)) problems.push(`${at}: the parent choice ${tag(pc)} is named by two traps`);
     named.push(pc);
     if (empty(t?.fault)) problems.push(`${at}: trap ${tc} names no fault`);
     else if (fromSix && !FAULTS.includes(t.fault)) problems.push(`${at}: trap ${tc}'s fault is not one of the six of K-choice-faults`);
@@ -236,7 +316,7 @@ function checkQuestion(root: string, id: string, listed: Set<string>, lists: { s
     if (String(s.answer) !== String(places[0])) problems.push(`${at}: the right choice is not in the place made.ts gives`);
     const ranked = traps.filter((t) => !empty(t?.parent_choice)).map((t) => ({ choice: String(t.choice), pc: String(t.parent_choice) }))
       .sort((a, b) => Number(a.pc) - Number(b.pc) || a.pc.localeCompare(b.pc));
-    ranked.forEach((t, r) => { if (t.choice !== String(places[r + 1])) problems.push(`${at}: wrong choice ${t.choice} is not in the place made.ts gives`); });
+    ranked.forEach((t, r) => { if (t.choice !== String(places[r + 1])) problems.push(`${at}: wrong choice ${tag(t.choice)} is not in the place made.ts gives`); });
   } else if (parent.m?.kind === "odd-one-out") {
     if (String(s.answer) !== oddAnswer(id, ids.length)) problems.push(`${at}: the odd sentence's label is not the one made.ts gives`);
   } else {
@@ -251,12 +331,98 @@ function checkQuestion(root: string, id: string, listed: Set<string>, lists: { s
     if (!within(n, of)) problems.push(`${at}: its text has ${n} words (the direction line aside), more than 15% from its parent's ${of}`);
   }
 
+  // 11. too close to its parent (a standing-alone question)
+  let close: { likeness: number; runs: number } | null = null;
+  if (q.passage === null) {
+    if (typeof q.text !== "string" || typeof parent.q?.text !== "string") problems.push(`${at}: it or its parent ${fam} has no text to compare`);
+    else { close = closeness(body(q.text), body(parent.q.text)); problems.push(...closeProblems(at, fam, close)); }
+  }
+
   // 10. eight words in a row
   let runs = 0;
   for (const f of FILES) for (const x of strings(rec[f])) runs += shingles(words(x)).filter((y) => forbidden.has(y)).length;
   if (runs) problems.push(`${at}: holds eight words in a row of a past passage or question, a learning note or a kept key page (${runs} runs)`);
 
-  return { problems, rec, parent, rightLongest: q.answer_form === "choice" && longestIsRight(q, s.answer) };
+  return { problems, rec, parent, rightLongest: q.answer_form === "choice" && longestIsRight(q, s.answer), close };
+}
+
+/** The faults of rule 11, by numbers only. */
+function closeProblems(at: string, fam: string, c: { likeness: number; runs: number }): string[] {
+  const out: string[] = [];
+  if (c.runs) out.push(`${at}: shares ${c.runs} run(s) of five words in a row with its parent ${tag(fam)}`);
+  if (c.likeness >= LIKENESS_LINE) out.push(`${at}: its likeness to its parent ${tag(fam)} is ${LIKE(c.likeness)}, at or above ${LIKENESS_LINE}`);
+  return out;
+}
+
+/** The texts of a past question: its text, its choices and its sentences. */
+const questionTexts = (q: any): string[] => [
+  ...(typeof q?.text === "string" ? [q.text] : []),
+  ...(Array.isArray(q?.choices) ? q.choices.map((c: any) => String(c?.text ?? "")) : []),
+  ...(Array.isArray(q?.sentences) ? q.sentences.map((c: any) => String(c?.text ?? "")) : []),
+];
+const BRIEF_Q = ["parent", "kind", "skills", "knowledge", "steps", "form", "asks", "right_answer", "traps"];
+const BRIEF_P = ["id", "of", "note", "status", "kind_of_writing", "words", "paragraphs", "reading_weight", "tone", "features", "questions"];
+const BRIEF_ALONE = ["id", "of", "note", "status", "sentences", "words", "joins", ...BRIEF_Q.filter((k) => k !== "parent")];
+
+/** Check one brief (rule 12). */
+function checkBrief(root: string, id: string, lists: { skills: Set<string>; knowledge: Set<string> }, forbidden: Set<string>): string[] {
+  const at = `${MADE_DIR}/${BRIEF_DIR}/${tag(id)}.json`;
+  const out: string[] = [];
+  let b: any;
+  try { b = read(join(root, MADE_DIR, BRIEF_DIR, `${id}.json`)); } catch { return [`${at}: it is not JSON`]; }
+  if (b?.id !== id) out.push(`${at}: its id is not its file's name`);
+  if (b?.status !== STATUS_MADE) out.push(`${at}: status is not "${STATUS_MADE}"`);
+  const listed = onList(root);
+  const texts: string[] = [];
+  /** The fields of one question's part of a brief, against its parent question. */
+  const checkQ = (x: any, pid: string, where: string): void => {
+    const { parent, why } = parentQuestion(root, pid, listed);
+    out.push(...why.map((y) => `${at}: ${y}`));
+    if (!parent) return;
+    texts.push(...questionTexts(parent.q));
+    const fields = where === "" ? BRIEF_ALONE : BRIEF_Q;
+    for (const k of fields) if (!(k in x)) out.push(`${at}:${where} no field ${k}`); else if (empty(x[k])) out.push(`${at}:${where} field ${k} is empty`);
+    if (x.kind !== parent.m?.kind) out.push(`${at}:${where} its kind is not its parent's (${parent.m?.kind})`);
+    for (const k of Array.isArray(x.skills) ? x.skills : []) if (!lists.skills.has(k)) out.push(`${at}:${where} names ${tag(k)}, which is not on study/skills.md`);
+    for (const k of Array.isArray(x.knowledge) ? x.knowledge : []) if (!lists.knowledge.has(k)) out.push(`${at}:${where} names ${tag(k)}, which is not on study/knowledge.md`);
+    const pw = (Array.isArray(parent.s?.wrong) ? parent.s.wrong : []).map((w: any) => String(w?.choice)).sort();
+    const tw = (Array.isArray(x.traps) ? x.traps : []).map((t: any) => String(t?.parent_choice)).sort();
+    if (JSON.stringify(pw) !== JSON.stringify(tw)) out.push(`${at}:${where} its traps do not carry each wrong choice of its parent, one each`);
+    for (const t of Array.isArray(x.traps) ? x.traps : []) if (empty(t?.trap) || empty(t?.fault)) out.push(`${at}:${where} trap ${tag(t?.parent_choice)} has no trap or no fault`);
+  };
+  if (PID.test(id)) {
+    const pdir = parentPDir(root, id)!;
+    let pp: any = null;
+    try { pp = read(join(pdir, "passage.json")); } catch { out.push(`${at}: the parent ${tag(id)} is not there`); }
+    if (pp) {
+      if (b.of !== "passage") out.push(`${at}: its "of" is not "passage"`);
+      for (const k of BRIEF_P) if (!(k in b)) out.push(`${at}: no field ${k}`); else if (empty(b[k])) out.push(`${at}: field ${k} is empty`);
+      if (typeof pp.text === "string") texts.push(pp.text);
+      if (b.words !== pp.word_count) out.push(`${at}: its words are not its parent's (${pp.word_count})`);
+      if (b.paragraphs !== pp.paragraph_count) out.push(`${at}: its paragraphs are not its parent's (${pp.paragraph_count})`);
+      const pq: string[] = Array.isArray(pp.questions) ? pp.questions : [];
+      const mine: any[] = Array.isArray(b.questions) ? b.questions : [];
+      if (!setEq(mine.map((x) => x?.parent), pq) || mine.length !== pq.length) out.push(`${at}: its questions are not its parent's ${pq.length}, one each`);
+      mine.forEach((x, i) => { if (pq.includes(x?.parent)) checkQ(x, x.parent, ` question ${i + 1}:`); });
+    }
+  } else if (QID.test(id)) {
+    if (b.of !== "question") out.push(`${at}: its "of" is not "question"`);
+    checkQ(b, id, "");
+    const pq = (() => { try { return read(join(parentQDir(root, id)!, "question.json")); } catch { return null; } })();
+    if (pq && pq.passage !== null) out.push(`${at}: its parent ${tag(id)} is tied to a passage; a brief of a question is of one that stands alone`);
+  } else out.push(`${at}: its name is not a past passage's or question's id`);
+
+  // too close: five words in a row of the parent's texts, or a name of the parent
+  const parentRuns = new Set(texts.flatMap((t) => shingles(words(t), RUN)));
+  const mine = strings(b);
+  const runs = mine.reduce((n, x) => n + shingles(words(x), RUN).filter((y) => parentRuns.has(y)).length, 0);
+  if (runs) out.push(`${at}: holds ${runs} run(s) of five words in a row of its parent's text`);
+  const names = namesOf(texts);
+  const found = new Set(mine.flatMap(words).filter((w) => names.has(w)));
+  if (found.size) out.push(`${at}: holds ${found.size} word(s) its parent writes as a name`);
+  const eight = mine.reduce((n, x) => n + shingles(words(x)).filter((y) => forbidden.has(y)).length, 0);
+  if (eight) out.push(`${at}: holds eight words in a row of a past passage or question, a learning note or a kept key page (${eight} runs)`);
+  return out;
 }
 
 /** Every made unit. */
@@ -272,11 +438,12 @@ export function checkMade(rootIn: string): MadeResult {
   const qIds = existsSync(qRoot) ? readdirSync(qRoot).filter((f) => statSync(join(qRoot, f)).isDirectory()).sort() : [];
   const pIds = existsSync(pRoot) ? readdirSync(pRoot).filter((f) => statSync(join(pRoot, f)).isDirectory()).sort() : [];
   const results = new Map<string, ReturnType<typeof checkQuestion>>();
+  const closeOf: Record<string, { likeness: number; runs: number }> = {};
   for (const id of qIds) { const r = checkQuestion(root, id, listed, lists, forbidden); results.set(id, r); problems.push(...r.problems); }
   const tied = new Set<string>();
 
   for (const id of pIds) {
-    const at = `${MADE_DIR}/passages/${id}`;
+    const at = `${MADE_DIR}/passages/${tag(id)}`;
     checked.push(id);
     const path = join(pRoot, id, "passage.json");
     if (!existsSync(path)) { problems.push(`${at}: passage.json is missing`); continue; }
@@ -285,23 +452,23 @@ export function checkMade(rootIn: string): MadeResult {
     for (const k of ["id", "family", "text", "paragraphs", "word_count", "paragraph_count", "subject", "kind_of_writing", "run", "tone", "questions", "made", "note", "status", "version", "created", "updated"])
       if (!(k in p)) problems.push(`${at}: passage.json has no field ${k}`);
       else if (empty(p[k])) problems.push(`${at}: passage.json field ${k} is empty`);
-    for (const k of Object.keys(p)) if (FORBIDDEN.test(k)) problems.push(`${at}: passage.json holds a field named ${k}`);
+    for (const k of Object.keys(p)) if (FORBIDDEN.test(k)) problems.push(`${at}: passage.json holds a field named ${key(k)}`);
     for (const r of Array.isArray(p.run) ? p.run : []) if (empty(r?.paragraphs) || empty(r?.what_it_does)) problems.push(`${at}: a part of its run is empty`);
     if (p.id !== id) problems.push(`${at}: its id is not its folder's name`);
     const fam = typeof p.family === "string" ? p.family : "";
-    if (!new RegExp(`^made-${fam.replace(/[-]/g, "\\-")}-\\d+$`).test(id)) problems.push(`${at}: its id is not made-<family>-<n> (family ${fam || "none"})`);
+    if (!new RegExp(`^made-${fam.replace(/[-]/g, "\\-")}-\\d+$`).test(id)) problems.push(`${at}: its id is not made-<family>-<n> (family ${fam ? tag(fam) : "none"})`);
     if (p.status !== STATUS_MADE) problems.push(`${at}: status is not "${STATUS_MADE}"`);
     if (p.made !== MADE_HOW) problems.push(`${at}: made is not "${MADE_HOW}"`);
     const text = typeof p.text === "string" ? p.text : "";
     if (p.word_count !== wordCount(text)) problems.push(`${at}: word_count is not what code counts (${wordCount(text)})`);
     if (JSON.stringify(p.paragraphs) !== JSON.stringify(paragraphsOf(text)) || p.paragraph_count !== paragraphsOf(text).length) problems.push(`${at}: paragraphs or paragraph_count are not what code makes from the text`);
     const maxPara = paragraphsOf(text).length;
-    for (const r of Array.isArray(p.run) ? p.run : []) for (const n of Array.isArray(r?.paragraphs) ? r.paragraphs : []) if (!(Number.isInteger(n) && n >= 1 && n <= maxPara)) problems.push(`${at}: its run names paragraph ${String(n)}, which it has not`);
+    for (const r of Array.isArray(p.run) ? p.run : []) for (const n of Array.isArray(r?.paragraphs) ? r.paragraphs : []) if (!(Number.isInteger(n) && n >= 1 && n <= maxPara)) problems.push(`${at}: its run names paragraph ${tag(n)}, which it has not`);
 
     // the parent passage
     const pdir = parentPDir(root, fam);
     let parentP: any = null;
-    if (!pdir || !existsSync(join(pdir, "passage.json"))) problems.push(`${at}: the parent ${fam || "(none)"} is not there`);
+    if (!pdir || !existsSync(join(pdir, "passage.json"))) problems.push(`${at}: the parent ${fam ? tag(fam) : "(none)"} is not there`);
     else {
       try { parentP = read(join(pdir, "passage.json")); } catch { problems.push(`${at}: the parent ${fam} cannot be read`); }
     }
@@ -309,6 +476,8 @@ export function checkMade(rootIn: string): MadeResult {
       const pq: string[] = Array.isArray(parentP.questions) ? parentP.questions : [];
       if (pq.length !== 4) problems.push(`${at}: the parent ${fam} has ${pq.length} questions, not four`);
       for (const x of pq) problems.push(...parentQuestion(root, x, listed).why.map((y) => `${at}: ${y}`));
+      if (typeof parentP.text !== "string") problems.push(`${at}: its parent ${fam} has no text to compare`);
+      else { const c = closeness(text, parentP.text); closeOf[id] = c; problems.push(...closeProblems(at, fam, c)); }
       if (!within(wordCount(text), parentP.word_count)) problems.push(`${at}: ${wordCount(text)} words, more than 15% from its parent's ${parentP.word_count}`);
       const mine: string[] = Array.isArray(p.questions) ? p.questions : [];
       const fams = mine.map((x) => results.get(x)?.rec?.["metadata.json"]?.family);
@@ -321,9 +490,9 @@ export function checkMade(rootIn: string): MadeResult {
     for (const x of mine) {
       tied.add(x);
       const r = results.get(x);
-      if (!r) { problems.push(`${at}: its question ${x} is not in ${MADE_DIR}/questions`); continue; }
-      if (r.rec?.["question.json"]?.passage !== id) problems.push(`${at}: its question ${x} does not point to it`);
-      if (r.parent && r.parent.q?.passage !== fam) problems.push(`${at}: its question ${x} is made from a question not of its parent passage`);
+      if (!r) { problems.push(`${at}: its question ${tag(x)} is not in ${MADE_DIR}/questions`); continue; }
+      if (r.rec?.["question.json"]?.passage !== id) problems.push(`${at}: its question ${tag(x)} does not point to it`);
+      if (r.parent && r.parent.q?.passage !== fam) problems.push(`${at}: its question ${tag(x)} is made from a question not of its parent passage`);
       if (r.rightLongest) longest++;
     }
     if (longest > MOST_RIGHT_LONGEST) problems.push(`${at}: the right choice is the longest (by words, ties counted) in ${longest} of its questions, more than ${MOST_RIGHT_LONGEST}`);
@@ -338,12 +507,19 @@ export function checkMade(rootIn: string): MadeResult {
   for (const id of qIds) {
     const r = results.get(id)!;
     const ps = r.rec?.["question.json"]?.passage;
-    if (ps === null || ps === undefined) { checked.push(id); if (r.rightLongest) aloneLongest++; }
-    else if (!tied.has(id)) problems.push(`${MADE_DIR}/questions/${id}: it points to the passage ${String(ps)}, which does not list it`);
+    if (ps === null || ps === undefined) { checked.push(id); if (r.rightLongest) aloneLongest++; if (r.close) closeOf[id] = r.close; }
+    else if (!tied.has(id)) problems.push(`${MADE_DIR}/questions/${tag(id)}: it points to the passage ${tag(ps)}, which does not list it`);
   }
   if (aloneLongest > MOST_RIGHT_LONGEST) problems.push(`${MADE_DIR}/questions: the right choice is the longest (by words, ties counted) in ${aloneLongest} of the standing-alone questions, more than ${MOST_RIGHT_LONGEST}`);
 
-  return { code: problems.length ? 1 : 0, problems, checked, notes };
+  for (const [id, c] of Object.entries(closeOf)) notes.push(`${tag(id)}: likeness to its parent ${LIKE(c.likeness)}, ${c.runs} shared run(s) of five words`);
+
+  // 12. the briefs
+  const bRoot = join(root, MADE_DIR, BRIEF_DIR);
+  const briefs = existsSync(bRoot) ? readdirSync(bRoot).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)).sort() : [];
+  for (const id of briefs) problems.push(...checkBrief(root, id, lists, forbidden));
+
+  return { code: problems.length ? 1 : 0, problems, checked, notes, briefs, closeness: closeOf };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
@@ -351,7 +527,8 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const r = checkMade(values.root!);
   for (const p of r.problems) console.log(p);
   for (const n of r.notes) console.log(n);
-  console.log(r.checked.length ? `${r.checked.length} made unit(s) looked at: ${r.checked.join(", ")}` : `no made units in ${MADE_DIR}/`);
+  console.log(r.checked.length ? `${r.checked.length} made unit(s) looked at: ${r.checked.map(tag).join(", ")}` : `no made units in ${MADE_DIR}/`);
+  console.log(r.briefs.length ? `${r.briefs.length} brief(s) looked at: ${r.briefs.map(tag).join(", ")}` : `no briefs in ${MADE_DIR}/${BRIEF_DIR}/`);
   console.log(r.code ? `${r.problems.length} problem(s)` : "all checks pass");
   process.exit(r.code);
 }
