@@ -1,21 +1,21 @@
 {
-  "id": "made-2025-s1-q11-2",
+  "id": "made-2025-s1-q19-3",
   "section": "VARC",
   "area": "VA",
-  "kind": "place-sentence",
-  "family": "2025-s1-q11",
+  "kind": "order-sentences",
+  "family": "2025-s1-q19",
   "source": {
     "from": "made in the bank, from its parent's brief",
-    "brief": "made/briefs/2025-s1-q11.json"
+    "brief": "made/briefs/2025-s1-q19.json"
   },
   "made": "written by AI",
-  "note": "0100",
+  "note": "0108",
   "status": "draft",
   "review": [
     {
       "by": "agent",
-      "note": "0100",
-      "what": "made from the brief alone, blind to the parent",
+      "note": "0108",
+      "what": "made again from the brief alone, blind to the parent",
       "on": "2026-12-18"
     }
   ],
