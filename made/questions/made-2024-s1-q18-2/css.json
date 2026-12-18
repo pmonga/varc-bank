@@ -1,0 +1,42 @@
+{
+  "asks": "the point the first paragraph makes about archivists like the professor it names",
+  "kind": "purpose-of-part",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "the professor carries the school's methods out into other parts of life, yet reads nothing from other fields: exporting, not importing"
+  },
+  "entry_point": "the word Yet in the middle of the first paragraph",
+  "ways": [
+    "Read the paragraph's two halves, then keep both"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "a proud age sounds like an age of rewards",
+      "parent_choice": "1",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "it has the paragraph's two halves, outward and inward, in a sentence of the same shape",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "the images of war make a defence against raids seem to fit, and the school did keep others' ideas out",
+      "parent_choice": "4",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole first paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "fair: it has both halves, only turned round"
+    }
+  }
+}
