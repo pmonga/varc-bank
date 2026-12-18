@@ -22,5 +22,61 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0204",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "A kite can hang over one spot, which an ordinary aeroplane cannot.",
+        "mark": "true",
+        "why": "A tethered kite holds its place in a steady wind; a fixed-wing aeroplane must keep moving forward to stay up.",
+        "done": "kept"
+      },
+      {
+        "claim": "A kite climbs with no engine and stays up as long as the wind blows.",
+        "mark": "true",
+        "why": "The wind on its tethered wing gives the lift; when the wind drops, it falls.",
+        "done": "kept"
+      },
+      {
+        "claim": "Large kites have lifted people.",
+        "mark": "true",
+        "why": "Man-lifting kites were flown in the 1800s and early 1900s, and used by armies to watch from on high.",
+        "done": "kept"
+      },
+      {
+        "claim": "Kites have pulled carriages.",
+        "mark": "true",
+        "why": "Kite-drawn carriages were run in England in the 1820s; kite buggies run today.",
+        "done": "kept"
+      },
+      {
+        "claim": "Kites have pulled ships.",
+        "mark": "true",
+        "why": "Kites have pulled boats since the 1800s, and large towing kites have been fitted to cargo ships in this century.",
+        "done": "kept"
+      },
+      {
+        "claim": "Kites carried thermometers aloft for weather stations.",
+        "mark": "true",
+        "why": "Weather services flew kites with instruments, temperature among them, from the 1890s into the 1930s.",
+        "done": "kept"
+      },
+      {
+        "claim": "A kite stalls when it meets the wind too steeply.",
+        "mark": "true",
+        "why": "At too great an angle to the air the flow breaks from the surface and lift is lost, for a kite as for any wing.",
+        "done": "kept"
+      },
+      {
+        "claim": "A kite and an aeroplane are both borne up by a wing, a surface angled to the moving air.",
+        "mark": "true",
+        "why": "The lift of both comes from air flowing over an inclined surface; textbook.",
+        "done": "kept"
+      }
+    ]
+  }
 }

@@ -22,5 +22,37 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0204",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "When more people join a rota, each one's turns of duty come round less often.",
+        "mark": "true",
+        "why": "Plain arithmetic of a rota with a fixed number of turns.",
+        "done": "kept"
+      },
+      {
+        "claim": "People who wish to help now choose among far more causes than before, from charity runs to appeals for distant places.",
+        "mark": "true",
+        "why": "Over the last decades sponsored runs, national and overseas appeals, and online giving have widened the field of causes a great deal.",
+        "done": "kept"
+      },
+      {
+        "claim": "Checks on adults who work with children have grown stricter.",
+        "mark": "true",
+        "why": "Many countries have brought in or tightened background checks on such adults in recent decades.",
+        "done": "kept"
+      },
+      {
+        "claim": "Short leases, jobs that move and families spread far apart lead people to move house often, and frequent moving weakens their tie to a street.",
+        "mark": "true",
+        "why": "Renters on short leases move more often, as do workers who follow jobs; short stays give fewer local ties. The town, its helpers, its retired people and its trends are a pictured case, plainly called imagined; that people there now move more is said of that case.",
+        "done": "kept"
+      }
+    ]
+  }
 }

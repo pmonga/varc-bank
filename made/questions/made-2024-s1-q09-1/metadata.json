@@ -22,5 +22,25 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0204",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Driving lessons aim to make a beginner able to drive alone and come home safe.",
+        "mark": "true",
+        "why": "What driving instruction is for; plain.",
+        "done": "kept"
+      },
+      {
+        "claim": "Cars now exist that change gear, brake and even park by themselves.",
+        "mark": "true",
+        "why": "Automatic gearboxes are common, automatic emergency braking is widely fitted, and self-parking aids are sold; the country, its instructors, its learners and their tests are a pictured case, plainly called imagined.",
+        "done": "kept"
+      }
+    ]
+  }
 }

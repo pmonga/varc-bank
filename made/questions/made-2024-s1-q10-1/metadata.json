@@ -22,5 +22,19 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0204",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "An airport that grew bit by bit, keeping its old parts and adding new ones where there was room, ends up with a sprawling layout that was never planned as a whole.",
+        "mark": "true",
+        "why": "A known way many older airports grew; the town, its airport and its halls are a pictured case, plainly called invented, and the gap choices hold no claims.",
+        "done": "kept"
+      }
+    ]
+  }
 }
