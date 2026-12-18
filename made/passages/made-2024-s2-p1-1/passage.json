@@ -65,5 +65,85 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0219",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "A harbour with more boats wanting a place than it has berths may keep a waiting list for them.",
+        "mark": "true",
+        "why": "Waiting lists for moorings and berths are common at crowded harbours and marinas; the harbour itself is made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "A berth at the exposed end of a quay is a worse place for a boat than one in a sheltered inner basin.",
+        "mark": "true",
+        "why": "A boat at an exposed berth takes the swell and the weather; sheltered berths are prized for that reason.",
+        "done": "kept"
+      },
+      {
+        "claim": "Knowing a harbour's business takes in its tides as well as its accounts, such as those of a fuel store.",
+        "mark": "true",
+        "why": "Tides govern when boats can come and go at a tidal harbour, and a harbour that sells fuel keeps accounts of it.",
+        "done": "kept"
+      },
+      {
+        "claim": "People who are told a decision but never its reasons tend to come to distrust such decisions, good or bad.",
+        "mark": "true",
+        "why": "The writer's view, set in the made-up case; it matches the common finding that decisions given without reasons are trusted less.",
+        "done": "kept"
+      },
+      {
+        "claim": "Opening a body's records to those it serves helps to curb favour and unfair choosing, and builds trust.",
+        "mark": "true",
+        "why": "The writer's argument, given as such; it is the usual case made for open records, and a fair one.",
+        "done": "kept"
+      },
+      {
+        "claim": "Many hold that people speak less freely in a meeting when every word of it may be read by all.",
+        "mark": "true",
+        "why": "The committee's view, given as a fear; it is the common argument for keeping deliberation private.",
+        "done": "kept"
+      },
+      {
+        "claim": "Some hold that when every word is public, hard matters get settled quietly beforehand instead of argued out.",
+        "mark": "true",
+        "why": "The committee's fear, given as such; it is a known argument against recording every word of a debate.",
+        "done": "kept"
+      },
+      {
+        "claim": "Fewer people may agree to serve on a body if their votes are known to the neighbours they vote on.",
+        "mark": "true",
+        "why": "The committee's fear, given as such; that exposure of one's votes can put off volunteers is a common and fair worry.",
+        "done": "kept"
+      },
+      {
+        "claim": "A ruling written for public reading takes more care, and so more time, to write.",
+        "mark": "true",
+        "why": "Writing to be read by all is done with more care than a private note; the time it adds is plain.",
+        "done": "kept"
+      },
+      {
+        "claim": "A body can publish its decisions, a line of reasons and who voted, while keeping back what was said in the room.",
+        "mark": "true",
+        "why": "Many councils and boards publish decisions and recorded votes without a word-for-word record of the debate.",
+        "done": "kept"
+      },
+      {
+        "claim": "Secrecy should be kept only where a reason can be given for it, openness being the rule.",
+        "mark": "true",
+        "why": "The writer's view, given as such; it is the common principle of open government, a stance and not a fact.",
+        "done": "kept"
+      },
+      {
+        "claim": "The free speech of a meeting is something a fair answer to hard questions depends on (a choice of the fourth question).",
+        "mark": "true",
+        "why": "Given as the committee's fear, not as fact; that frank debate helps a body reach fair answers is a widely held and fair view.",
+        "done": "kept"
+      }
+    ]
+  }
 }
