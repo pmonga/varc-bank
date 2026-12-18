@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 19:02 IST. A second fresh session has answered the five draft questions blind (0194). Checked: sound.** All checks pass (500 tests) on `main` `1a8445f`.
+  - 0194: 5 of 5 agree with our records and with the first session, each sure. Its answers were committed alone, before the compare.
+  - So all five may go live (0195, running now).
+  - **Sent:** 0197 (briefs for CAT 2024 slot 1's questions that stand alone: 7 parents; 1 held for a person).
+  - Queue: 0195 (running), 0196, 0197.
+
 - **18 Dec 2026, 18:56 IST. Slot 2's summary is made again (0191), its fact list is in (0192), and a first fresh session has answered the five draft questions blind (0193). Checked: sound.** All checks pass (500 tests) on `main` `6836bee`.
   - 0191: I answered it before reading its record: agree, sure. An invented village and maker; it retells no real history.
   - 0192: 4 claims, all true. I agree.

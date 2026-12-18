@@ -1660,3 +1660,13 @@ One short entry for each round, newest last.
 - **Sent 0195** (the five drafts validated and made active, copy of 0182; each only if readers-20-21 shows record = 20 = 21, both sure; stops if 0194 not on main) and **0196** (briefs of CAT 2024 slot 1's sets; grain test and whole-brief test named; stops if 0195 not on main).
 - Decided nothing. for-owner: Taken in 18:56.
 - Queue: 0194 (running), 0195, 0196.
+
+## Round 152, Fri 18 Dec 2026, 19:00–19:03 IST
+
+- New: report 0194 (read whole); merged `1a8445f`. No new owner entry. Agent on 0195.
+- **Reviewed `6836bee..1a8445f`.** Only blind-21, compare-21, readers-20-21 + BANK_STATUS 1 line. Blind answers committed alone first; the one later change to the blind file was a `why` reworded (eight-word test), no answer changed. No code, test, package, protected, made, brief or past_papers change; no secret. **Sound.**
+- readers-20-21: 5/5 agree with the record, all sure. Checked blind-21 answers against each unit's solution.json: 5/5 match.
+- Ran in my copy (main `1a8445f`, load ~5): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (23 active, 0 validated, 5 draft).
+- **Sent 0197** (briefs of CAT 2024 slot 1's standing-alone questions: q01, q02, q04, q09, q10, q19, q24; q03 blocked; copy of 0149 with 0196's grain and whole-brief rules; parent_doubt says what made it close; stops if 0196 not on main).
+- Decided nothing. for-owner: Taken in 19:02.
+- Queue: 0195 (running), 0196, 0197.

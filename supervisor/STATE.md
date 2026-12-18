@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 19:02 IST, round 152.
+
+- **Head of `main` last reviewed:** `1a8445f` (0194 merge). Report 0194 read whole. **Sound.**
+  - Diff `6836bee..1a8445f`: only blind-21, compare-21, readers-20-21 + BANK_STATUS 1 line. Blind commit `97a080e` alone first (only blind-21.json); `9bab13d` changed one `why` only (eight-word test), no answer. No code, test, package, protected, made, brief or past_papers change; no secret.
+  - readers-20-21: 5/5 record = 20 = 21, all sure. Checked blind-21 answers against each unit's solution.json myself: all 5 match.
+  - Ran (main 1a8445f, load ~5, agent on 0195): types 0; npm test 500 pass; check-made 0 (28 briefs); check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (23 active, 0 validated, 5 draft).
+- **Queue:** 0195 (running), 0196, 0197 (sent this round).
+- **On 0195:** the five drafts validated + active. Check: only 5 metadata.json + BANK_STATUS; review entry note 0195; made-active --dry 0 after; expect 28 active, 0 draft. **Then CAT 2025 is done: give the count by kind and by skill of active sets and alone questions under "Taken in" (from-owner entry 10, order 4); a kind or skill with fewer than three is made for first.**
+- **On 0196:** briefs of CAT 2024 slot 1's sets (p1, p3, p4; p2 blocked by q13). Check: only new briefs + BANK_STATUS; read every line at the grain and each brief whole (no real story); parent_doubt where our record is not sure.
+- **On 0197:** briefs of 2024 slot 1's alone questions (q01, q02, q04, q09, q10, q19, q24; q03 blocked). Same checks as 0196; parent_doubt says what made it close (entry 11).
+- **Next notes to write:** units made from 0196's briefs (copy of 0158) and 0197's (copy of 0159), fact lists, blinds, validate/active. `docs/For_the_reader.md` note (entry 10: after CAT 2025's sets are done; not urgent). Learning notes for skills with none (entry 10, order 3). Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 151:**
+
 **Written:** Fri 18 Dec 2026, 18:56 IST, round 151.
 
 - **Head of `main` last reviewed:** `6836bee` (0193 merge; 0191 `4c0eeda`, 0192 `ff8afca`). Reports 0191, 0192, 0193 read whole. **All sound.**
