@@ -1,0 +1,42 @@
+{
+  "asks": "the one statement that the reasoning of the second paragraph does not bear out",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "the lived night is as real as the measured one, kept in written accounts, and set beside the record, not in its place"
+  },
+  "entry_point": "the NOT in the stem, then the paragraph's last sentence",
+  "ways": [
+    "Turn the stem round, then test each claim"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "learning feelings from old writing may seem a step beyond what the paragraph says",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "putting the felt night level with the measured one sounds bold enough to be false",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "tying memory and imagination to written accounts may seem to add a link of its own",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole second paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "fair: its every bit as real sounds like an overstatement"
+    }
+  }
+}

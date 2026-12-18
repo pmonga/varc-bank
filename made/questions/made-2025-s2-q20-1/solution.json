@@ -1,0 +1,38 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "Read the example, not its neighbours",
+      "steps": [
+        "Find the example in the last paragraph and what it lists.",
+        "Read the point stated just before it: the humanities reach across several sciences.",
+        "Of the choices, keep the one that is part of what the example itself holds.",
+        "Choose it."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "the passage ranks neither side: neither is asked to defer to the other, and each keeps the other honest or humane"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "geography is named once in passing in the third paragraph, as appearing only occasionally; the passage gives it no method, and the example says nothing of it"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the passage does say so, but in the next sentence, brought in with 'Moreover' as a further point; it is not part of the example of the winter night"
+    }
+  ],
+  "check": "the example sets out the senses of one winter night and then four people, fisherman, watchman, child and sick woman, each reading it differently: one night is four different nights; the chosen statement is that; the retreat of darkness comes after the example, with 'Moreover'; geography has no method in the passage; and no side is ranked above the other",
+  "sure": "sure",
+  "doubt": null
+}

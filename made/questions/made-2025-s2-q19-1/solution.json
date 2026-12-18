@@ -1,0 +1,38 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Turn the stem round, then test each claim",
+      "steps": [
+        "Restate the stem: find the one statement that the paragraph does not bear out.",
+        "Read the paragraph's claims: the felt night is supplied by the humanities and counts as fully real, beside the measured record.",
+        "The choice that turns equally real into able to stand in for the record is the one; choose it."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "the paragraph says the felt night survives in diaries, letters, sermons and poems, and that it is by reading these that we learn how people have felt about the dark"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the paragraph says the night as it has been lived is no less real, its dread and ease facts of experience as surely as the darkness is a fact of physics"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the paragraph says that in such writing memory and imagination are preserved, and a vanished past lives on"
+    }
+  ],
+  "check": "the paragraph sets the felt night beside the measured one and says outright that this is not to put it in the measured one's place: it completes the record rather than replacing it; the chosen statement says the felt night can stand in for the record, which the paragraph denies; the other three restate its own claims",
+  "sure": "sure",
+  "doubt": null
+}
