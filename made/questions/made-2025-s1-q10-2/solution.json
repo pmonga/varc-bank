@@ -1,5 +1,5 @@
 {
-  "answer": "2",
+  "answer": "4",
   "ways": [
     {
       "name": "Follow the run to the point the writer marks as most important",
@@ -20,12 +20,12 @@
   ],
   "wrong": [
     {
-      "choice": "3",
+      "choice": "2",
       "why_wrong": "the paragraph says the line between borrowing and theft is thin; this makes it a plain choice that is always easy to tell, and it drops every harm"
     },
     {
-      "choice": "4",
-      "why_wrong": "the paragraph lays no duty on designers to publish free, and never says copying would die out if they did; both are brought in from outside"
+      "choice": "3",
+      "why_wrong": "the paragraph lays no duty on designers to publish free or to keep a register, and tells knitters nothing to check; it is advice brought in from outside, and it drops the two ways, the thin line and every harm"
     },
     {
       "choice": "1",
