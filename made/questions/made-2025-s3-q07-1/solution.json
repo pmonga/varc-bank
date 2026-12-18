@@ -1,0 +1,49 @@
+{
+  "answer": "4",
+  "right_order": [
+    5,
+    1,
+    2,
+    3
+  ],
+  "ways": [
+    {
+      "name": "Pair the themes, follow the pointers, find the one left over",
+      "steps": [
+        "Find the sentence that opens on a pointer back to an urge: it must sit just after the line that names the urge to dance.",
+        "Find the pair that share two themes, dancing as found in every society and as hard on body and mind, and the line whose 'Nor' carries on their spread.",
+        "Join them in a run: the sentence on every society and many powers, its partner on hardness, the line on the inborn urge, then the line that points back to it.",
+        "The sentence on the joy a dance stirs and the scholars' question is left over: it is the odd one."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "5",
+      "why_wrong": "it is the opener: it names dancing and its two themes, found everywhere and drawing on many powers, which the next sentence's 'it' carries on"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "'That urge' points back to the urge to dance named just before it, and it closes the run by saying what the urge shows about us"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "its 'Nor' carries on the claim that no people lacks dancing, and it names the urge that the closer's 'That urge' points back to; without it the closer has nothing to point to"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "its 'it' needs dancing named just before it, and it pairs with the opener on the same two themes: everywhere, and asking much of body and mind"
+    }
+  ],
+  "check": "the opener names dancing as found in every society and drawing on balance, timing and memory; its partner's 'it' takes it up, as among the hardest skills and found in every people; 'Nor' carries on that spread to daily life and names the urge as inborn; 'That urge' points back and says what it shows of us. The sentence on the joy a dance stirs and the scholars' question fits no place: before the opener it leaves the opener bringing dancing in as new after it is named, and the question is never taken up; between the opener and its partner it parts the partner's 'it' from dancing and splits the pair of themes; between the partner and the urge line it leaves 'Nor' with no denial before it; between the urge line and the closer it parts 'That urge' from the urge; after the closer it adds a new topic once the run has closed on what we are",
+  "sure": "sure",
+  "doubt": null
+}
