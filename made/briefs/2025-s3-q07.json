@@ -1,0 +1,55 @@
+{
+  "id": "2025-s3-q07",
+  "of": "question",
+  "note": "0149",
+  "status": "draft",
+  "kind": "odd-one-out",
+  "sentences": 5,
+  "words": 77,
+  "joins": [
+    "an opener that calls a trait shared by all people, and says it draws on many inner resources",
+    "a line that goes with the opener on its two themes: the trait is among the hardest of tasks, and it is found in every society",
+    "a line that restates the spread: the urge behind the trait is inborn in all and runs through daily life",
+    "a closer that opens with a pointer back to that inborn urge, and ties it to who people are",
+    "the odd sentence: it turns to the trait's pull on feeling and the study that pull has set going; no link of the other four needs it, and it needs none of them"
+  ],
+  "skills": [
+    "S-odd-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-paragraph-unity",
+    "K-reference-words"
+  ],
+  "steps": [
+    "Find the sentence that opens with a pointer: it needs the inborn urge named just before it.",
+    "Find the pair that share the two themes, the trait as found everywhere and as hard on the mind.",
+    "Join them in a run: the opener, its partner, the urge, then the pointer line.",
+    "The sentence on feeling and its study is left over: it is the odd one."
+  ],
+  "form": "typed: five numbered sentences, the answer the number of the odd one",
+  "asks": "which of five sentences does not belong in the paragraph the other four make",
+  "right_answer": "the sentence that moves from the trait as shared and inborn to its pull on feeling and the research that follows; it brings a new topic no link takes up",
+  "traps": [
+    {
+      "parent_choice": "2",
+      "trap": "it reads like a separate point of science, so a reader drops it; but it opens the theme its partner carries on",
+      "fault": "a general opener taken for a stray"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "it opens with a pointer and can seem to dangle; but it has a clear place, just after the line it points back to",
+      "fault": "a closing line taken for one that stands alone"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "it seems only to repeat the opener's claim, so it looks spare; but the pointer of the closer has nothing to point to without it",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "parent_choice": "5",
+      "trap": "its stress on how hard the task is seems a new note; but it is paired with the opener on the same two themes",
+      "fault": "a needed link taken for a stray"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "2025-s3-q15",
+  "of": "question",
+  "note": "0149",
+  "status": "draft",
+  "kind": "summary",
+  "sentences": 6,
+  "words": 167,
+  "joins": [
+    "an opener that says some points must be kept in mind when one looks into a kind of belief",
+    "a first point, opened by an ordering word: all that makes up such a belief takes place now, not at the time it is about",
+    "a second point: in logic, the belief does not need the thing it is about to have taken place, nor any earlier time at all",
+    "a thought experiment the second point allows: nothing in logic rules out a sudden recent start of everything, with people holding beliefs about a time that never was",
+    "a reason and its result joined by a so-word: times are not tied to one another in logic, so nothing now or later can rule the thought experiment out",
+    "a closer opened by a so-word that draws the conclusion: what passes for knowing earlier times is, in logic, free of them, and breaks down wholly into what is there now"
+  ],
+  "skills": [
+    "S-judge-summary",
+    "S-main-point"
+  ],
+  "knowledge": [
+    "K-summary-tests",
+    "K-signal-words"
+  ],
+  "steps": [
+    "Find the conclusion, marked by the last so-word: what passes for knowing earlier times needs none of them, in logic.",
+    "Find its ground: the belief lies wholly in the present and needs nothing to have taken place.",
+    "Find the choice that gives both, and choose it."
+  ],
+  "form": "four choices, each a one-sentence summary",
+  "asks": "the summary that best keeps the essence of a short text",
+  "right_answer": "the only choice that gives the conclusion with its ground: what passes for knowing earlier times is free of them in logic, because such belief lies wholly in the present",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "it states the first point of logic rightly, so it feels safe; but it adds a source of the belief the text never names and leaves out the conclusion",
+      "fault": "outside the text"
+    },
+    {
+      "parent_choice": "2",
+      "trap": "it keeps the vivid thought experiment, so it feels close; but it muddles what the belief rests on and turns the experiment into a mere likeness",
+      "fault": "twist or reversal"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "it follows the text's own order and the opener's frame, so it seems faithful; but it drops the ground, that all of it takes place now, and the claim of freedom in logic",
+      "fault": "half right"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "2025-s3-q08",
+  "of": "question",
+  "note": "0149",
+  "status": "draft",
+  "kind": "summary",
+  "sentences": 5,
+  "words": 141,
+  "joins": [
+    "an opener that names a turn back to an older way of getting a thing as the meeting point of three reasons, for a careful buyer",
+    "a first reason, shown with a picture: the wish to leave the sameness of mass-made goods that many others own as well",
+    "a second reason: knowing the harm the mass trade leaves behind, and not wanting a part in it any more",
+    "a third reason, glossed after a dash: the wish for things made to one's own idea and measure, without a steep price",
+    "a closer that sums up: for the buyer with taste who wants out of both the harm and the sameness, and will not pay what small makers ask, the older way is the ideal middle path"
+  ],
+  "skills": [
+    "S-judge-summary",
+    "S-main-point"
+  ],
+  "knowledge": [
+    "K-summary-tests"
+  ],
+  "steps": [
+    "List the parts: away from sameness, away from the harm, toward things made to measure, at no steep price.",
+    "Find the choice that keeps all four.",
+    "Strike the one that keeps only cost and fit, and the ones that stretch or twist the text.",
+    "Choose the one that stands."
+  ],
+  "form": "four choices, each a one-sentence summary",
+  "asks": "the summary that best keeps the essence of a short text",
+  "right_answer": "the only choice that holds both pushes away, from sameness and from harm, and the pull toward things made to measure at a fair price; one small extra word does not change the point",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "each part it holds is in the text, so it reads as faithful; but it drops the two pushes away and makes low cost the aim",
+      "fault": "part for the whole"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "it names what the text names, so it looks close; but it stretches the claim to every buyer and casts the cheap mass sellers as the dear choice",
+      "fault": "too strong"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the harm and the turn back are both there, so it seems right; but it makes a high price the cause of the harm and drops the wish for fit and a look of one's own",
+      "fault": "twist or reversal"
+    }
+  ]
+}
