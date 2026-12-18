@@ -1,0 +1,169 @@
+{
+  "id": "2025-s3-p2",
+  "of": "passage",
+  "note": "0148",
+  "status": "draft",
+  "kind_of_writing": "an essay of philosophy that weighs the hope of handing hard judgements to a new technology against doubts, then asks what it would mean to put a field of thought into formal rules, by comparing it with a science long built that way",
+  "words": 498,
+  "paragraphs": 5,
+  "reading_weight": "heavy: long abstract sentences, several terms of philosophy and of science, no figures; about ten hard words",
+  "tone": "measured, questioning, analytical",
+  "features": [
+    "a school of thought named once and glossed in plain words as a first rule from which narrower rules follow; a question asks for its opposite, and each of four choices puts a label beside a method, where in three the method still does what the school does",
+    "a run over five paragraphs: an inviting picture, a doubt that the technology can grasp what it judges, a warning that coding loses depth, a way of reasoning from fixed premises that the technology suits, and a comparison with a science of many clashing theories that share one structure; a summary question wants the whole run",
+    "a comparison with a science in which each of many theories covers its own part of a domain, set beside the claim that the technology can reason from fixed premises; a question asks what must hold for the comparison to guide practice, and the unstated link is how to pick the theory whose premises fit a case",
+    "a stance held to the end: the theories keep diverging, and context keeps its worth; a question asks for the one inference not supported, and it foretells a single theory and calls context needless"
+  ],
+  "questions": [
+    {
+      "parent": "2025-s3-q10",
+      "kind": "meaning-in-context",
+      "parent_doubt": "our first solve marked this not sure; the key holds the same answer. The nearest wrong choice names a stance that is the classic opposite of the school, which a reader may stop at, but its last clause still judges by the school's own test; the right choice turns from the school's test, though it still looks to outcomes, so it is only a partial opposite. Make the child so the right choice plainly turns from the school's central test, and no wrong choice is a cleaner opposite by its label alone",
+      "skills": [
+        "S-apply-idea",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-academic-vocabulary",
+        "K-choice-faults"
+      ],
+      "steps": [
+        "Say the school's central test as the text glosses it.",
+        "Strike the two choices that still apply that test, whatever label they wear.",
+        "Strike the choice whose label opposes the school but whose last clause still applies its test.",
+        "The one left turns from that test; choose it."
+      ],
+      "form": "four choices, each a long sentence telling of a body or writer that takes up a named method",
+      "asks": "which described method comes nearest to the opposite of a school of thought the text names",
+      "right_answer": "a method that turns from the school's central test, though it still looks to results: the plainest departure of the four",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "its label sounds set against a narrow kind of self-regard, which can pass for a contrary view, yet its method still applies the school's own test",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "opens with the stance usually set against the school, so a reader stops there, but its closing clause still judges by the school's test",
+          "fault": "half right"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "wears the name of a rival school, but its method applies the school's test and puts the rival's core idea second",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s3-q11",
+      "kind": "main-idea",
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-summary-tests"
+      ],
+      "steps": [
+        "Map the run: the appeal, the doubt and loss of depth, premises the technology can follow, many theories as in the science.",
+        "Find the one choice that follows every step and keeps the many theories.",
+        "Choose it."
+      ],
+      "form": "four choices, each a summary of two sentences",
+      "asks": "the option that best sums up the text",
+      "right_answer": "carries the whole run: the appeal set against the doubt, the warning that coding loses depth, reasoning from premises at scale, and the comparison used to show many theories of one shape",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "turns the text's doubts into a flat rejection of formal method and a ban in every case",
+          "fault": "too strong"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "starts just as the right summary does, then says coding keeps the depth the text says it loses, and makes the comparison foretell one theory",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "treats copying human judgement as a gain, when the text treats it as a risk, and drops the doubts",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s3-q12",
+      "kind": "assumption",
+      "skills": [
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-question-stems"
+      ],
+      "steps": [
+        "Lay out the chain: many theories, each fitted to some cases; the technology reasons from fixed premises.",
+        "Find the gap: which theory's premises for a given case?",
+        "Pick the choice that fills it with a reasoned way to choose.",
+        "Deny it: with no way to choose, the comparison gives no guide; choose it."
+      ],
+      "form": "four choices, each one long sentence; the stem restates the comparison before it asks",
+      "asks": "which assumption must hold for a comparison in the text to guide practice",
+      "right_answer": "states that there is a reasoned way to match each kind of case to its theory, so the right premises can be picked before reasoning starts",
+      "traps": [
+        {
+          "parent_choice": "2",
+          "trap": "asks for a world with no overlap between kinds of case, far more than the comparison needs",
+          "fault": "too strong"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "puts one ruling theory in place of all, which would end the many theories the comparison rests on",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "has every theory agree in every case, which makes choosing needless and goes against the diverging theories of the text",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s3-q13",
+      "kind": "inference",
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ],
+      "steps": [
+        "Restate the stem: find the one choice the text does not support.",
+        "Find the choice that has the argument foretell a single theory and drop context.",
+        "The text keeps many theories and warns that context matters; choose it."
+      ],
+      "form": "four choices, each one or two long sentences; the stem asks for the exception",
+      "asks": "the one of four inferences that the text does not support",
+      "right_answer": "the one that has the argument foretell a single theory and call context needless, the reverse of what the text holds",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "joins the comparison to the claim of shared structure, which reads like a stretch, but both parts are in the text",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "packs a chain of if-then steps that may look added, yet it restates the second paragraph's warning",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "names merits of the technology the text does not list one by one, so it looks unsupported, but it follows in substance from the appeal and the doubt",
+          "fault": "true but not what is asked"
+        }
+      ]
+    }
+  ]
+}
