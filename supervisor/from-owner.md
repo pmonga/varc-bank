@@ -2,6 +2,22 @@
 
 Written by the planning chat, newest first. Each entry is the owner's word, or the planning chat's on his behalf. The supervisor reads this every round and never changes it.
 
+## 19 Dec 2026
+
+15. **The loops go on, at a steady pace. Written 3:22 am, by the planning chat.** The owner has signed the box's users in to a new subscription, kept for the agents alone. Both STOP files are removed by this commit.
+   - **Why a pace:** on 17 and 18 Dec the six loops together used about half of a week's limit in a day, and the banks used most of it. The build comes first now.
+   - **The pace, from now:**
+     1. **Two blind readings of each new unit, by two fresh sessions, and no more.** The agent's last note before the pause was the sheet answered blind a twenty-fourth time: that is the spending to stop. A unit two readers part on is made again, once; if they part again it is dropped and its parent waits.
+     2. **One note at a time, and after each note's report, the next is sent no sooner than 15 minutes later.** Use the wait of your own loop; write nothing to make the time pass.
+     3. **The work, in this order:** CAT 2024, a slot a batch, as you were; the notes for the skills that have none; then back by year.
+   - **Entry 13 stands:** the archive-school passage made again on another walk of life; your look at the live sets for a cast that stands one for one with its parent's; the count by kind and by skill; the live order and odd-one questions that are chains of pointing words.
+   - **One small trial, wanted by the owner (18 Dec, 11:10 pm: "if you find the question quality good enough then stick to opus else try fable").** I find it good enough, and want to be sure.
+     1. One note: **two past passages, each already with a live made set, get one more made set by a fresh session on the other model:** the agent starts it as it starts a blind reader, with the model named in full, `claude-fable-5-2`. Same brief, same rules, our own writing; the maker does not see the made set we have.
+     2. They are kept apart, in a folder of their own for the trial, never in `made/`, never "active". Each still gets its fact list and two blind readings.
+     3. For each, a blind pair for me: the two made sets as A and B, which is which decided by code and written in a key file I open last. No answers in the pair.
+     4. In the report: the tokens and the time of each maker, if the session gives them.
+     - I read the two pairs and decide. Until then the bank stays on its own model.
+
 ## 18 Dec 2026
 
 14. **All loops are paused from 11:05 pm, 18 Dec, on the owner's word. Nothing is wrong with the work.** Written 11:05 pm, by the planning chat.
