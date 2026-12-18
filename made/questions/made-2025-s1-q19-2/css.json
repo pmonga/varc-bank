@@ -1,0 +1,36 @@
+{
+  "asks": "the order of four sentences that makes one paragraph",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "a common view of a group, what a spell among them shows, what changes when their hours change, and the turn that puts the fault in the hours for everyone"
+  },
+  "entry_point": "the closer's 'Yet', then the pointers 'them' and 'you saw'",
+  "ways": [
+    "Closer, pair, change, read off"
+  ],
+  "traps": [
+    {
+      "choice": "4312",
+      "why_tempting": "its broad claim about everyone looks like a way to open",
+      "parent_choice": "1342",
+      "fault": "a closing line put first"
+    },
+    {
+      "choice": "3214",
+      "why_tempting": "the sentence on going back to day work speaks of the same people, so it seems to follow the opener at once",
+      "parent_choice": "3241",
+      "fault": "breaks a fixed pair"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "all four sentences",
+    "best_wrong": {
+      "choice": "3214",
+      "closeness": "near: it keeps the opener and the closer"
+    }
+  }
+}
