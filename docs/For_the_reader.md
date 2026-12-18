@@ -73,9 +73,9 @@ The blind answers to a learning note (`study/notes/<skill>.json`), written from 
 - `[].sure`: string, closed: `sure` or `not sure`.
 - `[].doubt`: string or null. The rival and the case for it; never null when `sure` is `not sure`.
 
-### `checks/notes/compare.json` (by `notes-blind.ts --compare`, note 0093; one file, in `checks/notes/`)
+### `checks/notes/compare.json` (by `notes-blind.ts --compare --note <NNNN>`, note 0093; one file, in `checks/notes/`)
 
-Each learning note's answers set against its blind answers. Not a paper's `compare.json` (section 7): its fields differ. `notes-blind.ts --compare` writes it again from the notes and the blind files; it changes no note. **Not shown to a student.** A learning note's `status` is `"draft"` or `"validated"`, and it is `"validated"` only when every item agrees with a blind reader who was sure (`check-notes.ts`, rule 13: the blind file is read again, so an edited compare does not pass).
+Each learning note's answers set against its blind answers. Not a paper's `compare.json` (section 7): its fields differ. `notes-blind.ts --compare --note <NNNN>` writes it again from the notes and the blind files; it changes no note. **Not shown to a student.** A learning note's `status` is `"draft"` or `"validated"`, and it is `"validated"` only when every item agrees with a blind reader who was sure (`check-notes.ts`, rule 13: the blind file is read again, so an edited compare does not pass).
 
 - `note`: string. The note of the bank that made the compare, `0093`.
 - `items`: list, one entry an item of a note that has blind answers, by skill, then in the note's order.
