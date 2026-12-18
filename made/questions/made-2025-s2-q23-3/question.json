@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s2-q23-3",
+  "answer_form": "choice",
+  "text": "One sentence has been taken out of the paragraph below. Pick the gap, 1 to 4, where it fits best.\nSentence: The narrower word is, granted, bound up with the wider one, since every villein was a peasant; but its first gain is that, for the lawyers and clerks of those centuries, it still named that same legal bond to a lord's land which the plague years were loosening, a tie that today's word for a scoundrel has let slip.\nParagraph: ____(1)____ Suppose a historian of the English countryside chose to write of villeins rather than simply of peasants, so as to bring out a change that the wider word would hide. ____(2)____ In the fourteenth and fifteenth centuries, after plague had cut the number of hands to work the land, the bond that tied a villein to his lord's manor slowly loosened, until by the end of that age few such bonds were left. ____(3)____ Tracing the word's past brings a second gain as well, for it shows how a word of law could sink into a word of blame, and that raises the further matter of what other words for country people have gone the same way. ____(4)____",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Gap 4"
+    },
+    {
+      "id": "2",
+      "text": "Gap 2"
+    },
+    {
+      "id": "3",
+      "text": "Gap 3"
+    },
+    {
+      "id": "4",
+      "text": "Gap 1"
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}
