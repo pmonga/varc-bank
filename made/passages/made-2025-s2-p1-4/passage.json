@@ -1,0 +1,62 @@
+{
+  "id": "made-2025-s2-p1-4",
+  "family": "2025-s2-p1",
+  "source": "our own writing",
+  "text": "Walk into a shady wood of beech or oak in summer and you may come upon a plant that looks as if someone forgot to colour it in. The ghost plant, or Indian pipe, pushes a few inches up through the fallen leaves, waxy white from stem to nodding flower, with not a trace of green. It grows where the light has run out. No wonder botanists keep returning to it: it breaks the first rule of being a plant.\nThat rule is to make your own food from sunlight, and the ghost plant has given it up. It has no chlorophyll, the pigment that catches light, and so cannot feed itself. Its roots are wrapped in a sheath of fungus. That fungus is joined, in turn, to the roots of nearby trees, which pay it in sugar for the water and minerals it gathers from the soil. The ghost plant taps the line and takes a share, living at one remove on the trees overhead. Ecologists have a long word for the trick, mycoheterotrophy; the short word is theft. Fungi of other kinds, with bacteria, do the rotting of the forest floor, turning fallen leaves and dead wood back into soil, and the damp litter in which the ghost plant stands is where they do it.\nWhy give up green at all? The usual answer is that little light reaches the floor of a dense wood, and leaves are costly to build and to keep running. Under a closed canopy, few green plants can thrive. The ghost plant has stopped paying for leaves it could never use. The savings go elsewhere: into a flower, into a crop of seeds as fine as dust, and into the freedom to bloom in the deepest shade.\nYet the plant is no perfect model of thrift. Look closely at its stem and you will find small pale scales where leaves would be. Call it a small extravagance: tissue built for nothing. It cannot be helped. In the heath family, to which the ghost plant belongs along with blueberries and rhododendrons, a shoot is built joint by joint, and each joint begins with a leaf. Evolution has stopped those leaves growing, not starting. Did the loss of green and the loss of leaves come as one, then? Suppose a botanist crossed a pale, scaly cousin of the ghost plant with a green, leafy relative and raised a few hundred grandchildren, and suppose some came out pale yet fully leaved. She would conclude that the two losses are not linked: each is inherited on its own, and either could have come first.\nThen there is the matter of the stain. Pick a ghost plant and before long it turns black. Suppose chemists traced the blackening to a compound in its stem and flower that darkens in air. A first guess would make the compound a bitter guard against deer. But suppose deer, offered stems with it and stems without, ate both alike. A botanist mindful of where the plant stands would look elsewhere. Its soft stems spend weeks in damp litter, among the very agents that are turning the fallen leaves to soil, and a guard against them would be worth far more to it than one against deer.",
+  "paragraphs": [
+    "Walk into a shady wood of beech or oak in summer and you may come upon a plant that looks as if someone forgot to colour it in. The ghost plant, or Indian pipe, pushes a few inches up through the fallen leaves, waxy white from stem to nodding flower, with not a trace of green. It grows where the light has run out. No wonder botanists keep returning to it: it breaks the first rule of being a plant.",
+    "That rule is to make your own food from sunlight, and the ghost plant has given it up. It has no chlorophyll, the pigment that catches light, and so cannot feed itself. Its roots are wrapped in a sheath of fungus. That fungus is joined, in turn, to the roots of nearby trees, which pay it in sugar for the water and minerals it gathers from the soil. The ghost plant taps the line and takes a share, living at one remove on the trees overhead. Ecologists have a long word for the trick, mycoheterotrophy; the short word is theft. Fungi of other kinds, with bacteria, do the rotting of the forest floor, turning fallen leaves and dead wood back into soil, and the damp litter in which the ghost plant stands is where they do it.",
+    "Why give up green at all? The usual answer is that little light reaches the floor of a dense wood, and leaves are costly to build and to keep running. Under a closed canopy, few green plants can thrive. The ghost plant has stopped paying for leaves it could never use. The savings go elsewhere: into a flower, into a crop of seeds as fine as dust, and into the freedom to bloom in the deepest shade.",
+    "Yet the plant is no perfect model of thrift. Look closely at its stem and you will find small pale scales where leaves would be. Call it a small extravagance: tissue built for nothing. It cannot be helped. In the heath family, to which the ghost plant belongs along with blueberries and rhododendrons, a shoot is built joint by joint, and each joint begins with a leaf. Evolution has stopped those leaves growing, not starting. Did the loss of green and the loss of leaves come as one, then? Suppose a botanist crossed a pale, scaly cousin of the ghost plant with a green, leafy relative and raised a few hundred grandchildren, and suppose some came out pale yet fully leaved. She would conclude that the two losses are not linked: each is inherited on its own, and either could have come first.",
+    "Then there is the matter of the stain. Pick a ghost plant and before long it turns black. Suppose chemists traced the blackening to a compound in its stem and flower that darkens in air. A first guess would make the compound a bitter guard against deer. But suppose deer, offered stems with it and stems without, ate both alike. A botanist mindful of where the plant stands would look elsewhere. Its soft stems spend weeks in damp litter, among the very agents that are turning the fallen leaves to soil, and a guard against them would be worth far more to it than one against deer."
+  ],
+  "word_count": 544,
+  "paragraph_count": 5,
+  "subject": "the ghost plant, a white flowering plant of shady woods that has given up green leaves and feeds through a fungus joined to tree roots",
+  "kind_of_writing": "popular science feature on an adaptation in nature, the experts' views reported in the writer's own voice, its tests set as suppositions",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "meets the white plant in a shady wood, with a light joke, and says it breaks the first rule of plants"
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "how it feeds without green: through a fungus joined to tree roots; other fungi and bacteria rot the litter it stands in"
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "why the leaves went: scarce light makes them too costly; what the savings buy"
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "the leftover scales, a waste held unavoidable from how the family builds a shoot; a supposed cross and its conclusion that two losses are not linked"
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "a supposed darkening compound: a first guess set aside by a supposed test, and the likelier use, tied to the rot of the litter"
+    }
+  ],
+  "tone": "lively and curious, with a light joke",
+  "questions": [
+    "made-2025-s2-q01-4",
+    "made-2025-s2-q02-4",
+    "made-2025-s2-q03-4",
+    "made-2025-s2-q04-4"
+  ],
+  "made": "written by AI",
+  "note": "0127",
+  "status": "draft",
+  "version": 1,
+  "created": "2026-12-18",
+  "updated": "2026-12-18"
+}
