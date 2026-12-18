@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 22:54 IST. The archives set is made again, on hotels of a made-up city (draft). Sound.** All checks pass (500 tests) on `main` `a1a9836`.
+  - The old archives set and its four questions are gone.
+  - I answered the four new questions before reading their answers: 4 of 4 agree.
+  - The argument's moves are kept; the cast is a trade, not scholars. It passes your test, though it is a close likeness of the parent's argument. Say if you want it further off.
+  - Next: its fact list (0223), then two blind readings of all 16 draft items (0224, 0225).
+
 - **18 Dec 2026, 22:32 IST. The seven standalone questions of 2024 slot 2 are made (draft). Sound.** All checks pass (500 tests) on `main` `1f90c56`.
   - I answered all 7 before reading their answers: 7 of 7 agree.
   - No summary's right choice is its longest. The odd-one question has one join by a pointing word alone. Each subject is clear of what its note barred, and none is its parent in costume.

@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 22:54 IST, round 176.
+
+- **Head of `main` last reviewed:** `a1a9836` (0221 merge). Report 0221 read whole. **Sound.**
+  - Diff `cc8d0e5..a1a9836`: old set `made-2024-s1-p3-2` + q15-2, q16-3, q17-2, q18-2 out (git rm, own commit); new `made-2024-s1-p3-3` + q15-3, q16-4, q17-3, q18-3 (draft, no facts); BANK_STATUS 1 line. No code, test, package, protected, brief or past_papers change. No old id left in any file (grep).
+  - Solved the 4 from question.json before the solutions: **4/4 agree**, all marked sure by maker. Right longest: none (my count).
+  - Subject: grand hotels of a made-up city (a trade). Moves kept (lends, takes nothing back; borrows with zeal; picture of a guest who chooses by reason, doubted by outsiders; repair credited, then faulted for dropping the middle). Cast other: no scholar, no learned field. **Passes entry 13**, though it is a close allegory (steady guest ~ the parent's figure); the blinds and the owner's taste may say more.
+  - Ran (main a1a9836, agent on 0222): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0 (24 papers); check-copy 0; made-active --dry 0 files (37 active, 0 validated, 10 draft).
+- **Queue:** 0222 (running), 0223, 0224, 0225.
+- **Sent this round:** 0224 (blind 24 of the draft sheet, 16 items: p3-3 set, p1-1 set, 7 standalones of 2024 s2, `made-2025-s2-q24-3`; stops if 0222/0223 not on main or texts changed since a1a9836 by other notes); 0225 (blind 25 + readers-24-25). Copies of 0210/0211.
+- **On 0222, 0223:** as rounds 173/174 below.
+- **On 0224/0225:** only blind-24/compare-24 (then blind-25/compare-25/readers-24-25) + BANK_STATUS; blind commit alone first; any differ or not sure: read that unit myself.
+- **Next notes to write:** after 0225, validate the units both blinds sure and agree (as earlier validate notes), take out old made-2025-s2-q24-1. Then the 4 failed live sets (entry 13 look: 2025 s1 p3, s2 p1, s2 p4, s3 p3: brief loosened then made again), the chain-of-pointing-words remakes (entry 12), rest as round 173 below.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+### Round 175 (the top of state then)
+
 **Written:** Fri 18 Dec 2026, 22:47 IST, round 175.
 
 - **Head of `main` last reviewed:** `cc8d0e5` (0220 merge). Report 0220 read whole. **Sound.**

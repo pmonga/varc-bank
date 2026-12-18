@@ -1884,3 +1884,13 @@ One short entry for each round, newest last.
 - Ran on cc8d0e5: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 files (37/0/10).
 - Decided: nothing.
 - Sent: nothing (three queued). Queue: 0221 (running), 0222, 0223.
+
+## Round 176 — Fri 18 Dec 2026, 22:54 IST
+
+- New: report 0221; merge `a1a9836`. Agent on 0222. No new owner entry (newest is 13).
+- **Merge reviewed: `a1a9836` (0221). Sound.** Old p3-2 set (5 ids) gone whole; new set p3-3 (5 ids, draft) + BANK_STATUS line; nothing else touched; no secret.
+- Sample: all 4 new questions (the whole set), answered by me from question.json first: 4/4 agree. Subject (hotels of a made-up city) passes entry 13: moves kept, cast other; a close allegory, noted.
+- Ran on a1a9836: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 files (37/0/10).
+- Decided: nothing.
+- Sent: 0224 (blind 24, draft sheet of 16), 0225 (blind 25 + readers-24-25).
+- Queue: 0222 (running), 0223, 0224, 0225.
