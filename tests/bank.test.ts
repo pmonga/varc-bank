@@ -464,37 +464,40 @@ describe("the assumption kind and the rule for validated (note 0007)", () => {
   const notSure = (root: string, n: number) => edit(Q(root, n, "solution.json"), (s) => { s.sure = "not sure"; s.doubt = "choice 1 could also be held, since the turn is soft"; });
   const PERSON = { by: "person", note: "a made-up settling", what: "read and settled", on: "2099-06-01" };
 
+  /** (note 0143) A past record is never "active": past units are held. The message the check gives for question n. */
+  const held = (n: number) => expect.stringMatching(new RegExp(`q0${n}/metadata\\.json: status active, but a past record is never "active"`));
   for (const status of ["validated", "active"]) {
+    /** Rule 9 fails question n; an "active" record (note 0143) also fails as held, after rule 9's message. */
     const fails = (root: string, n: number) => {
       const r = run(root, true);
       expect(r.code).toBe(1);
-      expect(r.problems).toEqual([expect.stringMatching(new RegExp(`q0${n}/metadata\\.json: status ${status}, but`))]);
+      expect(r.problems).toEqual([expect.stringMatching(new RegExp(`q0${n}/metadata\\.json: status ${status}, but`)), ...(status === "active" ? [held(n)] : [])]);
     };
-    it(`(b${status === "active" ? ", g" : ""}) ${status}: sure, with a key that agrees, passes`, () => {
+    /** Rule 9 holds for the records marked; "validated" passes, "active" (note 0143) fails only as held, once for each record marked. */
+    const passesRule9 = (root: string, ns: number[]) => {
+      const r = run(root, true);
+      expect(r.problems).toEqual(status === "active" ? ns.map(held) : []);
+      expect(r.code).toBe(status === "active" ? 1 : 0);
+    };
+    it(`(b${status === "active" ? ", g" : ""}) ${status}: sure, with a key that agrees, ${status === "active" ? "meets rule 9 but fails as held (note 0143)" : "passes"}`, () => {
       const root = keyed();
       mark(root, 1, status);
-      const r = run(root, true);
-      expect(r.problems).toEqual([]);
-      expect(r.code).toBe(0);
+      passesRule9(root, [1]);
     });
     it(`(c${status === "active" ? ", g" : ""}) ${status}: sure with no key fails, and sure with a key that disagrees fails`, () => {
       const a = keyed(); mark(a, 2, status); fails(a, 2);
       const b = keyed(); mark(b, 5, status); fails(b, 5);
     });
-    it(`(d${status === "active" ? ", g" : ""}) ${status}: not sure, with a key that agrees, passes, its doubt kept; not sure with no key, or a key that disagrees, fails (note 0053)`, () => {
+    it(`(d${status === "active" ? ", g" : ""}) ${status}: not sure, with a key that agrees, ${status === "active" ? "meets rule 9" : "passes"}, its doubt kept; not sure with no key, or a key that disagrees, fails (note 0053)`, () => {
       const root = keyed(); notSure(root, 1); mark(root, 1, status);
-      const r = run(root, true);
-      expect(r.problems).toEqual([]);
-      expect(r.code).toBe(0);
+      passesRule9(root, [1]);
       const a = keyed(); notSure(a, 2); mark(a, 2, status); fails(a, 2);
       const b = keyed(); notSure(b, 5); mark(b, 5, status); fails(b, 5);
     });
-    it(`(e${status === "active" ? ", g" : ""}) ${status}: not sure, settled by a person, passes (with or without a key)`, () => {
+    it(`(e${status === "active" ? ", g" : ""}) ${status}: not sure, settled by a person, ${status === "active" ? "meets rule 9" : "passes"} (with or without a key)`, () => {
       const root = keyed();
       for (const n of [1, 2]) { notSure(root, n); mark(root, n, status, PERSON); }
-      const r = run(root, true);
-      expect(r.problems).toEqual([]);
-      expect(r.code).toBe(0);
+      passesRule9(root, [1, 2]);
     });
     it(`(f${status === "active" ? ", g" : ""}) ${status}: not sure, with the entry by the agent, fails; a person's entry missing what or on fails`, () => {
       const a = keyed(); notSure(a, 2); mark(a, 2, status, { ...PERSON, by: "agent" }); fails(a, 2);
@@ -504,6 +507,27 @@ describe("the assumption kind and the rule for validated (note 0007)", () => {
       const c = keyed(); notSure(c, 2); mark(c, 2, status, noOn); fails(c, 2);
     });
   }
+  it("(i) a past record \"active\" fails, by its id, sure with a key that agrees or settled by a person (note 0143)", () => {
+    const a = keyed(); mark(a, 1, "active");
+    const r = run(a, true);
+    expect(r.code).toBe(1);
+    expect(r.problems).toEqual([held(1)]);
+    const b = keyed(); notSure(b, 2); mark(b, 2, "active", PERSON);
+    const s = run(b, true);
+    expect(s.code).toBe(1);
+    expect(s.problems).toEqual([held(2)]);
+  });
+  it("(j) a past record \"validated\" still passes on its terms beside one \"active\", which alone is named (note 0143)", () => {
+    const root = keyed();
+    mark(root, 1, "validated");
+    expect(run(root, true).problems).toEqual([]);
+    notSure(root, 2); mark(root, 2, "validated", PERSON);
+    expect(run(root, true).problems).toEqual([]);
+    mark(root, 5, "active", PERSON);
+    const r = run(root, true);
+    expect(r.code).toBe(1);
+    expect(r.problems).toEqual([held(5)]);
+  });
 });
 
 describe("each typed order against the pairs its own first way fixes (note 0016)", () => {

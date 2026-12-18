@@ -3,10 +3,11 @@
  * the made-up bank of tests/made_made_up.ts (one sound bank, then one fault at a time), and the blind sheet of scripts/bank/made-blind.ts.
  */
 import { spawnSync } from "node:child_process";
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import { LIKENESS_LINE, checkMade, closeness, lcs, likeness, namesOf, sentencesOf } from "../scripts/bank/check-made.js";
+import { madeActive } from "../scripts/bank/made-active.js";
 import { compareMade, madeSheet, sheetItems } from "../scripts/bank/made-blind.js";
 import { oddAnswer, orderAnswer, orderOf, placesOf, rightChoice } from "../scripts/bank/made.js";
 import {
@@ -263,7 +264,7 @@ describe("check-made: each fault", () => {
     edit(qFile(r, id, "solution.json"), (s) => { s.answer = String(s.right_order[0]); });
     fails(r, /odd sentence's label is not the one made\.ts gives/);
   });
-  it("a status not draft", () => { const r = sound(); edit(pFile(r), (p) => { p.status = "active"; }); fails(r, /status is not "draft"/); });
+  it("a status not of the list (note 0143: \"active\" is of it now, so a word outside it is used)", () => { const r = sound(); edit(pFile(r), (p) => { p.status = "held"; }); fails(r, /status is not "draft"/); });
   it("made not written by AI", () => { const r = sound(); edit(qFile(r, Q1, "metadata.json"), (m) => { m.made = "taken as it is"; }); fails(r, /made is not "written by AI"/); });
   it("a skill not on the list", () => { const r = sound(); edit(qFile(r, Q1, "solution.json"), (s) => { s.ways.push({ name: "two", steps: ["x"], skills: ["S-nowhere"], knowledge: ["K-made-stems"] }); }); fails(r, /S-nowhere, which is not on study\/skills\.md/); });
   it("eight words in a row of a past passage", () => { const r = sound(); edit(pFile(r), (p) => { p.tone = PAST_PASSAGE.split(" ").slice(2, 11).join(" "); }); fails(r, /eight words in a row/); });
@@ -689,11 +690,11 @@ describe("check-made: a made unit \"validated\" by the rule (note 0125)", () => 
     edit(pFile(r), (p) => { p.word_count += 1; });
     fails(r, new RegExp(`passages/${MADE_P}: status is "validated", but it fails 1 other rule\\(s\\) of the check`));
   });
-  it("\"active\" still fails, on a unit that meets the rule; and made must still be \"written by AI\"", () => {
+  it("\"active\" fails on a unit that meets the rule of \"validated\" but has no supervisor's read on record (note 0143); and made must still be \"written by AI\"", () => {
     const r = validated(); passes(r);
     setStatus(r, [...SET, V_ALONE], "active");
-    fails(r, new RegExp(`passages/${MADE_P}: status is not "draft" or "validated"`));
-    fails(r, new RegExp(`questions/${V_ALONE}: status is not "draft" or "validated"`));
+    fails(r, new RegExp(`questions/${Q1}: status is "active", but its review holds no entry by "supervisor" whose what begins "validated"`));
+    fails(r, new RegExp(`questions/${V_ALONE}: status is "active", but its review holds no entry by "supervisor" whose what begins "validated"`));
     const s = validated(); passes(s);
     edit(qFile(s, V_ALONE, "metadata.json"), (m) => { m.made = "taken as it is"; });
     fails(s, /made is not "written by AI"/);
@@ -706,6 +707,162 @@ describe("check-made: a made unit \"validated\" by the rule (note 0125)", () => 
     const mine = res.problems.filter((p) => /"validated", but/.test(p));
     expect(mine.length).toBeGreaterThanOrEqual(2);
     for (const p of mine) expect(p.replace(/made-[\w-]+|checks\/made\/(blind|compare)-\d+\.json/g, "")).not.toMatch(/answer[^\s]*\s*[:=]|"\d"|\(\d\)|our made-up reason/);
+  });
+
+  /** The supervisor's read on record (note 0143), as notes 0125 and 0135 wrote it, on each question named. */
+  const SUPERVISOR = { by: "supervisor", note: "0125", what: "validated: a made-up read of ours", on: "2099-01-06" };
+  const supervise = (r: string, ids: string[]): void => { for (const id of ids) edit(qFile(r, id, "metadata.json"), (m) => { m.review.push({ ...SUPERVISOR }); }); };
+  /** validated(), with the supervisor's read on every validated question. */
+  function readBySupervisor(): string { const r = validated(); supervise(r, [...SET, V_ALONE]); passes(r); return r; }
+  /** readBySupervisor(), then the set and the one standing-alone question "active". */
+  function active(): string { const r = readBySupervisor(); setStatus(r, [...SET, V_ALONE], "active"); return r; }
+  const ACTIVE_BUT = (id: string): string => `${id}: status is "active", but`;
+
+  describe("check-made: a made unit \"active\" by the rule (note 0143)", () => {
+    it("(a) a set and a standing-alone question that meet the rule pass as active; the draft units beside them pass too", () => {
+      passes(active());
+    });
+    it("(b) fails an active unit whose questions only one blind session answered", () => {
+      const r = active(); passes(r);
+      rmSync(blindPath(r, 2)); rmSync(comparePath(r, 2));
+      fails(r, new RegExp(`questions/${ACTIVE_BUT(Q1)} 1 blind session\\(s\\) answered it, fewer than 2`));
+      fails(r, new RegExp(`questions/${ACTIVE_BUT(V_ALONE)} 1 blind session\\(s\\) answered it, fewer than 2`));
+    });
+    it("(c) fails an active unit where one blind was not sure", () => {
+      const r = active(); passes(r);
+      blind(r, 2, (e, id) => { if (id === V_ALONE) { e.sure = "not sure"; e.doubt = "a made-up doubt of our own"; } });
+      fails(r, new RegExp(`questions/${ACTIVE_BUT(V_ALONE)} blind 2 was not sure`));
+    });
+    it("(d) fails an active unit with no fact list, or one with a doubted claim to be made again", () => {
+      const r = active(); passes(r);
+      edit(pFile(r), (p) => { delete p.facts; });
+      edit(qFile(r, V_ALONE, "metadata.json"), (m) => { delete m.facts; });
+      fails(r, new RegExp(`passages/${MADE_P}: status is "active" without a facts list`));
+      fails(r, new RegExp(`questions/${V_ALONE}: status is "active" without a facts list`));
+      const s = active(); passes(s);
+      edit(pFile(s), (p) => { p.facts.claims.push(claim("not sure", "make again")); });
+      fails(s, new RegExp(`passages/${MADE_P}: facts claim 2 is marked "not sure" and to be made again on a "active" unit`));
+    });
+    it("(e) fails an active unit when one question's review holds no supervisor's entry, or one whose what does not begin \"validated\"", () => {
+      const r = active(); passes(r);
+      edit(qFile(r, SET[2], "metadata.json"), (m) => { m.review = m.review.filter((x: any) => x.by !== "supervisor"); });
+      fails(r, new RegExp(`questions/${ACTIVE_BUT(SET[2])} its review holds no entry by "supervisor" whose what begins "validated"`));
+      const s = active(); passes(s);
+      edit(qFile(s, V_ALONE, "metadata.json"), (m) => { m.review.find((x: any) => x.by === "supervisor").what = "read, not yet settled"; });
+      fails(s, new RegExp(`questions/${ACTIVE_BUT(V_ALONE)} its review holds no entry by "supervisor" whose what begins "validated"`));
+      const t = active(); passes(t);
+      edit(qFile(t, Q1, "metadata.json"), (m) => { m.review.find((x: any) => x.by === "supervisor").by = "agent"; });
+      fails(t, new RegExp(`questions/${ACTIVE_BUT(Q1)} its review holds no entry by "supervisor"`));
+    });
+    it("(f) fails a set whose questions are active while its passage is validated", () => {
+      const r = readBySupervisor();
+      setStatus(r, SET, "active", false);
+      fails(r, new RegExp(`passages/${MADE_P}: a set is "active" whole or not at all: its passage and its four questions \\(4 of 5 are\\)`));
+    });
+    it("(g) fails a set whose passage is active while one question is draft, and one whose passage is active and its questions validated", () => {
+      const r = active(); passes(r);
+      setStatus(r, [SET[3]], "draft", false);
+      fails(r, new RegExp(`passages/${MADE_P}: a set is "active" whole or not at all: its passage and its four questions \\(4 of 5 are\\)`));
+      const s = readBySupervisor();
+      edit(pFile(s), (p) => { p.status = "active"; });
+      fails(s, new RegExp(`passages/${MADE_P}: a set is "active" whole or not at all: its passage and its four questions \\(1 of 5 are\\)`));
+    });
+    it("(h) fails an active set whose passage's source is not \"our own writing\", as before", () => {
+      const r = active(); passes(r);
+      edit(pFile(r), (p) => { p.source = "a cut from a published essay"; });
+      fails(r, /source is not "our own writing"/);
+      fails(r, new RegExp(`passages/${ACTIVE_BUT(MADE_P)} it fails 1 other rule\\(s\\) of the check`));
+    });
+    it("names ids and numbers only in its messages, never an answer or a word of a text", () => {
+      const r = active(); passes(r);
+      edit(qFile(r, Q1, "metadata.json"), (m) => { m.review = m.review.filter((x: any) => x.by !== "supervisor"); });
+      blind(r, 2, (e, id) => { if (id === V_ALONE) e.sure = "not sure"; });
+      const res = checkMade(r);
+      const mine = res.problems.filter((p) => /"active", but/.test(p));
+      expect(mine.length).toBeGreaterThanOrEqual(2);
+      for (const p of mine) expect(p.replace(/made-[\w-]+|checks\/made\/(blind|compare)-\d+\.json/g, "")).not.toMatch(/answer[^\s]*\s*[:=]|"\d"|\(\d\)|our made-up reason|made-up read/);
+    });
+  });
+
+  describe("made-active: validated units made active (note 0143)", () => {
+    const TODAY = "2099-03-01";
+    const OWNER = { by: "owner", note: "0143", what: "active: the owner's word, 18 Dec 2026, 1:22 pm: only our sets are shown", on: TODAY };
+    const DRAFT = [madeId(ALONE_ORDER), madeId(ALONE_ODD)];
+    /** Every file under a folder, by its path, as its bytes read. */
+    function snapshot(r: string, dir: string): Record<string, string> {
+      const out: Record<string, string> = {};
+      const go = (d: string): void => { for (const f of readdirSync(d, { withFileTypes: true })) { const p = join(d, f.name); if (f.isDirectory()) go(p); else out[p.slice(r.length)] = readFileSync(p, "utf8"); } };
+      go(join(r, dir));
+      return out;
+    }
+    it("(k) makes a validated unit that meets the rule active: status, version +1, updated, and the one owner's entry on each question", () => {
+      const r = readBySupervisor();
+      const before = { p: get(pFile(r)), q: Object.fromEntries([...SET, V_ALONE].map((id) => [id, get(qFile(r, id, "metadata.json"))])) };
+      const checks = snapshot(r, "checks");
+      const others = Object.fromEntries([...SET, V_ALONE].flatMap((id) => ["question.json", "solution.json", "css.json"].map((f) => [`${id}/${f}`, readFileSync(qFile(r, id, f), "utf8")])));
+      const res = madeActive(r, { today: TODAY });
+      expect(res.code).toBe(0);
+      expect(res.made.sort()).toEqual([MADE_P, V_ALONE].sort());
+      const p = get(pFile(r));
+      expect(p).toEqual({ ...before.p, status: "active", version: before.p.version + 1, updated: TODAY });
+      for (const id of [...SET, V_ALONE]) {
+        const m = get(qFile(r, id, "metadata.json")), b = before.q[id];
+        expect(m).toEqual({ ...b, status: "active", version: b.version + 1, updated: TODAY, review: [...b.review, OWNER] });
+      }
+      expect(snapshot(r, "checks")).toEqual(checks);
+      for (const [k, v] of Object.entries(others)) expect(readFileSync(qFile(r, k.split("/")[0], k.split("/")[1]), "utf8")).toBe(v);
+      passes(r);
+    });
+    it("(l) never touches a draft unit", () => {
+      const r = readBySupervisor();
+      const drafts = Object.fromEntries(DRAFT.flatMap((id) => ["question.json", "solution.json", "css.json", "metadata.json"].map((f) => [`${id}/${f}`, readFileSync(qFile(r, id, f), "utf8")])));
+      expect(madeActive(r, { today: TODAY }).code).toBe(0);
+      for (const [k, v] of Object.entries(drafts)) expect(readFileSync(qFile(r, k.split("/")[0], k.split("/")[1]), "utf8")).toBe(v);
+      for (const id of DRAFT) expect(get(qFile(r, id, "metadata.json")).status).toBe("draft");
+    });
+    it("(m) leaves a validated set whole when one question lacks the supervisor's entry, names it, and ends with 1; the other unit is made active", () => {
+      const r = validated(); supervise(r, [SET[0], SET[2], SET[3], V_ALONE]); passes(r);
+      const set = snapshot(r, "made/passages"), qs = Object.fromEntries(SET.map((id) => [id, readFileSync(qFile(r, id, "metadata.json"), "utf8")]));
+      const res = madeActive(r, { today: TODAY });
+      expect(res.code).toBe(1);
+      expect(res.made).toEqual([V_ALONE]);
+      expect(snapshot(r, "made/passages")).toEqual(set);
+      for (const id of SET) expect(readFileSync(qFile(r, id, "metadata.json"), "utf8")).toBe(qs[id]);
+      expect(res.lines.some((x) => x.includes(MADE_P) && x.includes(SET[1]) && /no entry by "supervisor"/.test(x)), res.lines.join("\n")).toBe(true);
+      expect(get(qFile(r, V_ALONE, "metadata.json")).status).toBe("active");
+    });
+    it("(n) --dry prints what it would change and writes nothing", () => {
+      const r = readBySupervisor();
+      const made = snapshot(r, "made");
+      const res = madeActive(r, { today: TODAY, dry: true });
+      expect(res.code).toBe(0);
+      expect(res.made.sort()).toEqual([MADE_P, V_ALONE].sort());
+      expect(res.lines.some((x) => x.includes(MADE_P))).toBe(true);
+      expect(snapshot(r, "made")).toEqual(made);
+    });
+    it("(o) a second run changes nothing", () => {
+      const r = readBySupervisor();
+      expect(madeActive(r, { today: TODAY }).code).toBe(0);
+      const made = snapshot(r, "made");
+      const again = madeActive(r, { today: "2099-03-02" });
+      expect(again.code).toBe(0);
+      expect(again.made).toEqual([]);
+      expect(snapshot(r, "made")).toEqual(made);
+    });
+    it("runs from the command line: --dry, then for real, then nothing to do", () => {
+      const r = readBySupervisor();
+      const cmd = (...a: string[]) => spawnSync(join(REPO, "node_modules", ".bin", "tsx"), [join(REPO, "scripts", "bank", "made-active.ts"), "--root", r, ...a], { encoding: "utf8" });
+      const made = snapshot(r, "made");
+      const dry = cmd("--dry");
+      expect(dry.status).toBe(0);
+      expect(dry.stdout).toContain(MADE_P);
+      expect(snapshot(r, "made")).toEqual(made);
+      expect(cmd().status).toBe(0);
+      expect(get(pFile(r)).status).toBe("active");
+      const again = cmd("--dry");
+      expect(again.status).toBe(0);
+      expect(again.stdout).toMatch(/0 unit\(s\) to make active/);
+    }, 60_000);
   });
 });
 
