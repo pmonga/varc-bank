@@ -1,0 +1,30 @@
+[
+  {
+    "item": "example 1",
+    "answer": "3",
+    "why": "The writer praises the pencil throughout (asks for nothing, forgiving, patient, cheap) and keeps it last of all tools; the limit granted (ink for a signature) tempers but does not cool the liking. (3) fits. (1) adds a reluctance the writer never shows; (2) is too strong, since the writer denies it suits everything; (4) is aimed at the gadgets, not the pencil.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "example 2",
+    "answer": "1",
+    "why": "The writer pokes fun at needless warnings with dry jokes (the iron, the meeting) yet grants that some warnings help and that makers may mean well. (1) catches both the humour and its mildness. (2) is too strong for a writer who says it does little harm; (3) reverses the direction; (4) mistakes the jokes for fears.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "example 3",
+    "answer": "4",
+    "why": "The praise of the mission statement is ironic (a bridge that carries no traffic, words chosen not to bind), and the second paragraph turns plain: such sentences teach that words need not mean anything. (4) names both the dislike and its dress. (1) takes the irony at face value; (2) is refused by the writer's 'I am less sure' that it is harmless; (3) is the writer's feeling for the repair shop's notice, not the target.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "try",
+    "answer": "2",
+    "why": "The writer doubts the scorners' claim (feel is only recipe kept in memory) and treats them with light humour (the cake that did not rise, the straight face and the measuring spoon). One point is granted to them, but the whole leans against their view. (2) fits. (1) is too strong; (3) turns a single concession into approval; (4) is the scorners' own view, which the writer rejects.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
