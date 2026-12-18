@@ -22,5 +22,25 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0222",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Firework shells are made by mixing the burning stuff and packing it into shells, and a show is planned, fired and built on frames by different hands.",
+        "mark": "true",
+        "why": "So the trade works: shells are filled by makers, and a large display has its planners, its firing crew and its riggers. The town, its festival, its makers' secrets and their distrust are a pictured case, said plainly to be imagined, and are not listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "Computers are used to fire each shell of a show on time.",
+        "mark": "true",
+        "why": "Electronic firing systems, run by a computer to a set script, are the usual way large displays are fired, each cue to the fraction of a second.",
+        "done": "kept"
+      }
+    ]
+  }
 }
