@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s1-q04-2",
+  "answer_form": "choice",
+  "text": "Which one of the following sets of concepts is closest to the concerns of the passage as a whole?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Dead reckoning, logarithms, publication, partisans"
+    },
+    {
+      "id": "2",
+      "text": "Longitude, method, authority, trust"
+    },
+    {
+      "id": "3",
+      "text": "Longitude, authority, joiners, invention"
+    },
+    {
+      "id": "4",
+      "text": "Curiosity, quadrants, rank, schooling"
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s1-p1-2"
+}

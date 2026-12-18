@@ -1,0 +1,40 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Read the last paragraph's tie and turn",
+      "steps": [
+        "Go to the last paragraph and find what it says ties the two parties and what splits them.",
+        "Note the list of things they share, then the turn that follows it.",
+        "Keep the one choice that comes from that paragraph and holds for both parties at once.",
+        "Choose it."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-signal-words",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "published method is the astronomers' boast alone; the last paragraph sets it against the clockmakers' wish for an instrument only a master could make, so it does not connect the two"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the trust in their own dead reckoning is the sea officers', who watch both parties; it is not said of the keepers of the hour"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the text gives the relish for spectacle to the onlookers, not to the two parties, and never says it joins them"
+    }
+  ],
+  "check": "the last paragraph says that what bound the two was the very thing that set them apart, the right to say where a ship was; the chosen choice names that and nothing else",
+  "sure": "sure",
+  "doubt": null
+}
