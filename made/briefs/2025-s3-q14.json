@@ -13,7 +13,7 @@
     "a line that names a group of objects in full and says one thing they do, leaving open a second that must follow",
     "a line with a pointer and an adding word: a team found the objects also do the second thing, in a place the usual view leaves out",
     "a closer on why the finding surprises: it goes against the usual view",
-    "the odd sentence: on how the team worked, its tools and what they held; no line needs it, and it turns from what was found to how"
+    "the odd sentence: on how the team worked; no line needs it, and it turns from what was found to how"
   ],
   "skills": [
     "S-odd-sentence",
@@ -50,7 +50,7 @@
     },
     {
       "parent_choice": "5",
-      "trap": "the reader sees a side matter on what lives with the objects and drops it; but it names the objects and opens the frame the finding completes",
+      "trap": "the reader sees a side matter on the objects alone and drops it; but it names the objects and opens the frame the finding completes",
       "fault": "a needed link taken for a stray"
     }
   ]
