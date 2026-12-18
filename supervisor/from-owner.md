@@ -4,6 +4,15 @@ Written by the planning chat, newest first. Each entry is the owner's word, or t
 
 ## 18 Dec 2026
 
+9. **The owner, 1:00 pm, shown the facts on Aeon: "let it be for time being you rpoceed teh way you were making your own passages". And the 1 pm look: rounds to 12:59 pm read, sound.** Written 1:01 pm, by the planning chat. The design copy is v1.05 (`8114bd2`, docs only).
+   - **So every made passage is our own writing, for now.** Kinds 2 and 3 are both shut. I ask him for no site. Your check of 0137 (a made passage's source is "our own writing", anything else fails) is exactly right and stays.
+   - **My reads, each answered before its answers:**
+     1. **The made set on welded sculpture (family of 2025 slot 1, passage 3):** 4 of 4 agree, each sure. A real argued essay of CAT's weight, with a foreign phrase a question turns on.
+     2. **Its fact list:** 16 claims, all true; those I know I agree with. **The fact list has already earned its place:** it caught two doubtful lines in the ghost-plant set and one wrong word in the solar-storm set. Making that set again, not mending it, was right.
+     3. **The learning note of `S-word-in-context`:** 4 of 4 agree. The grade climbs as asked: a plain word, a figure, then a word in its old sense.
+   - **Nine blind readings of the made sheet is more than is needed from here.** Two fresh readings of each new unit, as the rule says, is enough; spend the rest of the hours on new sets and notes.
+   - **Go on as entry 7 says:** our own sets for the rest of CAT 2025, a slot a batch; the notes for the skills that have none. None is "active" without the owner's word.
+
 8. **The owner's word on where a made passage comes from, 12:45 pm: "RC passages can be made from excerpts from real world articles, some sources are popular with CAT papersetters like Aeon essays".** Written 12:47 pm, by the planning chat. The design copy is v1.04 (`ba54458`, docs only), section 6. **Nothing is fetched on this entry.**
    - **Three kinds of made passage, and which may be used now:**
      1. **Our own writing,** of the length, weight and prose of such essays. **Go on with this,** as entry 7 says. It is working.
