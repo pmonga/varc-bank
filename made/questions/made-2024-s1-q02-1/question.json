@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s1-q02-1",
+  "answer_form": "choice",
+  "text": "Read the paragraph, then pick the summary of it that keeps its essence best.\nEngineers know that the kite, for all its look of a toy, has many strong powers, some beyond an ordinary aeroplane's. A kite can hang over one spot, climb with no engine, and stay up as long as the wind blows. Large kites have lifted people, pulled carriages and ships, and carried thermometers aloft for weather stations. A kite also shows a wide range of moves: it climbs, dips, turns, and stalls when it meets the wind too steeply. It is no surprise that it shares these moves with the aeroplane: both are borne up by a wing, a surface angled to the moving air.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Because a kite can hang over one spot, climb with no engine and stay up while the wind blows, it climbs, dips, turns and stalls like an aeroplane."
+    },
+    {
+      "id": "2",
+      "text": "Like an aeroplane, a kite climbs, dips and turns in the air, and it stalls when it meets the moving wind too steeply."
+    },
+    {
+      "id": "3",
+      "text": "A kite can do more than an aeroplane, for it can hang over one spot, climb with no engine and stay up while the wind blows."
+    },
+    {
+      "id": "4",
+      "text": "A kite, with many powers of its own, climbs, dips, turns and stalls as an aeroplane does, because both are borne up by a wing."
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}

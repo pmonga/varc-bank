@@ -1,0 +1,42 @@
+{
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "an opener ranks rivets high against a low label; the lines show their place in the industrial age, what they held, the harm they carried, and an image of them as its stitches; a closer leans on an act of grasping that only the given sentence names"
+  },
+  "entry_point": "the closer's 'Such a grasp', and the given sentence's 'To grasp'",
+  "ways": [
+    "The pointer in the closer"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "the next line calls rivets the stitches joining the age together, and a sentence on their part seems to lead into it",
+      "parent_choice": "1",
+      "fault": "a gap chosen by a shared theme, not by a link"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "the list runs from ships to aircraft to trousers, and that wide reach seems to set up a claim about feats far beyond the workshop",
+      "parent_choice": "2",
+      "fault": "breaks a run on another point"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "the opener claims a high rank for rivets, and the sentence seems to back that claim at once",
+      "parent_choice": "3",
+      "fault": "too early: before what it rests on"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: the image line seems to invite it"
+    }
+  }
+}

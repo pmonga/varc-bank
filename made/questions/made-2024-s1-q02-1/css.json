@@ -1,0 +1,42 @@
+{
+  "asks": "the summary that best keeps the essence of a short paragraph",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "a kite's powers, then its moves in the air, shared with the aeroplane because both are borne up by a wing"
+  },
+  "entry_point": "the closer's 'It is no surprise ... since both are borne up by a wing'",
+  "ways": [
+    "The shared trait and its cause"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "it joins two things the paragraph names, the powers and the moves, in one neat line",
+      "parent_choice": "1",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "every word of it is plainly true by the paragraph, so it seems safe",
+      "parent_choice": "3",
+      "fault": "half right"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it recalls the vivid first examples of what a kite can do",
+      "parent_choice": "4",
+      "fault": "part for the whole"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near: it keeps the shared moves"
+    }
+  }
+}

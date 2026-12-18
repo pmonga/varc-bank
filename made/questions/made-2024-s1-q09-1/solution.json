@@ -1,0 +1,37 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "The arc from little heed to care",
+      "steps": [
+        "Trace the arc: once instructors gave learners little heed; change came in society and in cars; now they care whether their lessons work for learners.",
+        "Name the point the paragraph arrives at: that new care for learners, brought on by change.",
+        "Pick the choice that states this and brings in nothing extra."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "the paragraph gives three tests of whether lessons work, but no way of applying them, and nothing of scoring every learner at the end of each lesson"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the paragraph gives the cars learners now drive as the chief reason they expect more, not what friends and family tell them; and it leaves out the instructors' new care, the point the paragraph arrives at"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "it moves the instructors' care from whether their lessons work for learners onto fitting new aids into the lessons, which the paragraph never says"
+    }
+  ],
+  "check": "the paragraph defines the work, sets the past (little asked, a little checking, instructors sure of their trade), turns on change in society and in cars, gives learners' greater wants and their chief reason, and closes on instructors seeking to learn whether lessons work for learners, by three tests; the chosen summary keeps the past, the change and the new care, and adds nothing",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s1-q10-1",
+  "answer_form": "choice",
+  "text": "One sentence has been taken out of the paragraph below. Pick the gap, 1 to 4, where it fits best.\nSentence: Brannock, an invented town, has an airport whose halls bear no likeness to a neat bank of numbered lockers.\nParagraph: ____(1)____ Put simply, nobody there can slot a fresh gate into whatever number comes next, as one hangs a coat in any empty locker. Halls, piers, footbridges and tunnels sprawl haphazardly, every one heading off on a line of its own. ____(2)____ Growth, which shaped all this, has no foresight; it simply kept whatever once served and added more wherever ground lay empty. Nobody ever designed these pieces to cooperate. ____(3)____ Think less of tidy lockers than of a cupboard crammed with boxes, each shoved in where it fit. ____(4)____",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Gap 1"
+    },
+    {
+      "id": "2",
+      "text": "Gap 2"
+    },
+    {
+      "id": "3",
+      "text": "Gap 4"
+    },
+    {
+      "id": "4",
+      "text": "Gap 3"
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}

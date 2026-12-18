@@ -1,0 +1,26 @@
+{
+  "id": "made-2024-s1-q24-1",
+  "section": "VARC",
+  "area": "VA",
+  "kind": "place-sentence",
+  "family": "2024-s1-q24",
+  "source": {
+    "from": "made in the bank, from its parent's brief",
+    "brief": "made/briefs/2024-s1-q24.json",
+    "text": "our own writing"
+  },
+  "made": "written by AI",
+  "note": "0201",
+  "status": "draft",
+  "review": [
+    {
+      "by": "agent",
+      "note": "0201",
+      "what": "made from the brief alone, blind to the parent; our own writing; no facts list yet",
+      "on": "2026-12-18"
+    }
+  ],
+  "version": 1,
+  "created": "2026-12-18",
+  "updated": "2026-12-18"
+}

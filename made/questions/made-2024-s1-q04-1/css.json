@@ -1,0 +1,48 @@
+{
+  "asks": "which of five sentences does not belong in the paragraph the other four make",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "four sentences: an imagined town's fall in volunteer crossing helpers set as a puzzle, the common blame, a deeper cause, and a second deep cause; the fifth is a rule about what follows when more people join"
+  },
+  "entry_point": "the opener's puzzle, and 'That decline'",
+  "ways": [
+    "The puzzle and its causes"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "its list of charity runs and distant appeals can look like a side topic",
+      "parent_choice": "1",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the next sentence sets its blame aside, so it can seem dropped",
+      "parent_choice": "3",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "its list of short leases, roving jobs and scattered families can look like a new topic",
+      "parent_choice": "4",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "choice": "5",
+      "why_tempting": "it names two trends, more retired people and loud praise for helpers, that no other sentence takes up",
+      "parent_choice": "5",
+      "fault": "a general opener taken for a stray"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "all five sentences",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "fair: its list can look like a side topic"
+    }
+  }
+}
