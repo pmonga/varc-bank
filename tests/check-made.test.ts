@@ -3,11 +3,11 @@
  * the made-up bank of tests/made_made_up.ts (one sound bank, then one fault at a time), and the blind sheet of scripts/bank/made-blind.ts.
  */
 import { spawnSync } from "node:child_process";
-import { readFileSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import { LIKENESS_LINE, checkMade, closeness, lcs, likeness, namesOf, sentencesOf } from "../scripts/bank/check-made.js";
-import { madeSheet } from "../scripts/bank/made-blind.js";
+import { compareMade, madeSheet, sheetItems } from "../scripts/bank/made-blind.js";
 import { oddAnswer, orderAnswer, orderOf, placesOf, rightChoice } from "../scripts/bank/made.js";
 import {
   ALONE_ODD, ALONE_ORDER, ALONE_SUMMARY, FRAMES_TEXT, KEY_LINE, MADE_P, NOTE_LINE, PARENT_NAME, PARENT_P, PARENT_TEXT, PAST_PASSAGE, TIED, madeId, madeRepo,
@@ -492,6 +492,141 @@ describe("check-made: a claim to be made again (note 0115)", () => {
     expect(b.status).toBe(0);
     expect(b.stdout).not.toMatch(/to be made again/);
   }, 60_000);
+});
+
+describe("check-made: a made unit \"validated\" by the rule (note 0125)", () => {
+  const ALONE = [madeId(ALONE_SUMMARY), madeId(ALONE_ORDER), madeId(ALONE_ODD)];
+  const SET = TIED.map(madeId);
+  const V_ALONE = madeId(ALONE_SUMMARY);
+  const claim = (mark: string, done: string): Record<string, string> => ({ claim: "the hill farmers move sheep up in spring", mark, why: "made-up reason", done });
+  const facts = (claims: unknown[] = [claim("true", "kept")]): Record<string, unknown> => ({ checked_by: "fresh session", note: "0125", on: "2099-01-05", made_up: false, claims });
+  const blindPath = (r: string, n: number): string => join(r, "checks", "made", `blind-${n}.json`);
+  const comparePath = (r: string, n: number): string => join(r, "checks", "made", `compare-${n}.json`);
+  const answerOf = (r: string, id: string): string => get(qFile(r, id, "solution.json")).answer;
+  const drop = (r: string): void => { roots.splice(roots.indexOf(r), 1); rmSync(r, { recursive: true, force: true }); };
+  /** A blind file in our own made-up words, every label of the sheet answered as the record does, and sure. */
+  function putBlind(r: string, n: number, change: (e: any, id: string) => void = () => {}): void {
+    mkdirSync(join(r, "checks", "made"), { recursive: true });
+    const list = sheetItems(r).map((x) => { const e = { item: x.label, answer: answerOf(r, x.id), why: "our made-up reason, short and plain", sure: "sure", doubt: null }; change(e, x.id); return e; });
+    put(blindPath(r, n), list);
+  }
+  /** Blind n written and compared by made-blind.ts, as a note would. */
+  function blind(r: string, n: number, change?: (e: any, id: string) => void): void { putBlind(r, n, change); expect(compareMade(r, String(n), "0125").code).toBe(0); }
+  const setStatus = (r: string, ids: string[], status: string, passage = true): void => {
+    if (passage) edit(pFile(r), (p) => { p.status = status; });
+    for (const id of ids) edit(qFile(r, id, "metadata.json"), (m) => { m.status = status; });
+  };
+  /** The sound bank with a fact list on every unit, two blinds agreeing and sure, the set and one standing-alone question "validated". */
+  function validated(): string {
+    const r = sound();
+    edit(pFile(r), (p) => { p.facts = facts(); });
+    for (const id of ALONE) edit(qFile(r, id, "metadata.json"), (m) => { m.facts = facts(); });
+    blind(r, 1); blind(r, 2);
+    setStatus(r, [...SET, V_ALONE], "validated");
+    return r;
+  }
+  /** The bank as validated() makes it passes the check: so each test below first fails where "validated" is not allowed at all. */
+  function passes(r: string): void { const res = checkMade(r); expect(res.problems).toEqual([]); expect(res.code).toBe(0); }
+
+  it("a set and a standing-alone question that meet the rule pass; the draft units beside them pass too", () => {
+    const r = validated();
+    passes(r);
+    blind(r, 3);
+    passes(r);
+  });
+  it("(a) fails a validated unit with no fact list", () => {
+    const r = validated(); passes(r);
+    edit(pFile(r), (p) => { delete p.facts; });
+    edit(qFile(r, V_ALONE, "metadata.json"), (m) => { delete m.facts; });
+    fails(r, new RegExp(`passages/${MADE_P}: status is "validated" without a facts list`));
+    fails(r, new RegExp(`questions/${V_ALONE}: status is "validated" without a facts list`));
+  });
+  it("(b) fails a validated unit with a claim not sure or false that is kept or to be made again; one cut or said less passes", () => {
+    for (const mark of ["not sure", "false"]) for (const done of ["kept", "make again"]) {
+      const r = validated(); passes(r);
+      edit(pFile(r), (p) => { p.facts.claims.push(claim(mark, done)); });
+      fails(r, new RegExp(`passages/${MADE_P}: facts claim 2 is marked "${mark}" and (kept|to be made again on a "validated" unit)`));
+      drop(r);
+    }
+    const r = validated();
+    edit(pFile(r), (p) => { p.facts.claims.push(claim("not sure", "said less"), claim("true", "kept"), claim("false", "cut")); });
+    passes(r);
+  });
+  it("(c) fails a validated unit whose questions only one blind session answered", () => {
+    const r = validated(); passes(r);
+    rmSync(blindPath(r, 2)); rmSync(comparePath(r, 2));
+    fails(r, new RegExp(`questions/${Q1}: status is "validated", but 1 blind session\\(s\\) answered it, fewer than 2`));
+    fails(r, new RegExp(`questions/${V_ALONE}: status is "validated", but 1 blind session\\(s\\) answered it, fewer than 2`));
+  });
+  it("(d) fails a validated unit where one blind gave another answer", () => {
+    const r = validated(); passes(r);
+    blind(r, 3, (e, id) => { if (id === SET[2]) e.answer = ["1", "2", "3", "4"].find((c) => c !== e.answer); });
+    fails(r, new RegExp(`questions/${SET[2]}: status is "validated", but blind 3 gave another answer`));
+  });
+  it("(e) fails a validated unit where one blind was not sure", () => {
+    const r = validated(); passes(r);
+    blind(r, 2, (e, id) => { if (id === V_ALONE) { e.sure = "not sure"; e.doubt = "a made-up doubt of our own"; } });
+    fails(r, new RegExp(`questions/${V_ALONE}: status is "validated", but blind 2 was not sure`));
+  });
+  it("(f) fails a compare edited so it no longer matches its blind file, or its record", () => {
+    const cases: [(r: string) => void, RegExp][] = [
+      // the blind file says not sure; the compare, not run again, still says sure
+      [(r) => { const b = get(blindPath(r, 2)); b[0].sure = "not sure"; b[0].doubt = "a made-up doubt"; put(blindPath(r, 2), b); },
+        new RegExp(`questions/${Q1}: status is "validated", but checks/made/compare-2\\.json does not match checks/made/blind-2\\.json`)],
+      // the compare's sure edited by hand
+      [(r) => { const c = get(comparePath(r, 1)); c.items.find((x: any) => x.id === V_ALONE).blind_sure = "not sure"; put(comparePath(r, 1), c); },
+        new RegExp(`questions/${V_ALONE}: status is "validated", but checks/made/compare-1\\.json does not match checks/made/blind-1\\.json`)],
+      // the compare's ids of two questions swapped
+      [(r) => { const c = get(comparePath(r, 1)); const a = c.items.find((x: any) => x.id === SET[0]), b = c.items.find((x: any) => x.id === SET[1]); a.id = SET[1]; b.id = SET[0]; put(comparePath(r, 1), c); },
+        new RegExp(`questions/${SET[0]}: status is "validated", but checks/made/compare-1\\.json ties it to a label not of its place`)],
+      // the compare's made answer not the record's
+      [(r) => { const c = get(comparePath(r, 2)); const x = c.items.find((y: any) => y.id === SET[3]); x.made_answer = x.made_answer + "x"; put(comparePath(r, 2), c); },
+        new RegExp(`questions/${SET[3]}: status is "validated", but checks/made/compare-2\\.json is stale`)],
+      // the compare names another blind session than its file
+      [(r) => { const c = get(comparePath(r, 2)); c.blind = 1; put(comparePath(r, 2), c); },
+        new RegExp(`questions/${Q1}: status is "validated", but checks/made/compare-2\\.json is stale`)],
+      // a compare with no blind file
+      [(r) => { rmSync(blindPath(r, 2)); },
+        new RegExp(`questions/${Q1}: status is "validated", but checks/made/blind-2\\.json is not there or not a list`)],
+    ];
+    for (const [change, match] of cases) {
+      const r = validated(); passes(r);
+      change(r);
+      fails(r, match);
+      drop(r);
+    }
+  });
+  it("(g) fails a set validated in part: its passage validated and a question draft, or the reverse", () => {
+    const a = validated(); passes(a);
+    setStatus(a, [SET[1]], "draft", false);
+    fails(a, new RegExp(`passages/${MADE_P}: a set is "validated" whole or not at all: its passage and its four questions`));
+    const b = validated(); passes(b);
+    edit(pFile(b), (p) => { p.status = "draft"; });
+    fails(b, new RegExp(`passages/${MADE_P}: a set is "validated" whole or not at all: its passage and its four questions`));
+  });
+  it("(h) fails a validated unit that fails another rule of the check", () => {
+    const r = validated(); passes(r);
+    edit(pFile(r), (p) => { p.word_count += 1; });
+    fails(r, new RegExp(`passages/${MADE_P}: status is "validated", but it fails 1 other rule\\(s\\) of the check`));
+  });
+  it("\"active\" still fails, on a unit that meets the rule; and made must still be \"written by AI\"", () => {
+    const r = validated(); passes(r);
+    setStatus(r, [...SET, V_ALONE], "active");
+    fails(r, new RegExp(`passages/${MADE_P}: status is not "draft" or "validated"`));
+    fails(r, new RegExp(`questions/${V_ALONE}: status is not "draft" or "validated"`));
+    const s = validated(); passes(s);
+    edit(qFile(s, V_ALONE, "metadata.json"), (m) => { m.made = "taken as it is"; });
+    fails(s, /made is not "written by AI"/);
+  });
+  it("names ids and numbers only in its messages, never an answer or a word of a text", () => {
+    const r = validated(); passes(r);
+    blind(r, 2, (e, id) => { if (id === Q1) e.answer = ["1", "2", "3", "4"].find((c) => c !== e.answer); if (id === V_ALONE) e.sure = "not sure"; });
+    const res = checkMade(r);
+    expect(res.code).toBe(1);
+    const mine = res.problems.filter((p) => /"validated", but/.test(p));
+    expect(mine.length).toBeGreaterThanOrEqual(2);
+    for (const p of mine) expect(p.replace(/made-[\w-]+|checks\/made\/(blind|compare)-\d+\.json/g, "")).not.toMatch(/answer[^\s]*\s*[:=]|"\d"|\(\d\)|our made-up reason/);
+  });
 });
 
 describe("made-blind: the sheet", () => {
