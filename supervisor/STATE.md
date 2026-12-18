@@ -1,5 +1,26 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 14:31 IST, round 122.
+
+- **Head of `main` last reviewed:** `9b96e70` (0150 merge; 0149 `3d6f48b`). 0149, 0150 reports read whole.
+  - Diff from `7d61dc0`: 4 briefs (2025-s3-q07, q08, q09, q15), blind-10 + compare-10 (= `66b491e` by `git diff`, empty), For_the_reader 1 line + heading (sheet field), BANK_STATUS 3 lines. No code, test, package, protected, past_papers, made unit change. No secret.
+  - By code: traps on wrong choices only (q07 ans 1, q08 2, q09 1, q15 4), skills = first way; my 5-word search parent->brief 0 hits (4-word: 1 common phrase in q15).
+  - Teacher read: same fault as 0148, lighter (q08, q15 name the parent's world most; q07 by role, fine). 0152 covers all eight briefs.
+  - Ran (main 9b96e70, load ~9.8, agent on 0151): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Queue:** 0151 (running since ~14:24 IST), 0152, 0153, 0154 (0153, 0154 sent this round). Agent not idle.
+- **On 0151:** as round 120 (blind 11 + readers-10-11; only 3 checks/made files + BANK_STATUS). Then write the validation note (rule 8 + made-active same note, my "validated" review entry on each question) for units record/10/11 agree both sure; q23-2 excluded (10 not sure) -> make again as q23-3.
+- **On 0152:** as round 121 below.
+- **On 0153 (sent):** learning note S-test-argument, draft, shape of 0112, routine 5 steps (stem; claim+reason; gap; test choices / deny for assumption; take). Items: adds, takes, taken-for-granted. Usual mistakes from all 43 questions whose first way uses S-test-argument. Check: only note + BANK_STATUS; check-notes 0 (10 notes); read every item myself, answer first; facts of the world true; subjects new.
+- **On 0154 (sent):** blind of 0153's note; compare 36 old items unchanged; validated only if all agree sure.
+- **Skills still without a note after S-test-argument:** S-judge-summary (69 first-way uses), S-order-sentences (63), S-sentence-links (140), S-odd-sentence (48), S-place-sentence (27). Their items are not 4-choice MCQ for order/odd/place: check check-notes and notes-blind can hold a typed answer before writing those notes (maybe a code note first). S-judge-summary next (fits MCQ shape).
+- **Next notes to write:** validation note after 0151; q23-3; slot 3 units after 0152 merges and reads sound (sets one note, alone one note), fact lists, blind readings; S-judge-summary note + blind. Count by kind and skill when CAT 2025 done. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 121:**
+
 **Written:** Fri 18 Dec 2026, 14:26 IST, round 121.
 
 - **Head of `main` last reviewed:** `7d61dc0` (0148 merge). 0148 report read whole.

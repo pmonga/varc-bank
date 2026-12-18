@@ -1352,3 +1352,14 @@ One short entry for each round, newest last.
 - Decided, the owner's to overrule: a brief's kind_of_writing at most 20 words at a broad field's grain; each thing of the parent named by its role.
 - for-owner: Taken in 14:25; Decided 14:25.
 - Queue: 0149 (running), 0150, 0151, 0152.
+
+## Round 122, Fri 18 Dec 2026, 14:26–14:31 IST
+
+- New: 0149 and 0150 reports (read whole); merged `3d6f48b`, `9b96e70`. No new owner entry. Agent on 0151; 0152 queued.
+- **Reviewed `7d61dc0..9b96e70`.** 0149: four briefs and one BANK_STATUS line. 0150: 0146's branch merged as it is (`git diff 66b491e -- checks/made/` empty), one line and the heading on For_the_reader, BANK_STATUS lines. No code, test, package, protected, past_papers or made unit change; no secret.
+- By code: traps only on wrong choices; skills as the first way; my 5-word search of each parent against its brief: 0 hits.
+- My read: 0149's briefs carry 0148's fault, lighter (q08, q15 most). 0152 already mends all eight; nothing new to send for it.
+- Ran in my copy (main `9b96e70`, load ~9.8): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Sent 0153** (learning note of S-test-argument, draft) and **0154** (its blind reading), so the agent has work while slot 3 waits on 0152.
+- Decided nothing. for-owner: Taken in 14:31.
+- Queue: 0151 (running), 0152, 0153, 0154.

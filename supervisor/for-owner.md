@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 14:31 IST. Slot 3's four standing-alone briefs (0149) and the reader-page fix (0150) are merged. Checked: sound, with the brief fault already under mend.** All checks pass (495 tests).
+  - 0150: the reader's page names the field it missed; the tenth blind reading is now on `main` as it was (7 of 7 agree, 1 not sure).
+  - 0149: four briefs, no copied words (by code), traps only on wrong choices. They carry a lighter form of the fault I found in 0148 (they name things of the past text's world); 0152, already queued, mends all eight.
+  - **0153 and 0154 sent:** the learning note of the skill "test an argument" (strengthen, weaken, what a claim takes for granted), then its blind reading. Beside the sets, as your entry 10 asks; it keeps the agent busy while slot 3 waits on 0152.
+  - Queue: 0151 (running, the eleventh reading), 0152, 0153, 0154.
+
 - **18 Dec 2026, 14:25 IST. The briefs for slot 3's four reading sets are in (0148). The checks pass, but my read finds a fault. Mended by note before any set is made.**
   - A brief is what the maker of our own set works from, blind to the past passage. These four have no copied words (checked by code and by me). All checks pass (495 tests).
   - **Fault:** three of the four (and the fourth in part) say too much of the past passage's subject: its topic, and the kinds of thing in it. The rule is: the shape of the reasoning only, never the subject. Earlier briefs kept to it. A brief that gives the subject away pulls our new passage toward it.
