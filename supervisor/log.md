@@ -1522,3 +1522,14 @@ One short entry for each round, newest last.
 - **Sent 0174** (set made-2025-s3-p2-2 validated and made active).
 - Decided nothing. for-owner: nothing new.
 - Queue: 0172 (running), 0173, 0174.
+
+## Round 139, Fri 18 Dec 2026, 17:08 IST
+
+- New: 0172's report (read whole); merged `63e0842`. No new owner entry.
+- **Reviewed `02afb75..63e0842` (0172).** Two standing-alone units made from briefs (s1-q10-1 summary, s1-q17-1 odd one out), draft, no facts; 8 unit files + one BANK_STATUS line. No code, test, protected or past_papers change; no secret.
+- Read both, my answer first: 2/2 agree with the record, each sure. Rule 4 mark holds in each text. q10-1 right choice not the longest (by code).
+- By code: shared 5-word runs with the parent's question text: q10-1 0; q17-1 1, the standard instruction line only.
+- Ran in my copy (main `63e0842`, load ~8): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 units (20 active, 0 validated, 3 draft).
+- **Sent 0175** (blind 16 on the two, stops if 0173 or 0174 not on main) and **0176** (blind 17 and readings 16-17).
+- Decided nothing. for-owner: nothing new.
+- Queue: 0173 (running), 0174, 0175, 0176.

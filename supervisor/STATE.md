@@ -1,5 +1,26 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 17:08 IST, round 139.
+
+- **Head of `main` last reviewed:** `63e0842` (0172 merge). Report read whole. **Sound.**
+  - Diff `02afb75..63e0842`: 8 unit files (made-2025-s1-q10-1, s1-q17-1; draft, no facts) + BANK_STATUS 1 line. No code, test, package, protected, past_papers, brief, checks change; no secret; no skip/only/todo.
+  - My own answer first, then the record: q10-1 and q17-1: 2/2 agree, each sure. q10-1 right carries the "most important" close; right not longest (45/40/35/34 words, right 40). q17-1 odd sentence uses town name before it is brought in.
+  - By code (~/scratch-varc/r139): question text vs parent question text, shared 5-word runs: q10-1 0; q17-1 1 (the "key in the number of" instruction line only).
+  - Ran (main 63e0842, load ~8, agent on 0173): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 units (20 active, 0 validated, 3 draft).
+- **Queue:** 0173 (running since ~17:01 IST), 0174, 0175, 0176 (sent this round).
+- **On 0173:** fact lists of s1-q10-1, s1-q17-1. Only the two metadata.json + BANK_STATUS; read every claim (knitting claims: designers less reason to publish, beginners lose free models; Vellamoor plainly imagined); no make-again or say which.
+- **On 0174:** p2-2 validated then active. Expect 5 files + BANK_STATUS; after: 21 active, 0 validated, 2 draft; --dry no change; s1-q10-1, s1-q17-1 untouched.
+- **On 0175 (sent):** blind 16 on draft sheet (exactly 2 items, s1-q10-1, s1-q17-1; stops if no 0173 and 0174 line). Only blind-16, compare-16, BANK_STATUS; blind commit alone first.
+- **On 0176 (sent):** blind 17 + readers-16-17. Only those 3 files + BANK_STATUS. If both agree and sure -> validate/active note for the two (copy of 0174/0169).
+- **Next notes to write:** validate/active s1-q10-1, s1-q17-1 after 0176 read; then briefs+units for s2-q05/q06/q22, s3-q06/q14, a paper at a time; then count by kind and skill when CAT 2025 done; then CAT 2024. Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 138:**
+
+
 **Written:** Fri 18 Dec 2026, 16:59 IST, round 138.
 
 - **Head of `main` last reviewed:** `02afb75` (0171 merge). Report read whole. **Sound.**
