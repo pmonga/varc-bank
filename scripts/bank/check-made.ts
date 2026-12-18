@@ -51,10 +51,14 @@
  *      in lower case).
  *  13. (note 0111) a unit's fact list (`facts`: in passage.json for a set, in metadata.json for a standing-alone question) is not of
  *      its shape: checked_by "fresh session", a note of four digits, on a date, made_up true or false, and claims, a list of objects,
- *      each with a claim, a mark ("true", "not sure" or "false"), a why and a done ("kept", "cut" or "said less"); a list with no claims
- *      that is not made up has a line "none". It fails on a claim marked "not sure" or "false" whose done is "kept": a doubted claim is
- *      never left standing. A unit whose status is "validated" or "active" without a fact list fails. A "draft" unit without one
- *      passes, and the check prints, as a count with ids, the units with no list yet.
+ *      each with a claim, a mark ("true", "not sure" or "false"), a why and a done ("kept", "cut", "said less" or "make again"); a list
+ *      with no claims that is not made up has a line "none". It fails on a claim marked "not sure" or "false" whose done is "kept": a
+ *      doubted claim is never left standing. A unit whose status is "validated" or "active" without a fact list fails. A "draft" unit
+ *      without one passes, and the check prints, as a count with ids, the units with no list yet.
+ *      (note 0115) "make again" marks a doubted claim of a draft unit: the unit is to be made again in a later note, never mended. A
+ *      claim marked "true" and to be made again fails (a true claim needs no remake). A claim marked "not sure" or "false" and to be
+ *      made again passes on a "draft" unit and fails on a "validated" or "active" one; the check prints, as a count with ids, the units
+ *      that hold a claim to be made again.
  *
  * Every message names ids and numbers only, never a word of a text, so the maker of a unit can run it blind (note 0099): a value read
  * from a made file is printed only when it looks like an id, else as "(not an id)".
@@ -80,7 +84,9 @@ export const BRIEF_DIR = "briefs";
 /** The fact list (note 0111): who writes it, its marks, what is done with a claim, and the statuses that need one. */
 export const FACTS_BY = "fresh session";
 export const MARKS = ["true", "not sure", "false"];
-export const DONE = ["kept", "cut", "said less"];
+export const DONE = ["kept", "cut", "said less", "make again"];
+/** The done that marks a draft unit to be made again (note 0115). */
+export const MAKE_AGAIN = "make again";
 export const NEED_FACTS = ["validated", "active"];
 const FILES = ["question.json", "solution.json", "css.json", "metadata.json"];
 const FORBIDDEN = /^(level|time|key)$|(^|_)(level|time)(_|$)/i;
@@ -92,7 +98,7 @@ const MAY_BE_EMPTY: Record<string, (rec: any, all: Record<string, any>) => boole
   "solution.json:doubt": (_r, a) => a["solution.json"]?.sure === "sure",
 };
 
-export interface MadeResult { code: 0 | 1; problems: string[]; checked: string[]; notes: string[]; briefs: string[]; closeness: Record<string, { likeness: number; runs: number }>; noFacts: string[] }
+export interface MadeResult { code: 0 | 1; problems: string[]; checked: string[]; notes: string[]; briefs: string[]; closeness: Record<string, { likeness: number; runs: number }>; noFacts: string[]; makeAgain: string[] }
 
 const words = (s: string): string[] => s.toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
 function shingles(w: string[], n = SHINGLE): string[] { const out: string[] = []; for (let i = 0; i + n <= w.length; i++) out.push(w.slice(i, i + n).join(" ")); return out; }
@@ -408,10 +414,19 @@ export function factsProblems(at: string, facts: unknown, status: unknown): stri
     if (!str(x.why)) out.push(`${at}: facts claim ${n} has no why`);
     const markOk = MARKS.includes(x.mark as string), doneOk = DONE.includes(x.done as string);
     if (!markOk) out.push(`${at}: facts claim ${n}'s mark is not "true", "not sure" or "false"`);
-    if (!doneOk) out.push(`${at}: facts claim ${n}'s done is not "kept", "cut" or "said less"`);
+    if (!doneOk) out.push(`${at}: facts claim ${n}'s done is not "kept", "cut", "said less" or "make again"`);
     if (markOk && doneOk && x.mark !== "true" && x.done === "kept") out.push(`${at}: facts claim ${n} is marked "${x.mark}" and kept`);
+    if (markOk && x.mark === "true" && x.done === MAKE_AGAIN) out.push(`${at}: facts claim ${n} is marked "true" and to be made again`);
+    if (markOk && x.mark !== "true" && x.done === MAKE_AGAIN && NEED_FACTS.includes(String(status)))
+      out.push(`${at}: facts claim ${n} is marked "${x.mark}" and to be made again on a "${status}" unit`);
   });
   return out;
+}
+
+/** Whether a unit's fact list holds a claim marked "not sure" or "false" and to be made again (note 0115). */
+export function holdsMakeAgain(facts: unknown): boolean {
+  const claims = (facts as any)?.claims;
+  return Array.isArray(claims) && claims.some((c: any) => c && typeof c === "object" && MARKS.includes(c.mark) && c.mark !== "true" && c.done === MAKE_AGAIN);
 }
 
 /** The texts of a past question: its text, its choices and its sentences. */
@@ -499,6 +514,7 @@ export function checkMade(rootIn: string): MadeResult {
   const pIds = existsSync(pRoot) ? readdirSync(pRoot).filter((f) => statSync(join(pRoot, f)).isDirectory()).sort() : [];
   const results = new Map<string, ReturnType<typeof checkQuestion>>();
   const noFacts: string[] = [];
+  const makeAgain: string[] = [];
   const closeOf: Record<string, { likeness: number; runs: number }> = {};
   for (const id of qIds) { const r = checkQuestion(root, id, listed, lists, forbidden); results.set(id, r); problems.push(...r.problems); }
   const tied = new Set<string>();
@@ -522,6 +538,7 @@ export function checkMade(rootIn: string): MadeResult {
     if (p.made !== MADE_HOW) problems.push(`${at}: made is not "${MADE_HOW}"`);
     problems.push(...factsProblems(at, p.facts, p.status));
     if (p.facts === undefined) noFacts.push(id);
+    if (holdsMakeAgain(p.facts)) makeAgain.push(id);
     const text = typeof p.text === "string" ? p.text : "";
     if (p.word_count !== wordCount(text)) problems.push(`${at}: word_count is not what code counts (${wordCount(text)})`);
     if (JSON.stringify(p.paragraphs) !== JSON.stringify(paragraphsOf(text)) || p.paragraph_count !== paragraphsOf(text).length) problems.push(`${at}: paragraphs or paragraph_count are not what code makes from the text`);
@@ -573,13 +590,15 @@ export function checkMade(rootIn: string): MadeResult {
     if (ps === null || ps === undefined) {
       checked.push(id); if (r.rightLongest) aloneLongest++; if (r.close) closeOf[id] = r.close;
       const m = r.rec?.["metadata.json"];
-      if (m) { problems.push(...factsProblems(`${MADE_DIR}/questions/${tag(id)}`, m.facts, m.status)); if (m.facts === undefined) noFacts.push(id); }
+      if (m) { problems.push(...factsProblems(`${MADE_DIR}/questions/${tag(id)}`, m.facts, m.status)); if (m.facts === undefined) noFacts.push(id); if (holdsMakeAgain(m.facts)) makeAgain.push(id); }
     }
     else if (!tied.has(id)) problems.push(`${MADE_DIR}/questions/${tag(id)}: it points to the passage ${tag(ps)}, which does not list it`);
   }
   if (aloneLongest > MOST_RIGHT_LONGEST) problems.push(`${MADE_DIR}/questions: the right choice is the longest (by words, ties counted) in ${aloneLongest} of the standing-alone questions, more than ${MOST_RIGHT_LONGEST}`);
 
   if (noFacts.length) notes.push(`${noFacts.length} made unit(s) without a facts list yet: ${noFacts.map(tag).join(", ")}`);
+  makeAgain.sort();
+  if (makeAgain.length) notes.push(`${makeAgain.length} made unit(s) holding a claim to be made again: ${makeAgain.map(tag).join(", ")}`);
   for (const [id, c] of Object.entries(closeOf)) notes.push(`${tag(id)}: likeness to its parent ${LIKE(c.likeness)}, ${c.runs} shared run(s) of five words`);
 
   // 12. the briefs
@@ -587,7 +606,7 @@ export function checkMade(rootIn: string): MadeResult {
   const briefs = existsSync(bRoot) ? readdirSync(bRoot).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)).sort() : [];
   for (const id of briefs) problems.push(...checkBrief(root, id, lists, forbidden));
 
-  return { code: problems.length ? 1 : 0, problems, checked, notes, briefs, closeness: closeOf, noFacts };
+  return { code: problems.length ? 1 : 0, problems, checked, notes, briefs, closeness: closeOf, noFacts, makeAgain };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

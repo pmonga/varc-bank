@@ -367,7 +367,7 @@ describe("check-made: the fact lists (note 0111)", () => {
       [(f) => { f.claims[0].claim = " "; }, /facts claim 1 has no claim/],
       [(f) => { delete f.claims[0].why; }, /facts claim 1 has no why/],
       [(f) => { f.claims[0].mark = "likely"; }, /facts claim 1's mark is not "true", "not sure" or "false"/],
-      [(f) => { f.claims[0].done = "changed"; }, /facts claim 1's done is not "kept", "cut" or "said less"/],
+      [(f) => { f.claims[0].done = "changed"; }, /facts claim 1's done is not "kept", "cut", "said less" or "make again"/],
       [(f) => { f.claims[0] = "a bare string"; }, /facts claim 1 is not an object/],
     ];
     for (const [change, match] of cases) {
@@ -412,6 +412,85 @@ describe("check-made: the fact lists (note 0111)", () => {
     const b = run(listed());
     expect(b.status).toBe(0);
     expect(b.stdout).not.toMatch(/without a facts list/);
+  }, 60_000);
+});
+
+describe("check-made: a claim to be made again (note 0115)", () => {
+  const ALONE = [madeId(ALONE_SUMMARY), madeId(ALONE_ORDER), madeId(ALONE_ODD)];
+  const claim = (mark: string, done: string): Record<string, string> => ({ claim: "the hill farmers move sheep up in spring", mark, why: "made-up reason", done });
+  const facts = (claims: unknown[] = [claim("true", "kept")]): Record<string, unknown> => ({ checked_by: "fresh session", note: "0115", on: "2099-01-04", made_up: false, claims });
+  function listed(): string {
+    const r = sound();
+    edit(pFile(r), (p) => { p.facts = facts(); });
+    for (const id of ALONE) edit(qFile(r, id, "metadata.json"), (m) => { m.facts = facts(); });
+    return r;
+  }
+  const again = (root: string): string | undefined => checkMade(root).notes.find((n) => /to be made again/.test(n));
+  const drop = (r: string): void => { roots.splice(roots.indexOf(r), 1); rmSync(r, { recursive: true, force: true }); };
+
+  it("done may be \"make again\": a claim marked not sure or false and to be made again passes on a draft unit", () => {
+    const r = listed();
+    edit(pFile(r), (p) => { p.facts.claims.push(claim("not sure", "make again")); });
+    edit(qFile(r, madeId(ALONE_ODD), "metadata.json"), (m) => { m.facts.claims.push(claim("false", "make again")); });
+    const res = checkMade(r);
+    expect(res.problems).toEqual([]);
+    expect(res.code).toBe(0);
+  });
+  it("a claim marked true and to be made again fails: a true claim needs no remake", () => {
+    const r = listed();
+    edit(pFile(r), (p) => { p.facts.claims.push(claim("true", "make again")); });
+    edit(qFile(r, madeId(ALONE_ORDER), "metadata.json"), (m) => { m.facts.claims.unshift(claim("true", "make again")); });
+    fails(r, new RegExp(`passages/${MADE_P}: facts claim 2 is marked "true" and to be made again`));
+    fails(r, new RegExp(`questions/${madeId(ALONE_ORDER)}: facts claim 1 is marked "true" and to be made again`));
+  });
+  it("a claim marked not sure or false and to be made again fails on a validated or active unit", () => {
+    for (const status of ["validated", "active"]) for (const mark of ["not sure", "false"]) {
+      const r = listed();
+      edit(pFile(r), (p) => { p.status = status; p.facts.claims.push(claim(mark, "make again")); });
+      edit(qFile(r, madeId(ALONE_SUMMARY), "metadata.json"), (m) => { m.status = status; m.facts.claims.push(claim(mark, "make again")); });
+      fails(r, new RegExp(`passages/${MADE_P}: facts claim 2 is marked "${mark}" and to be made again on a "${status}" unit`));
+      fails(r, new RegExp(`questions/${madeId(ALONE_SUMMARY)}: facts claim 2 is marked "${mark}" and to be made again on a "${status}" unit`));
+      drop(r);
+    }
+  });
+  it("a claim marked not sure or false and kept still fails, on a draft, validated or active unit", () => {
+    for (const status of ["draft", "validated", "active"]) for (const mark of ["not sure", "false"]) {
+      const r = listed();
+      edit(qFile(r, madeId(ALONE_ODD), "metadata.json"), (m) => { m.status = status; m.facts.claims.push(claim(mark, "kept")); });
+      fails(r, new RegExp(`questions/${madeId(ALONE_ODD)}: facts claim 2 is marked "${mark}" and kept`));
+      drop(r);
+    }
+  });
+  it("names the units holding a claim to be made again, as a count with ids, and none where there is none", () => {
+    const r = listed();
+    expect(again(r)).toBeUndefined();
+    edit(pFile(r), (p) => { p.facts.claims.push(claim("not sure", "make again"), claim("false", "make again")); });
+    edit(qFile(r, madeId(ALONE_SUMMARY), "metadata.json"), (m) => { m.facts.claims.push(claim("not sure", "make again")); });
+    const res = checkMade(r);
+    expect(res.code).toBe(0);
+    expect(res.notes).toContain(`2 made unit(s) holding a claim to be made again: ${[madeId(ALONE_SUMMARY), MADE_P].sort().join(", ")}`);
+    expect(res.makeAgain.sort()).toEqual([madeId(ALONE_SUMMARY), MADE_P].sort());
+  });
+  it("names ids and numbers only in its messages, never a word of a claim or a why", () => {
+    const r = listed();
+    const secret = "the quiet heron waits";
+    edit(pFile(r), (p) => { p.status = "validated"; p.facts.claims.push({ claim: secret, mark: "not sure", why: secret, done: "make again" }, { claim: secret, mark: "true", why: secret, done: "make again" }); });
+    edit(qFile(r, madeId(ALONE_ODD), "metadata.json"), (m) => { m.facts.claims.push({ claim: secret, mark: "false", why: secret, done: "make again" }); });
+    const res = checkMade(r);
+    expect(res.code).toBe(1);
+    expect(res.problems.filter((p) => /to be made again/.test(p)).length).toBe(2);
+    expect([...res.problems, ...res.notes].join("\n")).not.toMatch(/heron|quiet|waits|farmers|sheep/i);
+  });
+  it("prints the units to be made again from the command line", () => {
+    const run = (root: string) => spawnSync(join(REPO, "node_modules", ".bin", "tsx"), [join(REPO, "scripts", "bank", "check-made.ts"), "--root", root], { encoding: "utf8" });
+    const r = listed();
+    edit(qFile(r, madeId(ALONE_ORDER), "metadata.json"), (m) => { m.facts.claims.push(claim("not sure", "make again")); });
+    const a = run(r);
+    expect(a.status).toBe(0);
+    expect(a.stdout).toContain(`1 made unit(s) holding a claim to be made again: ${madeId(ALONE_ORDER)}`);
+    const b = run(listed());
+    expect(b.status).toBe(0);
+    expect(b.stdout).not.toMatch(/to be made again/);
   }, 60_000);
 });
 
