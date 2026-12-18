@@ -1,7 +1,7 @@
 {
-  "status": "validated",
+  "status": "draft",
   "skill": "S-word-in-context",
-  "note": "0112",
+  "note": "0116",
   "shape": "Decided by the planning chat, 18 Dec 2026: the shape of 0089 (idea, know, two or three examples, mistakes, try; each wrong choice with a line and one of the six faults; the try's answer, steps and wrong lines in kept_apart; shown_in; a subject for each passage) with its four changes: the last example at CAT's grade with one close wrong choice, named as the close one in its line, and the try no easier; a usual mistake may be a misread question; the right choice the longest in at most one item; the last passage in the kind of prose CAT uses. Its routine, the same steps in the same order in every example and in the try: find the word or phrase, and read its whole sentence, the one before and the one after; cover it, and say in your own words what must stand there for the lines to say what they say, before reading a choice; name the clue that tells you (a contrast, a restatement, an example, a cause, or the tone of the lines) and say whether the use is literal or figurative; put each choice in the word's place and read the lines again, striking the common dictionary sense that does not fit here, a sense the word has elsewhere in the passage, and a literal reading of a figurative use; take the choice that keeps the lines saying what they say. The items hold a 'most nearly means, as used in the passage' stem (example 1 and example 3), a figurative phrase (example 2 and the try), and a word whose everyday sense is the trap while the lines want a less common or older sense (example 3, and the try for a set phrase). A wrong choice that fits the sentence alone but not the paragraph is in example 1 and the try; a sense the word has elsewhere in the passage is in example 1; a literal reading of a figure is in example 2. In the faults of K-choice-faults, a sense the word has but not here is true but not what is asked, a literal reading of a figure is outside the text, a sense pushed past what the lines allow is too strong, and a sense that turns the line round is a twist or reversal. What I would still change: the six faults have no name of their own for a sense the word does not have at all, taken from its look or its root; here it is called outside the text, and a later note could give it a name.",
   "pieces": [
     {
@@ -425,53 +425,53 @@
     },
     {
       "kind": "try",
-      "subject": "translating jokes",
-      "passage": "A translator can carry most of a text across a language border with little loss: a date stays a date, and an argument keeps its steps. Jokes are the hard cargo. A pun lives on the accident that one sound, in one language, holds two meanings at once, and that accident rarely happens twice in the same place in another tongue.\nFaced with such a line, translators divide. Some keep faith with the words. They render the pun exactly, add a footnote to explain what was funny, and so deliver the meaning safely and the laugh not at all. Others take liberties. Where the original has a joke they cannot carry, they build a new one of their own on the same spot, out of the new language's sounds, so that the reader laughs where the first readers laughed, if not at the same thing.\nPurists call the second way a betrayal, and in one sense it is: words the author chose are changed. Yet a comedy in which no one laughs has been betrayed too, only more politely. The footnote is honest; it is also where a joke goes to be explained to death.",
-      "question": "As used in the passage, translators who 'take liberties'",
+      "subject": "standard-form contracts and consent",
+      "passage": "The usual picture of a contract is of two parties at a table. Each wants something of the other and is free to walk away, and the terms they settle on record what both preferred to no deal. Consent is the hinge of that picture: a contract binds because it was agreed.\nMost contracts an ordinary person makes today fit it poorly. The terms of a bank account or an insurance policy are drafted once, by the firm's lawyers, and offered to every customer in the same words; no clerk may strike out a clause. Firms reply that the customer is free, since nobody is obliged to open an account. That freedom is a Hobson's choice. The customer may take the pages as they stand or go without, and going without a bank account is no small thing; what the customer may not do is alter a word. Nor does a rival help, for its lawyers have written much the same pages.\nNone of this makes such contracts wicked. A bank could not haggle with each customer, and uniform terms help keep its services cheap. The fault lies in a word. To call a signature on such pages consent is to borrow the prestige of the bargain for an act that had none of its substance.",
+      "question": "When the passage calls the customer's freedom 'a Hobson's choice', it means that the customer",
       "choices": [
         {
           "id": "1",
-          "text": "treat the author with too little respect, as a rude guest treats a host"
+          "text": "must choose between two sets of terms, neither of them good"
         },
         {
           "id": "2",
-          "text": "render each pun exactly and explain it in a note"
+          "text": "may strike out a clause they dislike before signing"
         },
         {
           "id": "3",
-          "text": "depart from the author's words to keep the effect"
+          "text": "can take the terms as they stand or go without"
         },
         {
           "id": "4",
-          "text": "add jokes of their own wherever the new language allows one"
+          "text": "has only one firm to deal with, since no rival offers the service"
         }
       ],
       "kept_apart": {
         "answer": "3",
         "steps": [
-          "Find the word or phrase, and read its whole sentence, the one before and the one after. 'Others take liberties' is a short sentence of its own. Before it: the translators who keep faith with the words, render the pun exactly and explain it in a footnote. After it: where the original has a joke they cannot carry, they build a new one on the same spot.",
-          "Cover it, and say in your own words what must stand there for the lines to say what they say, before reading a choice. The opposite of keeping faith with the words: they let the words go, and the next sentence says why, so that the reader laughs where the first readers did.",
-          "Name the clue that tells you: a contrast, a restatement, an example, a cause, or the tone of the lines; say whether the use is literal or figurative. A contrast: 'Some keep faith with the words ... Others take liberties'. Then an example, which says what the liberty is and where it is taken: a new joke on the same spot as one that cannot be carried. The phrase is a set phrase used figuratively; no freedom is literally taken from anyone. Its everyday sense, being rude or too familiar, is a sense it has, and the word 'betrayal' in the last paragraph pulls that way.",
-          "Choice 1: put it in the word's place and read the lines again. This is the everyday sense of the phrase, and 'betrayal' makes it tempting. But the lines show no rudeness to the author; they show a choice about words, made so that a comedy gets its laughs, and the writer says that keeping the words can betray the comedy too.",
-          "Choice 2: put it in the word's place and read the lines again. This is what the other group does, those who keep faith with the words. It turns the contrast round.",
-          "Choice 3: put it in the word's place and read the lines again. It is the contrast with keeping faith with the words, and the example after it: the words go, the laugh is kept. It keeps the lines saying what they say.",
-          "Choice 4: put it in the word's place and read the lines again. It fits the sentence alone, and it is near the right sense, which makes it the close one. But the next sentence says where the new joke goes: 'where the original has a joke they cannot carry', 'on the same spot'. Nothing in the lines has them add jokes wherever they like.",
-          "Take the choice that keeps the lines saying what they say. Choice 3. Choice 4 is the trap of the sentence read alone; the next sentence rules it out."
+          "Find the word or phrase, and read its whole sentence, the one before and the one after. 'That freedom is a Hobson's choice' is a short sentence of its own. Before it: firms reply that the customer is free, since nobody is obliged to open an account. After it: the customer may take the pages as they stand or go without, and may not alter a word; and the next sentence adds that a rival's pages are much the same.",
+          "Cover it, and say in your own words what must stand there for the lines to say what they say, before reading a choice. A freedom that is no real freedom over the terms: one set of pages is on offer, and the only other road is to have nothing. The writer grants that no one is made to sign; what the customer lacks is any say in what is signed.",
+          "Name the clue that tells you: a contrast, a restatement, an example, a cause, or the tone of the lines; say whether the use is literal or figurative. A contrast: the firms' 'the customer is free' against the writer's reply. Then a restatement, in the sentence after: take the pages as they stand or go without, alter not a word. The phrase is a set phrase used figuratively; no one named Hobson is in the passage, and nothing is literally chosen between horses or anything else. Its loose everyday use, a hard choice between two bad options, is a use it has, and 'going without a bank account is no small thing' pulls that way.",
+          "Choice 1: put it in the word's place and read the lines again. This is the phrase's loose everyday sense, and the cost of going without makes it tempting. But the lines offer one set of terms, not two: the other side of the choice is to go without, not another document. And the writer does not call the terms bad; the last paragraph says such contracts are not wicked.",
+          "Choice 2: put it in the word's place and read the lines again. This is the bargain of the first paragraph, which the writer says these contracts do not fit: no clerk may strike out a clause, and the customer may not alter a word. It turns the contrast round.",
+          "Choice 3: put it in the word's place and read the lines again. It is what the next sentence says in other words: the pages as they stand, or nothing, and no word changed. It keeps the lines saying what they say.",
+          "Choice 4: put it in the word's place and read the lines again. It fits the sentence alone, and it is near the right sense, one thing on offer, which makes it the close one. But the one thing on offer is a set of terms, not a firm: the last sentence of the paragraph speaks of a rival and of its lawyers' pages. Nothing in the lines says that no other firm offers the service.",
+          "Take the choice that keeps the lines saying what they say. Choice 3. Choice 4, the close one, is the trap of the sentence read alone; the sentence about the rival rules it out."
         ],
         "wrong": [
           {
             "choice": "1",
-            "why": "Being rude or too familiar is the phrase's everyday sense, and 'betrayal' pulls towards it, but the lines show a choice about words made so the comedy gets its laugh, not disrespect to the author.",
+            "why": "A hard choice between two bad options is the phrase's loose everyday sense, and the cost of going without pulls towards it; but the lines offer one set of terms or nothing, and the writer does not call the terms bad.",
             "fault": "true but not what is asked"
           },
           {
             "choice": "2",
-            "why": "This is what the other translators do, those who keep faith with the words; the phrase is set against it. The choice turns the contrast round.",
+            "why": "Striking out a clause is the bargain of the first paragraph, which these contracts do not fit; the lines say no clerk may strike one out and the customer may not alter a word. The choice turns the contrast round.",
             "fault": "twist or reversal"
           },
           {
             "choice": "4",
-            "why": "It fits the sentence alone, but the next sentence says the new joke goes only where the original has one that cannot be carried, on the same spot. No line has these translators add jokes wherever they can.",
+            "why": "It fits the sentence alone, but the paragraph names a rival whose lawyers write much the same pages. What is offered whole is a set of terms, not a single firm; no line says the service has one seller.",
             "fault": "outside the text"
           }
         ]
