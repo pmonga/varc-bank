@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 13:09 IST, round 113.
+
+- **Head of `main` last reviewed:** `c683dc8` (0138 merge `c830637` + Planning chat's docs v1.05 `8114bd2` merged in; 0137 `19f19db`). **Sound.** 0137, 0138 reports read whole.
+  - Diff from `750d9e0`: check-made.ts (rule 14 source must be "our own writing"; rule 6 all-tie not counted), tests +9 (5 of 0137, 4 of 0138), made_made_up.ts gains source on fixture passage, made/RULES.md (three kinds; line 55), BANK_STATUS 2 lines, docs v1.05 (planning chat's). No package, protected, past_papers, checks/, made unit change. No .skip/.only/.todo; no secret.
+  - By code: 5 made passages all source "our own writing"; all-tie questions exactly q11-4 [2,2,2,2], q15-2 [1,1,1,1] (= report).
+  - Ran (main c683dc8, load ~6.9, agent on 0139 briefs): types 0; npm test 469 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Owner entry 9 (1:01 pm) taken in:** kinds 2, 3 shut (0137 stays); two fresh readings per new unit enough -> 0142 draft sheet; go on a slot a batch, notes for skills without one.
+- **Queue:** 0139 (running since ~13:04 IST), 0140, 0141, 0142 (sent this round). Agent not idle.
+- **On 0139:** as round 112 below.
+- **On 0140 (sent):** make set made-2025-s2-p4-1 (q18-1..q21-1) + alone q17-1 (summary), q23-1 (gap), q24-1 (order) from briefs, blind to parents; kind 1; note 0140; draft, no facts. Stops if no 0139 line/briefs. Carries my answer to 0138's ask (q15-2 rightly not counted). Check: only new units + BANK_STATUS; check-made 0; right-longest <=1 in set and over all alone (today 0 counted); subjects new by code; answer my blind of all 7 from the draft sheet first; no answer in commits/report.
+- **On 0141 (sent):** fact lists of the 4 units, fresh session; make again where a doubted claim touches a question. Stops if no 0140 line. Check: claims read whole myself; any "make again" -> remake note.
+- **On 0142 (sent):** made-blind.ts `--draft` on sheet/compare/readers; compare gains "sheet": "draft"/"all"; rule 8 still finds readings by id (test); tests first; no checks/ or made change. Stops if no 0141 line. Check: no old test changed; draft sheet 7 items; no id/status on sheet.
+- **Next notes to write:** blind 10 of draft sheet (alone, committed first) and blind 11 + readers-10-11 --draft; then validation by rule 8 (or remake where readers part). Then slot 3 briefs: p1-p4, alone q07 q08 q09 q15 (re-check rule 2 by code first). Notes for skills without one (entry 9/7): M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line; a "too weak" example for S-eliminate (S-eliminate.json lines 11, 22 and S-main-point.json line 34 say "six"). Write the next when the queue drops to one.
+- **Decided this round (the owner's to overrule):** one-word all-tie choices rightly not counted (q15-2); blind readings of draft units only from 0142. for-owner Decided 13:08.
+- **Findings, person list, open with owner:** as round 93 below. Open: past VARC held for own section; teacher for person list. Kinds 2/3 shut by entry 9 (no longer open).
+
+## Earlier rounds
+
+- **Round 112:**
+
 **Written:** Fri 18 Dec 2026, 12:59 IST, round 112.
 
 - **Head of `main` last reviewed:** `750d9e0` (0136 merge; 0135 `06c9570`; 0134 `5224735` report now read). **Sound.** 0134, 0135, 0136 reports read whole.
@@ -13,8 +33,6 @@
 - **Next notes to write:** make slot 2 units from 0139's briefs (fresh session, never opens a parent; ids -1 if first; facts in their own note; blinds of whole sheet after). Then slot 3 briefs: p1-p4, alone q07 q08 q09 q15 (re-check rule 2 by code first). Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line; a "too weak" example for S-eliminate (0136 report suggests; S-eliminate.json lines 11, 22 and S-main-point.json line 34 say "six"). Write the next when the queue drops to one.
 - **Decided this round:** nothing new (0138 carries round 103's decision, already in for-owner).
 - **Findings, person list, open with owner:** as round 93 below. Open: past VARC held for own section; teacher for person list; kind-2 site; kind-3 hold.
-
-## Earlier rounds
 
 - **Round 111:**
 

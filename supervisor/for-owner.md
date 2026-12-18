@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 13:08 IST. The made-passage check (0137) and the gap rule (0138) are merged. Your entry 9 taken in. Checked: sound.** All checks pass (469 tests, up from 460).
+  - 0137: the check fails any made passage that is not our own writing. All 5 made passages are; nothing changed in them.
+  - 0138: a question whose choices all have the same length is no longer counted as "right choice longest". Two made questions fit: the gap one, and a one-word meaning question. I agree with both (Decided, 13:08).
+  - **0140 sent:** the four remaining units of 2025 slot 2 made from 0139's briefs (one set, three standing alone), our own writing. **0141 sent:** their fact lists, by a fresh session.
+  - **0142 sent:** a blind sheet of new (draft) units only, so the two blind readings read just the new units, not all 24 already settled (your entry 9). Code and tests only.
+  - Queue: 0139 (running), 0140, 0141, 0142.
+
 - **18 Dec 2026, 12:51 IST. Two more blind readings of the whole made sheet (0133, 0134), and your entry 8 taken in. Checked: sound.** All checks pass (456 tests).
   - Readings 8 and 9: 24 of 24 agree with our answers, each reader sure, both times. The ghost-plant set made again has its two readings now: 8 of 8 agree, sure.
   - By code: each reader's file, its compare and our records give the same answers; each reading was committed alone before its compare.
@@ -457,6 +464,12 @@ Nothing.
 Also open, asked by the planning chat: whether past VARC questions are held for a section of their own.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 13:08 IST. From now, blind readings of made units are of the new (draft) units only** (0142). A settled unit is not read again unless a note asks.
+  - Why: your entry 9; two fresh readings of each new unit is the rule, and the whole sheet grows with every slot.
+
+- **18 Dec 2026, 13:08 IST. A question whose choices are all one word is, like a gap, not counted as "right choice longest"** (0138's code already does this; the agent asked).
+  - Why: when every choice is the same length, length gives nothing away.
 
 - **18 Dec 2026, 12:51 IST. The habit note (`S-eliminate`) keeps its six faults.** Its check asks it to show every fault; it was validated before "too weak" came. So that check asks for the six; a later note may add a "too weak" example to it.
   - Why: your word was that nothing filed changes.

@@ -1264,3 +1264,14 @@ One short entry for each round, newest last.
 - Ran in my copy (main `750d9e0`, load ~3.4): types 0; npm test 460 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0. Made units validated 9 (29 files), draft 0.
 - Decided nothing new. for-owner: nothing new.
 - Queue: 0137 (running), 0138, 0139.
+
+## Round 113, Fri 18 Dec 2026, 13:05–13:09 IST
+
+- New: 0137's and 0138's reports (read whole); owner entry 9 (1:01 pm). Agent on 0139; queue then empty after it.
+- **Reviewed `750d9e0..c683dc8` (0137, 0138, and the planning chat's docs v1.05 merged in). Sound.** check-made rule 14 (passage source must be "our own writing"), rule 6 all-tie not counted; tests +9, none removed or loosened (fixture passage gains its source); RULES.md lines. No package, protected, past_papers, checks/ or made unit change. No .skip/.only/.todo; no secret.
+- By code: 5 made passages all "our own writing"; all-tie questions q11-4 and q15-2 only, as the report says.
+- Ran in my copy (main `c683dc8`, load ~6.9, agent writing briefs): types 0; npm test 469 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- Agent's ask (0138, q15-2 one-word tie): decided, the owner's to overrule: rightly not counted. Told in 0140.
+- Owner entry 9 taken in: **sent 0140** (four slot 2 units from 0139's briefs), **0141** (their fact lists), **0142** (made-blind `--draft`: blind readings of draft units only). Decided, the owner's to overrule: blind readings of draft units only from now.
+- for-owner: Taken in 13:08; Decided 13:08 (two).
+- Queue: 0139 (running), 0140, 0141, 0142.
