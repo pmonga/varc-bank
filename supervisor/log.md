@@ -1302,3 +1302,13 @@ One short entry for each round, newest last.
 - Ran in my copy (main `922a04c`, load ~6.5): types 0; npm test 469 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
 - Decided nothing. Sent nothing (queue two behind the running note). for-owner: nothing new.
 - Queue: 0141 (running), 0142, 0143.
+
+## Round 117, Fri 18 Dec 2026, 13:41–13:47 IST
+
+- New: 0141 and 0142 reports (read whole); merged `1e14000`, `006979b`. No new owner entry. Agent on 0143; queue then empty, so notes written first.
+- **Reviewed `922a04c..006979b` (0141, 0142). Sound.** 0141: only `facts` on the 4 slot-2 units (by code, nothing else in them changed); 30 claims, 29 true, q23-1 one "make again" (= report). 0142: made-blind.ts `--draft`, 9 tests added, none removed; draft sheet 7 items by code, no id or status printed; whole sheet 31. No package, protected, past_papers or checks/ change. No secret.
+- Ran in my copy (main `006979b`, load ~4.5): types 0; npm test 478 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Sent 0144** (q23-1 made again as q23-2: only the doubted words of its opening line), **0145** (its fact list), **0146** (blind 10 of the draft sheet).
+- Decided, the owner's to overrule: q23-1 made again, not mended (as 0131).
+- for-owner: Decided 13:43.
+- Queue: 0143 (running), 0144, 0145, 0146.

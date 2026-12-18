@@ -471,6 +471,9 @@ Nothing new. Still with you, asked by the planning chat: a teacher for the list 
 
 ## Decided for you (yours to overrule)
 
+- **18 Dec 2026, 13:43 IST. The slot 2 gap question (made from 2025 slot 2, q23) is made again, not mended (0144).** Its fact list doubted one claim in its opening line (that most accounts pass over a change); the gap rulings rest on that line. Only those words are rewritten to claim less; the rest is kept word for word. Then a fresh fact list (0145) and two fresh blind readings.
+  - Why: the rule for a doubted claim in a line a question rests on; the same as notes 0131 and 0132.
+
 - **18 Dec 2026, 13:32 IST. "My read on record" means a review entry by the supervisor, beginning "validated", on each question of the unit** (as notes 0125 and 0135 wrote them). A passage carries none; its set's questions do.
   - Why: it is already there for all 9 validated units, and a check can see it.
 

@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 13:47 IST, round 117.
+
+- **Head of `main` last reviewed:** `006979b` (0142 merge; 0141 `1e14000`). **Sound.** 0141, 0142 reports read whole.
+  - Diff from `922a04c`: 0141: `facts` added to 4 units (set p4-1, q17-1, q23-1, q24-1), by code nothing else in them changed; 0142: made-blind.ts `--draft`, tests +9 (none removed; one import line widened), BANK_STATUS 2 lines. No package, protected, past_papers, checks/ change. No .skip/.only/.todo; no secret.
+  - By code: claims 17+1+8+4 = 30, 29 true; q23-1 one "not sure"/"make again" (= report). Draft sheet 7 items (set 1 q1-4 = q18-1..q21-1; alone 1-3 = q17-1, q23-1, q24-1); whole sheet 31; draft sheet prints no id/status.
+  - Ran (main 006979b, load ~4.5, agent on 0143): types 0; npm test 478 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Queue:** 0143 (running since ~13:40 IST), 0144, 0145, 0146 (sent this round). Agent not idle.
+- **On 0143:** as round 115 below (expect 9 units / 29 files active; only those files + code/tests/RULES/For_the_reader).
+- **On 0144 (sent):** q23-1 made again as q23-2: only the opening line's words claiming what "most accounts" do rewritten; sentence, gaps, choices word for word (places by made.ts); solution only where it speaks of those words. Stops if no 0143 line. Check: by code text differs only there; old unit out in its own commit; check-made 0; draft sheet holds q23-2 not q23-1; my own try of the sentence in every gap.
+- **On 0145 (sent):** fact list of q23-2, fresh session. Check: claims read whole; no make again left.
+- **On 0146 (sent):** blind 10 of the draft sheet (7 items), committed first; compare --draft --blind 10 --note 0146. Stops if no 0145 line or blind-10 exists. Check: compare "sheet":"draft"; only 2 checks/made files.
+- **Next notes to write (when the queue drops to one):** 0147: blind 11 of draft sheet + `--readers --draft --blinds 10,11` (writes readers-10-11.json; check it does). 0148: validation by rule 8 of the units both read sure and agreeing, **and made-active in the same note** (owner entry 10 point 3); remake where readers part. Then the count by kind and skill for CAT 2025 so far (by code). Then slot 3 briefs: p1-p4, alone q07 q08 q09 q15 (re-check rule 2 by code first). Skill notes: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small mends as round 113; brief 2025-s2-q21 step count (3 vs parent 4) small.
+- **Decided this round (the owner's to overrule):** q23-1 made again, not mended (as 0131). for-owner Decided 13:43.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 116:**
+
 **Written:** Fri 18 Dec 2026, 13:37 IST, round 116.
 
 - **Head of `main` last reviewed:** `922a04c` (0140 merge). **Sound.** 0140 report read whole.
@@ -14,8 +33,6 @@
 - **Next notes to write (when the queue drops to one):** as round 115 below.
 - **Decided this round:** nothing.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
-
-## Earlier rounds
 
 - **Round 115:**
 
