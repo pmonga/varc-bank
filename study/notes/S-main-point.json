@@ -1,0 +1,345 @@
+{
+  "status": "draft",
+  "skill": "S-main-point",
+  "note": "0101",
+  "shape": "Decided by the planning chat, 18 Dec 2026: the shape of 0089 (idea, know, two or three examples, mistakes, try; each wrong choice with a line and one of the six faults; the try's answer, steps and wrong lines in kept_apart; shown_in; a subject for each passage) with its four changes: the last example at CAT's grade with one close wrong choice, named as the close one in its line, and the try no easier; a usual mistake may be a misread question; the right choice the longest in at most one item; the last passage in the kind of prose CAT uses. Its routine, the same steps in the same order in every example and in the try: say in one line of her own what each paragraph does, a few words each; say in one line what the whole builds to, before reading a choice; test each choice for three faults (only one part of the text, a claim the text does not make, added or stretched too wide, or the text's point twisted); take the choice with none of them. The items hold a central idea or main point stem (examples 1 and 3) and a best title or one-line gist stem (example 2 and the try); a wrong choice true of one paragraph only (in every item) and one that goes past the text (example 2 and the try). What I would still change: every passage here has three paragraphs; a later note could add a main point question on a single paragraph, a kind the past papers ask too.",
+  "pieces": [
+    {
+      "kind": "idea",
+      "lines": [
+        "A main point question asks what the whole text is about and what it builds to, not what one part of it says.",
+        "Before reading a choice, say in a few words of your own what each paragraph does.",
+        "Then say in one line what the whole builds to: often the place a turn word such as 'yet' or 'but' leads, or the line the text ends on.",
+        "Test each choice for three faults: it holds only one part of the text, it makes a claim the text does not (added, or stretched too wide), or it twists the text's point.",
+        "The right choice covers the whole and adds nothing; a choice true of one paragraph is still wrong if it is not the point of the whole."
+      ]
+    },
+    {
+      "kind": "know",
+      "entries": [
+        {
+          "id": "K-paragraph-roles",
+          "for_this": "Each paragraph does a job: sets out a view, gives an example, turns against the view, concludes. Naming the jobs in a few words is the first step, and it shows which part is the point and which parts lead up to it: an example or the view set up to be answered is seldom the main point."
+        },
+        {
+          "id": "K-signal-words",
+          "for_this": "The words that turn or sum up mark where the point is. After 'yet', 'but' or 'though' comes the writer's own view; after 'so', 'thus' or 'in the end' comes what the whole builds to. A choice that keeps what stood before the turn has usually kept the view the writer leaves behind."
+        },
+        {
+          "id": "K-summary-tests",
+          "for_this": "The three tests of a sound summary are the three tests here: it keeps the point the text builds to, it adds no claim the text does not make, and it is not just one part of the text."
+        },
+        {
+          "id": "K-choice-faults",
+          "for_this": "Four of the six faults do most of the work here. Part for the whole: true of one paragraph or example only. Outside the text: a claim added. Too strong: the point stretched too wide. Twist or reversal: the text's own words turned, often the view it argues against given as its own."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 1,
+      "subject": "repair cafés",
+      "passage": "In many towns, on one Saturday each month, a hall fills with broken things. A toaster that no longer heats, a lamp with a loose wire, a coat with a torn lining: neighbours carry them in, and volunteers with screwdrivers and sewing machines try to mend them, free of charge. The owner is asked to sit beside the volunteer and watch.\nThe reason most often given for these repair cafés is waste. Every mended toaster is one that stays out of the bin, and one fewer that has to be made, shipped and sold. That is true, and it matters.\nYet the more lasting gain lies in the watching. Most of us treat the things we own as sealed boxes: when they stop, we throw them out, because we cannot picture what is inside. An hour beside someone who unscrews the case and finds a worn part changes that. A visitor who has watched once may well come back the next month with something already half fixed. What a repair café makes, in the end, is not mended goods but people who are no longer afraid to open them.",
+      "question": "Which of the following best states the central idea of the passage?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Repair cafés are worth running chiefly because they keep broken goods out of the bin and so cut down waste."
+        },
+        {
+          "id": "2",
+          "text": "Once a month, volunteers mend the toasters, lamps and torn coats their neighbours bring in, and ask nothing for it."
+        },
+        {
+          "id": "3",
+          "text": "The lasting gain of a repair café is that visitors learn the things they own can be opened and understood."
+        },
+        {
+          "id": "4",
+          "text": "Repair cafés will in time make shops that sell new goods far less needed, as more people mend what they own."
+        }
+      ],
+      "answer": "3",
+      "steps": [
+        "Say in one line of your own what each paragraph does, a few words each. Paragraph 1: what happens at a repair café. Paragraph 2: the usual reason given, less waste. Paragraph 3, after 'Yet': the greater gain, the watching.",
+        "Say in one line what the whole builds to, before reading a choice. The whole builds to its last line: a repair café's real gain is not the mended things but owners who learn they can open them.",
+        "Choice 1: test it for the three faults: only one part of the text, a claim the text does not make (added, or stretched too wide), or the text's point twisted. The text's point twisted. Less waste is the reason the second paragraph calls the one most often given; the 'Yet' of the third puts the watching above it.",
+        "Choice 2: test it for the three faults: only one part of the text, a claim the text does not make (added, or stretched too wide), or the text's point twisted. Only one part of the text. This is the first paragraph, what happens on the day, and it leaves out what the passage says the day is for.",
+        "Choice 3: test it for the three faults: only one part of the text, a claim the text does not make (added, or stretched too wide), or the text's point twisted. None of the three faults. It is the third paragraph's point, which the passage ends on, and the first two lead up to it.",
+        "Choice 4: test it for the three faults: only one part of the text, a claim the text does not make (added, or stretched too wide), or the text's point twisted. A claim the text does not make. The passage says nothing of shops, nor of what repair cafés will do in time.",
+        "Take the choice with none of the three faults. Choice 3. It holds the point the passage builds to, and nothing the passage does not say."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "The second paragraph gives less waste as the reason most often offered; the 'Yet' of the third sets the watching above it. The choice puts the lesser gain in the chief place.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "2",
+          "why": "True of the first paragraph only: what happens on the day, without what the passage says the day is for.",
+          "fault": "part for the whole"
+        },
+        {
+          "choice": "4",
+          "why": "The passage never speaks of shops, nor of what repair cafés will do in time; the claim is added.",
+          "fault": "outside the text"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 2,
+      "subject": "tipping in restaurants",
+      "passage": "At first sight, a tip is the simplest of bargains. The diner judges the service, and pays a little more for a good evening and a little less for a poor one. The waiter, knowing this, has every reason to be attentive. On this view the tip is a reward, and the diner its judge.\nWatch how a table settles its bill, though, and the picture changes. Many diners decide what they will leave before the meal is over, often as a fixed share of the bill, and leave much the same whether the soup came cold or hot. A larger bill brings a larger tip; a slow, careless waiter at an expensive table may earn more than a quick, careful one at a cheap café. Whatever the tip follows, it is not chiefly the service.\nWhat it does follow is the wage. Where waiters are paid little beyond what diners leave, the tip is the larger part of their pay, set by strangers and never certain. The custom keeps the look of a reward while doing the work of a wage, and a wage, I would argue, belongs in the price printed on the menu.",
+      "question": "Which of the following would be the best title for the passage?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "A Wage Dressed as a Reward"
+        },
+        {
+          "id": "2",
+          "text": "Why Good Service Earns a Bigger Tip"
+        },
+        {
+          "id": "3",
+          "text": "How Diners Settle the Bill at the End of a Meal"
+        },
+        {
+          "id": "4",
+          "text": "Why Tipping Should Be Banned by Law Everywhere"
+        }
+      ],
+      "answer": "1",
+      "steps": [
+        "Say in one line of your own what each paragraph does, a few words each. Paragraph 1: the usual view, the tip as a reward for service. Paragraph 2, after 'though': the tip does not follow the service. Paragraph 3: it does the work of a wage, which belongs in the menu price.",
+        "Say in one line what the whole builds to, before reading a choice. The whole builds to this: the tip looks like a reward but works as a wage, and the wage should be in the price.",
+        "Choice 1: test it for the three faults: only one part of the text, a claim the text does not make (added, or stretched too wide), or the text's point twisted. None of the three faults. 'Reward' is the look of the first paragraph, 'wage' the work of the third; the title holds the turn the whole passage makes.",
+        "Choice 2: test it for the three faults: only one part of the text, a claim the text does not make (added, or stretched too wide), or the text's point twisted. The text's point twisted. That good service earns more is the view of the first paragraph, which the second paragraph, after 'though', shows does not hold.",
+        "Choice 3: test it for the three faults: only one part of the text, a claim the text does not make (added, or stretched too wide), or the text's point twisted. Only one part of the text. How diners settle the bill is the matter of the second paragraph alone, and it leaves out the wage the passage builds to.",
+        "Choice 4: test it for the three faults: only one part of the text, a claim the text does not make (added, or stretched too wide), or the text's point twisted. A claim stretched too wide. The writer argues that the wage belongs in the menu price; the passage never asks for a law, nor speaks of everywhere.",
+        "Take the choice with none of the three faults. Choice 1. A title must hold the whole, and this one holds both the look and the work the passage sets against each other."
+      ],
+      "wrong": [
+        {
+          "choice": "2",
+          "why": "That good service earns more is the view of the first paragraph, which the second, after 'though', shows does not hold: the choice gives the passage the point it argues against.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "3",
+          "why": "True of the second paragraph only, how a table settles its bill; it leaves out the wage the passage builds to.",
+          "fault": "part for the whole"
+        },
+        {
+          "choice": "4",
+          "why": "The writer says only that the wage belongs in the price on the menu; a ban, by law, everywhere, goes well past that.",
+          "fault": "too strong"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 3,
+      "subject": "proverbs that contradict each other",
+      "passage": "It is an old joke at the expense of folk wisdom that its proverbs cancel each other out. Look before you leap, we are told, and also that he who hesitates is lost; many hands make light work, but too many cooks spoil the broth. The sceptic sets the pairs side by side and concludes that proverbs say nothing at all, since whatever one does, some proverb has approved it in advance.\nThe objection is neat, but it mistakes the kind of thing a proverb is. A proverb is not a law of nature, claimed to hold in every case; it is closer to a tool, made for a certain kind of job and useless for others. No one calls a toolbox incoherent because it holds both a hammer and a pair of pliers. The opposition among proverbs is the opposition in life itself, where haste ruins some undertakings and delay ruins others.\nWhat the pairs leave open, and must leave open, is the question of which case one is in. That is a matter of judgement, and judgement is the one thing a proverb cannot supply. A stock of contrary sayings is thus less a muddle than a reminder of where thinking has to begin.",
+      "question": "Which of the following best expresses the main point of the passage?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Proverbs contradict each other because they were coined over many centuries by different peoples who never compared them."
+        },
+        {
+          "id": "2",
+          "text": "In life, haste ruins some undertakings and delay ruins others, so no single rule of conduct can be right in every case that arises."
+        },
+        {
+          "id": "3",
+          "text": "Contrary proverbs are no muddle, for a speaker who knows enough of them can always find one that settles what to do."
+        },
+        {
+          "id": "4",
+          "text": "Proverbs that contradict each other are tools for different cases, and choosing between them takes a judgement no proverb gives."
+        }
+      ],
+      "answer": "4",
+      "steps": [
+        "Say in one line of your own what each paragraph does, a few words each. Paragraph 1: the sceptic's charge, that contrary proverbs say nothing. Paragraph 2, after 'but': the answer, a proverb is a tool for some cases, not a law for all. Paragraph 3, with 'thus': which case one is in is left to judgement, which no proverb supplies.",
+        "Say in one line what the whole builds to, before reading a choice. The whole builds to this: contrary proverbs are no muddle but tools for different cases, and choosing among them is the work of a judgement they cannot give.",
+        "Choice 1: test it for the three faults: only one part of the text, a claim the text does not make (added, or stretched too wide), or the text's point twisted. A claim the text does not make. The passage never says who coined proverbs or when; it explains the contradictions by the kind of thing a proverb is.",
+        "Choice 2: test it for the three faults: only one part of the text, a claim the text does not make (added, or stretched too wide), or the text's point twisted. Only one part of the text. This is the last line of the second paragraph, about life; it leaves out what the passage says of proverbs and of judgement, which is where it ends.",
+        "Choice 3: test it for the three faults: only one part of the text, a claim the text does not make (added, or stretched too wide), or the text's point twisted. The text's point twisted. It starts as the passage does, no muddle, but then has a proverb settle what to do, where the third paragraph says which case one is in is left open by the proverbs and is settled by judgement. This is the close one.",
+        "Choice 4: test it for the three faults: only one part of the text, a claim the text does not make (added, or stretched too wide), or the text's point twisted. None of the three faults. It holds the second paragraph's answer and the third paragraph's judgement, the point the passage ends on.",
+        "Take the choice with none of the three faults. Choice 4. It holds both the answer to the sceptic and the point the passage builds to; choice 3 shares its first half and then turns the end round."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "Who coined proverbs, and when, is never said; the passage explains the contradictions by what a proverb is, not by where it came from.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "2",
+          "why": "True of one line of the second paragraph, about life; it stops before what the passage says of proverbs and of judgement.",
+          "fault": "part for the whole"
+        },
+        {
+          "choice": "3",
+          "why": "The close one: it begins as the passage does, but then lets a proverb settle what to do, where the third paragraph says the proverbs leave that open and judgement, which no proverb supplies, must settle it.",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "kind": "mistakes",
+      "read": {
+        "rule": "Every question whose first way uses S-main-point (125), sorted by id; every tenth read, from the first: their css.json traps and solution.json wrong-choice lines only. Two of the 13 showed no mistake that fits here: both ask which statement would weaken the passage's point, and their wrong choices fail that stem, not the finding of the point.",
+        "ids": [
+          "2017-s1-q01",
+          "2017-s2-q06",
+          "2018-s1-q25",
+          "2019-s1-q03",
+          "2020-s1-q01",
+          "2020-s2-q12",
+          "2021-s1-q18",
+          "2021-s3-q19",
+          "2022-s2-q14",
+          "2022-s3-q23",
+          "2023-s3-q10",
+          "2024-s2-q11",
+          "2025-s2-q17"
+        ]
+      },
+      "items": [
+        {
+          "mistake": "Taking what one paragraph, one example or one step says for the point of the whole: a choice that is true of the text, but of a part of it.",
+          "fault": "part for the whole",
+          "seen_in": 7,
+          "ids": [
+            "2017-s1-q01",
+            "2017-s2-q06",
+            "2020-s1-q01",
+            "2021-s1-q18",
+            "2021-s3-q19",
+            "2022-s2-q14",
+            "2024-s2-q11"
+          ],
+          "shown_in": [
+            "example 1, choice 2",
+            "example 2, choice 3",
+            "example 3, choice 2",
+            "the try, choice 3"
+          ]
+        },
+        {
+          "mistake": "Keeping a summary that adds a claim the text never makes: a forecast, a comparison, a cause or a rule of the reader's own, set beside the text's own words.",
+          "fault": "outside the text",
+          "seen_in": 7,
+          "ids": [
+            "2017-s1-q01",
+            "2017-s2-q06",
+            "2019-s1-q03",
+            "2020-s2-q12",
+            "2021-s1-q18",
+            "2022-s3-q23",
+            "2024-s2-q11"
+          ],
+          "shown_in": [
+            "example 1, choice 4",
+            "example 3, choice 1"
+          ]
+        },
+        {
+          "mistake": "Keeping a choice built of the text's own words that turns its point: the view the author argues against given as the author's, a cause made a result, the focus moved to another thing.",
+          "fault": "twist or reversal",
+          "seen_in": 7,
+          "ids": [
+            "2017-s1-q01",
+            "2017-s2-q06",
+            "2020-s1-q01",
+            "2020-s2-q12",
+            "2021-s1-q18",
+            "2022-s2-q14",
+            "2025-s2-q17"
+          ],
+          "shown_in": [
+            "example 1, choice 1",
+            "example 2, choice 2",
+            "example 3, choice 3",
+            "the try, choice 4"
+          ]
+        },
+        {
+          "mistake": "Keeping a choice that stretches the point too wide: some made most, one finding made a rule, reluctance made a ban, a claim about some made one about all.",
+          "fault": "too strong",
+          "seen_in": 5,
+          "ids": [
+            "2019-s1-q03",
+            "2020-s2-q12",
+            "2022-s3-q23",
+            "2024-s2-q11",
+            "2025-s2-q17"
+          ],
+          "shown_in": [
+            "example 2, choice 4",
+            "the try, choice 1"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "subject": "reforming English spelling",
+      "passage": "Few writing systems are mocked as often as the spelling of English. The same letters are said one way in 'though', another in 'tough' and a third in 'through', while a single sound may be written in half a dozen ways. For centuries reformers have proposed the plain cure: write each word as it is spoken, and spare every learner the years spent on exceptions.\nThe cure is less simple than it looks, for it must first answer a question the reformers seldom ask: spoken by whom? English is said in many accents, across many countries, and a spelling fitted closely to one of them would be wrong for the rest, and wrong again for its own speakers once their speech drifted. A spelling that records no one's accent exactly can be read by all of them. The old spelling also keeps families of words in view. The silent letter of 'sign' is sounded in 'signature', and 'nation' and 'national' look alike though they are not said alike. Spell by sound and the kinship leaves the page.\nNone of this makes the present system tidy. It means that its oddities are partly the price of uses the reformers have not counted, and that their cure would trade one set of costs for another.",
+      "question": "Which of the following best gives the gist of the passage in one line?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "English spelling should be left exactly as it stands, since every one of its irregular spellings serves some useful purpose for its readers."
+        },
+        {
+          "id": "2",
+          "text": "English spelling's oddities do work that spelling by sound would undo: they suit many accents and show which words are kin."
+        },
+        {
+          "id": "3",
+          "text": "Words such as 'sign' and 'signature' keep a letter that is not sounded, so that the kinship between them stays plain."
+        },
+        {
+          "id": "4",
+          "text": "Reformers are right that English spelling fails those who read it, but they have taken the wrong accent as their guide."
+        }
+      ],
+      "kept_apart": {
+        "answer": "2",
+        "steps": [
+          "Say in one line of your own what each paragraph does, a few words each. Paragraph 1: the charge against English spelling, and the reformers' cure, spell as you speak. Paragraph 2: the cure's two costs, it must pick one accent, and it hides families of words. Paragraph 3: the system is not tidy, but its oddities pay for uses the reformers leave out.",
+          "Say in one line what the whole builds to, before reading a choice. The whole builds to this: the oddities of English spelling do work that a spelling by sound would lose, so the cure trades one set of costs for another.",
+          "Choice 1: test it for the three faults: only one part of the text, a claim the text does not make (added, or stretched too wide), or the text's point twisted. A claim stretched too wide. The last paragraph says the system is not tidy and its oddities are partly a price; left exactly as it stands, and every spelling useful, goes past that.",
+          "Choice 2: test it for the three faults: only one part of the text, a claim the text does not make (added, or stretched too wide), or the text's point twisted. None of the three faults. It holds both uses the second paragraph names and the point the third draws from them, that the cure would lose them.",
+          "Choice 3: test it for the three faults: only one part of the text, a claim the text does not make (added, or stretched too wide), or the text's point twisted. Only one part of the text. This is one example of the second paragraph, the kinship of words; it leaves out the accents and the point the passage builds to.",
+          "Choice 4: test it for the three faults: only one part of the text, a claim the text does not make (added, or stretched too wide), or the text's point twisted. The text's point twisted. The passage says a spelling that fits no accent exactly can be read by all; the trouble is fitting any one accent, not choosing the wrong one, and it never grants that the spelling fails its readers.",
+          "Take the choice with none of the three faults. Choice 2. It holds the two uses and the point drawn from them, and nothing the passage does not say."
+        ],
+        "wrong": [
+          {
+            "choice": "1",
+            "why": "The writer calls the system untidy and its oddities partly a price; exactly as it stands, every spelling useful, goes past what is said.",
+            "fault": "too strong"
+          },
+          {
+            "choice": "3",
+            "why": "True of one example of the second paragraph only; it leaves out the accents and the point the passage builds to.",
+            "fault": "part for the whole"
+          },
+          {
+            "choice": "4",
+            "why": "The passage says a spelling that fits no accent exactly can be read by all, so the fault is fitting any one accent, not the wrong one; and it never grants that the spelling fails its readers.",
+            "fault": "twist or reversal"
+          }
+        ]
+      }
+    }
+  ]
+}
