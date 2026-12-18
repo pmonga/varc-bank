@@ -1616,3 +1616,14 @@ One short entry for each round, newest last.
 - **Sent 0189** (fact lists of 0188's two units; copy of 0187; stops if 0188 not on main).
 - Decided nothing. for-owner: Taken in 18:17.
 - Queue: 0187 (running), 0188, 0189.
+
+## Round 148, Fri 18 Dec 2026, 18:23–18:32 IST
+
+- New: report 0187 (read whole); merged `67a9df4`. No new owner entry. Agent on 0188.
+- **Reviewed `144397a..67a9df4`.** Only 3 metadata.json (facts lists) + BANK_STATUS 1 line. No code, test, package, protected, brief, made text or past_papers change; no secret. 5 claims, all true; I read each and agree.
+- **Fault, from the report's flag, confirmed by me:** `made-2025-s2-q06-1` (draft, never read blind or shown) retells its parent's real history step by step with the names changed. Confirmed by key words in the parent's record (counts only). Each brief line passed the grain test; together they spell out the story. My read in rounds 146 and 147 missed it. q05-1 and q22-1: far from their parents (key-word counts 0).
+- Ran in my copy (main `67a9df4`, load ~11): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Decided, the owner's to overrule:** a made-up case is made up whole (no real history with names changed); a brief is read as a whole as well as line by line.
+- **Sent 0190** (brief 2025-s2-q06 said again by the whole-brief test; q06-1 taken out; the rule into made/RULES.md; stops if 0189 not on main) and **0191** (made-2025-s2-q06-2, blind; maker asks if the text retells a real history; stops if 0190 not on main).
+- for-owner: Taken in and Decided for you, 18:30.
+- Queue: 0188 (running), 0189, 0190, 0191.

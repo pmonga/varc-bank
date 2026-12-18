@@ -1,20 +1,24 @@
 # The supervisor's state
 
-**Written:** Fri 18 Dec 2026, 18:17 IST, round 147.
+**Written:** Fri 18 Dec 2026, 18:31 IST, round 148.
 
-- **Head of `main` last reviewed:** `144397a` (0186 merge). Report 0186 read whole. **Sound.**
-  - Diff `326469d..144397a`: only 12 unit files (made-2025-s2-q05-1, q06-1, q22-1; draft, no facts) + BANK_STATUS 1 line. No code, test, package, protected, brief, past_papers change; no secret.
-  - My own answer first, then the record: 3/3 agree, each sure (q05 gap 1; q06 choice 2; q22 odd = sentence 1, order 2-3-5-4). q06 right not longest (34/36/38/34). q05 gaps listed out of order as in the earlier place units (not a fault).
-  - Ran (main 144397a, load ~13, agent on 0187): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (23 active, 0 validated, 3 draft).
-- **Queue:** 0187 (running), 0188, 0189 (sent this round).
-- **On 0187:** fact lists of 0186's three. Only metadata facts + BANK_STATUS; read every claim (bell: bronze of copper and tin, four tons, hum a minute; bead frame plainly imagined; springs: moss, floods, beetles under an imagined island).
-- **On 0188:** units made-2025-s3-q06-1 (order, typed) and q14-1 (odd one out, typed). Check as 0186: only 8 unit files + BANK_STATUS; my answer first; subjects new; parent_close mark.
-- **On 0189 (sent):** fact lists of 0188's two (copy of 0187; stops if 0188 not on main). Only metadata facts + BANK_STATUS; read every claim.
-- **Next notes to write:** blinds 20 and 21 + readers over the 5 drafts (after 0189; sheet must hold exactly those 5); then validate/active. Then count by kind and skill when CAT 2025 done (from-owner entry 10.4 / 11); then CAT 2024. Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
-- **Decided this round:** nothing.
+- **Head of `main` last reviewed:** `67a9df4` (0187 merge). Report 0187 read whole.
+  - Diff `144397a..67a9df4`: only 3 metadata.json (facts) + BANK_STATUS 1 line. No code, test, package, protected, brief, past_papers change; no secret. 5 claims, all true; I agree.
+  - Ran (main 67a9df4, load ~11, agent on 0188): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **FAULT found (my miss in rounds 146-147):** `made-2025-s2-q06-1` (draft) retells the parent's real history step by step with names changed (fact session flagged it; I confirmed by key words in the parent's record: the parent's real names/year present). Brief lines each at grain, but together they spell out the story. q05-1 and q22-1 checked: far from parents.
+- **Queue:** 0188 (running), 0189, 0190, 0191 (0190 and 0191 sent this round).
+- **On 0188:** units made-2025-s3-q06-1 (order) and q14-1 (odd one out). Check as 0186: only 8 unit files + BANK_STATUS; my answer first; parent_close mark. **NEW: check each against its parent's real story** (s3-q06's brief: a coined term, a witness who refuses it, figures of use; this may spell out one well-known real case. If the unit retells it, same mend as 0190/0191).
+- **On 0189:** fact lists of 0188's two. Only metadata facts + BANK_STATUS; read every claim.
+- **On 0190:** brief 2025-s2-q06 said again (whole-brief test; five points dropped or by role); q06-1 taken out by git rm (was draft); one line in made/RULES.md (made-up case made up whole). Check: only those files + BANK_STATUS; fixed parts unchanged; read the brief whole myself: can it be read as one real story?
+- **On 0191:** made-2025-s2-q06-2, blind, from the re-said brief. Check: my answer first; subject new; **not a real history with names changed**; right not longest.
+- **Next notes to write:** fact list of q06-2 (after 0191). Then blinds 20 and 21 + readers over the 5 drafts (s2-q05-1, s2-q06-2, s2-q22-1, s3-q06-1, s3-q14-1). Then validate/active. Then count by kind and skill when CAT 2025 done (from-owner entry 10.4 / 11); then CAT 2024. Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **To do myself next round:** audit the 23 active made units (and their briefs) for the same fault: does any retell its parent's real story with names changed? Compare each with its parent's record by key words (ids and counts only). Any hit: take it back to draft by note, make again.
+- **Decided this round:** a made-up case is made up whole; a brief is read as a whole (in 0190; for-owner "Decided for you" 18:30).
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
 
 ## Earlier rounds
+
+- **Round 147:** reviewed 0186 (`144397a`); 3 units, draft; my answers 3/3 agree; sent 0189. (Missed: q06-1 retells parent's real history; found round 148.)
 
 - **Round 146:**
 

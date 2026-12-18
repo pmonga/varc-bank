@@ -8,6 +8,15 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 18:30 IST. Slot 2's three fact lists are in (0187). One of the three made questions is out: it retold its parent's real history with the names changed.** All checks pass (500 tests) on `main` `67a9df4`.
+  - 0187: 5 claims, all true. I read each: I agree.
+  - **The fault, which I missed last round:** the made summary of slot 2, q06 (`made-2025-s2-q06-1`) is set in an imagined country. But step by step it is the real history behind its parent: the year, the maker, the aim, the two sets of rules, the copy, the seller, what the buyer paid, and the seller's tale. Only the names change. The fact session flagged it; I checked it against the parent.
+  - Why it happened: each line of the brief passed the test of "names nothing of the parent". Read together, the lines still told one well-known story, and the maker knew it. A word check cannot see this. It is a draft: no blind reading, never shown.
+  - The other two (a bell, warm springs) are far from their parents. I checked.
+  - **Sent:** 0190 (the brief rewritten so that, read as a whole, it tells no real story; q06-1 taken out; one line added to the making rules); 0191 (made again blind, as q06-2, and the maker checks it retells no real history).
+  - Next round I check the 23 live made questions for the same fault.
+  - Queue: 0188 (running), 0189, 0190, 0191.
+
 - **18 Dec 2026, 18:17 IST. Slot 2's three left-out questions are made (0186). Checked: sound.** All checks pass (500 tests) on `main` `144397a`.
   - I answered all three before reading their records: 3 of 3 agree, each sure. Subjects new (a bell, a bead frame, warm springs; all in imagined places). Right choice not the longest.
   - Made units: 23 active, 3 draft.
@@ -580,6 +589,10 @@ Nothing.
 Nothing new. Still with you, asked by the planning chat: a teacher for the list for a person.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 18:30 IST. A new making rule: a made-up case is made up whole.** It does not retell a real event, history or person's life with the names changed. A brief is read as a whole, not only line by line: its lines together must not tell one real story.
+  - Why: the slot 2 q06 summary did just that (above). Your rule is "totally different in context". A real story with new names breaks it, and it gives a student a false history.
+  - What waits: 0190 writes it into the making rules; 0191 makes the question again under it.
 
 - **18 Dec 2026, 17:18 IST. The knitting summary of slot 1 (made from 2025 slot 1, q10) is made again, not mended: paragraph and three choices kept word for word; only one wrong choice written again, so it no longer states a forecast as fact.** From 0173's fact list, which marked that forecast not sure; I agree.
   - Why: the rule says a draft unit with a doubted line is made again; the choice keeps its fault (it says what the paragraph never says).
