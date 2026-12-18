@@ -1,5 +1,15 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 22:21 IST, round 172.
+
+- **Head of `main` last reviewed:** `45fb07f` (0216 merge). Report 0216 now read whole. **Sound.** Merge was reviewed in round 171 (below).
+  - Report matches my review: 17 files + 1 BANK_STATUS line; 524 words (brief 491, inside one-tenth); likeness 0.168, 0 five-word runs; rule 6: harbour and every figure made up, said so in 2 places; rule 7 for q02 met (wrong choices each a stated reason; right one has no line behind it); opened nothing forbidden; checks failed on its first draft and the draft was mended, checks untouched. Asks nothing.
+  - Small difference: report says right choice longest 0 of 4; I counted q02 a tie (round 171). The check passes either way. No note.
+- **Queue:** 0217 (running), 0218, 0219, 0220, 0221. Five queued; no new note needed.
+- **On 0217 to 0221, next notes to write, findings, open with owner:** as round 171 below.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 22:13 IST, round 171.
 
 - **Head of `main` last reviewed:** `45fb07f` (0216 merge). **Report 0216 not yet in the mailbox: read it next round** (merge reviewed). **Sound.**

@@ -1850,3 +1850,11 @@ One short entry for each round, newest last.
 - Count by code of live (owed from entry 12, given again): 73 questions, 12 sets, 25 alone; tone 0.
 - Decided: nothing of my own (entry 13 is the planning chat's ruling).
 - Queue: 0217, 0218, 0219, 0220, 0221.
+
+## Round 172 — Fri 18 Dec 2026, 22:19–22:22 IST
+
+- New: report 0216. Agent on 0217. No new owner entry (entry 13 taken in last round).
+- Read report 0216 whole. Matches my round-171 review of merge `45fb07f`; sound. Only gap: it counts right-longest 0 of 4, I counted q02 a tie; check passes. No note.
+- Ran nothing new (main unchanged since round 171).
+- Decided: nothing.
+- Sent: nothing. Queue: 0217 (running), 0218, 0219, 0220, 0221.
