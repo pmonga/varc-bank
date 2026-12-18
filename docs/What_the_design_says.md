@@ -1,11 +1,12 @@
 # What the design says about the VARC bank
 
-**Version:** 1.04 · **Date:** 17 Dec 2026 · **Status:** A copy, kept by the planning chat, of what the owner's design pages and his words say about a section's bank. The pages themselves are in the product's repo (`architecture/06_Content_and_the_Content_Engine.md`, `architecture/06a_The_Course_Map.md`), not here. Where this copy and a page differ, the page holds. The bank's agent never changes this page.
+**Version:** 1.05 · **Date:** 17 Dec 2026 · **Status:** A copy, kept by the planning chat, of what the owner's design pages and his words say about a section's bank. The pages themselves are in the product's repo (`architecture/06_Content_and_the_Content_Engine.md`, `architecture/06a_The_Course_Map.md`), not here. Where this copy and a page differ, the page holds. The bank's agent never changes this page.
 
 ## Change Log
 
 | Version | Date | Change |
 |---|---|---|
+| 1.05 | 18 Dec 2026 | **The owner, 18 Dec, 1:00 pm, shown the facts on Aeon:** "let it be for time being you rpoceed teh way you were making your own passages". Section 6: only our own writing for now; excerpts of either kind wait for his word. |
 | 1.04 | 18 Dec 2026 | **The owner, 18 Dec, 12:45 pm:** made reading passages may be excerpts from real articles; he names Aeon essays as a source CAT's setters like. Section 6: three kinds of made passage, and which may be used now. |
 | 1.03 | 18 Dec 2026 | Section 6, one new line: what a made passage says of the real world must be true (a list of its checkable claims, each marked; or a plainly made-up case). By the planning chat, after reading the first made set. |
 | 1.02 | 17 Dec 2026 | Section 1: when a past question is "validated", made the same as entry 3 of `from-owner.md`: the key agreeing with our solve is enough, sure or not sure; a not-sure one keeps its doubt and its rival. A record rewritten after its key was seen is validated only by a person. |
@@ -77,6 +78,7 @@ One folder for each question, and one for each passage.
   1. **Our own writing,** of the length, weight and kind of prose of such essays. Used now. It follows no one essay's run of argument.
   2. **An excerpt from writing that is out of copyright, or whose licence allows a cut and use in a paid product** (checked source by source; a licence that forbids changes does not allow a cut). Used only from a site that an entry of `from-owner.md` names, fetched only by the program, by its manners. **No site is named yet.**
   3. **An excerpt from a modern magazine or book under copyright (Aeon and the like): held.** Not fetched and not used until the owner says so after he has seen the facts (18 Dec): that publisher sells the right to republish an essay, in full only; an excerpt needs its editor's yes; it asks to be written to for use in teaching; and its publisher's terms of use, as read on its sister site, forbid copying pages by program for machine learning. Nor is such an essay put into other words line by line.
+- **The owner, 18 Dec, 1:00 pm, shown those facts: "let it be for time being you rpoceed teh way you were making your own passages".** So for now every made passage is of kind 1, our own writing. Kinds 2 and 3 are both shut: no site is asked for, nothing is fetched for a made passage, and no excerpt is used, until he says so.
 - Each made passage's record says which kind it is; for kinds 2 and 3, its source, author, work, year, licence and what was cut.
 - **What a made passage says of the real world must be true (the planning chat, 18 Dec).** Before it is "validated", a fresh session lists every claim in it that could be checked (a name, a date, an event, a number, who did what) and marks each true, not sure or false, from what it knows; nothing is fetched. A claim not marked true is cut, or said so that it claims less. The list stays in the passage's record. Or the passage is plainly about a made-up place or person, and then borrows no real name.
 - **The answer is fixed first.** Then the choices: one right; each wrong choice built on the same trap as the parent's.
