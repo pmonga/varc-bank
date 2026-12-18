@@ -22,5 +22,67 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0204",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "Steam engines of the early industrial age had boilers of iron plates riveted along their seams.",
+        "mark": "true",
+        "why": "Boilers of the late 1700s and 1800s were wrought-iron plates joined by rows of rivets; welding came much later.",
+        "done": "kept"
+      },
+      {
+        "claim": "Iron ships were held together by rivets.",
+        "mark": "true",
+        "why": "Iron and early steel hulls were riveted plate to plate and plate to frame, until welding took over in the mid 1900s.",
+        "done": "kept"
+      },
+      {
+        "claim": "Great bridges of the iron and steel age were riveted.",
+        "mark": "true",
+        "why": "The large iron and steel bridges of the 1800s and early 1900s were riveted; it was the joining method of the day.",
+        "done": "kept"
+      },
+      {
+        "claim": "The Eiffel Tower is an iron lattice held by rivets.",
+        "mark": "true",
+        "why": "It is a wrought-iron lattice joined by some millions of rivets; well known.",
+        "done": "kept"
+      },
+      {
+        "claim": "The frames of the first skyscrapers were riveted.",
+        "mark": "true",
+        "why": "Early steel-framed towers were joined by hot rivets; bolts and welds replaced them only from the mid 1900s.",
+        "done": "kept"
+      },
+      {
+        "claim": "The skins of aircraft are riveted.",
+        "mark": "true",
+        "why": "Aluminium skins of aircraft have long been riveted to the frame; still common.",
+        "done": "kept"
+      },
+      {
+        "claim": "Rivets have been used at the pocket corners of work trousers.",
+        "mark": "true",
+        "why": "Copper rivets at the pocket corners of work jeans, patented in the 1870s, are well known and still used.",
+        "done": "kept"
+      },
+      {
+        "claim": "The noise of driving rivets left many riveters deaf.",
+        "mark": "true",
+        "why": "Deafness among riveters and boilermakers from the din of hammering was common enough to have a trade name.",
+        "done": "kept"
+      },
+      {
+        "claim": "In iron building, rivets joined plate to plate, girder to girder, and the parts of a ship's hull to its keel.",
+        "mark": "true",
+        "why": "Riveting was the general way to join iron and steel members in boilers, structures and hulls.",
+        "done": "kept"
+      }
+    ]
+  }
 }
