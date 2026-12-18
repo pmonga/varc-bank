@@ -1,0 +1,481 @@
+{
+  "status": "draft",
+  "skill": "S-word-in-context",
+  "note": "0112",
+  "shape": "Decided by the planning chat, 18 Dec 2026: the shape of 0089 (idea, know, two or three examples, mistakes, try; each wrong choice with a line and one of the six faults; the try's answer, steps and wrong lines in kept_apart; shown_in; a subject for each passage) with its four changes: the last example at CAT's grade with one close wrong choice, named as the close one in its line, and the try no easier; a usual mistake may be a misread question; the right choice the longest in at most one item; the last passage in the kind of prose CAT uses. Its routine, the same steps in the same order in every example and in the try: find the word or phrase, and read its whole sentence, the one before and the one after; cover it, and say in your own words what must stand there for the lines to say what they say, before reading a choice; name the clue that tells you (a contrast, a restatement, an example, a cause, or the tone of the lines) and say whether the use is literal or figurative; put each choice in the word's place and read the lines again, striking the common dictionary sense that does not fit here, a sense the word has elsewhere in the passage, and a literal reading of a figurative use; take the choice that keeps the lines saying what they say. The items hold a 'most nearly means, as used in the passage' stem (example 1 and example 3), a figurative phrase (example 2 and the try), and a word whose everyday sense is the trap while the lines want a less common or older sense (example 3, and the try for a set phrase). A wrong choice that fits the sentence alone but not the paragraph is in example 1 and the try; a sense the word has elsewhere in the passage is in example 1; a literal reading of a figure is in example 2. In the faults of K-choice-faults, a sense the word has but not here is true but not what is asked, a literal reading of a figure is outside the text, a sense pushed past what the lines allow is too strong, and a sense that turns the line round is a twist or reversal. What I would still change: the six faults have no name of their own for a sense the word does not have at all, taken from its look or its root; here it is called outside the text, and a later note could give it a name.",
+  "pieces": [
+    {
+      "kind": "idea",
+      "lines": [
+        "A word in a passage means what its lines need it to mean, and that is often not the first sense a dictionary gives.",
+        "So read the whole sentence it stands in, and the one before and the one after, before you look at a choice.",
+        "Cover the word and say what must stand there for the lines to make sense; then find the clue that tells you: a contrast, a restatement, an example, a cause, or the tone.",
+        "Ask whether the word is used plainly or as a figure: a scarecrow in a passage about a sign is not a thing of straw.",
+        "Put each choice in the word's place and read the lines again. The right one keeps them saying what they say; the traps are the everyday sense, a sense the word has elsewhere in the passage, and a figure read literally."
+      ]
+    },
+    {
+      "kind": "know",
+      "entries": [
+        {
+          "id": "K-context-clues",
+          "for_this": "The lines around a word tell you its sense. A contrast ('not stopped, but slowed') tells you by what it is set against; a restatement says it again in other words; an example shows it at work; a cause or a result tells you what it must be for that to follow. Read the sentence after the word as well as the one it is in: the clue is often there."
+        },
+        {
+          "id": "K-academic-vocabulary",
+          "for_this": "Many words of serious prose have a common sense and an older or less common one, and the passage may want the second: 'check' can mean hold back as well as look over; 'conceit' can name a worked-out comparison as well as vanity; 'take liberties' can mean depart freely from a text as well as be rude. Knowing that the second sense exists is half the work; the lines tell you which one is meant."
+        },
+        {
+          "id": "K-figurative-language",
+          "for_this": "A phrase is literal when it means just what it says, figurative when it means more. A figure takes one quality of a thing and lends it to another: a scarecrow frightens only those who have not landed. Ask which quality the lines need, and do not keep the rest. A choice that reads a figure literally puts into the passage a claim it never makes."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 1,
+      "subject": "hedges as windbreaks on farms",
+      "passage": "On open farmland, a hedge does more than mark where one field ends and the next begins. Its chief work is to check the wind. Air that meets a hedge is not stopped; it is slowed and broken up as it pushes through the twigs and leaves, and the ground behind is sheltered for a strip several times as wide as the hedge is tall. Young plants in that strip lose less water and are less often flattened.\nIt might seem that a solid wall would do the job better. It does not. Wind that cannot pass through a wall rises over it and tumbles down on the far side in gusts and swirls, so the shelter it gives is short and rough. A hedge that lets some air through does more good than a barrier that stops it altogether.\nSo a farmer who walks the hedge each spring to check it for gaps is not trying to make it airtight. Small gaps do no harm. It is the wide breaks, where the wind is squeezed and races through faster than before, that need new planting.",
+      "question": "In the sentence 'Its chief work is to check the wind', the word 'check' most nearly means",
+      "choices": [
+        {
+          "id": "1",
+          "text": "look over for gaps and faults"
+        },
+        {
+          "id": "2",
+          "text": "slow and weaken"
+        },
+        {
+          "id": "3",
+          "text": "stop altogether"
+        },
+        {
+          "id": "4",
+          "text": "mark where one field ends"
+        }
+      ],
+      "answer": "2",
+      "steps": [
+        "Find the word or phrase, and read its whole sentence, the one before and the one after. 'Its chief work is to check the wind': the sentence before says a hedge does more than mark a field's edge; the sentence after says air that meets a hedge 'is not stopped; it is slowed and broken up'.",
+        "Cover it, and say in your own words what must stand there for the lines to say what they say, before reading a choice. Something the hedge does to the wind, and the next sentence says what: it takes the force out of it without stopping it. Roughly, 'cut down'.",
+        "Name the clue that tells you: a contrast, a restatement, an example, a cause, or the tone of the lines; say whether the use is literal or figurative. A restatement with a contrast inside it: 'not stopped; ... slowed and broken up'. The use is literal. Note that the word comes again in the last paragraph, where a farmer will 'check it for gaps': there it means look over, a second sense in the same passage.",
+        "Choice 1: put it in the word's place and read the lines again. 'Its chief work is to look over the wind for gaps' makes no sense; this is the sense 'check' has in the last paragraph, where the farmer inspects the hedge. Strike it.",
+        "Choice 2: put it in the word's place and read the lines again. 'Its chief work is to slow and weaken the wind', and the next sentence says just that: slowed and broken up. It keeps the lines saying what they say.",
+        "Choice 3: put it in the word's place and read the lines again. 'To stop the wind altogether' reads well in the sentence alone, but the very next words say the air is not stopped, and the second paragraph says a barrier that stops it does less good. It fits the sentence and fails the paragraph.",
+        "Choice 4: put it in the word's place and read the lines again. Marking a field's edge is something a hedge does, but the first sentence sets it aside: the hedge does more than that, and its chief work is something else.",
+        "Take the choice that keeps the lines saying what they say. Choice 2. Choice 3 is the trap of the sentence read alone."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "This is the sense 'check' has in the last paragraph, where a farmer inspects the hedge for gaps. Put in the second sentence, it makes no sense: a hedge does not look the wind over.",
+          "fault": "true but not what is asked"
+        },
+        {
+          "choice": "3",
+          "why": "It fits the sentence alone, but the next words say the air 'is not stopped', and the second paragraph says a barrier that stops the wind altogether does less good. The lines want less than this.",
+          "fault": "too strong"
+        },
+        {
+          "choice": "4",
+          "why": "A hedge does mark a field's edge, but the first sentence names that only to say the hedge does more; its chief work, the one 'check' names, is what it does to the wind.",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 2,
+      "subject": "a litter sign in a made-up town",
+      "passage": "In the riverside town I will call Elm Cross, a sign went up one spring at the head of the towpath. It promised a heavy fine to anyone who left litter by the water, and for a week or two the path was a little cleaner.\nThen the summer went on. In all the years the sign stood, no one was ever fined. There was no warden to see who dropped what, and the whole town knew it. The sign was a scarecrow. Those who would never have dropped a wrapper anyway read it and felt watched. The few who did drop them had found out, by the second week, that nothing happened when they did, and they came back every weekend after that with their bottles and their bags.\nWhen at last the council paid for two bins and a man to empty them each Monday, the path was clear within the month. Nobody took the sign down. It is still there, faded by the weather, beside the bins that did its work.",
+      "question": "When the passage says 'The sign was a scarecrow', it means that the sign",
+      "choices": [
+        {
+          "id": "1",
+          "text": "kept the towpath clean for as long as it stood"
+        },
+        {
+          "id": "2",
+          "text": "was put up to keep birds away from the litter by the water"
+        },
+        {
+          "id": "3",
+          "text": "frightened the walkers who dropped litter as much as those who did not"
+        },
+        {
+          "id": "4",
+          "text": "worried those who kept the rule, but not those who tested it"
+        }
+      ],
+      "answer": "4",
+      "steps": [
+        "Find the word or phrase, and read its whole sentence, the one before and the one after. 'The sign was a scarecrow' is a sentence of its own. Before it: no one was ever fined, there was no warden, and the town knew it. After it: those who would never drop a wrapper felt watched, and those who did drop them found that nothing happened and came back.",
+        "Cover it, and say in your own words what must stand there for the lines to say what they say, before reading a choice. Something that looks like a threat and is not one: it worries the people it need not worry, and those who test it learn it can do nothing.",
+        "Name the clue that tells you: a contrast, a restatement, an example, a cause, or the tone of the lines; say whether the use is literal or figurative. An example: the two sentences after it show the sign at work on two kinds of walker. The use is figurative; there are no birds and no straw in the passage. The quality lent to the sign is the one a scarecrow has: it frightens only those who have not yet found out it cannot move.",
+        "Choice 1: put it in the word's place and read the lines again. The path was a little cleaner only for a week or two; the litter came back every weekend, and the path cleared only when bins came. It turns the passage round.",
+        "Choice 2: put it in the word's place and read the lines again. It reads the figure literally. No line speaks of birds; the sign is aimed at people who drop litter.",
+        "Choice 3: put it in the word's place and read the lines again. Half of it holds: the tidy walkers did feel watched. The other half fails: the ones who dropped litter found by the second week that nothing happened, and came back every weekend for years.",
+        "Choice 4: put it in the word's place and read the lines again. It names just what the next two sentences show: the sign worried the walkers who were never going to break the rule, and lost its hold on the ones who dropped litter as soon as they found that nothing happened.",
+        "Take the choice that keeps the lines saying what they say. Choice 4. Choice 2 is the trap of the figure read as fact."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "The path was a little cleaner only for a week or two; after that the litter came back every weekend, and it cleared only when the bins came. The choice turns the story round.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "2",
+          "why": "It reads the figure as fact. No line of the passage speaks of birds; the sign is aimed at the people who leave litter, and 'scarecrow' lends it one quality only.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "3",
+          "why": "The tidy walkers did feel watched, but those who dropped litter found by the second week that nothing happened and came back every weekend. One half holds and the other fails.",
+          "fault": "half right"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 3,
+      "subject": "the city likened to a body",
+      "passage": "The comparison that makes a city a body is a familiar one among those who plan cities. Main roads are its arteries, parks its lungs; carry the figure a little further and a jammed junction becomes a clot. It is easy to smile at this, and easier still to dismiss it as decoration, the kind of flourish a report puts in its opening pages and then forgets. That would be a mistake. The figure is less a discovery about cities than a conceit, and a productive one: by asking what a body needs to stay alive, a planner is led to ask how things move through a city, how its waste is carried off and where it can draw breath, questions that a list of buildings would never raise.\nIts cost lies in what it leaves out. A body has one will, and its parts do not quarrel; a city is many people who want different things from the same street. A figure that turns congestion into a disease invites a cure, and a surgeon does not ask the patient's organs for their views. The comparison is not false so much as partial: it lights up the flows and leaves the quarrels in the dark. It also flatters the planner, who gets to play the doctor.",
+      "question": "As used in the passage, the word 'conceit' most nearly means",
+      "choices": [
+        {
+          "id": "1",
+          "text": "an elaborate comparison, worked out at length"
+        },
+        {
+          "id": "2",
+          "text": "vanity about one's own cleverness"
+        },
+        {
+          "id": "3",
+          "text": "an ornament that adds nothing to a planner's thinking"
+        },
+        {
+          "id": "4",
+          "text": "a false picture that leads those who use it astray"
+        }
+      ],
+      "answer": "1",
+      "steps": [
+        "Find the word or phrase, and read its whole sentence, the one before and the one after. 'The figure is less a discovery about cities than a conceit, and a productive one': the figure is the city as a body. Before it: 'That would be a mistake', said of dismissing the figure as decoration. After the colon: what the figure leads a planner to ask. Read the stem too: it asks the sense 'as used in the passage', not the word's commonest sense, and not whether the comparison is right.",
+        "Cover it, and say in your own words what must stand there for the lines to say what they say, before reading a choice. A word for the comparison itself, carried through roads, parks and junctions, and set against a discovery: not a finding about cities, but a way of picturing them that is worked out piece by piece and that leads somewhere.",
+        "Name the clue that tells you: a contrast, a restatement, an example, a cause, or the tone of the lines; say whether the use is literal or figurative. A contrast: 'less a discovery ... than a conceit'. A restatement: 'the figure', 'the comparison', used for the same thing before and after. An example: arteries, lungs, a clot. The word itself is used literally, as the name of a kind of comparison; it is the comparison it names that is a figure.",
+        "Choice 1: put it in the word's place and read the lines again. 'Less a discovery about cities than an elaborate comparison, worked out at length, and a productive one': it fits the contrast, the arteries and the lungs, and what follows the colon. It keeps the lines saying what they say.",
+        "Choice 2: put it in the word's place and read the lines again. This is the word's everyday sense, and the last sentence, where the figure flatters the planner, makes it tempting. But that sentence is about one of the figure's costs, and 'less a discovery than vanity, and a productive one' makes no sense: what is productive is the questions the comparison raises.",
+        "Choice 3: put it in the word's place and read the lines again. The passage raises the view that the figure is mere decoration only to reject it: 'That would be a mistake', and the colon shows the figure adding questions a planner would not otherwise ask. It turns the line round.",
+        "Choice 4: put it in the word's place and read the lines again. This is the close one. 'Less a discovery' seems to say the figure is not true, and the second paragraph lists what it hides. But the passage says it in so many words: 'not false so much as partial'; and the conceit is called 'a productive one'. The choice pushes 'partial' into 'false'.",
+        "Take the choice that keeps the lines saying what they say. Choice 1. Choice 4 is the close one: the second paragraph does weigh the figure's costs, and only 'not false so much as partial', with 'a productive one', rules it out."
+      ],
+      "wrong": [
+        {
+          "choice": "2",
+          "why": "Vanity is the word's everyday sense, and the line about flattering the planner tempts it; but 'less a discovery than vanity, and a productive one' makes no sense. The lines use 'conceit' for the comparison itself.",
+          "fault": "true but not what is asked"
+        },
+        {
+          "choice": "3",
+          "why": "The passage raises the view that the figure is mere decoration only to call it a mistake, and then shows the figure raising questions a list of buildings would not. The choice turns that round.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "4",
+          "why": "The close one: 'less a discovery' and the costs of the second paragraph pull towards it, but the passage says the comparison is 'not false so much as partial', and calls it 'a productive one'. It makes partial into false.",
+          "fault": "too strong"
+        }
+      ]
+    },
+    {
+      "kind": "mistakes",
+      "read": {
+        "rule": "Every question whose first way uses S-word-in-context (43 on main at the start of note 0112, as study/counts.json has it), sorted by id, all read: their css.json traps and solution.json wrong-choice lines only. A question may show more than one mistake. Two mistakes here are shown in no item of this note (a sense taken from the word's look, and a part taken for the whole); they are kept for the count.",
+        "ids": [
+          "2017-s1-q03",
+          "2017-s1-q11",
+          "2017-s2-q22",
+          "2017-s2-q33",
+          "2018-s1-q06",
+          "2018-s1-q11",
+          "2018-s1-q23",
+          "2018-s1-q33",
+          "2018-s1-q34",
+          "2018-s2-q04",
+          "2018-s2-q10",
+          "2018-s2-q31",
+          "2019-s1-q12",
+          "2019-s1-q13",
+          "2019-s1-q30",
+          "2019-s1-q31",
+          "2019-s1-q32",
+          "2019-s2-q07",
+          "2019-s2-q13",
+          "2019-s2-q15",
+          "2019-s2-q24",
+          "2019-s2-q28",
+          "2020-s1-q10",
+          "2020-s2-q02",
+          "2020-s2-q04",
+          "2020-s2-q05",
+          "2020-s3-q09",
+          "2020-s3-q24",
+          "2021-s2-q03",
+          "2021-s2-q19",
+          "2021-s3-q20",
+          "2022-s1-q13",
+          "2022-s2-q22",
+          "2022-s3-q07",
+          "2022-s3-q08",
+          "2024-s1-q15",
+          "2024-s1-q22",
+          "2024-s3-q13",
+          "2024-s3-q15",
+          "2025-s1-q05",
+          "2025-s1-q07",
+          "2025-s1-q15",
+          "2025-s3-q23"
+        ]
+      },
+      "items": [
+        {
+          "mistake": "Taking something else the lines name for what the word or image means: a fact of the same paragraph, the subject of the next one, the author's wider aim, or a label the case carries instead of what is done in it.",
+          "fault": "true but not what is asked",
+          "seen_in": 16,
+          "ids": [
+            "2017-s1-q11",
+            "2017-s2-q22",
+            "2017-s2-q33",
+            "2018-s1-q11",
+            "2018-s1-q33",
+            "2018-s1-q34",
+            "2018-s2-q04",
+            "2018-s2-q10",
+            "2019-s1-q12",
+            "2019-s1-q31",
+            "2019-s2-q15",
+            "2024-s1-q15",
+            "2024-s1-q22",
+            "2024-s3-q15",
+            "2025-s1-q07",
+            "2025-s3-q23"
+          ],
+          "shown_in": [
+            "example 1, choice 4"
+          ]
+        },
+        {
+          "mistake": "Turning the line round: swapping its two sides, reversing what causes what, or keeping a view the passage raises only to reject it.",
+          "fault": "twist or reversal",
+          "seen_in": 16,
+          "ids": [
+            "2018-s1-q34",
+            "2018-s2-q10",
+            "2019-s1-q12",
+            "2019-s1-q13",
+            "2019-s2-q24",
+            "2019-s2-q28",
+            "2020-s2-q02",
+            "2020-s2-q05",
+            "2020-s3-q24",
+            "2021-s2-q03",
+            "2021-s2-q19",
+            "2021-s3-q20",
+            "2022-s2-q22",
+            "2022-s3-q07",
+            "2022-s3-q08",
+            "2025-s1-q15"
+          ],
+          "shown_in": [
+            "example 2, choice 1",
+            "example 3, choice 3",
+            "the try, choice 2"
+          ]
+        },
+        {
+          "mistake": "Keeping a choice that adds what no line says: a cause, a group, a place or a claim the passage never gives.",
+          "fault": "outside the text",
+          "seen_in": 17,
+          "ids": [
+            "2017-s2-q22",
+            "2017-s2-q33",
+            "2018-s1-q06",
+            "2018-s2-q04",
+            "2018-s2-q31",
+            "2019-s1-q13",
+            "2019-s1-q30",
+            "2019-s2-q07",
+            "2019-s2-q13",
+            "2020-s3-q09",
+            "2020-s3-q24",
+            "2022-s1-q13",
+            "2022-s2-q22",
+            "2022-s3-q07",
+            "2024-s1-q15",
+            "2024-s3-q15",
+            "2025-s3-q23"
+          ],
+          "shown_in": [
+            "the try, choice 4"
+          ]
+        },
+        {
+          "mistake": "Taking the word in its everyday sense, or in another sense it really has, where the lines want a less common or older one.",
+          "fault": "true but not what is asked",
+          "seen_in": 7,
+          "ids": [
+            "2017-s1-q03",
+            "2019-s2-q13",
+            "2019-s2-q24",
+            "2019-s2-q28",
+            "2020-s1-q10",
+            "2020-s3-q09",
+            "2025-s1-q05"
+          ],
+          "shown_in": [
+            "example 1, choice 1",
+            "example 3, choice 2",
+            "the try, choice 1"
+          ]
+        },
+        {
+          "mistake": "Giving the word a sense it does not have, taken from how it looks or sounds: its root, a word it resembles, or another word of the passage it echoes.",
+          "fault": "outside the text",
+          "seen_in": 7,
+          "ids": [
+            "2019-s1-q30",
+            "2019-s1-q32",
+            "2019-s2-q28",
+            "2020-s2-q04",
+            "2024-s1-q22",
+            "2025-s1-q15",
+            "2025-s3-q23"
+          ],
+          "shown_in": []
+        },
+        {
+          "mistake": "Reading a figure as a plain statement of fact, a joke as a serious claim, or, the other way, a plain word as a figure.",
+          "fault": "outside the text",
+          "seen_in": 4,
+          "ids": [
+            "2018-s1-q06",
+            "2019-s1-q32",
+            "2022-s1-q13",
+            "2024-s3-q13"
+          ],
+          "shown_in": [
+            "example 2, choice 2"
+          ]
+        },
+        {
+          "mistake": "Keeping a choice of which one half fits the lines and the other does not.",
+          "fault": "half right",
+          "seen_in": 4,
+          "ids": [
+            "2018-s2-q31",
+            "2019-s1-q13",
+            "2019-s2-q07",
+            "2021-s2-q19"
+          ],
+          "shown_in": [
+            "example 2, choice 3"
+          ]
+        },
+        {
+          "mistake": "Taking one part of what an image or a sentence names for all of it, or leaving out a part it names.",
+          "fault": "part for the whole",
+          "seen_in": 4,
+          "ids": [
+            "2018-s1-q23",
+            "2020-s3-q24",
+            "2021-s2-q19",
+            "2024-s3-q15"
+          ],
+          "shown_in": []
+        },
+        {
+          "mistake": "Pushing the sense past what the lines allow: one case made a rule for every case, or falling short made into ruled out.",
+          "fault": "too strong",
+          "seen_in": 2,
+          "ids": [
+            "2019-s2-q28",
+            "2020-s2-q05"
+          ],
+          "shown_in": [
+            "example 1, choice 3",
+            "example 3, choice 4"
+          ]
+        },
+        {
+          "mistake": "Answering another question than the stem's: whether a phrase is true, when it asks what kind of phrase it is; or what a word means in a dictionary, when it asks what the writer means by it here.",
+          "fault": "misread question",
+          "seen_in": 2,
+          "ids": [
+            "2018-s1-q06",
+            "2022-s2-q22"
+          ],
+          "shown_in": [
+            "example 3"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "subject": "translating jokes",
+      "passage": "A translator can carry most of a text across a language border with little loss: a date stays a date, and an argument keeps its steps. Jokes are the hard cargo. A pun lives on the accident that one sound, in one language, holds two meanings at once, and that accident rarely happens twice in the same place in another tongue.\nFaced with such a line, translators divide. Some keep faith with the words. They render the pun exactly, add a footnote to explain what was funny, and so deliver the meaning safely and the laugh not at all. Others take liberties. Where the original has a joke they cannot carry, they build a new one of their own on the same spot, out of the new language's sounds, so that the reader laughs where the first readers laughed, if not at the same thing.\nPurists call the second way a betrayal, and in one sense it is: words the author chose are changed. Yet a comedy in which no one laughs has been betrayed too, only more politely. The footnote is honest; it is also where a joke goes to be explained to death.",
+      "question": "As used in the passage, translators who 'take liberties'",
+      "choices": [
+        {
+          "id": "1",
+          "text": "treat the author with too little respect, as a rude guest treats a host"
+        },
+        {
+          "id": "2",
+          "text": "render each pun exactly and explain it in a note"
+        },
+        {
+          "id": "3",
+          "text": "depart from the author's words to keep the effect"
+        },
+        {
+          "id": "4",
+          "text": "add jokes of their own wherever the new language allows one"
+        }
+      ],
+      "kept_apart": {
+        "answer": "3",
+        "steps": [
+          "Find the word or phrase, and read its whole sentence, the one before and the one after. 'Others take liberties' is a short sentence of its own. Before it: the translators who keep faith with the words, render the pun exactly and explain it in a footnote. After it: where the original has a joke they cannot carry, they build a new one on the same spot.",
+          "Cover it, and say in your own words what must stand there for the lines to say what they say, before reading a choice. The opposite of keeping faith with the words: they let the words go, and the next sentence says why, so that the reader laughs where the first readers did.",
+          "Name the clue that tells you: a contrast, a restatement, an example, a cause, or the tone of the lines; say whether the use is literal or figurative. A contrast: 'Some keep faith with the words ... Others take liberties'. Then an example, which says what the liberty is and where it is taken: a new joke on the same spot as one that cannot be carried. The phrase is a set phrase used figuratively; no freedom is literally taken from anyone. Its everyday sense, being rude or too familiar, is a sense it has, and the word 'betrayal' in the last paragraph pulls that way.",
+          "Choice 1: put it in the word's place and read the lines again. This is the everyday sense of the phrase, and 'betrayal' makes it tempting. But the lines show no rudeness to the author; they show a choice about words, made so that a comedy gets its laughs, and the writer says that keeping the words can betray the comedy too.",
+          "Choice 2: put it in the word's place and read the lines again. This is what the other group does, those who keep faith with the words. It turns the contrast round.",
+          "Choice 3: put it in the word's place and read the lines again. It is the contrast with keeping faith with the words, and the example after it: the words go, the laugh is kept. It keeps the lines saying what they say.",
+          "Choice 4: put it in the word's place and read the lines again. It fits the sentence alone, and it is near the right sense, which makes it the close one. But the next sentence says where the new joke goes: 'where the original has a joke they cannot carry', 'on the same spot'. Nothing in the lines has them add jokes wherever they like.",
+          "Take the choice that keeps the lines saying what they say. Choice 3. Choice 4 is the trap of the sentence read alone; the next sentence rules it out."
+        ],
+        "wrong": [
+          {
+            "choice": "1",
+            "why": "Being rude or too familiar is the phrase's everyday sense, and 'betrayal' pulls towards it, but the lines show a choice about words made so the comedy gets its laugh, not disrespect to the author.",
+            "fault": "true but not what is asked"
+          },
+          {
+            "choice": "2",
+            "why": "This is what the other translators do, those who keep faith with the words; the phrase is set against it. The choice turns the contrast round.",
+            "fault": "twist or reversal"
+          },
+          {
+            "choice": "4",
+            "why": "It fits the sentence alone, but the next sentence says the new joke goes only where the original has one that cannot be carried, on the same spot. No line has these translators add jokes wherever they can.",
+            "fault": "outside the text"
+          }
+        ]
+      }
+    }
+  ]
+}
