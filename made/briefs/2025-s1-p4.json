@@ -1,0 +1,161 @@
+{
+  "id": "2025-s1-p4",
+  "of": "passage",
+  "note": "0113",
+  "status": "draft",
+  "kind_of_writing": "a popular science essay that explains several ideas of one field, each with a case, and draws a hint for public policy",
+  "words": 531,
+  "paragraphs": 5,
+  "reading_weight": "middling: plain sentences, but several field terms, each glossed once, and a few figures; about eight hard words",
+  "tone": "explanatory, cautionary",
+  "features": [
+    "a run of separate ideas, each taking a paragraph or so, linked by adding words; a summary question wants the run in order, and wrong summaries reverse one idea, swell one case into a rule, or confine an idea to one field",
+    "at the end of the first paragraph, a finding of another science is carried over to a tool in everyday life: if every person dodges a risk on their own, the crowd as a whole may produce the outcome all of them wished to escape; a question asks what this must take for granted",
+    "a claim that one rare, large event makes more such events likelier, given with two brief cases; a question asks which finding would most support it, and three choices show a return to normal or no first event",
+    "a case of one sudden swing and recovery, of which only part is put down, with a hedge, to one group of newcomers; a choice drops the hedge and makes that group the sole cause",
+    "field terms each glossed in plain words once, which wrong choices reuse while saying the opposite of the gloss"
+  ],
+  "questions": [
+    {
+      "parent": "2025-s1-q20",
+      "kind": "inference",
+      "skills": [
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ],
+      "steps": [
+        "Note the stem asks for the one not supported.",
+        "Test the choice with the strongest words first against the place it draws on.",
+        "The text hedges that claim and gives it as one part only: that choice is the exception."
+      ],
+      "form": "four choices, each a long sentence or two of inference; the stem asks for the exception",
+      "asks": "which of four inferences the text does not support",
+      "right_answer": "the one that drops the text's hedge and makes one partial cause the sole and overriding one",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "joins ideas from two paragraphs, which can look like a stretch, but each part is borne out",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "uses a term the text coins and seems too exact, but says what the text says of it",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "adds a practical upshot the text does not name, so it looks unsupported; it follows plainly from the text",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s1-q21",
+      "kind": "main-idea",
+      "skills": [
+        "S-judge-summary",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ],
+      "steps": [
+        "List the moves of the text in order.",
+        "Pick the one choice that carries them all, in that order."
+      ],
+      "form": "four choices, each a summary of two or three sentences",
+      "asks": "the option that best sums up the text",
+      "right_answer": "carries the whole run of ideas in order, with the one case the text gives for it",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "names a contrast the text draws, then takes the side the text rejects and builds a policy on it",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "draws on one hedged case and turns it into a rule that always holds",
+          "fault": "too strong"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "uses the text's own term and its closing case, but shuts the idea inside that one field when the text carries it wider",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s1-q22",
+      "kind": "strengthen-weaken",
+      "skills": [
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-argument-support"
+      ],
+      "steps": [
+        "Say the claim: after a first large event, more become likelier.",
+        "Say what would back it: large events bunching after the first.",
+        "Pick the finding that shows that."
+      ],
+      "form": "four choices, each a long sentence reporting a finding",
+      "asks": "which finding would most support one claim the text makes",
+      "right_answer": "a finding of large events bunched together for a while after a first one, far beyond the usual rate",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "set in a field the text uses, so it feels on topic, but it shows things back to normal after the first event: it weakens",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "mentions a kind of extreme event, but has no first event and no later ones, and leans the other way on the shape of the data",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "uses one of the text's own cases, but reports the opposite of what the text says follows",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s1-q23",
+      "kind": "assumption",
+      "skills": [
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-argument-support"
+      ],
+      "steps": [
+        "Lay out the chain: the tool informs each person, each avoids a risk, together they make it.",
+        "Find the link it leaves unsaid: people respond to what they see and to one another, so small moves add up.",
+        "Pick the choice that states that link."
+      ],
+      "form": "four choices, each two sentences or one long one",
+      "asks": "which assumption a warning in the text most needs",
+      "right_answer": "states the unsaid link: each person's moves respond to signals and to others, so the many small changes add up to a pattern no one wanted",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "uses the text's concerns, but if it held, the warning would fall; it undercuts rather than supports",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "seems needed because the tool runs on data, but the warning works whatever the data's quality",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "speaks of people depending on one another, in the text's spirit, but says that this does not matter, the reverse of what is needed",
+          "fault": "twist or reversal"
+        }
+      ]
+    }
+  ]
+}

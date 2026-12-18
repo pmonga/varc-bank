@@ -1,0 +1,169 @@
+{
+  "id": "2025-s1-p3",
+  "of": "passage",
+  "note": "0113",
+  "status": "draft",
+  "kind_of_writing": "an argued essay on an art form, from the middle of the last century, answering doubts about a new way of making that art",
+  "words": 486,
+  "paragraphs": 4,
+  "reading_weight": "fairly dense: long sentences with asides and cuts, two cited authorities, a list of field terms, a borrowed foreign phrase; about twelve hard words",
+  "tone": "persuasive and patient, a little dismissive of one objection",
+  "features": [
+    "the opening sets out two doubts people raise about the new way of making the art; the rest of the text answers the first, then, in the last paragraph, the second: the aim is a defence, though one contrast fills much of the first paragraph",
+    "in the first paragraph, an older idea of the art as feeling sent from maker to audience is set against a newer, cooler definition from a cited authority; accepting the newer one is said to bring the audience closer to the new work",
+    "in the second paragraph, a barrier that still remains: new terms stand in for the old ones; the paragraph ends by saying the barrier goes once the new methods are understood, which ties it back to the first doubt",
+    "in the third paragraph, a foreign phrase set against reusing old patterns; its sense, belonging to the medium alone, is fixed by that contrast and by the praise in the same sentence",
+    "a question asks which role the cited definition does not play; three roles are each borne out by the first paragraph, one is never given"
+  ],
+  "questions": [
+    {
+      "parent": "2025-s1-q12",
+      "kind": "main-idea",
+      "skills": [
+        "S-map-argument",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ],
+      "steps": [
+        "Note the two doubts set out at the start.",
+        "See that the middle answers the first and the end answers the second.",
+        "So the aim is to defend the new work from them.",
+        "Pick the choice that says so."
+      ],
+      "form": "four choices, each completing the stem in a short phrase",
+      "asks": "what the writer aims at across the whole text",
+      "right_answer": "to answer the common charges against the new way of making the art",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "a contrast that fills much of the first paragraph, taken for the aim when it only serves the defence",
+          "fault": "part for the whole"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "the text is about the new work, so setting it apart seems right; but the text brings it in under the art, not apart from it",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "a figure praised in one paragraph, made the one defended, and the cited authorities made his opponents when they support the writer",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s1-q13",
+      "kind": "purpose-of-part",
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-paragraph-roles"
+      ],
+      "steps": [
+        "Read the end of the first paragraph: the newer idea brings the audience closer.",
+        "Read the second paragraph: a barrier still remains, and it goes once the methods are understood.",
+        "So the barrier may stand between the audience and taking the work as art, for a time.",
+        "Pick the choice that says that."
+      ],
+      "form": "four choices, each a sentence giving a relation",
+      "asks": "how a problem named in the second paragraph stands to the doubts set out at the start",
+      "right_answer": "the barrier of new terms bears on the first doubt: for a time it blocks the audience, and understanding removes it",
+      "traps": [
+        {
+          "parent_choice": "2",
+          "trap": "repeats the paragraph's own idea of new terms, then makes the barrier final when the text says it lifts",
+          "fault": "too strong"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the other doubt is answered elsewhere, so the parts seem separate; the turn word at the head of the paragraph ties them",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "does link the two, as asked, but on a claim about the art being hard that the text never makes",
+          "fault": "outside the text"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s1-q14",
+      "kind": "purpose-of-part",
+      "skills": [
+        "S-map-argument",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ],
+      "steps": [
+        "See what the cited definition stands for: the newer view, against the older one.",
+        "Tick off what it does: answers the older view, changes what the art is taken to carry, lets the new work in.",
+        "The role left over is the one it does not play."
+      ],
+      "form": "four choices, each a short phrase naming a role; the stem asks for the exception",
+      "asks": "which of four roles the mention of a cited definition does not play",
+      "right_answer": "a sorting test the definition never offers; the text gives no rule for telling what counts and what does not",
+      "traps": [
+        {
+          "parent_choice": "2",
+          "trap": "its strong verb seems more than the text says, so a strict reader strikes the wrong one; the definition is set against the older view and widens it",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "its verb sounds like a fault rather than a role, but moving the art from feeling to form does change what it is taken to carry",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "the text speaks of coming closer, not of classing, so a strict reader strikes it; but drawing the audience in answers the first doubt",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s1-q15",
+      "kind": "meaning-in-context",
+      "skills": [
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ],
+      "steps": [
+        "Find the phrase in the third paragraph and see what it is set against: reusing old patterns.",
+        "Take the sense that makes the forms the medium's own.",
+        "Pick that word."
+      ],
+      "form": "four choices, each a single word",
+      "asks": "what a borrowed foreign phrase suggests where it stands",
+      "right_answer": "a word for what belongs to one thing alone",
+      "traps": [
+        {
+          "parent_choice": "2",
+          "trap": "looks like part of the phrase, so it seems to translate it, but it means the reverse",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "leans on a common prejudice about the medium rather than the sentence, which praises these very forms",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "new forms might seem hard to put into words, but the text names their terms in the paragraph before",
+          "fault": "outside the text"
+        }
+      ]
+    }
+  ]
+}
