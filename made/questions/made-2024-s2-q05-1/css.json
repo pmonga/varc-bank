@@ -1,0 +1,42 @@
+{
+  "asks": "the summary that best keeps the essence of a short text",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "a city board's four-tool model against mosquitoes; still water struck first; routine checks; hired door-to-door checkers in many wards"
+  },
+  "entry_point": "the opener's four-tool model, and 'is always struck first'",
+  "ways": [
+    "The model, the first target, the routine and the checkers"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "it names the checkers, two of their methods and the frogs, all of which the paragraph names",
+      "parent_choice": "1",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it keeps the paragraph's own aim, to weaken and scatter the swarms, beside the checkers",
+      "parent_choice": "2",
+      "fault": "too strong"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "it names the model, the routine checks and the hired checkers, all as the paragraph has them",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near: it keeps the model, the routine and the checkers, and moves only the time"
+    }
+  }
+}
