@@ -8,6 +8,14 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 07:50 IST. The three learning notes of `M-stated-detail` are in, all "draft" (note 0092, merged and checked). Ready for your look; the agent goes on meanwhile.** All checks pass (306 tests, up 24).
+  - `study/notes/`: `S-locate-and-read` (rewritten to your four changes; the 0089 slip mended), `S-untangle-stem` and the habit `S-eliminate` (both new). Each: the idea, what to know, three examples, the usual mistakes, a try. 12 passages of our own, 170 to 203 words, each on its own subject, none a past paper's subject.
+  - **I answered all 12 blind first, from the sheet only: I agree with every answer.** The right choice is never the longest (my count by words). No answer place used twice in a note. The third example of each is CAT-like prose with one close wrong choice.
+  - The usual mistakes come from the questions the rule names (13, 8 and 15); I re-derived the ids by code: the same. No eight words in a row of any past passage or question in `study/`.
+  - The check by code now holds your four changes (status, longest choice, answer places, each mistake pointing only to a choice of its fault, the habit naming all six faults).
+  - One thing to know: in `S-untangle-stem`, most wrong choices are marked "true but not what is asked". Under a turned stem that is the honest fault; the note says so.
+  - Next: 0093, a fresh session answering the 12 blind (running now). "Validated" only if all agree and it is sure.
+
 - **18 Dec 2026, 07:25 IST. The lists are written as you decided them (note 0091, merged and checked).** All checks pass (282 tests, up 3).
   - 13 kinds, 15 skills (one, `S-eliminate`, a habit under its own heading, same id), 13 knowledge entries, 9 modules. No id is missing or unused.
   - One record changed: 2025 slot 3 q10, its knowledge id only. Its answer, "not sure", status and key are as they were.

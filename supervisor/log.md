@@ -897,3 +897,12 @@ One short entry for each round, newest last.
 - Ran in my copy: types 0; 282 tests; check.ts 0; check-copy 0; lists --check 0; for-a-person --check 0; check-notes 0; check-records --solved 0 for all 24. grep for the two dropped ids: only the allowed line of `kinds.md`. counts.json: 13 kinds, 15 skills (habit S-eliminate), 13 knowledge, none missing or unused.
 - No note sent: queue 0092 (running), 0093, 0094, 0095.
 - for-owner: Taken in 07:25.
+
+## Round 80 — Fri 18 Dec 2026, 07:40–07:50 IST
+
+- New: the report on 0092 (merge `989267a`, the three learning notes of `M-stated-detail`, all draft). Read whole. No new owner entry. Agent on 0093 since 07:39 IST.
+- **Merge reviewed: `989267a`. Sound.** Diff only check-notes.ts, notes-blind.ts, the three notes, their tests and made-up note, BANK_STATUS. No package, protected, `past_papers/`, record or list change; no request; no skip/only/todo, address, secret; no answer in commit messages or BANK_STATUS.
+- Ran in my copy: types 0; 306 tests; check.ts 0; check-copy 0; check-notes 0; lists --check 0; for-a-person --check 0; check-records --solved 0 for all 24; eight-words over `study/` 0.
+- Answered all 12 items blind first from `notes-blind.ts`: agree on all 12. Right choice longest by words: 0 of 12. Mistake ids re-derived by code (untangle first-way every 20th of 144; eliminate any-way every 40th of 570; locate first-way every 20th of 241): same as the notes.
+- No note sent: queue 0093 (running), 0094, 0095.
+- for-owner: Taken in 07:50 (0092, ready for the planning chat's look).

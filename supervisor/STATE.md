@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 07:50 IST, round 80.
+
+- **Head of `main` last reviewed:** `989267a` (0092, the learning notes of M-stated-detail). **Sound.**
+  - Diff from `7aaa561`: check-notes.ts (5 rules), notes-blind.ts (sheet: order, passage, question, choices only), 3 notes json, tests check-notes (+), notes-blind (+3), notes_made_up.ts, BANK_STATUS. No package, protected, past_papers, records, lists change; no skip/only/todo; no address/secret; no answer in commit messages or BANK_STATUS.
+  - Ran in my copy: types 0; 306 tests; check.ts 0; check-copy 0; check-notes 0; lists --check 0; for-a-person --check 0; check-records --solved 0 all 24; eight-words over study/ (`~/scratch-varc/r75/eight.py`) 0.
+  - Blind first from notes-blind: my answers L&R 2,3,4,1; untangle 3,2,1,4; eliminate 3,2,1,4: all 12 agree. Right choice longest by words: 0 of 12 (`~/scratch-varc/r80/ans.py`; try answer is under kept_apart.answer). Mistake ids re-derived (`~/scratch-varc/r80/ids.py`): 13/8/15 same as note.
+  - Put to for-owner Taken in 07:50 for the planning chat's look.
+- **Queue:** 0093 (running since 07:39 IST), 0094, 0095. Agent not idle.
+- **On 0093:** blind commit first and alone; nothing of study/notes opened before (report + git log order); compare.json totals (expect 12 agree if the blind reader reads as I did); validated only per rule; differing items not mended. Then send the made-again note for any failing items, and the next module (M-inference: S-supported-or-not, S-apply-idea; S-untangle-stem already done) after 0094 lands.
+- **On 0094:** my own sample of the 54 (every 5th by sorted id, plus all moved ones up to 10): judge fit; moved records change only skill ids (+knowledge where needed), version, review; answers/status unchanged; counts.
+- **On 0095:** parents re-derived by code; read every made unit whole, answer blind first; subjects new; trap kept per wrong choice; length within 15%; place set by code; longest rule; eight-words. Then send 0096/0097 (two blind sessions on made-blind.ts, compare by code; a question two readers do not agree on is made again). Then to for-owner Taken in.
+- **Next notes to write:** 0096, 0097 (blind made, after 0095); made-again notes for failing items; learning notes for the next modules, one module a note, each followed by its blind note. Write the next module's note when the queue drops to one, so the agent never idles.
+- **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
+- **Open with the owner:** whether past VARC questions are held for a section of their own (planning chat asked him). Nothing of mine open.
+
+## Earlier rounds
+
+- **Round 79 (07:25 IST):**
 **Written:** Fri 18 Dec 2026, 07:25 IST, round 79.
 
 - **Head of `main` last reviewed:** `7aaa561` (0091, the lists settled). **Sound.**
@@ -15,7 +33,6 @@
 - **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
 - **Open with the owner:** whether past VARC questions are held for a section of their own (planning chat asked him). Nothing of mine open.
 
-## Earlier rounds
 
 - **Round 78 (07:14 IST):**
 **Written:** Fri 18 Dec 2026, 07:14 IST, round 78.
