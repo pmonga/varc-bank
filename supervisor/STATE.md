@@ -1,5 +1,20 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 21:57 IST, round 169.
+
+- **Head of `main` last reviewed:** `6ce5187` (0214 merge). Report 0214 read whole. **Sound.**
+  - Diff `cf1bda8..6ce5187`: old draft `made-2025-s2-q24-2` out (4 files), new `made-2025-s2-q24-3` in (4 files), BANK_STATUS 1 line. No code, test, package, protected, brief, other unit or past_papers change; no secret; no skip/only/todo.
+  - Solved q24-3 myself from `question.json` before the solution: my order matches `right_order`. One order only; one join leans on a pointing phrase and is also earned by sense (the turn against the sand story); the other two by sense (claim to process; materials named then each given its part). Every other order has a mark. Facts as I know them true (pearl seldom from sand; aragonite + conchiolin, brick and mortar, far tougher). Not made up; nature, no real story.
+  - Ran (main 6ce5187, load ~3, agent on 0215): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files.
+  - Agent's own slip (read the 0213 line of BANK_STATUS for format): harmless; noted, no note.
+- **Queue:** 0215 (running), 0216, 0217, 0218 (sent this round: fact list of q24-3, copy of 0203 for one unit).
+- **On 0215, 0216, 0217:** as rounds 165, 167, 168 below.
+- **On 0218:** only q24-3's `facts` (+ text only where rule 5 allows) + BANK_STATUS; check-made no longer lists q24-3 as without a list; no make-again (or a note to make it again).
+- **Next notes to write:** fact list of set 2024-s2-p1-1 (after 0216); fact lists of the 7 standalones (after 0217); blinds 24 and 25 on the draft sheet (p3-2 with q16-3, q24-3, and the 2024-s2 units); then validate, take out old made-2025-s2-q24-1. `docs/For_the_reader.md` note (entry 10; not urgent). Learning notes for skills with none (entry 10.3). Count by kind and skill under "Taken in" (entry 12). Small mends as round 113; brief 2025-s2-q21 step count small; mountain years (`made-2025-s3-p4-1`).
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 21:50 IST, round 168.
 
 - **Head of `main` last reviewed:** `cf1bda8` (0213 merge). Report 0213 read whole. **Sound.**
