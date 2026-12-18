@@ -1,0 +1,50 @@
+{
+  "id": "2025-s1-q11",
+  "of": "question",
+  "note": "0099",
+  "status": "draft",
+  "kind": "place-sentence",
+  "sentences": 8,
+  "words": 142,
+  "joins": [
+    "the given sentence: a short quoted line making a general claim about how a group works",
+    "a general line about the group's way of working, followed by a gap and then a worked example of it",
+    "the right gap lies between that general line and its example: a general claim, then its instance",
+    "the other gaps: one after the example and a line of praise for it, before the paragraph turns to another matter; one inside the run on that matter; one before a last turn to a new point",
+    "the choices list the gaps out of their order"
+  ],
+  "skills": [
+    "S-place-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-paragraph-roles",
+    "K-reference-words"
+  ],
+  "steps": [
+    "Read the given sentence: a general claim about how the group works.",
+    "Find the general line it spells out and the example that follows.",
+    "The gap between them fits.",
+    "Find the choice that names that gap."
+  ],
+  "form": "four choices, each naming a gap",
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "right_answer": "the gap between the general line and its worked example",
+  "traps": [
+    {
+      "parent_choice": "2",
+      "trap": "a quote could seem to round off the paragraph before its last turn, but nothing there ties to a line on how the group works",
+      "fault": "no tie to the lines around it"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the praise of the method just before this gap seems to invite a quote, but the quote would only repeat what is shown",
+      "fault": "repeats what is already shown"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "a quote could seem to lead into the next matter, but it breaks the run on that matter",
+      "fault": "breaks a run on another point"
+    }
+  ]
+}
