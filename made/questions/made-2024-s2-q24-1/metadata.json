@@ -22,5 +22,31 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0222",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Embers left burning in a forest can start a fire, and leaving them so is wrong.",
+        "mark": "true",
+        "why": "Campfires not put out are a known cause of forest fires; that it is wrong to leave them is a judgment all fire services and park rules make. Said in the odd sentence, which is text and is listed as text.",
+        "done": "kept"
+      },
+      {
+        "claim": "Neither dry weather alone nor piled-up fuel alone makes a great forest fire; it takes them together, with a spark.",
+        "mark": "true",
+        "why": "Fire science holds that a fire's size turns on fuel, weather and the lie of the land together, and needs a start; no careful student puts it down to one of them alone. The country, its foresters, its listeners and their unease are a pictured case, said plainly to be imagined, and are not listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "Quenching every small fire for many years can let fuel pile up, so that the fires that do come are greater.",
+        "mark": "true",
+        "why": "A finding of fire ecology, well established: small fires clear the undergrowth, and where all are put out the fuel builds, and later fires burn hotter and wider. The text gives it as a claim that great fires 'owe much' to this, not all, which it is right to do.",
+        "done": "kept"
+      }
+    ]
+  }
 }
