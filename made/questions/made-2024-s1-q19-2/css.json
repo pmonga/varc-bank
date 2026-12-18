@@ -19,13 +19,13 @@
       "fault": "twist or reversal"
     },
     {
-      "choice": "1",
+      "choice": "3",
       "why_tempting": "it holds the paragraph's seeming natural, its reach and habit, and the hiding at the end",
       "parent_choice": "2",
-      "fault": "outside the text"
+      "fault": "twist or reversal"
     },
     {
-      "choice": "4",
+      "choice": "1",
       "why_tempting": "it holds the near-universal reach and a hiding",
       "parent_choice": "4",
       "fault": "twist or reversal"
@@ -35,7 +35,7 @@
     "steps": 3,
     "reading_needed": "the whole paragraph",
     "best_wrong": {
-      "choice": "1",
+      "choice": "3",
       "closeness": "near: it keeps the seeming and the hiding"
     }
   }

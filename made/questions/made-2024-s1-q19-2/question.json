@@ -1,11 +1,11 @@
 {
-  "id": "made-2024-s1-q19-1",
+  "id": "made-2024-s1-q19-2",
   "answer_form": "choice",
   "text": "Read the paragraph, then pick the summary of it that keeps its essence best.\nGranted, some systems of measure are so widespread, and learned so early, that they present themselves not as contrivances but as features of the world. The metric system, in use in nearly every country, offers a case of near-universal reach; yet even it bears the stamp of a single culture, having been devised in France in the 1790s. This is not to say that nothing made such systems; it is to say that they have been made to seem natural. What their working displays is the depth of a habit and the breadth of its reach, not, as it appears to display, a fit between the unit and the world. They yield recognitions that feel natural. This conceals the making at work in them: a quiet effect (call it laundering).",
   "choices": [
     {
       "id": "1",
-      "text": "Some systems of measure are natural, while others only seem so through their reach and habit, a seeming kept up to hide whose interests they serve."
+      "text": "The metric system and others like it reached nearly every country because they come from nature, a source that long habit has hidden from view."
     },
     {
       "id": "2",
@@ -13,11 +13,11 @@
     },
     {
       "id": "3",
-      "text": "Systems of measure are made, but some, through wide reach and early learning, have come to seem natural, and that hides their making."
+      "text": "Some systems of measure are natural, while others only seem so through their reach and habit, a seeming that hides the making of those others."
     },
     {
       "id": "4",
-      "text": "The metric system and others like it reached nearly every country because they come from nature, a source that long habit has hidden from view."
+      "text": "Systems of measure are made, but some, through wide reach and early learning, have come to seem natural, and that hides their making."
     }
   ],
   "sentences": [],

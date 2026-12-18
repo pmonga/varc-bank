@@ -1,5 +1,5 @@
 {
-  "answer": "3",
+  "answer": "4",
   "ways": [
     {
       "name": "Made, made to seem natural, and hidden",
@@ -24,11 +24,11 @@
       "why_wrong": "the paragraph speaks of some systems, not every one, and it makes wide reach and early learning the cause of seeming natural and of the hidden making, not their result"
     },
     {
-      "choice": "1",
-      "why_wrong": "the paragraph says every such system is made, so none is truly natural; and it gives the hiding no aim, still less one of serving someone's interests"
+      "choice": "3",
+      "why_wrong": "the paragraph says every such system is made, so none is truly natural; only their seeming natural comes from reach and early learning"
     },
     {
-      "choice": "4",
+      "choice": "1",
       "why_wrong": "the paragraph denies that such systems come from nature: they are made, and only made to seem natural"
     }
   ],
