@@ -1,5 +1,21 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 22:32 IST, round 173.
+
+- **Head of `main` last reviewed:** `1f90c56` (0217 merge). Report 0217 read whole. **Sound.**
+  - Diff `45fb07f..1f90c56`: 7 unit folders (made-2024-s2-q05-1, q15-1, q16-1, q17-1, q22-1, q23-1, q24-1; 4 files each) + BANK_STATUS 1 line. No code, test, package, protected, brief or past_papers change; no secret; no skip/only/todo.
+  - Answered all 7 from question.json before the solutions: **7/7 agree.** Right longest in none of the 3 summaries (my count by words). q24: 1 pointer-only join ("In spite of this"), others by sense; not a chain. q17 near gap fails on a mark (dry summer/drained basin named only later). Invented bodies said invented in each text (q23's institute said imaginary).
+  - Subjects against bars: all clear. Moves kept, cast other (entry 13): q16 (a spread that began earlier among equals, later age built on old paths) keeps the parent's moves closest, but on puppet shows in a hill country: passes; watch it in the blinds.
+  - q24 maker only "fairly sure" (odd sentence could tempt as a closing moral). The blinds decide; both must be sure.
+  - Ran (main 1f90c56, load ~4, agent on 0218): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (37 active, 0 validated, 10 draft).
+- **Queue:** 0218 (running), 0219, 0220, 0221, 0222 (sent this round: fact lists of the 7 standalones, copy of 0204).
+- **On 0218 to 0221:** as rounds 169 to 171 below.
+- **On 0222:** only the 7 units' `facts` (+ text only where rule 6 allows) + BANK_STATUS; check-made no longer lists any of the 7 as without a list; q23's invented institute and quotation `made_up` (text says imaginary); real claims to judge: mosquito eggs in still water, fish eat larvae, drained ponds lose frogs, swirling water grinds stone, weather/fuel alone not a great fire, speaking aloud helps track a task.
+- **Next notes to write:** fact list of p3-3 (after 0221); blinds 24 and 25 on the draft sheet (p1-1, the 7 standalones, q24-3, p3-3 when made, with its fact lists in) barring the mailbox; then validate, take out old made-2025-s2-q24-1. **The 4 failed live sets** (2025 s1 p3, s2 p1, s2 p4, s3 p3): each brief loosened to moves (as 0220), then made again (as 0221), old out only when new is validated. `docs/For_the_reader.md` note (entry 10; not urgent). Learning notes for skills with none (entry 10.3). Small mends as round 113; brief 2025-s2-q21 step count small; mountain years (`made-2025-s3-p4-1`). Then CAT 2024 slot 3 briefs (go on with 2024, entry 13).
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 22:21 IST, round 172.
 
 - **Head of `main` last reviewed:** `45fb07f` (0216 merge). Report 0216 now read whole. **Sound.** Merge was reviewed in round 171 (below).

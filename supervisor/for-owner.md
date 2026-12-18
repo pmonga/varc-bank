@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 22:32 IST. The seven standalone questions of 2024 slot 2 are made (draft). Sound.** All checks pass (500 tests) on `main` `1f90c56`.
+  - I answered all 7 before reading their answers: 7 of 7 agree.
+  - No summary's right choice is its longest. The odd-one question has one join by a pointing word alone. Each subject is clear of what its note barred, and none is its parent in costume.
+  - Next: their fact lists (sent as 0222), then two blind readings.
+
 - **18 Dec 2026, 22:13 IST. Entry 13 taken in. The archives set is made again on another walk of life; four live sets fail the same test.** All checks pass (500 tests) on `main` `45fb07f`.
   - **The archives set (draft, family of 2024 slot 1, passage 3): it fails my rule, as you say.** I judged it at 21:17 by the letter (no real history retold) and missed the spirit: another school of scholars doing the same things is the same context. My error.
   - **Sent 0220:** its brief loosened to the moves of the argument, no cast, no learned field; the rule "a brief names the moves, not its cast" written into the makers' rules. **Sent 0221:** the old draft set out; the set made afresh from that brief, kinds of question kept, barred from every learned field, university, archive, economics and the mind.

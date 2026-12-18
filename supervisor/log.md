@@ -1858,3 +1858,13 @@ One short entry for each round, newest last.
 - Ran nothing new (main unchanged since round 171).
 - Decided: nothing.
 - Sent: nothing. Queue: 0217 (running), 0218, 0219, 0220, 0221.
+
+## Round 173 — Fri 18 Dec 2026, 22:30–22:33 IST
+
+- New: report 0217; merge `1f90c56`. Agent on 0218. No new owner entry (newest is 13).
+- **Merge reviewed: `1f90c56` (0217). Sound.** Only the 7 new standalone units + BANK_STATUS line; nothing else touched; no secret; no skip/only/todo.
+- Sample: all 7 (the whole batch), each answered by me from question.json before its solution: 7/7 agree. Right longest in 0 of 3 summaries; q24 1 pointer-only join; q17 near gap ruled out by a mark; subjects clear of their bars; q16 keeps the parent's moves on another walk of life: passes entry 13.
+- Ran on 1f90c56: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0 files (37 active, 10 draft).
+- Decided: nothing.
+- Sent 0222 (fact lists of the 7 standalones of 2024 slot 2; copy of 0204).
+- Queue: 0218 (running), 0219, 0220, 0221, 0222.
