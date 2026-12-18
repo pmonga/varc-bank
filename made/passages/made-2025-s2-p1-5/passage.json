@@ -58,5 +58,223 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0132",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "The ghost plant is also called Indian pipe.",
+        "mark": "true",
+        "why": "Both are common names of the same white woodland plant (Monotropa uniflora).",
+        "done": "kept"
+      },
+      {
+        "claim": "It can be found in shady woods of beech or oak in summer.",
+        "mark": "true",
+        "why": "It grows in moist, shaded woods, often under beech, oak or pine, and comes up and flowers in summer.",
+        "done": "kept"
+      },
+      {
+        "claim": "It stands a few inches high, coming up through the fallen leaves.",
+        "mark": "true",
+        "why": "Its stems are some 10 to 30 cm tall and rise through the leaf litter.",
+        "done": "kept"
+      },
+      {
+        "claim": "It is waxy white from stem to flower, with no green.",
+        "mark": "true",
+        "why": "The whole plant is white or near white, sometimes tinged pink, and has no green.",
+        "done": "kept"
+      },
+      {
+        "claim": "Its flower nods.",
+        "mark": "true",
+        "why": "Each stem bears one flower that hangs down while in bloom and turns upright later.",
+        "done": "kept"
+      },
+      {
+        "claim": "It can grow in very deep shade.",
+        "mark": "true",
+        "why": "Not needing light to feed, it grows in shade where green plants fail.",
+        "done": "kept"
+      },
+      {
+        "claim": "Botanists keep coming back to study it.",
+        "mark": "true",
+        "why": "It is a well-known, much-studied example of a plant that feeds without light.",
+        "done": "kept"
+      },
+      {
+        "claim": "The first rule of a plant is to make its own food from sunlight.",
+        "mark": "true",
+        "why": "Making food by photosynthesis is what nearly all plants do; read as the plain rule the line gives it as.",
+        "done": "kept"
+      },
+      {
+        "claim": "It has no chlorophyll.",
+        "mark": "true",
+        "why": "It lacks the green pigment; this is why it is white. (Also a choice line of q01.)",
+        "done": "kept"
+      },
+      {
+        "claim": "Chlorophyll is the pigment that catches light.",
+        "mark": "true",
+        "why": "Chlorophyll absorbs the light used in photosynthesis.",
+        "done": "kept"
+      },
+      {
+        "claim": "So it cannot make its own food.",
+        "mark": "true",
+        "why": "Without chlorophyll it cannot photosynthesise and must get its food elsewhere.",
+        "done": "kept"
+      },
+      {
+        "claim": "Its roots are wrapped in a sheath of fungus.",
+        "mark": "true",
+        "why": "Its roots form a clump covered by a fungal mantle. (Also a choice line of q01.)",
+        "done": "kept"
+      },
+      {
+        "claim": "That fungus is also joined to the roots of nearby trees.",
+        "mark": "true",
+        "why": "Its fungi are ones that form partnerships with tree roots (ectomycorrhizae).",
+        "done": "kept"
+      },
+      {
+        "claim": "The trees give the fungus sugar for the water and minerals it gathers from the soil.",
+        "mark": "true",
+        "why": "This is the usual exchange of a tree with its root fungus.",
+        "done": "kept"
+      },
+      {
+        "claim": "The ghost plant takes a share of that food, living on the trees through the fungus.",
+        "mark": "true",
+        "why": "Its carbon has been shown to come from the trees by way of the shared fungus.",
+        "done": "kept"
+      },
+      {
+        "claim": "Ecologists call this way of feeding mycoheterotrophy.",
+        "mark": "true",
+        "why": "It is the field's term for a plant that gets its food from fungi.",
+        "done": "kept"
+      },
+      {
+        "claim": "It gives nothing back for what it takes (the line's word: theft).",
+        "mark": "true",
+        "why": "It is usually described as cheating the fungus; no return to it is known. Read as the joke it is.",
+        "done": "kept"
+      },
+      {
+        "claim": "Other fungi, with bacteria, rot the forest floor's fallen leaves and dead wood back into soil, in the damp litter.",
+        "mark": "true",
+        "why": "Decomposing fungi and bacteria break down leaf litter and wood; damp litter is where most of it happens.",
+        "done": "kept"
+      },
+      {
+        "claim": "The ghost plant grows in damp leaf litter.",
+        "mark": "true",
+        "why": "It grows in moist humus-rich litter on the forest floor.",
+        "done": "kept"
+      },
+      {
+        "claim": "The usual answer for its loss of green: little light reaches a dense wood's floor, and leaves are costly to build and keep.",
+        "mark": "true",
+        "why": "This is the usual account of why such plants gave up photosynthesis; given as the usual answer, not as settled.",
+        "done": "kept"
+      },
+      {
+        "claim": "Under a closed canopy few green plants can thrive.",
+        "mark": "true",
+        "why": "The floor under a dense canopy is dark and sparsely grown. (Also a choice line of q01.)",
+        "done": "kept"
+      },
+      {
+        "claim": "The ghost plant comes from ancestors that had green leaves.",
+        "mark": "true",
+        "why": "Plants that feed through fungi evolved from green, leafy ancestors; the line that it stopped paying for leaves says so.",
+        "done": "kept"
+      },
+      {
+        "claim": "What it saves may go into its flower, seeds and growth in deep shade.",
+        "mark": "true",
+        "why": "A likely account, given as such; it does flower in deep shade.",
+        "done": "kept"
+      },
+      {
+        "claim": "Its seeds are as fine as dust.",
+        "mark": "true",
+        "why": "Its seeds are tiny and dust-like, as in its near relatives.",
+        "done": "kept"
+      },
+      {
+        "claim": "Its stem bears small pale scales where leaves would be.",
+        "mark": "true",
+        "why": "Its stem has small scale-like leaves along it.",
+        "done": "kept"
+      },
+      {
+        "claim": "The scales seem to do little for the plant.",
+        "mark": "true",
+        "why": "They make no food; said with 'seem', which is fair.",
+        "done": "kept"
+      },
+      {
+        "claim": "The ghost plant belongs to the heath family.",
+        "mark": "true",
+        "why": "It is now placed in the heath family (Ericaceae), in a group of its own once kept as a family apart.",
+        "done": "kept"
+      },
+      {
+        "claim": "Blueberries and rhododendrons belong to the heath family.",
+        "mark": "true",
+        "why": "Both are in Ericaceae.",
+        "done": "kept"
+      },
+      {
+        "claim": "A shoot is built unit by unit, and each unit begins with a leaf.",
+        "mark": "true",
+        "why": "A plant's shoot is made of repeated units (node, leaf, stem piece), each started at the tip by a leaf; said here of the heath family, where it holds as in seed plants at large.",
+        "done": "kept"
+      },
+      {
+        "claim": "Its scales are leaves whose growth was stopped, not their start; the build of its shoots may be why it still bears them.",
+        "mark": "true",
+        "why": "The scales are reduced leaves, so their start was kept and their growth cut; the build of the shoot is given as a likely reason ('may lie'), and is a fair one.",
+        "done": "kept"
+      },
+      {
+        "claim": "Pale scaly cousins and green leafy relatives of the ghost plant exist.",
+        "mark": "true",
+        "why": "Other members of its group are pale and scaly, and green leafy members of the heath family are near it. The cross itself is supposed, not claimed.",
+        "done": "kept"
+      },
+      {
+        "claim": "Grandchildren of a cross that show one trait without the other show that the two are inherited apart, and either could have come first.",
+        "mark": "true",
+        "why": "Plain inheritance: traits that come apart in the second generation are not one change. Read in the passage's plain sense of 'linked' (going as one), not the narrow sense of genes near each other.",
+        "done": "kept"
+      },
+      {
+        "claim": "Once picked, it soon turns black.",
+        "mark": "true",
+        "why": "It blackens quickly when picked or dried, and as it ages.",
+        "done": "kept"
+      },
+      {
+        "claim": "A bitter compound can guard a plant against grazing deer.",
+        "mark": "true",
+        "why": "Many plants keep bitter compounds that put grazers off; given as a first guess.",
+        "done": "kept"
+      },
+      {
+        "claim": "Its soft stems stand for weeks in the damp litter, among the things that rot it.",
+        "mark": "true",
+        "why": "Its stems last some weeks above the litter, their base in it, where rot works; a guard against rot is a fair likely use in the supposed case.",
+        "done": "kept"
+      }
+    ]
+  }
 }
