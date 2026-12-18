@@ -51,5 +51,125 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0128",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "Tolstoy held that art hands on a feeling the maker has lived to those who meet the work.",
+        "mark": "true",
+        "why": "the core of his book on what art is, late in the 1890s; widely taught",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "Tolstoy named that handing on an infection.",
+        "mark": "true",
+        "why": "his own word for it, in that book, as it is usually rendered in English",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "Naum Gabo put out a manifesto in 1920.",
+        "mark": "true",
+        "why": "the Realistic Manifesto, Moscow, 1920, signed with his brother",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "That manifesto put space and movement forward as what sculpture is built of.",
+        "mark": "true",
+        "why": "it affirms space, and kinetic rhythm as a new element, against static form",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "That manifesto renounced solid mass as a necessary element of sculpture.",
+        "mark": "true",
+        "why": "it says in so many words that mass is given up as a sculptural element",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "Welded metal sculpture is built by joining parts; it is neither carved nor modelled.",
+        "mark": "true",
+        "why": "welding joins pieces; carving cuts away and modelling builds a soft mass",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "Welded metal sculpture is new beside carving and casting.",
+        "mark": "true",
+        "why": "it grew up in the twentieth century, against thousands of years of carved and cast work",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "The old art academies set students to copy casts of ancient statues.",
+        "mark": "true",
+        "why": "drawing from casts of the antique was the standard academic training for centuries",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "The carved statue of the older kind was judged by its pose, drapery, finish and base.",
+        "mark": "true",
+        "why": "a fair account of what academic statuary set out to show",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "Welded sculpture works with open form, lines drawn in air, found parts and visible welds.",
+        "mark": "true",
+        "why": "the marks of the welded work of González, Smith and others; drawing in space was a phrase of the time",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "David Smith was an American sculptor who worked in welded steel.",
+        "mark": "true",
+        "why": "well known; his steel series are his chief work",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "'Hors série' is a French phrase for what stands outside a series: one of a kind, not mass made.",
+        "mark": "true",
+        "why": "its plain sense in French",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "Henry Moore carved and cast his sculpture rather than welding it.",
+        "mark": "true",
+        "why": "his work is stone and wood carving and cast bronze",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "Henry Moore made truth to material a watchword.",
+        "mark": "true",
+        "why": "the phrase is tied to him from his statements of the 1930s on",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "Steel spans gaps and holds a thin edge well, as stone does not.",
+        "mark": "true",
+        "why": "steel is strong in tension; stone is strong only in compression and breaks thin",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "A shipyard welder joins what the drawings say to join.",
+        "mark": "true",
+        "why": "ship work is built to plans; the welder does not decide the shape",
+        "done": "kept",
+        "from": "passage"
+      }
+    ]
+  }
 }

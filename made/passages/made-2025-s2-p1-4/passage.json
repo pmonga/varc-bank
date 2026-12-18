@@ -58,5 +58,223 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0128",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "The ghost plant is also called Indian pipe.",
+        "mark": "true",
+        "why": "both are common names of Monotropa uniflora",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "It grows in shady woods, among them woods of beech or oak.",
+        "mark": "true",
+        "why": "found in deep shade under beech, oak and conifers",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "It comes up in summer.",
+        "mark": "true",
+        "why": "it flowers from early summer into autumn",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "It stands a few inches high.",
+        "mark": "true",
+        "why": "about 10 to 30 cm",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "It is waxy white from stem to flower, with a nodding flower and no green.",
+        "mark": "true",
+        "why": "its plain look; the single flower nods until it is set",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "It can grow in deep shade where little light reaches.",
+        "mark": "true",
+        "why": "not needing light, it grows in shade too deep for green plants",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "It has no chlorophyll and cannot make its own food.",
+        "mark": "true",
+        "why": "the plant has no chlorophyll and does not photosynthesise",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "Chlorophyll is the pigment that catches light.",
+        "mark": "true",
+        "why": "basic biology",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "Its roots are wrapped in a sheath of fungus.",
+        "mark": "true",
+        "why": "a fungal mantle covers its roots",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "That fungus is joined to the roots of nearby trees, which give it sugar for water and minerals.",
+        "mark": "true",
+        "why": "the fungi are mycorrhizal partners of trees; the trade of sugar for water and minerals is standard",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "The ghost plant takes a share of the trees' sugar through the fungus.",
+        "mark": "true",
+        "why": "its carbon has been traced to the trees through the fungus",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "The word for feeding so is mycoheterotrophy.",
+        "mark": "true",
+        "why": "the standard term",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "Other fungi, with bacteria, rot fallen leaves and wood back into soil in the litter.",
+        "mark": "true",
+        "why": "decay of litter is the work of fungi and bacteria; the ghost plant's partner is of another kind",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "The usual account of losing green: little light reaches a dense wood's floor, and leaves are costly to build and run.",
+        "mark": "true",
+        "why": "the common explanation of plants that gave up photosynthesis",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "Under a closed canopy few green plants thrive.",
+        "mark": "true",
+        "why": "the floor under a closed canopy, beech above all, is sparse",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "Its seeds are as fine as dust.",
+        "mark": "true",
+        "why": "it makes very many tiny dust seeds",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "Its stem bears small pale scales where leaves would be.",
+        "mark": "true",
+        "why": "its stem has scale leaves",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "The scales are tissue built for nothing.",
+        "mark": "not sure",
+        "why": "that they serve no use is not something I know; scale leaves elsewhere guard a young shoot, and these may guard the stem as it pushes through litter",
+        "done": "make again",
+        "from": "passage"
+      },
+      {
+        "claim": "The scales cannot be helped: a plant of that family must still build them.",
+        "mark": "not sure",
+        "why": "a constraint of growth is a likely account, but other plants have lost the leaf at a node all but wholly; I cannot stake the 'cannot'",
+        "done": "make again",
+        "from": "passage"
+      },
+      {
+        "claim": "The ghost plant belongs to the heath family, with blueberries and rhododendrons.",
+        "mark": "true",
+        "why": "it is in the Ericaceae, with Vaccinium and Rhododendron",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "In that family a shoot is built joint by joint, each joint beginning with a leaf.",
+        "mark": "true",
+        "why": "a shoot of a seed plant is built of nodes, each with its leaf",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "The scales are leaves whose growth was stopped after it began.",
+        "mark": "true",
+        "why": "scale leaves are reduced leaves; that they are there shows the leaf was started",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "If some grandchildren of such a cross show one loss without the other, the two are inherited apart, and either could have come first.",
+        "mark": "true",
+        "why": "plain reasoning of inheritance: traits that come apart in the second generation are not one change",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "A ghost plant that is picked soon turns black.",
+        "mark": "true",
+        "why": "well known of it, and the source of another of its names",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "Plants make bitter compounds that keep grazers off.",
+        "mark": "true",
+        "why": "common across plants",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "Soft stems in damp litter are open to the fungi and bacteria that rot it.",
+        "mark": "true",
+        "why": "rot of soft tissue in damp litter is the work of those agents",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "Its flowering stems stand for some weeks.",
+        "mark": "true",
+        "why": "a stem lasts some weeks before it dries and blackens",
+        "done": "kept",
+        "from": "passage"
+      },
+      {
+        "claim": "Leaves cost too much where light is scarce.",
+        "mark": "true",
+        "why": "the usual account, as in the passage",
+        "done": "kept",
+        "from": "made-2025-s2-q02-4, choice 3"
+      },
+      {
+        "claim": "What a plant saves on leaves can go into flower and seed.",
+        "mark": "true",
+        "why": "a general trade of resources in plants",
+        "done": "kept",
+        "from": "made-2025-s2-q02-4, choice 4"
+      },
+      {
+        "claim": "Insects come to the ghost plant's flower.",
+        "mark": "true",
+        "why": "it is pollinated mostly by bumblebees",
+        "done": "kept",
+        "from": "made-2025-s2-q04-4, choice 1"
+      }
+    ]
+  }
 }
