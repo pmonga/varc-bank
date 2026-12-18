@@ -58,5 +58,121 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0162",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "Quarrels over the worth of a wine are old and seldom settled.",
+        "mark": "true",
+        "why": "Wine judging has long been disputed, and critics and panels often differ on the same wine.",
+        "done": "kept"
+      },
+      {
+        "claim": "Expert tasting gives its verdict as a score beside a list of virtues and defects.",
+        "mark": "true",
+        "why": "Critics and competitions give points with a tasting note; the score-and-note form is the common one.",
+        "done": "kept"
+      },
+      {
+        "claim": "The verdicts of a few famous tasters have weighed heavily on wine and its makers.",
+        "mark": "true",
+        "why": "The weight of a few critics' scores on prices and styles is well known and widely complained of; the passage gives it as a complaint.",
+        "done": "kept"
+      },
+      {
+        "claim": "A wine is met as an experience that changes in time, in the glass and beside food.",
+        "mark": "true",
+        "why": "Wine changes as it breathes in the glass, and food changes how it tastes; standard in tasting.",
+        "done": "kept"
+      },
+      {
+        "claim": "If judging follows fixed rules, makers will make wines to suit them and wines will grow alike (also q13's choice 4).",
+        "mark": "true",
+        "why": "Given as a likely chain of reasons, not a finding; the fear that scores push wines to one style is a long-standing debate in wine. Judged as a likely account.",
+        "done": "kept"
+      },
+      {
+        "claim": "A view of tasting holds that a wine is good to the degree that it is free of faults ('what may be called' the deductive school).",
+        "mark": "true",
+        "why": "Judging that starts from faults and deducts for them is a real practice of show and competition judging; the school's name is the writer's label.",
+        "done": "kept"
+      },
+      {
+        "claim": "A cloudy colour, a sour edge and a musty smell count as faults in a wine.",
+        "mark": "true",
+        "why": "Haze, volatile acidity and mustiness (as from cork taint) are standard wine faults.",
+        "done": "kept"
+      },
+      {
+        "claim": "A procedure can reason over wines at a scale no panel of tasters could match.",
+        "mark": "true",
+        "why": "A plain general truth of a written procedure or program against human tasters.",
+        "done": "kept"
+      },
+      {
+        "claim": "No calendar keeps every cycle (day, lunar month, solar year) at once.",
+        "mark": "true",
+        "why": "The lunar month and the solar year are not whole multiples of the day or of each other; every calendar makes a compromise.",
+        "done": "kept"
+      },
+      {
+        "claim": "A calendar that holds its months to the moon drifts against the seasons.",
+        "mark": "true",
+        "why": "A purely lunar year is about eleven days short of the solar year, as the Islamic calendar shows.",
+        "done": "kept"
+      },
+      {
+        "claim": "A calendar that holds to the solar year lets its months part from the moon's cycle.",
+        "mark": "true",
+        "why": "The Gregorian months no longer follow the moon's phases.",
+        "done": "kept"
+      },
+      {
+        "claim": "Calendars that try to keep both the moon and the sun add a month from time to time.",
+        "mark": "true",
+        "why": "Lunisolar calendars, such as the Hebrew and the Chinese, add a leap month.",
+        "done": "kept"
+      },
+      {
+        "claim": "Such calendars all gather whole days into months and years.",
+        "mark": "true",
+        "why": "True of the lunar, solar and lunisolar calendars the passage names.",
+        "done": "kept"
+      },
+      {
+        "claim": "Calendars are made to fix harvests, festivals and fasts.",
+        "mark": "true",
+        "why": "Farming seasons and religious feasts and fasts are among the chief uses of calendars.",
+        "done": "kept"
+      },
+      {
+        "claim": "A school of tasting prizes the mark of the vineyard, and it suits wines of a single plot.",
+        "mark": "true",
+        "why": "The stress on terroir and single-vineyard wines is a real and well-known stance in wine.",
+        "done": "kept"
+      },
+      {
+        "claim": "A school of tasting judges wines by the pleasure they give at table.",
+        "mark": "true",
+        "why": "Judging a wine chiefly by the pleasure it gives is a real, openly held stance among critics.",
+        "done": "kept"
+      },
+      {
+        "claim": "The theories of tasting have not converged.",
+        "mark": "true",
+        "why": "Critics still part on what makes a wine good; there is no agreed theory.",
+        "done": "kept"
+      },
+      {
+        "claim": "'Tasting for character' is the stance most often set against counting faults (q10's choice 3).",
+        "mark": "not sure",
+        "why": "The contrast of character with faultlessness is a commonplace in wine talk, but that it is the stance 'most often' set against fault-counting, above terroir, typicity or pleasure, cannot be staked on. It is not why the choice is wrong; the choice is a question's, so it is not changed.",
+        "done": "make again"
+      }
+    ]
+  }
 }
