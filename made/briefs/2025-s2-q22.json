@@ -1,0 +1,57 @@
+{
+  "id": "2025-s2-q22",
+  "of": "question",
+  "note": "0183",
+  "status": "draft",
+  "kind_of_writing": "a science, as news: a short report of new findings, their worth and reach, with background",
+  "kind": "odd-one-out",
+  "sentences": 5,
+  "words": 120,
+  "parent_close": "Two sentences could each be taken as the one left out: the true odd one, on a property that earns the group a popular label, and the background line on what the group is and what it is used for. The opener and the two lines on the findings are fixed, so one of the two background lines must go. The pointer word of the odd one fits best after the other background line, so a reader may keep the two together and look for the odd one elsewhere, or let the odd one follow the opener and drop the other. What settles it: a report of findings on the group needs to say what the group is, while the property bears on nothing the research found.",
+  "joins": [
+    "the opener: the only line that spells out the full name of a group the others name by a short form, and reports new research tying the group to a change in the body and that change to many illnesses",
+    "a line on the worth of the findings: a step toward how the harm works, and help for those who treat the exposed",
+    "a line with an adding word that carries the research further, to illnesses not yet known",
+    "a background line on what the group is: how many members it has and what they are used for",
+    "the odd sentence: with a pointer word, on a property that earns the group a popular label; no line on the research needs it"
+  ],
+  "skills": [
+    "S-odd-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-reference-words",
+    "K-paragraph-unity"
+  ],
+  "steps": [
+    "Find the opener: the line that spells out the full name and states the research.",
+    "Place the two lines on the findings after it: their worth, then their reach.",
+    "Keep the one background line that tells what the group is, which the report needs.",
+    "The line on a property the research never touches is odd."
+  ],
+  "form": "typed: five numbered sentences, the answer the number of the odd one",
+  "asks": "which of five sentences does not belong in the paragraph the other four make",
+  "right_answer": "the sentence on a property that earns the group its popular label, which bears on nothing the research found",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader sees plain background with nothing on the harm and drops it; but a report of findings on the group needs to say what the group is",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "parent_choice": "2",
+      "trap": "the reader finds the longest line, crowded with a list of illnesses, and thinks it overloaded; but it alone spells out the full name and states the research, so it must open",
+      "fault": "a general opener taken for a stray"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader sees it speak only of what may yet be found and takes it for a loose end; but its adding word carries the research on",
+      "fault": "a closing line taken for one that stands alone"
+    },
+    {
+      "parent_choice": "5",
+      "trap": "the reader sees it turn to those who treat the exposed and takes it for a step away; but it gives the worth of the findings right after they are stated",
+      "fault": "a needed link taken for a stray"
+    }
+  ]
+}

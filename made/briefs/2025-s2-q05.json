@@ -1,0 +1,54 @@
+{
+  "id": "2025-s2-q05",
+  "of": "question",
+  "note": "0183",
+  "status": "draft",
+  "kind_of_writing": "history, told warmly: a portrait of one prized product, moving from its naming to its making to its fame",
+  "kind": "place-sentence",
+  "sentences": 8,
+  "words": 210,
+  "parent_close": "Two gaps could each take the given sentence: the first, right after the product is named as the most sought-after of its kind, and the last, after the list of the great who wore it. The sentence speaks of distant buyers and of legend, so a reader drawn by that shared air of fame can close the paragraph with it. What settles it is the answer the sentence needs: its doubt about human makers is met only by the line that opens on the product being made by hand, and that line follows the first gap; the list of wearers already ends the paragraph well.",
+  "joins": [
+    "an opening pair that names a prized product in fond, near-legendary terms and calls it the most sought-after of its kind",
+    "a line, not a full sentence, that opens on the product being made by hand from a rare source found in one place only, through a long ritual of many steps",
+    "a line on the yearly growth of that source, which runs on from the ritual as one account of the making",
+    "lines on who did the making and how fine the work was, with two measures of its lightness",
+    "a list of the great who wore it, across ages, ending on admirers of a later age",
+    "the given sentence: distant buyers doubted that human makers could have made it, and rumour gave it to unearthly ones; it needs the product named before it, and is answered by the line on making by hand",
+    "the gaps: one after the opening pair, one after the ritual, one after the yearly growth, one at the close; the choices list them out of their order"
+  ],
+  "skills": [
+    "S-place-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-reference-words",
+    "K-signal-words"
+  ],
+  "steps": [
+    "The given sentence raises a doubt about who could have made the product.",
+    "Find the line that answers that doubt: the one that opens on the making by hand.",
+    "Place the sentence just before it, after the product is named.",
+    "Find the choice that names that gap."
+  ],
+  "form": "four choices, each naming a gap",
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "right_answer": "the first gap: after the product is named as the most sought-after, and just before the line that opens on its making by hand, which answers the doubt",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader matches the sentence's distant buyers and legend to the list of famous wearers and makes it a close; but by then the paragraph has left the making, and the line that answers the doubt lies far back",
+      "fault": "a close chosen by a shared theme, not by a link"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader takes the makers and the fine work that follow as the thing the buyers doubted; but the gap cuts one account of the making, between the source's growth and the work on it",
+      "fault": "breaks a run on another point"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader takes the strange ritual just before as the seed of a rumour; but the gap lies between the ritual and the source's growth, which run on as one account",
+      "fault": "breaks a run on another point"
+    }
+  ]
+}
