@@ -58,5 +58,139 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0111",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "there is a plant called the ghost plant, or Indian pipe",
+        "mark": "true",
+        "why": "Monotropa uniflora goes by both names",
+        "done": "kept"
+      },
+      {
+        "claim": "it may be met in an old beech wood in late summer",
+        "mark": "true",
+        "why": "it grows in shaded woods of beech and oak in North America and Asia and flowers in summer into early autumn",
+        "done": "kept"
+      },
+      {
+        "claim": "it rises about a hand's breadth out of the leaf litter",
+        "mark": "true",
+        "why": "it stands some ten to thirty centimetres",
+        "done": "kept"
+      },
+      {
+        "claim": "it is waxy white from stem to nodding flower, with no green",
+        "mark": "true",
+        "why": "white, at times tinged pink; the single flower nods and turns up in fruit",
+        "done": "kept"
+      },
+      {
+        "claim": "it grows in deep shade",
+        "mark": "true",
+        "why": "it is a plant of dark forest floors",
+        "done": "kept"
+      },
+      {
+        "claim": "it has no chlorophyll and cannot make its own food",
+        "mark": "true",
+        "why": "it is a plant without chlorophyll that takes its food from fungi",
+        "done": "kept"
+      },
+      {
+        "claim": "chlorophyll is the pigment that catches light",
+        "mark": "true",
+        "why": "a basic fact of plant biology",
+        "done": "kept"
+      },
+      {
+        "claim": "its roots are wrapped in a sheath of fungus",
+        "mark": "true",
+        "why": "its roots form a ball sheathed by fungus",
+        "done": "kept"
+      },
+      {
+        "claim": "that fungus is joined to the roots of nearby trees, which pay it sugar for the water and minerals it gathers",
+        "mark": "true",
+        "why": "its partner fungi are mycorrhizal fungi of trees, which trade in just that way",
+        "done": "kept"
+      },
+      {
+        "claim": "fungi are the great rotters of the forest floor, breaking down fallen leaves and dead wood",
+        "mark": "true",
+        "why": "said of fungi as a whole; they are the chief decomposers of litter and wood",
+        "done": "kept"
+      },
+      {
+        "claim": "the plant takes a share of the trees' sugar through the fungus, living on the trees at one remove",
+        "mark": "true",
+        "why": "this is the accepted account of how it feeds",
+        "done": "kept"
+      },
+      {
+        "claim": "ecologists call this mycoheterotrophy",
+        "mark": "true",
+        "why": "the term is the standard one",
+        "done": "kept"
+      },
+      {
+        "claim": "the usual answer to why it gave up green is that light on a dense wood's floor is scarce and leaves are costly",
+        "mark": "true",
+        "why": "that is the usual account of why plants of deep shade lose their leaves and green",
+        "done": "kept"
+      },
+      {
+        "claim": "under a closed canopy most green plants slowly starve",
+        "mark": "true",
+        "why": "the floor of a closed beech wood carries little green growth for want of light",
+        "done": "kept"
+      },
+      {
+        "claim": "its seeds are as fine as dust",
+        "mark": "true",
+        "why": "it has the dust seeds of its group",
+        "done": "kept"
+      },
+      {
+        "claim": "there is a pale scale at each joint of the stem, where a leaf would be",
+        "mark": "true",
+        "why": "its stem bears small scale leaves",
+        "done": "kept"
+      },
+      {
+        "claim": "the ghost plant belongs to the heath family, along with blueberries and rhododendrons",
+        "mark": "true",
+        "why": "it is now placed in Ericaceae, the family of both",
+        "done": "kept"
+      },
+      {
+        "claim": "a shoot is laid out joint by joint and each joint begins with a leaf",
+        "mark": "true",
+        "why": "a shoot is built of units, each a node with its leaf",
+        "done": "kept"
+      },
+      {
+        "claim": "the scales are leaves whose growing was stopped, not their starting",
+        "mark": "true",
+        "why": "scale leaves are taken to be reduced leaves",
+        "done": "kept"
+      },
+      {
+        "claim": "picked, the plant soon turns black",
+        "mark": "true",
+        "why": "it blackens when picked or dried",
+        "done": "kept"
+      },
+      {
+        "claim": "the plant lives in the arms of the forest's rotters (said in the last paragraph, of its own fungi)",
+        "mark": "not sure",
+        "why": "its partners are the root fungi of trees, mostly of the russula family, which are not in the main the rotters of leaves and wood; left standing by rule 4: set question 4's right choice and steps rest on it",
+        "done": "make again"
+      }
+    ]
+  }
 }

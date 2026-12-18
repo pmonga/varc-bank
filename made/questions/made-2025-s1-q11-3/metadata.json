@@ -21,5 +21,55 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0111",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "in North American farming districts a century and more ago, a new barn was seldom one family's work; every household near took a share",
+        "mark": "not sure",
+        "why": "barn raisings by neighbours were common, but 'seldom' and 'every household' go further than I can stake; left standing by rule 4: a gap question rests on every sentence",
+        "done": "make again"
+      },
+      {
+        "claim": "on the raising day the neighbours had the whole frame standing by dusk",
+        "mark": "true",
+        "why": "a barn's frame was raised in one day at a raising",
+        "done": "kept"
+      },
+      {
+        "claim": "for weeks before, a master builder cut every beam and bored every joint on the ground",
+        "mark": "true",
+        "why": "the framer cut and joined the timbers in advance",
+        "done": "kept"
+      },
+      {
+        "claim": "each piece was marked so that neighbours could find its place",
+        "mark": "true",
+        "why": "framers cut marks on each timber to show where it went",
+        "done": "kept"
+      },
+      {
+        "claim": "the custom faded once farm work came to be paid by the hour",
+        "mark": "not sure",
+        "why": "it did fade, but its cause is usually put in new ways of building and of farm life; that this was the cause I cannot stake; left standing by rule 4: a gap question rests on every sentence",
+        "done": "make again"
+      },
+      {
+        "claim": "a few farming communities keep the custom still",
+        "mark": "true",
+        "why": "Amish and some Mennonite communities still raise barns so",
+        "done": "kept"
+      },
+      {
+        "claim": "'a burden shared is a burden halved' is an old saying",
+        "mark": "not sure",
+        "why": "the forms I know best say 'trouble' or 'problem'; that this form is old I cannot stake; left standing by rule 4: it is the sentence to be placed",
+        "done": "make again"
+      }
+    ]
+  }
 }

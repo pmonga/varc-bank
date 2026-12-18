@@ -21,5 +21,37 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0111",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "people commonly say that children of big families grow up loud and pushy",
+        "mark": "not sure",
+        "why": "I know of no such settled belief to stake; left standing by rule 4: an order question rests on every sentence",
+        "done": "make again"
+      },
+      {
+        "claim": "people commonly say that only children grow up quiet and mild",
+        "mark": "not sure",
+        "why": "the common belief I know is that only children grow up spoiled or selfish, not quiet; left standing by rule 4: an order question rests on every sentence",
+        "done": "make again"
+      },
+      {
+        "claim": "at a big family's Sunday lunch each child shouts over the others simply to be heard",
+        "mark": "not sure",
+        "why": "put as what anyone will hear; I know no finding to stake it on; left standing by rule 4: an order question rests on every sentence",
+        "done": "make again"
+      },
+      {
+        "claim": "once such children leave home for tables of their own, their shouting fades within a year or two",
+        "mark": "not sure",
+        "why": "I know no finding of this; left standing by rule 4: an order question rests on every sentence",
+        "done": "make again"
+      }
+    ]
+  }
 }

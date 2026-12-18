@@ -40,6 +40,8 @@ How paths are written: fields joined by `.`; `[]` for each item of a list (`ways
 
 **Areas.** RC: a question tied to a passage (438). VA: a question that stands alone (204). The area is by code: no passage, VA.
 
+**A made unit's `facts`** (note 0111; `made/`, which this page's test does not walk): the list of what the unit's text says of the real world, written by a fresh session from what it knows, nothing fetched; in `passage.json` for a made set, in `metadata.json` for a made question that stands alone. `checked_by` (`fresh session`), `note`, `on`, `made_up` (true: a plainly made-up case, which names no real person), `none` (where there is no claim at all, why), and `claims[]`, each with `claim` (our words), `mark`, `why` and `done`. `mark` is `true` (the session would stake the bank's name on it), `not sure` (it hesitates) or `false`. `done` is `kept`, `cut`, `said less` or `make again`; a claim cut or said less keeps its first mark, and its new wording follows as a claim of its own. `make again` (note 0115) marks a claim marked `not sure` or `false` in a `draft` unit whose text is left as it is: the unit is to be made again, and is never `validated` or `active` while it holds one. A claim marked `not sure` or `false` and kept is a fault (`check-made.ts` fails it, and fails `make again` on a `true` claim or on a `validated` or `active` unit); the makers' rules are in `made/RULES.md`.
+
 ### `for-a-person.json` (by `for-a-person.ts`; one file, in `checks/`)
 
 - `made_by`: string. The program that wrote it.
