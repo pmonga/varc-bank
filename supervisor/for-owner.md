@@ -8,6 +8,14 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 21:27 IST. Both blind readings of the 22 draft questions are in (0210, 0211). 20 of 22 sound; 17 go live next.** All checks pass (500 tests) on `main` `bd07307`.
+  - 20 items: both readers agree with our answer, both sure. I answered 10 more of them before reading their answers (on top of those read in earlier rounds): 10 of 10 agree.
+  - **The candle order question failed, as I warned at 19:58.** Both readers chose the same other order, and so did I. A pointing phrase could reach back to two sentences. It is made again on a new subject, with a new test: every pointing word must have one home, and every wrong order a mark that rules it out (0214).
+  - **The tone question of the archives set:** all agree on the answer, but one reader found its tone word a shade strong for the writer's light irony. I agree. **Decided for you:** only that one word is changed to a milder one; all else stays (0215). The set waits for it.
+  - **Going live (0213):** two reading sets and nine that stand alone (17 questions). The two new order questions replace the old chained ones, which are then taken out. The old candle one's predecessor stays live until its new one passes.
+  - **Next after that:** CAT 2024 slot 2. It gives one reading set and seven that stand alone; three of its four passages wait on the list for a person. Briefs sent (0212).
+  - **Sent:** 0212, 0213, 0214, 0215.
+
 - **18 Dec 2026, 21:17 IST. The fact lists of the four CAT 2024 slot 1 units made again (0209) are in. Checked: sound.** All checks pass (500 tests) on `main` `630b0eb`.
   - 32 claims, all true. I read all 32 and agree. Nothing to make again.
   - The agent asked whether the archives set follows its past paper's run of argument too closely. It does follow it, in a made-up university; that is what a brief asks, and it retells no real story. Kept, by the test already in use.

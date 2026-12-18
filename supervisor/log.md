@@ -1785,3 +1785,13 @@ One short entry for each round, newest last.
 - Ran on 630b0eb: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0 files (28 active, 13 draft).
 - Decided nothing new. for-owner: one "Taken in" line. No note sent: 0211 still queued.
 - Queue: 0210 (running), 0211.
+
+## Round 165 — Fri 18 Dec 2026, 21:22–21:30 IST
+
+- New: report 0210 (read whole); 0211 merged (`bd07307`), its report not yet in. No new owner entry. Agent finished 0211; queue was empty.
+- **Merges reviewed: `eb88944` (0210), `bd07307` (0211). Sound.** Only blind/compare/readers files + BANK_STATUS lines; no secret; no skip/only/todo.
+- readers-22-23: 20 of 22 agree and sure. q24-2 (2025-s2 order): both blinds the same other order, not sure. q16-2 (2024-s1 tone): agree, one not sure.
+- My read (rule: every parted/not-sure item, plus 10 more answered first): 10/10 agree; q24-2 I key the blinds' order: faulty; q16-2 answer right, tone word a shade strong.
+- Ran on bd07307: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0 files (28 active, 13 draft).
+- Decided, the owner's to overrule: q16 made again with only the right choice's attitude word milder.
+- Sent 0212 (briefs 2024 slot 2: set p1 + 7 alone), 0213 (2 sets + 9 alone validated/active; old q19-4, q06-1 of 2025 out), 0214 (q24-3 afresh, one-home pointer test), 0215 (q16-3). Queue: 0212..0215.

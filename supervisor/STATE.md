@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 21:27 IST, round 165.
+
+- **Head of `main` last reviewed:** `bd07307` (0211 merge; 0210 merge `eb88944`). Report 0210 read whole; **0211's report not yet in the mailbox: read it next round** (merge reviewed already). **Both sound.**
+  - Diff `630b0eb..bd07307`: only checks/made blind-22, compare-22, blind-23, compare-23, readers-22-23 + BANK_STATUS 2 lines. No code, test, package, protected, made or past_papers change; no secret; no skip/only/todo.
+  - readers-22-23: 20 all agree and sure; q16-2 (2024-s1, tone) agree, blind 22 not sure; q24-2 (2025-s2, candle order) both blinds the same other order, both not sure.
+  - My read (rule: every item parted or not sure, plus 10 more answered first: set p3-2 q15/q17/q18, alone q01-1, q02-1, q04-1, q09-1, q10-1, q19-5, q06-2): 10/10 agree. q24-2: I key the blinds' order too: faulty, made again. q16-2: I agree with the answer; the tone word a shade strong: one word mended.
+  - Pointer joins checked: q19-5 one, q06-2 one, q04-1 one. Sound.
+  - Ran (main bd07307, load ~5): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (28 active, 13 draft).
+- **Decided this round (in for-owner), the owner's to overrule:** q16-2 made again as q16-3 with only the right choice's attitude word milder; set p3-2 waits for it.
+- **Queue (sent this round):** 0212 (briefs of 2024 slot 2: set p1 + alone q05, q15, q16, q17, q22, q23, q24; p2/p3/p4/q14 blocked by person list), 0213 (validate/active p1-2 set, p4-2 set, 9 alone; take out old made-2025-s1-q19-4 and made-2025-s3-q06-1), 0214 (made-2025-s2-q24-3 afresh; q24-2 out; old q24-1 stays active), 0215 (made-2024-s1-q16-3, one word; passage list updated).
+- **On 0212:** 8 briefs only; q24 brief has per-join how-made + pointer_joins; grain read of each (no subject guessable); kind_of_writing ≤20 words; check-made briefs count 38 -> 46.
+- **On 0213:** expect 11 units active (2 sets + 9 alone; 17 questions): 28 -> 39, minus 2 taken out = 37 active, 2 draft (set p3-2, q24-2); draft sheet left 5 items (p3-2's four + q24-2) unless 0214/0215 merged first (they come after). Only metadata/passage.json + 2 old units out + BANK_STATUS. If the take-out failed a check, old ones stay: then a note to mend.
+- **On 0214:** subject new (no light/flame/heat); ≤1 pointer join; every pointing word one home; solve it first myself, try all 5 other orders. Then a fact-list note for q24-3.
+- **On 0215:** only the attitude word changed (diff by code); fact list untouched; passage questions list updated.
+- **Next notes to write:** fact list of q24-3 (after 0214); then blinds 24 and 25 on the draft sheet (p3-2 with q16-3, q24-3) — wait for 0214/0215 merged; then validate, and take out old made-2025-s2-q24-1. Units of 2024 slot 2 from 0212's briefs (set p1 made; then alone 7). `docs/For_the_reader.md` note (entry 10; not urgent). Learning notes for skills with none (entry 10.3). Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small; mountain years (`made-2025-s3-p4-1`).
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 21:17 IST, round 164.
 
 - **Head of `main` last reviewed:** `630b0eb` (0209 merge). Report 0209 read whole. **Sound.**
