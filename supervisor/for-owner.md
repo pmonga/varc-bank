@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 10:22 IST. The six made units, after the remake, answered blind by two more fresh sessions (notes 0109 and 0110, merged and checked).** All checks pass (427 tests, up 4).
+  - Both sessions answered all 12 questions from the sheet alone, committed alone first. 12 of 12 agree with the made answers; every answer sure. No question parts.
+  - So the made sample stands: 6 units, each answered blind and agreed on, all still "draft". It is ready for your read. They become "validated" only after the fact list (0111, running now).
+  - **0114 sent:** the learning note of `S-word-in-context` answered blind, once 0112 has written it.
+  - Queue: 0111 (running), 0112, 0113, 0114.
+
 - **18 Dec 2026, 10:11 IST. Your entry of 10:02 taken in. The two doubtful made questions are made again (note 0108, merged and checked). Three notes sent.** All checks pass (423 tests).
   - 0108: q19's twin (order) and q11's twin (which gap) made again from their briefs, on new subjects (big families at the lunch table; a barn raised by neighbours). The old pair is out in a commit of its own; git keeps it.
   - I answered both blind first, from the sheet: I agree with both, sure. The maker tried every other order and every gap; each fails on a pointing word with nothing to point to.
@@ -360,6 +366,9 @@ Nothing.
 Also open, asked by the planning chat: whether past VARC questions are held for a section of their own.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 10:22 IST. An order question's list of wrong orders stays at one line for each of its parent's traps** (the agent asked, note 0108).
+  - The nearer wrong orders are weighed in the solution's check, as 0108 did. A student sees the traps the real paper set; the check holds the rest. No code change.
 
 - **18 Dec 2026, 10:11 IST. How your fact rule is run** (note 0111).
   - It covers the standing-alone made questions too, not only passages: their paragraphs teach facts the same way.

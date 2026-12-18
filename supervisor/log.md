@@ -1056,3 +1056,14 @@ One short entry for each round, newest last.
 - **Sent 0111** (fact lists of the six, the check, `made/RULES.md`), **0112** (`S-word-in-context` note, draft), **0113** (briefs of the rest of 2025 slot 1: p2 p3 p4, q01 q10 q17 q24).
 - for-owner: Taken in 10:11; Decided 10:11.
 - Queue: 0109, 0110, 0111, 0112, 0113.
+
+## Round 94 — Fri 18 Dec 2026, 10:17–10:22 IST
+
+- New: the reports on 0108, 0109 (merge `ac89f7d`), 0110 (merge `721d1e3`). Read whole. No new owner entry. Agent on 0111 since 10:15 IST; 0112, 0113 queued.
+- **Sent first: 0114** (the `S-word-in-context` note answered blind; stops if 0112 not on main).
+- **Merges reviewed: `ac89f7d` (0109), `721d1e3` (0110). Sound.** Each blind file committed alone, first. 0109: blind-3, compare-3, BANK_STATUS only. 0110: blind-4, compare-4, readers-3-4.json, `made-blind.ts` (`readersFileOf`, read whole), 4 tests added (2 failed first), reader page 1 line. No package, protected, past_papers, config, made change; no skip/only/todo; no secret.
+- Blind 3 and 4: 12 of 12 agree with the records, all sure; equal my own answers. readers-3-4: 0 part, 0 not sure.
+- Ran in my copy (main `721d1e3`, load ~4): types 0; npm test 427 pass; check-made 0; check-notes 0; check.ts 0; check-copy 0; lists --check 0. Not run: check-records (no record changed).
+- Decided, the owner's to overrule: an order question's `wrong` list stays one line per parent trap; nearer orders weighed in `check` (agent's ask in 0108). Goes to the agent in the maker note of the 7.
+- for-owner: Taken in 10:22; Decided 10:22.
+- Queue: 0111 (running), 0112, 0113, 0114.

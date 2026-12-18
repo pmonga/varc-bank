@@ -1,5 +1,22 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 10:22 IST, round 94.
+
+- **Head of `main` last reviewed:** `721d1e3` (0110). **Sound.** Also `ac89f7d` (0109). Sound.
+  - Diff from `ab2a946`: blind-3 (`c226ac7`, alone, first), blind-4 (`0aacfa6`, alone, first), compare-3/4, readers-3-4.json, made-blind.ts (`readersFileOf`: 1,2 -> readers.json, else readers-n-m.json), 3 tests made-compare + 1 for-the-reader, reader page 1 line, BANK_STATUS 2 lines. No package, protected, past_papers, config, made change; no skip/only/todo; no secret/address.
+  - Blind 3 and 4: 12/12 agree with records, all sure (equal my answers). readers-3-4: 12 all agree and sure, 0 part.
+  - Ran (main 721d1e3, load ~4): types 0; npm test 427 pass; check-made 0; check-notes 0; check.ts 0; check-copy 0; lists --check 0. checks/notes/compare.json 32 items.
+- **0108's report read whole.** Its ask on the `wrong` list: decided, keep as is (one line per parent trap; nearer orders in `check`); tell the agent in the maker note of the 7. Its fact ask is 0111's work.
+- **Queue:** 0111 (running since 10:15 IST), 0112 (note S-word-in-context), 0113 (briefs 2025-s1 rest), 0114 (blind of 0112's note; stops if 0112 not on main). Agent not idle.
+- **On 0111 / 0112 / 0113:** as round 93 below.
+- **On 0114:** blind file committed alone first; compare 32 old items unchanged; validated only if all agree and sure; my own blind answers from `notes-blind.ts --skill S-word-in-context` first (do it when 0112 merges).
+- **Next notes to write:** after 0113: the maker note for the 7 (fresh session, briefs only, made/RULES.md; ids `made-<parent>-1`; include the `wrong`-list decision), then its fact list, then blind A, blind B (whole sheet, 28 items), then slot 2 briefs, slot 3. Notes after word-in-context: M-argument (S-test-argument), M-summary (S-judge-summary), M-sentence-order (S-sentence-links, S-order-sentences), M-paragraph-fit (S-odd-sentence, S-place-sentence). Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
+- **Findings, person list, open with owner:** as round 93 below (unchanged).
+
+## Earlier rounds
+
+- **Round 93:**
+
 **Written:** Fri 18 Dec 2026, 10:12 IST, round 93.
 
 - **Head of `main` last reviewed:** `ab2a946` (0108). **Sound.** (0108's report not yet in the mailbox at 10:12: read it whole next round; the merge is reviewed.)
@@ -18,7 +35,6 @@
 - **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
 - **Open with the owner:** "too weak" as a seventh fault (for-owner 10:00; I say yes; nothing waits). Whether past VARC questions are held for a section of their own. A teacher for the person list.
 
-## Earlier rounds
 
 - **Round 92:**
 
