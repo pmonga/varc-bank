@@ -56,7 +56,7 @@
   "made": "written by AI",
   "note": "0124",
   "status": "draft",
-  "version": 2,
+  "version": 3,
   "created": "2026-12-18",
   "updated": "2026-12-18",
   "facts": {
@@ -225,41 +225,6 @@
         "why": "Small flares far outnumber large ones in every year, quiet years included.",
         "done": "kept",
         "where": "made-2025-s1-q22-2, choice 4"
-      },
-      {
-        "claim": "Supposed: most households that get such an alert let it pass, or act at scattered times of their own.",
-        "mark": "not sure",
-        "why": "Supposed of how real households respond to a power alert, stated flat with 'most'; I do not know this either way. The question turns on this choice's wording, so it is left.",
-        "done": "make again",
-        "where": "made-2025-s1-q23-2, choice 1"
-      },
-      {
-        "claim": "Supposed: households watch what their neighbours do before acting on a warning.",
-        "mark": "true",
-        "why": "Warning research finds people seek cues from others before acting.",
-        "done": "kept",
-        "where": "made-2025-s1-q23-2, choice 2"
-      },
-      {
-        "claim": "Supposed: what neighbours do does not change how much power one household draws.",
-        "mark": "true",
-        "why": "A household's draw is its own appliances'.",
-        "done": "kept",
-        "where": "made-2025-s1-q23-2, choice 2"
-      },
-      {
-        "claim": "Supposed: unless an alert forecasts a storm's time and strength exactly, households will not trust it enough to act at all.",
-        "mark": "false",
-        "why": "People act on warnings far from exact (weather and storm warnings); 'not at all' is false. The passage does not speak to it. The question turns on this choice's wording, so it is left.",
-        "done": "make again",
-        "where": "made-2025-s1-q23-2, choice 3"
-      },
-      {
-        "claim": "Supposed: households respond to the same alert, and to their neighbours, at about the same time, so their demands add up to a peak.",
-        "mark": "not sure",
-        "why": "Stated flat of how households respond; such peaks can happen, but I cannot stake that they do. The question turns on this choice's wording, so it is left.",
-        "done": "make again",
-        "where": "made-2025-s1-q23-2, choice 4"
       }
     ]
   }
