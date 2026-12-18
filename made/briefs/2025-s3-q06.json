@@ -1,0 +1,41 @@
+{
+  "id": "2025-s3-q06",
+  "of": "question",
+  "note": "0184",
+  "status": "draft",
+  "kind_of_writing": "a social science, in the first person: an argument against a newly coined term, with a witness and figures",
+  "kind": "order-sentences",
+  "sentences": 4,
+  "words": 120,
+  "parent_close": "Two orders stood near each other: the right one, with the figures last, and one with the figures first. The sentence that brings in the coined term calls it one more of several, which seems to want the older terms named before it, and the figures do name them. What settles it: the figures also count the coined term, which cannot be counted before it is brought in as new; and as a close, the small share of the coined term backs the witness who turns it down.",
+  "joins": [
+    "a line with a time marker that tells of a group coining a new term, one more of several, and brings that term in as new",
+    "a line that opens with a pointer back to that act and, with a granting join, sets a general objection against the reasoning behind it",
+    "a first-person line: the writer puts the coined term to a known witness, who turns it down for a term of their own; it needs the coined term already known",
+    "a closer of figures: the share who use each term, the coined one least, which backs the refusal"
+  ],
+  "skills": [
+    "S-order-sentences",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-reference-words",
+    "K-paragraph-roles"
+  ],
+  "steps": [
+    "The line whose opening pointer looks back to an act follows the line that tells of the coining.",
+    "The witness is asked about the coined term, so that line comes after the pair.",
+    "The figures, with the coined term least used, close the paragraph and back the refusal.",
+    "Read off the order."
+  ],
+  "form": "typed: four numbered sentences, the answer the order of their numbers",
+  "asks": "the order of four sentences that makes one paragraph",
+  "right_answer": "the coining of the new term, the objection that points back to it, the witness's refusal, then the figures that close it",
+  "traps": [
+    {
+      "parent_choice": "2431",
+      "trap": "the reader takes the 'one more of several' sense of the coining line to need the older terms first, and opens with the figures; but the figures already count the coined term before it is brought in as new",
+      "fault": "a closing line put first"
+    }
+  ]
+}

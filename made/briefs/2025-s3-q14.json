@@ -1,0 +1,57 @@
+{
+  "id": "2025-s3-q14",
+  "of": "question",
+  "note": "0184",
+  "status": "draft",
+  "kind_of_writing": "a science, as news: a short report of a surprising finding, set against the usual view",
+  "kind": "odd-one-out",
+  "sentences": 5,
+  "words": 103,
+  "parent_close": "Two sentences could each be taken as the one left out: the true odd one, on how the team worked, and the background line on where most of a thing is usually made and by what. The closer also gives the usual view, so the background line can look like a repeat; drop it, and the line on method can seem to close the report. What settles it: the background line, the naming line, the finding and the surprise make a whole news opening, from the usual source to the new one to why it surprises, while the method starts a new step the four do not need.",
+  "joins": [
+    "a background line on where most of a thing is usually made and by what: the usual view the finding turns from",
+    "a line that names a group of objects in full and says one thing they do, leaving open a second that must follow",
+    "a line with a pointer and an adding word: a team found the objects also do the second thing, in a place the usual view leaves out",
+    "a closer on why the finding surprises: it goes against the usual view",
+    "the odd sentence: on how the team worked, its tools and what they held; no line needs it, and it turns from what was found to how"
+  ],
+  "skills": [
+    "S-odd-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-reference-words",
+    "K-paragraph-unity"
+  ],
+  "steps": [
+    "Fix the pair: the naming line leaves a second deed open, and the finding fills it.",
+    "The surprise follows the finding.",
+    "The background line on the usual source comes first, so the new source is the news.",
+    "These four stand whole; the line on method is left out."
+  ],
+  "form": "typed: five numbered sentences, the answer the number of the odd one",
+  "asks": "which of five sentences does not belong in the paragraph the other four make",
+  "right_answer": "the sentence on how the team worked, which turns from the finding to method and is needed by no link",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader sees it on another source than the objects, and sees the closer give the usual view again, so takes it for a repeat; but it sets the usual source against the new one and gives the finding its point",
+      "fault": "a general opener taken for a stray"
+    },
+    {
+      "parent_choice": "2",
+      "trap": "the reader finds its pointer unclear at first sight and drops it; but it carries the finding and fills the second deed the naming line leaves open",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader takes it for a comment from outside the report; but it says why the finding matters and closes the paragraph",
+      "fault": "a closing line taken for one that stands alone"
+    },
+    {
+      "parent_choice": "5",
+      "trap": "the reader sees a side matter on what lives with the objects and drops it; but it names the objects and opens the frame the finding completes",
+      "fault": "a needed link taken for a stray"
+    }
+  ]
+}
