@@ -1,0 +1,289 @@
+{
+  "status": "draft",
+  "skill": "S-untangle-stem",
+  "note": "0092",
+  "shape": "Decided by the planning chat, 18 Dec 2026: the shape of 0089 (idea, know, two or three examples, mistakes, try; each wrong choice with a line and one of the six faults; the try's answer, steps and wrong lines in kept_apart; shown_in; a subject for each passage) with its four changes: the last example at CAT's grade with one close wrong choice, named as the close one in its line, and the try no easier; a usual mistake may be a misread question; the right choice the longest in at most one item; the last passage in the kind of prose CAT uses. Its routine, the same four steps in the same order in every example and in the try: find the turn; say the plain search before reading a choice; test each choice against the lines and mark it; take the choice the search asks for and check it is not the reverse. Under a turned stem the wrong choices are the ones true to the passage, so most wrong lines here name the fault true but not what is asked; a fault names why a choice is not the answer to this stem. What I would still change: a mistake read from only 8 questions is thin; a later note could read every tenth.",
+  "pieces": [
+    {
+      "kind": "idea",
+      "lines": [
+        "Some stems are turned: EXCEPT, not, least, cannot. A turned stem asks for the one choice that does not fit, and three choices that do.",
+        "Some stack two turns, as least likely to disagree. Each turn flips the search; two turns bring it back.",
+        "Before you read a single choice, find the turn and say the search in plain words: which one does the passage not give? which one would the author agree with?",
+        "Then test every choice against the lines, and mark it: given or not, agreed or not.",
+        "Take the one choice your plain search asks for, and check you have not taken its reverse."
+      ]
+    },
+    {
+      "kind": "know",
+      "entries": [
+        {
+          "id": "K-negative-stems",
+          "for_this": "EXCEPT, not, least, cannot and their kin each turn the search round: under them, three choices are true to the passage and one is not. Two turns in one stem cancel, so least likely to disagree asks for what the author would most readily accept."
+        },
+        {
+          "id": "K-question-stems",
+          "for_this": "Under the turn, the stem still asks one kind of thing: what the passage states, what the author would accept, what a part does. Name that kind as well as the turn, so you test each choice by the right yardstick."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 1,
+      "subject": "moving beehives to orchards",
+      "passage": "Each spring, long lines of lorries carry beehives from the valleys up to the orchards on the plateau. The orchard owners pay the beekeepers to bring them, because almond and cherry blossom must be carried from flower to flower before fruit can set, and there are too few wild insects on the plateau to do the work alone. The trees flower for only about three weeks, so the hives must arrive just as the first buds open.\nThe journey is made at night. Bees come home to their hive at dusk, and a keeper who closes the entrance after dark takes the whole colony with him. Moving in the cool hours also keeps the bees calm and stops the wax combs from softening in the heat.\nAfter the blossom falls, the hives go back down to the valleys, where the bees gather nectar from clover and wild thyme through the summer. The honey of those months is the keepers' own; the orchard visit is paid in money, not in honey.",
+      "question": "The passage gives all of the following as reasons for moving the hives at night EXCEPT:",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Once it is dark, the whole colony is back inside the hive."
+        },
+        {
+          "id": "2",
+          "text": "Bees stay calmer when they are moved in the cool hours."
+        },
+        {
+          "id": "3",
+          "text": "The roads up to the plateau are free of other traffic at night."
+        },
+        {
+          "id": "4",
+          "text": "In the cool of the night the wax combs inside the hive do not grow soft from the heat."
+        }
+      ],
+      "answer": "3",
+      "steps": [
+        "Find the turn. EXCEPT. Four choices are offered as reasons for the night journey; three are in the passage, one is not.",
+        "Say the plain search, before reading a choice. Which of these reasons for moving at night does the passage not give?",
+        "Test each choice against the lines, and mark it. The reasons sit in the second paragraph. Choice 1: given (the bees are home at dusk, so the keeper takes the whole colony). Choice 2: given (the cool keeps them calm). Choice 3: not given; the passage says nothing of roads or traffic. Choice 4: given (the combs do not soften), in other words.",
+        "Take the choice the plain search asks for, and check it is not the reverse. Choice 3 is the one not given, so it is the answer. The other three are true to the passage, which under EXCEPT is why they are wrong."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "The passage gives this: bees come home at dusk, so a keeper who closes the hive after dark takes the whole colony. It is a reason the passage gives, so under EXCEPT it is not the answer.",
+          "fault": "true but not what is asked"
+        },
+        {
+          "choice": "2",
+          "why": "Given in the second paragraph: moving in the cool hours keeps the bees calm.",
+          "fault": "true but not what is asked"
+        },
+        {
+          "choice": "4",
+          "why": "Given, in other words: the cool hours stop the combs softening in the heat. Other words are not a new claim.",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 2,
+      "subject": "lighthouses losing their keepers",
+      "passage": "By the end of the last century, almost every lighthouse on the coast had lost its keeper. The lamps had been fitted with automatic switches decades earlier, and the cost of housing a family on a rock, supplying it by boat and relieving it in storms had come to seem hard to defend. Ships, meanwhile, had begun to steer by satellite, so the light itself mattered less than it once had.\nThe keepers did not all agree that they were no longer needed. A keeper, they pointed out, did more than tend a lamp: he watched the sea, logged the weather for the forecasters and was often the first to see a small boat in trouble. Several said that no machine would row out to an upturned dinghy.\nThe authorities accepted some of this. Weather stations were fixed to many of the towers, and the logging went on without anyone to do it. The watching could not be replaced so easily, and for some years the coastguard flew extra patrols to make up for it.",
+      "question": "Which of the following does the passage NOT mention as work a keeper did, beyond tending the lamp?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "He kept a record of the weather for the forecasters."
+        },
+        {
+          "id": "2",
+          "text": "He guided ships by radio when fog hid the light."
+        },
+        {
+          "id": "3",
+          "text": "He was often the first to notice a small boat that was in trouble."
+        },
+        {
+          "id": "4",
+          "text": "He kept watch on the sea from his rock."
+        }
+      ],
+      "answer": "2",
+      "steps": [
+        "Find the turn. NOT. Four kinds of work are offered; three are in the passage, one is not.",
+        "Say the plain search, before reading a choice. Which of these does the passage not mention as a keeper's work? Mentioned means anywhere in the passage, in anyone's voice: what the keepers say of themselves counts as mentioned, even if the author does not vouch for it.",
+        "Test each choice against the lines, and mark it. The work is listed in the second paragraph, in the keepers' own case. Choice 1: mentioned (logged the weather for the forecasters). Choice 2: not mentioned; there is no radio and no fog in the passage. Choice 3: mentioned (the first to see a small boat in trouble). Choice 4: mentioned (he watched the sea), in other words.",
+        "Take the choice the plain search asks for, and check it is not the reverse. Choice 2 is the one not mentioned, so it is the answer. The other three are in the passage, so under NOT they are wrong."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "Mentioned: the keepers say they logged the weather for the forecasters. It is given in their voice, and still given.",
+          "fault": "true but not what is asked"
+        },
+        {
+          "choice": "3",
+          "why": "Mentioned: a keeper was often the first to see a small boat in trouble.",
+          "fault": "true but not what is asked"
+        },
+        {
+          "choice": "4",
+          "why": "Mentioned, in other words: he watched the sea, and the last paragraph says the watching could not be replaced so easily.",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 3,
+      "subject": "the fashion for owning less",
+      "passage": "The present enthusiasm for owning less presents itself as a rebellion against consumerism, and in one narrow respect it is: the person who clears a cupboard buys, for a while, nothing to fill it. But the movement's rhetoric deserves a sceptical reading. Its manuals seldom ask whether an object is useful; they ask whether it brings joy, or whether it suits the serene, uncluttered self the reader is invited to become. That is the idiom of the advertisement, merely turned inward. The emptied room is itself a commodity, photographed, admired and, not infrequently, furnished afresh with a few costly pieces chosen for their restraint.\nThere is also the awkward question of who can afford austerity. To discard a spare coat is painless for someone who can buy another the moment it is needed; for a household that cannot, the spare coat is not clutter but insurance. Minimalism, in this light, can be a luxury that disguises itself as thrift.\nNone of this makes possessions virtuous, or hoarding wise. My quarrel is with the movement's claim to moral superiority, not with the tidy shelf.",
+      "question": "The author would be least likely to disagree with which one of the following?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Asking whether a thing brings joy echoes advertising rather than escaping it."
+        },
+        {
+          "id": "2",
+          "text": "Owning less is a luxury in every case, and the poor gain nothing from it."
+        },
+        {
+          "id": "3",
+          "text": "Because the minimalist buys nothing for a while, the movement is a true break with consumerism."
+        },
+        {
+          "id": "4",
+          "text": "Keeping many possessions is wiser than owning few, since spares serve as insurance."
+        }
+      ],
+      "answer": "1",
+      "steps": [
+        "Find the turn. Two turns: least, and disagree. Least likely to disagree is most likely to agree; the two turns cancel.",
+        "Say the plain search, before reading a choice. Which of these would the author most readily agree with? Not which is least related to the passage, and not which sounds least extreme: which one the author's own lines support.",
+        "Test each choice against the lines, and mark it. Choice 1: agreed; the first paragraph calls the joy test the idiom of the advertisement turned inward. Choice 2: not agreed; the author says minimalism can be a luxury, not that it is one in every case. Choice 3: not agreed; the author grants the narrow respect, then argues the movement is not the rebellion it claims. Choice 4: not agreed; the last paragraph denies that hoarding is wise.",
+        "Take the choice the plain search asks for, and check it is not the reverse. Choice 1 is the one the author would agree with, so it is the answer. Check the reverse: the three others are claims the author would dispute, which is what least likely to disagree rules out."
+      ],
+      "wrong": [
+        {
+          "choice": "2",
+          "why": "The author says minimalism can be a luxury, for those who can replace what they discard; every case, and the poor gaining nothing, go far past that.",
+          "fault": "too strong"
+        },
+        {
+          "choice": "3",
+          "why": "The close one: its first half is the author's own concession, that the minimalist buys nothing for a while; but the author grants this only in one narrow respect and then argues the movement is not a true break.",
+          "fault": "half right"
+        },
+        {
+          "choice": "4",
+          "why": "The author says the opposite in the last paragraph: none of this makes hoarding wise. The spare coat is insurance only for a household that cannot replace it.",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "kind": "mistakes",
+      "read": {
+        "rule": "Every question whose first way uses S-untangle-stem (144), sorted by id; every twentieth read, from the first: their css.json traps and solution.json wrong-choice lines only.",
+        "ids": [
+          "2017-s1-q10",
+          "2019-s1-q08",
+          "2020-s1-q16",
+          "2021-s2-q02",
+          "2022-s2-q17",
+          "2023-s2-q09",
+          "2024-s2-q19",
+          "2025-s3-q13"
+        ]
+      },
+      "items": [
+        {
+          "mistake": "Under a turned stem, taking as the one not given a choice the passage does give, because it is put in other words, in bolder words, or in more general terms than the lines.",
+          "fault": "true but not what is asked",
+          "seen_in": 6,
+          "ids": [
+            "2017-s1-q10",
+            "2020-s1-q16",
+            "2021-s2-q02",
+            "2022-s2-q17",
+            "2023-s2-q09",
+            "2025-s3-q13"
+          ],
+          "shown_in": [
+            "example 1, choice 4",
+            "example 2, choice 4",
+            "the try, choice 1"
+          ]
+        },
+        {
+          "mistake": "Reading not given or not discussed as not the author's own view: a point the passage reports in another's voice is taken as missing from it.",
+          "fault": "misread question",
+          "seen_in": 3,
+          "ids": [
+            "2020-s1-q16",
+            "2021-s2-q02",
+            "2023-s2-q09"
+          ],
+          "shown_in": [
+            "example 2"
+          ]
+        },
+        {
+          "mistake": "Reading a least stem as least related, or least obvious: taking the choice that looks far from the subject, when it does bear on the claim, and missing the one the stem asks for.",
+          "fault": "misread question",
+          "seen_in": 2,
+          "ids": [
+            "2019-s1-q08",
+            "2024-s2-q19"
+          ],
+          "shown_in": [
+            "example 3"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "subject": "sleep in two parts",
+      "passage": "We are told, with the confidence usually reserved for settled science, that a healthy adult sleeps in one unbroken stretch of seven or eight hours, and that waking in the small hours is a symptom to be treated. The historical record is less obliging. Diaries, court depositions and household manuals from the centuries before street lighting refer casually to a first and a second sleep, separated by an hour or so of wakefulness in which people prayed, tended fires, talked or simply lay thinking. Nobody regarded the interval as a disorder.\nIt would be rash to conclude that divided sleep is our natural state and the single block an aberration. The evidence is patchy, drawn largely from people who wrote things down, and artificial light may have compressed the night for reasons that are perfectly benign. What the record does establish is narrower but still useful: the unbroken night is a norm with a history, not a law of the body. Someone who lies awake at three may be anxious; she may equally be keeping an older schedule that nobody has told her is respectable.",
+      "question": "Which of the following would the author be least likely to accept?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "The single unbroken night is a habit with a history, not a law of the body."
+        },
+        {
+          "id": "2",
+          "text": "Waking in the small hours need not be a sign that something is wrong."
+        },
+        {
+          "id": "3",
+          "text": "Records from before street lighting speak of a first and a second sleep."
+        },
+        {
+          "id": "4",
+          "text": "The old records show that sleep in two parts is the body's natural pattern."
+        }
+      ],
+      "kept_apart": {
+        "answer": "4",
+        "steps": [
+          "Find the turn. Least likely to accept: one turn. Three choices the author would accept, one the author would not.",
+          "Say the plain search, before reading a choice. Which of these would the author reject? Not which is least interesting, or least often said: which one the author's lines rule out.",
+          "Test each choice against the lines, and mark it. Choice 1: accepted; it is the author's own conclusion, that the unbroken night is a norm with a history. Choice 2: accepted; the last sentence says one who lies awake at three may be keeping an older schedule. Choice 3: accepted; the first paragraph says so. Choice 4: rejected; the second paragraph calls this conclusion rash, since the evidence is patchy.",
+          "Take the choice the plain search asks for, and check it is not the reverse. Choice 4 is the one the author would not accept, so it is the answer. Check the reverse: the three others are claims the passage makes, which is why least likely to accept rules them out."
+        ],
+        "wrong": [
+          {
+            "choice": "1",
+            "why": "The close one, for its bold wording; but it is the author's own conclusion, in other words: a norm with a history, not a law of the body.",
+            "fault": "true but not what is asked"
+          },
+          {
+            "choice": "2",
+            "why": "The author accepts this: one who wakes at three may be anxious, or may be keeping an older schedule.",
+            "fault": "true but not what is asked"
+          },
+          {
+            "choice": "3",
+            "why": "The first paragraph says diaries, depositions and manuals from before street lighting refer to a first and a second sleep.",
+            "fault": "true but not what is asked"
+          }
+        ]
+      }
+    }
+  ]
+}

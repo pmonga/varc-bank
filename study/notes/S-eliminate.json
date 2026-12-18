@@ -1,0 +1,356 @@
+{
+  "status": "draft",
+  "skill": "S-eliminate",
+  "note": "0092",
+  "shape": "Decided by the planning chat, 18 Dec 2026: the shape of 0089 (idea, know, two or three examples, mistakes, try; each wrong choice with a line and one of the six faults; the try's answer, steps and wrong lines in kept_apart; shown_in; a subject for each passage) with its four changes: the last example at CAT's grade with one close wrong choice, named as the close one in its line, and the try no easier; a usual mistake may be a misread question; the right choice the longest in at most one item; the last passage in the kind of prose CAT uses. S-eliminate is a habit (study/skills.md, Habits): taught once here and practised in every module after. Its routine, the same six steps in the same order in every example and in the try: read the stem; each choice in turn, kept or struck by naming its fault; one stands, read once more. Across the examples and the try, each of the six faults is named on at least one wrong choice. What I would still change: the stems here ask what the passage states, as the module does; a later module's notes could show the habit on other kinds.",
+  "pieces": [
+    {
+      "kind": "idea",
+      "lines": [
+        "This is a habit, not a skill for one kind of question: you will do it on every choice of every question from here on.",
+        "Wrong choices go wrong in six set ways: too strong, outside the text, a part for the whole, a twist or reversal, half right, true but not what is asked.",
+        "Take the choices one at a time. Hold each to the lines, and either keep it or strike it by naming its fault.",
+        "If you cannot name a fault, do not strike the choice: keep it and look again.",
+        "When one choice stands, read it against the lines once more before you take it."
+      ]
+    },
+    {
+      "kind": "know",
+      "entries": [
+        {
+          "id": "K-choice-faults",
+          "for_this": "The six faults are the names you strike by. Too strong: an always, a never, an every that the lines do not allow. Outside the text: never said. Part for the whole: one piece offered as the whole. Twist or reversal: the lines' pieces turned round. Half right: one half matches, the other does not. True but not what is asked: said in the passage, but an answer to another question."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 1,
+      "subject": "a village's shared bread oven",
+      "passage": "In the village of Orsa, bread is still baked in a single stone oven that belongs to everyone. The oven stands in a small house of its own near the church, and each family has a day on which it may use it. On that day the family lights the fire before dawn, keeps it burning for about three hours until the stones are white with heat, and then rakes out the ashes. The loaves go in as soon as the floor is swept, and they bake on the stored heat alone.\nA family seldom bakes only for itself. When the fire has taken so long to make, it seems a waste to bake a few loaves, so neighbours bring their own dough and slide it in beside the rest. Each loaf is marked with a cut of its owner's sign, so that no one takes home the wrong bread.\nThe oven is cold in high summer, when the fields need every hand, and busiest in the weeks before the winter feasts.",
+      "question": "According to the passage, why do neighbours bring their own dough on a family's baking day?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "The village does not allow any family to bake its bread at home on a stove of its own."
+        },
+        {
+          "id": "2",
+          "text": "A family is never allowed to bake for itself alone."
+        },
+        {
+          "id": "3",
+          "text": "The fire takes so long to make that a few loaves alone would waste it."
+        },
+        {
+          "id": "4",
+          "text": "A family bakes many loaves, and so it must keep the fire burning for three hours."
+        }
+      ],
+      "answer": "3",
+      "steps": [
+        "Read the stem: what it asks, and of which lines. It asks for a reason (why), and points to the neighbours' dough: the second paragraph.",
+        "Choice 1: hold it to the lines; keep it, or strike it by naming its fault. Struck: outside the text. Nothing is said of baking at home, or of what the village allows.",
+        "Choice 2: the same. Struck: too strong. The lines say a family seldom bakes only for itself, not that it is never allowed to.",
+        "Choice 3: the same. Kept. The lines say that when the fire has taken so long to make, a few loaves would waste it.",
+        "Choice 4: the same. Struck: twist or reversal. The fire burns long to heat the stones, and that is why many loaves are baked; the choice turns cause and effect round.",
+        "One stands: read it against the lines once more. Choice 3. The second paragraph gives this reason in nearly these words."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "The passage never speaks of baking at home, nor of any rule against it.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "2",
+          "why": "The lines say a family seldom bakes only for itself; never allowed turns a habit into a rule.",
+          "fault": "too strong"
+        },
+        {
+          "choice": "4",
+          "why": "The passage runs the other way: the long fire comes first, to heat the stones, and the many loaves follow so as not to waste it.",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 2,
+      "subject": "a bridge of woven grass",
+      "passage": "High in the mountains, a footbridge of woven grass has crossed the same gorge for at least five hundred years. It is not, strictly, the same bridge. Grass rots, and so each year the families of the four villages on either side gather to make a new one. Every household twists a length of cord from the tough grass of the slopes; the cords are plaited into thick cables, the cables are dragged across the gorge, and in three or four days a new bridge hangs beside the old, which is cut loose and left to fall into the river.\nA steel bridge was built a short way downstream some years ago, and most traffic now uses it. The villages rebuild the grass bridge all the same. The elders say the work is the one time in the year when all four villages labour side by side, and that a bridge made by every household belongs to every household. Visitors also come to watch, and some families sell them food during the days of the building.",
+      "question": "According to the passage, what reason do the elders give for rebuilding the grass bridge, now that a steel bridge stands nearby?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Grass rots, so a bridge made of grass has to be made again every year."
+        },
+        {
+          "id": "2",
+          "text": "The work joins the four villages, and a bridge made by every household belongs to them all."
+        },
+        {
+          "id": "3",
+          "text": "The work joins the four villages, and the steel bridge downstream is too narrow to carry all the traffic."
+        },
+        {
+          "id": "4",
+          "text": "An old law of the region requires the villages to keep the grass bridge in use."
+        }
+      ],
+      "answer": "2",
+      "steps": [
+        "Read the stem: what it asks, and of which lines. It asks for the elders' reason, and for keeping the custom now that a steel bridge stands: not why a grass bridge wears out, and not any reason at all. The lines are the elders' words in the second paragraph.",
+        "Choice 1: hold it to the lines; keep it, or strike it by naming its fault. Struck: true but not what is asked. Said in the first paragraph, but it explains why a grass bridge must be renewed, not why the villages still renew it.",
+        "Choice 2: the same. Kept. Both halves are the elders' words: the work brings all four villages together, and a bridge made by every household belongs to every household.",
+        "Choice 3: the same. Struck: half right. The first half is the elders'; the second is not, and sits ill with the lines, which say most traffic now uses the steel bridge.",
+        "Choice 4: the same. Struck: outside the text. No law is mentioned.",
+        "One stands: read it against the lines once more. Choice 2. It gives both halves of what the elders say."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "Grass does rot, as the first paragraph says; but that answers why a new bridge is needed each year, not why the elders keep the custom.",
+          "fault": "true but not what is asked"
+        },
+        {
+          "choice": "3",
+          "why": "Its first half is the elders' reason; its second is no reason they give, and sits ill with the passage, which says most traffic now uses the steel bridge.",
+          "fault": "half right"
+        },
+        {
+          "choice": "4",
+          "why": "The passage mentions no law at all.",
+          "fault": "outside the text"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 3,
+      "subject": "open contests for public buildings",
+      "passage": "Open competitions for great public buildings enjoy a reputation for fairness that their results do little to justify. In principle, anyone may enter, and the best design wins. In practice, a jury confronted with two hundred entries must decide quickly, and what survives a hurried inspection is seldom the patient plan that would serve its users well. It is the arresting image: the cantilever that seems to defy gravity, the façade that photographs well at dusk. The winning drawing is, in effect, an advertisement for a building, judged by people who will neither pay for it nor work in it.\nThe consequences arrive later and are borne by others. Costs swell as engineers labour to realise forms that were never tested against a budget; librarians discover that the dramatic atrium leaves them no wall for shelves. Nor is the contest as open as it claims, since only established practices can afford to produce elaborate entries with no promise of payment.\nI do not conclude that competitions should be abolished. A brief written with the eventual occupants, and a jury obliged to visit comparable buildings, would temper their worst tendencies. But we should stop mistaking a spectacle of choice for the substance of it.",
+      "question": "According to the author, what is the chief fault in the way open competitions choose a design?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "A hurried jury rewards the striking image rather than the plan that would serve the building's users."
+        },
+        {
+          "id": "2",
+          "text": "Librarians find that the dramatic atrium of a winning design leaves them no wall on which to put their shelves."
+        },
+        {
+          "id": "3",
+          "text": "Juries judge the entries quickly, and so they reward the designs that are cheapest to build."
+        },
+        {
+          "id": "4",
+          "text": "Juries never choose a building that the people who use it can work in."
+        }
+      ],
+      "answer": "1",
+      "steps": [
+        "Read the stem: what it asks, and of which lines. It asks for the chief fault in how a design is chosen: the whole of the author's complaint about the choosing, not one of its results. The lines are the first paragraph, and the second for its results.",
+        "Choice 1: hold it to the lines; keep it, or strike it by naming its fault. Kept. The first paragraph: a jury deciding quickly passes over the plan that would serve users and picks the arresting image.",
+        "Choice 2: the same. Struck: part for the whole. The atrium without shelves is one result the author gives, one case of the fault, not the fault in the choosing.",
+        "Choice 3: the same. Struck: half right. Juries do judge quickly; but the winners swell in cost, so cheapest to build is against the lines.",
+        "Choice 4: the same. Struck: too strong. The author says the patient plan seldom survives; never, of every building chosen, goes past that.",
+        "One stands: read it against the lines once more. Choice 1. It is the author's complaint about how the jury chooses, whole."
+      ],
+      "wrong": [
+        {
+          "choice": "2",
+          "why": "This is one consequence the author gives in the second paragraph, a single case of the fault; the stem asks for the fault in the choosing itself.",
+          "fault": "part for the whole"
+        },
+        {
+          "choice": "3",
+          "why": "The close one: its first half matches, since juries must decide quickly; but the passage says costs swell after the choice, so the winners are not the cheapest to build.",
+          "fault": "half right"
+        },
+        {
+          "choice": "4",
+          "why": "The author says the plan that would serve users seldom survives a hurried inspection; never goes further than the lines allow.",
+          "fault": "too strong"
+        }
+      ]
+    },
+    {
+      "kind": "mistakes",
+      "read": {
+        "rule": "Every question that uses S-eliminate in any of its ways (570), sorted by id; every fortieth read, from the first: their css.json traps and solution.json wrong-choice lines only. Two of the 15 (a sentence that does not belong, an order of sentences) showed no fault of a choice that fits a mistake here.",
+        "ids": [
+          "2017-s1-q01",
+          "2017-s2-q13",
+          "2018-s1-q22",
+          "2018-s2-q32",
+          "2019-s2-q05",
+          "2020-s1-q15",
+          "2020-s3-q09",
+          "2021-s1-q23",
+          "2022-s1-q03",
+          "2022-s3-q01",
+          "2023-s1-q17",
+          "2023-s3-q18",
+          "2024-s2-q11",
+          "2025-s1-q07",
+          "2025-s3-q10"
+        ]
+      },
+      "items": [
+        {
+          "mistake": "Keeping a choice for the words, the label or the setting it shares with the passage, when what it says runs against the lines: a word in its other sense, a label that the facts contradict, a case set up like the passage's but turned.",
+          "fault": "twist or reversal",
+          "seen_in": 5,
+          "ids": [
+            "2020-s3-q09",
+            "2021-s1-q23",
+            "2022-s1-q03",
+            "2025-s1-q07",
+            "2025-s3-q10"
+          ],
+          "shown_in": [
+            "example 1, choice 4",
+            "the try, choice 1"
+          ]
+        },
+        {
+          "mistake": "Keeping the choice that looks the most complete or balanced, because it names both sides or both halves, when one of its halves is wrong.",
+          "fault": "half right",
+          "seen_in": 5,
+          "ids": [
+            "2017-s1-q01",
+            "2020-s1-q15",
+            "2023-s1-q17",
+            "2023-s3-q18",
+            "2025-s3-q10"
+          ],
+          "shown_in": [
+            "example 2, choice 3",
+            "example 3, choice 3"
+          ]
+        },
+        {
+          "mistake": "Keeping a choice that adds something the passage never says: a call, a link, a rule, a person or a place of its own.",
+          "fault": "outside the text",
+          "seen_in": 5,
+          "ids": [
+            "2018-s2-q32",
+            "2020-s3-q09",
+            "2023-s1-q17",
+            "2023-s3-q18",
+            "2024-s2-q11"
+          ],
+          "shown_in": [
+            "example 1, choice 1",
+            "example 2, choice 4",
+            "the try, choice 3"
+          ]
+        },
+        {
+          "mistake": "Keeping the vivid example, or one part, when the stem asks for the whole point.",
+          "fault": "part for the whole",
+          "seen_in": 4,
+          "ids": [
+            "2017-s1-q01",
+            "2020-s1-q15",
+            "2023-s1-q17",
+            "2024-s2-q11"
+          ],
+          "shown_in": [
+            "example 3, choice 2"
+          ]
+        },
+        {
+          "mistake": "Reading the stem loosely: testing a choice by whether it sounds likely, grand or bold, not by what the stem asks of the passage (a reason the passage gives, a point the author makes).",
+          "fault": "misread question",
+          "seen_in": 2,
+          "ids": [
+            "2017-s2-q13",
+            "2019-s2-q05"
+          ],
+          "shown_in": [
+            "example 2"
+          ]
+        },
+        {
+          "mistake": "Keeping a choice a shade stronger than the lines: some made most, seldom made never.",
+          "fault": "too strong",
+          "seen_in": 1,
+          "ids": [
+            "2024-s2-q11"
+          ],
+          "shown_in": [
+            "example 1, choice 2",
+            "example 3, choice 4"
+          ]
+        },
+        {
+          "mistake": "Keeping a choice that is in the passage but answers another question: how the examples are chosen, not what they show.",
+          "fault": "true but not what is asked",
+          "seen_in": 1,
+          "ids": [
+            "2023-s3-q18"
+          ],
+          "shown_in": [
+            "example 2, choice 1",
+            "the try, choice 2"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "subject": "the suburban lawn",
+      "passage": "The neat green lawn is so familiar a feature of the suburban house that it is easy to mistake it for nature. It is nothing of the sort. A lawn is a monoculture held in a state of arrested growth, demanding water in dry summers, fertiliser in spring and the weekly attention of a machine. Its origins lie in the estates of the landed rich, for whom an expanse of grass that fed no animal and grew no crop was a quiet boast: only those who did not need their land to yield anything could afford to keep it idle.\nThe boast outlived the estates. When the suburbs spread, the lawn came with them, shrunk to a strip but still freighted with the old meaning of leisure and respectability. Householders who let their grass grow long can still face the disapproval of neighbours, and in some places a fine.\nThose who now urge us to sow wildflowers, or to let the grass go to seed, are often accused of untidiness. The charge misses the point. The meadow is not a lapse in care but a different kind of it, attentive to insects and soil rather than to the gaze of the street.",
+      "question": "According to the passage, why was a wide lawn a mark of standing on the old estates?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Its grass fed the owner's animals through the winter months."
+        },
+        {
+          "id": "2",
+          "text": "It demanded water in dry summers, fertiliser in spring and the weekly care of a machine."
+        },
+        {
+          "id": "3",
+          "text": "Grass was rare in that country, and so it was costly to grow."
+        },
+        {
+          "id": "4",
+          "text": "It showed that the owner could afford to let land yield nothing."
+        }
+      ],
+      "kept_apart": {
+        "answer": "4",
+        "steps": [
+          "Read the stem: what it asks, and of which lines. It asks for a reason (why), and points to the lawn on the old estates: the end of the first paragraph.",
+          "Choice 1: hold it to the lines; keep it, or strike it by naming its fault. Struck: twist or reversal. The lines say the estate lawn fed no animal; the choice says it fed them.",
+          "Choice 2: the same. Struck: true but not what is asked. The passage says a lawn demands all this, but it gives that as what a lawn is, not as why it showed standing; the machine, besides, is the suburb's.",
+          "Choice 3: the same. Struck: outside the text. Nothing is said of grass being rare or costly to grow.",
+          "Choice 4: the same. Kept. The lines: only those who did not need their land to yield anything could afford to keep it idle.",
+          "One stands: read it against the lines once more. Choice 4. The first paragraph gives this reason after its colon."
+        ],
+        "wrong": [
+          {
+            "choice": "1",
+            "why": "The passage says the opposite: the estate lawn fed no animal and grew no crop.",
+            "fault": "twist or reversal"
+          },
+          {
+            "choice": "2",
+            "why": "The close one: the passage does say a lawn demands water, fertiliser and a machine, but as what a lawn is; the reason it showed standing is that the land was kept idle.",
+            "fault": "true but not what is asked"
+          },
+          {
+            "choice": "3",
+            "why": "The passage never says grass was rare, or costly to grow.",
+            "fault": "outside the text"
+          }
+        ]
+      }
+    }
+  ]
+}

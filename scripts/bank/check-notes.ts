@@ -1,5 +1,5 @@
 /**
- * The check of the learning notes (the bank's note 0089), run on every note after:
+ * The check of the learning notes (the bank's note 0089, made stricter by note 0092), run on every note after:
  *
  *   npx tsx scripts/bank/check-notes.ts                 every note in study/notes/
  *   npx tsx scripts/bank/check-notes.ts --skill <id>    study/notes/<id>.json only
@@ -7,7 +7,7 @@
  * A learning note is one JSON file, study/notes/<skill id>.json: "status", "skill" (its file's name), "note", "shape", and "pieces",
  * each with a "kind", in this order: idea; know; two or three examples; mistakes; try. It ends with 0, or with 1 and names each fault
  * (never a past paper's words), when:
- *   1. the file cannot be read, has no status, or its skill is not its file's name;
+ *   1. the file cannot be read, its status is not "draft" or "validated" (note 0092), or its skill is not its file's name;
  *   2. a piece is missing or out of order, or there are fewer than two or more than three examples;
  *   3. the idea is not one to six lines;
  *   4. an example or the try has not four choices with distinct ids, or its answer is not one of them, or a wrong choice has no line
@@ -18,6 +18,14 @@
  *   7. the knowledge entries the skill rests on (study/skills.md) are not all in know;
  *   8. any string of it holds eight words in a row of a passage, question or choice of the bank (past_papers/read: pastShingles of
  *      check-records.ts, the same test check-records runs on our records).
+ * And, from note 0092, over a note's examples and try together (its items):
+ *   9. the right choice is the longest of its item's choices (by words, wordCount; a tie for longest counts) in more than one item;
+ *  10. a choice id is the answer of more than two items;
+ *  11. a mistake has no fault, or one that is neither of the six nor "misread question" (allowed in mistakes only); a mistake's
+ *      shown_in names a place that is not "example N, choice C" or "the try, choice C", or a choice that is not a wrong choice of that
+ *      item, or one whose fault is not the mistake's; a "misread question" mistake points to anything but an example ("example N",
+ *      whose steps show the stem read rightly);
+ *  12. for the habit S-eliminate (by its id): one of the six faults is named on no wrong choice of its items.
  */
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -27,11 +35,19 @@ import { SHINGLE, pastShingles, readLists } from "./check-records.js";
 import { wordCount } from "./records.js";
 
 export const NOTES_DIR = join("study", "notes");
-export const STATUS = "a proposal, until the planning chat decides it";
+/** A note is a draft until a blind session has answered its items (note 0093 says when "validated" may stand). */
+export const STATUSES = ["draft", "validated"];
 export const KINDS = ["idea", "know", "example", "mistakes", "try"] as const;
 /** The six faults of K-choice-faults (study/knowledge.md), by the names a note gives them. */
 export const FAULTS = ["too strong", "outside the text", "part for the whole", "twist or reversal", "half right", "true but not what is asked"];
 export const PASSAGE_WORDS = { least: 120, most: 220 };
+/** The fault of a usual mistake that is a question read wrongly; allowed in mistakes only (note 0092). */
+export const MISREAD = "misread question";
+/** The habit whose items must name each of the six faults on some wrong choice (note 0092), by its id. */
+export const HABIT_ALL_FAULTS = "S-eliminate";
+/** The most items a choice id may be the answer of, and the most items whose right choice may be the longest (note 0092). */
+export const MOST_SAME_ANSWER = 2;
+export const MOST_RIGHT_LONGEST = 1;
 
 export interface NotesResult { code: 0 | 1; problems: string[]; checked: string[] }
 
@@ -78,6 +94,82 @@ function checkItem(at: string, passage: unknown, choices: unknown, answer: unkno
   for (const x of ws) if (!ids.includes(x?.choice) || x?.choice === answer) problems.push(`${at}: a wrong choice line for ${String(x?.choice)}, which is not a wrong choice`);
 }
 
+/** An example or the try, as the checks of note 0092 see it: its place's name, choices, answer and wrong lines. */
+interface Item { name: string; example?: number; choices: { id: string; text: string }[]; answer: unknown; wrong: { choice?: unknown; fault?: unknown }[] }
+
+function itemsOf(pieces: any[]): Item[] {
+  const out: Item[] = [];
+  let nEx = 0;
+  for (const p of pieces) {
+    if (p?.kind !== "example" && p?.kind !== "try") continue;
+    const k = p.kind === "try" ? p.kept_apart ?? {} : p;
+    const choices = (Array.isArray(p.choices) ? p.choices : []).filter((c: any) => typeof c?.id === "string" && typeof c?.text === "string");
+    const wrong = Array.isArray(k.wrong) ? k.wrong.filter((w: unknown) => w && typeof w === "object") : [];
+    if (p.kind === "example") { nEx++; out.push({ name: `example ${nEx}`, example: nEx, choices, answer: k.answer, wrong }); }
+    else out.push({ name: "the try", choices, answer: k.answer, wrong });
+  }
+  return out;
+}
+
+/** The checks of note 0092 over a note's items: the longest choice, the answers' places, the mistakes' shown_in, the habit's faults. */
+function checkItems(at: string, skill: string, pieces: any[]): string[] {
+  const problems: string[] = [];
+  const items = itemsOf(pieces);
+
+  // 9. the right choice the longest in at most one item
+  const longest = items.filter((it) => {
+    const right = it.choices.find((c) => c.id === it.answer);
+    if (!right) return false;
+    return wordCount(right.text) >= Math.max(...it.choices.map((c) => wordCount(c.text)));
+  });
+  if (longest.length > MOST_RIGHT_LONGEST)
+    problems.push(`${at}: the right choice is the longest (by words, ties counted) in ${longest.length} items (${longest.map((x) => x.name).join(", ")}), more than ${MOST_RIGHT_LONGEST}`);
+
+  // 10. no choice id the answer more than twice
+  const byId = new Map<string, string[]>();
+  for (const it of items) if (typeof it.answer === "string") byId.set(it.answer, [...(byId.get(it.answer) ?? []), it.name]);
+  for (const [id, where] of [...byId].sort()) if (where.length > MOST_SAME_ANSWER)
+    problems.push(`${at}: choice ${id} is the answer more than twice (${where.join(", ")})`);
+
+  // 11. the mistakes: their faults, and what they point at
+  const mp = pieces.find((p) => p?.kind === "mistakes");
+  const ms: any[] = Array.isArray(mp?.items) ? mp.items : [];
+  for (const [i, m] of ms.entries()) {
+    const mat = `${at} mistake ${i + 1}`;
+    const fault = m?.fault;
+    if (fault !== MISREAD && !FAULTS.includes(fault)) {
+      problems.push(`${mat}: its fault (${String(fault)}) is neither one of the six (${FAULTS.join(", ")}) nor "${MISREAD}"`);
+      continue;
+    }
+    const shown: unknown[] = Array.isArray(m?.shown_in) ? m.shown_in : [];
+    if (m?.shown_in !== undefined && !Array.isArray(m.shown_in)) problems.push(`${mat}: shown_in is not a list`);
+    for (const s of shown) {
+      const place = String(s);
+      if (fault === MISREAD) {
+        const e = /^example (\d+)$/.exec(place);
+        if (!e) problems.push(`${mat}: a "${MISREAD}" mistake points to "${place}"; it may point only to an example ("example N"), never to a choice`);
+        else if (!items.some((it) => it.example === Number(e[1]))) problems.push(`${mat}: shown_in names ${place}, which is not there`);
+        continue;
+      }
+      const c = /^(example (\d+)|the try), choice (\S+)$/.exec(place);
+      if (!c) { problems.push(`${mat}: shown_in names "${place}", not "example N, choice C" or "the try, choice C"`); continue; }
+      const it = items.find((x) => x.name === c[1]);
+      if (!it) { problems.push(`${mat}: shown_in names ${c[1]}, which is not there`); continue; }
+      const w = it.wrong.find((x) => x.choice === c[3]);
+      if (c[3] === it.answer || !it.choices.some((x) => x.id === c[3]) || !w) problems.push(`${mat}: shown_in names ${place}, which is not a wrong choice of ${it.name}`);
+      else if (w.fault !== fault) problems.push(`${mat}: shown_in names ${place}, whose fault (${String(w.fault)}) is not the mistake's (${fault})`);
+    }
+  }
+
+  // 12. the habit names each of the six faults
+  if (skill === HABIT_ALL_FAULTS) {
+    const named = new Set(items.flatMap((it) => it.wrong.map((w) => w.fault)));
+    const missing = FAULTS.filter((f) => !named.has(f));
+    if (missing.length) problems.push(`${at}: the habit ${skill} names no wrong choice of its examples and try with ${missing.join(", ")}`);
+  }
+  return problems;
+}
+
 function checkOne(root: string, skill: string, lists: { skills: Set<string>; knowledge: Set<string> }, rests: Map<string, string[]>, past: Set<string>): string[] {
   const at = `${NOTES_DIR}/${skill}.json`.split("\\").join("/");
   const path = join(root, NOTES_DIR, `${skill}.json`);
@@ -85,7 +177,7 @@ function checkOne(root: string, skill: string, lists: { skills: Set<string>; kno
   let note: any;
   try { note = JSON.parse(readFileSync(path, "utf8")); } catch { return [`${at}: not JSON`]; }
   const problems: string[] = [];
-  if (note?.status !== STATUS) problems.push(`${at}: status is not "${STATUS}"`);
+  if (!STATUSES.includes(note?.status)) problems.push(`${at}: status is not one of ${STATUSES.map((x) => `"${x}"`).join(", ")}`);
   if (note?.skill !== skill) problems.push(`${at}: its skill is not its file's name (${skill})`);
   if (!lists.skills.has(skill)) problems.push(`${at}: ${skill} is not on study/skills.md`);
   if (typeof note?.note !== "string" || !note.note.trim()) problems.push(`${at}: no note number`);
@@ -117,6 +209,8 @@ function checkOne(root: string, skill: string, lists: { skills: Set<string>; kno
       checkItem(pat, p.passage, p.choices, k?.answer, k?.wrong, problems);
     }
   }
+
+  problems.push(...checkItems(at, skill, pieces));
 
   // 6. every id named is on the lists
   const all = strings(note);
