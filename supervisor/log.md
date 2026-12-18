@@ -1649,3 +1649,14 @@ One short entry for each round, newest last.
 - **Sent 0193** (blind 20 over the 5 drafts; stops if 0192 not on main) and **0194** (blind 21 + readers-20-21).
 - Decided nothing. for-owner: Taken in 18:47.
 - Queue: 0191 (running), 0192, 0193, 0194.
+
+## Round 151, Fri 18 Dec 2026, 18:51–18:56 IST
+
+- New: reports 0191, 0192, 0193 (read whole); merged `4c0eeda` (0191), `ff8afca` (0192), `6836bee` (0193). No new owner entry. Agent on 0194 (the last queued).
+- **Reviewed `6d277ae..6836bee`.** 0191: made-2025-s2-q06-2 (4 unit files, draft). 0192: its facts in metadata.json (4 claims, all true; I agree). 0193: blind-20 + compare-20 (5 items, 5 agree, all sure; matches the files). BANK_STATUS 3 lines. No code, test, package, protected, brief or past_papers change; no secret; no skip/only/todo. **Sound.**
+- q06-2: answered it myself before reading its record: agree, sure. Read whole: an invented village and maker; a common pattern, not one real history with names changed. Right choice not the longest.
+- Ran in my copy (main `6836bee`, load ~2): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (23 active, 0 validated, 5 draft).
+- Parents of CAT 2024 slot 1, by my count from the records: sets p1, p3, p4; alone q01, q02, q04, q09, q10, q19, q24. Blocked: p2 and q03 (q13, q03 on the list for a person).
+- **Sent 0195** (the five drafts validated and made active, copy of 0182; each only if readers-20-21 shows record = 20 = 21, both sure; stops if 0194 not on main) and **0196** (briefs of CAT 2024 slot 1's sets; grain test and whole-brief test named; stops if 0195 not on main).
+- Decided nothing. for-owner: Taken in 18:56.
+- Queue: 0194 (running), 0195, 0196.

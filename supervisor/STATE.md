@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 18:56 IST, round 151.
+
+- **Head of `main` last reviewed:** `6836bee` (0193 merge; 0191 `4c0eeda`, 0192 `ff8afca`). Reports 0191, 0192, 0193 read whole. **All sound.**
+  - Diff `6d277ae..6836bee`: 4 unit files of made-2025-s2-q06-2 (draft); its facts (4 claims, all true; I agree); blind-20 + compare-20 (5/5 agree, sure); BANK_STATUS 3 lines. No code, test, package, protected, brief or past_papers change; no secret.
+  - q06-2: my answer first: agree, sure. Not a real history retold. Right not longest.
+  - Ran (main 6836bee, load ~2, agent on 0194): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (23 active, 0 validated, 5 draft).
+- **Queue:** 0194 (running), 0195, 0196 (both sent this round).
+- **On 0194:** blind 21 + readers-20-21. Check: only blind-21, compare-21, readers-20-21 + BANK_STATUS; blind commit alone first; any differ or not sure: read that unit.
+- **On 0195:** the five drafts (s2-q05-1, s2-q06-2, s2-q22-1, s3-q06-1, s3-q14-1) validated + active, each only if readers-20-21 shows record = 20 = 21, both sure. Check: only 5 metadata.json + BANK_STATUS; review entry note 0195; made-active --dry 0 after; expect 28 active, 0 draft. **Then CAT 2025 is done: give the count by kind and by skill of active sets and alone questions under "Taken in" (from-owner entry 10, order 4); a kind or skill with fewer than three is made for first.**
+- **On 0196:** briefs of CAT 2024 slot 1's sets (my count: p1, p3, p4; p2 blocked by q13 on person list). Check: only new briefs + BANK_STATUS; read every line at the grain and each brief whole (no real story); parent_doubt where our record is not sure.
+- **Next notes to write:** 0197 briefs of 2024 slot 1's standing-alone questions (my count: q01, q02, q04, q09, q10, q19, q24; q03 blocked), copy of 0149 with 0196's rules 4 and 5. Then units made from 0196's briefs (copy of 0158) and 0197's (copy of 0159), fact lists, blinds, validate/active. `docs/For_the_reader.md` note (entry 10: one note after CAT 2025's sets are done; not urgent). Learning notes for skills with none (entry 10, order 3). Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 150:**
+
 **Written:** Fri 18 Dec 2026, 18:46 IST, round 150.
 
 - **Head of `main` last reviewed:** `6d277ae` (0190 merge; 0189 `915fe46`). Reports 0189, 0190 read whole. **Both sound.**

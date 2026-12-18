@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 18:56 IST. Slot 2's summary is made again (0191), its fact list is in (0192), and a first fresh session has answered the five draft questions blind (0193). Checked: sound.** All checks pass (500 tests) on `main` `6836bee`.
+  - 0191: I answered it before reading its record: agree, sure. An invented village and maker; it retells no real history.
+  - 0192: 4 claims, all true. I agree.
+  - 0193: 5 of 5 agree with our records, each sure.
+  - **Sent:** 0195 (the five drafts made live, each only if the second fresh session agrees too, sure); 0196 (briefs for CAT 2024 slot 1's reading sets: the start of CAT 2024). With 0195, every CAT 2025 question that may be a parent has its made question live; I give the count by kind and by skill then.
+  - Queue: 0194 (running), 0195, 0196.
+
 - **18 Dec 2026, 18:47 IST. Slot 3's two fact lists are in (0189), and slot 2's summary brief is rewritten with the faulty made question taken out (0190). Checked: sound.** All checks pass (500 tests) on `main` `6d277ae`.
   - 0189: 7 claims, all true. I read each: I agree.
   - 0190: I read the new brief whole. It no longer tells one real story; its fixed parts are kept. The making rules now say a made-up case is made up whole.
