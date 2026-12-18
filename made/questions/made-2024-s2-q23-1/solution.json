@@ -1,0 +1,37 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "The verdict the hedge softens",
+      "steps": [
+        "The line after the second gap says 'that verdict is perhaps a touch more tangled than it sounds'; it needs a bold verdict just before it.",
+        "The given sentence is such a verdict: it goes in the gap just before that line; find the choice that names it."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "gap 4 parts 'the numbers hold up' from the numbers that back it, the four hundred grown-ups and what was reported; and 'that verdict' earlier is left with no verdict before it"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the study's own claim is modest, that naming a chore aloud may help; the next line, 'Shoddy work?', doubts the study, not a verdict; and 'that verdict' earlier is left with no verdict before it"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "at gap 1 the label 'Batty, people said' has not yet come, so 'the batty ones' points to nothing; and the hedge's 'that verdict' would be far from it, with the run of blame and the turned tables between"
+    }
+  ],
+  "check": "the opener calls the group together for glad tidings; short lines give the blame, the labels and the tips; 'Yet the tables have turned' turns; then 'that verdict is perhaps a touch more tangled' needs a verdict just before it, and only the given sentence gives one; the study line is modest ('may help'); 'Shoddy work? Far from it: the numbers hold up' leads straight to the numbers in the closer. At gap 2 the hedge's verdict is met, and 'the batty ones' follows the label; at gap 1 the label is not yet said and the blame and the turned tables stand between; at gap 3 the next line doubts the study, not a verdict; at gap 4 the sentence parts 'the numbers hold up' from the numbers. The sentence is far bolder than the study, so it cannot sum up any later part",
+  "sure": "sure",
+  "doubt": null
+}

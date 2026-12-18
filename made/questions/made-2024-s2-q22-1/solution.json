@@ -1,0 +1,37 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "What invention needs, and what stifles it",
+      "steps": [
+        "Trace the report: fashion always fenced makers in, but now the fence stands closer; a fresh shape needs loose hands that do not inspect each step; makers now freeze for fear a bold design will not sell, and that caution kills invention.",
+        "Choose the summary that keeps freedom as needed and fear as what stifles new work, and adds nothing."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "the milliner gives an account of what invention needs and what now harms it; this choice turns it into orders, and it drops the fear of not selling that she blames"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "she says a fresh shape comes only to hands that do not halt to inspect each pleat; she never lays down a firm rule that making and judging are two kinds of thought that can never meet"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "she blames makers' own fearful caution, not shops that stop them, and she says that caution kills invention, the making of new things, not that the whole craft will end"
+    }
+  ],
+  "check": "the report opens on a liberty the craft has lost; the milliner grants that fashion always fenced makers in, says the fence now stands closer since a fresh shape comes only to hands that do not inspect each pleat, calls finding the shape through the fingers the whole of invention, tells how makers now freeze at each notion for fear it will not sell, and closes that such caution kills invention; the chosen summary keeps both halves, the freedom needed and the fear that holds back invention, and adds nothing",
+  "sure": "sure",
+  "doubt": null
+}

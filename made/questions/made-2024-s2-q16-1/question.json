@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s2-q16-1",
+  "answer_form": "choice",
+  "text": "One sentence has been taken out of the paragraph below. Pick the gap, 1 to 4, where it fits best.\nSentence: The touring troupes of the road age did not start the spread of puppet shows in Orvenna.\nParagraph: Puppet shows are usually said to have spread through Orvenna, an imagined hill country, after its roads were built; yet the spread began centuries earlier, in an age most histories skip... Then the herders of the high valleys wanted shows for their autumn fairs. Carvers on the far coast, to meet that wish, remade their puppets light enough to carry up the passes. ____(1)____ Those first journeys opened routes still walked long after the roads came. ____(2)____ Yet the early age differed: the herders and carvers who met then were nearly equal in means, both poor and on foot. ____(3)____ They came by wagon on the new roads, changed the old plays and added new ones, but built on paths centuries old. ____(4)____ Had the spread not begun long before, no troupe could have reached so many valleys so fast.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Gap 1"
+    },
+    {
+      "id": "2",
+      "text": "Gap 4"
+    },
+    {
+      "id": "3",
+      "text": "Gap 2"
+    },
+    {
+      "id": "4",
+      "text": "Gap 3"
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}

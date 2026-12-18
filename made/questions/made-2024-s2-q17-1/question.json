@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s2-q17-1",
+  "answer_form": "choice",
+  "text": "One sentence has been taken out of the paragraph below. Pick the gap, 1 to 4, where it fits best.\nSentence: Yet that same dry summer the drained basin was found full of fine grey grit, though none was ever washed into it and none lay upstream.\nParagraph: The old keeper of the ford below the falls of Teyne, an invented valley, noticed something strange about the deep basin the falls had carved. ____(1)____ Every spring, floods rolled boulders of soft grey stone over the falls, and each year she counted dozens more going into the basin. ____(2)____ No one could say why the floods brought only grey boulders, never the hard red stone of the upper slopes, nor why, when the basin was drained one dry summer, not one grey boulder lay in it. ____(3)____ It took years to show that the swirling water had been grinding the grey boulders, little by little, into that grit. ____(4)____",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Gap 2"
+    },
+    {
+      "id": "2",
+      "text": "Gap 4"
+    },
+    {
+      "id": "3",
+      "text": "Gap 1"
+    },
+    {
+      "id": "4",
+      "text": "Gap 3"
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}

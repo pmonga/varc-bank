@@ -1,0 +1,48 @@
+{
+  "asks": "which of five sentences does not belong in the paragraph the other four make",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "four sentences: an imagined country's unease with a claim about where its great forest fires come from, the root of that unease, a fact that denies either cause alone, and the resistance in spite of it; the fifth turns to a careless camper's wrong"
+  },
+  "entry_point": "the opener's unease, and 'In spite of this'",
+  "ways": [
+    "The unease, its root and the resistance"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "its blunt claim about every careful student of forests can seem out of tone",
+      "parent_choice": "1",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "its 'uneasy listeners' can seem only to repeat the opener",
+      "parent_choice": "5",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it can read as an aside on how foresters are treated",
+      "parent_choice": "4",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "choice": "5",
+      "why_tempting": "its general unease can seem loose, with nothing before it",
+      "parent_choice": "3",
+      "fault": "a general opener taken for a stray"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "all five sentences",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "fair: its blunt claim can seem out of tone"
+    }
+  }
+}

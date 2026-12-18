@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s2-q15-1",
+  "answer_form": "choice",
+  "text": "Read the paragraph, then pick the summary of it that keeps its essence best.\nAt the fire festival of Lanterholm, an imagined town, the finest shows have come from crossing a line between kinds of work. The firework makers, who mix and pack the shells, work with the designers who plan each show, the crews who fire it and the riggers who build its frames. Yet their ways of working often clash. First, makers keep what each test teaches them secret, while designers pass their notes round freely. Also, many makers distrust the designers' computers, which fire each shell on time. Still, the wish to work together is real, and the gains are plain.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Lanterholm's makers and designers once clashed over secret notes and firing computers, but they have since settled their differences, and the gains are plain."
+    },
+    {
+      "id": "2",
+      "text": "Lanterholm's finest shows rest on the makers' trust in the designers' firing computers, which lets the two kinds of work meet without any trouble."
+    },
+    {
+      "id": "3",
+      "text": "In Lanterholm, the firework makers and the crews who fire the shells truly wish to work together, and the gains of their work are plain to see."
+    },
+    {
+      "id": "4",
+      "text": "In Lanterholm, makers and designers clash over keeping notes and over firing computers, but they still wish to work together, and the gains are plain."
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}

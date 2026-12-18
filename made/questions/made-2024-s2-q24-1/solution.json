@@ -1,0 +1,48 @@
+{
+  "answer": "1",
+  "right_order": [
+    5,
+    3,
+    2,
+    4
+  ],
+  "ways": [
+    {
+      "name": "The unease, its root and the resistance",
+      "steps": [
+        "The sentence opening 'In spite of this' needs a fact before it: the one that denies that dry weather alone or piled-up fuel alone makes a great fire.",
+        "Two sentences give the unease and its root, a wish to blame the weather alone, which the resistance rests on.",
+        "The sentence on the careless camper, a wrong that no theory of fuel excuses, is a separate point: it is the odd one."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "'In spite of this' in another sentence needs a fact just before it, and this is that fact: it turns against the wish to blame weather alone by denying that either cause alone makes a great fire"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "it gives the root of the unease: a wish to blame the weather alone, which would ask no one to change how forests are kept"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "it ties the fact to the resistance: in spite of the fact, foresters who trace the fires' roots still meet resistance, the point the paragraph builds to"
+    },
+    {
+      "choice": "5",
+      "why_wrong": "it opens the paragraph: it states the unease with the claim about fuel and quenching that the rest explain"
+    }
+  ],
+  "check": "opener (5): the unease with the claim that great fires owe much to quenching every small fire; root (3): uneasy listeners would rather blame the weather alone, since weather asks no one to change (a cause given for the feeling, by sense, no pointing word); fact (2): 'Yet' no careful student holds that dry weather alone or piled-up fuel alone makes a great fire (a turn against the wish, by sense); concession (4): 'In spite of this' (the one join by a pointing word alone) foresters still meet resistance. The sentence on the careless camper (1) turns to a wrong that no theory of fuel excuses, where the four explain why the claim meets resistance: first, it would open on a camper with no claim or unease stated; after the opener, it would part the unease from its root; after the root, it would part the wish to blame the weather from the 'Yet' that turns against that wish; after the fact, it would part the fact from 'In spite of this', which needs it; last, no sentence leads to a camper, and the paragraph has already reached the resistance it builds to. No sentence of the four needs it",
+  "sure": "sure",
+  "doubt": null
+}

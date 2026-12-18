@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s2-q05-1",
+  "answer_form": "choice",
+  "text": "Read the paragraph, then pick the summary of it that keeps its essence best.\nIn the imagined city of Ostrevel, the health board, unlike a householder with a swatter, fights mosquitoes by its four-tool model: draining still water, screening homes, spraying the adults and stocking ponds with fish that eat the young. Under that model it does all it can to weaken and scatter each summer's swarms before its main spraying crews are sent out. Indeed, still water, where mosquitoes lay their eggs, has long been the board's chief target, and it is always struck first. Its inspectors check drains, ditches and garden ponds as a matter of routine, though some nature groups worry, since a drained pond also loses its frogs. As rooftop water tanks have spread through the newer districts, much of the draining has passed to a small, door-to-door form, done by hired checkers. The board's own survey defines these checkers as part-time workers paid to find and empty standing water on private ground. They now work in some forty wards, tipping out flowerpots, capping tanks and, at the greatest cost, filling in disused wells.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Under its four-tool model, Ostrevel's health board strikes still water first, inspects drains and ponds routinely, and now hires checkers to empty standing water door to door."
+    },
+    {
+      "id": "2",
+      "text": "Under its four-tool model, Ostrevel's health board inspects drains and ponds routinely and sends hired checkers to empty standing water alongside its main spraying crews."
+    },
+    {
+      "id": "3",
+      "text": "To weaken and scatter each summer's swarms, Ostrevel's health board relies above all on hired checkers, the chief use it makes of its four-tool model."
+    },
+    {
+      "id": "4",
+      "text": "Ostrevel's health board hires checkers to tip out flowerpots and cap tanks, and it turns the loss of frogs from drained ponds into a warning aimed at its own residents."
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}

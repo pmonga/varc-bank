@@ -1,0 +1,38 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "The second half of the puzzle",
+      "steps": [
+        "The paragraph builds a puzzle: grey boulders go into the basin and are never found again, and years later the answer is that they were ground into grit.",
+        "That answer, 'into that grit', needs the grit named before it: a stuff given out though none was taken in.",
+        "The given sentence turns, by 'Yet that same dry summer', against the drained basin that held no boulder, and leads straight to the answer: it goes in the gap between them; find the choice that names it."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "at gap 1 no boulder has been named, and no summer or draining, so 'that same dry summer' and 'the drained basin' point to nothing and 'Yet' has nothing to turn on"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "at gap 2 the boulders have only gone in; the dry summer and the draining that found none of them come only in the next line, so 'that same dry summer' and 'the drained basin' need a thing not yet said; and the sentence would part the line on the boulders going in from the question about why only grey ones came"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "at gap 4 the answer, 'into that grit', has already come with no grit named before it, and the puzzle would be raised after it was solved"
+    }
+  ],
+  "check": "the opener promises something strange about the basin; the next line has grey boulders rolled in each spring; the next asks why only grey ones came and finds none of them in the drained basin; the last says years showed the water grinding them 'into that grit'. The sentence needs the dry summer and the drained basin said before it ('that same dry summer', 'the drained basin'), and its 'Yet' turns against the boulders found gone; the last line needs the grit named before it; only gap 3 lies between the two. At gap 1 nothing is named; at gap 2 the dry summer and the draining are not yet said; at gap 4 'that grit' has come first. The sentence brings in the grit, so it cannot sum up any later part",
+  "sure": "sure",
+  "doubt": null
+}

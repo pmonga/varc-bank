@@ -1,0 +1,38 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "The model, the first target, the routine and the checkers",
+      "steps": [
+        "Trace the paragraph: a board's four-tool model; still water, the field of one tool, struck first; drains and ponds checked as routine; hired checkers who now empty standing water door to door, in many wards.",
+        "Find the choice that keeps the model, the still water struck first, the routine checks and the hired checkers, adding nothing and bending nothing.",
+        "Each other choice adds a point, ranks the checkers too high or moves the draining to the wrong time: choose the one left."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "the checkers and their flowerpots and tanks are in the paragraph, and so are the frogs, but only as the nature groups' worry; the paragraph never has the board use that loss, nor aim anything at its own residents"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the checkers are one small form of one tool, a part of the draining that has passed to them; the paragraph never ranks them above the other tools or calls them the model's chief use"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the paragraph says the board works on the swarms before its main spraying crews are sent out, and strikes still water first; this choice sets the draining beside the main crews instead"
+    }
+  ],
+  "check": "the paragraph opens on the board's four-tool model, says the board works on the swarms before its main crews go out, makes still water the target struck first, has its inspectors check drains and ponds as routine (the frogs only as a side worry of nature groups), then tells of hired checkers who now do a door-to-door form of the draining in some forty wards; the chosen summary keeps the model, still water first, the routine and the checkers, and adds nothing",
+  "sure": "sure",
+  "doubt": null
+}
