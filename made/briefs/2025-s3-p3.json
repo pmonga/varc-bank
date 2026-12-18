@@ -1,0 +1,168 @@
+{
+  "id": "2025-s3-p3",
+  "of": "passage",
+  "note": "0148",
+  "status": "draft",
+  "kind_of_writing": "a passage of social and legal history that traces a modern dispute over a draft law back to the older law it copied, and to the long debate that came before that older law",
+  "words": 499,
+  "paragraphs": 4,
+  "reading_weight": "middling: plain but long sentences, many dates and named bodies, a few legal and official terms; about six hard words",
+  "tone": "factual, critical of the state's line, even-handed in places",
+  "features": [
+    "a first paragraph giving a quarrel between officials and local groups over a draft law; the second paragraph opens by saying the quarrel grew wider and gives the ground at once, that the draft was modelled on an older law; a question asks what made it wider, and wrong choices bring back the first quarrel's charges or a verdict the text leaves to its two sides",
+    "an account that rests on several steps: the old taking of rights had no earlier precedent, one named cause drove the loss of the resource, and local people hold the longest claim to it; a question asks for the one fact that would leave the account standing, and it fits the account's picture of control imposed from outside",
+    "two laws compared at several points across the text, one still in force and one never passed; a question asks what the two do not share, and the answer is an effect the text ties to another cause at another time",
+    "a paragraph that lists changes the state has made and the one main demand it has turned down; a question asks which reform has not yet happened"
+  ],
+  "questions": [
+    {
+      "parent": "2025-s3-q17",
+      "kind": "inference",
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ],
+      "steps": [
+        "Go to the opening of the second paragraph.",
+        "Note the ground given there for the wider quarrel: the draft copied an older law.",
+        "Choose the choice that names that ground."
+      ],
+      "form": "four choices, each one sentence; the stem quotes two phrases of the text",
+      "asks": "what turned a first quarrel into a wider one, as the text has it",
+      "right_answer": "names the ground the second paragraph gives at once: the draft repeated the controls of the older law",
+      "traps": [
+        {
+          "parent_choice": "2",
+          "trap": "tells the first quarrel, not what widened it, and adds a verdict on one side that the text never passes",
+          "fault": "half right"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the charge that began the first quarrel, true in the text, but not what made it grow wider",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "pins on the draft an aim the text gives to the older system of management, not to the draft",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s3-q18",
+      "kind": "strengthen-weaken",
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ],
+      "steps": [
+        "Restate the stem: three facts cut against the account; find the one that does not.",
+        "Test the first: it undercuts the local people's claim to care for the resource.",
+        "Test the second: it gives the old taking of rights a precedent the text denies.",
+        "Test the third: it removes the cause of loss the text names.",
+        "The fourth fits the picture of control imposed from outside; choose it."
+      ],
+      "form": "four choices, each a clause completing the stem; the stem asks for the exception",
+      "asks": "the one fact, of four, that would not weaken the account the text gives",
+      "right_answer": "a fact that fits the text's picture of management imposed with no regard for local rights",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "can read as a side point about a later worry, but it makes the local people the cause of the loss and so cuts against their claim",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "looks like a remark on an earlier age, yet it gives a precedent the text says there was none of",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "seems a mere detail of supply, but it takes away the one cause of loss the text names",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s3-q19",
+      "kind": "fact-stated",
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ],
+      "steps": [
+        "Test the first: each law came with a bitter debate, so it is shared.",
+        "Test the second: the draft was modelled on the older law, so it is shared.",
+        "Test the fourth: each widens the state's hold on the resource, so it is shared.",
+        "The third is tied to another cause at another time, and the draft never took effect; choose it."
+      ],
+      "form": "four choices, each a short sentence; the stem asks for the one not shared",
+      "asks": "the one feature the text does not give to both laws",
+      "right_answer": "an effect the text ties to another cause in an earlier age, and that a draft never passed could not have had",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the two debates sit far apart in the text, so a reader may miss that both are told",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "sounds like an outside charge, but the text says the draft was modelled on the older law, so both share it",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "the text never states it of both in one place, so it may seem not shared, yet both rest on the state's hold over the resource",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s3-q20",
+      "kind": "fact-stated",
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ],
+      "steps": [
+        "Go to the third paragraph's list of changes.",
+        "Find the one demand the state has turned down.",
+        "Choose the choice that names it."
+      ],
+      "form": "four choices, each a short phrase",
+      "asks": "which reform the state has not yet made",
+      "right_answer": "the critics' main demand, which the state still refuses: giving up part of its sole hold to people and their communities",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "names what the state already holds and the critics want it to give up, the reverse of a reform still awaited",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "a sweeping step the text neither reports nor says anyone asked for",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "a change the text says has begun, so it is not one still to come",
+          "fault": "true but not what is asked"
+        }
+      ]
+    }
+  ]
+}

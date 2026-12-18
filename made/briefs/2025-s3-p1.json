@@ -1,0 +1,166 @@
+{
+  "id": "2025-s3-p1",
+  "of": "passage",
+  "note": "0148",
+  "status": "draft",
+  "kind_of_writing": "an essay of art and cultural criticism that sets a traditional way of making stories and pictures against a modern, self-aware one, and accounts for the gap by two powers of the mind, each tied to one basic dimension of experience",
+  "words": 504,
+  "paragraphs": 4,
+  "reading_weight": "middling to heavy: long abstract sentences, a few runs of listed images, no figures; about seven hard words",
+  "tone": "appreciative, interpretive, a little speculative",
+  "features": [
+    "an opening paragraph that lists how the traditional stories blur the lines between kinds of being, then heads off a misreading: they still keep rules, and they join feeling to the motif; a question asks why things that are not human show feeling there, and wrong choices borrow the mark of the opposed mode, deny the rules the text keeps, or pass a judgement the text never makes",
+    "a paragraph that says it will explain a distinction and then pairs each of two powers of the mind with one dimension of experience; a question asks for the difference, and wrong choices keep one true half beside a claim not made, or report what one group leans on in place of the difference",
+    "a chain in the third paragraph: one aim judged out of reach, so a turn to another aim, proved by a ritual; a further point about a system of knowledge is added after it; a question asks the reason for the ritual",
+    "an account of a dreamlike way of making that rests on several marks (no ordered sequence, art merged with daily life, a loose frame); a question asks which of four facts would leave the account standing, and the one that does is a practice the text itself reports"
+  ],
+  "questions": [
+    {
+      "parent": "2025-s3-q02",
+      "kind": "inference",
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-context-clues"
+      ],
+      "steps": [
+        "Find the opening paragraph's account of how the stories work.",
+        "Note what it says: kinds of being merge freely, and feeling is linked to the motif.",
+        "Pick the choice that names that free crossing between kinds of being.",
+        "Choose it."
+      ],
+      "form": "four choices, each a short phrase completing the stem",
+      "asks": "the cause, as the text gives it, of a feature of the traditional stories",
+      "right_answer": "names the fluid line between kinds of being that the first paragraph describes",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "gives the mark of the modern mode the text sets against these stories, so it fits the wrong side of the contrast",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "reads the freedom from order as freedom from every rule, when the text says plainly that rules remain",
+          "fault": "too strong"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "passes a low judgement on the stories that the text, which writes of them with respect, never makes",
+          "fault": "outside the text"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s3-q03",
+      "kind": "fact-stated",
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ],
+      "steps": [
+        "Find the paragraph that sets out the distinction.",
+        "Note which dimension of experience each power is paired with.",
+        "Choose the choice that keeps both pairs."
+      ],
+      "form": "four choices, each one sentence",
+      "asks": "the main difference between two powers of the mind, as the text draws it",
+      "right_answer": "keeps both of the text's pairings: one power for one dimension, the other power for the other",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "opens with a half the text does say, then sets beside it a claim about the other power that the text never offers as the contrast",
+          "fault": "half right"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "says which power one group leans on, a true point of the text, but not how the two powers differ",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "takes words the text uses of one group's practice and turns them into the general nature of the two powers",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s3-q04",
+      "kind": "fact-stated",
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ],
+      "steps": [
+        "Find the ritual in the third paragraph.",
+        "Note what it is given as proof of.",
+        "Choose the choice that names that aim."
+      ],
+      "form": "four choices, each one sentence",
+      "asks": "why a group keeps a ritual, as the text explains it",
+      "right_answer": "names the aim the ritual is said to prove: mastery over the dimension the group turned to",
+      "traps": [
+        {
+          "parent_choice": "2",
+          "trap": "tells how the ritual is done, by its objects, not why it is done",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "a true point from the same paragraph, added after the ritual, but it is not the ritual's reason",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "gives as the group's aim the very aim the text says it gave up",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s3-q05",
+      "kind": "strengthen-weaken",
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ],
+      "steps": [
+        "Restate the stem: find the one fact that does not cut against the dreamlike account.",
+        "Test the first choice against the text's claim that art and daily life merge.",
+        "Test the second against the claim that no sequence is followed.",
+        "Test the third against the claim that the stories are dreamlike, not ruled by reason.",
+        "The fourth repeats a practice the text reports, so it cannot weaken; choose it."
+      ],
+      "form": "four choices, each a clause completing the stem; the stem asks for the exception",
+      "asks": "the one fact, of four, that would not weaken the text's account of a dreamlike way of making",
+      "right_answer": "a practice the text itself reports, which therefore cannot cut against the account",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "a reader who forgets that the text has the art take in daily life sees no clash; in fact it denies that mark",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "sounds like an ordinary fact about stories, but it denies the lack of order the text stresses",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "sounds neutral, but stories bound by plain reason would not be dreamlike, so it weakens",
+          "fault": "twist or reversal"
+        }
+      ]
+    }
+  ]
+}
