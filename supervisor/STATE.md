@@ -1,5 +1,22 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 20:48 IST, round 161.
+
+- **Head of `main` last reviewed:** `d36ce81` (0205 merge). Report 0205 read whole. **Sound.**
+  - Diff `e201e65..d36ce81`: old p1-1 set (17 files) renamed to p1-2 set + BANK_STATUS 1 line. No code, test, package, protected, brief, other made unit or past_papers change; no secret; no skip/only/todo.
+  - By code (mine): passage text and paragraphs word for word (only id, note, question ids differ; facts gone, as meant). q05-2, q06-2, q08-2: same choice texts, places shuffled, answer text and every why_wrong same. q07-2: one new choice text (choice 3), its why_wrong and trap line new; answer text same.
+  - Solved q07-2 before its answer: choice 4, agrees, sure. New choice 3 speaks only of the invented councils; wrong as not given. Right longest: q07-2 tie only (1 of 4).
+  - Ran (main d36ce81, load ~6, agent on 0206): types 0; npm test 500 pass; check-made 0 (no facts: p1-2; make again: p3-1, p4-1, q19-1); check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (28 active, 13 draft).
+  - Agent's slip (own words): read 5 lines of BANK_STATUS by tail where the note allowed grep -c. Harmless (our own status page); noted, no action.
+- **Decided this round:** nothing.
+- **Queue:** 0206 (running, p3-2 afresh), 0207 (p4-2 afresh), 0208 (q19-2).
+- **On 0206/0207/0208:** as rounds 159-160 below.
+- **Next notes to write:** one note, the fact lists of p1-2 (only q07-2 choice 3 new, but list it whole), p3-2, p4-2, q19-2, once 0206-0208 merge (copy of 0202/0204); then blinds x2 of the whole draft sheet (0200's three, 0201's six + q19-2, the three new sets). **Watch q24-2 (candle)** at its blind readings (round 157). Then validate/active (and take out old order units q19-4, q24-1, q06-1 when new are active). `docs/For_the_reader.md` note (entry 10; not urgent). Learning notes for skills with none (entry 10.3). Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small; mountain years (`made-2025-s3-p4-1`). Then CAT 2024 slot 2 briefs.
+- **Finding (round 156, not in a note):** a brief whose kind_of_writing fixes a field kind leaves the made passage near the parent's world (2024-s1-p3 -> demography). 0206 names worlds to avoid.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 20:40 IST, round 160.
 
 - **Head of `main` last reviewed:** `e201e65` (0204 merge). Report 0204 read whole. **Sound.**

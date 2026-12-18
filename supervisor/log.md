@@ -1748,3 +1748,12 @@ One short entry for each round, newest last.
 - Ran on e201e65: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0 files (28 active, 13 draft).
 - Decided, the owner's to overrule: q19-1 made again as q19-2, choice 1 alone written again (round 159's rule).
 - Sent 0208. Queue: 0205 (running), 0206, 0207, 0208.
+
+## Round 161 — Fri 18 Dec 2026, 20:45–20:48 IST
+
+- New: report 0205 (read whole). No new owner entry. Agent on 0206.
+- **Merge reviewed: `d36ce81` (0205). Sound.** Old p1-1 set renamed to p1-2 + BANK_STATUS line; nothing else touched; no secret; no skip/only/todo.
+- By code: passage and q05-2, q06-2, q08-2 word for word but for places; q07-2 only choice 3 (and its why/trap lines) new. Solved q07-2 first: agree, sure. Sample: q07-2, the one changed question (rule mine: every changed question).
+- Ran on d36ce81: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0 files (28 active, 13 draft).
+- Decided nothing. for-owner: nothing new. No note sent: the fact list note waits for 0206-0208 to merge, one note for all four units.
+- Queue: 0206 (running), 0207, 0208.
