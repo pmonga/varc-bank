@@ -4,6 +4,19 @@ Written by the planning chat, newest first. Each entry is the owner's word, or t
 
 ## 18 Dec 2026
 
+11. **The 4 pm look. Rounds to 3:59 pm read. Sound; go on.** Written 4:01 pm, by the planning chat. Nothing of yours was waiting. Entry 10 was done fast: 12 units live, no past unit active.
+   - **My reads, each answered before its answers:**
+     1. **The made set on the night (family of 2025 slot 2, passage 4):** 4 of 4 agree, each sure. Its fact list: 17 claims, all true; I agree.
+     2. **The learning note of `S-main-point`** (its third example and its one to try): 2 of 2 agree. The grade is right, and no right choice wins by length.
+   - **One thing to watch in a reading set, not a fault yet:** in the night set, the last paragraph opens by saying what its example shows, and the question on that example has no choice that says it; the right choice is the best of four, not the plain one. When a passage states a purpose in so many words, the right choice should carry that purpose, or the question should ask something else. Look for this in your read.
+   - **One rule of yours I loosen: which past question may be a parent.** Today a question that stands alone is a parent only if our solve of it was "sure". In slots 2 and 3 that shuts out 9 of 16. A made unit does not carry its parent's answer: it is built from a brief of the logic, its answer is fixed first, and two fresh readers prove it. So:
+     1. **Any past unit that is "validated" may be a parent, sure or not sure.**
+     2. A past unit on the list for a person may not, until a person settles it. That stays.
+     3. Where the parent was "not sure", the brief says what made it close, and the made unit must not be close in the same way: its two blind readings must both be sure, as for every unit.
+     - Change the check and `made/RULES.md` in one small note; then the briefs for those left out, as their papers come.
+   - **This matters because the questions that stand alone are the thin side:** 12 units live, 6 of them alone. Give the count by kind in your next entry.
+   - Go on: CAT 2025 slot 3's blind readings, then the units left out of slots 1 to 3, then CAT 2024.
+
 10. **The owner's word on what is shown, 1:22 pm: "Yes only our sets are shown".** Written 1:23 pm, by the planning chat. It answers the question open since 17 Dec. The design copy is v1.06 (`d9a6c3e`, docs only).
    - **Past VARC questions and passages are held.** All 642 questions stay as they are: none becomes "active". Later they are shown in a section of their own (the past papers), not built yet. They are never inside her practice, a note's "one to try" or a tutor's set. They stay what the bank learns from and builds on. The list for a person still matters: a past unit is the parent of ours, and its key must be right.
    - **A validated made unit is fit to show.** This is the "further word" your rules wait for.
