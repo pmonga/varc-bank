@@ -1,0 +1,37 @@
+{
+  "asks": "The order of four sentences that makes one paragraph.",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "Quiet children are taught to keep still; a debating coach must coax their voices out; once past the fear they enjoy it; but for everyone, how we use our voices shapes us."
+  },
+  "entry_point": "The 'But' that widens to everyone marks the last sentence.",
+  "ways": [
+    "close, then the fixed pairs",
+    "follow the story"
+  ],
+  "traps": [
+    {
+      "choice": "2134",
+      "why_tempting": "Sentence 1 also speaks of the quiet children and could seem to follow 2 at once.",
+      "parent_choice": "3241",
+      "fault": "breaks a fixed pair"
+    },
+    {
+      "choice": "4231",
+      "why_tempting": "Sentence 4 states the broad theme, which can look like an opener.",
+      "parent_choice": "1342",
+      "fault": "a closing line put first"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole paragraph",
+    "best_wrong": {
+      "choice": "2134",
+      "closeness": "near"
+    }
+  }
+}

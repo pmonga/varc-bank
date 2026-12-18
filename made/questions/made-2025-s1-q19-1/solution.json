@@ -1,0 +1,49 @@
+{
+  "answer": "2314",
+  "ways": [
+    {
+      "name": "close, then the fixed pairs",
+      "steps": [
+        "Sentence 4 begins with 'But' and widens to everyone: it closes.",
+        "The 'them' of 3 needs the quiet children named before it: 2 then 3.",
+        "The first fear faced in 1 follows the coach's work in 3: 3 then 1.",
+        "So 2314."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    },
+    {
+      "name": "follow the story",
+      "steps": [
+        "The story runs: how quiet children are raised, what the coach must do with them, how it feels once they are past it.",
+        "Then the lesson for everyone.",
+        "That is 2, 3, 1, 4."
+      ],
+      "skills": [
+        "S-order-sentences"
+      ],
+      "knowledge": [
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2134",
+      "why_wrong": "Facing the first fear (1) comes after the coaching that faces it (3), and 'them' in 3 would then point past the children."
+    },
+    {
+      "choice": "4231",
+      "why_wrong": "A sentence that begins with 'But' and turns to everyone cannot open; it needs the case of quiet children first."
+    }
+  ],
+  "check": "Read as 2314: quiet children are taught silence; as a coach I must draw their voices out; once past that fear, they enjoy arguing; but for all of us, how we use our voices shapes us.",
+  "sure": "sure",
+  "doubt": null
+}
