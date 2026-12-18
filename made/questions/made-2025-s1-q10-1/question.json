@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s1-q10-1",
+  "answer_form": "choice",
+  "text": "Read the paragraph, then pick the summary of it that keeps its essence best.\nEvery knitter takes from other knitters; what matters is how. A knitter who works from another's pattern, changes a stitch or a colour, and names the designer adds to a common stock. Such borrowing passes skill along, and over the years gives a region's knitting a character no single designer could give it. Yet the line between such borrowing and theft is thin. Copying becomes theft when it lacks the maker's leave and the copier's own work, as when a pattern is sold unchanged under a new name. Within knitting the harms are plain. Designers whose work is sold by others have less reason to publish, the patterns still offered grow guarded and costly, and beginners lose free models. Most important of all, taking without leave does not stay among knitters: it teaches the wider public that another's careful work is free for the taking, and so wears away the trust on which sharing between strangers depends.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Knitters who adapt a pattern and name its designer pass skill along and give a region's work its character, but selling a pattern unchanged under a new name keeps designers from publishing, makes the patterns left guarded and costly, and leaves beginners without free models."
+    },
+    {
+      "id": "2",
+      "text": "Borrowing a pattern with credit enriches knitting and selling it unchanged without leave harms it, though the two are hard to tell apart; above all, such theft teaches the public that others' work is free, wearing away trust between strangers."
+    },
+    {
+      "id": "3",
+      "text": "A knitter faces a plain choice between two acts, adapting another's pattern and naming its designer or selling it unchanged under a new name, and the first is always easy to tell from the second."
+    },
+    {
+      "id": "4",
+      "text": "In a region's knitting circles, designers owe it to beginners to publish all their patterns free, and if every designer did so, the copying and selling of other people's work would soon die out."
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}
