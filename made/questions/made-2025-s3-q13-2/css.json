@@ -13,19 +13,19 @@
   ],
   "traps": [
     {
-      "choice": "2",
+      "choice": "4",
       "why_tempting": "joining the comparison to a shared structure in tasting may look like a stretch",
       "parent_choice": "1",
       "fault": "true but not what is asked"
     },
     {
-      "choice": "4",
+      "choice": "3",
       "why_tempting": "its chain of if-then steps may look added to the passage",
       "parent_choice": "2",
       "fault": "true but not what is asked"
     },
     {
-      "choice": "3",
+      "choice": "1",
       "why_tempting": "the passage does not list these points in these words, so it may look unsupported",
       "parent_choice": "3",
       "fault": "true but not what is asked"
@@ -35,7 +35,7 @@
     "steps": 3,
     "reading_needed": "the whole passage, chiefly the fifth paragraph",
     "best_wrong": {
-      "choice": "3",
+      "choice": "1",
       "closeness": "fair: it puts the passage's points in new words, so it looks unsupported"
     }
   }

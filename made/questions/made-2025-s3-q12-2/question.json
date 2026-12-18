@@ -1,19 +1,19 @@
 {
-  "id": "made-2025-s3-q12-1",
+  "id": "made-2025-s3-q12-2",
   "answer_form": "choice",
   "text": "The passage suggests that, as each calendar keeps its own cycle, each theory of tasting may suit its own kind of wine, so that a procedure might reason from the premises of whichever theory fits the wine before it. For this comparison to guide the judging of wine, which one of the following must be assumed?",
   "choices": [
     {
       "id": "1",
-      "text": "Every wine belongs to exactly one kind, and no wine shares the features of two kinds, so that no wine could ever fall under two theories at once."
-    },
-    {
-      "id": "2",
       "text": "There is a reasoned way to tell, for any wine, which theory's premises suit it, so that the right premises can be chosen before the judging begins."
     },
     {
-      "id": "3",
+      "id": "2",
       "text": "One theory of tasting will in time be shown to be the correct one, so that its premises can be used to judge every wine there is."
+    },
+    {
+      "id": "3",
+      "text": "Every wine belongs to exactly one kind, and no wine shares the features of two kinds, so that no wine could ever fall under two theories at once."
     },
     {
       "id": "4",
@@ -21,5 +21,5 @@
     }
   ],
   "sentences": [],
-  "passage": "made-2025-s3-p2-1"
+  "passage": "made-2025-s3-p2-2"
 }

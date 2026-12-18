@@ -1,5 +1,5 @@
 {
-  "answer": "1",
+  "answer": "2",
   "ways": [
     {
       "name": "Find the one the passage denies",
@@ -20,15 +20,15 @@
   ],
   "wrong": [
     {
-      "choice": "2",
+      "choice": "4",
       "why_wrong": "this can be inferred: the fourth paragraph says the calendars clash yet share one structure, and that theories of tasting may be similar, each suiting its own wines"
     },
     {
-      "choice": "4",
+      "choice": "3",
       "why_wrong": "this can be inferred: it restates the second paragraph's chain of if-then steps about rules draining tasting of its variety and depth"
     },
     {
-      "choice": "3",
+      "choice": "1",
       "why_wrong": "this can be inferred: the first paragraph's appeal (an end to quarrels, relief from famous palates) and the second's doubt (traces, not the experience) give it in substance"
     }
   ],

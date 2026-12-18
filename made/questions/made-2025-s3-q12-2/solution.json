@@ -1,5 +1,5 @@
 {
-  "answer": "2",
+  "answer": "1",
   "ways": [
     {
       "name": "Find the missing link, then deny it",
@@ -20,11 +20,11 @@
   ],
   "wrong": [
     {
-      "choice": "1",
+      "choice": "3",
       "why_wrong": "the comparison needs only a way to pick the fitting theory; a world in which no kinds overlap asks far more than that"
     },
     {
-      "choice": "3",
+      "choice": "2",
       "why_wrong": "one ruling theory would end the many theories the comparison rests on; it is not what the comparison needs"
     },
     {

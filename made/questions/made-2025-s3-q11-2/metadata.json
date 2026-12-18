@@ -1,21 +1,21 @@
 {
-  "id": "made-2025-s3-q12-1",
+  "id": "made-2025-s3-q11-2",
   "section": "VARC",
   "area": "RC",
-  "kind": "assumption",
-  "family": "2025-s3-q12",
+  "kind": "main-idea",
+  "family": "2025-s3-q11",
   "source": {
     "from": "made in the bank, from its parent's brief",
     "brief": "made/briefs/2025-s3-p2.json"
   },
   "made": "written by AI",
-  "note": "0158",
+  "note": "0167",
   "status": "draft",
   "review": [
     {
       "by": "agent",
-      "note": "0158",
-      "what": "made from the brief alone, blind to the parent",
+      "note": "0167",
+      "what": "made again from the brief alone, blind to the parent: kept from made-2025-s3-q11-1 but for the right summary, written afresh to carry the last paragraph's close; the choices placed by made.ts for the new id",
       "on": "2026-12-18"
     }
   ],

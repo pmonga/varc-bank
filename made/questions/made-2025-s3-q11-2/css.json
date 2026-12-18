@@ -9,7 +9,7 @@
       4,
       5
     ],
-    "in_our_words": "an appealing scheme for judging wine is doubted and warned against, suits a school whose premises it can follow, and is set beside calendars, many clashing systems of one shape"
+    "in_our_words": "an appealing scheme for judging wine is doubted and warned against, suits a school whose premises it can follow, and is set beside calendars, many clashing systems; since nothing in a wine says which theory fits, the scheme can be only an instrument in a taster's hand"
   },
   "entry_point": "the run of the five paragraphs",
   "ways": [
@@ -17,19 +17,19 @@
   ],
   "traps": [
     {
-      "choice": "4",
+      "choice": "1",
       "why_tempting": "it keeps the passage's doubts and its comparison",
       "parent_choice": "1",
       "fault": "too strong"
     },
     {
-      "choice": "3",
+      "choice": "2",
       "why_tempting": "its first sentence is close to the passage's opening",
       "parent_choice": "2",
       "fault": "twist or reversal"
     },
     {
-      "choice": "1",
+      "choice": "3",
       "why_tempting": "the likeness and the reasoning at scale are both in the passage",
       "parent_choice": "4",
       "fault": "twist or reversal"
@@ -39,7 +39,7 @@
     "steps": 3,
     "reading_needed": "the whole passage",
     "best_wrong": {
-      "choice": "3",
+      "choice": "2",
       "closeness": "near: its first sentence follows the passage before it turns"
     }
   }

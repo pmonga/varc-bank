@@ -1,5 +1,5 @@
 {
-  "answer": "2",
+  "answer": "3",
   "ways": [
     {
       "name": "Find who drops the central test",
@@ -21,15 +21,15 @@
   ],
   "wrong": [
     {
-      "choice": "4",
+      "choice": "2",
       "why_wrong": "its label sounds set against a narrow method, but full marks less a cost for each fault is the deductive school's own test"
     },
     {
-      "choice": "3",
-      "why_wrong": "it opens with the stance usually set against the school, but its closing clause ranks wines by how few faults they show, which is the school's test itself"
+      "choice": "1",
+      "why_wrong": "it opens with a stance the judge himself sets against the school, but its closing clause ranks wines by how few faults they show, which is the school's test itself"
     },
     {
-      "choice": "1",
+      "choice": "4",
       "why_wrong": "it wears the name of a rival school, but it judges first by the cost of faults, the deductive test, and puts the rival's concern, the plot, second"
     }
   ],
