@@ -1,0 +1,39 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Read the end of the first paragraph into the turn of the second",
+      "steps": [
+        "Read the end of the first paragraph: by the cooler definition the viewer finds the new work drawing nearer.",
+        "Read the second paragraph: yet a barrier remains, the new vocabulary, which may lead a viewer to conclude that nothing is there, and which goes once the methods are understood.",
+        "So the paragraph names what really keeps viewers from taking the work as sculpture, and shows that it lifts.",
+        "Pick the choice that says that."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "the paragraph ends by saying the barrier goes once the methods are understood, and the new terms are then read as easily as the old; 'never' and 'whatever they come to learn' contradict it"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the turn word 'Yet' adds a further step to the first paragraph's answer rather than undoing it; the definition is never let go, and the paragraph ends with the barrier gone, so the charge is not left standing"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the paragraph says nothing of the second charge, on skill, and tells no one to weld; watching a sculptor at work is enough for the barrier to go"
+    }
+  ],
+  "check": "'Yet a barrier remains' follows the first paragraph's claim that the work draws nearer; the paragraph says a viewer who finds no drapery may conclude that nothing is there, and ends with the barrier going once the methods are understood",
+  "sure": "sure",
+  "doubt": null
+}
