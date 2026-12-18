@@ -71,6 +71,10 @@
  *      claim marked "true" and to be made again fails (a true claim needs no remake). A claim marked "not sure" or "false" and to be
  *      made again passes on a "draft" unit and fails on a "validated" or "active" one; the check prints, as a count with ids, the units
  *      that hold a claim to be made again.
+ *  14. (note 0137) a made passage's source is not exactly "our own writing", the first of the three kinds of made passage of
+ *      docs/What_the_design_says.md v1.04, section 6 (the owner, 18 Dec 2026): none, another string or an object fails. Kind 2 (a cut from
+ *      writing out of copyright or under a licence that allows it) waits for a site an entry of the owner's answers names; when one is
+ *      named, a note opens it with the fields the design copy lists. Kind 3 (a cut from a modern work under copyright) is held.
  *
  * Every message names ids and numbers only, never a word of a text, so the maker of a unit can run it blind (note 0099): a value read
  * from a made file is printed only when it looks like an id, else as "(not an id)".
@@ -106,6 +110,8 @@ export const DONE = ["kept", "cut", "said less", "make again"];
 /** The done that marks a draft unit to be made again (note 0115). */
 export const MAKE_AGAIN = "make again";
 export const NEED_FACTS = ["validated", "active"];
+/** The one kind of made passage used now (note 0137, rule 14): the first of the three of the design copy v1.04, section 6. */
+export const SOURCE_OWN = "our own writing";
 const FILES = ["question.json", "solution.json", "css.json", "metadata.json"];
 const FORBIDDEN = /^(level|time|key)$|(^|_)(level|time)(_|$)/i;
 /** The fields that may be empty, by file and path, and when. */
@@ -616,6 +622,7 @@ export function checkMade(rootIn: string): MadeResult {
     if (!new RegExp(`^made-${fam.replace(/[-]/g, "\\-")}-\\d+$`).test(id)) problems.push(`${at}: its id is not made-<family>-<n> (family ${fam ? tag(fam) : "none"})`);
     if (!STATUSES_MADE.includes(p.status)) problems.push(`${at}: status is not "${STATUS_MADE}" or "${STATUS_VALIDATED}"`);
     if (p.made !== MADE_HOW) problems.push(`${at}: made is not "${MADE_HOW}"`);
+    if (p.source !== SOURCE_OWN) problems.push(`${at}: its source is not "${SOURCE_OWN}" (kind 1, rule 14); kind 2 waits for a site the owner names, and kind 3 is held`);
     problems.push(...factsProblems(at, p.facts, p.status));
     if (p.facts === undefined) noFacts.push(id);
     if (holdsMakeAgain(p.facts)) makeAgain.push(id);
