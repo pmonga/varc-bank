@@ -22,5 +22,37 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0222",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Mosquitoes lay their eggs in still water.",
+        "mark": "true",
+        "why": "Their young live in water; standing water, from ponds to the water in a pot or a tank, is where they breed. The city, its board, its survey, its checkers and its forty wards are a pictured case, said plainly to be imagined, and are not listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "Draining still water, screening homes, spraying the adults and stocking ponds with fish that eat the young are ways of fighting mosquitoes.",
+        "mark": "true",
+        "why": "All four are standard means of mosquito control; some fish are kept in ponds for the very purpose of eating mosquito larvae.",
+        "done": "kept"
+      },
+      {
+        "claim": "A drained pond also loses its frogs.",
+        "mark": "true",
+        "why": "Frogs need standing water to breed and their tadpoles live in it; draining a pond takes away their home, which is why nature groups object to it.",
+        "done": "kept"
+      },
+      {
+        "claim": "Flowerpots, uncapped water tanks and disused wells hold standing water where mosquitoes can breed.",
+        "mark": "true",
+        "why": "Small held water is a known breeding place, above all for the mosquitoes that live near houses; tipping out pots and covering tanks are the usual advice, and an open well holds water too.",
+        "done": "kept"
+      }
+    ]
+  }
 }
