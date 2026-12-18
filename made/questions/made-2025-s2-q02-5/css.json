@@ -1,13 +1,13 @@
 {
-  "asks": "why a waste the text names cannot be avoided; the stem quotes the text's two words for it",
+  "asks": "why the plant may still bear a seeming waste the text names; the stem quotes the text's two words for it",
   "kind": "inference",
   "rests_on": {
     "paragraphs": [
       4
     ],
-    "in_our_words": "after naming the waste, the text gives the family's way of building a shoot, a leaf begun at each joint, and says only the growing was stopped"
+    "in_our_words": "after naming the scales, the text offers a likely reason the plant still bears them: its family's way of building a shoot, a leaf begun at each joint, with only the growing stopped"
   },
-  "entry_point": "the quoted words, early in the fourth paragraph",
+  "entry_point": "the quoted words, early in the fourth paragraph, and the 'why' of the sentence after them",
   "ways": [
     "Read the reason that follows the waste"
   ],
@@ -19,13 +19,13 @@
       "fault": "true but not what is asked"
     },
     {
-      "choice": "2",
-      "why_tempting": "it is the cause anyone would guess for keeping a part shaped like a leaf",
+      "choice": "1",
+      "why_tempting": "it is the use anyone would guess for a part shaped like a leaf",
       "parent_choice": "2",
       "fault": "outside the text"
     },
     {
-      "choice": "4",
+      "choice": "2",
       "why_tempting": "the text does say the savings go into flower and seed",
       "parent_choice": "3",
       "fault": "half right"

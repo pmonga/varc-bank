@@ -14,7 +14,7 @@
   ],
   "traps": [
     {
-      "choice": "4",
+      "choice": "3",
       "why_tempting": "it is the first guess the text names",
       "parent_choice": "1",
       "fault": "twist or reversal"
@@ -26,7 +26,7 @@
       "fault": "outside the text"
     },
     {
-      "choice": "3",
+      "choice": "4",
       "why_tempting": "the text does tie the blackening to the compound",
       "parent_choice": "3",
       "fault": "true but not what is asked"
@@ -36,7 +36,7 @@
     "steps": 4,
     "reading_needed": "one paragraph and a sentence of another",
     "best_wrong": {
-      "choice": "3",
+      "choice": "4",
       "closeness": "near: a stated fact of the compound"
     }
   }

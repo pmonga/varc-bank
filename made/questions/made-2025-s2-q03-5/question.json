@@ -1,15 +1,15 @@
 {
-  "id": "made-2025-s2-q03-4",
+  "id": "made-2025-s2-q03-5",
   "answer_form": "choice",
   "text": "Which one of the following results, had the botanist found it in place of the one the passage supposes, would undo her conclusion?",
   "choices": [
     {
       "id": "1",
-      "text": "Many grandchildren were pale and scaly, and many were green and leafy."
+      "text": "Some grandchildren were pale but fully leaved."
     },
     {
       "id": "2",
-      "text": "Some grandchildren were green but bore only scales."
+      "text": "Many grandchildren were pale and scaly, and many were green and leafy."
     },
     {
       "id": "3",
@@ -17,9 +17,9 @@
     },
     {
       "id": "4",
-      "text": "Some grandchildren were pale but fully leaved."
+      "text": "Some grandchildren were green but bore only scales."
     }
   ],
   "sentences": [],
-  "passage": "made-2025-s2-p1-4"
+  "passage": "made-2025-s2-p1-5"
 }

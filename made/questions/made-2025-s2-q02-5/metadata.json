@@ -1,21 +1,21 @@
 {
-  "id": "made-2025-s2-q04-4",
+  "id": "made-2025-s2-q02-5",
   "section": "VARC",
   "area": "RC",
   "kind": "inference",
-  "family": "2025-s2-q04",
+  "family": "2025-s2-q02",
   "source": {
     "from": "made in the bank, from its parent's brief",
     "brief": "made/briefs/2025-s2-p1.json"
   },
   "made": "written by AI",
-  "note": "0127",
+  "note": "0131",
   "status": "draft",
   "review": [
     {
       "by": "agent",
-      "note": "0127",
-      "what": "made again from the brief alone, blind to the parent: kept from made-2025-s2-q04-3 word for word, the choices placed by made.ts for the new id",
+      "note": "0131",
+      "what": "made again from the brief alone, blind to the parent: written afresh on the two new sentences of the fourth paragraph; the stem asks for the reason the passage offers, as a likely one; choices 2, 3 and 4 kept from made-2025-s2-q02-4, choice 1 new",
       "on": "2026-12-18"
     }
   ],

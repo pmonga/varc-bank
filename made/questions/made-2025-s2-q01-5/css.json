@@ -14,19 +14,19 @@
   ],
   "traps": [
     {
-      "choice": "4",
+      "choice": "2",
       "why_tempting": "it speaks of a cost, as if of money not spent, so it can seem not to be about a change in the plant",
       "parent_choice": "1",
       "fault": "true but not what is asked"
     },
     {
-      "choice": "3",
+      "choice": "1",
       "why_tempting": "it speaks of what the plant lacks and cannot do, so it can read as a want rather than a change",
       "parent_choice": "2",
       "fault": "true but not what is asked"
     },
     {
-      "choice": "2",
+      "choice": "4",
       "why_tempting": "it reads like a mere state of affairs, something that has happened to the roots",
       "parent_choice": "4",
       "fault": "true but not what is asked"
@@ -36,7 +36,7 @@
     "steps": 4,
     "reading_needed": "four sentences and their neighbours",
     "best_wrong": {
-      "choice": "4",
+      "choice": "2",
       "closeness": "fair: a line on a cost, which reads at first like a sum rather than a change"
     }
   }

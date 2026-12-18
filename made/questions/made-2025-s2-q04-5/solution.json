@@ -19,7 +19,7 @@
   ],
   "wrong": [
     {
-      "choice": "4",
+      "choice": "3",
       "why_wrong": "the supposed test with deer set that guess aside: the deer ate stems with and without the compound alike"
     },
     {
@@ -27,7 +27,7 @@
       "why_wrong": "the text puts the compound in the flower and describes the flower, but never gives the compound a role with insects"
     },
     {
-      "choice": "3",
+      "choice": "4",
       "why_wrong": "the blackening is a sign of the compound, seen once the plant is picked; it is not what the compound is for"
     }
   ],

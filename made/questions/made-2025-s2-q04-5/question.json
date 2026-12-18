@@ -1,5 +1,5 @@
 {
-  "id": "made-2025-s2-q04-4",
+  "id": "made-2025-s2-q04-5",
   "answer_form": "choice",
   "text": "On the evidence of the passage, the compound in the ghost plant is most likely there:",
   "choices": [
@@ -13,13 +13,13 @@
     },
     {
       "id": "3",
-      "text": "to turn the plant black once it has been picked"
+      "text": "to make its stems too bitter for deer to eat"
     },
     {
       "id": "4",
-      "text": "to make its stems too bitter for deer to eat"
+      "text": "to turn the plant black once it has been picked"
     }
   ],
   "sentences": [],
-  "passage": "made-2025-s2-p1-4"
+  "passage": "made-2025-s2-p1-5"
 }

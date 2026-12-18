@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s2-q01-5",
+  "answer_form": "choice",
+  "text": "Which one of the following lines from the passage does NOT describe how the ghost plant itself has changed to suit its way of life?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "It has no chlorophyll, the pigment that catches light, and so cannot feed itself."
+    },
+    {
+      "id": "2",
+      "text": "The ghost plant has stopped paying for leaves it could never use."
+    },
+    {
+      "id": "3",
+      "text": "Under a closed canopy, few green plants can thrive."
+    },
+    {
+      "id": "4",
+      "text": "Its roots are wrapped in a sheath of fungus."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s2-p1-5"
+}

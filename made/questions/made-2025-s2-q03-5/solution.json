@@ -20,15 +20,15 @@
   ],
   "wrong": [
     {
-      "choice": "1",
+      "choice": "2",
       "why_wrong": "these are the two grandparents' kinds; they turn up whether or not the two losses are linked, so on their own they decide nothing"
     },
     {
-      "choice": "2",
+      "choice": "4",
       "why_wrong": "a green plant with only scales shows the loss of leaves without the loss of green, which backs the conclusion that the two are apart"
     },
     {
-      "choice": "4",
+      "choice": "1",
       "why_wrong": "it is the very result the conclusion was drawn from; it supports the conclusion rather than undoing it"
     }
   ],
