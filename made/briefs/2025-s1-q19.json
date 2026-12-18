@@ -7,11 +7,12 @@
   "sentences": 4,
   "words": 113,
   "joins": [
-    "an opener that states a common view of a group and, in an aside, sets it against another group; it names the group",
-    "a pointer back to the group the opener names, giving the writer's own experience of the trait the opener states",
-    "a sentence on what follows after a change; its time clause takes that change as already made",
-    "a closer that opens with a contrast word and widens the point to everyone; it cannot open"
+    "an opener that states a common view of a group and, in an aside, sets it against another group; it names the group. It opens by sense: a general claim the rest narrow; its one pointing word looks ahead to its own claim, not back.",
+    "a pointer back to the group the opener names, giving the writer's own experience of the trait the opener states. Joined by sense, with a pointing word that does not settle it alone: a claim and its case (the general trait, then the writer's own case of it); the pointer could also land on a later sentence that names the same group.",
+    "a sentence on what follows after a change; its time clause takes that change as already made. Joined by sense: an order in time a reader must work out (the state before a change, then what follows it); no pointing word.",
+    "a closer that opens with a contrast word and widens the point to everyone; it cannot open. Joined by sense: a turn against what came before, and a widening from the case to all; the contrast word is a signal, not a pointer."
   ],
+  "pointer_joins": 0,
   "skills": [
     "S-order-sentences",
     "S-sentence-links"

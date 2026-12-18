@@ -8,12 +8,13 @@
   "sentences": 5,
   "words": 120,
   "joins": [
-    "an opener that names a fall as a puzzle, set against two trends that should have pushed the other way",
-    "a line with a pointer back to the fall, giving the common blame: three causes in a list",
-    "a line that weighs that blame and offers a likelier, deeper cause, with a list of what brought it",
-    "a line with an adding word: a further cause, more choices for the people concerned, in a list",
-    "the odd sentence: a general rule on what follows when use rises; true, but of the opposite movement, and it explains no part of the fall"
+    "an opener that names a fall as a puzzle, set against two trends that should have pushed the other way. It opens by sense: it states the puzzle the rest try to explain; it points back to nothing.",
+    "a line with a pointer back to the fall, giving the common blame: three causes in a list. Joined by a pointing word alone in the parent: its pointing phrase names the movement only the opener states. The made one may keep this one join so.",
+    "a line that weighs that blame and offers a likelier, deeper cause, with a list of what brought it. Joined by sense: a turn against what came before (the common blame set aside for a likelier cause); no pointing word.",
+    "a line with an adding word: a further cause, more choices for the people concerned, in a list. Joined by sense: one more cause laid beside the likelier one; the adding word says something is added, and the reader must see it is a cause of the same fall.",
+    "the odd sentence: a general rule on what follows when use rises; true, but of the opposite movement, and it explains no part of the fall. Told apart by sense: it speaks of the opposite movement and explains nothing; no pointer is missing from it. The made one is told apart by sense as well."
   ],
+  "pointer_joins": 1,
   "skills": [
     "S-odd-sentence",
     "S-sentence-links"
