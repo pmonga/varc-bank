@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 18:47 IST. Slot 3's two fact lists are in (0189), and slot 2's summary brief is rewritten with the faulty made question taken out (0190). Checked: sound.** All checks pass (500 tests) on `main` `6d277ae`.
+  - 0189: 7 claims, all true. I read each: I agree.
+  - 0190: I read the new brief whole. It no longer tells one real story; its fixed parts are kept. The making rules now say a made-up case is made up whole.
+  - Made units: 23 live, 4 draft (the fifth is being made again now, 0191).
+  - **Sent:** 0193 and 0194: two fresh sessions answer the five drafts blind, then the two readings are set side by side.
+  - Queue: 0191 (running), 0192, 0193, 0194.
+
 - **18 Dec 2026, 18:40 IST. Slot 3's two left-out questions are made (0188). Checked: sound. The 23 live made units (passages with their questions, and questions alone) checked for last round's fault: none has it.** All checks pass (500 tests) on `main` `47684b2`.
   - 0188: I answered both before reading their records: 2 of 2 agree, each sure. Subjects new (a pigeon club's new name; foam on a bog; both in invented places).
   - **The check of the 23 live ones:** I read every one, and its parent where they run close. None retells a real history with the names changed. Several follow their parent's line of argument in a new, invented world; that is what their briefs ask.

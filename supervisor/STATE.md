@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 18:46 IST, round 150.
+
+- **Head of `main` last reviewed:** `6d277ae` (0190 merge; 0189 `915fe46`). Reports 0189, 0190 read whole. **Both sound.**
+  - Diff `47684b2..6d277ae`: 0189: facts in 2 metadata.json (s3-q06-1 3 claims, s3-q14-1 4; all true; I read each and agree). 0190: brief 2025-s2-q06 said again; made-2025-s2-q06-1 removed (4 files); one line in made/RULES.md; BANK_STATUS 2 lines. No code, test, package, protected or past_papers change; no secret.
+  - Read the new brief 2025-s2-q06 whole myself: maker, aim, later party takes the work on and passes it on, maker gets little, later account stands. Fits many histories; no longer one real story. Fixed parts there (7 joins, 4 steps, 3 traps with parent choices 2, 3, 4). 0191's maker still asked to check its text.
+  - Ran (main 6d277ae, load ~3, agent on 0191): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (23 active, 0 validated, 4 draft).
+- **Queue:** 0191 (running), 0192, 0193, 0194 (last two sent this round).
+- **On 0191:** made-2025-s2-q06-2, blind, from the re-said brief. Check: my answer first; subject new; **not a real history with names changed** (read whole); right not longest; only 4 unit files + BANK_STATUS.
+- **On 0192:** fact list of q06-2 + rule 7 (says whether it retells a real story). Only metadata facts + BANK_STATUS.
+- **On 0193 (sent):** blind 20 over the draft sheet of 5 (s2-q05-1, s2-q06-2, s2-q22-1, s3-q06-1, s3-q14-1). Stops if no 0192, or a made text changed since 6d277ae by a note but 0191/0192. Only blind-20, compare-20 + BANK_STATUS.
+- **On 0194 (sent):** blind 21 + readers-20-21. Only blind-21, compare-21, readers-20-21 + BANK_STATUS.
+- **Next notes to write:** after 0194, validate/active for the units where record = 20 = 21, all sure (copy of 0182, several units). Then count by kind and skill when CAT 2025 done (from-owner entry 10.4 / 11); then CAT 2024. Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 149:**
+
 **Written:** Fri 18 Dec 2026, 18:38 IST, round 149.
 
 - **Head of `main` last reviewed:** `47684b2` (0188 merge). Report 0188 read whole. **Sound.**

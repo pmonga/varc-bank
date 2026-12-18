@@ -1639,3 +1639,13 @@ One short entry for each round, newest last.
 - **Sent 0192** (fact list of made-2025-s2-q06-2; copy of 0189; the fact session also says whether the text retells a real story; stops if 0191 not on main).
 - Decided nothing. for-owner: Taken in 18:40.
 - Queue: 0189 (running), 0190, 0191, 0192.
+
+## Round 150, Fri 18 Dec 2026, 18:44–18:47 IST
+
+- New: reports 0189, 0190 (read whole); merged `915fe46` (0189), `6d277ae` (0190). No new owner entry. Agent on 0191.
+- **Reviewed `47684b2..6d277ae`.** 0189: facts in 2 metadata.json (7 claims, all true; I agree). 0190: brief 2025-s2-q06 said again, made-2025-s2-q06-1 removed (draft), one line in made/RULES.md, BANK_STATUS. No code, test, package, protected or past_papers change; no secret. **Sound.**
+- Read the new brief whole: it no longer spells out one real story; fixed parts kept.
+- Ran in my copy (main `6d277ae`, load ~3): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (23 active, 0 validated, 4 draft).
+- **Sent 0193** (blind 20 over the 5 drafts; stops if 0192 not on main) and **0194** (blind 21 + readers-20-21).
+- Decided nothing. for-owner: Taken in 18:47.
+- Queue: 0191 (running), 0192, 0193, 0194.
