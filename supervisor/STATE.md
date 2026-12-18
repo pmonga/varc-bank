@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 16:03 IST, round 131.
+
+- **Head of `main` last reviewed:** `dbfd36c` (0160 merge). 0160 report read whole. **Sound.**
+  - Diff from `a94c4c8`: study/notes/S-judge-summary.json (new, draft, note 0160) + BANK_STATUS 1 line. No code, test, package, protected, past_papers, made, checks/ change. No secret, no .skip/.only/.todo.
+  - Teacher read: answered all 4 items blind from notes-blind sheet before the answers (ex1 2, ex2 4, ex3 1, try 3): 4/4 agree. Ex3 close wrong = too strong ("only those paid"); try close wrong = too weak ("may"). Right never longest; answers spread. Facts (hens lay little in winter; amateur from Latin lover; children keep score, hedged) true.
+  - Mistakes: 69 ids read; 8 items, id counts 50/49/41/28/15/9/8/2 = report.
+  - Ran (main dbfd36c, load ~6, agent on 0161): types 0; npm test 495 pass; check-notes 0; check-made 0; lists --check 0; check.ts 0; check-copy 0; notes-blind --skill S-judge-summary 0 (no answers shown).
+- **Queue:** 0161 (running since ~15:58 IST), 0162, 0163, 0164 (sent this round).
+- **On 0161:** blind of 0160; expect 4/4 agree (mine did); compare 40 old items unchanged; validated only if all agree sure.
+- **On 0162 / 0163:** as rounds 129 / 130 below.
+- **On 0164 (sent):** blind session 12 on draft sheet (21 questions: q23-3 + slot 3's 16 set questions + 4 standalones). Stops if 0162/0163 not on main, if blind-12/13 exist, or if made text changed after a94c4c8 by a note other than 0162/0163. Writes blind-12 + compare-12 only. Watch q10-1 (opposite-of) and q13-1 (maker's least sure).
+- **Next notes to write:** blind 13 + readers-12-13 (copy of 0151), then validate/active (copy of 0155) for units both blinds sure. Code look for typed-answer notes (S-order-sentences, S-sentence-links, S-odd-sentence, S-place-sentence). Count by kind and skill when CAT 2025 done. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 130:**
+
 **Written:** Fri 18 Dec 2026, 15:50 IST, round 130.
 
 - **Head of `main` last reviewed:** `a94c4c8` (0159 merge). 0159 report read whole. **Sound.**

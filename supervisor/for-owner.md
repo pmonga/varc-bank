@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 16:02 IST. The learning note "judge a summary" (0160) is merged, draft. Checked: sound.** All checks pass (495 tests).
+  - Three examples and a try, each one paragraph of our own (159-180 words): back-garden hens in an invented town, a works' suggestion box, the praise of the amateur, unscored children's games.
+  - I answered all 4 myself first: all 4 agree with ours. The last example's close wrong choice goes one step too far; the try's says too little (the new "too weak" fault). The right choice is never the longest.
+  - Usual mistakes read from all 69 of our questions of this skill: 8 mistakes, counts as the report gives.
+  - **0164 sent:** the draft sheet (21 questions: slot 3 and the remade placed sentence) answered blind, session 12, after the fact lists merge.
+  - Queue: 0161 (running, the note answered blind), 0162, 0163, 0164.
+
 - **18 Dec 2026, 15:49 IST. Slot 3's four standing-alone questions (0159) are merged, draft. Checked: sound.** All checks pass (495 tests).
   - An odd sentence out (on dancing), two summaries (earth walls for a self-builder; animal prints in mud) and a placed sentence (an invented city's trams). Each far from its past parent; by code no five-word run shared with it beyond the fixed stem.
   - I answered all 4 myself first: all 4 agree with ours, each sure. Neither summary has the longest choice right.

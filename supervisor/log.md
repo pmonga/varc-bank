@@ -1443,3 +1443,13 @@ One short entry for each round, newest last.
 - **Sent 0163** (the fact lists of the four slot 3 standing-alone questions, by a fresh session).
 - Decided nothing. for-owner: Taken in 15:49.
 - Queue: 0160 (running), 0161, 0162, 0163.
+
+## Round 131, Fri 18 Dec 2026, 15:59–16:03 IST
+
+- New: 0160's report (read whole); merged `dbfd36c`. No new owner entry. Agent on 0161; 0162, 0163 queued.
+- **Reviewed `a94c4c8..dbfd36c` (0160).** The learning note of `S-judge-summary` (new, draft) and one BANK_STATUS line. No code, test, package, protected, past_papers, made or checks change; no secret; no .skip/.only/.todo.
+- My read: all 4 items answered from the blind sheet before the answers: 4 of 4 agree. Facts true. Mistakes: 69 ids, 8 items, counts match the report.
+- Ran in my copy (main `dbfd36c`, load ~6): types 0; npm test 495 pass; check-notes 0; check-made 0; lists --check 0; check.ts 0; check-copy 0; notes-blind 0.
+- **Sent 0164** (the draft sheet, 21 questions, answered blind: session 12).
+- Decided nothing. for-owner: Taken in 16:02.
+- Queue: 0161 (running), 0162, 0163, 0164.
