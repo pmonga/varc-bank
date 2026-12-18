@@ -6,6 +6,8 @@ Note 0093 did its work on `work/0093-notes-blind-stated-detail` and stopped befo
 
 Note 0094 writes a new file in `checks/` too (`checks/apply-idea-read.json`), and its note did not allow the page either. If 0094 stopped for the same test, this note finishes it as well.
 
+**Added by the supervisor before this note started (18 Dec, round 82):** 0094 did not stop. It named its file on the page and in the test itself, and merged (`f63b8a3`). The supervisor read that change and accepts it. So: 0094 is on `main`; leave it alone (rule 2), and add nothing for `apply-idea-read.json` in rule 3 (it is named already). This note is only about 0093's two kinds.
+
 **If the branch `work/0093-notes-blind-stated-detail` is not on the remote, or `main` already holds its commits, stop and say so.**
 
 ## The rules

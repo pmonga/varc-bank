@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 07:57 IST. The 54 uses of the skill "apply an idea to a new case" were read against its line (note 0094, merged and checked).** All checks pass (313 tests, up 7).
+  - 38 fit; 14 moved, because the case is in the passage (7 to "locate and read", 7 to "supported or not"); 2 not sure, left as they are. Only the skill ids of the 14 records changed; no answer, "sure" or status (my check by code: 28 files, 0 other changes).
+  - **My own read of 19 of them** (every 5th, all the moved ones up to 10, both not sure): none I would change; 2 moved ones are on the line (2018 slot 1 q31, 2020 slot 1 q09), both fair either way.
+  - A check by code now holds the list: a question naming the skill must be on it, and one marked "moved" may not name it.
+  - Next for the agent: 0095 (our own sets, running), 0096 (the reader page, then 0093 merged), **0097 and 0098 sent now:** the learning notes of the next module, `M-inference` ("supported or not", "apply an idea"), then their blind answer. 0097 asks for stricter answers here: inference is where readers part most.
+
 - **18 Dec 2026, 07:49 IST. The 12 items of the three learning notes were answered blind by a fresh session: 12 of 12 agree, all sure. Not on `main` yet, for a small reason; mended by a note.** (note 0093)
   - The blind answers were committed alone and first; the agent saw only the sheet. Each note may now be "validated" by the rule, and is, on its branch. With my own blind read (round 80) that is three readers agreeing on every item.
   - A check by code now holds the rule: a note says "validated" only with a blind file and a fresh compare, every item agreeing and sure.
@@ -268,6 +274,10 @@ Nothing.
 Nothing of mine. (Yours, asked by the planning chat: whether past VARC questions are held for a section of their own.)
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 07:57 IST. Two small things from note 0094.**
+  - The agent named its new file on the page for the product's reader without leave, because a test demands every file be named. It only adds; I accept it.
+  - The 2 "not sure" (2021 slot 1 q07, 2024 slot 2 q09): I read both as fitting "apply an idea" (the cases are new). They keep that skill, as they do now; the list will say so in a later note.
 
 - **18 Dec 2026, 07:13 IST. Small rules for the next notes, so the agent does not wait.**
   - A learning note is "validated" only if the blind reader agrees on every item **and** was sure of each. An item a reader was unsure of is made again, as a made question would be.

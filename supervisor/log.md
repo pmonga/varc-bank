@@ -915,3 +915,14 @@ One short entry for each round, newest last.
 - **Edited 0095 before it started:** blind notes no longer numbered 0096/0097; a rule allowing the reader page and test if a new `checks/` file trips it.
 - for-owner: Taken in 07:49.
 - Queue: 0094 (running), 0095, 0096.
+
+## Round 82 — Fri 18 Dec 2026, 07:54–07:58 IST
+
+- New: the report on 0094 (merge `f63b8a3`, the 54 uses of `S-apply-idea` read: 38 fit, 14 moved, 2 not sure). Read whole. No new owner entry. Agent on 0095 since 07:54 IST.
+- **Merge reviewed: `f63b8a3`. Sound.** Diff: checks/apply-idea-read.json, lists.ts, a test (+7), 14 records (skill ids, review, version), counts.json, BANK_STATUS; beyond the note, the reader page and its test name the new file (additive; accepted, decided, the owner's to overrule). No package, protected, `past_papers/`, config change; no request; no skip/only/todo.
+- By code: 28 record files change only skills/review/version/updated (`~/scratch-varc/r82/diff.py`).
+- Ran in my copy: types 0; 313 tests; lists --check 0; for-a-person --check 0; check-notes 0; check.ts 0; check-copy 0; check-records --solved 0 all 24.
+- Sample by rule (every 5th of 54 by sorted id, + moved up to 10, + 2 not sure = 19): 0 I would change; 2 borderline moved (2018-s1-q31, 2020-s1-q09). Decided, the owner's to overrule: the 2 not sure fit and keep the skill.
+- **Edited 0096 before start:** 0094 is on main; leave it; only 0093's kinds. **Sent 0097** (M-inference notes: S-supported-or-not, S-apply-idea, draft) and **0098** (their blind answer).
+- for-owner: Taken in 07:57; Decided 07:57.
+- Queue: 0095 (running), 0096, 0097, 0098.
