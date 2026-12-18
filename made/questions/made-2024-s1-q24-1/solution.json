@@ -1,0 +1,38 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "The claim before its detail",
+      "steps": [
+        "Read the given sentence: the style takes in a wide range of flavours but holds them in balance.",
+        "The line after the third gap says the style has no sharp salt, no strong smell and no hard crust against a soft heart: the detail of that balance.",
+        "So the sentence goes in the third gap, after the turn to the style and before its detail; find the choice that names it."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "gap 1 sits in the account of the period, between the surge and how long it lasted; the sentence speaks of 'the style' before the paragraph turns to it with 'As for the style itself'"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "gap 4 also sits among the lines on the style, but there the general claim of balance would come after the line that details it, and it would part 'Nor does its flavour' from the denials its 'Nor' carries on"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "gap 2 sits in the account of the period, before the lines on where the revival came from; the sentence speaks of 'the style' before the paragraph turns to it with 'As for the style itself'"
+    }
+  ],
+  "check": "the paragraph tells the period first (the fair, the surge, its length, where the revival came from) and then turns with 'As for the style itself' to the style's usual make-up; the sentence speaks of 'the style', so it cannot come before that turn (gaps 1 and 2); its claim of balance is spelled out by the three denials that follow gap 3, and 'Nor' after gap 4 carries those denials on, so the sentence cannot part them (gap 4), where it would also come after its own detail. It names the style's range and balance as a claim that later lines detail, so it does not sum up any later part",
+  "sure": "sure",
+  "doubt": null
+}

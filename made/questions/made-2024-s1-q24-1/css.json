@@ -1,0 +1,42 @@
+{
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "an imagined valley's revival of an old cheese: the fair, the surge, its length, its source, then the style's make-up; the given claim of balance is detailed by three denials and a closing 'Nor'"
+  },
+  "entry_point": "'As for the style itself', and the denials after the third gap",
+  "ways": [
+    "The claim before its detail"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "the surge of new cheeses comes just before, and the sentence can seem a word on their flavours",
+      "parent_choice": "1",
+      "fault": "breaks a run on another point"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it sits among the lines on the style, and after the three denials a word on balance can seem to gather them up",
+      "parent_choice": "3",
+      "fault": "a general line put after its detail"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "the valley's great age of clockmaking comes just before, and the sentence can seem the praise that high point calls for",
+      "parent_choice": "4",
+      "fault": "breaks a run on another point"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: it also sits among the lines on the style"
+    }
+  }
+}

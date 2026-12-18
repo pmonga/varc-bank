@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s1-q24-1",
+  "answer_form": "choice",
+  "text": "One sentence has been taken out of the paragraph below. Pick the gap, 1 to 4, where it fits best.\nSentence: Though the style takes in a wide range of flavours, from nutty to grassy to sweet, it holds them all in balance.\nParagraph: In the imagined valley of Ardesse, one harvest fair, where a mountain cheese took every prize, woke interest in the old cheese of the high pastures. That interest set off a surge of new cheeses in the lowland dairies, and of others close to them. ____(1)____ The surge lasted some forty years, as long as the valley's great age of clockmaking. ____(2)____ The lowland makers worked from old mountain recipes, but their cheese came out milder than the hard wheels of the heights. As for the style itself, its cheese is usually a low round of cow's milk, aged three months under wax. ____(3)____ It has no sharp salt, no strong-smelling rind, and no hard crust against a soft heart. ____(4)____ Nor does its flavour come in sudden bursts; it rises in one even swell.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Gap 2"
+    },
+    {
+      "id": "2",
+      "text": "Gap 3"
+    },
+    {
+      "id": "3",
+      "text": "Gap 4"
+    },
+    {
+      "id": "4",
+      "text": "Gap 1"
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}
