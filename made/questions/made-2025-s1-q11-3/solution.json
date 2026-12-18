@@ -1,0 +1,39 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Claim, saying, instance",
+      "steps": [
+        "Read the given sentence: a general claim about how the group works.",
+        "Find the general line it spells out and the example that follows.",
+        "The gap between them fits.",
+        "Find the choice that names that gap."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "the lines on either side of gap 4 are about the marked pieces and the custom's end, with nothing on sharing; the test the sentence promises is not what follows, and 'that day' after gap 1 is left with no day before it"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "by gap 2 the day has been told and praised; the sentence brings in 'a raising day' as new and looks forward to a test already over, and 'that day' after gap 1 is left with no day before it"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "gap 3 sits between the master builder's beams and 'Each piece', which needs the beams just before it; the work there is one builder's, not shared, and 'that day' is again left with nothing to point to"
+    }
+  ],
+  "check": "the first line says a barn was the work of every household; the saying puts that as a maxim and brings in 'a raising day'; the next line's 'that day' points straight back to it and tells the day. In any other gap the sentence comes after the day is told, or inside the run on the preparation, and 'that day' is left with no day before it; its second half looks forward, so it cannot sum up any later part",
+  "sure": "sure",
+  "doubt": null
+}

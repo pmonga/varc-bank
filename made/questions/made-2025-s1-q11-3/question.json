@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s1-q11-3",
+  "answer_form": "choice",
+  "text": "One sentence has been taken out of the paragraph below. Pick the gap, 1 to 4, where it fits best.\nSentence: 'A burden shared is a burden halved,' runs the old saying, and a raising day put it to the test.\nParagraph: In farming districts of North America a century and more ago, a new barn was seldom one family's work; every household within walking distance took a share. ____(1)____ From first light on that day the neighbours swarmed over the site, and by dusk the whole frame stood where there had been only a stone footing. Few customs anywhere have turned goodwill into timber so fast. ____(2)____ The raising itself, though, was only the last and shortest step. For weeks before, a master builder had cut every beam and bored every joint on the ground. ____(3)____ Each piece was marked, so that neighbours who had never seen a plan could find its place. ____(4)____ Once farm work came to be paid by the hour, the custom faded, though a few farming communities keep it still.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Gap 3"
+    },
+    {
+      "id": "2",
+      "text": "Gap 2"
+    },
+    {
+      "id": "3",
+      "text": "Gap 1"
+    },
+    {
+      "id": "4",
+      "text": "Gap 4"
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}
