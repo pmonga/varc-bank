@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s1-q13-1",
+  "answer_form": "choice",
+  "text": "Which one of the following best describes how the barrier named in the second paragraph stands to the two complaints set out at the start?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "It stands apart from both complaints, a further difficulty that the writer raises and settles within that one paragraph."
+    },
+    {
+      "id": "2",
+      "text": "It bears on the first complaint: for a time it keeps viewers from taking the new work as sculpture, until they understand its methods."
+    },
+    {
+      "id": "3",
+      "text": "It bears on the first complaint: the new terms stand between viewer and work for good, and no study of the methods will ever remove them."
+    },
+    {
+      "id": "4",
+      "text": "It joins the two complaints, since work this hard to understand can be judged only by those who have trained in welding."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s1-p3-1"
+}

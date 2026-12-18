@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s1-q20-1",
+  "answer_form": "choice",
+  "text": "The passage supports each of the inferences below EXCEPT:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "In the writer's sense, a storm train is a run of large flares in which the first is a sign that more may follow."
+    },
+    {
+      "id": "2",
+      "text": "An alert might do less harm if different households were told to act at different times rather than all at once."
+    },
+    {
+      "id": "3",
+      "text": "The town's sales of generators fell back chiefly because newcomers who had missed the blackout saw no need for one, a cause that outweighed all others."
+    },
+    {
+      "id": "4",
+      "text": "Since large flares bunch together, a grid operator who has just come through one strong storm has reason to stay on guard for the days that follow."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s1-p4-1"
+}

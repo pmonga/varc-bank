@@ -1,0 +1,39 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Read the end of the first paragraph into the turn of the second",
+      "steps": [
+        "Read the end of the first paragraph: by the cooler definition the viewer finds the new work drawing nearer.",
+        "Read the second paragraph: yet a barrier remains, the new vocabulary, and it goes once the methods are understood.",
+        "So the barrier may keep the viewer from taking the work as sculpture, for a time.",
+        "Pick the choice that says that."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "the paragraph says the barrier goes once the methods are understood, so 'for good' and 'never' contradict it"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the turn word 'Yet' ties the barrier to the first paragraph's answer to the first complaint; it is not a separate matter"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the passage never says the work is hard to understand or that only the trained can judge it; the barrier is one of acquaintance and lifts"
+    }
+  ],
+  "check": "'Yet a barrier remains' follows the first paragraph's claim that the work draws nearer, and the paragraph ends with the barrier going once the methods are understood",
+  "sure": "sure",
+  "doubt": null
+}

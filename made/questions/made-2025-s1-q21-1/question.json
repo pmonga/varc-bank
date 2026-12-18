@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s1-q21-1",
+  "answer_form": "choice",
+  "text": "Of the summaries below, which one best captures the passage?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Small flares are common and large ones rare, and a warning to every household at once may itself overload a grid. Large flares come in runs, and their storms drive currents that can bring grids down. As one town's generator sales show, concern fades after a storm while the danger stays, so preparation should be steady and warnings planned with the crowd in mind."
+    },
+    {
+      "id": "2",
+      "text": "Flares vary in strength and arrive in storm trains that strain power grids. The rise and fall of concern after a blackout, seen in one town's generator sales, is a quirk of the sun's storms alone, found after no other hazard, so only the planners of power grids need take it into account."
+    },
+    {
+      "id": "3",
+      "text": "Flares differ greatly in strength, and the largest come in runs that strain power grids and the transformers they rely on. Since public concern after a storm is the best guide to the danger, a grid's preparation should rise after each storm and be eased as that concern fades, while warnings go to every household at once."
+    },
+    {
+      "id": "4",
+      "text": "Flares vary in size and come in runs, and their storms can bring down power grids by driving currents along their lines. After every blackout, interest in preparing is lost as soon as newcomers move in, so policy must be aimed above all at those who arrive after a storm has passed."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s1-p4-1"
+}

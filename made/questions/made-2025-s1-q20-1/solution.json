@@ -1,0 +1,37 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Test the strongest claim first against the place it draws on",
+      "steps": [
+        "Note that the stem asks for the one the passage does not support.",
+        "Test the choice with the strongest words first against the paragraph it draws on.",
+        "The passage hedges that cause and gives it as one part only, so that choice is the exception."
+      ],
+      "skills": [
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "the second paragraph says large flares bunch and the third that storms can bring a grid down; together they give an operator reason to stay on guard"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "this is what the passage says of its own term at the end of the second paragraph"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the passage warns that all households acting at once may strain the grid and asks for warnings designed with the crowd in mind; spreading the times follows plainly"
+    }
+  ],
+  "check": "the fourth paragraph puts only part of the fall down to newcomers, with 'perhaps', and says most of it is simply forgetting; the chosen choice makes them the chief cause",
+  "sure": "sure",
+  "doubt": null
+}

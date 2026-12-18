@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s1-q23-1",
+  "answer_form": "choice",
+  "text": "The warning at the end of the first paragraph, that an alert might bring on the very cut it warns of, depends most on which one of the following assumptions?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Most households, once warned, either ignore the alert or act on it at scattered times of their own choosing, so the extra demand they add is spread thinly across the hours before a storm."
+    },
+    {
+      "id": "2",
+      "text": "Although households watch what their neighbours do before a storm, what the neighbours do has no bearing on how much power any one household draws."
+    },
+    {
+      "id": "3",
+      "text": "The alerts must predict the timing and strength of each storm accurately, since a warning based on poor data would soon be ignored."
+    },
+    {
+      "id": "4",
+      "text": "Households respond to the same alert, and to what their neighbours do, at about the same time, so their many small demands add up to a peak none of them meant to make."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s1-p4-1"
+}
