@@ -3,10 +3,11 @@
  * own (tests/notes_made_up.ts). One sound note passes; each fault the notes name makes the check end with 1. No text of a past paper is here.
  */
 import { spawnSync } from "node:child_process";
-import { rmSync } from "node:fs";
+import { mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
-import { checkNotes } from "../scripts/bank/check-notes.js";
+import { BLIND_DIR, checkNotes } from "../scripts/bank/check-notes.js";
+import { compareNotes } from "../scripts/bank/notes-blind.js";
 import { wordCount } from "../scripts/bank/records.js";
 import { HABIT, OUR_PASSAGE, PAST_PASSAGE, PAST_QUESTION, SKILL, example, notesRepo, soundNote, writeNote } from "./notes_made_up.js";
 
@@ -118,9 +119,16 @@ const moveAnswer = (it: ReturnType<typeof items>[number], to: string): void => {
 const mistake = (n: any, i = 0): any => piece(n, "mistakes").items[i];
 
 describe("check-notes (note 0092): status", () => {
-  it("draft passes, and so does validated", () => {
+  it("draft passes, and so does validated (from note 0093, once a blind answer agrees and is sure on every item, and is compared)", () => {
     expect(withFault((n) => { n.status = "draft"; }).code).toBe(0);
-    expect(withFault((n) => { n.status = "validated"; }).code).toBe(0);
+    const root = repo(), n = soundNote();
+    n.status = "validated";
+    writeNote(root, n);
+    mkdirSync(join(root, BLIND_DIR), { recursive: true });
+    writeFileSync(join(root, BLIND_DIR, `${SKILL}-blind.json`), JSON.stringify(Object.entries({ "example 1": "1", "example 2": "2", try: "4" })
+      .map(([item, answer]) => ({ item, answer, why: "made-up reason", sure: "sure", doubt: null }))));
+    expect(compareNotes(root).code).toBe(0);
+    expect(checkNotes(root, SKILL).problems).toEqual([]);
   });
 });
 

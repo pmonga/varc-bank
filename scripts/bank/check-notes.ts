@@ -26,6 +26,10 @@
  *      item, or one whose fault is not the mistake's; a "misread question" mistake points to anything but an example ("example N",
  *      whose steps show the stem read rightly);
  *  12. for the habit S-eliminate (by its id): one of the six faults is named on no wrong choice of its items.
+ * And, from note 0093:
+ *  13. a note says "validated" and its blind answers (checks/notes/<id>-blind.json) are missing or at fault, or checks/notes/compare.json
+ *      is missing, or an item of the note is not in it, or it is stale (its answers are not the note's and the blind file's now), or an
+ *      item does not agree or its blind answer was not "sure". The blind file is read again, so an edited compare.json does not pass.
  */
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -51,8 +55,8 @@ export const MOST_RIGHT_LONGEST = 1;
 
 export interface NotesResult { code: 0 | 1; problems: string[]; checked: string[] }
 
-const words = (s: string): string[] => s.toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
-function shingles(w: string[], n = SHINGLE): string[] { const out: string[] = []; for (let i = 0; i + n <= w.length; i++) out.push(w.slice(i, i + n).join(" ")); return out; }
+export const words = (s: string): string[] => s.toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
+export function shingles(w: string[], n = SHINGLE): string[] { const out: string[] = []; for (let i = 0; i + n <= w.length; i++) out.push(w.slice(i, i + n).join(" ")); return out; }
 const ID = /\b([SK]-[a-z][a-z0-9]*(?:-[a-z0-9]+)+)\b/g;
 const SKILL_LINE = /^- `(S-[a-z0-9-]+)` — .+? — .+? — rests on: (.*)$/;
 
@@ -170,6 +174,68 @@ function checkItems(at: string, skill: string, pieces: any[]): string[] {
   return problems;
 }
 
+/** Where a blind session's answers and the compare are kept (note 0093). */
+export const BLIND_DIR = join("checks", "notes");
+export const COMPARE_FILE = "compare.json";
+export const SURE = ["sure", "not sure"];
+export const blindFile = (skill: string): string => `${skill}-blind.json`;
+
+/** A note's items as the blind file names them ("example N", "try"), with the note's answer (the try's from kept_apart) and choice ids. */
+export function noteItems(note: any): { item: string; answer: unknown; ids: string[] }[] {
+  return itemsOf(Array.isArray(note?.pieces) ? note.pieces : []).map((it) => ({ item: it.name === "the try" ? "try" : it.name, answer: it.answer, ids: it.choices.map((c) => c.id) }));
+}
+
+export interface BlindAnswer { item: string; answer: string; why: string; sure: string; doubt: string | null }
+/** A blind file read against its note: each of the note's items once, an answer among its choices, a why, sure or not sure, and a doubt
+ *  that is null or a line (a line when not sure). Problems name the item, never a passage's words. */
+export function readBlind(root: string, skill: string, note: any): { answers: Map<string, BlindAnswer> | null; problems: string[] } {
+  const at = `${BLIND_DIR}/${blindFile(skill)}`.split("\\").join("/");
+  const path = join(root, BLIND_DIR, blindFile(skill));
+  if (!existsSync(path)) return { answers: null, problems: [`${at}: not there`] };
+  let b: unknown;
+  try { b = JSON.parse(readFileSync(path, "utf8")); } catch { return { answers: null, problems: [`${at}: not JSON`] }; }
+  if (!Array.isArray(b)) return { answers: null, problems: [`${at}: not a list`] };
+  const problems: string[] = [];
+  const items = noteItems(note);
+  const answers = new Map<string, BlindAnswer>();
+  for (const x of b as any[]) {
+    const item = typeof x?.item === "string" ? x.item : "";
+    const it = items.find((i) => i.item === item);
+    if (!it) { problems.push(`${at}: an item "${item}" that the note has not`); continue; }
+    if (answers.has(item)) { problems.push(`${at}: ${item} more than once`); continue; }
+    if (typeof x.answer !== "string" || !it.ids.includes(x.answer)) problems.push(`${at}: ${item}: the answer is not one of its choices`);
+    if (typeof x.why !== "string" || !x.why.trim()) problems.push(`${at}: ${item}: no why`);
+    if (!SURE.includes(x.sure)) problems.push(`${at}: ${item}: sure is not "sure" or "not sure"`);
+    if (x.doubt !== null && (typeof x.doubt !== "string" || !x.doubt.trim())) problems.push(`${at}: ${item}: the doubt is neither null nor a line`);
+    else if (x.sure === "not sure" && x.doubt === null) problems.push(`${at}: ${item}: not sure, with no doubt said`);
+    answers.set(item, { item, answer: x.answer, why: x.why, sure: x.sure, doubt: x.doubt });
+  }
+  for (const it of items) if (!answers.has(it.item)) problems.push(`${at}: no blind answer for ${it.item}`);
+  return { answers, problems };
+}
+
+/** 13. A note that says "validated": its blind answers there and sound, and compare.json, fresh, showing every item agreeing and sure. */
+function checkValidated(root: string, at: string, skill: string, note: any): string[] {
+  if (note?.status !== "validated") return [];
+  const { answers, problems } = readBlind(root, skill, note);
+  const out = problems.map((p) => `${at}: says "validated", but its blind answers are at fault: ${p}`);
+  if (!answers) return out;
+  const cpath = join(root, BLIND_DIR, COMPARE_FILE);
+  let rows: any[] | null = null;
+  if (existsSync(cpath)) { try { const c = JSON.parse(readFileSync(cpath, "utf8")); if (Array.isArray(c?.items)) rows = c.items; } catch { /* below */ } }
+  if (!rows) return [...out, `${at}: says "validated", but ${BLIND_DIR.split("\\").join("/")}/${COMPARE_FILE} is not there or cannot be read`];
+  for (const it of noteItems(note)) {
+    const b = answers.get(it.item);
+    const row = rows.filter((r) => r?.skill === skill && r?.item === it.item);
+    if (row.length !== 1) { out.push(`${at}: says "validated", but ${it.item} is not once in the compare`); continue; }
+    if (row[0].note_answer !== it.answer || row[0].blind_answer !== b?.answer || row[0].blind_sure !== b?.sure || row[0].agree !== (it.answer === b?.answer))
+      out.push(`${at}: says "validated", but the compare is stale for ${it.item} (run notes-blind.ts --compare)`);
+    if (!b || b.answer !== it.answer) out.push(`${at}: says "validated", but ${it.item}: the blind answer does not agree with the note's`);
+    else if (b.sure !== "sure") out.push(`${at}: says "validated", but ${it.item}: the blind answer was not sure`);
+  }
+  return out;
+}
+
 function checkOne(root: string, skill: string, lists: { skills: Set<string>; knowledge: Set<string> }, rests: Map<string, string[]>, past: Set<string>): string[] {
   const at = `${NOTES_DIR}/${skill}.json`.split("\\").join("/");
   const path = join(root, NOTES_DIR, `${skill}.json`);
@@ -211,6 +277,7 @@ function checkOne(root: string, skill: string, lists: { skills: Set<string>; kno
   }
 
   problems.push(...checkItems(at, skill, pieces));
+  problems.push(...checkValidated(root, at, skill, note));
 
   // 6. every id named is on the lists
   const all = strings(note);
