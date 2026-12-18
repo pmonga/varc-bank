@@ -57,7 +57,7 @@ The notes themselves are not in this repo. Lines from a note are taken from what
 - Each wrong choice names the parent's wrong choice whose trap it carries, and its fault (for a reading question or a summary, one of the seven of `K-choice-faults` (the seventh, too weak, from note 0136)); the traps carry every wrong choice of the parent, one each. (note 0095; `check-made.ts` 4)
 - Each wrong choice is wrong for a reason a student can see in the text, and has its line of why. (named in note 0111, rule 7; the line of why: note 0095, `check-made.ts` 4)
 - A wrong choice is as plain and as likely as the right one: about the same length, saying nothing odd. No check by code. (the planning chat, 18 Dec)
-- The right choice is the longest (by words, a tie counted) in at most one question of a set, and in at most one of the standing-alone questions with choices. (note 0095; `check-made.ts` 6)
+- The right choice is the longest (by words, a tie counted) in at most one question of a set, and in at most one of the standing-alone questions with choices; a question whose choices all have the same number of words, such as a gap question, is not counted (note 0138). (note 0095; `check-made.ts` 6)
 - For an order or a gap, every other order or gap is tried, and each but one is ruled out on a mark in the text. (note 0108)
 - The place of the right choice, and of each wrong one, is set by `made.ts` from the id; it is not ours to pick. A typed question keeps `right_order`, its whole right order of labels. (design copy; notes 0095, 0100; `check-made.ts` 7)
 

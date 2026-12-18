@@ -26,7 +26,8 @@
  *      makes from its text; a standing-alone question's text (its direction line, the first line, set aside) is more than 15% from its
  *      parent's;
  *   6. the right choice is the longest (by words; a tie counts) in more than one question of a made passage, or in more than one of the
- *      standing-alone questions with choices;
+ *      standing-alone questions with choices; a question whose choices all have the same number of words, such as a gap question, is not
+ *      counted (note 0138);
  *   7. the place of the right choice (and of each wrong one) is not what made.ts gives; the answer is not a choice, a full order of the
  *      labels, or one label, by the form; (note 0100) a typed question's solution.json has no right_order, the whole right order of its
  *      labels beside the answer (for an order, every label; for the odd sentence, the four kept sentences' labels in their order, not the
@@ -249,7 +250,11 @@ function parentQuestion(root: string, id: string, listed: Set<string>): { parent
 const longestIsRight = (q: any, answer: unknown): boolean => {
   const cs: any[] = Array.isArray(q?.choices) ? q.choices : [];
   const right = cs.find((c) => c?.id === answer);
-  return !!right && wordCount(String(right.text)) >= Math.max(...cs.map((c) => wordCount(String(c?.text ?? ""))));
+  const counts = cs.map((c) => wordCount(String(c?.text ?? "")));
+  // (note 0138) where every choice has the same number of words (the labels of a gap question), the right one is "the longest" only
+  // because all tie; nothing in the choices gives the answer away, so the question is not counted. A part tie still counts.
+  if (counts.every((n) => n === counts[0])) return false;
+  return !!right && wordCount(String(right.text)) >= Math.max(...counts);
 };
 
 /** Check one made question; returns its problems, and whether its right choice is its longest. */
