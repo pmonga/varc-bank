@@ -1,0 +1,55 @@
+{
+  "note": "0176",
+  "blinds": [
+    16,
+    17
+  ],
+  "items": [
+    {
+      "item": "alone 1",
+      "id": "made-2025-s1-q10-1",
+      "made_answer": "2",
+      "blinds": [
+        {
+          "blind": 16,
+          "answer": "2",
+          "sure": "sure"
+        },
+        {
+          "blind": 17,
+          "answer": "2",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "alone 2",
+      "id": "made-2025-s1-q17-1",
+      "made_answer": "2",
+      "blinds": [
+        {
+          "blind": 16,
+          "answer": "2",
+          "sure": "sure"
+        },
+        {
+          "blind": 17,
+          "answer": "2",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    }
+  ],
+  "totals": {
+    "items": 2,
+    "all_agree_and_sure": 2,
+    "part": 0,
+    "not_sure": 0
+  },
+  "part": [],
+  "not_sure": []
+}
