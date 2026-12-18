@@ -1,0 +1,30 @@
+[
+  {
+    "item": "example 1",
+    "answer": "2",
+    "why": "The paragraph turns on 'Yet': the hens were taken for cheap eggs, which never came, and most are kept for other goods. Only this choice holds the reason taken, its failure and the reason kept. The cost of an egg is one support alone; the call to every town goes past the paragraph; the last choice swaps the two reasons round.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "example 2",
+    "answer": "4",
+    "why": "Point: the box is worth reading, but it fills with what is cheap to raise and stays thin on what is hard, so its silence on hard matters proves nothing. This choice keeps the praise, the turn and the end. The rota and stacking rule are support only; 'learn nothing' overstates; the box is thinnest, not fullest, on grievances.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "example 3",
+    "answer": "1",
+    "why": "The writer grants the amateur's devotion and that it can reach an audience, then turns: devotion gives the motive, not the skill, which takes long correction. This choice holds both halves. 'Only those who are paid ... ever' goes past the paragraph; hiring coaches is a step the writer never takes; the last choice says the reverse of the turn.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "try",
+    "answer": "3",
+    "why": "The writer grants the kind intent, then says plainly that the rule helps the adults chiefly, that the children know the result anyway, and that they lose an early lesson in bearing defeat. This choice holds all three at the writer's own strength. The fourth says the same with 'may', softening what the paragraph states outright; the first is only the reason given; the second reverses what the lost record costs.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
