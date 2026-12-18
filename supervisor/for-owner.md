@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 14:42 IST. The eleventh blind reading (0151) is merged. Checked: sound. Six more of our units can go live.** All checks pass (495 tests).
+  - Readings 10 and 11 agree with our answers on all 7 new slot 2 questions, both sure on 6.
+  - **0155 sent:** those 6 questions (one reading set of four, two standing alone) marked "validated" by the check's rule, then "active" by the program, as your entry 10 says. That brings our live units from 9 to 12.
+  - The 7th (the place-the-sentence one) had one reading not sure. **0156 sent:** made again so its one rival gap is shut; **0157:** its fact list. Two fresh readings follow.
+  - Queue: 0152 (running, slot 3 briefs mended), 0153, 0154 (learning note "test an argument" and its blind reading), 0155, 0156, 0157.
+
 - **18 Dec 2026, 14:31 IST. Slot 3's four standing-alone briefs (0149) and the reader-page fix (0150) are merged. Checked: sound, with the brief fault already under mend.** All checks pass (495 tests).
   - 0150: the reader's page names the field it missed; the tenth blind reading is now on `main` as it was (7 of 7 agree, 1 not sure).
   - 0149: four briefs, no copied words (by code), traps only on wrong choices. They carry a lighter form of the fault I found in 0148 (they name things of the past text's world); 0152, already queued, mends all eight.
@@ -489,6 +495,9 @@ Nothing.
 Nothing new. Still with you, asked by the planning chat: a teacher for the list for a person.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 14:42 IST. The slot 2 gap question is made again a second time, not read more times (0156).** Both readings named the same rival gap; one was not sure. Only the words of the given sentence that bring in its key idea are rewritten, so the sentence points back to what the paragraph has already said and the rival gap fails on two grounds, not one. The paragraph and the choices stay word for word.
+  - Why: more readings of the same text cannot make a doubtful gap sure; the rule is to make again, not mend.
 
 - **18 Dec 2026, 14:25 IST. A brief names nothing of the past passage's world (0152).** Its "kind of writing" is at most 20 words, at the grain of a broad field ("a social science", "history"); each thing in the passage is named by its role in the argument ("a practice", "a body that holds a power"), never by what it is. One line in the made rules.
   - Why: the rule already says "never the subject"; slot 3's briefs drifted from it, and the code cannot see that drift.

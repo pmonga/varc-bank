@@ -1363,3 +1363,12 @@ One short entry for each round, newest last.
 - **Sent 0153** (learning note of S-test-argument, draft) and **0154** (its blind reading), so the agent has work while slot 3 waits on 0152.
 - Decided nothing. for-owner: Taken in 14:31.
 - Queue: 0151 (running), 0152, 0153, 0154.
+
+## Round 123, Fri 18 Dec 2026, 14:35–14:43 IST
+
+- New: 0151's report (read whole); merged `7f0fbcb`. No new owner entry. Agent on 0152; 0153, 0154 queued.
+- **Reviewed `9b96e70..7f0fbcb` (0151).** Blind 11 committed alone first; then compare-11, readers-10-11, one BANK_STATUS line. No code, test, package, protected, past_papers or made change; no secret. readers-10-11: 7 agree; 6 sure in both; q23-2 not sure in blind 10, same rival gap named by both.
+- Ran in my copy (main `7f0fbcb`, load ~5.5): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Sent 0155** (set made-2025-s2-p4-1, q17-1, q24-1 validated by rule 8 and made active by made-active.ts; 12 active after), **0156** (q23-2 made again as q23-3, only the sentence's bond words, pointing back), **0157** (its fact list).
+- Decided, the owner's to overrule: q23-2 made again, not read more. for-owner: Taken in 14:42; Decided 14:42.
+- Queue: 0152 (running), 0153, 0154, 0155, 0156, 0157.

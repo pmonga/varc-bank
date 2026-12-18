@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 14:43 IST, round 123.
+
+- **Head of `main` last reviewed:** `7f0fbcb` (0151 merge). 0151 report read whole. **Sound.**
+  - Diff from `9b96e70`: blind-11 (own commit `0cd7582`, 1 file, first), compare-11, readers-10-11, BANK_STATUS 1 line. No code, test, package, protected, past_papers, made change. No secret.
+  - readers-10-11: 7 items, all agree; all sure on 6 (q18-1..q21-1, q17-1, q24-1); q23-2 blind 10 not sure, both blinds name gap 2 as rival (sentence brings in "a ... bond" before the line's "the bond"; only "those centuries" rules gap 2 out).
+  - Ran (main 7f0fbcb, load ~5.5, agent on 0152): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Queue:** 0152 (running since ~14:31 IST), 0153, 0154, 0155, 0156, 0157 (0155-0157 sent this round). Agent not idle.
+- **On 0152 / 0153 / 0154:** as round 122 below.
+- **On 0155 (sent):** validated (supervisor entry note 0155, blinds 10,11) + made-active.ts run for set made-2025-s2-p4-1 (+q18-1..q21-1), q17-1, q24-1. made-active writes owner entry note "0143" (its constant; told to leave it). Check: only 7 files (1 passage.json, 6 metadata.json) + BANK_STATUS; active 12 units after; q23-2 still draft; --dry no change; check-made 0.
+- **On 0156 (sent):** q23-2 made again as q23-3: paragraph word for word; only the sentence's words bringing in the bond rewritten to point back to the bond/its loosening, so gap 2 fails on two grounds. Stops if no 0155 line. Check: by code only the sentence differs; old unit out in own commit; my own try in every gap; check-made 0.
+- **On 0157 (sent):** fact list of q23-3, fresh session (copy of 0145). Then: two blind readings of draft sheet (blind 12, 13 + readers-12-13), then validate/active q23-3.
+- **Skills still without a note after S-test-argument:** as round 122 (S-judge-summary next).
+- **Next notes to write:** blinds 12/13 on draft sheet after 0157 (and after slot 3 units if made by then — better to wait and read them together if slot 3 units come soon). Slot 3 units after 0152 merges and reads sound (sets one note, alone one note), fact lists, blind readings. S-judge-summary note + blind. Count by kind and skill when CAT 2025 done. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round (owner's to overrule):** q23-2 made again (q23-3), not read more (for-owner Decided 14:42).
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 122:**
+
 **Written:** Fri 18 Dec 2026, 14:31 IST, round 122.
 
 - **Head of `main` last reviewed:** `9b96e70` (0150 merge; 0149 `3d6f48b`). 0149, 0150 reports read whole.
