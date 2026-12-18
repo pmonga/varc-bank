@@ -1,0 +1,53 @@
+{
+  "id": "2025-s2-q06",
+  "of": "question",
+  "note": "0183",
+  "status": "draft",
+  "kind_of_writing": "history: a short account, in order of time, of a maker who lost credit for their work",
+  "kind": "summary",
+  "sentences": 7,
+  "words": 140,
+  "parent_close": "Two choices stood near each other: the right one, which keeps the maker at the centre with the lost credit, the two forms of the work and the denied ongoing pay, and a wrong one whose facts on the simpler form, the small payment and the scant credit are right. The wrong one puts the buyer at the centre and adds a motive and a success the text never gives; the right one holds a money detail a reader can take as the wrong party's price. A reader who checks facts one by one can lean to the wrong one; a reader who asks whose loss the text ends on takes the right one.",
+  "joins": [
+    "an opener that names a maker, a date and a thing made, and calls it the first form of a later, famous one",
+    "a sentence on its aim: made to teach a warning against a harm",
+    "a sentence of features, which a summary can drop",
+    "a sentence on two sets of rules, one harsh and one sharing, which carries the aim",
+    "a shift in time: a second person sells a simpler form to a firm",
+    "a sentence on what the firm paid the maker, what it withheld, and whom it credited",
+    "a closer: for a long time the second person's tale stood as the official one, while the maker's name and aim were hidden; the point the text ends on"
+  ],
+  "skills": [
+    "S-judge-summary",
+    "S-main-point"
+  ],
+  "knowledge": [
+    "K-summary-tests"
+  ],
+  "steps": [
+    "State the essence: the maker, the aim and two forms, then a later seller credited and the maker underpaid and forgotten.",
+    "Find the choice that keeps the maker, the two forms, the lost credit and the denied pay.",
+    "Set aside the choices that add claims or put another party at the centre.",
+    "Choose the one left."
+  ],
+  "form": "four choices, each a one-sentence summary",
+  "asks": "the summary that best keeps the essence of a short text",
+  "right_answer": "the only choice that keeps the maker at the centre, with the two forms, the copying, the lost credit and the denied ongoing pay, and adds no claim of its own",
+  "traps": [
+    {
+      "parent_choice": "2",
+      "trap": "the reader sees that the maker's design was taken and the maker barely named, and accepts it; but it raises the takers to fame and a world success the text never states, and charges them harder than the text does",
+      "fault": "too strong"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader knows the detail of the seller's own work from the text, and accepts it; but the text gives that tale as the very story that hid the truth, so the choice turns the point round",
+      "fault": "twist or reversal"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader checks its facts one by one and finds them right; but it puts the buyer at the centre and adds a motive and a success the text never gives, and drops what the work was made to teach",
+      "fault": "outside the text"
+    }
+  ]
+}
