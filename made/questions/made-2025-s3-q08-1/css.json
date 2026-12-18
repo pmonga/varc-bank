@@ -1,0 +1,42 @@
+{
+  "asks": "the summary that best keeps the essence of a short paragraph",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "a return to building with earth meets three wishes of a careful self-builder: away from the sameness of block houses, away from the carbon of cement, toward a home shaped to one's own idea at little cost; the close calls it the middle path between those and a costly one-off design"
+  },
+  "entry_point": "the closer's 'both the carbon and the sameness' and 'will not pay'",
+  "ways": [
+    "Two pushes away, one pull toward, at a fair price"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "each part it holds is in the paragraph, so it reads as faithful",
+      "parent_choice": "1",
+      "fault": "part for the whole"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "it names the sameness, the cement and the carbon, as the paragraph does",
+      "parent_choice": "3",
+      "fault": "too strong"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "the carbon and the turn back to earth are both there, so it seems right",
+      "parent_choice": "4",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: every part it holds is in the paragraph"
+    }
+  }
+}

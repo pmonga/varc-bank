@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q15-1",
+  "answer_form": "choice",
+  "text": "Read the paragraph, then pick the summary of it that keeps its essence best.\nSome points must be kept in mind by anyone who studies the prints that animals leave in mud. First, all that makes up a print lies in the mud as it now is — its depth, its outline, the ridge at its edge — and none of it lies with the animal said to have made it. Second, in logic a print does not need its maker ever to have been real, nor does it need anything beyond the mud in which it now lies. Nothing in logic rules out a riverbank covered with fresh prints of a deer that never walked there, or never lived at all. The mud and the animal are not tied to one another in logic, so nothing in the mud itself can rule this picture out. So what passes for a print's being the trace of an animal is, in logic, free of the animal, and breaks down wholly into the shape of the mud as it lies now.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Anyone who studies the prints that animals leave in mud should keep in mind that a riverbank of fresh prints might be found where no animal has ever walked at all."
+    },
+    {
+      "id": "2",
+      "text": "Because all that makes up a print lies in the mud as it now is, a print's standing as the trace of an animal is, in logic, free of that animal."
+    },
+    {
+      "id": "3",
+      "text": "All that makes up an animal's print lies in the mud as it now is, for the print was pressed there by the weight of the foot and then left to set as the mud dried."
+    },
+    {
+      "id": "4",
+      "text": "A riverbank of prints left by a deer that never lived would look much like a real one, since a print rests on the animal that pressed it as much as on the mud."
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}

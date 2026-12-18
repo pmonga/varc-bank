@@ -1,0 +1,39 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Known trams, broad part, exact spring",
+      "steps": [
+        "The given sentence speaks of 'all eleven' as known, so it comes after the eleven trams are named.",
+        "It gives a broad part of the frame, so it comes before the line with the exact spring, whose 'Within that part' points back to it.",
+        "Between the list of signs and that line is the third gap.",
+        "Find the choice that names that gap."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "by gap 4 the exact spring is given, and a step back to a broad part of the frame runs the wrong way; and 'Within that part' before it would have no part to point to"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "gap 2 parts the shudder from 'It showed in three ways', whose 'It' needs the shudder just before it, and puts the cause before the signs"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "at gap 1 the eleven trams are not yet named, so 'all eleven' has nothing to point to"
+    }
+  ],
+  "check": "the opener pictures the survey; the next line names the eleven trams and their shudder; 'It showed in three ways' lists the signs of the shudder; 'Within that part' gives the exact spring and needs a part named just before it. The given sentence, of 'all eleven' and a broad part of the frame, fits only at gap 3: at gap 1 the eleven are not yet named; at gap 2 it parts 'It' from the shudder; at gap 4 it runs from the exact spring back to a broad part, and leaves 'that part' with nothing before it. It is a finding, not a summing-up: it names a part no later line restates",
+  "sure": "sure",
+  "doubt": null
+}

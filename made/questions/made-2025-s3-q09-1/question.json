@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q09-1",
+  "answer_form": "choice",
+  "text": "One sentence has been taken out of the paragraph below. Pick the gap, 1 to 4, where it fits best.\nSentence: In all eleven, the trouble lay in one broad part of the frame: the rear axle and its mountings.\nParagraph: Picture a city, Quillhaven, where a 1931 survey of its trams gave the first hint that a rough ride came from a flaw of build. ____(1)____ The survey took forty trams built in one year, eleven of which shared a shudder on curves. ____(2)____ It showed in three ways: rattling windows, squealing wheels and a slow drift toward the outer rail. ____(3)____ Within that part, the exact cause was one spring in each rear axle box, wound two turns short of the plan. ____(4)____",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Gap 4"
+    },
+    {
+      "id": "2",
+      "text": "Gap 1"
+    },
+    {
+      "id": "3",
+      "text": "Gap 3"
+    },
+    {
+      "id": "4",
+      "text": "Gap 2"
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}
