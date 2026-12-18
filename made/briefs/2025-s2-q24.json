@@ -1,0 +1,43 @@
+{
+  "id": "2025-s2-q24",
+  "of": "question",
+  "note": "0139",
+  "status": "draft",
+  "kind": "order-sentences",
+  "sentences": 4,
+  "words": 91,
+  "joins": [
+    "an opener that brings in a common, well-liked experience with no pointer back",
+    "a sentence that points back to that experience and says its cause is a slow hidden process, not the plain one a reader would guess",
+    "a sentence that tells the process, ending on a set of things it gives off",
+    "a closer that points back to that set and lists its members, each with its own quality"
+  ],
+  "skills": [
+    "S-order-sentences",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-reference-words"
+  ],
+  "steps": [
+    "The opener is the one with no pointer back.",
+    "The sentence whose pointer names the experience follows it.",
+    "The list's pointer needs the set given off, so the process comes just before the list.",
+    "The claim of a hidden cause leads into the process; read off the order."
+  ],
+  "form": "typed: four numbered sentences, the answer the order of their numbers",
+  "asks": "the order of four sentences that makes one paragraph",
+  "right_answer": "opener, the pointer to it with the claim of a hidden cause, the process, the list",
+  "traps": [
+    {
+      "parent_choice": "2143",
+      "trap": "the process can seem to follow the opener at once, as its cause; but then the claim of cause comes late, splits the process from the list, and the list's pointer lands on the wrong thing",
+      "fault": "breaks a fixed pair"
+    },
+    {
+      "parent_choice": "2134",
+      "trap": "keeps the process and the list together, but sets the claim of cause after the cause is already told, so its pointer back sits far from what it points to",
+      "fault": "a framing line put last"
+    }
+  ]
+}
