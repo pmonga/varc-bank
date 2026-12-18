@@ -43,6 +43,7 @@ The notes themselves are not in this repo. Lines from a note are taken from what
 - A wrong choice whose false claim is the very reason it is wrong (it turns round what the passage states, and the passage says the true thing) is allowed, and is not listed. Any other false or doubtful claim in a choice, right or wrong, is listed. (the supervisor, note 0119; the owner's to overrule)
 - A doubted claim of a `"draft"` unit, where the text is left as it is, is marked `done` `"make again"`, never `"kept"`: the unit is made again in a later note, not mended. A claim marked true is never `"make again"`. Nothing `"validated"` or `"active"` holds a claim to be made again; `check-made.ts` fails one there, and prints the draft units that hold one. (the supervisor, note 0115; the owner's rule of 18 Dec for the second half; `check-made.ts` 13)
 - A unit made again gets a new id, a new fact list and two new blind readings. Because all of that is done again, it may keep its subject and any part of the old unit that rested on no doubted claim. (the supervisor, note 0119; the owner's to overrule)
+- A wrong choice that speaks only of the passage's own made-up case (a supposed alert, a pictured town) states nothing of the real world, and is not listed, so long as it does not also state a general claim of how the world works; where it does, that general claim is judged as any other. (the supervisor, note 0127; the owner's to overrule)
 
 ## The answer and the choices
 

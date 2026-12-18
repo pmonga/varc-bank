@@ -1,0 +1,55 @@
+{
+  "id": "made-2025-s1-p3-2",
+  "family": "2025-s1-p3",
+  "source": "our own writing",
+  "text": "Two complaints are heard wherever the new sculpture of welded metal is shown. The first is that it is not sculpture at all but ironmongery, since it neither carves nor models and so cannot carry the feeling a statue was once thought to carry; the second, is that it asks no skill, and that any shipyard welder with a torch could turn out as much in an afternoon. The first complaint rests on an old and honourable idea. Tolstoy held that art passes a feeling from the one who has lived it to those who meet the work, an infection, as he called it; on that view a statue is a vessel, and the stone matters only as the cup matters to the wine. Naum Gabo, in a manifesto of 1920, proposed a cooler account, in which sculpture is made of space and movement, and renounced solid mass as its necessary element. Grant that definition, and a rod enclosing air or a ring framing the hill behind it shapes space as surely as a marble torso does; the viewer who looks for space rather than feeling finds the new work drawing much nearer.\nYet a barrier remains, though not the one the critics name. The visitor to a hall of carvings knew what to look for: the pose, the drapery, the finish, the base. The new work has a vocabulary of its own: the open form, the line drawn in air, the found part, the visible seam of the weld. A viewer who searches a welded piece for drapery will find none, and may conclude that nothing is there. But the barrier is one of acquaintance, not of nature, and it goes once the methods are understood: once one has watched a sculptor tack two plates together, cut one away and fix it at another angle, the new terms are read as easily as the old.\nNowhere is this clearer than in the work of David Smith, the American sculptor who worked in welded steel. Where the old academies set students to copy casts of ancient statues, pose after borrowed pose, Smith's forms are hors série: shapes that could be made in no material but welded steel, and that would look merely clumsy carved in stone. Henry Moore, who carved and cast rather than welded, made truth to material a watchword, and by that measure the steel pieces pass: they do what steel does well, spanning gaps and holding a thin edge against the sky.\nThere remains the second complaint. The torch is easy to hold, and a shipyard hand may join two plates more neatly than most sculptors. But the welder in the yard joins what a drawing says to join; the sculptor has no drawing that settles the matter, and must decide at every seam whether the piece needs another plate or one fewer, whether the whole will stand. That decision is the skill: the chisel never carved a statue by itself. The complaint mistakes the ease of the tool for the ease of the art, and deserves no longer answer.",
+  "paragraphs": [
+    "Two complaints are heard wherever the new sculpture of welded metal is shown. The first is that it is not sculpture at all but ironmongery, since it neither carves nor models and so cannot carry the feeling a statue was once thought to carry; the second, is that it asks no skill, and that any shipyard welder with a torch could turn out as much in an afternoon. The first complaint rests on an old and honourable idea. Tolstoy held that art passes a feeling from the one who has lived it to those who meet the work, an infection, as he called it; on that view a statue is a vessel, and the stone matters only as the cup matters to the wine. Naum Gabo, in a manifesto of 1920, proposed a cooler account, in which sculpture is made of space and movement, and renounced solid mass as its necessary element. Grant that definition, and a rod enclosing air or a ring framing the hill behind it shapes space as surely as a marble torso does; the viewer who looks for space rather than feeling finds the new work drawing much nearer.",
+    "Yet a barrier remains, though not the one the critics name. The visitor to a hall of carvings knew what to look for: the pose, the drapery, the finish, the base. The new work has a vocabulary of its own: the open form, the line drawn in air, the found part, the visible seam of the weld. A viewer who searches a welded piece for drapery will find none, and may conclude that nothing is there. But the barrier is one of acquaintance, not of nature, and it goes once the methods are understood: once one has watched a sculptor tack two plates together, cut one away and fix it at another angle, the new terms are read as easily as the old.",
+    "Nowhere is this clearer than in the work of David Smith, the American sculptor who worked in welded steel. Where the old academies set students to copy casts of ancient statues, pose after borrowed pose, Smith's forms are hors série: shapes that could be made in no material but welded steel, and that would look merely clumsy carved in stone. Henry Moore, who carved and cast rather than welded, made truth to material a watchword, and by that measure the steel pieces pass: they do what steel does well, spanning gaps and holding a thin edge against the sky.",
+    "There remains the second complaint. The torch is easy to hold, and a shipyard hand may join two plates more neatly than most sculptors. But the welder in the yard joins what a drawing says to join; the sculptor has no drawing that settles the matter, and must decide at every seam whether the piece needs another plate or one fewer, whether the whole will stand. That decision is the skill: the chisel never carved a statue by itself. The complaint mistakes the ease of the tool for the ease of the art, and deserves no longer answer."
+  ],
+  "word_count": 513,
+  "paragraph_count": 4,
+  "subject": "a defence of welded metal sculpture against two common complaints: that it carries no feeling and is not sculpture, and that it asks no skill",
+  "kind_of_writing": "an argued essay on an art form, in the manner of the middle of the last century, answering doubts about a new way of making that art",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "sets out the two complaints; sets the older idea of art as feeling passed on against a cooler definition of sculpture as space and movement; granting it brings the viewer nearer the new work"
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "a barrier that remains: a new vocabulary stands where the old one stood; it goes once the methods are understood"
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "one sculptor's work as the clearest case; a borrowed French phrase set against copying old casts; a second authority's watchword, which the steel pieces meet"
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "answers the second complaint: the skill lies in the decisions the welder of the yard never makes; dismisses the complaint briefly"
+    }
+  ],
+  "tone": "persuasive and patient, a little dismissive of the second complaint",
+  "questions": [
+    "made-2025-s1-q12-2",
+    "made-2025-s1-q13-2",
+    "made-2025-s1-q14-2",
+    "made-2025-s1-q15-2"
+  ],
+  "made": "written by AI",
+  "note": "0127",
+  "status": "draft",
+  "version": 1,
+  "created": "2026-12-18",
+  "updated": "2026-12-18"
+}

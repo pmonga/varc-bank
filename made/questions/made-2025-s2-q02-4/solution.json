@@ -1,0 +1,38 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "Read the reason that follows the waste",
+      "steps": [
+        "Find the seeming waste.",
+        "Read the reason given next.",
+        "Match the choice the reason rests on.",
+        "Choose it."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "it is the text's reason for giving up leaves, not for why the scales must still be built"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the text calls the scales tissue built for nothing and says the plant has no pigment to catch light; it never gives the scales a use"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the savings balance the loss of leaves; they do not explain why the scales cannot be helped"
+    }
+  ],
+  "check": "the text says that in the plant's family each joint of a shoot begins with a leaf, and that only the growing of those leaves was stopped; this forces the scales only if the plant begins its shoot as its relatives do, which the chosen choice says",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s1-q13-2",
+  "section": "VARC",
+  "area": "RC",
+  "kind": "purpose-of-part",
+  "family": "2025-s1-q13",
+  "source": {
+    "from": "made in the bank, from its parent's brief",
+    "brief": "made/briefs/2025-s1-p3.json"
+  },
+  "made": "written by AI",
+  "note": "0127",
+  "status": "draft",
+  "review": [
+    {
+      "by": "agent",
+      "note": "0127",
+      "what": "made again from the brief alone, blind to the parent: the question written afresh in place of made-2025-s1-q13-1, after a blind reader marked it not sure; the passage kept word for word",
+      "on": "2026-12-18"
+    }
+  ],
+  "version": 1,
+  "created": "2026-12-18",
+  "updated": "2026-12-18"
+}
