@@ -1,0 +1,78 @@
+# The makers' rules: how a made passage or question is made
+
+**A gathering, not a new rule** (note 0111). Each line says where it comes from: the design copy (`docs/What_the_design_says.md`, section 6), a note of this bank, or the planning chat's entry of 18 Dec 2026. Where they differ, both are written, under "Where the sources differ". Every rule is a draft until the owner says it stands.
+
+The notes themselves are not in this repo. Lines from a note are taken from what the repo keeps of it: `BANK_STATUS.md`, the commit messages, and the code that cites it (`scripts/bank/made.ts`, `check-made.ts`, `made-blind.ts`).
+
+## What is made, and from what
+
+- A made unit is a made passage with its four questions, or one made question that stands alone. (note 0095)
+- A parent is a past unit that is `"validated"`, not on `checks/for-a-person.json`, and not re-solved after its key was read. A parent that stands alone was solved `"sure"`. A parent passage has four questions, each such a parent, and the made set has four questions, one made from each. (note 0095; `check-made.ts` 2)
+- Up to five made units from one past unit. A parent and all made from it are one family, named in each record. (design copy)
+- Ids: `made-<parent id>-<n>`. A unit made again takes the next `<n>`; the old one is taken out first, and git keeps it. (notes 0095, 0100, 0108)
+
+## Made blind to the parent
+
+- The maker works from a brief only (`made/briefs/<parent id>.json`), never from the parent's text. (note 0099)
+- A brief is in our own general words: no five words in a row of the parent's passage or questions, and no word the parent writes as a name. (note 0099; `check-made.ts` 12)
+- A brief keeps what is carried over: the kind, skills, knowledge, steps, form, what is asked, how the right answer stands to the text, and each wrong choice's trap and fault; for a passage, its kind of writing, words, paragraphs, weight of reading, tone and features. (note 0099)
+
+## What is kept, and what is changed wholly
+
+- Kept from the parent: the kind, the skills, the knowledge, the steps, the form, and the trap of each wrong choice. Changed wholly: the subject, the setting, the wording. (design copy; `check-made.ts` 3, 4)
+- A made passage is about the parent's length (within 15% of its words) and has its paragraphs; a standing-alone text is within 15% of its parent's words. (note 0095; `check-made.ts` 5)
+- Not too close: no five words in a row of a parent's sentence, and a likeness to the parent under 0.23. (note 0099; `check-made.ts` 11)
+- No eight words in a row of a past passage or question, a learning note or a kept key page. (note 0095; `check-made.ts` 10)
+- A made passage is our own writing, or a cut from a published source whose licence allows it; a cut from a modern work under copyright waits for the lawyer. The record names its source. No sentence of the parent's passage is in it. (design copy)
+
+## The subject
+
+- On a subject far from the parent's world, with the same kind of writing and about the same weight of reading. (design copy; note 0095)
+- New against the bank: its key words searched by code in `passages/`, `questions/`, `study/notes/` and `made/`, reporting ids and counts only. (notes 0100, 0108)
+
+## What a text may say of the world
+
+- No invented study, figure, quotation or person presented as real. (named in note 0111, rule 7; the note that first set it is not in the repo's record)
+- What a made passage says of the real world must be true. A fresh session lists every claim that could be checked (a name, a date, an event, a number, who did what) and marks each true, not sure or false, from what it knows; nothing is fetched. A claim not marked true is cut, or said so that it claims less. The list stays in the record. Or the text is plainly about a made-up place or person, and borrows no real name. (design copy, v1.03; the planning chat, 18 Dec)
+- The same holds for a standing-alone question's paragraph or sentences, and for a choice that states a fact of the world as true. (note 0111, decided by the supervisor)
+- The list is `facts`: in `passage.json` for a set, in `metadata.json` for a standing-alone question. Each claim keeps its first mark; `done` is `kept`, `cut` or `said less`; new wording is a claim of its own after it. (note 0111)
+- Before a doubted claim is changed, look at what the questions rest on. If the change would touch a sentence a question rests on, or a word a choice turns on, the text is left, the claim keeps its mark, and the unit is listed for the supervisor. A question is never mended by a fact change; it is made again. (note 0111)
+- The maker is not the fresh session: a new unit is made first, and its list is written by another session before its blind readings. (note 0111, decided by the supervisor)
+- `check-made.ts` fails a list not of its shape, a claim marked not sure or false and kept, and a `"validated"` or `"active"` unit with no list; it prints the draft units with no list yet. (note 0111; `check-made.ts` 13)
+
+## The answer and the choices
+
+- The answer is fixed first. Then the choices: one right; each wrong choice built on its parent's trap. (design copy; note 0095)
+- Each wrong choice names the parent's wrong choice whose trap it carries, and its fault (for a reading question or a summary, one of the six of `K-choice-faults`); the traps carry every wrong choice of the parent, one each. (note 0095; `check-made.ts` 4)
+- Each wrong choice is wrong for a reason a student can see in the text, and has its line of why. (named in note 0111, rule 7; the line of why: note 0095, `check-made.ts` 4)
+- A wrong choice is as plain and as likely as the right one: about the same length, saying nothing odd. No check by code. (the planning chat, 18 Dec)
+- The right choice is the longest (by words, a tie counted) in at most one question of a set, and in at most one of the standing-alone questions with choices. (note 0095; `check-made.ts` 6)
+- For an order or a gap, every other order or gap is tried, and each but one is ruled out on a mark in the text. (note 0108)
+- The place of the right choice, and of each wrong one, is set by `made.ts` from the id; it is not ours to pick. A typed question keeps `right_order`, its whole right order of labels. (design copy; notes 0095, 0100; `check-made.ts` 7)
+
+## The records
+
+- A made question keeps `question.json`, `solution.json`, `css.json` and `metadata.json` in the shape of the past ones, with its family, how it was made (`"written by AI"`), the note, and no key, level or time. A made passage keeps `passage.json` with its run, tone, subject and questions. (note 0095; `check-made.ts` 1, 8)
+- Skill and knowledge ids are on `study/skills.md` and `study/knowledge.md`. (note 0095; `check-made.ts` 9)
+- Every message of the checks names ids and numbers only, so a maker can run them blind. (note 0099)
+- No answer of a made question in `BANK_STATUS.md` or a commit message: later blind sessions read both. (notes 0104, 0111)
+
+## Blind readings, and what follows
+
+- Fresh sessions answer the made units blind, from the sheet of `made-blind.ts` alone (passage, question, choices; never a made record), each file committed alone before any compare. (design copy; notes 0095, 0104, 0105)
+- Two blind sessions are read side by side. (notes 0095, 0105)
+- A question two readers part on, or one a reader marks not sure, is made again, not mended. (design copy; note 0105)
+- The blind files of `checks/made/` are never changed after they are written. (notes 0105, 0110, 0111)
+
+## Statuses
+
+- `"draft"`, then `"validated"` (the checks by code, the blind answer, the supervisor's read), then `"active"` (shown to a student), which needs a further word. (design copy)
+- Nothing is `"validated"` without the planning chat's or the supervisor's gate, and nothing `"active"` without the owner's word. (note 0111) Today `check-made.ts` fails any status but `"draft"`. (note 0095; `check-made.ts` 8)
+
+## Where the sources differ (not settled here)
+
+- **How many blind readings.** The design copy: "a fresh session answers it blind". Notes 0095 and 0105: two blind sessions, set side by side.
+- **When the fact list is written.** The design copy: before the unit is "validated". Note 0111 (the supervisor): after the unit is made and before its blind readings.
+- **What the fact rule covers.** The design copy: a made passage. Note 0111 (the supervisor): also a standing-alone question's text, and a choice that states a fact as true.
+- **Who gates "validated".** The design copy: the checks by code, the blind answer and the supervisor's read. Note 0111: the planning chat's or the supervisor's gate.
+- **A doubted claim a question rests on.** Note 0111, rule 4: leave the text, keep the claim's mark, list the unit for the supervisor. Note 0111, rule 6: the check fails a claim marked not sure or false and kept. The two cannot both pass: a unit with such a claim fails the check until it is made again.
