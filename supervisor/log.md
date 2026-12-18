@@ -1627,3 +1627,15 @@ One short entry for each round, newest last.
 - **Sent 0190** (brief 2025-s2-q06 said again by the whole-brief test; q06-1 taken out; the rule into made/RULES.md; stops if 0189 not on main) and **0191** (made-2025-s2-q06-2, blind; maker asks if the text retells a real history; stops if 0190 not on main).
 - for-owner: Taken in and Decided for you, 18:30.
 - Queue: 0188 (running), 0189, 0190, 0191.
+
+## Round 149, Fri 18 Dec 2026, 18:32–18:40 IST
+
+- New: report 0188 (read whole); merged `47684b2`. No new owner entry. Agent on 0189.
+- **Reviewed `67a9df4..47684b2`.** Only 8 unit files (made-2025-s3-q06-1, q14-1, draft) + BANK_STATUS 1 line. No code, test, package, protected, brief or past_papers change; no secret; no skip/only/todo. **Sound.**
+- Answered both myself before reading the solutions: 2/2 agree, sure. Neither retells a real history: each carries its parent's run into an invented world.
+- Ran in my copy (main `47684b2`, load ~12): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (23 active, 0 validated, 5 draft).
+- **Audit of the 23 active units for 0190's fault (real history with names changed): 0 hits.** Read all 10 passage units and 13 standalones; parents compared by word counts, and read where the made text runs close (s3-p3, s3-p4, s3-q06, s3-q09, s3-q14). A parent's run of argument in a new invented world is what a brief asks; not the fault. One small echo left: `made-2025-s3-p4-1` uses the two years of one real mountain's best-known expeditions for its invented ones.
+- (My slip: a first try wrote check output to `/tmp`, refused; rerun in `~/scratch-varc/r149/`.)
+- **Sent 0192** (fact list of made-2025-s2-q06-2; copy of 0189; the fact session also says whether the text retells a real story; stops if 0191 not on main).
+- Decided nothing. for-owner: Taken in 18:40.
+- Queue: 0189 (running), 0190, 0191, 0192.

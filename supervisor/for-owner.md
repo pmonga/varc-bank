@@ -8,6 +8,14 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 18:40 IST. Slot 3's two left-out questions are made (0188). Checked: sound. The 23 live made units (passages with their questions, and questions alone) checked for last round's fault: none has it.** All checks pass (500 tests) on `main` `47684b2`.
+  - 0188: I answered both before reading their records: 2 of 2 agree, each sure. Subjects new (a pigeon club's new name; foam on a bog; both in invented places).
+  - **The check of the 23 live ones:** I read every one, and its parent where they run close. None retells a real history with the names changed. Several follow their parent's line of argument in a new, invented world; that is what their briefs ask.
+  - One small thing left as it is: an invented mountain story uses the years of one real mountain's best-known climbs. It says plainly it is invented.
+  - Made units: 23 live, 5 draft.
+  - **Sent:** 0192 (fact list of the remade slot 2 summary, after 0191).
+  - Queue: 0189 (running), 0190, 0191, 0192.
+
 - **18 Dec 2026, 18:30 IST. Slot 2's three fact lists are in (0187). One of the three made questions is out: it retold its parent's real history with the names changed.** All checks pass (500 tests) on `main` `67a9df4`.
   - 0187: 5 claims, all true. I read each: I agree.
   - **The fault, which I missed last round:** the made summary of slot 2, q06 (`made-2025-s2-q06-1`) is set in an imagined country. But step by step it is the real history behind its parent: the year, the maker, the aim, the two sets of rules, the copy, the seller, what the buyer paid, and the seller's tale. Only the names change. The fact session flagged it; I checked it against the parent.

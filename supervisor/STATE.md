@@ -1,5 +1,29 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 18:38 IST, round 149.
+
+- **Head of `main` last reviewed:** `47684b2` (0188 merge). Report 0188 read whole. **Sound.**
+  - Diff `67a9df4..47684b2`: only 8 unit files (made-2025-s3-q06-1, q14-1, draft) + BANK_STATUS 1 line. No code, test, package, protected, brief or past_papers change; no secret; no skip/only/todo.
+  - My answers first: q06-1 and q14-1 both agree with the records, sure.
+  - Real-story check: q06-1 (a coined name a club's members refuse, a witness, figures) and q14-1 (a surprise source of foam on a bog) carry their parents' run of argument into new, invented worlds; no real history retold. Kept.
+  - Ran (main 47684b2, load ~12, agent on 0189): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (23 active, 0 validated, 5 draft).
+- **Audit of the 23 active units (10 passage units, 13 standalones) for 0190's fault: 0 hits.** Read each made text; parent subjects compared by word counts, and parents read where the made text runs close (2025-s3-p3, s3-p4, s3-q06, s3-q09, s3-q14).
+  - Test used: does the made text retell a real event or history with the names changed? A parent's run of argument carried into a new, invented world is what a brief asks, and is not the fault.
+  - Closest: `made-2025-s3-p3-1` (invented city's street-naming code follows its parent's run, paragraph by paragraph, in a new world; no year or name of the parent kept). Kept.
+  - Small echo, left: `made-2025-s3-p4-1` gives its invented expeditions the two years of one real mountain's best-known expeditions. Says plainly it is invented. Not worth a note; a person may mend it later.
+- **Queue:** 0189 (running), 0190, 0191, 0192 (0192 sent this round).
+- **On 0189:** fact lists of 0188's two. Only metadata facts + BANK_STATUS; read every claim.
+- **On 0190:** brief 2025-s2-q06 said again (whole-brief test); q06-1 taken out by git rm; one line in made/RULES.md. Check: only those files + BANK_STATUS; fixed parts unchanged; read the brief whole myself: can it be read as one real story?
+- **On 0191:** made-2025-s2-q06-2, blind, from the re-said brief. Check: my answer first; subject new; not a real history with names changed; right not longest.
+- **On 0192:** fact list of q06-2 (copy of 0189, one unit, choices); new rule 7: the fact session says whether the text retells a real story. Only metadata facts + BANK_STATUS.
+- **Next notes to write:** blinds 20 and 21 + readers over the 5 drafts (s2-q05-1, s2-q06-2, s2-q22-1, s3-q06-1, s3-q14-1). Then validate/active. Then count by kind and skill when CAT 2025 done (from-owner entry 10.4 / 11); then CAT 2024. Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing new.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 148:**
+
 **Written:** Fri 18 Dec 2026, 18:31 IST, round 148.
 
 - **Head of `main` last reviewed:** `67a9df4` (0187 merge). Report 0187 read whole.
@@ -17,6 +41,7 @@
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
 
 ## Earlier rounds
+
 
 - **Round 147:** reviewed 0186 (`144397a`); 3 units, draft; my answers 3/3 agree; sent 0189. (Missed: q06-1 retells parent's real history; found round 148.)
 
