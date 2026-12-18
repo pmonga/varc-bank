@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 12:52 IST, round 111.
+
+- **Head of `main` last reviewed:** `5224735` (0134 merge `2d21a76`; 0133 `f09b2d7`). **Sound.** 0133 report read whole; 0134 report not yet in (status still "working on 0134" at 12:44 IST, but merged): read it next round.
+  - Diff from `212c5d5`: blind-8, compare-8, blind-9, compare-9, readers-8-9 (only new files in checks/made), BANK_STATUS 2 lines (counts only), docs/What_the_design_says.md by the Planning chat (`3031ed0`, `ba54458`, v1.04; the agent merged origin/main). Blind commits alone first (`66d9979`, `fd3ebb6`). No package, protected, code, test, made, past_papers change.
+  - By code (inline python): blind-8/9 24 items, 24 sure; compare items = blind answers = made solution.json answers, 0 mismatch each; readers-8-9 totals 24/24/0/0.
+  - Ran (main 5224735, load ~4.5, agent between notes): types 0; npm test 456 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Owner entry 8 (12:47) taken in:** "too weak" = 7th fault (0136); made passage kinds 1/2/3, only kind 1 now (0137); nothing fetched. Kind 2 waits for a named site; kind 3 held.
+- **Queue:** 0135 (validation, sent r110), 0136, 0137 (sent). Agent not idle.
+- **On 0135:** as round 110 below.
+- **On 0136 (sent):** "too weak" added last to FAULTS; habit rule 12 keeps the six (HABIT_FAULTS); "six" messages -> seven; tests a-d first (d passes before); knowledge.md K-choice-faults line, RULES.md line 52. Stops if no 0135 line. Check: no note/made/record changed; S-eliminate still passes; test count up; no test loosened.
+- **On 0137 (sent):** check-made: passage `source` must be exactly "our own writing"; else fails (kind 2 waits, kind 3 held); tests first; RULES.md line 26 replaced by the three kinds + "no real essay's run of argument". No record change. Stops if no 0136 line. Check: all 5 passages pass; no record changed.
+- **Decided this round (the owner's to overrule):** habit keeps six; non-kind-1 passages fail the check until a site is named. for-owner Decided 12:51.
+- **Next notes to write:** the small gap-longest mend. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line; maybe a "too weak" example for S-read-tone/S-eliminate later. Write the next when the queue drops to two (when 0136 starts).
+- **Findings, person list, open with owner:** as round 93 below, less "too weak" (answered). Open: past VARC held for own section; teacher for person list; kind-2 site; kind-3 hold.
+
+## Earlier rounds
+
+- **Round 110:**
 **Written:** Fri 18 Dec 2026, 12:44 IST, round 110.
 
 - **Head of `main` last reviewed:** `212c5d5` (0132; 0131 `cbac424`). **Sound.** Both reports read whole.
@@ -13,7 +31,6 @@
 - **Next notes to write:** the small gap-longest mend. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line. Write the next when the queue drops to two (i.e. when 0134 starts).
 - **Findings, person list, open with owner:** as round 93 below (unchanged).
 
-## Earlier rounds
 
 - **Round 109:**
 

@@ -1244,3 +1244,14 @@ One short entry for each round, newest last.
 - Decided, the owner's to overrule: the rewritten outline of para 4 stands.
 - for-owner: Taken in 12:43; Decided 12:43.
 - Queue: 0133 (running), 0134, 0135.
+
+## Round 111, Fri 18 Dec 2026, 12:48–12:53 IST
+
+- New: 0133's report (read whole); owner entry 8 (12:47). 0134 merged (`2d21a76`) but its report not yet in; status still on 0134. Queue was 0134 (done), 0135.
+- **Reviewed `212c5d5..5224735` (0133, 0134). Sound.** Only new files in checks/made (blind-8/9, compare-8/9, readers-8-9), BANK_STATUS 2 lines (counts only), and the Planning chat's docs v1.04 commits merged in. Blind commits alone first. No package, protected, code, test, made or past_papers change.
+- By code: blind answers = compare = made solution answers, 24/24 each, all sure; readers-8-9 totals 24/24/0/0.
+- Ran in my copy (main `5224735`, load ~4.5): types 0; npm test 456 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- Owner entry 8 taken in: **sent 0136** ("too weak" a seventh fault; the habit's rule keeps the six) and **0137** (check-made holds every made passage is kind 1, "our own writing"; RULES line on the three kinds). Nothing fetched.
+- Decided, the owner's to overrule: the habit `S-eliminate` keeps its six; a passage not of kind 1 fails the check until a site is named.
+- for-owner: Taken in 12:51; Decided 12:51 (two); Open "too weak" moved to Answered.
+- Queue: 0135, 0136, 0137.

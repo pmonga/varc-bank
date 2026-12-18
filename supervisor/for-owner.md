@@ -8,6 +8,14 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 12:51 IST. Two more blind readings of the whole made sheet (0133, 0134), and your entry 8 taken in. Checked: sound.** All checks pass (456 tests).
+  - Readings 8 and 9: 24 of 24 agree with our answers, each reader sure, both times. The ghost-plant set made again has its two readings now: 8 of 8 agree, sure.
+  - By code: each reader's file, its compare and our records give the same answers; each reading was committed alone before its compare.
+  - **0135 (sent before):** the four sets made again set "validated" where the rule holds.
+  - **0136 sent:** "too weak" added as a seventh fault, in the knowledge list, the made rules and both checks. Nothing filed changes.
+  - **0137 sent:** the check holds that every made passage is of the first kind (our own writing); kinds 2 and 3 fail it until you name a site, or lift the hold. No record changes; nothing fetched.
+  - Queue: 0135, 0136, 0137.
+
 - **18 Dec 2026, 12:43 IST. The ghost-plant set is made again (0131) and its fact list written (0132). Checked: sound.** All checks pass (456 tests).
   - By code: the passage is word for word but the two doubted lines, now said with care. Three questions kept whole (choices only reordered); one question new on the two lines.
   - I answered the new question from the blind sheet before reading its record: agree, sure.
@@ -446,14 +454,15 @@ Nothing.
 
 ## Open
 
-- **18 Dec 2026, 10:00 IST. Should "too weak" be a fault of its own, beside "too strong"?**
-  - What raised it: the agent, in note 0106. Our six faults of a wrong choice (`K-choice-faults`) name "too strong" but not its mirror. In tone questions a common trap reads a writer who plainly takes a side as "balanced" or "neutral". One of our 12 tone records has such a wrong choice and no fault fits it.
-  - What I would do: **yes, add "too weak"** as a seventh fault, in `study/knowledge.md` and in the check of the notes. Nothing already filed changes; it is used from the next note on. A tutor needs the name to tell a student why "balanced" is wrong.
-  - What waits on it: nothing now. The next tone or strength note would use it.
-
 Also open, asked by the planning chat: whether past VARC questions are held for a section of their own.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 12:51 IST. The habit note (`S-eliminate`) keeps its six faults.** Its check asks it to show every fault; it was validated before "too weak" came. So that check asks for the six; a later note may add a "too weak" example to it.
+  - Why: your word was that nothing filed changes.
+
+- **18 Dec 2026, 12:51 IST. Until a site is named, the check fails any made passage that is not our own writing** (0137).
+  - Why: kind 2 waits on a site you name, kind 3 is held. A guard by code is cheaper than a slip found late. Each record already says "our own writing", so it says its kind; no new field.
 
 - **18 Dec 2026, 12:43 IST. The ghost-plant set's own outline of its fourth paragraph is rewritten to fit the two new lines** (0131 did it, and asked).
   - Why: the old outline said what the passage no longer says; a record that is false of its own text is worse than a changed line.
@@ -577,6 +586,8 @@ Also open, asked by the planning chat: whether past VARC questions are held for 
 - **17 Dec 2026, 15:05 IST. The shape of a question's records, for the sample.** Note 0002 builds it as I proposed from the design copy, section 4: one folder for each question (question, solution, structure, metadata) and one for each passage (its text as it was, by code; and our reading of it, in our words). The page's key is kept out of every record until our solve is committed, then filled by code and compared. It is a proposal: the planning chat reads it with the sample paper (CAT 2025 slot 1) and may change it.
 
 ## Answered
+
+- **18 Dec 2026, 10:00 IST. "Too weak" as a seventh fault: yes** (entry 8, 12:47). Note 0136 does it.
 
 - **18 Dec 2026, answered 07:02 IST (from-owner entry 6), taken in 07:13 IST:** the lists (asked 02:36) and the learning-note shape (asked 02:58). Sent as notes 0091 to 0095.
 
