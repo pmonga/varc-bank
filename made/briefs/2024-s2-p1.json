@@ -1,0 +1,167 @@
+{
+  "id": "2024-s2-p1",
+  "of": "passage",
+  "note": "0212",
+  "status": "draft",
+  "kind_of_writing": "an opinion piece on how an institution works, arguing that what it keeps hidden be opened, weighing objections",
+  "words": 491,
+  "paragraphs": 6,
+  "reading_weight": "middling: plain sentences, a few large figures, a cited study and two names, cuts marked in the text; few hard words",
+  "tone": "measured and persuasive; it grants the other side its points and still presses for change",
+  "features": [
+    "an opening paragraph that gives two motives of those who do an unpaid task, then a paragraph where some make their finished work public to win credit, a motive for showing the work rather than for doing it; a question asks for the motive the text does not give, and the credit-seeking lies close to that line",
+    "a paragraph that names three ills that opening the hidden records could cure, followed by one giving a case for two of them, a skew in who is picked for the task and a kind of cheating; a question asks for the one benefit the text never claims",
+    "a paragraph that states the other side's case as three fears; a question asks for the one choice not among them, and the right choice turns a fear into a shield",
+    "a paragraph that offers a lesser sharing where full opening cannot be had, then a close that grants some secrecy is fair but makes it the exception, not the rule; a question asks what the writer would most likely back"
+  ],
+  "questions": [
+    {
+      "parent": "2024-s2-q01",
+      "kind": "fact-stated",
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ],
+      "steps": [
+        "Turn the stem: three choices are benefits the text claims for opening the records; find the one it never claims.",
+        "Go to the paragraph that names three ills, and to the next, which gives a case for two of them.",
+        "Choose the choice that no line of the text speaks of."
+      ],
+      "form": "four choices, each one sentence; the stem asks for the exception",
+      "asks": "the one benefit of opening the records that the text does not put forward",
+      "right_answer": "a benefit near a stated one: it too is about who is picked for the task, but speaks of their fitness for it, which the text never raises, where the text speaks of fairness",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader loses the turn of the stem and takes a benefit the text does state, the case of cheating",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "the reader matches terms, not sense: the choice names the skew with a different label from the text's, so it looks missing, though the text gives it",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the reader finds three ills packed into one broad line and doubts the text says so much; but it is the text's own list",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "parent": "2024-s2-q02",
+      "kind": "fact-stated",
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ],
+      "steps": [
+        "Turn the stem: find the motive for the task that the text does not give.",
+        "The opening paragraph gives two motives; two choices match them.",
+        "Of the two left, one is at least spoken of in the next paragraph and the other nowhere: choose the one spoken of nowhere."
+      ],
+      "form": "four choices, each one sentence; the stem asks for the exception",
+      "asks": "the one motive for doing the task that the text does not list",
+      "right_answer": "a wish to gain sway among one's peers, which no line of the text speaks of",
+      "parent_doubt": "our first solve marked this not sure; the key holds the same answer. The rival is the choice drawn from the second paragraph: the credit it names is sought by making finished work public, not by doing the task, so a strict reader may call it the motive not listed. Our reading, which the key holds, takes it as at least spoken of, and the right choice as spoken of nowhere. Make the child so the right choice has no line behind it at all, and the rival's motive is plainly given in the text as a motive for the task itself, so the two do not stand close.",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader misses the turn of the stem and takes the first motive the opening paragraph gives",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "the reader sees that the credit is sought for showing the work, not for doing it, and calls it not listed; but the text does speak of it, so it is not the one left out",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the reader misses the turn of the stem and takes the second motive the opening paragraph gives",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "parent": "2024-s2-q03",
+      "kind": "author-agrees",
+      "skills": [
+        "S-main-point",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-choice-faults"
+      ],
+      "steps": [
+        "Read the close: secrecy should be kept only where it is needed, no longer by default.",
+        "That is a call for more openness across the whole practice: choose it."
+      ],
+      "form": "four choices, each a phrase completing the stem",
+      "asks": "which proposal the writer would most likely back, by inference from the text",
+      "right_answer": "more openness across the whole practice, as the close calls for",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader accepts a sensible-sounding reform of the task; but the text never raises it",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "the reader takes the close's small grant to secrecy as backing for it; but keeping things hidden is the other side's view, which the writer argues against",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the reader takes the lesser sharing, offered only where full opening cannot be had, as the writer's first choice; the writer would accept it but asks for more",
+          "fault": "half right"
+        }
+      ]
+    },
+    {
+      "parent": "2024-s2-q04",
+      "kind": "fact-stated",
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ],
+      "steps": [
+        "Turn the stem: three choices are fears the other side names; find the one that is not.",
+        "The other side's paragraph gives three fears: work less frank, fewer willing to take it on, and slower.",
+        "One choice says opening would shield those who do the task, the reverse of a fear: choose it."
+      ],
+      "form": "four choices, each a clause completing the stem; the stem asks for the exception",
+      "asks": "the one of four objections that the other side does not raise",
+      "right_answer": "a claim that opening would keep the workers safe from unfair blame: no fear at all, and the reverse of what opening would do",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader meets a stated fear, fewer willing to take on the task, in odd wording, and thinks it is not the text's",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the reader sees a stated fear, less frank work, padded with praise of frankness, and thinks it goes past the text",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "the reader forgets the fear of delay, which comes last in the paragraph, and takes it as not given",
+          "fault": "true but not what is asked"
+        }
+      ]
+    }
+  ]
+}
