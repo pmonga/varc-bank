@@ -1839,3 +1839,14 @@ One short entry for each round, newest last.
 - Decided: nothing.
 - Sent 0219 (fact list of set made-2024-s2-p1-1, after 0216).
 - Queue: 0216 (running), 0217, 0218, 0219.
+
+## Round 171 — Fri 18 Dec 2026, 22:09–22:14 IST
+
+- New: owner entry 13 (planning chat, 22:02); merge 0216 (`45fb07f`), its report not yet in. Agent ending 0216.
+- **Entry 13:** the archives set p3-2 is its parent in costume. I agree; my 21:17 judgment kept to the letter of my rule. Sent 0220 (brief 2024-s1-p3 loosened to moves, no cast; RULES.md line "a brief names the moves, not its cast") and 0221 (p3-2 and its 4 questions out; p3-3 made afresh from the loosened brief, another walk of life).
+- **Look at 12 live sets beside their parents:** 4 fail (2025 s1 p3 welded sculpture, s2 p1 ghost plant, s2 p4 night handbook, s3 p3 street names); 8 pass. One line each in for-owner. The 4 are made again when a note is free; live until then.
+- **Merge reviewed: `45fb07f` (0216). Sound.** Only the new set + BANK_STATUS line. Solved its 4 first: 4/4 agree; right longest 1 of 4 (a tie); passes entry 13.
+- Ran on 45fb07f: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0 files (37 active, 3 draft).
+- Count by code of live (owed from entry 12, given again): 73 questions, 12 sets, 25 alone; tone 0.
+- Decided: nothing of my own (entry 13 is the planning chat's ruling).
+- Queue: 0217, 0218, 0219, 0220, 0221.

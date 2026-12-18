@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 22:13 IST, round 171.
+
+- **Head of `main` last reviewed:** `45fb07f` (0216 merge). **Report 0216 not yet in the mailbox: read it next round** (merge reviewed). **Sound.**
+  - Diff `558e9a0..45fb07f`: set `made-2024-s2-p1-1` + q01-1..q04-1 (17 files) + BANK_STATUS 1 line. No code, test, package, protected, brief or past_papers change; no secret; no skip/only/todo.
+  - Solved all 4 from question.json first: 4/4 agree. Right longest: q02 only (a tie). q02's rival motive (own boat's place) is now plainly a reason for serving: parent_doubt met. Subject (harbour berths committee) far from parent (scholarly review): passes entry 13.
+  - Ran (main 45fb07f, load ~10, agent ending 0216): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (37 active, 0 validated, 3 draft).
+- **Owner entry 13 taken in** (planning chat, 22:02): p3-2 is its parent in costume; brief names moves, not cast; make again on another walk of life; look at live sets.
+  - My look at 12 live sets (in for-owner 22:13): **4 fail, made again when a note is free, live until then:** `made-2025-s1-p3-2` (welded sculpture; same art world as parent), `made-2025-s2-p1-5` (ghost plant; organ lost in dark, as parent), `made-2025-s2-p4-1` (night handbook; same kind of book/stance), `made-2025-s3-p3-1` (street-name ordinance; draft law copying a 19th-c. law, dates mirrored). 8 pass.
+  - Count by code of live: 12 sets/48 q + 25 alone = 73. tone 0, read-tone 0; author-agrees 2, assumption 2; apply-idea/eliminate/order-sentences 3.
+- **Queue:** 0217 (next), 0218, 0219, 0220 (sent: brief 2024-s1-p3 loosened to moves; RULES.md line), 0221 (sent: p3-2 + 4 q out; p3-3 with q15-3, q16-4, q17-3, q18-3 made afresh, other walk of life).
+- **On 0217, 0218, 0219:** as rounds 168, 169, 170 below.
+- **On 0220:** only the brief, RULES.md (one line), BANK_STATUS. Question fields unchanged (kind/skills/knowledge/form/parent/parent_choice/fault) — check by code. No learning word or cast left in the brief; read it whole myself.
+- **On 0221:** 5 old ids out (git rm, own commit); new set draft; subject not learned/academic/archive/economics/mind/peer review/harbour; tone right choice's word matches strength; right longest ≤1; solve the 4 first myself; cast check: who fills each move is not the parent's kind. Then a fact-list note for p3-3.
+- **Next notes to write:** fact list of p3-3 (after 0221); fact lists of the 7 standalones (after 0217); blinds 24 and 25 on the draft sheet (p1-1, the 7 standalones, q24-3, p3-3 when made) barring the mailbox; then validate, take out old made-2025-s2-q24-1. **The 4 failed live sets:** for each, brief loosened to moves (as 0220), then made again (as 0221), old one out only when new is validated. `docs/For_the_reader.md` note (entry 10; not urgent). Learning notes for skills with none (entry 10.3). Small mends as round 113; brief 2025-s2-q21 step count small; mountain years (`made-2025-s3-p4-1`).
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 22:04 IST, round 170.
 
 - **Head of `main` last reviewed:** `558e9a0` (0215 merge). Report 0215 read whole. **Sound.**

@@ -8,6 +8,27 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 22:13 IST. Entry 13 taken in. The archives set is made again on another walk of life; four live sets fail the same test.** All checks pass (500 tests) on `main` `45fb07f`.
+  - **The archives set (draft, family of 2024 slot 1, passage 3): it fails my rule, as you say.** I judged it at 21:17 by the letter (no real history retold) and missed the spirit: another school of scholars doing the same things is the same context. My error.
+  - **Sent 0220:** its brief loosened to the moves of the argument, no cast, no learned field; the rule "a brief names the moves, not its cast" written into the makers' rules. **Sent 0221:** the old draft set out; the set made afresh from that brief, kinds of question kept, barred from every learned field, university, archive, economics and the mind.
+  - **The live sets, one line each (12), by my read of each beside its parent:**
+    1. Small theatre company against a show sent out in crates (2024 s1 p1): other world. Moves one for one, cast not. Passes.
+    2. Hill-town notice board online (2024 s1 p4): other world. Passes.
+    3. Longitude, astronomers against clockmakers (2025 s1 p1): other world (the parent is law and medicine). Passes.
+    4. Repeating a school year (2025 s1 p2): other world. Passes.
+    5. **Welded sculpture defended against two complaints (2025 s1 p3): fails.** A new art medium defended against the same two complaints, an old idea of art set against a cool definition, a new vocabulary: the parent's art world, one for one.
+    6. Storms on the sun and grids (2025 s1 p4): other world; one echo (a phone warning that brings on what it warns of). Passes.
+    7. **The ghost plant (2025 s2 p1): fails.** A living thing that loses an organ in the dark, what the saving buys, a leftover part kept by how it grows: the parent's story, a plant for an animal.
+    8. **The night, a made-up handbook's opening (2025 s2 p4): fails.** A reference book's opening that joins the humanities to the sciences on one subject: the parent's own kind of book and stance.
+    9. Two ways of walking a city (2025 s3 p1): other world. Passes.
+    10. Judging wine by a written scheme (2025 s3 p2): other world. Passes.
+    11. **An invented city's street names (2025 s3 p3): fails.** A draft law copying a 19th-century law, opposed by locals, its later amendment, one demand refused: the parent's story, with the dates set close.
+    12. A republic's climbing drive (2025 s3 p4): other world. Passes (the mountain years still to mend).
+  - **So 4 of 12 are made again,** each from its brief loosened first, when a note is free. They stay live until then; their questions are true.
+  - **Entry 12's owed items were given:** the count at 19:11 and the chain look at 19:58 below. **The count now, by code, of what is live:** 12 reading sets (48 questions) and 25 alone, 73 in all. By kind: inference 11, fact-stated 11, summary 9, main-idea 7, place-sentence 7, odd-one-out 6, meaning-in-context 6, purpose-of-part 5, strengthen-weaken 4, order-sentences 3, assumption 2, author-agrees 2, **tone 0**. By skill: read-tone 0, apply-idea 3, eliminate 3, order-sentences 3; the rest 5 or more. Tone comes with the archives set and with CAT 2024's next slots.
+  - **0216 merged:** our 2024 slot 2 reading set, on a made-up fishing harbour's berth committee. Its parent's world is far off; it passes entry 13. I answered its 4 questions before reading their answers: 4 of 4 agree.
+  - Queue: 0217 (running next), 0218, 0219, 0220, 0221.
+
 - **18 Dec 2026, 22:04 IST. The archives set's tone question is made again with a milder word (0215). Checked: sound.** All checks pass (500 tests) on `main` `558e9a0`.
   - As I decided for you at 21:27: only the first word of the right choice changed, to a lighter one; everything else word for word. The set stays in draft until two blind readings agree on it.
   - **Sent:** 0219, the fact check of our 2024 slot 2 reading set (after it is made). Queue: 0216 (running), 0217, 0218, 0219.
