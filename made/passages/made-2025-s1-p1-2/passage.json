@@ -158,7 +158,7 @@
         "claim": "coffee-house lecturers and fashionable buyers of orreries followed the contest as a curiosity, and a public fond of scandal relished it",
         "mark": "not sure",
         "why": "public talk of the longitude prize and of Harrison's quarrel with the board is well known, but that these two groups followed it I cannot stake; left standing by rule 4: lines of wrong choices of set questions 1 and 3 turn on the onlookers and their curiosity",
-        "done": "kept"
+        "done": "make again"
       },
       {
         "claim": "by the century's end both sides had a patron in the Admiralty and a board that weighed their claims",
@@ -189,6 +189,18 @@
         "mark": "true",
         "why": "it is the sailors' name for working out a ship's place from course, speed and time",
         "done": "kept"
+      },
+      {
+        "claim": "a wrong choice of made-2025-s1-q05-2: the 'dead' of dead reckoning is short for 'deduced'",
+        "mark": "not sure",
+        "why": "a story often told, but no early record shows 'ded.' written for 'deduced' in a ship's log; the word's origin is given as unclear, so the choice states a doubtful account of a word as true, and that is not the reason it is wrong (it is wrong because 'mystery' here means a craft)",
+        "done": "make again"
+      },
+      {
+        "claim": "a wrong choice of made-2025-s1-q05-2: dead reckoning was a method sailors kept hidden",
+        "mark": "false",
+        "why": "dead reckoning was the common method of every ship and was set out openly in books of navigation and taught to apprentices; this is not the reason the choice is wrong",
+        "done": "make again"
       }
     ]
   }

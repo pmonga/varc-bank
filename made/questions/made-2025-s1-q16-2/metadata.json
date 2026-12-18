@@ -87,6 +87,24 @@
         "mark": "true",
         "why": "the same claims as the paragraph's, marked above",
         "done": "kept"
+      },
+      {
+        "claim": "a wrong choice: hair cells are the bristles that carry sound to the brain",
+        "mark": "false",
+        "why": "hair cells are receptor cells, each topped with a tuft of bristles; they turn the bending of the bristles into signals, and the auditory nerve carries the signals to the brain",
+        "done": "make again"
+      },
+      {
+        "claim": "a wrong choice: the death of hair cells from loud music leaves people dizzy and unsteady on their feet for years",
+        "mark": "not sure",
+        "why": "the lasting harm of loud sound to the hearing hair cells is loss of hearing and ringing; balance rests on other hair cells of the inner ear, and that loud music leaves people dizzy for years is not an effect I can stake",
+        "done": "make again"
+      },
+      {
+        "claim": "a wrong choice: loud sound heard again and again slowly teaches the brain to stop listening to the ear",
+        "mark": "false",
+        "why": "the lasting loss comes from damage in the ear itself, the hair cells and their nerve links; the brain does change after hearing is lost, but it does not learn to stop listening; here the false cause is also why the choice is wrong as a summary, so the claim is listed for the supervisor to weigh",
+        "done": "make again"
       }
     ]
   }
