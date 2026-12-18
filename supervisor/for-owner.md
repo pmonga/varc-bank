@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 21:50 IST. 17 more of our own questions are live (0213). Checked: sound.** All checks pass (500 tests) on `main` `cf1bda8`.
+  - Two reading sets and nine that stand alone went live. The two old chained order questions they replace are taken out (git keeps them).
+  - Our own questions now: 37 units live (73 questions), 2 units in draft (the archives set waiting on its milder tone word, and the candle order question being made again).
+  - **Sent:** 0217, our own seven questions that stand alone for CAT 2024 slot 2, with the past papers' fields barred by name. Queue: 0214 (running), 0215, 0216, 0217.
+
 - **18 Dec 2026, 21:41 IST. The briefs of CAT 2024 slot 2 are in (0212). Checked: sound.** All checks pass (500 tests) on `main` `ad32076`.
   - One reading set and seven that stand alone (three summaries, three place-a-sentence, one odd one out). I read all eight: none names its past paper's subject or copies its words. Two (q05, q16) say enough by role that a well-read maker might guess the field, so the note that makes them will bar those fields by name; the odd-one-out brief marks one join by a pointing word only, as the rule allows. I checked that one against its past question: right.
   - **Decided for you:** the agent asked which field name holds a past question's doubt. The code's names stand (one for a set's question, one for a question alone). Nothing changes.

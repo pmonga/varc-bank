@@ -1811,3 +1811,12 @@ One short entry for each round, newest last.
 - Ran on ad32076: types 0; npm test 500 pass; check-made 0 (46 briefs), check-notes, lists --check, check.ts, check-copy 0.
 - Decided, the owner's to overrule: the doubt field names stay as the code has them (`parent_doubt` in a set, `parent_close` alone).
 - Sent 0216 (the 2024-s2 reading set made from its brief). Queue: 0213 (running), 0214, 0215, 0216.
+
+## Round 168 — Fri 18 Dec 2026, 21:47–21:50 IST
+
+- New: report 0213 (read whole); merge `cf1bda8`. No new owner entry. Agent on 0214.
+- **Merge reviewed: `cf1bda8` (0213). Sound.** Only status/version/review entries of the 11 units + 2 old order units removed + BANK_STATUS line; no code, test, protected, brief or past_papers change; no secret; no skip/only/todo.
+- Counts by my own code: 73 questions active, 5 draft; 12 passages active, 1 draft; 37 units active, 2 draft. Match the report. Sample: not volume judgement work (status flips of units read in rounds 163-165); checked all 19 diffs by field.
+- Ran on cf1bda8: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0 files.
+- Decided nothing new.
+- Sent 0217 (the seven 2024-s2 standalones, fields barred by name). Queue: 0214 (running), 0215, 0216, 0217.
