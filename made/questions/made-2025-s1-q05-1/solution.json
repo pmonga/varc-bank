@@ -1,0 +1,54 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "read the list it sits in",
+      "steps": [
+        "The word is the last of three: accent, calling, persuasion.",
+        "The other two are things a person is, not things he does: how he speaks, and his trade.",
+        "So persuasion here is also something a person belongs to; the first paragraph has just named a chapel among the things a grocer might share with his customers.",
+        "Its older sense, a body of religious belief, fits: choose the seller's faith."
+      ],
+      "skills": [
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues"
+      ]
+    },
+    {
+      "name": "strike out the misreadings",
+      "steps": [
+        "Salesmanship takes the everyday sense, but the list is of ways a seller differs, not of what he does.",
+        "The tally misreads the old phrase 'on the score of'.",
+        "The walk across the shop misreads 'came across as'.",
+        "The one left is the seller's faith."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-choice-faults",
+        "K-academic-vocabulary"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "'On the score of' is an old phrase meaning 'on account of'; no tally is kept, and nothing is said of how well anyone argued."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "'Came across as' here means 'seemed to her'; no one crosses the shop."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The words around it are ways a seller might differ from a shopper (how he speaks, his trade, his faith), not things he does to her; this reads the word in a sense the sentence does not use."
+    }
+  ],
+  "check": "Put 'faith' in its place: a seller unlike her by accent, trade or faith. The sentence reads as a list of differences, which is its point.",
+  "sure": "sure",
+  "doubt": null
+}

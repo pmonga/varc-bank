@@ -1,0 +1,46 @@
+{
+  "asks": "Which group of ideas is closest to the passage's concerns.",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "The passage runs from a buyer's trust, to chemists brought into court, to fraud as a legal rather than a chemical question, to what the two professions shared and fought over."
+  },
+  "entry_point": "Say the passage's theme in a few words before reading the sets.",
+  "ways": [
+    "name the theme first",
+    "find the stray item in each set"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "Testing and trust both come early in the passage, so the set starts well.",
+      "parent_choice": "3",
+      "fault": "half right"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "Judgement, custom and accounts all echo words the passage uses.",
+      "parent_choice": "2",
+      "fault": "part for the whole"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Trust is the word the first paragraph uses for how a shopper judged.",
+      "parent_choice": "1",
+      "fault": "part for the whole"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near"
+    }
+  }
+}

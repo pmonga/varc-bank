@@ -1,0 +1,54 @@
+{
+  "id": "made-2025-s1-p1-1",
+  "family": "2025-s1-p1",
+  "text": "How could a shopper know what was really in her loaf, her tea or her tin of mustard, let alone prove it before a magistrate? For most of the nineteenth century the honest answer was that she could not, or not with any certainty. She judged by colour, by smell, by the feel of flour between her fingers, and above all by her trust in the man who sold it. Such judgments were guesses, steadied by habit and goodwill. The more the grocer resembled his customers, sharing their street, their chapel and their way of speaking, the easier it was to forget how much the guess was doing. Conversely, when the man behind the counter came across to a shopper as unlike herself, whether on the score of accent, calling or persuasion, the frailty of her verdict on his goods stood exposed.\nIn the middle decades of the century, chemists and microscopists who studied food began to present themselves as the experts the problem needed. Once the law allowed towns to appoint them, they were known as public analysts: chemists engaged by a town to test the food and drink sold in its shops. Their rise followed a change of belief. The word of the shopper and her neighbours had once seemed enough to tell a sound sack of flour from a doctored one, but fraud came to be seen as a hidden thing, to be found only with the lens and the test tube. Analysts were called to the police courts, and before long both the town clerks who brought cases and the grocers who defended them were paying for their opinions.\nImpurity and adulteration were not the same thing, however. Whether a mixture was a fraud was a question for the law, not for the laboratory: as one magistrate put it, the court did not ask what was in the jar but whether the buyer had received what she asked and paid for. A coffee blended with chicory was no crime if the label said so. Even so, the chemical and the legal accounts of an honest article grew tangled together as the century went on. Lawyers built their cases on the analysts' figures, and analysts offered views on whether a grocer had meant to cheat. Both fields were busy drawing a picture of the debased article that could be set against the pure one, and the cramped room of the police court, which both had to share, made it hard to speak of fraud without chemistry or of purity without law.\nThe analysts and the lawyers had more in common than an interest in the larder. Many had been to the same schools and belonged to the same clubs; they shared a class, a church, family ties by marriage, and a faith in measurement and order. Yet what joined them most closely was a quarrel neither side could leave alone: where the line of an honest article lay. That quarrel ran inside each profession as much as between them. Analysts kept tightening their standards, and some came to treat old and harmless customs, such as the starch makers added to cocoa to keep it from caking or the flour long mixed into mustard to soften its bite, as adulteration to be punished.",
+  "paragraphs": [
+    "How could a shopper know what was really in her loaf, her tea or her tin of mustard, let alone prove it before a magistrate? For most of the nineteenth century the honest answer was that she could not, or not with any certainty. She judged by colour, by smell, by the feel of flour between her fingers, and above all by her trust in the man who sold it. Such judgments were guesses, steadied by habit and goodwill. The more the grocer resembled his customers, sharing their street, their chapel and their way of speaking, the easier it was to forget how much the guess was doing. Conversely, when the man behind the counter came across to a shopper as unlike herself, whether on the score of accent, calling or persuasion, the frailty of her verdict on his goods stood exposed.",
+    "In the middle decades of the century, chemists and microscopists who studied food began to present themselves as the experts the problem needed. Once the law allowed towns to appoint them, they were known as public analysts: chemists engaged by a town to test the food and drink sold in its shops. Their rise followed a change of belief. The word of the shopper and her neighbours had once seemed enough to tell a sound sack of flour from a doctored one, but fraud came to be seen as a hidden thing, to be found only with the lens and the test tube. Analysts were called to the police courts, and before long both the town clerks who brought cases and the grocers who defended them were paying for their opinions.",
+    "Impurity and adulteration were not the same thing, however. Whether a mixture was a fraud was a question for the law, not for the laboratory: as one magistrate put it, the court did not ask what was in the jar but whether the buyer had received what she asked and paid for. A coffee blended with chicory was no crime if the label said so. Even so, the chemical and the legal accounts of an honest article grew tangled together as the century went on. Lawyers built their cases on the analysts' figures, and analysts offered views on whether a grocer had meant to cheat. Both fields were busy drawing a picture of the debased article that could be set against the pure one, and the cramped room of the police court, which both had to share, made it hard to speak of fraud without chemistry or of purity without law.",
+    "The analysts and the lawyers had more in common than an interest in the larder. Many had been to the same schools and belonged to the same clubs; they shared a class, a church, family ties by marriage, and a faith in measurement and order. Yet what joined them most closely was a quarrel neither side could leave alone: where the line of an honest article lay. That quarrel ran inside each profession as much as between them. Analysts kept tightening their standards, and some came to treat old and harmless customs, such as the starch makers added to cocoa to keep it from caking or the flour long mixed into mustard to soften its bite, as adulteration to be punished."
+  ],
+  "word_count": 545,
+  "paragraph_count": 4,
+  "subject": "How shoppers, food chemists and the courts of the nineteenth century judged whether food had been tampered with, and how chemistry and law came to lean on each other.",
+  "kind_of_writing": "Historical writing on science and the law, of a scholarly kind.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Opens on how hard it was for a buyer to know what she bought: her judgment rested on trust, easy when the seller was like her and shaky when he was not."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "Brings in the food chemists: once fraud was thought to be hidden, towns appointed them, and both sides in court paid for their views."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Draws a line, fraud being a legal question about what the buyer was owed rather than a chemical one, then shows the two fields leaning on each other until each needed the other."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Names what the two professions shared, and what most joined and split them: the quarrel over where honest goods end, as the analysts kept raising their standards."
+    }
+  ],
+  "tone": "Measured and analytic, with a dry edge about how much trust was made to carry.",
+  "questions": [
+    "made-2025-s1-q02-1",
+    "made-2025-s1-q03-1",
+    "made-2025-s1-q04-1",
+    "made-2025-s1-q05-1"
+  ],
+  "made": "written by AI",
+  "note": "0095",
+  "status": "draft",
+  "version": 1,
+  "created": "2026-12-18",
+  "updated": "2026-12-18"
+}
