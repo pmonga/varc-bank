@@ -1321,3 +1321,12 @@ One short entry for each round, newest last.
 - Ran in my copy (main `d11225b`, load ~6.7): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
 - Decided nothing. Sent nothing (two notes queued behind the running one). for-owner: nothing new.
 - Queue: 0144 (running), 0145, 0146.
+
+## Round 119, Fri 18 Dec 2026, 14:01–14:04 IST
+
+- New: 0144 and 0145 reports (read whole); merged `8babe23`, `7eff152`. No new owner entry. Agent on 0146; queue then empty, so notes written first.
+- **Sent 0147** (blind 11 of the draft sheet, then readers 10 and 11 side by side with `--draft`), **0148** (briefs of 2025 slot 3's four sets), **0149** (briefs of slot 3's four standing-alone parents). Rule 2 by my own code over the records: parents p1-p4, q07, q08, q09, q15; blocked q01, q16 (listed), q06, q14 (alone, not sure).
+- **Reviewed `d11225b..7eff152` (0144, 0145). Sound.** By code q23-2 differs from q23-1 only in the id and the doubted words (one place in the question, two in the solution, one in the css); old unit out in its own commit; fact list 9 claims, 9 true, all kept. Only made files and BANK_STATUS. No package, protected, code, test, brief, past_papers or checks/ change. No secret. My own try of the sentence in every gap: only gap 3 holds, as the unit says.
+- Ran in my copy (main `7eff152`, load ~6.6): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- Decided nothing. for-owner: nothing new.
+- Queue: 0146 (running), 0147, 0148, 0149.

@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 14:04 IST, round 119.
+
+- **Head of `main` last reviewed:** `7eff152` (0145 merge; 0144 `8babe23`). **Sound.** 0144, 0145 reports read whole.
+  - Diff from `d11225b`: q23-1 out (own commit), q23-2 in; by code q23-2's question/solution/css differ from q23-1 only in the id and the doubted words (question 1 place, solution 2, css 1); metadata: id, note 0144, one review entry, facts (9 claims, 9 true, all kept); BANK_STATUS 2 lines. No package, protected, code, test, brief, past_papers, checks/ change; made-2025-s1-q23-2 not in the diff. No secret.
+  - My own try of the sentence in every gap: only gap 3 holds ("those centuries" needs the centuries line; "first gain" before "a second gain"). Agrees with the unit.
+  - Ran (main 7eff152, load ~6.6, agent on 0146): types 0; npm test 495 pass; check-made 0 (13 units, 15 briefs); check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Queue:** 0146 (running since ~13:59 IST), 0147, 0148, 0149 (sent this round). Agent not idle.
+- **On 0146:** blind 10 of the draft sheet (7 items). Check: compare "sheet":"draft"; only blind-10, compare-10 and BANK_STATUS.
+- **On 0147 (sent):** blind 11 + `--readers --draft --blinds 10,11` (readers-10-11.json). Stops if 0146 not on main or draft units changed. Check: only the 3 new checks/made files + BANK_STATUS; read readers-10-11 whole; my own blind of any parting item. Then write the validation note (rule 8 + made-active in the same note) for the units both read sure and agreeing, with my "validated" review entry asked for on each question; remake where readers part.
+- **On 0148 (sent):** briefs of 2025-s3-p1..p4. Rule 2 by my code (~/scratch-varc/r119/elig.py): parents p1-p4, alone q07 q08 q09 q15; blocked q01, q16 (solved, listed), q06, q14 (alone, not sure). q10 (in p2) not sure -> parent_doubt expected. Check: each brief against its parent; 5-word search; 19 briefs.
+- **On 0149 (sent):** briefs of 2025-s3-q07, q08, q09, q15. Stops if 0148 not on main. Check as 0148; 23 briefs.
+- **Next notes to write:** the validation note after 0147 (above). Then units from slot 3 briefs (sets one note, alone one note, made blind to parents), their fact lists, blind readings. The count by kind and skill under "Taken in" when CAT 2025 is done (by code). Skill notes: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small mends as round 113; brief 2025-s2-q21 step count (3 vs parent 4) small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 118:**
+
 **Written:** Fri 18 Dec 2026, 13:56 IST, round 118.
 
 - **Head of `main` last reviewed:** `d11225b` (0143 merge). **Sound.** 0143 report read whole.
@@ -12,7 +31,6 @@
 - **Decided this round:** nothing.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
 
-## Earlier rounds
 
 - **Round 117:**
 
