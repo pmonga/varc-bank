@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 11:53 IST. Fact lists of the eight new made units (0121) and a fifth blind reading of the whole made sheet (0122). Checked: sound.** All checks pass (445 tests).
+  - 93 claims of the real world: 91 true, 1 not sure, 1 false. Both doubtful ones sit in a wrong choice, one in the school-year set, one in the solar-storm set. I read 10 other claims myself (every ninth): all true.
+  - Blind reading 5: 24 of 24 agree with our answers; 2 "not sure".
+  - Those two sets are made again (0124, sent): passages kept, only the faulty choices replaced. Then their fact lists and two blind readings.
+  - Queue: 0123 (running: blind reading 6), 0124.
+
 - **18 Dec 2026, 11:47 IST. The three made standalone questions are made again (0120), all draft. Checked: sound.** All checks pass (445 tests).
   - I answered all 3 from the blind sheet before reading the records: 3 of 3 agree, all sure.
   - The doubtful facts of the old ones are gone. One has a new subject (a choir); two keep theirs (barn raising; hearing lost to loud sound). The real facts I could check are true.
@@ -415,6 +421,9 @@ Nothing.
 Also open, asked by the planning chat: whether past VARC questions are held for a section of their own.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 11:53 IST. A wrong choice may not suppose a finding against a known fact of the world, even if it names no real event.** Example: a made-up survey that finds big solar flares spread evenly over the years, when they follow the sun's 11-year cycle. Such a choice is replaced. A wrong choice may still turn round what the passage itself says.
+  - Why: a student may remember the false version. Widens the 11:27 rule below from named events to known facts.
 
 - **18 Dec 2026, 11:47 IST. A gap question does not count in "the right choice is not the longest".** Its choices are only labels ("Gap 1" ... "Gap 4"), so they always tie and use up the one allowed slot for nothing. A small note will mend the check later. Nothing waits on it.
 

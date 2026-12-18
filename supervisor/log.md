@@ -1164,3 +1164,15 @@ One short entry for each round, newest last.
 - Decided, the owner's to overrule: a gap question does not count in "the right choice is not the longest" (its choices are labels and always tie). Mend later by a small note.
 - for-owner: Taken in 11:47; Decided 11:47.
 - Queue: 0121 (running), 0122, 0123.
+
+## Round 104, Fri 18 Dec 2026, 11:50–11:55 IST
+
+- New: 0121's report and merge `00cb97c`; 0122 merged `8d007e3` (its report not yet in my mailbox copy; read from main). No new owner entry. Agent on 0123; nothing else queued.
+- **Sent 0124 first** (the school-year and solar-storm sets made again as `-2`; passages may be kept; only the doubted wrong choices replaced; stops if 0123 is not on main).
+- **Reviewed `33f2b65..8d007e3` (0121, 0122). Sound.** 0121: only the `facts` key added in the 8 new units (by code), BANK_STATUS 1 line. 0122: blind-5.json alone first, then compare-5.json, BANK_STATUS 1 line. Nothing protected; no code, test, package, brief, RULES or past_papers change. No answer in commits or BANK_STATUS. No secret.
+- Facts: sample of 10 claims (every ninth, rule mine) read myself: all true. The 2 doubted claims are rightly marked "make again".
+- Blind 5: 24 of 24 agree; 2 not sure (q13-1, s2-q01-3).
+- Ran in my copy (main `8d007e3`, load ~2.9): types 0; npm test 445 pass; check-made 0; check-notes 0; check.ts 0; check-copy 0; lists --check 0. No .skip/.only/.todo.
+- Decided, the owner's to overrule: a wrong choice may not suppose a finding against a known fact of the world, even with no named event (0121's ask, q22-1 choice 4).
+- for-owner: Taken in 11:53; Decided 11:53.
+- Queue: 0123 (running), 0124.
