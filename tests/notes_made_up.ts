@@ -1,12 +1,15 @@
 /**
- * A made-up repo for the proofs of the check of the learning notes (the bank's note 0089): two made-up lists, one made-up past passage
- * with one question in past_papers/read, and one sound learning note in made-up words of our own. No text of a past paper is here.
+ * A made-up repo for the proofs of the check of the learning notes (the bank's notes 0089 and 0092): two made-up lists, one made-up past passage
+ * with one question in past_papers/read, and one sound learning note in made-up words of our own. The made-up skills list holds one
+ * habit, under ## Habits, by the bank's habit id. No text of a past paper is here.
  */
 import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
 export const SKILL = "S-find-the-spot";
+/** The habit the made-up lists hold, by the id of the bank's own habit: the six faults are checked for it (note 0092). */
+export const HABIT = "S-eliminate";
 
 /** The made-up past passage of the made-up bank; a note must not hold eight words in a row of it. */
 export const PAST_PASSAGE =
@@ -26,31 +29,42 @@ const WORDS = [
 export const OUR_PASSAGE = WORDS.join(" ");
 
 const choices = (xs: string[]) => xs.map((text, i) => ({ id: String(i + 1), text }));
-const wrong = (ids: string[]) => ids.map((choice) => ({ choice, why: `made-up line: choice ${choice} says what the orchard lines do not`, fault: "outside the text" }));
+/** Each wrong choice of the made-up note names "outside the text", unless a test gives it another fault. */
+const wrong = (ids: string[], fault = "outside the text") => ids.map((choice) => ({ choice, why: `made-up line: choice ${choice} says what the orchard lines do not`, fault }));
+/** Four made-up choice texts, the right one first; the right one is never the longest by words (note 0092). */
+const EXAMPLE_TEXTS = ["so they ripen indoors on trays", "so neighbours can buy them early in the season", "so frost cannot reach them", "so they can be stewed"];
 
+/** The made-up example of an order: its right choice stands at place ((order - 1) mod 4) + 1, so the answers' places are spread. */
 export function example(order: number): any {
+  const at = (order - 1) % 4;
+  const texts = [...EXAMPLE_TEXTS.slice(1)];
+  texts.splice(at, 0, EXAMPLE_TEXTS[0]);
+  const answer = String(at + 1);
   return {
     kind: "example", order, subject: "a made-up orchard", passage: OUR_PASSAGE,
     question: "Why does the owner pick the early pears while they are still hard?",
-    choices: choices(["so they ripen indoors on trays", "so neighbours can buy them", "so frost cannot reach them", "so they can be stewed"]),
-    answer: "1",
+    choices: choices(texts),
+    answer,
     steps: ["name what is asked", "go to the lines on the early kind", "say the answer in our words", "match and strike"],
-    wrong: wrong(["2", "3", "4"]),
+    wrong: wrong(["1", "2", "3", "4"].filter((x) => x !== answer)),
   };
 }
 
-/** A sound made-up note: every piece, in order, two examples. */
+/** A sound made-up note: every piece, in order, two examples; status "draft" (note 0092). */
 export function soundNote(): any {
   return {
-    status: "a proposal, until the planning chat decides it", skill: SKILL, note: "0089", shape: "made-up shape line",
+    status: "draft", skill: SKILL, note: "0092", shape: "made-up shape line",
     pieces: [
       { kind: "idea", lines: ["Find the spot the question points to.", "Read it and a line on each side."] },
       { kind: "know", entries: [{ id: "K-made-stems", for_this: "what the stem asks" }, { id: "K-made-faults", for_this: "how a wrong choice goes wrong" }] },
       example(1),
       example(2),
-      { kind: "mistakes", read: { rule: "every twentieth", ids: ["2099-s1-q01"] }, items: [{ mistake: "taking a choice that shares the words", seen_in: 1, ids: ["2099-s1-q01"] }] },
-      { kind: "try", subject: "a made-up orchard", passage: OUR_PASSAGE, question: "Why does the owner grow three kinds?", choices: choices(["to spread the work and the risk", "to win a prize", "because pears are cheap", "because her ledger says so"]),
-        kept_apart: { answer: "1", steps: ["go to her answer to the neighbours"], wrong: wrong(["2", "3", "4"]) } },
+      { kind: "mistakes", read: { rule: "every twentieth", ids: ["2099-s1-q01", "2099-s1-q02"] }, items: [
+        { mistake: "taking a choice that says what the lines never say", fault: "outside the text", seen_in: 1, ids: ["2099-s1-q01"], shown_in: ["example 1, choice 2", "the try, choice 1"] },
+        { mistake: "reading what the stem asks too loosely", fault: "misread question", seen_in: 1, ids: ["2099-s1-q02"], shown_in: ["example 2"] },
+      ] },
+      { kind: "try", subject: "a made-up orchard", passage: OUR_PASSAGE, question: "Why does the owner grow three kinds?", choices: choices(["to win a prize at the county show each autumn", "because pears are cheap", "because her ledger says so", "to spread the work and the risk"]),
+        kept_apart: { answer: "4", steps: ["go to her answer to the neighbours"], wrong: wrong(["1", "2", "3"]) } },
     ],
   };
 }
@@ -61,7 +75,8 @@ export function notesRepo(): string {
   mkdirSync(join(root, "study", "notes"), { recursive: true });
   writeFileSync(join(root, "study", "skills.md"), "# Skills\n\nA draft.\n\n" +
     `- \`${SKILL}\` — Find the spot — go to the lines a question points to — rests on: \`K-made-stems\`, \`K-made-faults\`\n` +
-    "- `S-other-made` — Another made skill — something else — rests on: `K-made-stems`\n");
+    "- `S-other-made` — Another made skill — something else — rests on: `K-made-stems`\n\n## Habits\n\n" +
+    `- \`${HABIT}\` — Strike out — strike choices by their faults — rests on: \`K-made-faults\`\n`);
   writeFileSync(join(root, "study", "knowledge.md"), "# Knowledge\n\nA draft.\n\n" +
     "- `K-made-stems` — Made stems — what a made question asks\n- `K-made-faults` — Made faults — how a made choice goes wrong\n");
   const dir = join(root, "past_papers", "read", "cracku", "2099", "slot1");
