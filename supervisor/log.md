@@ -1034,3 +1034,14 @@ One short entry for each round, newest last.
 - **Sent 0108:** `q19` and `q11` made again from their briefs as `-3`, new subjects; every other order or gap ruled out on a mark in the text; the `-2` pair taken out in a commit of its own; `checks/made/` unchanged.
 - for-owner: Taken in 09:53; Decided 09:53.
 - Queue: 0106 (running), 0107, 0108.
+
+## Round 92 — Fri 18 Dec 2026, 09:57–10:01 IST
+
+- New: the reports on 0106 (merge `9ce9f59`) and 0107 (merge `5c530e1`). Read whole. No new owner entry. Agent on 0108 since 09:56 IST; nothing queued behind it.
+- **Sent first: 0109 and 0110.** The whole made sheet answered blind by two fresh sessions after the remake (blinds 3 and 4), compares, and the readings of 3 and 4 side by side in `readers-3-4.json`, leaving `readers.json` (the `-2` readings) unchanged.
+- **Merge reviewed: `9ce9f59` (0106). Sound.** Only the new note and BANK_STATUS. My blind answers from the sheet equal the note's, all 4. Right choice never longest. The 12 mistake ids re-derived by code: same. Subjects new (passing mentions only). Lines read: the mistakes piece and the try's steps and wrong lines; faults fit.
+- **Merge reviewed: `5c530e1` (0107). Sound.** Blind file `4851871` alone, first; equals mine. Compare +4, 32 of 32 agree; 0107 changed only the note's status. `S-read-tone` validated: 8 notes validated.
+- Ran in my copy (main `5c530e1`, load ~6): types 0; npm test 423 pass; check-notes 0; check-made 0; check.ts 0; check-copy 0; lists --check 0; eight-words over `study/` 0. Not run: check-records (no record changed).
+- The agent asked for a "too weak" fault: to for-owner Open (I say yes; nothing waits).
+- for-owner: Taken in 10:00; Open 10:00.
+- Queue: 0108 (running), 0109, 0110.

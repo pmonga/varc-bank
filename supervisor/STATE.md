@@ -1,5 +1,28 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 10:01 IST, round 92.
+
+- **Head of `main` last reviewed:** `5c530e1` (0107). **Sound.** Also `9ce9f59` (0106). Sound.
+  - Diff from `c0e85ba`: `study/notes/S-read-tone.json` (new), `checks/notes/S-read-tone-blind.json` (commit `4851871` alone, first), compare.json (+4 items, note 0107), BANK_STATUS 2 lines. 0107 changed only the note's status line. No package, protected, past_papers, config, made change.
+  - My blind answers (sheet first): 3,1,4,2. Note and blind file the same, all sure. Right choice longest 0 of 4. Mistake ids: 12 first-way, re-derived by code, same.
+  - Subjects (pencil, warnings, mission statements, cooks/scales): past/made/notes only passing mentions (1-2 words). New.
+  - Ran (main 5c530e1, load ~6): types 0; npm test 423 pass; check-notes 0; check-made 0; check.ts 0; check-copy 0; lists --check 0; eight-words study/ 0. Not run: check-records (no record changed).
+  - Small: 0106 said passages 150-260 words; check-notes caps 220. Say 150-220 in later note notes.
+- **Validated notes:** 8. Modules with all notes: M-stated-detail, M-inference, M-main-idea, M-purpose-and-tone.
+- **Queue:** 0108 (running since 09:56 IST), 0109 (blind-3, whole sheet, compare --blind 3 --note 0109), 0110 (blind-4; compare; readers --blinds 3,4 -> readers-3-4.json, readers.json unchanged; reader page line). Agent not idle.
+- **On 0108:** answer the two -3 blind myself first from made-blind sheet; every other order/gap ruled out on a text mark (report lists); closer only closes; wrong list weighs nearest orders/gaps; longest across q11-3,q16-2,q18-2 <=1; subjects new; diff only 2 folders out, 2 in, BANK_STATUS; no answer in commits/BANK_STATUS; checks/made unchanged; does any test/check break on compare-1/2 naming -2 ids now gone?
+- **On 0109:** blind commit first and alone; nothing of checks/made or made/ opened before; compare-3; no earlier checks/made file changed; my answers (round 87 for the ten; mine of the two -3 from 0108 review) vs blind-3.
+- **On 0110:** as 0109; readers.json unchanged (git diff empty); readersMade: --blinds 1,2 -> readers.json, else readers-n-m.json; test failed first.
+- **Then write:** after 0110, if all 12 agree and sure: for-owner Taken in, the made sample for the planning chat's look (send, and go on cheaply as if yes: from-owner entry 6). If either -3 parts again: stop that one and list it; say so.
+- **Next notes to write (other), when the queue drops to one:** the next module by `study/modules.md` (M-meaning-in-context: S-word-in-context); apply-idea-read "yes" for the 2 not sure (small); For_the_reader "note 0093" line (with a code note).
+- **Findings not in a note:** agent's proposal of a closed fault list for order/odd/place (planning chat's). Set 2 "forest's rotters" loose (no reader tripped; leave). Untracked scratch folders in the agent's copy: harmless.
+- **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
+- **Open with the owner:** "too weak" as a seventh fault (for-owner 10:00; I say yes; nothing waits). Whether past VARC questions are held for a section of their own (planning chat asked him).
+
+## Earlier rounds
+
+- **Round 91:**
+
 **Written:** Fri 18 Dec 2026, 09:53 IST, round 91.
 
 - **Head of `main` last reviewed:** `c0e85ba` (0105). **Sound.**
@@ -17,7 +40,6 @@
 - **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
 - **Open with the owner:** whether past VARC questions are held for a section of their own (planning chat asked him). Nothing of mine open; Decided 09:53 (remake a not-sure made question).
 
-## Earlier rounds
 
 - **Round 90:**
 

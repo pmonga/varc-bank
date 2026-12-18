@@ -8,6 +8,15 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 10:00 IST. The learning note of `S-read-tone` is in and "validated" (notes 0106 and 0107, merged and checked).** All checks pass (423 tests).
+  - One note for the skill of reading tone: 3 examples and a try, 4 passages of our own on new subjects (a pencil, needless warnings on goods, company mission statements, cooks who never measure), 189 to 215 words.
+  - Its routine in every item: find the target the stem asks about, mark the loaded words, say the stance and its strength, then test each choice on direction, strength and target. Mock praise and irony are in two items; a too-strong choice in three; a wrong-target choice in three. The right choice is never the longest.
+  - The usual mistakes come from all 12 of our records whose first way uses this skill; I picked the same 12 by code.
+  - I answered all 4 blind first; a fresh session did too (0107), committed alone first. All three agree, all sure.
+  - So 8 learning notes stand validated: `M-stated-detail` (3), `M-inference` (2), `M-main-idea` (2), `M-purpose-and-tone` (1; its other skill, `S-map-argument`, has its note).
+  - **0109 and 0110 sent:** two fresh blind sessions on the whole made sheet once 0108 has made q19's and q11's twins again; then the readings side by side. Then the made sample comes to you.
+  - Queue: 0108 (running), 0109, 0110.
+
 - **18 Dec 2026, 09:53 IST. Our six made units answered blind by a second fresh session (note 0105, merged and checked).** All checks pass (423 tests, up 6).
   - It saw only the sheet and committed its answers alone, first. `checks/made/readers.json` now sets the made answer and both blind answers side by side, by code.
   - **10 of 12 stand:** all three readings agree, both blind readers sure.
@@ -333,7 +342,12 @@ Nothing.
 
 ## Open
 
-Nothing of mine. (Yours, asked by the planning chat: whether past VARC questions are held for a section of their own.)
+- **18 Dec 2026, 10:00 IST. Should "too weak" be a fault of its own, beside "too strong"?**
+  - What raised it: the agent, in note 0106. Our six faults of a wrong choice (`K-choice-faults`) name "too strong" but not its mirror. In tone questions a common trap reads a writer who plainly takes a side as "balanced" or "neutral". One of our 12 tone records has such a wrong choice and no fault fits it.
+  - What I would do: **yes, add "too weak"** as a seventh fault, in `study/knowledge.md` and in the check of the notes. Nothing already filed changes; it is used from the next note on. A tutor needs the name to tell a student why "balanced" is wrong.
+  - What waits on it: nothing now. The next tone or strength note would use it.
+
+Also open, asked by the planning chat: whether past VARC questions are held for a section of their own.
 
 ## Decided for you (yours to overrule)
 
