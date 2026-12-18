@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 10:44 IST. The learning note of `S-word-in-context` is in, "draft" (note 0112, merged and checked).** All checks pass (427 tests).
+  - 3 examples and a try, 174 to 216 words, on subjects of our own (hedges as windbreaks, a litter sign in a made-up town, the city likened to a body, translating jokes). Facts in them are true by what I know.
+  - I answered all 4 blind first, from the sheet: all agree with the note, sure. The right choice is never the longest. The usual mistakes come from all 43 of our records that use the skill first; I picked the same 43 by code.
+  - **One fault: the try's subject (translation) is the subject of three past items** (2017 slot 1 q28, 2018 slot 1 q04, 2023 slot 2 passage 3). The agent's search missed it. So the try is made again on a new subject (0116), and the note answered blind again (0117). The examples stay.
+  - Queue: 0113 (running), 0114, 0115, 0116, 0117.
+
 - **18 Dec 2026, 10:35 IST. Your fact rule, run on the six made units (note 0111): it found doubtful facts in four of them. Not merged; a note to finish it is sent.**
   - 71 checkable claims listed. 62 true, 9 not sure, 0 false. Nothing was cut: every doubted claim sits in a sentence a question rests on.
   - Doubted: set 1 (one claim on who followed an event), set 2 (one claim on the fungi a plant lives with), the barn-raising gap question (3), the big-family order question (all 4 of its claims: they are common beliefs stated as fact).
@@ -375,6 +381,8 @@ Nothing.
 Also open, asked by the planning chat: whether past VARC questions are held for a section of their own.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 10:44 IST. A learning note's passage on the subject of a past item that stands alone (an order, odd one, place or summary question) counts as on a past subject, and is made again.** Before, only past reading passages were searched. One try is made again for it (0116).
 
 - **18 Dec 2026, 10:35 IST. A made unit with a doubtful fact is made again, not patched; until then it stays "draft" with the claim marked "make again"** (note 0115).
   - Your rule holds as you wrote it for anything "validated" or "active": no doubted claim stands.

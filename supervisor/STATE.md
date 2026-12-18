@@ -1,5 +1,27 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 10:45 IST, round 96.
+
+- **Head of `main` last reviewed:** `a3ffec6` (0112). **Sound, one fault (the try's subject).**
+  - Diff from `721d1e3`: `study/notes/S-word-in-context.json` (new) + BANK_STATUS 1 line. Nothing else; no answer in commit messages.
+  - My blind answers (sheet first): 2,4,1,3. Note the same, all sure. 43 first-way ids re-derived by code (r88/ids.py): same 43.
+  - Facts: hedges slow wind, shelter several heights wide, porous beats solid, gaps funnel: true. City as body (arteries, lungs): true. Puns rarely survive translation: true. Example 2 made-up town.
+  - **Fault:** try's subject (translating jokes) = past subject translation: 2017-1 q28 (summary), 2018-1 q04 (odd one), 2023-2 p3 (dubbing). Agent searched past passages only, it seems. Sent 0116 (try made again, new subject, search words listed) + 0117 (blind again, whole sheet, replaces blind file).
+  - Ran (main a3ffec6, load ~4): types 0; npm test 427 pass; check-notes 0; check-made 0; check.ts 0; check-copy 0; lists --check 0. Not run: check-records (no record changed).
+- **Decided, the owner's to overrule:** a past standalone item's subject counts as a past subject for notes and made passages.
+- **Queue:** 0113 (running since 10:37 IST), 0114, 0115, 0116, 0117. Agent not idle.
+- **On 0114:** blind file first and alone; compare 32 old items unchanged; my answers 2,4,1,3. If validated, 0116 sets it back to draft.
+- **On 0115:** as round 95 below.
+- **On 0113:** 7 briefs, shape of 0099; brief check 0; read each against its parent for subject/names/frames; parent_doubt for 2025-1 q24 at least; no raw pages opened. **Also: each brief's chosen subject searched against past standalone items too (new rule).**
+- **On 0116:** only the try + pointers changed (diff the note JSON by code: idea, know, 3 examples, mistakes same); status draft, note 0116; subject search words listed and plausible; answer it blind myself first from the sheet; facts true; blind/compare files unchanged.
+- **On 0117:** blind commit first and alone; replaces blind file; other notes' items unchanged; validated only if 4 agree + sure.
+- **Next notes to write:** the maker note for the 7 of slot 1 (after 0113; fact list by a fresh session after making, before blinds; wrong choices under the fact rule; `wrong`-list decision of round 94; subject search includes past standalones); then the 5 (or more) made again (`made-2025-s1-p1-2`, `made-2025-s2-p1-2`, `-q11-3`, `-q19-3`, `-q16-2`; whatever 0115 lists; lean: standalones made again whole as -4/-3; sets: passage + questions whole, new id -3); then fact lists and blinds A/B for all new ones. Then slot 2 briefs, slot 3. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
+- **Findings, person list, open with owner:** as round 93 below (unchanged). Read made facts harder (round 95). Search subjects against past standalones too (round 96).
+
+## Earlier rounds
+
+- **Round 95:**
+
 **Written:** Fri 18 Dec 2026, 10:36 IST, round 95.
 
 - **Head of `main` last reviewed:** `721d1e3` (0110). Sound. No merge since.
@@ -12,7 +34,6 @@
 - **Next notes to write:** the maker note for the 7 of slot 1 (after 0113; fact list by a fresh session after making, before blinds; wrong choices under the fact rule; `wrong`-list decision of round 94); then **the 5 (or more) made again** (`made-2025-s1-p1-2`, `made-2025-s2-p1-2`, `-q11-3`, `-q19-3`, `-q16-2`; whatever 0115 lists): a set's whole set or only its touched questions + passage said less, decide when writing (lean: standalones made again whole as -4/-3; sets: passage made again whole, new id -3, since its questions rest on it); then fact lists and blinds A/B for all new ones. Then slot 2 briefs, slot 3. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
 - **Findings, person list, open with owner:** as round 93 below (unchanged). My round-93 read that q11-3/q19-3 facts were "sound" was too easy: read made facts harder.
 
-## Earlier rounds
 
 - **Round 94:**
 

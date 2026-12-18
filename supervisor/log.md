@@ -1077,3 +1077,13 @@ One short entry for each round, newest last.
 - Nothing run (no merge to review).
 - for-owner: Taken in 10:35; Decided 10:35.
 - Queue: 0112 (running), 0113, 0114, 0115.
+
+## Round 96 — Fri 18 Dec 2026, 10:38–10:45 IST
+
+- New: the report on 0112 (merged `a3ffec6`). No new owner entry. Agent on 0113 since 10:37 IST; 0114, 0115 queued.
+- 0112 reviewed: diff only the note + BANK_STATUS. My blind answers from the sheet first: all 4 agree, sure. 43 first-way ids re-derived: same. Facts true. Ran types 0, npm test 427 pass, check-notes 0, check-made 0, check.ts 0, check-copy 0, lists --check 0.
+- Fault: the try's subject (translation) is that of 2017-1 q28, 2018-1 q04, 2023-2 p3 (found by grep of past_papers/read for "translat"). Rule broken: not on a past subject.
+- Decided, the owner's to overrule: a past standalone item's subject counts as a past subject.
+- **Sent 0116** (the try made again, new subject, search words reported) and **0117** (the note answered blind again, whole).
+- for-owner: Taken in 10:44; Decided 10:44.
+- Queue: 0113 (running), 0114, 0115, 0116, 0117.
