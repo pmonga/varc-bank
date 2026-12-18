@@ -1,0 +1,38 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "Made, made to seem natural, and hidden",
+      "steps": [
+        "The paragraph: some systems of measure are so widespread and learned so early that they seem natural; they are still made, only made to seem natural; and this hides the making.",
+        "The point: these systems are made; some seem natural, and that hides the making.",
+        "Find the choice that keeps all three steps and adds nothing."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-academic-vocabulary"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "the paragraph speaks of some systems, not every one, and it makes wide reach and early learning the cause of seeming natural and of the hidden making, not their result"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the paragraph says every such system is made, so none is truly natural; only their seeming natural comes from reach and early learning"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the paragraph denies that such systems come from nature: they are made, and only made to seem natural"
+    }
+  ],
+  "check": "the paragraph grants that some systems of measure seem given, gives the metric system as a case of near-universal reach tied to one culture, denies that nothing made them, sets what their working shows against what it seems to show, and closes that this hides their making; the chosen summary keeps that they are made, that some seem natural through reach and early learning, and that this hides the making, and adds nothing",
+  "sure": "sure",
+  "doubt": null
+}
