@@ -1,0 +1,52 @@
+{
+  "id": "2024-s2-q05",
+  "of": "question",
+  "note": "0212",
+  "status": "draft",
+  "kind_of_writing": "comment on public affairs: a short text that names a broad model of conflict, then narrows to one tool and a new form of it",
+  "kind": "summary",
+  "sentences": 7,
+  "words": 168,
+  "joins": [
+    "an opener: one kind of actor, set against single persons, works by a model of four tools, each named",
+    "a line that such actors do all they can to harm and confuse a foe before the main force is sent",
+    "a line joined by a word of stronger restatement: the field of one of the four tools is a long-used target, and is struck first",
+    "a line that such actors watch the channels of that field as a matter of routine, with a side clause on why some advocates are worried",
+    "a line with a join of time: as a new medium spreads, more such actors take up a low-level form of that tool through hired agents",
+    "a line that defines those agents, citing a study",
+    "a closer that counts the places where such agents work and lists their methods, one of them costly"
+  ],
+  "skills": [
+    "S-judge-summary",
+    "S-eliminate"
+  ],
+  "knowledge": [
+    "K-summary-tests",
+    "K-choice-faults"
+  ],
+  "steps": [
+    "Trace the text: a model of four tools; the field of one tool struck first; its channels watched as routine; new agents who sway opinion, now in many places.",
+    "Find the choice that keeps that tool under the model, the routine watching and the agents who sway opinion, adding nothing and bending nothing.",
+    "The others each add or twist a point: choose the one left."
+  ],
+  "form": "four choices, each a one-sentence summary",
+  "asks": "the summary that best keeps the essence of a short text",
+  "right_answer": "the only choice that keeps the model, the routine watching and the agents who sway opinion, with nothing added and nothing bent",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader sees the agents, their methods and a side detail the text does name, and accepts it; but it has the actors exploit that detail and aim at their own people, neither of which the text says",
+      "fault": "outside the text"
+    },
+    {
+      "parent_choice": "2",
+      "trap": "the reader hears the text's own aim of harm and confusion beside the agents, and accepts it; but it makes the agents the chief use of the model, a rank the text never gives",
+      "fault": "too strong"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader finds the model, the agents and the watching all named, and accepts it; but it sets the tool to run beside the main force, where the text says it comes before",
+      "fault": "twist or reversal"
+    }
+  ]
+}

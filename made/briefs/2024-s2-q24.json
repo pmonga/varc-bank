@@ -1,0 +1,56 @@
+{
+  "id": "2024-s2-q24",
+  "of": "question",
+  "note": "0212",
+  "status": "draft",
+  "kind_of_writing": "comment on science and public debate: a short text on why a finding meets resistance",
+  "kind": "odd-one-out",
+  "sentences": 5,
+  "words": 91,
+  "joins": [
+    "an opener: many people are uneasy with a claim about where a trait comes from. It opens by sense: it states the unease the rest explain; it points back to nothing.",
+    "a line that gives the root of that unease: a political wish for the opposite claim, and what that claim would allow. Joined by sense: a cause given for the feeling just stated; it shares the opener's key term but has no pointing word.",
+    "a line that states a fact of the field: no serious student of the matter holds either extreme view of the trait's cause. Joined by sense: a turn against the wish just named, which wants one extreme, where the fact denies both; no pointing word.",
+    "a line with a conceding pointer back to that fact: in spite of it, those who study the trait's roots meet political resistance. Joined by a pointing word alone in the parent: its pointing phrase needs the fact just stated, and only that line can give it. The made one may keep this one join so.",
+    "the odd sentence: a line on what the finding does not mean for a wrong in society, a warning against ease. Told apart by sense: it turns to what follows from the finding, where the four explain why the finding meets resistance; none of the four leads to it, and no pointer is missing from it. The made one is told apart by sense as well."
+  ],
+  "pointer_joins": 1,
+  "skills": [
+    "S-odd-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-reference-words",
+    "K-paragraph-unity"
+  ],
+  "steps": [
+    "The line with the conceding pointer needs a fact before it: the line that denies both extreme views.",
+    "Two lines give the unease and its political root, which the resistance rests on.",
+    "The line on what the finding means for a wrong in society is a separate point: it is the odd one."
+  ],
+  "form": "typed: five numbered sentences, the answer the number of the odd one",
+  "asks": "which of five sentences does not belong in the paragraph the other four make",
+  "right_answer": "the line on what the finding does not mean for a wrong in society: a separate point that none of the four needs",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader finds its blunt claim on a whole field out of tone and drops it; but it is the fact the conceding pointer of another line needs",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader finds its general unease loose and drops it; but it opens the paragraph, stating the feeling the rest explain",
+      "fault": "a general opener taken for a stray"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader takes it as an aside on how researchers are treated; but it ties the fact to the resistance, the point the paragraph builds to",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "parent_choice": "5",
+      "trap": "the reader thinks it repeats the opener's unease and drops it; but it gives the root of that unease, a political wish",
+      "fault": "a needed link taken for a stray"
+    }
+  ]
+}
