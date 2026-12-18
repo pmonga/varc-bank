@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 15:11 IST. Six more of our units are live (0155), and the place-the-sentence question is made again (0156). Both merged. Checked: sound.** All checks pass (495 tests).
+  - 0155: one reading set of four and two standing alone, marked by the program. **Live now: 12 units** (my count by code: 36 files active). No past unit is active.
+  - 0156: only the given sentence changed (by code: the lead line and the paragraph are the same). It now points back to the bond already told, so the rival gap fails on three plain grounds. I placed it myself first: the record's gap, sure. Draft until its fact list (0157, running) and two fresh readings.
+  - Queue: 0157 (running), 0158, 0159 (slot 3's own sets), 0160, 0161 (learning note "judge a summary").
+
 - **18 Dec 2026, 15:06 IST. The blind reading of "test an argument" (0154) is merged. Checked: sound. That learning note is now validated.** All checks pass (495 tests).
   - A fresh session answered all four items from the sheet alone, committed first: 4 of 4 agree, all sure. The 36 items of the other notes came out the same.
   - Eleven learning notes would make 11 of 15 skills; ten are now validated.

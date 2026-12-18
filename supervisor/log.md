@@ -1403,3 +1403,12 @@ One short entry for each round, newest last.
 - **Sent 0160** (the learning note of S-judge-summary, draft; 69 first-way questions, my count by code) and **0161** (its blind reading).
 - Decided nothing. for-owner: Taken in 15:06.
 - Queue: 0155 (running), 0156, 0157, 0158, 0159, 0160, 0161.
+
+## Round 127, Fri 18 Dec 2026, 15:08–15:11 IST
+
+- New: 0155's and 0156's reports (read whole); merged `d907442`, `5df994d`. No new owner entry. Agent on 0157; 0158-0161 queued.
+- **Reviewed `87e80c1..5df994d` (0155, 0156).** 0155: seven files set active by the program, one BANK_STATUS line. 0156: q23-2 out in its own commit, q23-3 in (draft, no facts), one BANK_STATUS line. No code, test, package, protected, past_papers or study change; no secret.
+- By code: q23-3's lead line and paragraph the same as q23-2's; only the sentence differs. My own placing first: the record's gap, sure.
+- Ran in my copy (main `5df994d`, load ~5.4): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0. 12 units active (36 files).
+- Sent no note (queue of four behind 0157). Decided nothing. for-owner: Taken in 15:11.
+- Queue: 0157 (running), 0158, 0159, 0160, 0161.

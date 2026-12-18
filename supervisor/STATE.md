@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 15:11 IST, round 127.
+
+- **Head of `main` last reviewed:** `5df994d` (0156 merge; 0155 merge `d907442`). Both reports read whole. **Sound.**
+  - Diff from `87e80c1`: 0155 = 7 files (p4-1 passage.json, 6 metadata.json: status active, version 3, reviews supervisor 0155 + owner "0143") + BANK_STATUS. 0156 = q23-2 out (own commit `9d45ac5`), q23-3 in (question, solution, css, metadata; no facts), BANK_STATUS. No code, test, package, protected, past_papers, study change. No secret.
+  - By code (~/scratch-varc/r127): q23-3 text lead line and paragraph identical to q23-2; only the sentence differs ("that same legal bond ... which the plague years were loosening").
+  - My own placing before reading the answer: gap 3 (choice "3"), sure; gap 2 fails on "those centuries", "that same legal bond", "plague years" all told only after it. Solution's wrong lines match.
+  - Ran (main 5df994d, load ~5.4, agent on 0157): types 0; npm test 495 pass; check-made 0 (13 units, all pass); check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0. Active files 36 = 12 units.
+- **Queue:** 0157 (running since ~15:05 IST), 0158, 0159, 0160, 0161. Agent not idle. Sent nothing this round.
+- **On 0157:** fact list of q23-3, fresh session. Expect claims as q23-2's nine plus the plague-years loosening (true). Diff only q23-3 metadata + BANK_STATUS.
+- **On 0158-0161:** as round 126 / 124 below.
+- **Next notes to write:** as round 126 (fact lists of the 8 slot 3 units after 0158/0159, fresh session, copy of 0141; then blinds 12/13 on the draft sheet with q23-3 + slot 3 together; readers-12-13; validate/active; code look for typed-answer notes; count by kind and skill when CAT 2025 done; small mends as round 113).
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 126:**
+
 **Written:** Fri 18 Dec 2026, 15:06 IST, round 126.
 
 - **Head of `main` last reviewed:** `87e80c1` (0154 merge). 0154 report read whole. **Sound.**
