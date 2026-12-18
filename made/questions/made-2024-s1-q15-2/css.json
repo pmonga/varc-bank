@@ -1,0 +1,43 @@
+{
+  "asks": "what the Latin name for the school's model reader refers to, as the passage uses it",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4
+    ],
+    "in_our_words": "the model reader has his wants before he comes and reasons from them to the record he asks for; the textbook figure is set against readers who act against reason"
+  },
+  "entry_point": "the Latin name at the end of the third paragraph, then the paragraph before it",
+  "ways": [
+    "Read the term from the paragraph that sets it out, then from the contrast after it"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "a reader led by his own wants sounds like one who serves only himself",
+      "parent_choice": "1",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "the borrowing of other fields is the passage's main topic, and the model is introduced as what is at stake in it",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "it repeats places the passage names, so it seems to rest on the text",
+      "parent_choice": "4",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the third paragraph and the opening of the fourth",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "fair: a reader led by his own wants can sound like one who cares only for himself"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Read the paragraph's two halves, then keep both",
+      "steps": [
+        "Read the first paragraph's two halves: Solm carries the school's methods into hospitals, naval stores and ferry rooms; yet the traffic runs one way, and she reads nothing of her colleagues in other fields.",
+        "Say its point: such archivists exported their method and imported nothing.",
+        "Choose the choice that keeps both halves."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "the paragraph says the methods were carried outward, but says nothing of fame or commissions won by it"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "it names both directions but the wrong way round: the paragraph has the school exporting its methods and importing nothing"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the paragraph has the school doing the annexing, as an army on campaign; nothing says its neighbours raided it or that keeping ideas out was a guard"
+    }
+  ],
+  "check": "the first paragraph has the school's methods carried into matters far outside it and, after Yet, nothing taken in from other fields; the chosen choice keeps both halves; the others add rewards, reverse the two directions, or make the school the one raided",
+  "sure": "sure",
+  "doubt": null
+}
