@@ -1,0 +1,38 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Read the coined word by its first part",
+      "steps": [
+        "Find the paragraph of the cleared lanes: their bakeries were scrubbed and packets of quick yeast barred from them.",
+        "Read the coined word by its first part: the reverse of inroads, a guard that keeps things out, not in.",
+        "Choose the choice that names keeping the harmful outsider out of the lanes."
+      ],
+      "skills": [
+        "S-word-in-context",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the farm was free of quick yeast already, since no packet had ever crossed its door; the outroads are three lanes of the old town"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the lanes bar packets of quick yeast so that the Sulk can live there; the old ferment is the one being kept, and the measure covers three lanes, not the valley"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the passage credits the sowing of the terraces to the ferment's own sourness and the bakers' return to rye, not to the cleared lanes"
+    }
+  ],
+  "check": "the sixth paragraph sets aside three lanes, scrubs their bakeries and bars quick yeast from them, and the bakers set 'outroads' against the inroads the road made; the chosen line names keeping the quick yeast out of those lanes; the others name the ferment's own work, widen the bar to every ferment and to the valley, or place it on the farm that never needed it",
+  "sure": "sure",
+  "doubt": null
+}

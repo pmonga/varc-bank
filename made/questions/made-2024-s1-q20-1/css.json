@@ -1,0 +1,42 @@
+{
+  "asks": "why, as the passage says, the ferment now has a flattering name",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      8
+    ],
+    "in_our_words": "the old ferment makes good rye bread, so rye is wanted again and the idle terraces are being sown; hence the new name"
+  },
+  "entry_point": "the name 'the Gardener' in the last sentence",
+  "ways": [
+    "Find the name, then the work behind it"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "the rise in numbers comes just before the name, so it can look like the reason",
+      "parent_choice": "3",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the mill's closing and the ferment's rise are named in the same sentence",
+      "parent_choice": "4",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "the ferment is the hero of the story, and its rise in the town is real",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "the last paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: it joins the mill and the ferment as the passage does, but turns the cause round"
+    }
+  }
+}

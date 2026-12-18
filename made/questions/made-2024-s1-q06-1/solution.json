@@ -1,0 +1,38 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "Turn the double negative, then test each statement",
+      "steps": [
+        "Turn the double negative: look for the one statement the passage supports.",
+        "Find the closing condition: the company play thrives only while it is not too organised.",
+        "Choose the statement that says too much order could choke its freshness."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "the last paragraph says the opposite: smallness brings no new thinking of itself, as the old companies show"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the passage names the railway's crated shows and the first companies side by side, but the companies were formed as a reaction against those shows, not in their image"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the studios are offered as a model of the form's fresh, open spirit; the passage never ties them to the closed old companies"
+    }
+  ],
+  "check": "the last sentence says the form thrives only while it is not too organised, and that a board, grades and an approved list would make it resemble what it rose against; the chosen statement says that; the other three turn the close round, turn a reaction into an inspiration, or join the studios to the old companies without warrant",
+  "sure": "sure",
+  "doubt": null
+}

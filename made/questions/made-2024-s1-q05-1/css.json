@@ -1,0 +1,43 @@
+{
+  "asks": "what, by inference, the kit show and the old players' companies have in common",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      7
+    ],
+    "in_our_words": "the kit show takes away the player's judgment; the old companies, though small, repeated the same pieces the same way, so neither brings new thinking"
+  },
+  "entry_point": "the phrase 'brings no new thinking of itself' in the last paragraph, then the second paragraph",
+  "ways": [
+    "Find what the text says of each, then the overlap"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "closed doors are the plainest mark of the old companies, and the kit show is also shown as rigid",
+      "parent_choice": "2",
+      "fault": "half right"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it borrows a theme the passage does raise, in the paragraph on buyers",
+      "parent_choice": "4",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "the ranks are stated in the last paragraph, so the choice seems to rest on the text",
+      "parent_choice": "3",
+      "fault": "half right"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the second and last paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: closed doors fit the old companies well, and a reader may take the kit show's rigidity for the same thing"
+    }
+  }
+}

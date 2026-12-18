@@ -1,0 +1,38 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "Read the tone of the line, then the content of its paragraph",
+      "steps": [
+        "Read the line: it says the once lordly field fell without a shot and now goes cap in hand, a dry, mocking note.",
+        "Read on: the paragraph says members of a field once closed now borrow from other fields, and that this has served them well.",
+        "Choose the choice that joins a mocking tone to that content."
+      ],
+      "skills": [
+        "S-read-tone",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-tone-words",
+        "K-context-clues"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the paragraph says nothing of foreseeing anything, and its tone is mocking, not sympathetic"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the paragraph says the borrowing has served them well, and the fourth paragraph calls the other field's doubt welcome; the writer is not against the borrowing"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "no crisis or hour of need is mentioned anywhere in the paragraph, and it ends by saying the borrowing has served the field well"
+    }
+  ],
+  "check": "'without a shot' and 'cap in hand' mock the fall of the old empire, and the paragraph is about demographers now borrowing from historians and anthropologists; the chosen line joins the two; nothing is said of foreseeing a decline or of a crisis, and the writer says the borrowing served them well and later welcomes the doubt",
+  "sure": "sure",
+  "doubt": null
+}
