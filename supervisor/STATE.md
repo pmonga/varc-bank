@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 15:50 IST, round 130.
+
+- **Head of `main` last reviewed:** `a94c4c8` (0159 merge). 0159 report read whole. **Sound.**
+  - Diff from `65fd9bd`: 16 new files (q07-1, q08-1, q09-1, q15-1: question, solution, css, metadata) + BANK_STATUS 1 line. No code, test, package, protected, past_papers, study, brief change. No secret, no .skip/.only/.todo.
+  - By code (~/scratch-varc/r130/runs.mjs): shared 5-word runs with parent only the fixed stem / JSON keys (q07 2, q09 1); solutions 0.
+  - Teacher read, all 4, my answer first: 4/4 agree (q07 odd 4, q08 choice 4, q09 gap 3, q15 choice 2), each sure. Small: q07 sentences 5 and 1 both say "every society"/"no people lacks it" (a little repeated; pairs them; not a fault).
+  - Ran (main a94c4c8, load ~8, agent on 0160): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-blind --draft 0 (sheet holds the 4, alone 2-5).
+- **Queue:** 0160 (running since ~15:45 IST), 0161, 0162, 0163 (sent this round).
+- **On 0160-0162:** as round 129 / 126 below.
+- **On 0163 (sent):** fact lists of the 4 slot 3 standalones in metadata.json, fresh session (copy of 0162). q09-1 made_up (general tram/spring claims listed); q15-1 argument judged as writer's view; pointer words never touched. Check: only 4 metadata.json + BANK_STATUS; check-made 0, no "make again"; read every claim.
+- **Next notes to write:** blinds 12/13 on the draft sheet (q23-3 + slot 3's 20 units together) after 0162 and 0163 merge, readers-12-13, validate/active. Code look for typed-answer notes (S-order-sentences, S-sentence-links, S-odd-sentence, S-place-sentence). Count by kind and skill when CAT 2025 done. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 129:**
+
 **Written:** Fri 18 Dec 2026, 15:42 IST, round 129.
 
 - **Head of `main` last reviewed:** `65fd9bd` (0158 merge). 0158 report read whole. **Sound.**

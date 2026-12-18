@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 15:49 IST. Slot 3's four standing-alone questions (0159) are merged, draft. Checked: sound.** All checks pass (495 tests).
+  - An odd sentence out (on dancing), two summaries (earth walls for a self-builder; animal prints in mud) and a placed sentence (an invented city's trams). Each far from its past parent; by code no five-word run shared with it beyond the fixed stem.
+  - I answered all 4 myself first: all 4 agree with ours, each sure. Neither summary has the longest choice right.
+  - **0163 sent:** the fact lists of the four, by a fresh session.
+  - Queue: 0160 (running, learning note "judge a summary"), 0161, 0162, 0163.
+
 - **18 Dec 2026, 15:40 IST. Slot 3's four reading sets (0158) are merged, draft. Checked: sound.** All checks pass (495 tests).
   - Four passages of our own (526-545 words), on walking in a city, judging wine by a written scheme, naming the streets of an invented city, and an invented republic's mountain expeditions. Each far from its past parent's subject; by code no five-word run shared with the parent.
   - I answered 8 of the 16 questions myself first (the first and third of each set): all 8 agree with ours, each sure. The right choice is the longest in only one question of the 16.
