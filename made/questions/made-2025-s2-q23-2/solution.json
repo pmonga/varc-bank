@@ -26,14 +26,14 @@
     },
     {
       "choice": "2",
-      "why_wrong": "at gap 2 the two words are named, but 'those centuries' still has no centuries before it (they are named only in the next line), and it splits the change most accounts pass over from the line that says what that change was"
+      "why_wrong": "at gap 2 the two words are named, but 'those centuries' still has no centuries before it (they are named only in the next line), and it splits the change the wider word would hide from the line that says what that change was"
     },
     {
       "choice": "3",
       "why_wrong": "at gap 4 it gives a 'first gain' after the line that has already given 'a second gain as well', and by then the paragraph has turned to the further matter of other words, far from the centuries it speaks of"
     }
   ],
-  "check": "the opener names the two words (villeins, peasants) and promises an overlooked change; the next line names the fourteenth and fifteenth centuries and the loosening bond; the given sentence's 'those centuries' points to them and gives the first gain of the narrower word; the line after it brings 'a second gain as well'. Gap 1 leaves every pointer with nothing before it; gap 2 leaves 'those centuries' with nothing before it; gap 4 puts the first gain after the second. The sentence grants, then holds a claim of its own about the lawyers' and clerks' use; it sums up no later part",
+  "check": "the opener names the two words (villeins, peasants) and promises a change the wider word would hide; the next line names the fourteenth and fifteenth centuries and the loosening bond; the given sentence's 'those centuries' points to them and gives the first gain of the narrower word; the line after it brings 'a second gain as well'. Gap 1 leaves every pointer with nothing before it; gap 2 leaves 'those centuries' with nothing before it; gap 4 puts the first gain after the second. The sentence grants, then holds a claim of its own about the lawyers' and clerks' use; it sums up no later part",
   "sure": "sure",
   "doubt": null
 }
