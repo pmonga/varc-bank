@@ -3,14 +3,14 @@
   "of": "passage",
   "note": "0148",
   "status": "draft",
-  "kind_of_writing": "a critical essay of environmental history that surveys a century of one kind of large public works, counts their human and natural costs, and asks whether the time has come to rethink them",
+  "kind_of_writing": "a critical essay of history that surveys a long drive, counts its costs, and asks whether to rethink it",
   "words": 492,
   "paragraphs": 4,
   "reading_weight": "middling: long sentences thick with lists, several names and figures, one long quotation; about eight hard words",
   "tone": "critical, urgent, at times ironic",
   "features": [
     "four paragraphs, each with one chief idea carried by a striking or loaded phrase: the scale and spread of the works, their costs, the way those costs were excused, and where things stand now; a question asks for the set of four terms that maps the argument, and the wrong sets mix a key phrase or two with passing details",
-    "two famous large works named as some results of a drive, after which the sentence turns to the many smaller works that came of the same drive; a question asks why the famous two are named, and wrong choices lift an image, a list item or an adjective from nearby and fix it to the wrong thing",
+    "two of the largest works named as some results of a drive, after which the sentence turns to the many smaller works that came of the same drive; a question asks why the largest two are named, and wrong choices lift an image, a list item or an adjective from nearby and fix it to the wrong thing",
     "a rare abstract word in the first paragraph that joins a physical thing to an abstract urge; a question asks for a pair of words that could stand in its place",
     "a phrase that grants the smaller works some weight but says nothing of how safe they are; a question asks for the one inference not supported, and it turns that phrase into a claim about safety"
   ],
@@ -63,13 +63,13 @@
         "K-paragraph-roles"
       ],
       "steps": [
-        "Note that the two famous works are given as only some results of the drive.",
+        "Note that the two largest works are given as only some results of the drive.",
         "Follow the turn word to the many smaller works, also its results.",
         "Choose the choice that says the drive shows in small works too."
       ],
       "form": "four choices, each one sentence",
-      "asks": "what the writer means to show by naming two famous works",
-      "right_answer": "the drive shows not only in the famous giants but in the many smaller works as well",
+      "asks": "what the writer means to show by naming two of the largest works",
+      "right_answer": "the drive shows not only in the largest cases but in the many smaller works as well",
       "traps": [
         {
           "parent_choice": "1",
