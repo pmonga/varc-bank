@@ -1,0 +1,42 @@
+{
+  "asks": "what measure the coined name in quotation marks points to",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "the rebuilt pages were cleared of adverts and guarded by a question only someone of the town would know, so programs cannot post on them while anyone may read"
+  },
+  "entry_point": "the coined name in quotation marks, and the sentences on either side of it",
+  "ways": [
+    "Read the word against the one it turns round"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "it is something the passage says the board does",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "a guard that keeps something out fits the word unwelcome",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it keeps the sense of shutting out, and the school's copy is where the board lived on",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the fifth paragraph, with the fourth for the school's network",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: it has the shutting out, but in the one place that never needed it"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "asks": "why, as the passage says, the board now has its flattering name",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      7,
+      8
+    ],
+    "in_our_words": "the board's own work has put back the shared news and the knowing of neighbours the town had lost, and so the nickname of scorn gave way to a warm one"
+  },
+  "entry_point": "the new name in the closing sentence, and the sentences just before it",
+  "ways": [
+    "From the name back to the work"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "the school's copy and the board's return are both in the passage",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "a rise in posts after broadband is told in the paragraph just before the name",
+      "parent_choice": "3",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "broadband, the farms and the new households are all named, close to the name",
+      "parent_choice": "4",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "the last two paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: it names things that stand next to the name, only the wrong way round"
+    }
+  }
+}

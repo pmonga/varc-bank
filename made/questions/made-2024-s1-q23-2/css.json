@@ -1,0 +1,49 @@
+{
+  "asks": "which sentence gives the gist of the passage",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "in_our_words": "an open town notice board, nearly killed by automated adverts, lived on in a closed copy at the school, and is being brought back from it"
+  },
+  "entry_point": "the turn of the third paragraph and the copy of the fourth",
+  "ways": [
+    "Both halves of the run"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "it has the right cause of the decline, in strong words",
+      "parent_choice": "1",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "both the mocking name and the near loss are in the passage",
+      "parent_choice": "2",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "it has the right cause and the near loss",
+      "parent_choice": "3",
+      "fault": "part for the whole"
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "the whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: it has the cause right and only makes the loss total"
+    }
+  }
+}

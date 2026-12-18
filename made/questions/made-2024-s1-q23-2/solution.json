@@ -1,0 +1,36 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Both halves of the run",
+      "steps": [
+        "Say the run of the passage in a line: nearly lost to automated adverts, kept alive in one closed copy, now being brought back from it.",
+        "Choose the choice that holds both the near loss and the return built on that copy."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "the cause is right, but the board was all but dead, not gone: a copy lived on at the school, and the passage goes on to its return"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the passage tells of the nickname and of the near loss, but never makes the one the cause of the other; the adverts were the cause"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the passage speaks of one board, not of all the town's websites, and it does not stop at the loss: most of it tells of the return"
+    }
+  ],
+  "check": "the passage runs from the board's traits to its near loss under automated adverts, to the copy kept at the school, to its rebuilding from that copy and its new name; the chosen line holds both the near loss and the return built on the copy; the others make the loss total, blame the nickname, or widen the loss to every website and stop there",
+  "sure": "sure",
+  "doubt": null
+}

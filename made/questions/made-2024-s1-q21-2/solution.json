@@ -1,0 +1,38 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "Traits with their limits",
+      "steps": [
+        "Turn the stem: three choices give the board as the passage gives it; find the one that does not.",
+        "List the traits of the two opening paragraphs, with the limit the passage puts on each: oldest, but only of the town's websites, since cards in the post office window did its job for a century before it.",
+        "Choose the choice that stretches that 'oldest' past the town's websites to every notice board the town has had."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "both traits are given: it was kept at almost no cost, and anyone could post without a password; only the words are new"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the nickname was given after a cluttered kitchen door, so the likeness is fair, and the lack of pictures and sign-in is stated; it fits"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "all three are given: it lacked looks, volunteers kept it, and the old and the shy used it as readily as the young; 'the old and young alike' is a looser but fair wording"
+    }
+  ],
+  "check": "the first paragraph makes the board the oldest of the town's websites and says cards in the post office window did its job for a century before it, so it is not the oldest notice board the town has had; the chosen line says it is, and so does not fit; each other choice gives traits the passage gives, in new or looser words or by a fair likeness",
+  "sure": "sure",
+  "doubt": null
+}

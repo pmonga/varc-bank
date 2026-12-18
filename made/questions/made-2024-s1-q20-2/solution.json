@@ -1,0 +1,35 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "From the name back to the work",
+      "steps": [
+        "Find the new name at the very end of the passage, then the sentences just before it, which say what the board's own work has given back to a town that had lost its paper and its neighbourliness.",
+        "Choose the choice that names that work on the town."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "the passage has people leading the return: volunteers set out to bring the board back and rebuilt it from the school's copy; the board did not revive itself"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the passage says only that posts rose month after month; it gives no size of rise, and it ties the new name to what the board has done for the town, not to its numbers"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "it turns cause and effect round: broadband reached the farms and brought new households to the board; the board did not bring broadband"
+    }
+  ],
+  "check": "the last paragraph says that when the weekly paper closed the town lost the place where it learned its news and neighbours stopped knowing each other, that the board has put that back, and then gives the new name; the chosen line names that work; the others give the revival to the board itself, add a size of rise the passage never states, or turn the broadband round",
+  "sure": "sure",
+  "doubt": null
+}

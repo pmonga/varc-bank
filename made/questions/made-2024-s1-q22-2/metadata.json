@@ -1,21 +1,21 @@
 {
-  "id": "made-2024-s1-q20-1",
+  "id": "made-2024-s1-q22-2",
   "section": "VARC",
   "area": "RC",
-  "kind": "fact-stated",
-  "family": "2024-s1-q20",
+  "kind": "meaning-in-context",
+  "family": "2024-s1-q22",
   "source": {
     "from": "made in the bank, from its parent's brief",
     "brief": "made/briefs/2024-s1-p4.json"
   },
   "made": "written by AI",
-  "note": "0199",
+  "note": "0207",
   "status": "draft",
   "review": [
     {
       "by": "agent",
-      "note": "0199",
-      "what": "made from the brief alone, blind to the parent",
+      "note": "0207",
+      "what": "made again afresh from the brief alone, blind to the parent and to the old set",
       "on": "2026-12-18"
     }
   ],
