@@ -1,11 +1,12 @@
 # What the design says about the VARC bank
 
-**Version:** 1.05 · **Date:** 17 Dec 2026 · **Status:** A copy, kept by the planning chat, of what the owner's design pages and his words say about a section's bank. The pages themselves are in the product's repo (`architecture/06_Content_and_the_Content_Engine.md`, `architecture/06a_The_Course_Map.md`), not here. Where this copy and a page differ, the page holds. The bank's agent never changes this page.
+**Version:** 1.06 · **Date:** 17 Dec 2026 · **Status:** A copy, kept by the planning chat, of what the owner's design pages and his words say about a section's bank. The pages themselves are in the product's repo (`architecture/06_Content_and_the_Content_Engine.md`, `architecture/06a_The_Course_Map.md`), not here. Where this copy and a page differ, the page holds. The bank's agent never changes this page.
 
 ## Change Log
 
 | Version | Date | Change |
 |---|---|---|
+| 1.06 | 18 Dec 2026 | **The owner, 18 Dec, 1:22 pm: "Yes only our sets are shown".** Past VARC questions are held: not shown now, and later only in a section of their own. A validated made unit is fit to show ("active"). The start, and section 6. |
 | 1.05 | 18 Dec 2026 | **The owner, 18 Dec, 1:00 pm, shown the facts on Aeon:** "let it be for time being you rpoceed teh way you were making your own passages". Section 6: only our own writing for now; excerpts of either kind wait for his word. |
 | 1.04 | 18 Dec 2026 | **The owner, 18 Dec, 12:45 pm:** made reading passages may be excerpts from real articles; he names Aeon essays as a source CAT's setters like. Section 6: three kinds of made passage, and which may be used now. |
 | 1.03 | 18 Dec 2026 | Section 6, one new line: what a made passage says of the real world must be true (a list of its checkable claims, each marked; or a plainly made-up case). By the planning chat, after reading the first made set. |
@@ -18,6 +19,7 @@
 - **We study the past CAT papers.** From them: the skill map, the learning notes, and similar questions of our own.
 - **The past papers are held by the bank,** untouched.
 - **Students see the past papers too** (16 Dec): the question as it was and the answer the paper marks, with our own solution. They are also the templates our own questions are built on.
+  - **But not mixed in with the rest (the owner, 18 Dec, 1:22 pm: "Yes only our sets are shown"; as he ruled for QA on 17 Dec).** A past question or passage is not marked "active" now. When it is shown, it is in a section of its own (the past papers), never inside her practice, a note's "one to try" or a tutor's set. That section is not built yet. Until then a past unit is what the bank learns from and builds on.
 - **A site's solution is never shown, never reused, and never brought into our form.** Not its explanation, not its hints, not its video.
 - **Lessons that others teach** are for structure only. None of their words, examples or questions go into ours.
 - **Levels are kept flexible.** A question keeps its measures; it does not keep a level typed onto it.
@@ -85,7 +87,7 @@ One folder for each question, and one for each passage.
 - **A fresh session answers it blind** and must reach the same answer. In VARC this matters more than anywhere: an answer two careful readers would not agree on is a fault of the question, not of the reader. Such a question is not mended to fit. It is made again.
 - The place of the right choice is set by code.
 - Up to five from one past unit, by honesty and need. A parent and all made from it are one family, named in each record.
-- "draft", then "validated" (the checks by code, the blind answer, the supervisor's read), then "active" (shown to a student), which needs a further word.
+- "draft", then "validated" (the checks by code, the blind answer, the supervisor's read), then "active" (shown to a student), which needs a further word. **The further word came (the owner, 18 Dec, 1:22 pm: "Yes only our sets are shown"): a made unit that is "validated" by the rule is fit to show, and is marked "active" by code, those of that hour and each one after it.** A made reading question is "active" only with its passage. One sent back to "draft" by a later read is no longer shown.
 
 ## 7. What every item keeps
 
