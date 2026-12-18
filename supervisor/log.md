@@ -1255,3 +1255,12 @@ One short entry for each round, newest last.
 - Decided, the owner's to overrule: the habit `S-eliminate` keeps its six; a passage not of kind 1 fails the check until a site is named.
 - for-owner: Taken in 12:51; Decided 12:51 (two); Open "too weak" moved to Answered.
 - Queue: 0135, 0136, 0137.
+
+## Round 112, Fri 18 Dec 2026, 12:57–12:59 IST
+
+- New: 0134's, 0135's and 0136's reports (read whole); merged `06c9570`, `750d9e0`. No new owner entry. Agent on 0137; queue then empty.
+- **Sent 0138** (check-made rule 6: a question whose choices all tie, such as a gap question, is not counted "right choice longest"; a part tie still counts; tests first; stops if 0137 is not on main) **and 0139** (briefs of 2025 slot 2: set p4, alone q17, q23, q24; the parents rule 2 blocks named, checked by code; stops if 0138 is not on main).
+- **Reviewed `5224735..750d9e0` (0135, 0136). Sound.** 0135: only status, version and one review entry on 4 passages and 16 questions (by diff); blinds 7/8/9 agree and sure on all 16 (by code). 0136: "too weak" last in FAULTS, habit keeps six (HABIT_FAULTS), messages say seven; tests +4, one mended for its message only (same failure kept). No package, protected, past_papers or checks/ change. No .skip/.only/.todo; no secret.
+- Ran in my copy (main `750d9e0`, load ~3.4): types 0; npm test 460 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0. Made units validated 9 (29 files), draft 0.
+- Decided nothing new. for-owner: nothing new.
+- Queue: 0137 (running), 0138, 0139.

@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 12:59 IST, round 112.
+
+- **Head of `main` last reviewed:** `750d9e0` (0136 merge; 0135 `06c9570`; 0134 `5224735` report now read). **Sound.** 0134, 0135, 0136 reports read whole.
+  - Diff from `5224735`: 0135: 4 passage.json + 16 metadata.json (status validated, version +1, one review entry "by supervisor, note 0135", blinds 7,8,9 / 8,9); 0136: check-notes.ts (HABIT_FAULTS six, FAULTS = six + "too weak"; rule 12 uses HABIT_FAULTS; messages "seven"), check-made.ts (2 message lines), tests +4 and 1 mended (message only, same failure: "too dull"), knowledge.md K-choice-faults line, RULES.md line 52; BANK_STATUS 2 lines. No package, protected, past_papers, checks/ change. No .skip/.only/.todo; no secret.
+  - By code: made files validated 29 (9 units), draft 0. compare-7/8/9 on the 16 questions of 0135: 12/12 (7 has no s2-p1-5), 16/16, 16/16 agree and sure.
+  - Ran (main 750d9e0, load ~3.4, agent on 0137): types 0; npm test 460 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Queue:** 0137 (running since ~12:57 IST), 0138 (sent), 0139 (sent). Agent not idle.
+- **On 0137:** check-made: passage `source` must be exactly "our own writing"; else fails; tests first; RULES.md line 26 -> three kinds + "no real essay's run of argument". No record change. Check: all 5 passages pass; no record changed; test count up from 460.
+- **On 0138 (sent):** rule 6 of check-made: a question whose choices all have the same word count is not counted "right longest" (q11-4, gap); part tie still counts. Tests a-d first (d passes before). RULES.md line 55 one clause. check-notes not changed. Stops if no 0137 line. Check: only check-made.ts, its test, RULES line, BANK_STATUS; count up; report names ids no longer counted (expect q11-4).
+- **On 0139 (sent):** briefs of 2025-s2-p4, q17, q23, q24 (shape 0113); blocked by rule 2 (checked by code, ~/scratch-varc/r97-parents.py . "re-solved after the key was read"): sets p2 (q09), p3 (q15); alone q05, q06, q07, q12, q22. Stops if no 0138 line. Check: 15 briefs; check-made 0; read each brief against its parent (subject, names, frames; my five-word search); parent_doubt where not sure (p4: none expected; q13 notsure is p3).
+- **Next notes to write:** make slot 2 units from 0139's briefs (fresh session, never opens a parent; ids -1 if first; facts in their own note; blinds of whole sheet after). Then slot 3 briefs: p1-p4, alone q07 q08 q09 q15 (re-check rule 2 by code first). Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line; a "too weak" example for S-eliminate (0136 report suggests; S-eliminate.json lines 11, 22 and S-main-point.json line 34 say "six"). Write the next when the queue drops to one.
+- **Decided this round:** nothing new (0138 carries round 103's decision, already in for-owner).
+- **Findings, person list, open with owner:** as round 93 below. Open: past VARC held for own section; teacher for person list; kind-2 site; kind-3 hold.
+
+## Earlier rounds
+
+- **Round 111:**
+
 **Written:** Fri 18 Dec 2026, 12:52 IST, round 111.
 
 - **Head of `main` last reviewed:** `5224735` (0134 merge `2d21a76`; 0133 `f09b2d7`). **Sound.** 0133 report read whole; 0134 report not yet in (status still "working on 0134" at 12:44 IST, but merged): read it next round.
@@ -14,8 +32,6 @@
 - **Decided this round (the owner's to overrule):** habit keeps six; non-kind-1 passages fail the check until a site is named. for-owner Decided 12:51.
 - **Next notes to write:** the small gap-longest mend. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line; maybe a "too weak" example for S-read-tone/S-eliminate later. Write the next when the queue drops to two (when 0136 starts).
 - **Findings, person list, open with owner:** as round 93 below, less "too weak" (answered). Open: past VARC held for own section; teacher for person list; kind-2 site; kind-3 hold.
-
-## Earlier rounds
 
 - **Round 110:**
 **Written:** Fri 18 Dec 2026, 12:44 IST, round 110.
