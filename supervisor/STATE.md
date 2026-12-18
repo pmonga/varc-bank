@@ -1,5 +1,20 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 22:04 IST, round 170.
+
+- **Head of `main` last reviewed:** `558e9a0` (0215 merge). Report 0215 read whole. **Sound.**
+  - Diff `6ce5187..558e9a0`: q16-2 out, q16-3 in (4 files, renamed), passage p3-2 `questions` list + version 2, BANK_STATUS 1 line. No code, test, package, protected, brief, other unit or past_papers change; no secret; no skip/only/todo.
+  - Diff by eye: stem and 3 wrong choices word for word; right choice only its first word (strong word to a light dry one); places moved by made.ts; solution's step and `check` speak of the new word, why it beats the wrong choices' harsher words. Right choice not longest (agent; looks so). I agree with the answer and the new word (round 165 solve).
+  - **Slip, harmless:** the report names the old and new attitude word, which shows the right choice; the note asked a tone in its own words. Blind notes bar the mailbox branch, so no harm. **Keep the mailbox bar in blinds 24/25;** 0219 asks for no choice word in the report.
+  - Ran (main 558e9a0, load ~5, agent on 0216): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (37 active, 0 validated, 2 draft).
+- **Queue:** 0216 (running), 0217, 0218, 0219 (sent this round: fact list of set made-2024-s2-p1-1, after 0216; copy of 0209 for one set).
+- **On 0216, 0217, 0218:** as rounds 167, 168, 169 below.
+- **On 0219:** only p1-1 passage.json `facts` (+ text only where rule 6 allows) + BANK_STATUS; invented figures/study/names marked made_up and said so in the text; check-made no longer lists p1-1 as without a list.
+- **Next notes to write:** fact lists of the 7 standalones (after 0217); blinds 24 and 25 on the draft sheet (p3-2 with q16-3, q24-3, and the 2024-s2 units), barring the mailbox; then validate, take out old made-2025-s2-q24-1. `docs/For_the_reader.md` note (entry 10; not urgent). Learning notes for skills with none (entry 10.3). Count by kind and skill under "Taken in" (entry 12). Small mends as round 113; brief 2025-s2-q21 step count small; mountain years (`made-2025-s3-p4-1`).
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 21:57 IST, round 169.
 
 - **Head of `main` last reviewed:** `6ce5187` (0214 merge). Report 0214 read whole. **Sound.**

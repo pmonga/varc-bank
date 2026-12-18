@@ -8,6 +8,10 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 22:04 IST. The archives set's tone question is made again with a milder word (0215). Checked: sound.** All checks pass (500 tests) on `main` `558e9a0`.
+  - As I decided for you at 21:27: only the first word of the right choice changed, to a lighter one; everything else word for word. The set stays in draft until two blind readings agree on it.
+  - **Sent:** 0219, the fact check of our 2024 slot 2 reading set (after it is made). Queue: 0216 (running), 0217, 0218, 0219.
+
 - **18 Dec 2026, 21:50 IST. 17 more of our own questions are live (0213). Checked: sound.** All checks pass (500 tests) on `main` `cf1bda8`.
   - Two reading sets and nine that stand alone went live. The two old chained order questions they replace are taken out (git keeps them).
   - Our own questions now: 37 units live (73 questions), 2 units in draft (the archives set waiting on its milder tone word, and the candle order question being made again).

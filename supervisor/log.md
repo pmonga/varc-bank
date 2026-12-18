@@ -1829,3 +1829,13 @@ One short entry for each round, newest last.
 - Decided: nothing.
 - Sent 0218 (fact list of made-2025-s2-q24-3).
 - Queue: 0215 (running), 0216, 0217, 0218.
+
+## Round 170 — Fri 18 Dec 2026, 22:01–22:05 IST
+
+- New: report 0215. Agent on 0216. No new owner entry.
+- Reviewed merge 0215 (`6ce5187..558e9a0`): q16-2 out, q16-3 in; only the right choice's first (attitude) word changed, solution and check speak of it; passage list + version 2; BANK_STATUS 1 line; nothing else touched. Sound.
+- Slip, harmless: the report names the old and new attitude word (it shows the right choice). Blinds bar the mailbox; keep that bar in blinds 24/25. No note.
+- Ran on main 558e9a0: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 files (37 active, 0 validated, 2 draft).
+- Decided: nothing.
+- Sent 0219 (fact list of set made-2024-s2-p1-1, after 0216).
+- Queue: 0216 (running), 0217, 0218, 0219.
