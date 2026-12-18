@@ -10,16 +10,28 @@
   },
   "made": "written by AI",
   "note": "0156",
-  "status": "draft",
+  "status": "active",
   "review": [
     {
       "by": "agent",
       "note": "0156",
       "what": "made again from made-2025-s2-q23-2: in the given sentence only the words that bring in the bond written again, to point back to the bond and its loosening as already told; the paragraph, the gaps and the choices' words kept; no facts list yet",
       "on": "2026-12-18"
+    },
+    {
+      "by": "supervisor",
+      "note": "0169",
+      "what": "validated: fact list holds no doubted claim; blinds 12,13 agree and sure; the supervisor's read",
+      "on": "2026-12-18"
+    },
+    {
+      "by": "owner",
+      "note": "0143",
+      "what": "active: the owner's word, 18 Dec 2026, 1:22 pm: only our sets are shown",
+      "on": "2026-12-18"
     }
   ],
-  "version": 1,
+  "version": 3,
   "created": "2026-12-18",
   "updated": "2026-12-18",
   "facts": {
