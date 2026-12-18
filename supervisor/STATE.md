@@ -1,5 +1,26 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 09:51 IST, round 90.
+
+- **Head of `main` last reviewed:** `0ce2c6b` (0104). **Sound.**
+  - Diff from `9e8c516`: checks/made/blind-1.json (commit `95e5d55` alone, first), compare-1.json, made-blind.ts (+compare), tests/made-compare.test.ts (+9), for-the-reader test (+1), For_the_reader (+checks/made), BANK_STATUS. No made/, package, protected, past_papers, config change; no skip/only/todo, no expect removed; no address, secret.
+  - Compare: 12 items, 11 agree, q19-2 differs (blind 3142 vs made 3124), q11-2 agrees but not sure (gap 2 rival). Blind answers = mine of round 87, all 12. Made answers = records.
+  - Ran (main 0ce2c6b, load ~6): types 0; npm test 417 pass; check-made 0; check-notes 0; check.ts 0; lists --check 0; check-copy 0. Not run: check-records (no record changed).
+- **Validated notes:** 7 (unchanged).
+- **Queue:** 0105 (running since 09:40 IST), 0106 (S-read-tone note, draft), 0107 (S-read-tone blind, `--note 0107`). Agent not idle.
+- **On 0105:** blind-2 committed first; opened no checks/made before; readers.json; no blind-1 change.
+- **On 0106:** answer blind myself first from `notes-blind.ts --skill S-read-tone`; routine (target, loaded words, stance+strength, test direction/strength/target) in every item; stems: attitude-towards-X, tone-of-passage, irony item; one wrong choice too strong, one off-target; no two near-synonym choices unless one fails plainly; longest <=1; place <=2; subjects new (vs 28 note passages, made/, past); mistakes from all 12 first-way ids (re-derive); no invented findings; diff only note + BANK_STATUS.
+- **On 0107:** blind commit first and alone; compare --note 0107; earlier items same save note line; validated only per rule 8; my blind answers (from 0106 review) vs blind file.
+- **Then write:** remake note (as -3) for q19-2 + q11-2 (not sure in blind-1) + every question blind-2 parts on or marks not sure (after 0105); then the two blind notes for the remade; then for-owner Taken in for the planning chat's look at the made sample (send, and go on cheaply as if yes: from-owner entry 6).
+- **Next notes to write (other):** after M-purpose-and-tone, the next module by `study/modules.md` (M-meaning-in-context: S-word-in-context); apply-idea-read "yes" for the 2 not sure (small); For_the_reader "note 0093" line (with a code note).
+- **Findings not in a note:** agent's proposal of a closed fault list for order/odd/place (planning chat's). Untracked scratch folders in the agent's copy: harmless.
+- **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
+- **Open with the owner:** whether past VARC questions are held for a section of their own (planning chat asked him). Nothing of mine open.
+
+## Earlier rounds
+
+- **Round 89:**
+
 **Written:** Fri 18 Dec 2026, 09:38 IST, round 89.
 
 - **Head of `main` last reviewed:** `9e8c516` (0103). **Sound.** Also `38f1344` (0102). Sound.
@@ -18,7 +39,6 @@
 - **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
 - **Open with the owner:** whether past VARC questions are held for a section of their own (planning chat asked him). Nothing of mine open.
 
-## Earlier rounds
 
 - **Round 88:**
 

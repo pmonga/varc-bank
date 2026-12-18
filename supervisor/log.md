@@ -1013,3 +1013,13 @@ One short entry for each round, newest last.
 - **Sent 0106:** the learning note of `S-read-tone` (`M-purpose-and-tone`), draft; mistakes from all 12 first-way records.
 - for-owner: Taken in 09:37.
 - Queue: 0104 (running), 0105, 0106.
+
+## Round 90 — Fri 18 Dec 2026, 09:42–09:51 IST
+
+- New: the report on 0104 (merge `0ce2c6b`, the six made units answered blind by a first session, and the compare by code). Read whole. No new owner entry. Agent on 0105 since 09:40 IST.
+- **Merge reviewed: `0ce2c6b`. Sound.** Blind file `95e5d55` committed alone, first. Diff: blind-1, compare-1, `made-blind.ts` (+compare), 9 new tests + 1 reader-page test, reader page (+`checks/made/`), BANK_STATUS. No `made/`, package, protected, `past_papers/`, config change; no skip/only/todo, no expect removed; no address or secret.
+- Compare: 12 items, 11 agree; `made-2025-s1-q19-2` differs (the same other order I read in round 87); `made-2025-s1-q11-2` agrees but "not sure" (a second gap). Blind answers equal mine, all 12; made answers equal the records.
+- Ran in my copy (main `0ce2c6b`, load ~6): types 0; npm test 417 pass; check-made 0; check-notes 0; check.ts 0; lists --check 0; check-copy 0. Not run: check-records (no record changed).
+- **Sent 0107:** `S-read-tone` note answered blind (compare `--note 0107`).
+- for-owner: Taken in 09:50.
+- Queue: 0105 (running), 0106, 0107.

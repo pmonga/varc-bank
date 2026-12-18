@@ -8,6 +8,14 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 09:50 IST. Our six made units answered blind by a first fresh session (note 0104, merged and checked).** All checks pass (417 tests, up 10).
+  - The session saw only the sheet (passage, question, choices) and committed its answers alone, first. A compare by code ties each label to its made question.
+  - **11 of 12 agree; 1 "not sure".** The one that differs is 2025 slot 1 q19's made twin (the order question): the session read the same other order I did. The one not sure is q11's twin (which gap a sentence fills): it agrees, but saw a second gap it could defend.
+  - Its answers match my own blind answers on all 12.
+  - **0107 sent:** the `S-read-tone` note (0106) answered blind.
+  - Next: the second blind session (0105, running); then one note remakes q19's twin and any other the readers part on or doubt; then the sample comes to you.
+  - Queue: 0105 (running), 0106, 0107.
+
 - **18 Dec 2026, 09:37 IST. The two learning notes of `M-main-idea` are "validated" (note 0102), and the slow tests are mended (note 0103). Both merged and checked.** All checks pass (407 tests, up 2).
   - A fresh session answered the 8 items blind, from the sheet only, committed alone first: 8 of 8 agree with the notes, all sure, and with my own blind answers.
   - So 7 learning notes now stand validated: `M-stated-detail` (3), `M-inference` (2), `M-main-idea` (2).
