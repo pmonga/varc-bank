@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 14:13 IST, round 120.
+
+- **Head of `main` last reviewed:** `7eff152` (unchanged; nothing merged since round 119). 0146, 0147 reports read whole.
+  - **0146 not merged, rightly:** with `compare-10.json` in place `tests/for-the-reader.test.ts` fails: the compare's `sheet` field (added by 0142) is not named in `docs/For_the_reader.md`. My miss in checking 0142 (no compare with the field existed then). Branch `origin/work/0146-draft-blind-10` at `66b491e`: read it. blind-10 committed alone first (`24e7d36`, 1 file); diff = blind-10, compare-10, BANK_STATUS 1 line; no secret. Compare: sheet draft, 7 items, 7 agree, 0 differ, 1 not sure = **made-2025-s2-q23-2** (reader saw a case for the gap before; held the answer by the pointer back to a stretch of time).
+  - **0147 stopped, rightly** (0146 not on main). Nothing changed.
+- **Queue:** 0148 (running since ~14:06 IST), 0149, 0150, 0151 (0150, 0151 sent this round). Agent not idle.
+- **On 0148 / 0149:** as round 119 below (briefs of slot 3; 19 then 23 briefs; check each against its parent, 5-word search).
+- **On 0150 (sent):** For_the_reader names compare `sheet` (draft/all); merges 0146's branch as it is (own merge commit), proof = test fails after that merge, before the page line. Check: diff vs main only BANK_STATUS, For_the_reader, blind-10, compare-10; `git diff 66b491e -- checks/made/` empty; no test change; tests 495; rule 6 answer (other unnamed fields written by code).
+- **On 0151 (sent, = 0147 again):** blind 11 + readers-10-11 --draft. Stop if no 0150 line or made/passages|questions changed after 7eff152 (briefs commits allowed). Check as 0147 was to be checked.
+- **q23-2:** reading 10 "not sure", so rule 8 cannot validate it whatever 11 says. After 0151: if 11 is sure and agrees, still not validated. Plan: make it again (q23-3), sharpening what rules out the gap before (the reader's case); then facts, two readings. Validate the rest (set p4-1 + q18-21, q17-1, q24-1) if 10 and 11 both sure and agree — validation + made-active in one note, my "validated" review entry asked for on each question.
+- **Next notes to write:** the validation note after 0151; q23-2 again. Then units from slot 3 briefs (sets one note, alone one note), fact lists, blind readings. The count by kind and skill under "Taken in" when CAT 2025 is done (by code). Skill notes: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small mends as round 113; brief 2025-s2-q21 step count (3 vs parent 4) small.
+- **Lesson:** when a note adds a field to a file the reader's page covers, the note must add the page line too (the test only sees files that exist).
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 119:**
+
 **Written:** Fri 18 Dec 2026, 14:04 IST, round 119.
 
 - **Head of `main` last reviewed:** `7eff152` (0145 merge; 0144 `8babe23`). **Sound.** 0144, 0145 reports read whole.

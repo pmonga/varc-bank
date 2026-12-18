@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 14:14 IST. A small hold-up, mended by note. Nothing wrong in the content.**
+  - The tenth blind reading of the new units (0146) is done: 7 of 7 agree with our answers. It was not merged, rightly: a test found that the reader's page did not name one field a program added earlier. My miss when I checked that program.
+  - The eleventh reading (0147) stopped, rightly, because the tenth was not merged.
+  - **0150 sent:** the page names the field; the tenth reading merged as it is. **0151 sent:** the eleventh reading again.
+  - One new question (the place-the-sentence one, made again this morning) was read "not sure" by reading 10, so it cannot be validated; it will be made again once more. The other six can be validated if reading 11 agrees, sure.
+  - Queue: 0148 (running, briefs of slot 3), 0149, 0150, 0151.
+
 - **18 Dec 2026, 13:32 IST. Your entry 10 ("Yes only our sets are shown") taken in.**
   - **0143 sent:** a program marks every "validated" made unit "active" (9 units today: 5 reading sets, 4 standing alone), with one review line giving your word. The check then allows "active" only with two agreeing sure blind readings, the fact list, my read on record and our own writing; a set whole or not at all. Past records may never be "active"; none is (0 of 642, by code). Made rules and the reader's page brought in line.
   - It runs after 0141 and 0142, which were already queued and are small (a fact list; the draft-only blind sheet).

@@ -1330,3 +1330,14 @@ One short entry for each round, newest last.
 - Ran in my copy (main `7eff152`, load ~6.6): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
 - Decided nothing. for-owner: nothing new.
 - Queue: 0146 (running), 0147, 0148, 0149.
+
+## Round 120, Fri 18 Dec 2026, 14:10–14:14 IST
+
+- New: 0146 and 0147 reports (read whole). Nothing merged; main still `7eff152`. No new owner entry. Agent on 0148; 0149 queued.
+- **0146 did not merge, rightly.** With its `compare-10.json` in place, `tests/for-the-reader.test.ts` fails: the compare's `sheet` field (0142's) is not named in `docs/For_the_reader.md`, and the note allowed no change there. My miss when I checked 0142: no compare with the field existed, so the test could not see it. **Read the branch** (`66b491e`): blind-10 committed alone first; only blind-10, compare-10 and one BANK_STATUS line; no secret. Compare: draft sheet, 7 items, 7 agree, 1 not sure (made-2025-s2-q23-2).
+- **0147 stopped, rightly** (0146 not on main). Nothing changed.
+- Ran nothing this round (no new merge; agent writing briefs).
+- **Sent 0150** (the page names `sheet`; 0146's branch merged as it is, the failing test as proof) and **0151** (0147 again: blind 11 + readers 10-11; stop rule now ignores 0148/0149's brief commits).
+- q23-2: reading 10 not sure, so it cannot validate; plan to make it again after 0151 (state).
+- Decided nothing. for-owner: Taken in 14:14.
+- Queue: 0148 (running), 0149, 0150, 0151.
