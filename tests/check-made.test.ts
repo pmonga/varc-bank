@@ -163,6 +163,57 @@ describe("check-made: each fault", () => {
     });
     fails(r, /standing-alone questions, more than 1/);
   });
+  describe("a question whose choices all tie is not counted (note 0138)", () => {
+    /** Every choice of a question given the same number of words, as the labels of a gap question are. */
+    const allTie = (r: string, id: string): void => edit(qFile(r, id, "question.json"), (q) => { q.choices.forEach((c: any, i: number) => { c.text = `sentence ${i + 1}`; }); });
+    /** The right choice made the longest alone. */
+    const rightAlone = (r: string, id: string): void => edit(qFile(r, id, "question.json"), (q) => {
+      const a = get(qFile(r, id, "solution.json")).answer;
+      q.choices.find((c: any) => c.id === a).text = Array(20).fill("long").join(" ");
+    });
+    /** The right choice tied for longest with one other choice; the other two shorter. */
+    const partTie = (r: string, id: string): void => edit(qFile(r, id, "question.json"), (q) => {
+      const a = get(qFile(r, id, "solution.json")).answer;
+      const other = q.choices.find((c: any) => c.id !== a);
+      for (const c of q.choices) c.text = c.id === a || c === other ? Array(20).fill("long").join(" ") : "short one";
+    });
+    /** A second standing-alone question with choices: the set's first question, taken out of its passage. */
+    const second = (r: string): string => {
+      const id = madeId(TIED[0]);
+      edit(qFile(r, id, "question.json"), (q) => { q.passage = null; });
+      return id;
+    };
+    const ALONE_RULE = /standing-alone questions, more than 1/;
+
+    it("two standing-alone questions whose choices all tie pass rule 6", () => {
+      const base = sound(); second(base);
+      const r = sound(); const id2 = second(r);
+      allTie(r, madeId(ALONE_SUMMARY)); allTie(r, id2);
+      const out = checkMade(r);
+      expect(out.problems.filter((p) => ALONE_RULE.test(p))).toEqual([]);
+      expect(out.problems).toEqual(checkMade(base).problems);
+    });
+    it("two questions of a set whose choices all tie pass", () => {
+      const r = sound();
+      allTie(r, madeId(TIED[0])); allTie(r, madeId(TIED[1]));
+      const out = checkMade(r);
+      expect(out.problems).toEqual([]);
+      expect(out.code).toBe(0);
+    });
+    it("one standing-alone question whose choices all tie and one whose right choice is the longest alone pass", () => {
+      const base = sound(); second(base);
+      const r = sound(); const id2 = second(r);
+      allTie(r, madeId(ALONE_SUMMARY)); rightAlone(r, id2);
+      const out = checkMade(r);
+      expect(out.problems.filter((p) => ALONE_RULE.test(p))).toEqual([]);
+      expect(out.problems).toEqual(checkMade(base).problems);
+    });
+    it("two standing-alone questions whose right choice ties with one other for longest still fail", () => {
+      const r = sound(); const id2 = second(r);
+      partTie(r, madeId(ALONE_SUMMARY)); partTie(r, id2);
+      fails(r, /longest \(by words, ties counted\) in 2 of the standing-alone questions, more than 1/);
+    });
+  });
   it("the right choice not in the place made.ts gives", () => {
     const r = sound();
     const s = get(qFile(r, Q1, "solution.json")), c = get(qFile(r, Q1, "css.json"));
