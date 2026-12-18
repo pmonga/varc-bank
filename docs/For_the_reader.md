@@ -26,6 +26,7 @@ How paths are written: fields joined by `.`; `[]` for each item of a list (`ways
 | `study/skills.md`, `study/knowledge.md` | the shared lists of skill and knowledge ids that a way names; `S-eliminate` is a habit, under its own heading of `skills.md`, with the same id | ours; decided by the planning chat, 18 Dec 2026, a teacher's look to come |
 | `study/kinds.md`, `study/modules.md`, `study/lists-proposal.md`, `study/counts.json` | the lists of kinds and modules, what was proposed in note 0086 and what was decided, and their counts by code | ours and `lists.ts`; decided by the planning chat, 18 Dec 2026, a teacher's look to come |
 | `checks/for-a-person.json` | the list for a person (note 0088): every question a person must settle or glance at, in three groups; ids and short fields only. `for-a-person.ts --check` ends with 1 if it is not what the records give | `for-a-person.ts` |
+| `checks/apply-idea-read.json` | the uses of `S-apply-idea` read against its line (note 0094): for each question that named it, whether it fits, and the skill it moved to; ids and our short lines only. `lists.ts --check` ends with 1 if a question naming the skill is not on it, or one marked `no` still names it | ours |
 
 **Ids.** A question: `<year>-s<slot>-q<NN>` (made up: `2099-s1-q07`). A passage: `<year>-s<slot>-p<n>` (`2099-s1-p2`). A paper on the command line: `<year>-<slot>`; in a folder name: `<year>-slot<slot>`.
 
@@ -47,6 +48,17 @@ How paths are written: fields joined by `.`; `[]` for each item of a list (`ways
 - `questions[].ours`: string. Our answer. `questions[].key`: string or null. The second site's key.
 - `questions[].sure`: string, `sure` or `not sure`. `questions[].status`: string, the record's status.
 - `questions[].cases_in`: list of strings. The fields of the record where the cases are written (`solution.json: doubt`, `solution.json: ways`).
+
+### `apply-idea-read.json` (ours, note 0094; one file, in `checks/`)
+
+- `made_by`: string. The note that wrote it. `skill`: string, the skill read, `S-apply-idea`. `line`: string, the page that holds the skill's line.
+- `test`: string. The test of fit, in our words.
+- `read`: list, one entry a question that named the skill when it was read, sorted by id.
+- `read[].id`: string. The question's id.
+- `read[].fits`: string, closed: `yes` (the question carries an idea of the passage to a case it does not name, or to the idea's opposite: the record is not changed), `no` (the case is in the passage: the skill was moved), `not sure` (left as it is).
+- `read[].to`: string or null. The skill that now names the work, set only where `fits` is `no`.
+- `read[].why`: string. One line, our words, at most 25 words. No text of a passage, a question or a choice.
+- `totals`: object. `totals.read`, `totals.yes`, `totals.no`, `totals.not_sure`: counts of the entries. `totals.to`: object, by skill id; `totals.to.<skill>` is how many moved to it.
 
 
 ## 3. The files of a question

@@ -28,6 +28,7 @@ export const KINDS: Record<string, { heading: string; maps: Record<string, strin
   "order-pairs.json": { heading: "`order-pairs.json`", maps: { "": "<qNN>" } },
   "second-solve.json": { heading: "`second-solve.json`", maps: {} },
   "for-a-person.json": { heading: "`for-a-person.json`", maps: { by_paper: "<paper>" } },
+  "apply-idea-read.json": { heading: "`apply-idea-read.json`", maps: { "totals.to": "<skill>" } },
 };
 
 /** Every field path of a JSON value. */

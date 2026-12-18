@@ -1,0 +1,342 @@
+{
+  "made_by": "note 0094",
+  "skill": "S-apply-idea",
+  "line": "study/skills.md",
+  "test": "does the question ask her to carry an idea of the passage to a case it does not itself name, or to the idea's opposite? no: the case is in the passage",
+  "read": [
+    {
+      "id": "2017-s1-q23",
+      "fits": "no",
+      "to": "S-locate-and-read",
+      "why": "The explorers are named in the passage; the answer joins what it says of them to its account of the church maps."
+    },
+    {
+      "id": "2017-s1-q25",
+      "fits": "no",
+      "to": "S-locate-and-read",
+      "why": "All four kinds of map are named in the passage with their reasons; she matches each to the reason given."
+    },
+    {
+      "id": "2017-s2-q30",
+      "fits": "yes",
+      "to": null,
+      "why": "A policy to curb the named threat is not in the passage; she carries the harm described to an action."
+    },
+    {
+      "id": "2018-s1-q09",
+      "fits": "yes",
+      "to": null,
+      "why": "Treatment programmes are not in the passage; she carries the trauma diagnosis to a remedy."
+    },
+    {
+      "id": "2018-s1-q31",
+      "fits": "no",
+      "to": "S-supported-or-not",
+      "why": "The passage itself names blocked laws on producers and a lax legal frame; she checks which choice it supports."
+    },
+    {
+      "id": "2018-s2-q12",
+      "fits": "yes",
+      "to": null,
+      "why": "The law is named, but its features are not; she carries the idea of teaching to the test to them."
+    },
+    {
+      "id": "2018-s2-q22",
+      "fits": "yes",
+      "to": null,
+      "why": "Training trees on easy cases is not in the passage; it is the opposite of the method described."
+    },
+    {
+      "id": "2018-s2-q23",
+      "fits": "yes",
+      "to": null,
+      "why": "The four teams are new; she carries the case against ranked, narrow teams to them."
+    },
+    {
+      "id": "2019-s1-q07",
+      "fits": "yes",
+      "to": null,
+      "why": "A new food brand and its plans are not in the passage; she carries both concerns to them."
+    },
+    {
+      "id": "2019-s1-q30",
+      "fits": "yes",
+      "to": null,
+      "why": "The four statements are new examples; she carries the definition of the bond with a place to them."
+    },
+    {
+      "id": "2019-s2-q08",
+      "fits": "no",
+      "to": "S-locate-and-read",
+      "why": "Each argument in the choices is in the passage; she sorts the firms' own case from the critics' charge."
+    },
+    {
+      "id": "2019-s2-q10",
+      "fits": "yes",
+      "to": null,
+      "why": "The like acts are not in the passage; she carries the charge of cultural taking to them."
+    },
+    {
+      "id": "2019-s2-q14",
+      "fits": "no",
+      "to": "S-locate-and-read",
+      "why": "Each reason is in the passage; the answer is a cost the last paragraph names, not a backer's reason."
+    },
+    {
+      "id": "2019-s2-q21",
+      "fits": "yes",
+      "to": null,
+      "why": "A study of a tribe by a foreigner is a new case; she carries the view on language to it."
+    },
+    {
+      "id": "2019-s2-q23",
+      "fits": "no",
+      "to": "S-supported-or-not",
+      "why": "The critics and their charge are in the passage; she judges which claim their stated view supports."
+    },
+    {
+      "id": "2020-s1-q05",
+      "fits": "yes",
+      "to": null,
+      "why": "The four statements are new; she carries the pattern of the quoted lines to them."
+    },
+    {
+      "id": "2020-s1-q08",
+      "fits": "yes",
+      "to": null,
+      "why": "The practices are not in the passage; she carries the stance on agreed rules to them."
+    },
+    {
+      "id": "2020-s1-q09",
+      "fits": "no",
+      "to": "S-locate-and-read",
+      "why": "Cutting cloth for a small sum is the passage's own case; she matches each payment to what it says."
+    },
+    {
+      "id": "2020-s1-q23",
+      "fits": "yes",
+      "to": null,
+      "why": "The conditions are new; she carries the cause of the fading to cases that would block it."
+    },
+    {
+      "id": "2020-s1-q25",
+      "fits": "no",
+      "to": "S-locate-and-read",
+      "why": "The faster sites and the chance of who settled first are both in the passage; she reads the cause there."
+    },
+    {
+      "id": "2020-s2-q16",
+      "fits": "yes",
+      "to": null,
+      "why": "Rules for waste disposal are not in the passage; she carries the concern about harm to a practice."
+    },
+    {
+      "id": "2020-s2-q19",
+      "fits": "yes",
+      "to": null,
+      "why": "The cure is not stated; she carries the root cause the passage names to a lasting remedy."
+    },
+    {
+      "id": "2020-s3-q11",
+      "fits": "yes",
+      "to": null,
+      "why": "The programmes are not in the passage; she carries the aim of narrowing the gap to them."
+    },
+    {
+      "id": "2020-s3-q18",
+      "fits": "yes",
+      "to": null,
+      "why": "Other kinds of writing are not discussed; she carries what runs through the passage to them."
+    },
+    {
+      "id": "2021-s1-q03",
+      "fits": "yes",
+      "to": null,
+      "why": "The worldviews in the choices are new cases; she carries the marks of the view described to them."
+    },
+    {
+      "id": "2021-s1-q04",
+      "fits": "yes",
+      "to": null,
+      "why": "The facts in the choices are new; she tests each against the levelling idea."
+    },
+    {
+      "id": "2021-s1-q07",
+      "fits": "not sure",
+      "to": null,
+      "why": "The passage names food and eco travel as cases now; the choices are near those but not the same, so not plainly named."
+    },
+    {
+      "id": "2021-s1-q11",
+      "fits": "no",
+      "to": "S-supported-or-not",
+      "why": "The marks of utopia are listed in the passage; she checks which choice restates them."
+    },
+    {
+      "id": "2021-s1-q23",
+      "fits": "yes",
+      "to": null,
+      "why": "The setups are new; she carries what self-control meant in the test to them."
+    },
+    {
+      "id": "2021-s2-q15",
+      "fits": "yes",
+      "to": null,
+      "why": "Leaders are not the passage's subject; she carries the scholars' choice to them."
+    },
+    {
+      "id": "2021-s3-q02",
+      "fits": "no",
+      "to": "S-supported-or-not",
+      "why": "Quantum computers and grandfather clocks are both named in the passage; she judges which claim it supports."
+    },
+    {
+      "id": "2021-s3-q17",
+      "fits": "no",
+      "to": "S-supported-or-not",
+      "why": "Tiny robots healing inside the body is the passage's own stated hope; she tells it from the overreaching choices."
+    },
+    {
+      "id": "2022-s1-q03",
+      "fits": "yes",
+      "to": null,
+      "why": "The copies in the choices are new cases; she carries the two ideas of a copy to them."
+    },
+    {
+      "id": "2022-s1-q04",
+      "fits": "yes",
+      "to": null,
+      "why": "The people in the choices are new cases; she carries each claim of the passage to them."
+    },
+    {
+      "id": "2022-s2-q02",
+      "fits": "no",
+      "to": "S-supported-or-not",
+      "why": "Each part of the pedagogy in the choices is named in the passage; she checks which the author backs."
+    },
+    {
+      "id": "2022-s2-q15",
+      "fits": "no",
+      "to": "S-locate-and-read",
+      "why": "All four animals are named in the passage; she compares what it says of how each hides or looks."
+    },
+    {
+      "id": "2022-s3-q05",
+      "fits": "yes",
+      "to": null,
+      "why": "The findings in the choices are new; she tests each against the stated shift to towns."
+    },
+    {
+      "id": "2022-s3-q13",
+      "fits": "yes",
+      "to": null,
+      "why": "The advice is not given; she turns the faults the passage names into their opposite."
+    },
+    {
+      "id": "2022-s3-q16",
+      "fits": "yes",
+      "to": null,
+      "why": "The research styles are new cases; she carries the scholars' method to them."
+    },
+    {
+      "id": "2022-s3-q18",
+      "fits": "yes",
+      "to": null,
+      "why": "The tools in the choices are new examples; she carries the model of the passage to them."
+    },
+    {
+      "id": "2023-s2-q03",
+      "fits": "yes",
+      "to": null,
+      "why": "A book by the author is a new case; she carries the view of the historian's work to it."
+    },
+    {
+      "id": "2023-s2-q10",
+      "fits": "yes",
+      "to": null,
+      "why": "Slow fashion is not named; it is the opposite of the idea the passage describes."
+    },
+    {
+      "id": "2023-s2-q15",
+      "fits": "yes",
+      "to": null,
+      "why": "The shows are made up; she carries what the passage says travels well to them."
+    },
+    {
+      "id": "2023-s3-q11",
+      "fits": "yes",
+      "to": null,
+      "why": "Most of the steps in the choices are new; she carries the author's advice to them."
+    },
+    {
+      "id": "2024-s2-q09",
+      "fits": "not sure",
+      "to": null,
+      "why": "The right choice is a risk the passage names, but the other choices are new measures she must judge by the idea."
+    },
+    {
+      "id": "2024-s2-q18",
+      "fits": "yes",
+      "to": null,
+      "why": "The causes of decline are not in the passage; each undoes or keeps a reason it gives."
+    },
+    {
+      "id": "2024-s2-q19",
+      "fits": "no",
+      "to": "S-supported-or-not",
+      "why": "The legend and its tie to scarcity and price are in the passage; she checks which conclusion it does not support."
+    },
+    {
+      "id": "2024-s2-q21",
+      "fits": "yes",
+      "to": null,
+      "why": "A trader bringing white corns is a new case; she carries the gap in the legend to it."
+    },
+    {
+      "id": "2024-s3-q02",
+      "fits": "yes",
+      "to": null,
+      "why": "The scenarios are made up; she carries the kind of loss named to them."
+    },
+    {
+      "id": "2024-s3-q04",
+      "fits": "yes",
+      "to": null,
+      "why": "The reasons for the south are not given; she turns the north's causes round."
+    },
+    {
+      "id": "2025-s1-q07",
+      "fits": "yes",
+      "to": null,
+      "why": "The scenarios are new; she carries the opposite of the process named to them."
+    },
+    {
+      "id": "2025-s1-q09",
+      "fits": "yes",
+      "to": null,
+      "why": "Most designs are new; she carries the incentive argument to them."
+    },
+    {
+      "id": "2025-s2-q15",
+      "fits": "yes",
+      "to": null,
+      "why": "The instruments in the choices are not in the passage; she carries its marks of an instrument to them."
+    },
+    {
+      "id": "2025-s3-q10",
+      "fits": "yes",
+      "to": null,
+      "why": "The scenarios are new; she carries the opposite of the theory named to them."
+    }
+  ],
+  "totals": {
+    "read": 54,
+    "yes": 38,
+    "no": 14,
+    "not_sure": 2,
+    "to": {
+      "S-locate-and-read": 7,
+      "S-supported-or-not": 7
+    }
+  }
+}

@@ -8,7 +8,6 @@
         "So the author would most back rules aimed at producers: choice 3."
       ],
       "skills": [
-        "S-apply-idea",
         "S-supported-or-not"
       ],
       "knowledge": [
@@ -25,7 +24,7 @@
       ],
       "skills": [
         "S-eliminate",
-        "S-apply-idea"
+        "S-supported-or-not"
       ],
       "knowledge": [
         "K-choice-faults"
