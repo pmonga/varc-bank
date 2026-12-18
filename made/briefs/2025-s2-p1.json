@@ -1,0 +1,169 @@
+{
+  "id": "2025-s2-p1",
+  "of": "passage",
+  "note": "0099",
+  "status": "draft",
+  "kind_of_writing": "popular science feature on an adaptation in nature, built on quotes from researchers",
+  "words": 519,
+  "paragraphs": 5,
+  "reading_weight": "middling: plain sentences, quoted speech, about ten technical words",
+  "tone": "lively, curious, with a light joke",
+  "features": [
+    "a seeming waste that the text calls unavoidable, and a reason given next, which rests on a premise left unstated: that at first the creature does as its relatives do",
+    "a main reason the text gives for losing costly parts (scarce resources), which a wrong choice of one question borrows",
+    "a passage on gains that balance a loss, which a wrong choice of one question borrows",
+    "an experiment and a researcher's conclusion from it that two traits are not linked; a question asks which result would undo it, and the answer is the one result that ties the two traits",
+    "a substance whose likely use the text gives as a researcher's view, after a first guess that a test set aside; that use ties back to a harm the text explains elsewhere",
+    "lines on the creature's own changes and on the conditions it meets, beside a line on a harm to living things in general, which it escapes; a question quotes four such lines"
+  ],
+  "questions": [
+    {
+      "parent": "2025-s2-q01",
+      "kind": "fact-stated",
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ],
+      "steps": [
+        "Restate the stem: find the one line that does not tell how the creature adapted.",
+        "Check each line for what it is about.",
+        "Find the line about living things in general, not this creature.",
+        "Choose it."
+      ],
+      "form": "four choices, each a line quoted from the text",
+      "asks": "which of four quoted lines does not describe the creature's adaptation (a stem that asks for the one that does not fit)",
+      "right_answer": "the one line whose subject is a harm to other living things in general, which the creature has escaped, not a change in the creature",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "speaks of a cost, not of a change, so it can seem not to describe adaptation",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "describes the setting and what it lacks rather than the body, so it can look like scene, not adaptation",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "a fact about the creature's body that can sound like a mere happening, not a trait",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s2-q02",
+      "kind": "inference",
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-signal-words"
+      ],
+      "steps": [
+        "Find the seeming waste.",
+        "Read the reason given next.",
+        "Match the choice the reason rests on.",
+        "Choose it."
+      ],
+      "form": "four choices, each one sentence",
+      "asks": "why a seeming waste the text names cannot be avoided; the stem quotes the text's two words for it",
+      "right_answer": "the premise the text's reason rests on: at the start the creature develops as its relatives do",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the text's main reason for losing costly parts, so it feels like the reason for any loss; it explains the cost, not why the waste is forced",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "the obvious cause anyone would guess, which the text never gives",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the gains that balance the loss, which offset it but do not explain it",
+          "fault": "half right"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s2-q03",
+      "kind": "strengthen-weaken",
+      "skills": [
+        "S-test-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-argument-support"
+      ],
+      "steps": [
+        "Find the researcher's conclusion from the experiment: two traits are not linked.",
+        "Say what kind of result would undo it: one that ties them.",
+        "Find the choice that ties them.",
+        "Choose it."
+      ],
+      "form": "four choices, each a short result of the experiment",
+      "asks": "which result of the experiment would invalidate the researcher's inference",
+      "right_answer": "the only result in which one trait appears only with the other, so the two go together",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "mixes the two traits in a way that can look like a pattern, but both views expect it",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "pairs the traits so it seems to show a tie, but it shows the second trait apart from the first, which backs the conclusion",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "repeats a finding the text gives in support, which feels safe",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s2-q04",
+      "kind": "inference",
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ],
+      "steps": [
+        "Find the substance.",
+        "Read the researcher's view of its use.",
+        "Tie it to the harm the text explains elsewhere.",
+        "Choose the choice that names that use."
+      ],
+      "form": "four choices, each a short phrase of purpose",
+      "asks": "the most likely use of a substance in the creature, on the text's evidence",
+      "right_answer": "the use the researcher proposes, joined to the harm the text explains elsewhere",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the first guess, stated before the test set it aside",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "joins two things the text puts near each other, a role it never gives",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "a visible sign of the substance that the text does state, taken for its use",
+          "fault": "true but not what is asked"
+        }
+      ]
+    }
+  ]
+}

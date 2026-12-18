@@ -1,0 +1,55 @@
+{
+  "id": "2025-s1-q18",
+  "of": "question",
+  "note": "0099",
+  "status": "draft",
+  "kind": "odd-one-out",
+  "sentences": 5,
+  "words": 128,
+  "joins": [
+    "an opener that reports one expert's general claim about a whole class of things",
+    "a short sentence whose pointer word carries that claim over to one case",
+    "a sentence that opens with a join of consequence and adds a second expert's idea about the case, and what follows from it",
+    "a closer whose pointer refers back to that idea and draws the point",
+    "the odd sentence: about the same case but another side of it, and it opens on a conclusion word whose reason no other sentence gives"
+  ],
+  "skills": [
+    "S-odd-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-paragraph-unity",
+    "K-reference-words",
+    "K-signal-words"
+  ],
+  "steps": [
+    "Build the thread of four from their pointers and joins.",
+    "Check that each pointer finds its partner.",
+    "The sentence left over, with a conclusion word that rests on nothing given, is odd."
+  ],
+  "form": "typed: five numbered sentences, the answer the number of the odd one",
+  "asks": "which of five sentences does not belong in the paragraph the other four make",
+  "right_answer": "the sentence on another side of the same case, whose conclusion word points to no reason in the set",
+  "traps": [
+    {
+      "parent_choice": "2",
+      "trap": "it brings in a second expert's name, which can look like a new topic",
+      "fault": "a new name taken for a new topic"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "it speaks of a whole class, not the case, so it can seem a stray",
+      "fault": "a general opener taken for a stray"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "it sounds like a conclusion that could stand alone",
+      "fault": "a closing line taken for one that stands alone"
+    },
+    {
+      "parent_choice": "5",
+      "trap": "it is short and can seem a stray detail, but it is a link of the thread",
+      "fault": "a short link taken for a stray detail"
+    }
+  ]
+}

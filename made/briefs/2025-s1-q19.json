@@ -1,0 +1,44 @@
+{
+  "id": "2025-s1-q19",
+  "of": "question",
+  "note": "0099",
+  "status": "draft",
+  "kind": "order-sentences",
+  "sentences": 4,
+  "words": 113,
+  "joins": [
+    "an opener that states a common view of a group and, in an aside, sets it against another group; it names the group",
+    "a pointer back to the group the opener names, giving the writer's own experience of the trait the opener states",
+    "a sentence on what follows after a change; its time clause takes that change as already made",
+    "a closer that opens with a contrast word and widens the point to everyone; it cannot open"
+  ],
+  "skills": [
+    "S-order-sentences",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-reference-words",
+    "K-signal-words"
+  ],
+  "steps": [
+    "Find the closer: it turns and widens to everyone.",
+    "Pair the pointer sentence after the sentence that names its group.",
+    "Put the sentence of the change after the experience it follows.",
+    "Read off the order."
+  ],
+  "form": "typed: four numbered sentences, the answer the order of their numbers",
+  "asks": "the order of four sentences that makes one paragraph",
+  "right_answer": "opener, the pointer sentence, the sentence of the change, the closer",
+  "traps": [
+    {
+      "parent_choice": "1342",
+      "trap": "the closer's broad claim looks like an opener, but its contrast word needs something before it",
+      "fault": "a closing line put first"
+    },
+    {
+      "parent_choice": "3241",
+      "trap": "the sentence of the change speaks of the same group, so it seems to follow the opener at once; it comes before the experience it follows, and the pointer then points the wrong way",
+      "fault": "breaks a fixed pair"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "2025-s1-p1",
+  "of": "passage",
+  "note": "0099",
+  "status": "draft",
+  "kind_of_writing": "scholarly history of two professions and how their work came to overlap",
+  "words": 517,
+  "paragraphs": 4,
+  "reading_weight": "dense: long sentences, a quoted older authority, many abstract nouns; about fifteen hard words",
+  "tone": "measured, analytic, a little wry",
+  "features": [
+    "in the last paragraph, a list of what two professional groups share, then a turn word and what divides them; a question asks what joins them, and the answer is the thing they contend over, not an item of the list",
+    "a technical name for a kind of expert, given once as another name for a group the text describes; its everyday sense points somewhere else, which two wrong choices exploit",
+    "one central concern running through the whole text, which three or four key ideas name; around it, many passing items in lists, which a question uses as decoys",
+    "a sentence that lists kinds of difference between two parties; one item is a word used in a rare, older sense that its neighbours in the list fix, and another list in the text supports that sense",
+    "beside that word, an old idiom and a verb, each with a misleading look, which two wrong choices misread",
+    "a theme of its own, with key words that sound central, which wrong choices of two questions borrow"
+  ],
+  "questions": [
+    {
+      "parent": "2025-s1-q02",
+      "kind": "inference",
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-signal-words",
+        "K-choice-faults"
+      ],
+      "steps": [
+        "Go to the last paragraph and find what it says ties the groups and what splits them.",
+        "Note the list of shared things, then the turn.",
+        "Keep the one choice that comes from that paragraph and holds for both groups at once.",
+        "Choose it."
+      ],
+      "form": "four choices, each a short noun phrase",
+      "asks": "what best connects the members of a group that the last paragraph describes; the stem quotes the paragraph's own label for them",
+      "right_answer": "names the matter the text says they contend over, which comes after the turn, not any of the ties it lists first; the parent's own solve was not sure, so make this one plainly the best",
+      "traps": [
+        {
+          "parent_choice": "2",
+          "trap": "a phrase from another part of the text that sits near a word of the list of ties, so it looks like one more tie",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "words from the same paragraph, a few lines on, but they describe others the text speaks of, not the groups",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "the key words of the text's other theme; they sound like a bond, but the text never says they join the groups",
+          "fault": "outside the text"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s1-q03",
+      "kind": "fact-stated",
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ],
+      "steps": [
+        "Find where the term is used.",
+        "Read what it is given as there.",
+        "Pick the choice that says the same."
+      ],
+      "form": "four choices, each a one-line definition",
+      "asks": "what the text says a technical name for a kind of expert means",
+      "right_answer": "restates the text's own gloss of the term, in other words",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "turns something these experts did, said elsewhere, into a definition, and swells it",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "reads the term in its everyday sense, naming a group the text never mentions",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "a second, wilder play on the everyday sense, paired with groups the text does name",
+          "fault": "outside the text"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s1-q04",
+      "kind": "main-idea",
+      "skills": [
+        "S-main-point",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ],
+      "steps": [
+        "Before the choices, say in a line what the text is about.",
+        "Look for the set whose every item sits inside that.",
+        "Check that the chosen set has no item that is only a passing mention.",
+        "Strike each set that carries one."
+      ],
+      "form": "four choices, each a set of four single concepts",
+      "asks": "which set of concepts is closest to the concerns of the whole text",
+      "right_answer": "every one of its four items is central; each wrong set carries at least one item that is only a passing word in a list",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "opens with a key word of the text's other theme, then carries a passing item of a list and leaves out the core",
+          "fault": "part for the whole"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "its words echo the text's wording, but one is a passing item and two are not concerns in their own right",
+          "fault": "part for the whole"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "its first two items are real key words, so it starts well; the rest are a passing item and a near miss",
+          "fault": "half right"
+        }
+      ]
+    },
+    {
+      "parent": "2025-s1-q05",
+      "kind": "meaning-in-context",
+      "skills": [
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues"
+      ],
+      "steps": [
+        "Find the word in its sentence: it is one item of a list.",
+        "See what kind of thing the other items are.",
+        "Take the sense that makes this item the same kind.",
+        "Pick the choice that gives that sense."
+      ],
+      "form": "four choices, each a sentence-long reading of the word",
+      "asks": "the sense of one word in a sentence the stem quotes in full",
+      "right_answer": "the rarer sense, fixed by the word's neighbours in the list and borne out by another list in the text",
+      "traps": [
+        {
+          "parent_choice": "2",
+          "trap": "keeps the word's everyday sense, and reads the list as things claimed rather than kinds of difference",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "misreads the old idiom beside the word as a shortened form of another word, and builds a story the text does not tell",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "misreads the sentence's verb as a physical act, and turns the sentence into an event",
+          "fault": "twist or reversal"
+        }
+      ]
+    }
+  ]
+}

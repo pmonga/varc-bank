@@ -1,0 +1,49 @@
+{
+  "id": "2025-s1-q16",
+  "of": "question",
+  "note": "0099",
+  "status": "draft",
+  "kind": "summary",
+  "sentences": 6,
+  "words": 157,
+  "joins": [
+    "an opener that states a finding and why it matters",
+    "a sentence that defines the key term",
+    "a contrast of two stages",
+    "a chain of cause of about four links, one to a sentence, ending in a lasting harm",
+    "a closer that carries the chain to its end"
+  ],
+  "skills": [
+    "S-judge-summary",
+    "S-main-point"
+  ],
+  "knowledge": [
+    "K-summary-tests"
+  ],
+  "steps": [
+    "Trace the chain of cause the text builds.",
+    "Take that chain as the essence.",
+    "Find the one choice that carries it to its end.",
+    "Accept a small addition when no other choice keeps the chain."
+  ],
+  "form": "four choices, each a one-sentence summary",
+  "asks": "the summary that best keeps the essence of a short science text",
+  "right_answer": "the only choice that carries the chain of cause to its end; it adds a little beyond the text, but no other keeps the chain",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "wholly accurate as far as it goes, but only the definition",
+      "fault": "part for the whole"
+    },
+    {
+      "parent_choice": "2",
+      "trap": "its first half matches the contrast of two stages, but it puts the change in the wrong party and stops before the harm",
+      "fault": "twist or reversal"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "names the text's key words, but miscalls what the key things are and adds an effect the text does not claim",
+      "fault": "outside the text"
+    }
+  ]
+}
