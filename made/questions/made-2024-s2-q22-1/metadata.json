@@ -22,5 +22,19 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0222",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "A milliner shapes a felt hat on a wooden block by steaming the felt, pulling it and pinning it.",
+        "mark": "true",
+        "why": "So hat blocking is done: the felt is softened with steam, stretched over the block and pinned while it sets. The milliner is said plainly to be invented; her years, her friends and their shops are her case, and her views (that fashion fences makers in, that caution kills invention) are given as her views, not as findings, so are not listed.",
+        "done": "kept"
+      }
+    ]
+  }
 }
