@@ -29,6 +29,8 @@ How paths are written: fields joined by `.`; `[]` for each item of a list (`ways
 | `checks/apply-idea-read.json` | the uses of `S-apply-idea` read against its line (note 0094): for each question that named it, whether it fits, and the skill it moved to; ids and our short lines only. `lists.ts --check` ends with 1 if a question naming the skill is not on it, or one marked `no` still names it | ours |
 | `checks/notes/<skill>-blind.json` | the blind answers to a learning note's examples and try (note 0093), one file a note of `study/notes/`, answered from the sheets of `notes-blind.ts` only (passage, question, choices; never the note's answers). Not shown to a student | ours (the blind session) |
 | `checks/notes/compare.json` | each learning note's answers set against its blind answers (note 0093), with counts and whether a note may be `"validated"`. Not a paper's `compare.json`: its fields differ. Not shown to a student | `notes-blind.ts --compare` |
+| `checks/made/blind-<n>.json` | the blind answers to the made units (note 0104), one file a blind session `<n>`, answered from the sheet of `made-blind.ts` only (passage, question, choices; never a made record). Not shown to a student | ours (the blind session) |
+| `checks/made/compare-<n>.json` | each made question's answer set against the answers of blind session `<n>` (note 0104), with the totals. It makes no unit `"validated"`. Not shown to a student | `made-blind.ts --compare` |
 
 **Ids.** A question: `<year>-s<slot>-q<NN>` (made up: `2099-s1-q07`). A passage: `<year>-s<slot>-p<n>` (`2099-s1-p2`). A paper on the command line: `<year>-<slot>`; in a folder name: `<year>-slot<slot>`.
 
@@ -90,6 +92,32 @@ Each learning note's answers set against its blind answers. Not a paper's `compa
 - `by_skill.<skill>.list`: list of strings. The items that differ or were not sure: each waits for a person.
 - `by_skill.<skill>.may_be_validated`: boolean. True only when every item of the note was answered, agrees, and was sure.
 - `not_answered`: list of strings. The skill ids of notes with no blind file yet.
+
+### `checks/made/blind-<n>.json` (ours, note 0104; one file a blind session, in `checks/made/`)
+
+The blind answers of one blind session `<n>` to the made units, written from the sheet of `made-blind.ts` alone, which shows only each set's passage and each question with its choices, under a neutral label. Committed before the compare. **Not shown to a student.**
+
+- `[]`: the file is a list, one entry a question of the sheet, in the sheet's order, each once.
+- `[].item`: string. The sheet's own label: `set 1, question 2`, or `alone 3`.
+- `[].answer`: string. The blind answer: a choice id, or for a typed question the typed value (digits, as written).
+- `[].why`: string. Two or three lines, our words, why that answer. No eight words in a row of a made passage, question or brief, or of a past passage or question.
+- `[].sure`: string, closed: `sure` or `not sure`.
+- `[].doubt`: string or null. The other answer a careful reader could pick, and why; never null when `sure` is `not sure`.
+
+### `checks/made/compare-<n>.json` (by `made-blind.ts --compare --blind <n> --note <NNNN>`, note 0104; one file a blind session, in `checks/made/`)
+
+Each made question's answer (its `solution.json`) set against the answers of blind session `<n>`. Each label is tied to its made id by the same code that prints the sheet. It changes no made file and makes no unit `"validated"`. **Not shown to a student.**
+
+- `note`: string. The note of the bank that made the compare, four digits.
+- `blind`: number. The blind session `<n>`.
+- `items`: list, one entry a question of the sheet, in the sheet's order.
+- `items[].item`: string. The sheet's label, as in the blind file.
+- `items[].id`: string. The made question's id.
+- `items[].made_answer`: string. The answer the made question's `solution.json` gives.
+- `items[].blind_answer`: string. The blind answer.
+- `items[].agree`: boolean. The two answers are the same string.
+- `items[].blind_sure`: string, closed: `sure` or `not sure`. As the blind file says.
+- `totals`: object. `totals.items`, `totals.agree`, `totals.differ` (do not agree), `totals.not_sure` (the blind answer was not sure).
 
 
 ## 3. The files of a question
