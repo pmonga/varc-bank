@@ -1,0 +1,31 @@
+{
+  "asks": "the order of four sentences that makes one paragraph",
+  "kind": "order-sentences",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "a made-up lake town's hoteliers giving its evening wind a new name, one more of several; the objection that a name grows in the mouths of those who use it; a boatman who turns the new name down for his own; and a poll in which the new name is least used"
+  },
+  "entry_point": "the renaming line brings the new name in as new; 'That renaming' looks back to it; 'Sure enough' bears out the objection; the poll names the boatman as one already met",
+  "ways": [
+    "Coining, objection, witness, figures"
+  ],
+  "traps": [
+    {
+      "choice": "4312",
+      "why_tempting": "the renaming is 'one more beside the three already in use', which seems to want the three named first, and the figures name them",
+      "parent_choice": "2431",
+      "fault": "a closing line put first"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "all four sentences",
+    "joins": "join 1 (renaming to objection): by the pointing word alone, 'That renaming' needing an act just told (the one join so, as the brief allows). join 2 (objection to witness): a claim and its case, 'Sure enough' bearing out the claim that a handed-down name does not take; no pointing word. join 3 (witness to figures): a claim and its proof, the poll backing the refusal, and it names the boatman as one already met and counts the new name, so it cannot come first; no pointing word",
+    "best_wrong": {
+      "choice": "4312",
+      "closeness": "near: it keeps the renaming, the objection and the witness in their order"
+    }
+  }
+}
