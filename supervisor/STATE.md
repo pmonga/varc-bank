@@ -1,5 +1,27 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 16:45 IST, round 136.
+
+- **Head of `main` last reviewed:** `a146263` (0168 merge; 0167 merge `e8ca26a`). Both reports read whole. **Both sound.**
+  - Diff `24e0e66..a146263`: s3-p2-1 set out, s3-p2-2 set in (passage + q10-2..q13-2, 4 files each), p2-2 passage.json facts (own commit `a2ab2ef`, only that file), 2 BANK_STATUS lines. No code, test, package, protected, past_papers change; no secret; no skip/only/todo.
+  - By code (~/scratch-varc/r136/cmp.mjs, cmp2.mjs): passage text/paragraphs identical but id/questions/note; stems identical; q12, q13 all 4 choice texts kept; q10, q11 3 of 4 kept each. Right never longest (q10 31/32, q11 46/47, q12 27 vs 28, q13 23 vs 27).
+  - My own answer to q11-2 before its record: the one carrying the close (purpose/tool), sure; = record. The close is now carried.
+  - Read all 22 claims of the p2-2 fact list: agree each true; calendar claims sound; q10-2 has no general claim.
+  - Ran (main a146263, load ~4, agent on 0169): types 0; npm test 500 pass; check-made 0 (21 units, 23 briefs); check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Queue:** 0169 (running since ~16:41 IST), 0170, 0171, 0172 (sent this round).
+- **On 0169:** expect 20 files (3 passage.json, 17 metadata.json) + BANK_STATUS; review entry note 0169 blinds 12,13; owner entry "0143" by program; after: 20 active, 0 validated, 1 draft (p2-2); --dry no change; draft sheet only p2-2 (4 items).
+- **On 0170 (sent):** blind 14 on draft sheet (p2-2 only, exactly 4 items; stops if no 0169 line). Only blind-14, compare-14, BANK_STATUS; blind commit alone first.
+- **On 0171 (sent):** blind 15 + readers-14-15. Only those 3 files + BANK_STATUS. If all 4 agree, both sure -> validate/active note for p2-2 (copy of 0169, one set).
+- **On 0172 (sent):** units made-2025-s1-q10-1 (summary) and s1-q17-1 (odd one out) from briefs with parent_close; stops if no 0171 line. Check: only 8 unit files + BANK_STATUS; check-made 0; my own 5-word search vs parent; read both, answer first; report's rule-4 line (mark that settles the parent's close) must hold in the text; right-longest count.
+- **Next notes to write:** validate/active p2-2 after 0171 read; fact lists of s1-q10-1, s1-q17-1 (fresh session, copy of 0163) after 0172; blinds for them; then briefs+units for s2-q05/q06/q22, s3-q06/q14, a paper at a time; then CAT 2024. Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 135:**
+
+
 **Written:** Fri 18 Dec 2026, 16:36 IST, round 135.
 
 - **Head of `main` last reviewed:** `24e0e66` (0166 merge). Report read whole. **Sound.**

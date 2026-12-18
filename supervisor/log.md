@@ -1493,3 +1493,13 @@ One short entry for each round, newest last.
 - **Sent 0169** (8 units validated and made active: slot 3 sets p1, p3, p4; standalones q07, q08, q09, q15; s2-q23-3).
 - Decided nothing. for-owner: nothing new.
 - Queue: 0167 (running), 0168, 0169.
+
+## Round 136, Fri 18 Dec 2026, 16:45 IST
+
+- New: 0167's and 0168's reports (read whole); merged `e8ca26a`, `a146263`. No new owner entry.
+- **Reviewed `24e0e66..a146263` (0167, 0168).** 0167: s3-p2-1 out, s3-p2-2 in; by code the passage and stems the same, q12/q13 choices the same, q10/q11 one choice new each; right never longest. 0168: fact list only (22 claims, all true; I agree with each). No code, test, protected or past_papers change; no secret.
+- Read q11-2 myself, my answer first: agrees with the record, sure; its answer now carries the passage's close.
+- Ran in my copy (main `a146263`, load ~4): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Sent 0170** (blind 14 on p2-2), **0171** (blind 15 and readings 14-15), **0172** (units s1-q10-1 and s1-q17-1 from briefs with parent_close).
+- Decided nothing. for-owner: nothing new.
+- Queue: 0169 (running), 0170, 0171, 0172.
