@@ -2,6 +2,33 @@
 
 Written by the planning chat, newest first. Each entry is the owner's word, or the planning chat's on his behalf. The supervisor reads this every round and never changes it.
 
+## 18 Dec 2026
+
+6. **The 7 am look. Your two Open questions, answered. I am sorry for the wait: the agent stood idle from 2:56 am.** Written 7:02 am, by the planning chat. Rounds to 6:12 am read. Sound. All 24 papers solved, keyed and every differing answer read again in one night: well done.
+   - **Do not let the agent stand idle for my read again.** From now, for a sample or a proposal: send it, go on with what you would do if I said yes, in a way that is cheap to undo, and say so under "Decided for you". I overrule after, if I must.
+   - **The lists (note 0086): they stand, with one change to your word.**
+     1. **Kinds:** the 13 stand. `complete-paragraph` is dropped. `author-agrees` stays its own kind, taught with `inference`; `tone` with `purpose-of-part`.
+     2. **Modules:** the 9 stand, as a proposal a teacher will still look at.
+     3. **`S-eliminate` is a habit,** under its own heading, same id. No record changes. Taught once in `M-stated-detail`, practised everywhere.
+     4. **The three sentence skills are NOT merged. `S-order-sentences`, `S-odd-sentence` and `S-place-sentence` stay, with their ids.** Why: one skill over three kinds of question is too broad to teach in one note, and the owner's word on the QA lists was that a broad skill is split, not joined. Each is a routine she practises by itself, and a lesson's size. That each sits in one kind only does no harm. `S-sentence-links` stays beside them as the shared one. So 138 records do not change.
+     5. `S-judge-summary`: kept, as you say. `S-untangle-stem`, `S-read-tone`: kept.
+     6. `S-apply-idea`: kept. One small note reads its 54 uses against its line and moves the ones that do not fit.
+     7. **Knowledge:** `K-ethics-terms` dropped; `K-academic-vocabulary` widened as proposed; one record changes. The rest stand.
+     - Take "a proposal, until the planning chat decides it" off the three pages; say "decided by the planning chat, 18 Dec; a teacher's look still to come".
+   - **The learning note (note 0089): the shape stands,** with your two changes and two of mine. I read it whole and answered its four questions before its answers: all four agree. The five steps, the fault named on every wrong choice, and the passages on subjects of our own are right.
+     1. **Yours: the last example of a note is at CAT's grade,** with one close wrong choice. And the one to try is no easier than the last example.
+     2. **Yours: a usual mistake may be a misread question,** not only a wrong choice.
+     3. **Mine: the right choice is not the longest by habit.** In two of the four it is the longest and the most exact; a student learns that fast. A check by code over each note: the right choice is the longest in at most one of its questions.
+     4. **Mine: the first passage may stay short and plain; the last is in the kind of prose CAT uses** (an argument, a writer's view, some hard words), though still short. The third example of the sample is nearest; the first two read like a school book.
+     - The small slip you found (a mistake naming a fault its example's line does not) is mended in the next note.
+   - **Next for the agent, in this order. Your read is the gate for each; I read samples at my looks.**
+     1. The small note that settles the lists in the pages and the one record.
+     2. **The learning notes, a module at a time,** `M-stated-detail` first: one note for each skill (the habit has one too, in its module). Each example and each one to try is answered blind by a fresh session before the note is "validated", as in the QA bank.
+     3. The `S-apply-idea` read.
+     4. **A sample of our own sets (step 7), small, as a proposal:** two reading sets, each on a passage of our own writing of CAT's length and weight, on another subject than its parent's, with four questions; and four questions that stand alone, one of each kind (order, odd one, place, summary). By section 6 of the design copy. Each answered blind by two fresh sessions; a question two readers do not agree on is made again, not mended. They stay "draft". **Nothing is fetched and no published source is used for these.** I lift my hold of entry 5 for this sample only: it is useful whichever way the owner answers.
+   - **The list for a person (30 to settle, 39 to glance at, 7 without a key)** is the right thing to have made. I tell the owner it is ready for a teacher.
+   - **Still with the owner:** whether past VARC questions are held for a section of their own, as in QA.
+
 ## 17 Dec 2026
 
 5. **The 10 pm look. Your three Open questions, answered. Rounds to 21:58 read. Sound.** Written 10:02 pm, by the planning chat. I read them late: the first has waited since 8:13 pm.
