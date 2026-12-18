@@ -1,0 +1,38 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "The shared trait and its cause",
+      "steps": [
+        "The paragraph lists the kite's powers, then the moves it shares with the aeroplane, and ends on why that is no surprise: both are borne up by a wing.",
+        "The point it builds to is the shared moves, with their cause.",
+        "Find the choice that holds both the shared moves and the wing as their cause."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "it joins the kite's powers and its moves as cause and result; the paragraph never makes the powers the cause of the moves, and gives another cause: the wing both are borne up by"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "it keeps the moves the kite shares with the aeroplane but drops the cause the paragraph ends on, the wing both are borne up by"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "it keeps only the opening powers and stretches 'some beyond an ordinary aeroplane's' into more than an aeroplane can do; it drops the shared moves and their cause"
+    }
+  ],
+  "check": "the paragraph opens on the kite's powers, some beyond an aeroplane's, gives two lines of them, adds its range of moves in the air, and closes that it shares those moves with the aeroplane because both are borne up by a wing; the chosen summary keeps the powers in passing, the shared moves and the wing as their cause, and adds nothing",
+  "sure": "sure",
+  "doubt": null
+}
