@@ -1,1 +1,1 @@
-2026-12-18T17:32:30Z  round ended (exit 0)
+2026-12-18T17:37:32Z  waiting: supervisor/STOP is there
