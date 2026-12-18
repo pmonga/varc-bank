@@ -3,19 +3,19 @@
   "of": "question",
   "note": "0183",
   "status": "draft",
-  "kind_of_writing": "history: a short account, in order of time, of one whose credit for a work passed to another",
+  "kind_of_writing": "history: a short account, in order of time, of a loss the text ends on",
   "kind": "summary",
   "sentences": 7,
   "words": 140,
-  "parent_close": "Two choices stood near each other: the right one, which keeps the maker at the centre with the lost credit, the two forms of the work and what was withheld, and a wrong one whose facts on the simpler form, the little given and the scant credit are right. The wrong one puts the buyer at the centre and adds a motive and a success the text never gives; the right one holds a detail of what changed hands that a reader can pin on the wrong party. A reader who checks facts one by one can lean to the wrong one; a reader who asks whose loss the text ends on takes the right one.",
+  "parent_close": "Two choices stood near each other: the right one, which keeps the maker at the centre with the maker's loss, the work and what became of it, and a wrong one whose facts on what passed between the later parties and on the maker's small share are right. The wrong one puts the party the work passed to at the centre and adds a motive and a success the text never gives; the right one holds a detail of what changed hands that a reader can pin on the wrong party. A reader who checks facts one by one can lean to the wrong one; a reader who asks whose loss the text ends on takes the right one.",
   "joins": [
-    "an opener that names a maker, a date and a thing made, and calls it the first form of a later, famous one",
-    "a sentence on its aim: made to teach a lesson",
+    "an opener that names a maker and a thing made",
+    "a sentence on the aim: what the maker meant the work to do",
     "a sentence of features, which a summary can drop",
-    "a sentence on two sets of rules, set against each other, which carries the aim",
-    "a shift in time: a second person sells a simpler form to a buyer",
-    "a sentence on what the buyer gave the maker, what it held back, and whom it credited",
-    "a closer: for a long time the second person's tale stood as the official one, while the maker's name and aim were hidden; the point the text ends on"
+    "a sentence on how the work was built to serve that aim, which carries the aim",
+    "a shift in time: a later party takes the work on and passes it to another",
+    "a sentence on what the maker got from the later parties, and what went to them instead",
+    "a closer: for a long time the later party's account stood, while the maker and the aim were forgotten; the point the text ends on"
   ],
   "skills": [
     "S-judge-summary",
@@ -25,28 +25,28 @@
     "K-summary-tests"
   ],
   "steps": [
-    "State the essence: the maker, the aim and two forms, then a later seller credited and the maker given little and forgotten.",
-    "Find the choice that keeps the maker, the two forms, the lost credit and what was withheld.",
+    "State the essence: the maker and the aim, then a later party taking the work on, and the maker losing out and forgotten.",
+    "Find the choice that keeps the maker, the work and what became of it, the taking and the maker's loss.",
     "Set aside the choices that add claims or put another party at the centre.",
     "Choose the one left."
   ],
   "form": "four choices, each a one-sentence summary",
   "asks": "the summary that best keeps the essence of a short text",
-  "right_answer": "the only choice that keeps the maker at the centre, with the two forms, the copying, the lost credit and what was withheld, and adds no claim of its own",
+  "right_answer": "the only choice that keeps the maker at the centre, with the work and what became of it, the taking and the maker's loss, and adds no claim of its own",
   "traps": [
     {
       "parent_choice": "2",
-      "trap": "the reader sees that the maker's work was taken and the maker barely named, and accepts it; but it raises the takers to renown and a wide success the text never states, and charges them harder than the text does",
+      "trap": "the reader sees that the maker lost out to the later parties, and accepts it; but it gives them a renown and a reach the text never states, and blames them harder than the text does",
       "fault": "too strong"
     },
     {
       "parent_choice": "3",
-      "trap": "the reader knows the detail of the seller's own work from the text, and accepts it; but the text gives that tale as the very story that hid the truth, so the choice turns the point round",
+      "trap": "the reader knows the later party's own account of the work from the text, and accepts it; but the text gives that account as the very story that hid the truth, so the choice turns the point round",
       "fault": "twist or reversal"
     },
     {
       "parent_choice": "4",
-      "trap": "the reader checks its facts one by one and finds them right; but it puts the buyer at the centre and adds a motive and a success the text never gives, and drops what the work was made to teach",
+      "trap": "the reader checks its facts one by one and finds them right; but it puts the party the work passed to at the centre and adds a motive and a success the text never gives, and drops what the work was made to do",
       "fault": "outside the text"
     }
   ]

@@ -52,6 +52,7 @@ The notes themselves are not in this repo. Lines from a note are taken from what
 - A unit made again gets a new id, a new fact list and two new blind readings. Because all of that is done again, it may keep its subject and any part of the old unit that rested on no doubted claim. (the supervisor, note 0119; the owner's to overrule)
 - A wrong choice that speaks only of the passage's own made-up case (a supposed alert, a pictured town) states nothing of the real world, and is not listed, so long as it does not also state a general claim of how the world works; where it does, that general claim is judged as any other. (the supervisor, note 0127; the owner's to overrule)
 - The choices of an assumption question are suppositions about the passage's own case, offered to be weighed, not stated as true; they are not listed, unless one also states a general claim of how the world works or a named fact, which is listed and judged as any other. (the supervisor, note 0129; the owner's to overrule)
+- A made-up case is made up whole: it does not retell a real event, history or person's life with the names changed. A brief is read as a whole as well as line by line: its lines together must not spell out one real story. (the supervisor, note 0190; the owner's to overrule)
 
 ## The answer and the choices
 
