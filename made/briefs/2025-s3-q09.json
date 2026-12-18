@@ -1,0 +1,51 @@
+{
+  "id": "2025-s3-q09",
+  "of": "question",
+  "note": "0149",
+  "status": "draft",
+  "kind": "place-sentence",
+  "sentences": 4,
+  "words": 99,
+  "joins": [
+    "the given sentence: it places the fault, for every subject who showed it, in one broad region; it speaks of those subjects as already known, and it is broader than an exact finding",
+    "the paragraph's opener: the first hint of such a link came from one study, dated",
+    "a line that names the group studied and the trait that several of its members shared",
+    "a line that lists what that trait looked like in them",
+    "a closer that names the exact change found, far narrower than a region",
+    "the gaps: one after the opener, one after the group is named, one after the list of signs, one at the close; the choices list them out of their order"
+  ],
+  "skills": [
+    "S-place-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-reference-words",
+    "K-paragraph-roles"
+  ],
+  "steps": [
+    "The given sentence speaks of the subjects as known, so it comes after they are named.",
+    "It gives a broad region, so it comes before the line with the exact change.",
+    "Between the list of signs and that line is the third gap.",
+    "Find the choice that names that gap."
+  ],
+  "form": "four choices, each naming a gap",
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "right_answer": "the gap just after the list of signs and just before the exact change, so the account runs from the subjects, to the broad region, to the exact finding",
+  "traps": [
+    {
+      "parent_choice": "2",
+      "trap": "the end can seem the place for one more detail; but by then the exact change is given, and a step back to a broad region runs the wrong way",
+      "fault": "runs from exact back to broad"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "it sits just after the subjects are named, so it looks like the next step; but it would split the trait from the list that shows what it was",
+      "fault": "breaks a fixed pair"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "a result can seem to follow a study at once; but the subjects it speaks of are not yet named there",
+      "fault": "a pointer with nothing before it"
+    }
+  ]
+}
