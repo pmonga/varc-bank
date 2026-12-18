@@ -1,0 +1,37 @@
+[
+  {
+    "item": "alone 1",
+    "answer": "1",
+    "why": "The taken-out line tells of a doubt that people made the bell and of a tale that spirits cast it. Before gap 1 the paragraph praises the bell as the most sought-after, so the line picks up that fame and says why: its voice seemed too pure for human hands. After gap 1 the next line opens by answering the tale directly (not spirits, but people), which needs the tale just before it. Gap 2 (option 4) falls after that answer is already given, so the line would come too late and the bronze line would lose its link to the pit casting. Gap 3 (option 2) sits between the bronze's metals and the family who cast it; a tale of spirits there breaks that run of making. Gap 4 (option 3) is after the modern recordings, long after the paragraph has already said people, not spirits, made it.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 2",
+    "answer": "3",
+    "why": "The paragraph: a potter makes a water clock; her aim is fair, equal turns at the one channel; the bowls are described; being alike, they sink in equal time so no turn runs longer; a merchant buys one and sells it and its method to brass-workers; he pays her little and keeps a big fee while they sell widely; his claim of making it stands for two generations and she and her aim are forgotten. Choice 3 keeps the maker, the aim, the small pay against the big fee, the false claim and the forgetting; it drops only the bowl detail, which is not the essence. Choice 1 turns the merchant into the maker, which the last sentence says was only his tale, and loses the forgetting. Choice 2 adds what is not there: the brass-workers stealing, knowing they cheated her, and the clock reaching every country; it also drops the false claim and the forgetting. Choice 4 centres the brass-workers and adds their aim and their riches, which the paragraph never gives, and drops the potter's aim, the merchant's claim and her being forgotten.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 3",
+    "answer": "1",
+    "why": "The line the four make: a survey links the springs to a moss and the moss to its good effects (2); what the springs are, pools whose water stays warm (3); what the findings mean, a start on how the warmth spreads the moss, with a use for road builders (5, whose 'that warmth' points back to 3); and the next step, following the water to the coast (4, whose 'also' adds to the findings). Sentence 1, on the pools' many local names from old songs, has nothing to do with the survey, the moss or its effects; and placed after 3 it would sit between the warmth and the 'that warmth' that needs it, so it breaks the chain.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 4",
+    "answer": "2314",
+    "why": "2 opens: the club coins a new name for its members, after older ones. 2 to 3: 'that coinage' takes up the new name, and the writer grants it was kindly meant but doubts it will stick when members already like a name. 3 to 1: 'to test that doubt' takes up the doubt of 3; the writer asks a long-time member, who keeps the old name. 1 to 4: 'after her' takes up that member, and the count of fifty members closes the test, with the new name barely used.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 5",
+    "answer": "2",
+    "why": "The line the four make: the common view, that the bog's foam comes where streams fall in (1); the pebble banks are known to slow water, but have a second role (4); that second role, reported by a team, is making foam away from any stream (5, 'they also' taking up the banks and the one role of 4); and this surprises because it goes against the common view (3, 'that common view' pointing back to 1). Sentence 2 tells how the team worked, step by step ('to begin with'), a method the paragraph never follows up; it opens a run of steps with no further step, and set anywhere it cuts the line from finding to its surprise. Sentence 1 cannot be the odd one, since 3 needs it for 'that common view'.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
