@@ -1692,3 +1692,13 @@ One short entry for each round, newest last.
 - **Sent 0201** (the 7 standalones of 2024 s1 made from 0197's briefs; pointer rule for q04; worlds to avoid; stops if 0198 not on main).
 - Decided nothing. for-owner: nothing new.
 - Queue: 0198 (running), 0199, 0200, 0201.
+
+## Round 155, Fri 18 Dec 2026, 19:25–19:27 IST
+
+- New: report 0198 (read whole); merged `6db1a33` (0198). No new owner entry. Agent on 0199.
+- **Reviewed `e8fa897..6db1a33`.** made/RULES.md 2 lines as the note gave them; 9 order/odd-one briefs, only joins lines + `pointer_joins`; BANK_STATUS 1 line. No code, test, package, protected, made unit or past_papers change; no secret. **Sound.**
+- Read every new joins line (general words; no parent words). Checked the three order parents' pointer joins myself: s1-q19 0, s2-q24 2, s3-q06 1; I agree with each.
+- Ran in my copy (main `6db1a33`, load ~2.5): types 0; npm test 500 pass; check-made 0 (38 briefs); check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (28 active, 0 validated, 0 draft).
+- Sent nothing: two notes queued behind the running one.
+- Decided nothing. for-owner: nothing new.
+- Queue: 0199 (running), 0200, 0201.

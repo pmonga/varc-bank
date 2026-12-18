@@ -1,5 +1,19 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 19:27 IST, round 155.
+
+- **Head of `main` last reviewed:** `6db1a33` (0198 merge). Report 0198 read whole. **Sound.**
+  - Diff `e8fa897..6db1a33`: made/RULES.md 2 lines (word for word as note); 9 order/odd-one briefs: only `joins` lines + `pointer_joins`; BANK_STATUS 1 line. No code, test, package, protected, made unit or past_papers change; no secret.
+  - Read all 9 briefs' new joins: general words, no parent words, no story. Checked the 3 order parents myself against our question.json: s1-q19 0 pointer-alone joins (agree), s2-q24 2 (agree; closing list to be earned by sense), s3-q06 1 (agree). Odd-ones all by sense.
+  - Ran (main 6db1a33, load ~2.5, agent on 0199): types 0; npm test 500 pass; check-made 0 (38 briefs); check-notes 0; lists --check 0; check.ts 0 (24 papers); check-copy 0; made-active --dry 0 files (28 active, 0 validated, 0 draft).
+- **Queue:** 0199 (running), 0200, 0201.
+- **On 0199, 0200, 0201:** as rounds 153/154 below. For 0200: s2-q24's made one must earn the closing-list join by sense (brief now says so); s1-q19 made must have 0 pointer-alone joins (≤ parent's); s3-q06 ≤1; s2-q24 ≤1.
+- **Next notes to write:** as round 154 below (fact lists for 0199/0200/0201 units; blinds x2; validate/active and take out old order units; For_the_reader; learning notes for skills with none; typed-answer code look; small mends; mountain years).
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 19:20 IST, round 154.
 
 - **Head of `main` last reviewed:** `e8fa897` (0197 merge). Reports 0196 and 0197 read whole. **Both sound.**
