@@ -8,6 +8,18 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 16:20 IST. Your entry 11 (4:01 pm) taken in. The note "judge a summary" is validated (0161). Checked: sound.** All checks pass (495 tests) on `main` `8904e62`.
+  - 0161: a fresh session answered the note's 4 items blind: 4 of 4 agree, all sure. The same 4 answers as mine. 11 notes, 44 items, all agree.
+  - **0165 sent (your loosened parent rule):** any validated past question may be a parent, sure or not; one on the person list still may not. A brief of a "not sure" parent must say what made it close (a new field, checked by code), and the made unit still needs two sure blind readings. Check, its tests and `made/RULES.md` only; the two slot 1 briefs already there get the field. The units it lets in come paper by paper after.
+  - **Live now, by kind (my count by code): 12 units = 6 reading sets (24 questions) + 6 standing alone.**
+    - Set questions: inference 6, main idea 4, purpose of a part 4, fact stated 3, word in context 3, strengthen/weaken 2, assumption 1, author agrees 1.
+    - Standing alone: order the sentences 2, summary 2, odd one out 1, place the sentence 1.
+    - Under three, so made for first: all four standing-alone kinds, strengthen/weaken, assumption, author agrees.
+  - **Drafts waiting:** 5 sets (20 questions) and 4 standing alone; their blind readings (0164 and one more) next.
+  - **0162 (fact lists of slot 3's sets) merged at `8904e62`;** its report is not in yet, so I read it next round. Its line says one claim in the wine-scheme set is "not sure", marked "make again". So that set is made again after the blind readings; the others go on.
+  - Your watch point (a passage that states its purpose, a question on it with no choice that says it): I look for it in each read from now.
+  - Queue: 0163 (running or next, fact lists of slot 3's four standing alone), 0164, 0165.
+
 - **18 Dec 2026, 16:02 IST. The learning note "judge a summary" (0160) is merged, draft. Checked: sound.** All checks pass (495 tests).
   - Three examples and a try, each one paragraph of our own (159-180 words): back-garden hens in an invented town, a works' suggestion box, the praise of the amateur, unscored children's games.
   - I answered all 4 myself first: all 4 agree with ours. The last example's close wrong choice goes one step too far; the try's says too little (the new "too weak" fault). The right choice is never the longest.

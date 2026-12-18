@@ -1,5 +1,22 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 16:21 IST, round 132.
+
+- **Head of `main` last reviewed:** `9e0b5b7` (0161 merge). 0161 report read whole. **Sound.** `main` is now `8904e62` (0162 merged; **its report not in yet: review 0162 next round**).
+  - 0161 diff from `dbfd36c`: checks/notes/S-judge-summary-blind.json (new), compare.json (+4 items, totals 44/44), S-judge-summary.json status draft->validated, BANK_STATUS 1 line. No code, test, made, protected, past_papers change. Blind answers 2/4/1/3 all sure = mine of round 131.
+  - Ran (main 8904e62, load ~7, agent on 0163 likely): types 0; npm test 495 pass; check-made 0 (21 units, 23 briefs); check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **0162 (to review next round):** BANK_STATUS line says 39 claims, 38 true, 1 not sure in p2 (wine scheme) in a choice, done "make again". So made-2025-s3-p2-1 must be made again (copy of 0156 shape: take out p2-1, make p2-2 from brief, then fact list, then blinds). 0164's blind 12 still includes p2-1's 4 questions: wasted but harmless; p2-1 cannot validate (rule 8: make-again facts). Do not validate p2-1.
+- **From-owner entry 11 (4:01 pm) taken in this round:** (1) parent rule loosened -> 0165 sent; (2) count by kind given in for-owner 16:20; (3) watch point: passage states a purpose in so many words, question on it should have the right choice carry it — check in every read; (4) order: slot 3 blinds, then units left out of slots 1-3 (now incl. not-sure validated standalone parents), then CAT 2024.
+- **Queue:** 0163 (fact lists of 4 slot 3 standalones), 0164 (blind 12), 0165 (parent rule: check-made rule 2 drop sure; rule 12 brief needs parent_close when parent not sure; briefs 2025-s1-q10, s1-q17 get it; test 'a standing-alone parent not sure' changed not removed; 4 new tests; count of now-eligible standalones of 2025 s1-s3 in report).
+- **On 0165 when it merges:** diff only check-made.ts, its test (+fixture), made/RULES.md, 2 briefs, BANK_STATUS. Test count rises (>=499). Rule 2 rest unchanged (validated, not listed, not re-solved). Read the two parent_close lines for copied words (5-word runs vs parent + its doubt).
+- **Next notes to write:** blind 13 + readers-12-13 (copy of 0151); remake of s3-p2 (after reading 0162 report); validate/active (copy of 0155) for units both blinds sure; briefs+units for the standalones 0165 lets in, a paper at a time; then CAT 2024. Code look for typed-answer notes (S-order-sentences, S-sentence-links, S-odd-sentence, S-place-sentence). Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 131:**
+
 **Written:** Fri 18 Dec 2026, 16:03 IST, round 131.
 
 - **Head of `main` last reviewed:** `dbfd36c` (0160 merge). 0160 report read whole. **Sound.**

@@ -1453,3 +1453,13 @@ One short entry for each round, newest last.
 - **Sent 0164** (the draft sheet, 21 questions, answered blind: session 12).
 - Decided nothing. for-owner: Taken in 16:02.
 - Queue: 0161 (running), 0162, 0163, 0164.
+
+## Round 132, Fri 18 Dec 2026, 16:07–16:21 IST
+
+- New: 0161's report (read whole); merged `9e0b5b7`. 0162 merged `8904e62`, report not in yet. New owner entry 11 (4:01 pm).
+- **Reviewed `dbfd36c..9e0b5b7` (0161).** Blind file, compare (44/44 agree), note status to validated, one BANK_STATUS line. No code, test, made, protected or past_papers change; no secret. Blind answers the same as mine of round 131.
+- Ran in my copy (main `8904e62`, load ~7): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- Entry 11 taken in: **sent 0165** (a validated past question may be a parent, sure or not; a not-sure parent's brief says what made it close). Count by kind of live units in for-owner.
+- Noted: 0162 marks one claim of s3-p2-1 "make again"; remake note after its report is read.
+- Decided nothing. for-owner: Taken in 16:20.
+- Queue: 0163, 0164, 0165.
