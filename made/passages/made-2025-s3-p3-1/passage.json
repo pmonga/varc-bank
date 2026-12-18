@@ -51,5 +51,49 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0162",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Quarrels over who may name a city's streets are found in many real places.",
+        "mark": "true",
+        "why": "Fights over renaming streets and over who decides are common in cities around the world; the city of the passage is invented.",
+        "done": "kept"
+      },
+      {
+        "claim": "Emergency services need one register of names to find every door.",
+        "mark": "true",
+        "why": "A general claim set in the invented case: duplicate or unclear street names slow ambulances and fire engines, and cities keep addressing registers for them.",
+        "done": "kept"
+      },
+      {
+        "claim": "Where two streets bore one name, letters and carts went astray.",
+        "mark": "true",
+        "why": "A general claim set in the invented case: duplicate names caused misdelivery, and many real cities renamed streets for that reason.",
+        "done": "kept"
+      },
+      {
+        "claim": "The naming of public places is sometimes sold to sponsors.",
+        "mark": "true",
+        "why": "Naming rights to stadiums, stations and the like are sold; in the passage it is only the assembly's charge against the invented council.",
+        "done": "kept"
+      },
+      {
+        "claim": "Rulers have renamed streets to erase names that honoured leaders of a rising they opposed.",
+        "mark": "true",
+        "why": "Political renaming of streets after changes of power or revolts is common in history; the 1887 ordinance and the 1871 rising are invented and named after no real place.",
+        "done": "kept"
+      },
+      {
+        "claim": "Postal reforms have done away with informal names so that each address takes one fixed form.",
+        "mark": "true",
+        "why": "Standard addressing for the post is a real and common reform; the 1924 act is invented.",
+        "done": "kept"
+      }
+    ]
+  }
 }
