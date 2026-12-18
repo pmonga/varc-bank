@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s2-q02-1",
+  "answer_form": "choice",
+  "text": "Which of these does the passage never offer as a reason for joining the committee?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "A wish to keep one's own boat away from the exposed end of the quay."
+    },
+    {
+      "id": "2",
+      "text": "A wish to gain standing and influence among the other owners of the harbour."
+    },
+    {
+      "id": "3",
+      "text": "A sense of duty to the harbour that has fed members' families."
+    },
+    {
+      "id": "4",
+      "text": "The chance to learn the whole of the harbour's business, tides and accounts alike."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2024-s2-p1-1"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "made-2024-s2-p1-1",
+  "family": "2024-s2-p1",
+  "source": "our own writing",
+  "text": "Picture a fishing harbour, made up for this essay, with room for two hundred boats and a waiting list nearly as long. Each spring a committee of twelve owners, chosen by the rest, shares out the berths. The work is unpaid and eats many evenings. Asked why they take it on, members give two reasons: a duty to the harbour that has fed their families, and the chance to learn the whole of its business, from the tides at the outer wall to the accounts of the fuel store.\nA few add a third reason, quite openly: they serve so that their own boats are not left at the exposed end of the quay. And a few, when their term ends, pin their notes of the year's decisions to the harbour office door for anyone to read. They are rare, but they show that the work can be seen without harm.\nWhat the harbour does not see is how the committee decides. Its meetings are closed, its book of berths sits in a locked drawer, and owners learn the outcome, never the reasons. Three ills grow in that drawer. The choice of members is unfair, drawn from too narrow a circle; some members quietly put their own boats first; and owners who cannot see the reasons for their places come to distrust every decision, sound or not. Opening the book would go far to cure all three.\nTwo of these ills can be shown. Two owners on the waiting list once went through ten years of the notices that name each spring's committee and its moves; their count, like the harbour, is made up. Of the thirty-one members chosen in that time, twenty-six came from families who had moored in the inner basin for three generations, though such families own under a quarter of the boats. And every member who asked for a sheltered berth got one; among other owners who asked, about one in five did.\nThe committee's reply deserves a hearing. If every word of its meetings could be read on the quay, members say, they would speak less freely, and the hardest questions, such as which family must give up a berth held for decades, would be settled by nods instead of argument. Fewer owners would agree to serve, knowing that a neighbour might hold one vote against them for years. And the work would slow, since each ruling would have to be written out with the care that public reading demands.\nSome of this is fair. A member who argues that an old family should lose its berth need not see those words chalked on the harbour wall. But such fears argue for care, not for a locked drawer. Where the full book cannot be opened, the committee could at least post each spring every change of berth, with a line of reasons and the names of those who voted, keeping back only what was said in the room. That would be a start. Some secrecy the harbour may need, but only where a reason can be given for it. A closed door should be the exception, not the rule.",
+  "paragraphs": [
+    "Picture a fishing harbour, made up for this essay, with room for two hundred boats and a waiting list nearly as long. Each spring a committee of twelve owners, chosen by the rest, shares out the berths. The work is unpaid and eats many evenings. Asked why they take it on, members give two reasons: a duty to the harbour that has fed their families, and the chance to learn the whole of its business, from the tides at the outer wall to the accounts of the fuel store.",
+    "A few add a third reason, quite openly: they serve so that their own boats are not left at the exposed end of the quay. And a few, when their term ends, pin their notes of the year's decisions to the harbour office door for anyone to read. They are rare, but they show that the work can be seen without harm.",
+    "What the harbour does not see is how the committee decides. Its meetings are closed, its book of berths sits in a locked drawer, and owners learn the outcome, never the reasons. Three ills grow in that drawer. The choice of members is unfair, drawn from too narrow a circle; some members quietly put their own boats first; and owners who cannot see the reasons for their places come to distrust every decision, sound or not. Opening the book would go far to cure all three.",
+    "Two of these ills can be shown. Two owners on the waiting list once went through ten years of the notices that name each spring's committee and its moves; their count, like the harbour, is made up. Of the thirty-one members chosen in that time, twenty-six came from families who had moored in the inner basin for three generations, though such families own under a quarter of the boats. And every member who asked for a sheltered berth got one; among other owners who asked, about one in five did.",
+    "The committee's reply deserves a hearing. If every word of its meetings could be read on the quay, members say, they would speak less freely, and the hardest questions, such as which family must give up a berth held for decades, would be settled by nods instead of argument. Fewer owners would agree to serve, knowing that a neighbour might hold one vote against them for years. And the work would slow, since each ruling would have to be written out with the care that public reading demands.",
+    "Some of this is fair. A member who argues that an old family should lose its berth need not see those words chalked on the harbour wall. But such fears argue for care, not for a locked drawer. Where the full book cannot be opened, the committee could at least post each spring every change of berth, with a line of reasons and the names of those who voted, keeping back only what was said in the room. That would be a start. Some secrecy the harbour may need, but only where a reason can be given for it. A closed door should be the exception, not the rule."
+  ],
+  "word_count": 524,
+  "paragraph_count": 6,
+  "subject": "how a made-up fishing harbour shares out its moorings through an unpaid committee of boat owners, and the case for opening the committee's closed book of berths",
+  "kind_of_writing": "an opinion piece on how a made-up harbour's committee works, arguing that its closed records be opened, and weighing the committee's objections",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "sets the made-up harbour and its unpaid committee, and gives the two reasons members give for serving"
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "a third reason some give for serving, their own boats' place; and a few who post their own notes when their term ends, which shows the work can be seen"
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "names what is hidden, how the committee decides, and three ills it breeds: an unfair choice of members, members favouring their own boats, and owners' distrust; opening the book would cure them"
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "a made-up count that shows two of the ills: members drawn from a few old families, and members' own requests for sheltered berths always granted"
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "the committee's side, as three fears: less free speech in its meetings, fewer owners willing to serve, and slower work"
+    },
+    {
+      "paragraphs": [
+        6
+      ],
+      "what_it_does": "grants some of the fears, offers a lesser sharing where the full book cannot be opened, and closes: secrecy only where a reason is given, the exception and not the rule"
+    }
+  ],
+  "tone": "measured and persuasive; it grants the committee its points and still presses for change",
+  "questions": [
+    "made-2024-s2-q01-1",
+    "made-2024-s2-q02-1",
+    "made-2024-s2-q03-1",
+    "made-2024-s2-q04-1"
+  ],
+  "made": "written by AI",
+  "note": "0216",
+  "status": "draft",
+  "version": 1,
+  "created": "2026-12-18",
+  "updated": "2026-12-18"
+}

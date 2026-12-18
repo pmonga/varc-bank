@@ -1,0 +1,37 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Read the close",
+      "steps": [
+        "Read the close: secrecy should be kept only where a reason can be given, a closed door the exception and not the rule.",
+        "That is a call for openness across the committee's whole work: choose the choice that says so."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "the passage says the work is unpaid and takes many evenings, but never proposes paying members; it argues only about opening the book"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "keeping the meetings closed for free argument is the committee's case, which the author grants only in part and argues against: fears like these call for care, not a locked drawer"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "posting changes of berth and who voted is the lesser sharing offered only where the full book cannot be opened, 'a start'; the author asks for more, and would not have the book locked for good"
+    }
+  ],
+  "check": "the last paragraph grants some fears, offers a lesser sharing as a start where full opening cannot be had, and closes that secrecy should be kept only where a reason can be given, the exception and not the rule; the chosen line says just that; pay is never raised, closed meetings are the other side's view, and the book locked for good goes against the close",
+  "sure": "sure",
+  "doubt": null
+}
