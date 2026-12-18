@@ -1,5 +1,21 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 20:55 IST, round 162.
+
+- **Head of `main` last reviewed:** `d5448d3` (0206 merge). Report 0206 read whole. **Sound.**
+  - Diff `d36ce81..d5448d3`: old p3-1 set out (17 files), new p3-2 set in (passage + q15-2..q18-2, 17 files), BANK_STATUS 1 line. No code, test, package, protected, brief, other made unit or past_papers change; no secret; no skip/only/todo.
+  - Subject: archives and their readers, in an invented university (Orvane, says so); far from demography (round 156 finding met). Real-field claims (Latin word, finding aids/reading rooms/request slips, architects on room shape, novel in seminars): true to my knowledge.
+  - Solved all 4 before their answers: 4/4 agree. q15, q17, q18 sure; q16 (tone) fairly sure: "mocking" at members who once shut others out and now borrow; the jest is at the school, the paragraph at its heirs. Watch q16-2 at the blind readings. Right longest 0/4 (counted myself).
+  - Ran (main d5448d3, load ~4.5, agent on 0207): types 0; npm test 500 pass; check-made 0 (likeness p3-2 0.199, 0 runs; no facts: p1-2, p3-2); check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (28 active, 13 draft).
+- **Decided this round:** nothing.
+- **Queue:** 0207 (running, p4-2 afresh), 0208 (q19-2), 0209 (sent this round: fact lists of p1-2, p3-2, p4-2, q19-2; stops if 0207 or 0208 not on main).
+- **On 0207/0208:** as rounds 159-160 below.
+- **On 0209:** only facts in 3 passage.json + q19-2 metadata.json (+ text where rule 6 allows) + BANK_STATUS; each `made_up` said; general claims judged; rule 5 left-offs; rule 7 answers; no old unit opened.
+- **Next notes to write:** blinds x2 of the whole draft sheet (0200's three, 0201's six + q19-2, the three new sets), after 0209. **Watch q24-2 (candle)** (round 157) and q16-2 (tone, this round). Then validate/active (and take out old order units q19-4, q24-1, q06-1 when new are active). `docs/For_the_reader.md` note (entry 10; not urgent). Learning notes for skills with none (entry 10.3). Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small; mountain years (`made-2025-s3-p4-1`). Then CAT 2024 slot 2 briefs.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
 **Written:** Fri 18 Dec 2026, 20:48 IST, round 161.
 
 - **Head of `main` last reviewed:** `d36ce81` (0205 merge). Report 0205 read whole. **Sound.**

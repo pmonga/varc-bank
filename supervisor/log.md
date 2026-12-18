@@ -1757,3 +1757,12 @@ One short entry for each round, newest last.
 - Ran on d36ce81: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0 files (28 active, 13 draft).
 - Decided nothing. for-owner: nothing new. No note sent: the fact list note waits for 0206-0208 to merge, one note for all four units.
 - Queue: 0206 (running), 0207, 0208.
+
+## Round 162 — Fri 18 Dec 2026, 20:53–20:55 IST
+
+- New: report 0206 (read whole). No new owner entry. Agent on 0207.
+- **Merge reviewed: `d5448d3` (0206). Sound.** Old p3-1 set out, new p3-2 set in, BANK_STATUS line; nothing else touched; no secret; no skip/only/todo.
+- Read p3-2 whole: archives in an invented university, far from the parent's world; real-field claims true to my knowledge. Solved all 4 first (rule mine: the whole set): 4/4 agree; q16-2 (tone) only fairly sure, watched at the blind readings. Right longest 0/4.
+- Ran on d5448d3: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 0 files (28 active, 13 draft).
+- Decided nothing. for-owner: nothing new.
+- Sent 0209 (fact lists of p1-2, p3-2, p4-2, q19-2; stops if 0207 or 0208 not on main). Queue: 0207 (running), 0208, 0209.
