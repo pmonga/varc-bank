@@ -1176,3 +1176,14 @@ One short entry for each round, newest last.
 - Decided, the owner's to overrule: a wrong choice may not suppose a finding against a known fact of the world, even with no named event (0121's ask, q22-1 choice 4).
 - for-owner: Taken in 11:53; Decided 11:53.
 - Queue: 0123 (running), 0124.
+
+## Round 105, Fri 18 Dec 2026, 11:59–12:04 IST
+
+- New: 0122's and 0123's reports (read whole); 0123 merged `9cb6e9b`. No new owner entry. Agent on 0124; nothing else queued.
+- **Sent 0125 first** (made units "validated" only by a rule the check tests; tests first; stops if 0124 is not on main) **and 0126** (fact lists of the two sets made again by 0124).
+- **Reviewed `8d007e3..9cb6e9b` (0123). Sound.** blind-6.json alone first, then compare-6.json, readers-5-6.json, BANK_STATUS 1 line (counts only). readers.json and readers-3-4.json unchanged. Nothing protected; no code, test, package, made or past_papers change. No answer in commits or BANK_STATUS.
+- By code: readers-5-6 matches both blind files item by item; 24 items, 22 agree and sure, 0 part, 2 not sure (q13-1 one reader; s2-q01-3 both).
+- Ran in my copy (main `9cb6e9b`, load ~0.7): types 0; npm test 445 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- Decided, the owner's to overrule: a made unit is "validated" only when its fact list holds no doubted claim, each question has at least two blind readings, all agreeing and sure, and my read; a set whole or not at all.
+- for-owner: Taken in 12:02; Decided 12:02.
+- Queue: 0124 (running), 0125, 0126.

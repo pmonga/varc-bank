@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 12:03 IST, round 105.
+
+- **Head of `main` last reviewed:** `9cb6e9b` (0123). **Sound.** 0122 report read whole too.
+  - Diff from `8d007e3`: blind-6.json (own commit `ccd5566`, alone, first), compare-6.json, readers-5-6.json, BANK_STATUS 1 line (counts only, no answer). readers.json, readers-3-4.json unchanged. No package, protected, code, test, made, past_papers change.
+  - By code (~inline python): readers-5-6 totals 24 / 22 agree+sure / 0 part / 2 not sure; blind-5 and blind-6 files match it item by item. Not sure: q13-1 (blind 5 only), s2-q01-3 (both).
+  - Ran (main 9cb6e9b, load ~0.7, agent on 0124): types 0; npm test 445 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Queue:** 0124 (running since ~11:56 IST), 0125 (validation by rule, sent), 0126 (fact lists of p2-2, p4-2, sent). Agent not idle.
+- **On 0124:** as round 104 below.
+- **On 0125:** stops if 0124 not on main. Tests first (a-g), check-made rule 8 changed: validated only if fact list has no doubted kept/make-again claim, >=2 blinds per question, all agree + sure, read from blind files (edited compare fails), set whole; active still fails. Expect validated: set p1-3 (q02-05-3), q11-4, q16-3, q18-2, q19-4. Draft: p3-1, s2-p1-3, p2-2, p4-2. Review entry by "supervisor" (may add to allowed values). RULES.md line 74 replaced; For_the_reader 1 line. Check: no made text/answer/facts changed (diff by code: only status, version, updated, review); test count up; no loosened test.
+- **On 0126:** stops if 0124 not on main; fresh session, -1 sets and history not opened; choices judged by round-104 ruling; only facts (+ allowed text) and BANK_STATUS. Read every not-true claim and a sample myself.
+- **Decided this round (the owner's to overrule):** the rule for "validated" on a made unit (above). for-owner Decided 12:02.
+- **Next notes to write:** blind 7, 8 (whole sheet) after 0126. Then make again q13 of p3-1 (as p3-2) and q01 of s2-p1-3 (as s2-p1-4): only the question with the not-sure, its rival choice made plainly wrong; then their facts + 2 blinds (can ride in blind 7/8 if made first: consider sending the make-again before blind 7). Then the small gap-longest mend. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
+- **Findings, person list, open with owner:** as round 93 below (unchanged).
+
+## Earlier rounds
+
+- **Round 104:**
+
 **Written:** Fri 18 Dec 2026, 11:55 IST, round 104.
 
 - **Head of `main` last reviewed:** `8d007e3` (0122; 0121 `00cb97c` too). **Sound.**
@@ -14,7 +32,6 @@
 - **Next notes to write:** validation (above) after 0123's read. Then fact list of p2-2, p4-2 (after 0124), then blind 7, 8 of them (whole sheet). Then the small gap-longest mend. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
 - **Findings, person list, open with owner:** as round 93 below (unchanged).
 
-## Earlier rounds
 
 - **Round 103:**
 

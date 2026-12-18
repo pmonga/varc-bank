@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 12:02 IST. A sixth blind reading of the whole made sheet (0123). Checked: sound.** All checks pass (445 tests).
+  - Readings 5 and 6 side by side: 24 questions, none where a reading differs from our answer. 22 of 24 agree with both readers sure.
+  - 2 "not sure": one question of the welded-sculpture set (one reader of two), and the first question of the ghost-plant set (both readers). I had flagged the second myself (round 102). Both sets stay draft; their doubtful question will be made again.
+  - **0125 sent:** a made unit may be "validated" only by a rule the check tests: fact list with no doubted claim, at least two blind readings, every one agreeing and sure. I expect 5 units to pass (1 set of 4 questions, 4 standalone). "Validated" is still never shown to a student; "active" needs your word.
+  - **0126 sent:** fact lists of the two sets being made again now (0124, running).
+
 - **18 Dec 2026, 11:53 IST. Fact lists of the eight new made units (0121) and a fifth blind reading of the whole made sheet (0122). Checked: sound.** All checks pass (445 tests).
   - 93 claims of the real world: 91 true, 1 not sure, 1 false. Both doubtful ones sit in a wrong choice, one in the school-year set, one in the solar-storm set. I read 10 other claims myself (every ninth): all true.
   - Blind reading 5: 24 of 24 agree with our answers; 2 "not sure".
@@ -421,6 +427,9 @@ Nothing.
 Also open, asked by the planning chat: whether past VARC questions are held for a section of their own.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 12:02 IST. When a made unit may be "validated".** A fact list with no doubted claim left; at least two blind readings of each question; every reading agrees with our answer and is "sure"; my own blind read. A set goes whole or not at all. The check tests it, so it cannot be set by hand.
+  - Why: the design says "validated" needs the checks, the blind answer and my read, but gave no rule a check can test. One "not sure" keeps a question draft, as with past papers.
 
 - **18 Dec 2026, 11:53 IST. A wrong choice may not suppose a finding against a known fact of the world, even if it names no real event.** Example: a made-up survey that finds big solar flares spread evenly over the years, when they follow the sun's 11-year cycle. Such a choice is replaced. A wrong choice may still turn round what the passage itself says.
   - Why: a student may remember the false version. Widens the 11:27 rule below from named events to known facts.
