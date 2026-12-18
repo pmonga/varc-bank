@@ -28,7 +28,9 @@
  *   6. the right choice is the longest (by words; a tie counts) in more than one question of a made passage, or in more than one of the
  *      standing-alone questions with choices;
  *   7. the place of the right choice (and of each wrong one) is not what made.ts gives; the answer is not a choice, a full order of the
- *      labels, or one label, by the form;
+ *      labels, or one label, by the form; (note 0100) a typed question's solution.json has no right_order, the whole right order of its
+ *      labels beside the answer (for an order, every label; for the odd sentence, the four kept sentences' labels in their order, not the
+ *      odd one), or any label of it is not the one made.ts gives for that place, or (an order) it is not the answer read out;
  *   8. a status is not "draft", or made is not "written by AI";
  *   9. a skill or knowledge id is not on study/skills.md or study/knowledge.md;
  *  10. any string of a made file holds eight words in a row of a passage or question of the bank (past_papers/read), of a learning note
@@ -322,6 +324,7 @@ function checkQuestion(root: string, id: string, listed: Set<string>, lists: { s
   } else {
     if (String(s.answer) !== orderAnswer(id, ids.length)) problems.push(`${at}: the order's labels are not the ones made.ts gives`);
   }
+  if (q.answer_form === "typed" && ids.length >= 2 && ids.length <= 9) problems.push(...rightOrderProblems(at, id, s, ids.length, parent.m?.kind === "odd-one-out"));
   const labels = (Array.isArray(q.sentences) ? q.sentences : []).map((x: any) => x?.number);
   if (q.answer_form === "typed" && JSON.stringify(labels) !== JSON.stringify(labels.map((_: unknown, i: number) => i + 1))) problems.push(`${at}: its sentences are not labelled 1 to n in a row`);
 
@@ -344,6 +347,22 @@ function checkQuestion(root: string, id: string, listed: Set<string>, lists: { s
   if (runs) problems.push(`${at}: holds eight words in a row of a past passage or question, a learning note or a kept key page (${runs} runs)`);
 
   return { problems, rec, parent, rightLongest: q.answer_form === "choice" && longestIsRight(q, s.answer), close };
+}
+
+/** A typed question's whole right order (rule 7, note 0100): every label, against the places made.ts gives; by numbers only. */
+export function rightOrderProblems(at: string, id: string, s: any, n: number, odd: boolean): string[] {
+  const out: string[] = [];
+  const ro = s?.right_order;
+  if (!Array.isArray(ro)) return [`${at}: solution.json has no right_order, the whole right order of its labels`];
+  const k = odd ? n - 1 : n, places = placesOf(id, n);
+  if (ro.length !== k) out.push(`${at}: its right_order holds ${ro.length} label(s), not ${k}`);
+  ro.forEach((x: unknown, i: number) => {
+    if (i < k && String(x) !== String(places[i])) out.push(`${at}: label ${i + 1} of its right_order is not the one made.ts gives`);
+  });
+  if (new Set(ro.map(String)).size !== ro.length) out.push(`${at}: its right_order holds a label twice`);
+  if (odd && ro.map(String).includes(String(s?.answer))) out.push(`${at}: its right_order holds the odd sentence`);
+  if (!odd && ro.map(String).join("") !== String(s?.answer)) out.push(`${at}: its right_order is not its answer read out`);
+  return out;
 }
 
 /** The faults of rule 11, by numbers only. */
