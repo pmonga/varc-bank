@@ -21,5 +21,67 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0178",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "Knitters learn from other knitters and take from their work.",
+        "mark": "true",
+        "why": "Knitting is taught hand to hand and from patterns others wrote; no knitter starts from nothing. 'Every' fits so broad a claim.",
+        "done": "kept"
+      },
+      {
+        "claim": "Knitters often work from another's pattern, change a stitch or a colour, and name the designer.",
+        "mark": "true",
+        "why": "Making a pattern with changes and crediting its designer is a common, well known practice among knitters.",
+        "done": "kept"
+      },
+      {
+        "claim": "Borrowing passed on over many years gives a region's knitting a character of its own, beyond what one designer could give.",
+        "mark": "true",
+        "why": "Regional knitting traditions grew from shared, handed-down practice, not from one maker; the standard account of folk crafts.",
+        "done": "kept"
+      },
+      {
+        "claim": "The line between fair borrowing of a pattern and copying it is thin.",
+        "mark": "true",
+        "why": "How much change makes a pattern one's own is a known, disputed question among makers; so the line is hard to draw. Choice 2's 'always easy to tell' turns this round and is wrong for that very reason, so it is not listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "Patterns are copied and sold unchanged under a new name, without the designer's leave, and this is taken as a wrong.",
+        "mark": "true",
+        "why": "Pattern piracy is a known problem for pattern designers, and selling another's written pattern unchanged without leave is treated as copying another's work.",
+        "done": "kept"
+      },
+      {
+        "claim": "Designers whose patterns are sold by others have less reason to publish them.",
+        "mark": "true",
+        "why": "Lost sales and lost credit lower the return on publishing; a plain claim of how such reasons work, given here as the writer's argued harm.",
+        "done": "kept"
+      },
+      {
+        "claim": "Where copying spreads, the patterns still offered become more guarded and costlier, and beginners have fewer free ones to learn from.",
+        "mark": "true",
+        "why": "Given as the writer's argued harm, a tendency, not a measured finding; as such it is fair: designers answer copying by locking patterns up and charging, and free patterns grow fewer.",
+        "done": "kept"
+      },
+      {
+        "claim": "Sharing between strangers rests on trust.",
+        "mark": "true",
+        "why": "A plain and widely held claim of how exchange among people who do not know each other works.",
+        "done": "kept"
+      },
+      {
+        "claim": "Taking work without leave teaches the wider public that careful work is free for the taking, and so wears away that trust.",
+        "mark": "true",
+        "why": "Given as the writer's chief view and argument, not as a finding; judged as a view, it is a fair one and states nothing false of the world. Choice 4 says the same in short.",
+        "done": "kept"
+      }
+    ]
+  }
 }
