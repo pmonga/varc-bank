@@ -1,0 +1,55 @@
+{
+  "id": "made-2025-s2-p4-1",
+  "family": "2025-s2-p4",
+  "source": "our own writing",
+  "text": "Night has long been divided among the sciences. Astronomy explains it as the turning of the earth away from the sun; the study of sleep follows the clock within the body that the daily round of light and darkness keeps in time; the ecology of light counts the creatures, from moths to migrating birds, that artificial brightness leads astray. Each of these accounts is indispensable, and this handbook draws on all of them. Taken alone, however, they encourage a view it sets out to correct: that night is nothing more than a physical interval, the hours during which one half of the planet faces away from its star. Night is that, but it has never been only that.\nWhat instruments record is a measured night: so many hours of darkness, so much light falling on a given patch of ground. What the humanities supply is the night as it has been lived, and this is no less real. The dread of a traveller on an unlit road, the ease of a household gathered round a single flame, the long wakefulness of the sick: these were facts of experience as surely as the darkness was a fact of physics. They survive chiefly in written accounts, in diaries, letters, sermons and poems, and it is by reading these that we learn how people have felt about the dark. In such writing memory and imagination are preserved, and a vanished past lives on. To set this felt night beside the measured one is not to put it in the measured one's place; it completes the record rather than replacing it.\nThe method of this handbook follows from that conviction. The joining of the history of the night to the sciences of darkness yields a knowledge that serves a fuller understanding of what night has meant in human life. Such joining is no courtesy exchanged between departments, for neither partner can reach that knowledge alone. Geography and law appear in these pages only occasionally; our concern is the meeting of history and science, and neither is asked to defer to the other. The measurements keep the history honest, and the history keeps the measurements humane.\nThat the humanities can reach across several sciences at once is best shown by an example. Consider a winter night in a harbour town before its streets were lit: the cold rising off the water, the smell of tar and woodsmoke, the clatter of a late cart, stars crowding the sky, a lantern swinging at the quay. The fisherman reads that night for tomorrow's weather, the watchman for the footsteps of thieves, the child in the attic for shapes in the dark, and the sick woman for the slow hours until dawn. One night is four different nights, and an account of it touches at once on the study of weather, of the senses and of sleep. Moreover, the night itself has not stood still: since streets were first lit, the darkness such people knew has retreated from most towns, and much of what they recorded can now be met only in their words.",
+  "paragraphs": [
+    "Night has long been divided among the sciences. Astronomy explains it as the turning of the earth away from the sun; the study of sleep follows the clock within the body that the daily round of light and darkness keeps in time; the ecology of light counts the creatures, from moths to migrating birds, that artificial brightness leads astray. Each of these accounts is indispensable, and this handbook draws on all of them. Taken alone, however, they encourage a view it sets out to correct: that night is nothing more than a physical interval, the hours during which one half of the planet faces away from its star. Night is that, but it has never been only that.",
+    "What instruments record is a measured night: so many hours of darkness, so much light falling on a given patch of ground. What the humanities supply is the night as it has been lived, and this is no less real. The dread of a traveller on an unlit road, the ease of a household gathered round a single flame, the long wakefulness of the sick: these were facts of experience as surely as the darkness was a fact of physics. They survive chiefly in written accounts, in diaries, letters, sermons and poems, and it is by reading these that we learn how people have felt about the dark. In such writing memory and imagination are preserved, and a vanished past lives on. To set this felt night beside the measured one is not to put it in the measured one's place; it completes the record rather than replacing it.",
+    "The method of this handbook follows from that conviction. The joining of the history of the night to the sciences of darkness yields a knowledge that serves a fuller understanding of what night has meant in human life. Such joining is no courtesy exchanged between departments, for neither partner can reach that knowledge alone. Geography and law appear in these pages only occasionally; our concern is the meeting of history and science, and neither is asked to defer to the other. The measurements keep the history honest, and the history keeps the measurements humane.",
+    "That the humanities can reach across several sciences at once is best shown by an example. Consider a winter night in a harbour town before its streets were lit: the cold rising off the water, the smell of tar and woodsmoke, the clatter of a late cart, stars crowding the sky, a lantern swinging at the quay. The fisherman reads that night for tomorrow's weather, the watchman for the footsteps of thieves, the child in the attic for shapes in the dark, and the sick woman for the slow hours until dawn. One night is four different nights, and an account of it touches at once on the study of weather, of the senses and of sleep. Moreover, the night itself has not stood still: since streets were first lit, the darkness such people knew has retreated from most towns, and much of what they recorded can now be met only in their words."
+  ],
+  "word_count": 515,
+  "paragraph_count": 4,
+  "subject": "the night, as the sciences measure it and as people have lived it, in the opening of a made-up handbook that joins its history to the sciences of darkness",
+  "kind_of_writing": "the opening of a scholarly reference work (a handbook of the night) that argues for its own approach: joining a branch of the humanities, the history of the night, to the sciences that study the same thing",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "names the sciences that each take a part of the night, grants that each is needed, and sets out the view the handbook rejects: that night is no more than a physical interval"
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "sets the felt night beside the measured one: as real, kept in written accounts, completing the record and not replacing it"
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "the method that follows: joining history to the sciences for a fuller understanding; two fields named in passing; neither side ranked above the other"
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "a supposed harbour town before lit streets shows the humanities reaching across several sciences, one night met four ways; an added point that the night itself has changed"
+    }
+  ],
+  "tone": "earnest, persuasive, academic",
+  "questions": [
+    "made-2025-s2-q18-1",
+    "made-2025-s2-q19-1",
+    "made-2025-s2-q20-1",
+    "made-2025-s2-q21-1"
+  ],
+  "made": "written by AI",
+  "note": "0140",
+  "status": "draft",
+  "version": 1,
+  "created": "2026-12-18",
+  "updated": "2026-12-18"
+}

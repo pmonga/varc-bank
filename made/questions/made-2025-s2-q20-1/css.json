@@ -1,0 +1,43 @@
+{
+  "asks": "what the example of the harbour town in the last paragraph is used to show",
+  "kind": "purpose-of-part",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4
+    ],
+    "in_our_words": "the example lists the sounds, smells and sights of one winter night and four people who read it differently; an added point follows with an adding word; the third paragraph names two fields in passing and ranks no side"
+  },
+  "entry_point": "the example's four people, and the 'Moreover' after it",
+  "ways": [
+    "Read the example, not its neighbours"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "the passage argues for the humanities, so it can seem to put history first",
+      "parent_choice": "1",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "geography is named in the passage, and mapping darkness sounds like a fair use of it",
+      "parent_choice": "3",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "the passage says it, in the very next sentence",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "the last paragraph, and the third for the fields named",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near: it is the passage's own point, one sentence on"
+    }
+  }
+}

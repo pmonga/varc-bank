@@ -1,0 +1,40 @@
+{
+  "answer": "4132",
+  "right_order": [
+    4,
+    1,
+    3,
+    2
+  ],
+  "ways": [
+    {
+      "name": "Opener, pointer, process, kinds",
+      "steps": [
+        "The opener is the one with no pointer back.",
+        "The sentence whose pointer names the sand follows it.",
+        "The list's pointer needs the kinds left behind, so the process comes just before the list.",
+        "The claim of a slow hidden cause leads into the process; read off the order."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4312",
+      "why_wrong": "the process sentence opens 'That process' with no process yet named; the claim of a slow cause then comes after the cause is told, splits the process from the list, and 'Those kinds' lands on the sand sentence, which names no kinds"
+    },
+    {
+      "choice": "4321",
+      "why_wrong": "the process and the list stay together, but 'That process' still has no process before it, and the sentence that brings in the slow process as news comes last, after the process is told, with 'That sand' far from the beach it points to"
+    }
+  ],
+  "check": "only the beach sentence has no pointer back, so it opens; 'That sand' needs the sandy beach; 'That process' needs the process just named; 'Those kinds' needs the grains of many kinds just named. So beach, sand, process, kinds. Of the 24 orders every other one breaks a pointer: any that opens on another sentence leaves its 'That' or 'Those' with nothing before it; with the beach first, putting the process before the sand sentence leaves 'That process' with nothing before it, and putting the list straight after the sand sentence leaves 'Those kinds' with nothing before it",
+  "sure": "sure",
+  "doubt": null
+}

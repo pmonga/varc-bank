@@ -1,0 +1,42 @@
+{
+  "asks": "the summary that best keeps the essence of a short paragraph",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "a made-up country whose everyday handwriting has grown varied and rich, two findings, a concession, and a close that the scribes' old view is wrong in two halves"
+  },
+  "entry_point": "the closer's 'on both counts'",
+  "ways": [
+    "The finding, and both halves of the view it overturns"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "it is the paragraph's own first finding, stated firmly",
+      "parent_choice": "1",
+      "fault": "too strong"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it keeps the turn against the scribes and sounds like the paragraph's close",
+      "parent_choice": "2",
+      "fault": "half right"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "it reads as one neat claim made of the paragraph's own findings",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: it keeps the clash with the old view"
+    }
+  }
+}
