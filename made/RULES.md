@@ -7,7 +7,8 @@ The notes themselves are not in this repo. Lines from a note are taken from what
 ## What is made, and from what
 
 - A made unit is a made passage with its four questions, or one made question that stands alone. (note 0095)
-- A parent is a past unit that is `"validated"`, not on `checks/for-a-person.json`, and not re-solved after its key was read. A parent that stands alone was solved `"sure"`. A parent passage has four questions, each such a parent, and the made set has four questions, one made from each. (note 0095; `check-made.ts` 2)
+- A parent is a past unit that is `"validated"`, not on `checks/for-a-person.json`, and not re-solved after its key was read, sure or not sure. A parent passage has four questions, each such a parent, and the made set has four questions, one made from each. (note 0095; the planning chat, 18 Dec 2026, 4:01 pm, note 0165; `check-made.ts` 2)
+- A brief of a standing-alone parent solved "not sure" says what made it close, in a field `parent_close`: in our own general words, the two choices a careful reader could part on, by their role, and why. The made unit must not be close in the same way: its two blind readings must both be sure, as for every unit. (the planning chat, 18 Dec 2026, 4:01 pm, note 0165; `check-made.ts` 12, 8)
 - Up to five made units from one past unit. A parent and all made from it are one family, named in each record. (design copy)
 - Ids: `made-<parent id>-<n>`. A unit made again takes the next `<n>`; the old one is taken out first, and git keeps it. (notes 0095, 0100, 0108)
 
