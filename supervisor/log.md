@@ -1098,3 +1098,15 @@ One short entry for each round, newest last.
 - **Sent 0118** (the 3 reading sets of slot 1, p2-p4, made from briefs, blind; ids -1).
 - for-owner: Taken in 10:58; Decided 10:58.
 - Queue: 0114 (running), 0115, 0116, 0117, 0118.
+
+## Round 98 — Fri 18 Dec 2026, 10:55–11:07 IST
+
+- New: the reports on 0114 (merged `4b4b32c`) and 0115 (merged `b42bcb5`). Read whole. No new owner entry. Agent on 0116 since 10:54 IST; 0117, 0118 queued.
+- **Merges reviewed: `4b4b32c` (0114), `b42bcb5` (0115). Sound.** 0114: blind file committed alone first; compare; note status line only. Its answers 2,4,1,3, sure, equal mine. Its slip (saw BANK_STATUS counts past 0111) gave no answer: accepted. 0115: 0111's branch merged as is; check-made rule 13 diff read whole (sound); 18 tests added, 1 message mended, none loosened, no skip/only/todo; no unit text changed (checked by code, `~/scratch-varc/r98/nofacts.py`). No package, protected, fetch, config or past_papers change.
+- Facts read myself: every doubted claim of the 6 units, and every 2nd true claim of the two sets. Marks right (e.g. the plant's partner fungi are tree root fungi, not rotters).
+- Ran in my copy (main `b42bcb5`, load ~5): types 0; npm test 445 pass; check-made 0 (prints 5 units to make again); check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- 0115's asks answered: guard pass right; "kept hidden" as its own claim right; "brain stops listening" listed rightly (doubtful).
+- Decided, the owner's to overrule: a unit made again may keep its subject (new id, new fact list, two new blinds); a wrong choice whose false claim is the reason it is wrong, the passage saying the truth, is allowed and not listed.
+- **Sent 0119** (the two made sets made again as `-3`; RULES.md 3 lines).
+- for-owner: Taken in 11:05; Decided 11:05 (two entries).
+- Queue: 0116 (running), 0117, 0118, 0119.

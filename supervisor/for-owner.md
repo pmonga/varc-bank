@@ -8,6 +8,14 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 11:05 IST. The `S-word-in-context` note passed its blind reading (0114), and the fact lists are merged (0115). Both checked. The two made reading sets go to be made again (0119).** All checks pass (445 tests, up 18).
+  - 0114: a fresh session answered all 4 items from the sheet alone: 4 of 4 agree, all sure. I had the same 4 answers. The note is "validated" for now; 0116 (running) remakes its try on a new subject and sets it back to "draft"; 0117 reads it blind again.
+  - 0115: 76 claims over the 6 made units: 62 true, 11 not sure, 3 false. The 3 false ones are all in wrong choices. No text changed (checked by code). The check fails any doubted claim in a "validated" unit, and marks a draft one "make again".
+  - I read every doubted claim and half the true ones of the two sets myself: the marks are right. Example: set 2 calls the plant's fungi "rotters", but its partners are root fungi of trees.
+  - 5 units to be made again; only `made-2025-s1-q18-2` stands.
+  - **0119 sent:** the two reading sets made again, with new ids. Each may keep its subject (you liked set 1's passage), but nothing it says may be in doubt. Then each set gets a new fact list and two new blind readings. The 3 standalone questions follow in a later note.
+  - Queue: 0116 (running), 0117, 0118, 0119.
+
 - **18 Dec 2026, 10:58 IST. Briefs for 5 of the 7 remaining units of 2025 slot 1 are in (note 0113, merged and checked). The 3 reading sets go to the maker next (0118).** All checks pass (427 tests).
   - Briefs: passages 2, 3, 4 and the standalone questions q10 and q17. They describe the logic in general words, with no subject. The brief check passes on all 11 briefs.
   - Not written: q01 and q24. Both are on the list for a person, so the check refuses a brief of either.
@@ -389,6 +397,12 @@ Nothing.
 Also open, asked by the planning chat: whether past VARC questions are held for a section of their own.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 11:05 IST. A unit "made again" may keep its subject.** It still gets a new id, a new fact list and two new blind readings. What carried a doubted fact is left out, or says less.
+  - Why: set 1's passage was sound and at CAT's weight. Only a sentence and a wrong choice held doubtful facts. Everything is read again anyway.
+
+- **18 Dec 2026, 11:05 IST. A wrong choice may state a false fact when that falseness is exactly why it is wrong, and the passage states the true one.** Such a fact is not put on the fact list. Any other false or doubtful fact in a choice is listed and made again.
+  - Why: "it says the opposite of the passage" is a standard CAT trap. The student sees the true fact in the passage itself.
 
 - **18 Dec 2026, 10:58 IST. A past question gets no made twin if its own answer is in doubt.** That means: on the list for a person, re-solved after its key, or (for a standalone question) solved "not sure". The check stays as strict as it is.
   - Why: a made question copies its parent's logic. A parent that two readers might answer differently is a weak model.

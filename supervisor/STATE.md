@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 11:06 IST, round 98.
+
+- **Head of `main` last reviewed:** `b42bcb5` (0115). **Sound.** Also `4b4b32c` (0114). Sound.
+  - Diff from `ab1cc59`: blind file (`e0946ba`, alone, first), compare.json, note status line only; 0111 branch merged as is + check-made rule 13 "make again" (read whole: sound) + 18 tests (11 of 0111, 7 of 0115; 1 mended message) + facts of 6 units + RULES.md + reader line + BANK_STATUS. No package, protected, scripts/pastpapers, config, past_papers change; no skip/only/todo.
+  - 6 units equal to ab1cc59 with `facts` removed (~/scratch-varc/r98/nofacts.py): all same.
+  - Blind 0114: 2,4,1,3 sure = my answers. Facts read: all doubted + every 2nd true of p1-2, s2-p1-2: marks right.
+  - Ran (main b42bcb5, load ~5): types 0; npm test 445 pass; check-made 0 (prints 5 make again); check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Decided, the owner's to overrule:** a unit made again may keep its subject (new id, new facts, two new blinds); a wrong choice whose false claim is the reason it is wrong (passage says the truth) is allowed and not listed. 0115's guard pass was right (my guard words too wide). for-owner Decided 11:05.
+- **Queue:** 0116 (running since 10:54 IST), 0117, 0118, 0119. Agent not idle.
+- **On 0119:** two -2 sets out in own commit first; -3 sets (s1-p1-3 q02-q05-3; s2-p1-3 q01-q04-3); each doubted claim's fate listed; "rotters" gone or said right; set 1 q4 long odd wrong choice fixed; RULES.md 3 lines only; no facts yet; right longest <=1 per set; check-made 0 and no -3 in make-again list; checks/made unchanged; answer the 8 blind myself first from made-blind sheet.
+- **On 0116 / 0117 / 0118:** as round 97 below (0116: only the try changed, status draft; 0117: blind first alone, whole sheet).
+- **Next notes to write:** 0120 the three standalones made again (q11-4, q16-3, q19-4; new subjects; take out old units first; standalone wrong choices plain; every gap/order tried as 0108). Then fact lists (fresh session) of 0118's 3 sets + 0119's 2 sets + 0120's 3; then blind A, blind B (whole sheet). Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
+- **Findings, person list, open with owner:** as round 93 below (unchanged).
+
+## Earlier rounds
+
+- **Round 97:**
+
 **Written:** Fri 18 Dec 2026, 10:58 IST, round 97.
 
 - **Head of `main` last reviewed:** `ab1cc59` (0113). **Sound.**
@@ -14,8 +32,6 @@
 - **On 0114 / 0115 / 0116 / 0117:** as round 96 below.
 - **Next notes to write:** after 0118: fact lists of the 3 (fresh session); then blind A, blind B (whole sheet); then the remakes (made-2025-s1-p1-2, s2-p1-2, q11-3, q19-3, q16-2, whatever 0115 lists). Then slot 2 briefs: p1, p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
 - **Findings, person list, open with owner:** as round 93 below (unchanged). Read made facts harder (round 95). Search subjects against past standalones too (round 96).
-
-## Earlier rounds
 
 - **Round 96:**
 
