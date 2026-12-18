@@ -1,0 +1,38 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Turn the stem, then find the benefit with no line",
+      "steps": [
+        "Turn the stem: three choices are benefits the passage claims for opening the book; look for the one it never claims.",
+        "Go to the third paragraph, which names three ills that opening would cure, and to the fourth, which gives a count for two of them.",
+        "Pick the gain that stands on no line: how well suited members are to the work."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "the third paragraph says some members look after their own boats first, and the fourth shows every member's request for a sheltered berth granted; opening the book is to cure this, so it is a claimed benefit"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the passage calls the choice of members unfair, from too narrow a circle, and shows twenty-six of thirty-one from families of three generations in the inner basin; the choice gives this ill another label, oldest families, but it is one the passage says opening would cure"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "it packs the three ills of the third paragraph into one line: an unfair choice of members (fairer), members favouring their own boats (more honest), and owners' distrust (better trusted); the passage says opening would go far to cure all three"
+    }
+  ],
+  "check": "the third paragraph's three ills are an unfair choice of members, members favouring their own boats, and owners' distrust; three choices match them, one each or all together; the passage speaks of the choice of members only as unfair, never of how well suited they are to the work, so that choice is the one benefit it does not claim",
+  "sure": "sure",
+  "doubt": null
+}

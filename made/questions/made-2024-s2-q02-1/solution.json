@@ -1,0 +1,38 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Count the reasons the passage gives",
+      "steps": [
+        "Turn the stem: look for the reason for serving that the passage does not give.",
+        "The first paragraph gives two reasons, a duty to the harbour and the chance to learn its business; two choices match them.",
+        "Of the two left, one is the third reason the second paragraph gives, in so many words, for serving; the other, standing and influence, is spoken of nowhere: choose it."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "it is the first of the two reasons the first paragraph gives: a duty to the harbour that has fed their families"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the second paragraph gives it as a third reason for serving, in so many words: some serve so that their own boats will not be left at the exposed end of the quay"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "it is the second of the two reasons the first paragraph gives: the chance to learn the whole of the harbour's business, from the tides to the accounts"
+    }
+  ],
+  "check": "the passage gives three reasons for serving: a duty to the harbour and the chance to learn its business (first paragraph), and keeping one's own boat from the exposed end of the quay (second paragraph); no line speaks of standing or influence among the owners, so that choice is the one not given",
+  "sure": "sure",
+  "doubt": null
+}

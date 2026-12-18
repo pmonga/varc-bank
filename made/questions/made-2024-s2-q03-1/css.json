@@ -1,0 +1,42 @@
+{
+  "asks": "which proposal the author would most likely back, by inference from the passage",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      6
+    ],
+    "in_our_words": "the close: some secrecy may be needed, but only where a reason can be given; a closed door should be the exception, not the rule"
+  },
+  "entry_point": "the last two sentences of the passage",
+  "ways": [
+    "Read the close"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "it is a sensible-sounding reform, built on a fact the passage states",
+      "parent_choice": "1",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "the author grants that some of the committee's fears are fair and that some secrecy may be needed",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it is the author's own proposal in the last paragraph",
+      "parent_choice": "3",
+      "fault": "half right"
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

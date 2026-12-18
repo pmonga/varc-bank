@@ -1,0 +1,43 @@
+{
+  "asks": "the one benefit of opening the committee's book that the passage does not put forward",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4
+    ],
+    "in_our_words": "opening the book is to cure three ills: an unfair, narrow choice of members, members putting their own boats first, and owners' distrust; the count shows the first two; nothing is said of members' fitness for the work"
+  },
+  "entry_point": "the line that names three ills, and the line after it that opening would cure all three",
+  "ways": [
+    "Turn the stem, then find the benefit with no line"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "a reader who loses the turn of the stem sees a benefit the passage plainly claims and takes it",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the words oldest families are not the passage's, so the benefit looks missing",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "three gains in one broad line sound like more than the passage claims",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

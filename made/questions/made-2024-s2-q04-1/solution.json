@@ -1,0 +1,38 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "Turn the stem, then list the three fears",
+      "steps": [
+        "Turn the stem: three choices are fears the committee names; look for the one that is not.",
+        "The fifth paragraph gives three fears: members would speak less freely, fewer owners would agree to serve, and the work would go more slowly.",
+        "One choice says opening would shield members from blame, a gain and the reverse of the committee's fear of a neighbour's grudge: choose it."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "it is the second fear, in other words: fewer owners would agree to serve, a seat at the table being a place on the committee"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "it is the first fear: members would speak less freely and hard questions would be settled by nods instead of argument; the praise of free speech only dresses it"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "it is the third fear, the last of the paragraph: the work would go more slowly, since each ruling would have to be written out with care"
+    }
+  ],
+  "check": "the fifth paragraph gives three fears, less free speech, fewer willing to serve, and slower work; three choices match them; the fourth is no fear but a gain, the reverse of the committee's fear that a neighbour would hold a vote against a member for years",
+  "sure": "sure",
+  "doubt": null
+}

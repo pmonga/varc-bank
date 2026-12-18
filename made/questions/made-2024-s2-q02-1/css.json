@@ -1,0 +1,43 @@
+{
+  "asks": "the one reason for serving on the committee that the passage does not give",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "members give two reasons, a duty to the harbour and the chance to learn its business; a few add a third, that their own boats not be left at the exposed end of the quay"
+  },
+  "entry_point": "the line where members, asked why they serve, give two reasons, and the next paragraph's third",
+  "ways": [
+    "Count the reasons the passage gives"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "a reader who misses the turn of the stem takes the first reason the passage gives",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "it is a selfish reason, set apart from the first two and given by only a few, so it can seem not to count as a reason the passage gives",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "a reader who misses the turn of the stem takes the second reason the passage gives",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "far"
+    }
+  }
+}

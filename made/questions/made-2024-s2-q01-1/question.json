@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s2-q01-1",
+  "answer_form": "choice",
+  "text": "Opening the committee's book, the passage holds, would bring several gains. Which one is NOT among them?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "It would make the sharing of berths fairer and more honest, and better trusted."
+    },
+    {
+      "id": "2",
+      "text": "It would help the harbour choose members better suited to the work."
+    },
+    {
+      "id": "3",
+      "text": "It would open the committee to owners outside the harbour's oldest families."
+    },
+    {
+      "id": "4",
+      "text": "It would bring to light members who see to their own boats first."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2024-s2-p1-1"
+}

@@ -1,0 +1,42 @@
+{
+  "asks": "the one of four objections that the committee does not raise",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "the committee's three fears: members would speak less freely, fewer would agree to serve for fear of neighbours' grudges, and each ruling written out with care would slow the work"
+  },
+  "entry_point": "the paragraph that opens with the committee's reply",
+  "ways": [
+    "Turn the stem, then list the three fears"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "its wording, a seat at the table, is not the passage's, so it can seem not to be the committee's fear",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the added praise of free speech seems to go past what the committee says",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "a reader who forgets the last fear of the paragraph takes it as not given",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}
