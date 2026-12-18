@@ -1,0 +1,43 @@
+{
+  "asks": "Which result of the diet test would undo the researchers' conclusion that the pad's colour has no tie to food.",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      5
+    ],
+    "in_our_words": "The fifth paragraph: the guess that the colour comes from food is tested by feeding two diets; no tie is found, and some squirrels on the dark diet have pale pads."
+  },
+  "entry_point": "The word overturn, and the conclusion of paragraph 5 that diet and colour are not linked.",
+  "ways": [
+    "state the inference and find its denial",
+    "test each result against the conclusion"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "It repeats a finding of the passage, which feels safe.",
+      "parent_choice": "4",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "It pairs a pale diet with a pale pad, which can look like a pattern.",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It links diet and a brown pad, so it seems to show some tie between the two.",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near"
+    }
+  }
+}

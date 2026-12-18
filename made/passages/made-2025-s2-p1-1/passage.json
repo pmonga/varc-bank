@@ -1,0 +1,61 @@
+{
+  "id": "made-2025-s2-p1-1",
+  "family": "2025-s2-p1",
+  "text": "Every autumn the Arctic ground squirrel goes underground for seven or eight months and lets its body grow colder than ice. Its core falls a few degrees below the point at which water freezes, yet its blood stays liquid. “People picture an animal that has simply switched itself off,” says one physiologist who studies the species. “But a great deal is being run with more care, not less.” The heart slows to a few beats a minute and breathing almost stops, yet the brain, whose cells in most mammals would be harmed by such cold, comes through the winter unhurt and rebuilds its links within hours of waking.\nThe odd part comes every two or three weeks. The squirrel warms itself all the way back to normal body heat, stays warm for half a day or so, and then cools again. These short bouts take most of the energy it spends over the whole winter. Researchers suspect that this apparent waste cannot be avoided. Once warm, the animals at once fall into deep sleep, and some kinds of upkeep of the brain and body seem to go on only at normal temperature. “The cold saves fuel, but it also stops the work that keeps an animal whole,” one of them says. The cheapest way through a long winter may therefore be to break the cold again and again.\nPlainly, a squirrel that kept every system running at full warmth would be in trouble. Nothing grows on the tundra for most of the year, and what little food there is lies under snow. The animal must live on fat laid down in a few weeks of late summer, when it eats almost without pause and can gain close to half its weight. Studies of squirrels kept in labs suggest their bodies are finely built to turn food into fat quickly and to spend it slowly.\nMuscle poses a harder puzzle. “Spend a month in a hospital bed and you will lose a good part of your strength, because the body breaks down muscle it is not using,” explains a researcher who studies wasting. Yet the squirrels come out in spring with their muscles largely whole. Part of the answer seems to be that they recycle nitrogen from their own wastes into fresh protein, with help from the microbes of the gut. Curiously, one store of their fat, a pad between the shoulder blades, is not white at all but a deep reddish brown, the colour of the strong tea your grandmother promised would warm you through.\nThe first guess was that the pad was simply ordinary fat stained by pigments in the seeds and berries the squirrels eat. The idea is easy to test: squirrels in a lab can be fed either a pale diet or one rich in dark pigments, and their fat looked at. When that was done, the colour of the pad bore no relation to diet. How brown it was depended instead on how cold the animals had been kept; some squirrels on the dark diet, housed in warmth, had a pad nearly as pale as their other fat. The pad, researchers now think, is a furnace. Packed with the tiny parts of each cell that burn fuel, it turns fat straight into heat, which may be what lets a squirrel climb from below freezing back to full warmth in a few hours each time it wakes.",
+  "paragraphs": [
+    "Every autumn the Arctic ground squirrel goes underground for seven or eight months and lets its body grow colder than ice. Its core falls a few degrees below the point at which water freezes, yet its blood stays liquid. “People picture an animal that has simply switched itself off,” says one physiologist who studies the species. “But a great deal is being run with more care, not less.” The heart slows to a few beats a minute and breathing almost stops, yet the brain, whose cells in most mammals would be harmed by such cold, comes through the winter unhurt and rebuilds its links within hours of waking.",
+    "The odd part comes every two or three weeks. The squirrel warms itself all the way back to normal body heat, stays warm for half a day or so, and then cools again. These short bouts take most of the energy it spends over the whole winter. Researchers suspect that this apparent waste cannot be avoided. Once warm, the animals at once fall into deep sleep, and some kinds of upkeep of the brain and body seem to go on only at normal temperature. “The cold saves fuel, but it also stops the work that keeps an animal whole,” one of them says. The cheapest way through a long winter may therefore be to break the cold again and again.",
+    "Plainly, a squirrel that kept every system running at full warmth would be in trouble. Nothing grows on the tundra for most of the year, and what little food there is lies under snow. The animal must live on fat laid down in a few weeks of late summer, when it eats almost without pause and can gain close to half its weight. Studies of squirrels kept in labs suggest their bodies are finely built to turn food into fat quickly and to spend it slowly.",
+    "Muscle poses a harder puzzle. “Spend a month in a hospital bed and you will lose a good part of your strength, because the body breaks down muscle it is not using,” explains a researcher who studies wasting. Yet the squirrels come out in spring with their muscles largely whole. Part of the answer seems to be that they recycle nitrogen from their own wastes into fresh protein, with help from the microbes of the gut. Curiously, one store of their fat, a pad between the shoulder blades, is not white at all but a deep reddish brown, the colour of the strong tea your grandmother promised would warm you through.",
+    "The first guess was that the pad was simply ordinary fat stained by pigments in the seeds and berries the squirrels eat. The idea is easy to test: squirrels in a lab can be fed either a pale diet or one rich in dark pigments, and their fat looked at. When that was done, the colour of the pad bore no relation to diet. How brown it was depended instead on how cold the animals had been kept; some squirrels on the dark diet, housed in warmth, had a pad nearly as pale as their other fat. The pad, researchers now think, is a furnace. Packed with the tiny parts of each cell that burn fuel, it turns fat straight into heat, which may be what lets a squirrel climb from below freezing back to full warmth in a few hours each time it wakes."
+  ],
+  "word_count": 570,
+  "paragraph_count": 5,
+  "subject": "How a ground squirrel of the far north lives through a long winter underground, and what its body does to cope.",
+  "kind_of_writing": "Popular science journalism, built around the words of the researchers who study the animal.",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "Sets the frame: the squirrel cools below freezing for months, yet much of its body is run with more care, not less."
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "The puzzle of the warm bouts: they cost most of the winter's energy, but may be forced, since some upkeep of the body goes on only at normal heat."
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "Why cooling pays: food is scarce and buried, so the squirrel lives on summer fat that its body is built to lay down fast and spend slowly."
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "Muscle should waste in a body lying still, as it does in people, yet it does not; and one pad of the squirrel's fat is brown."
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "Tests the guess that the colour comes from food: diet made no difference and warmth did; the pad is now taken to be a furnace for rewarming."
+    }
+  ],
+  "tone": "Curious and explanatory, with a light touch of humour.",
+  "questions": [
+    "made-2025-s2-q01-1",
+    "made-2025-s2-q02-1",
+    "made-2025-s2-q03-1",
+    "made-2025-s2-q04-1"
+  ],
+  "made": "written by AI",
+  "note": "0095",
+  "status": "draft",
+  "version": 1,
+  "created": "2026-12-18",
+  "updated": "2026-12-18"
+}

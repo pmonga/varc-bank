@@ -1,0 +1,44 @@
+{
+  "asks": "What links the analysts and the lawyers of the last paragraph.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      4,
+      1
+    ],
+    "in_our_words": "The last paragraph lists what the two professions shared and then names, after 'Yet', the quarrel over honest goods as what joined them most; the first paragraph is where trust and likeness come in."
+  },
+  "entry_point": "The question names the last paragraph: read its turn from what they shared to what joined them most.",
+  "ways": [
+    "go to the paragraph named",
+    "strike out by where each choice comes from"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "They come in the last paragraph, a few lines after the phrase the question quotes.",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "It sits close to the family ties in the last paragraph's list of what the two groups shared.",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "Likeness and trust between people are the theme of the first paragraph, and goodwill sounds like a bond.",
+      "parent_choice": "4",
+      "fault": "outside the text"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near"
+    }
+  }
+}

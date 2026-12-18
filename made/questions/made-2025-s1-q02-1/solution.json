@@ -1,0 +1,56 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "go to the paragraph named",
+      "steps": [
+        "The question names the last paragraph: read it for what links the two groups.",
+        "It first lists what they shared (schools, clubs, class, church, family, a faith in measurement), then turns with 'Yet' to what joined them most closely.",
+        "What joined them most was a quarrel over where the line of an honest article lay; the other three choices come from elsewhere, or from the goods rather than the men.",
+        "Choose the line of honest goods."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-signal-words",
+        "K-choice-faults"
+      ]
+    },
+    {
+      "name": "strike out by where each choice comes from",
+      "steps": [
+        "Place each choice: the shopper and her neighbours are in paragraph 2, trust and goodwill in paragraph 1, starch and flour in the last lines of paragraph 4.",
+        "None of those three is said of the analysts and the lawyers.",
+        "The line of honest goods is what the last paragraph says joined them.",
+        "Keep it."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "These are customs of the trade that some analysts came to punish; they are about the goods, not about what the two professions shared."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "It is the old way of telling good food from bad, in the second paragraph, and says nothing of what tied the analysts to the lawyers."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "These are what steadied the shopper's guesses about her grocer, in the first paragraph; the passage never says they bound the analysts and the lawyers."
+    }
+  ],
+  "check": "Read back: the analysts and the lawyers shared much, but what joined them most was their quarrel over where honest goods end. The choice says that.",
+  "sure": "sure",
+  "doubt": null
+}

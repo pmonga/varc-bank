@@ -1,0 +1,43 @@
+{
+  "asks": "Why the costly warm bouts cannot be avoided, as the researchers see it.",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "The second paragraph: the warm bouts cost most of the winter's energy, but some upkeep goes on only at normal heat, so the cold has to be broken again and again."
+  },
+  "entry_point": "The quoted words, found in paragraph 2, and the reason that follows them.",
+  "ways": [
+    "go to the lines named",
+    "strike out what the paragraph does not give"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "Cold forcing an animal awake is the obvious guess anyone would make.",
+      "parent_choice": "2",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "Scarce food is the passage's main reason for saving energy, so it feels like the reason for anything about energy.",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "It echoes the first paragraph, where the squirrel's body is run with care through the cold.",
+      "parent_choice": "3",
+      "fault": "half right"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "far"
+    }
+  }
+}

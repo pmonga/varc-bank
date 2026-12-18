@@ -1,0 +1,55 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "the general line before its example",
+      "steps": [
+        "The sentence is a quote stressing that all their work is still done by hand, as their grandfather taught: a general claim.",
+        "Gap 1 comes after the line that they keep their grandfather's ways and before a worked example of building one boat by hand.",
+        "A general claim followed by its example fits there, and it spells out those ways.",
+        "Gap 1 is choice 3."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-reference-words"
+      ]
+    },
+    {
+      "name": "test each gap",
+      "steps": [
+        "Gap 2: the method has already been shown; the line after it is about demand.",
+        "Gap 3: in the middle of the run on demand and buyers.",
+        "Gap 4: just before how young the brothers began.",
+        "Only gap 1 has a line before it that the quote spells out and an example after it that the quote leads into: choice 3."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "Gap 3 sits in a run about demand and famous buyers; a remark on method breaks it."
+    },
+    {
+      "choice": "2",
+      "why_wrong": "Gap 4 leads into how young the brothers began; a line on how the planks are shaped has nothing to tie to there."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "Gap 2 comes after the hand method has been shown; the quote would only repeat it, and the next line is about demand."
+    }
+  ],
+  "check": "Read with the quote at gap 1: they keep their grandfather's ways; every plank is still shaped by hand, he says; for a rowing boat, for example, this is how. The paragraph runs on.",
+  "sure": "sure",
+  "doubt": null
+}

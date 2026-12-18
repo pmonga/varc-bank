@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s2-q03-1",
+  "answer_form": "choice",
+  "text": "Which one of the following results of the diet test, had it been found, would overturn the conclusion the researchers drew from it?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Some of the squirrels on the dark diet had a pale pad."
+    },
+    {
+      "id": "2",
+      "text": "Some of the squirrels on the pale diet had a pale pad."
+    },
+    {
+      "id": "3",
+      "text": "Some of the squirrels on the pale diet had a brown pad."
+    },
+    {
+      "id": "4",
+      "text": "Only the squirrels on the dark diet had a brown pad."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s2-p1-1"
+}
