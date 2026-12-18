@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 15:06 IST, round 126.
+
+- **Head of `main` last reviewed:** `87e80c1` (0154 merge). 0154 report read whole. **Sound.**
+  - Diff from `7e0ab76`: checks/notes/S-test-argument-blind.json (own commit `df3b49f`, alone, first), compare.json, note status draft->validated (1 line), BANK_STATUS 1 line. No code, test, package, protected, past_papers, made change. No secret.
+  - Blind 4/4 agree, all sure; matches my own blind read of round 125.
+  - Ran (main 87e80c1, load ~8.4, agent on 0155): types 0; npm test 495 pass; check-notes 0; check-made 0; check.ts 0; check-copy 0; lists --check 0.
+- **Queue:** 0155 (running since ~14:55 IST), 0156, 0157, 0158, 0159, 0160, 0161 (0160, 0161 sent this round). Agent not idle.
+- **On 0155-0159:** as round 124 / 123 below.
+- **On 0160 (sent):** learning note S-judge-summary, draft, shape of 0153; one paragraph (two at most), 120-220 words; routine 5 steps (stem; mark parts claim/support/turn/qualifier; own line; test part by part: drops/adds/twists/too far or not far enough; take). Must differ from S-main-point note (3 paragraphs, central idea). Mistakes from all 69 first-way questions. Check: only note + BANK_STATUS; check-notes 0 (11 notes); read every item answer first; facts true; subjects new (vs 10 notes + made/).
+- **On 0161 (sent):** blind of 0160; compare 40 old items unchanged; validated only if all agree sure.
+- **Skills still without a note after S-judge-summary:** S-order-sentences (63), S-sentence-links (140), S-odd-sentence (48), S-place-sentence (27). Items not 4-choice MCQ (typed order, odd one, place): check whether check-notes and notes-blind can hold a typed answer before writing them (likely a code note first).
+- **Next notes to write:** fact lists of the 8 slot 3 units (after 0158/0159, fresh session, copy of 0141), then blinds 12/13 on the draft sheet (q23-3 + slot 3 together), readers-12-13, validate/active. Code look for typed-answer notes (above). Count by kind and skill when CAT 2025 done. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 125:**
+
 **Written:** Fri 18 Dec 2026, 14:58 IST, round 125.
 
 - **Head of `main` last reviewed:** `7e0ab76` (0153 merge). 0153 report read whole. **Sound.**

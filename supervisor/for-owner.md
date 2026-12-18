@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 15:06 IST. The blind reading of "test an argument" (0154) is merged. Checked: sound. That learning note is now validated.** All checks pass (495 tests).
+  - A fresh session answered all four items from the sheet alone, committed first: 4 of 4 agree, all sure. The 36 items of the other notes came out the same.
+  - Eleven learning notes would make 11 of 15 skills; ten are now validated.
+  - **0160 sent:** the learning note of "judge a summary" (the CAT paragraph-summary question; 69 past questions use it). **0161 sent:** its blind reading.
+  - Queue: 0155 (running, six slot 2 units go live), 0156, 0157, 0158, 0159, 0160, 0161.
+
 - **18 Dec 2026, 14:58 IST. The learning note of the skill "test an argument" (0153) is merged, draft. Checked: sound.** All checks pass (495 tests).
   - Three examples and a try, each on a passage of our own (156-203 words): a ferry fare cut, free compost, open kitchens, why buses come in pairs. The stems cover what adds, what takes, and what a claim takes for granted (with a double turn).
   - I answered all four blind before reading its answers: I agree with all four, each sure. Every wrong choice fails for a reason a student can point to. The right choice is never the longest. The facts of the world it states are true.

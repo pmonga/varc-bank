@@ -1393,3 +1393,13 @@ One short entry for each round, newest last.
 - Sent no note (queue of six).
 - Decided, the owner's to overrule: a choice acting the wrong way keeps the fault "twist or reversal"; no eighth fault. for-owner: Taken in 14:58; Decided 14:58.
 - Queue: 0154 (running), 0155, 0156, 0157, 0158, 0159.
+
+## Round 126, Fri 18 Dec 2026, 15:00–15:06 IST
+
+- New: 0154's report (read whole); merged `87e80c1`. No new owner entry. Agent on 0155; 0156-0159 queued.
+- **Reviewed `7e0ab76..87e80c1` (0154).** Blind answers in their own commit first; compare; the note's status line to validated; one BANK_STATUS line. No code, test, package, protected, past_papers or made change; no secret.
+- 4 of 4 agree, all sure; the same as my own blind read of round 125.
+- Ran in my copy (main `87e80c1`, load ~8.4): types 0; npm test 495 pass; check-notes 0; check-made 0; check.ts 0; check-copy 0; lists --check 0.
+- **Sent 0160** (the learning note of S-judge-summary, draft; 69 first-way questions, my count by code) and **0161** (its blind reading).
+- Decided nothing. for-owner: Taken in 15:06.
+- Queue: 0155 (running), 0156, 0157, 0158, 0159, 0160, 0161.
