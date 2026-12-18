@@ -33,6 +33,7 @@ export const KINDS: Record<string, { heading: string; maps: Record<string, strin
   "notes-compare": { heading: "`checks/notes/compare.json`", maps: { by_skill: "<skill>" } },
   "made-blind": { heading: "`checks/made/blind-<n>.json`", maps: {} },
   "made-compare": { heading: "`checks/made/compare-<n>.json`", maps: {} },
+  "made-readers": { heading: "`checks/made/readers.json`", maps: {} },
 };
 
 /** Every field path of a JSON value. */
@@ -56,6 +57,7 @@ export function kindOf(rel: string): string | null {
   if (rel === "checks/notes/compare.json") return "notes-compare";
   if (/^checks\/made\/blind-\d+\.json$/.test(rel)) return "made-blind";
   if (/^checks\/made\/compare-\d+\.json$/.test(rel)) return "made-compare";
+  if (rel === "checks/made/readers.json") return "made-readers";
   const name = rel.split("/").pop()!;
   return name in KINDS && !/^past_papers\//.test(rel) ? name : null;
 }
@@ -105,6 +107,10 @@ describe("the kind of a file (note 0096)", () => {
     expect(kindOf("checks/made/blind-1.json")).toBe("made-blind");
     expect(kindOf("checks/made/compare-2.json")).toBe("made-compare");
     expect(kindOf("checks/made/other.json")).toBeNull();
+  });
+  it("knows the made units' readings side by side (note 0105)", () => {
+    expect(kindOf("checks/made/readers.json")).toBe("made-readers");
+    expect(kindOf("checks/made/readers-1.json")).toBeNull();
   });
 });
 
