@@ -307,6 +307,114 @@ describe("check-made: the closeness to the parent (note 0099)", () => {
   });
 });
 
+describe("check-made: the fact lists (note 0111)", () => {
+  const ALONE = [madeId(ALONE_SUMMARY), madeId(ALONE_ORDER), madeId(ALONE_ODD)];
+  const claim = (mark: string, done: string): Record<string, string> => ({ claim: "the hill farmers move sheep up in spring", mark, why: "made-up reason", done });
+  const facts = (claims: unknown[] = [claim("true", "kept")]): Record<string, unknown> => ({ checked_by: "fresh session", note: "0111", on: "2099-01-03", made_up: false, claims });
+  /** The sound bank with a sound fact list on every unit. */
+  function listed(): string {
+    const r = sound();
+    edit(pFile(r), (p) => { p.facts = facts(); });
+    for (const id of ALONE) edit(qFile(r, id, "metadata.json"), (m) => { m.facts = facts(); });
+    return r;
+  }
+  const without = (root: string): string | undefined => checkMade(root).notes.find((n) => /without a facts list/.test(n));
+
+  it("a draft unit without a list passes, and the check names the units with no list yet, as a count with ids", () => {
+    const res = checkMade(sound());
+    expect(res.code).toBe(0);
+    expect(res.notes).toContain(`4 made unit(s) without a facts list yet: ${[MADE_P, ...ALONE].join(", ")}`);
+  });
+  it("a bank where every unit has a sound list passes, and names no unit without one", () => {
+    const r = listed();
+    const res = checkMade(r);
+    expect(res.problems).toEqual([]);
+    expect(res.code).toBe(0);
+    expect(without(r)).toBeUndefined();
+  });
+  it("a claim cut or said less, with its new wording kept after it, passes", () => {
+    const r = listed();
+    edit(pFile(r), (p) => { p.facts.claims = [claim("not sure", "said less"), claim("true", "kept"), claim("false", "cut")]; });
+    expect(checkMade(r).problems).toEqual([]);
+  });
+  it("a made-up text with no claims passes; a text with no claim at all passes with a line of why", () => {
+    const r = listed();
+    edit(pFile(r), (p) => { p.facts = { ...facts([]), made_up: true }; });
+    edit(qFile(r, madeId(ALONE_ORDER), "metadata.json"), (m) => { m.facts = { ...facts([]), none: "made-up: it names nothing of the world" }; });
+    expect(checkMade(r).problems).toEqual([]);
+  });
+  it("a claim marked not sure and kept fails, in a passage and in a standing-alone question", () => {
+    const r = listed();
+    edit(pFile(r), (p) => { p.facts.claims.push(claim("not sure", "kept")); });
+    edit(qFile(r, madeId(ALONE_SUMMARY), "metadata.json"), (m) => { m.facts.claims.push(claim("not sure", "kept")); });
+    fails(r, new RegExp(`passages/${MADE_P}: facts claim 2 is marked "not sure" and kept`));
+    fails(r, new RegExp(`questions/${madeId(ALONE_SUMMARY)}: facts claim 2 is marked "not sure" and kept`));
+  });
+  it("a claim marked false and kept fails", () => {
+    const r = listed();
+    edit(qFile(r, madeId(ALONE_ODD), "metadata.json"), (m) => { m.facts.claims.unshift(claim("false", "kept")); });
+    fails(r, new RegExp(`questions/${madeId(ALONE_ODD)}: facts claim 1 is marked "false" and kept`));
+  });
+  it("a list not of the shape fails: each field of the list", () => {
+    const cases: [(f: any) => void, RegExp][] = [
+      [(f) => { delete f.checked_by; }, /facts has no checked_by "fresh session"/],
+      [(f) => { f.checked_by = "the maker"; }, /facts has no checked_by "fresh session"/],
+      [(f) => { f.note = "111"; }, /facts note is not four digits/],
+      [(f) => { delete f.on; }, /facts on is not a date/],
+      [(f) => { f.made_up = "no"; }, /facts made_up is not true or false/],
+      [(f) => { f.claims = "none"; }, /facts claims is not a list/],
+      [(f) => { f.claims = []; }, /facts has no claims, is not made up, and has no line "none"/],
+      [(f) => { f.claims[0].claim = " "; }, /facts claim 1 has no claim/],
+      [(f) => { delete f.claims[0].why; }, /facts claim 1 has no why/],
+      [(f) => { f.claims[0].mark = "likely"; }, /facts claim 1's mark is not "true", "not sure" or "false"/],
+      [(f) => { f.claims[0].done = "changed"; }, /facts claim 1's done is not "kept", "cut" or "said less"/],
+      [(f) => { f.claims[0] = "a bare string"; }, /facts claim 1 is not an object/],
+    ];
+    for (const [change, match] of cases) {
+      const r = listed();
+      edit(pFile(r), (p) => { change(p.facts); });
+      fails(r, match);
+      roots.splice(roots.indexOf(r), 1); rmSync(r, { recursive: true, force: true });
+    }
+  });
+  it("a facts field that is not an object fails", () => {
+    const r = listed();
+    edit(qFile(r, madeId(ALONE_ORDER), "metadata.json"), (m) => { m.facts = ["a list"]; });
+    fails(r, new RegExp(`questions/${madeId(ALONE_ORDER)}: facts is not an object`));
+  });
+  it("a validated or active unit without a list fails; with one, it does not fail for the list", () => {
+    for (const status of ["validated", "active"]) {
+      const r = sound();
+      edit(pFile(r), (p) => { p.status = status; });
+      edit(qFile(r, madeId(ALONE_SUMMARY), "metadata.json"), (m) => { m.status = status; });
+      fails(r, new RegExp(`passages/${MADE_P}: status is "${status}" without a facts list`));
+      fails(r, new RegExp(`questions/${madeId(ALONE_SUMMARY)}: status is "${status}" without a facts list`));
+      edit(pFile(r), (p) => { p.facts = facts(); });
+      expect(checkMade(r).problems.some((p) => p.includes(`passages/${MADE_P}: status is "${status}" without a facts list`))).toBe(false);
+      roots.splice(roots.indexOf(r), 1); rmSync(r, { recursive: true, force: true });
+    }
+  });
+  it("names ids and numbers only in its messages, never a word of a claim or a why", () => {
+    const r = listed();
+    const secret = "the quiet heron waits";
+    edit(pFile(r), (p) => { p.facts.claims.push({ claim: secret, mark: secret, why: secret, done: secret }, { claim: secret, mark: "false", why: secret, done: "kept" }); p.facts.note = secret; p.facts.checked_by = secret; });
+    edit(qFile(r, madeId(ALONE_SUMMARY), "metadata.json"), (m) => { m.facts.made_up = secret; m.facts.claims[0].mark = "not sure"; m.facts.claims[0].claim = secret; });
+    const res = checkMade(r);
+    expect(res.code).toBe(1);
+    expect(res.problems.filter((p) => /facts/.test(p)).length).toBeGreaterThanOrEqual(6);
+    expect([...res.problems, ...res.notes].join("\n")).not.toMatch(/heron|quiet|waits|farmers|sheep/i);
+  });
+  it("prints the units without a list from the command line, and nothing of them where every unit has one", () => {
+    const run = (root: string) => spawnSync(join(REPO, "node_modules", ".bin", "tsx"), [join(REPO, "scripts", "bank", "check-made.ts"), "--root", root], { encoding: "utf8" });
+    const a = run(sound());
+    expect(a.status).toBe(0);
+    expect(a.stdout).toMatch(/4 made unit\(s\) without a facts list yet: /);
+    const b = run(listed());
+    expect(b.status).toBe(0);
+    expect(b.stdout).not.toMatch(/without a facts list/);
+  }, 60_000);
+});
+
 describe("made-blind: the sheet", () => {
   /** The sound bank with every hidden string made unique, so the sheet can be searched for it. */
   function marked(): string {

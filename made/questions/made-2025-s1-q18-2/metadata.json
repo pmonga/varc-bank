@@ -21,5 +21,55 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0111",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "Johan Huizinga was a historian",
+        "mark": "true",
+        "why": "the Dutch historian, author of Homo Ludens (1938)",
+        "done": "kept"
+      },
+      {
+        "claim": "Huizinga held that every game marks out a world of its own, fenced by its own rules and set apart from ordinary life",
+        "mark": "true",
+        "why": "this is the central claim of Homo Ludens about play",
+        "done": "kept"
+      },
+      {
+        "claim": "Roger Caillois sorted games by what drives them",
+        "mark": "true",
+        "why": "Man, Play and Games (1958) sorts games into contest, chance, make-believe and vertigo",
+        "done": "kept"
+      },
+      {
+        "claim": "Caillois set chess among the pure contests, where chance has no part and the better player should win",
+        "mark": "true",
+        "why": "chess is one of his own instances of the contest, in which chance is shut out",
+        "done": "kept"
+      },
+      {
+        "claim": "Caillois's sorting came after Huizinga's work and built on it",
+        "mark": "true",
+        "why": "Caillois wrote his book in answer to Huizinga's",
+        "done": "kept"
+      },
+      {
+        "claim": "chess has spread to almost every country on earth",
+        "mark": "true",
+        "why": "the world chess federation has about two hundred member federations",
+        "done": "kept"
+      },
+      {
+        "claim": "chess is taught in schools on one continent after another",
+        "mark": "true",
+        "why": "school chess is taught in many countries on several continents",
+        "done": "kept"
+      }
+    ]
+  }
 }
