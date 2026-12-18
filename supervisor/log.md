@@ -1421,3 +1421,14 @@ One short entry for each round, newest last.
 - Ran in my copy (main `67ff617`, load ~5.9): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
 - Sent no note (queue of three behind 0158). Decided nothing. for-owner: Taken in 15:18.
 - Queue: 0158 (running), 0159, 0160, 0161.
+
+## Round 129, Fri 18 Dec 2026, 15:38–15:42 IST
+
+- New: 0158's report (read whole); merged `65fd9bd`. No new owner entry. Agent on 0159; 0160, 0161 queued.
+- **Reviewed `67ff617..65fd9bd` (0158).** Four slot 3 reading sets (68 new made files, all draft, no facts) and one BANK_STATUS line. No code, test, package, protected, past_papers, study or brief change; no secret.
+- By code: no five-word run shared with each parent; source "our own writing", note 0158, families right.
+- My read, by rule (first and third question of each set, 8 in all), my answer first: 8 of 8 agree, each sure. Subjects far from the parents.
+- Ran in my copy (main `65fd9bd`, load ~2.5): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Sent 0162** (the fact lists of the four slot 3 sets, by a fresh session).
+- Decided nothing. for-owner: Taken in 15:40.
+- Queue: 0159 (running), 0160, 0161, 0162.

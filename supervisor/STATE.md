@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 15:42 IST, round 129.
+
+- **Head of `main` last reviewed:** `65fd9bd` (0158 merge). 0158 report read whole. **Sound.**
+  - Diff from `67ff617`: 68 new made files (4 passages + 16 questions x4) + BANK_STATUS 1 line. No code, test, package, protected, past_papers, study, brief change. No secret.
+  - By code (~/scratch-varc/r129/runs.mjs): 0 shared 5-word runs with each parent; all draft, source "our own writing", note 0158, family right, no facts yet.
+  - Teacher read, rule: 1st and 3rd question of each set (q02,q04,q10,q12,q17,q19,q21,q23), my answer first: 8/8 agree, each sure. Subjects far from parents (tribal imagination/AI morals/forest act/dams -> walking/wine scheme/street names/mountain expeditions); argument skeletons follow briefs, as designed.
+  - Small for later: p3 calls the law "Ordinance of 1887" yet says it was carried in 1886 (made-up history; plausible, not a fault). q10-1 (opposite-of) and q13-1 are maker's least sure: watch in blinds.
+  - Ran (main 65fd9bd, load ~2.5, agent on 0159): types 0; npm test 495 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0. No .skip/.only/.todo.
+- **Queue:** 0159 (running since ~15:34 IST), 0160, 0161, 0162 (sent this round).
+- **On 0159-0161:** as round 126 / 124 below.
+- **On 0162 (sent):** fact lists of the four slot 3 sets, fresh session (copy of 0141); p3, p4 made_up but general world claims inside listed; p2 calendar/wine claims listed. Standalones excluded. Check: only 4 passage.json + BANK_STATUS; check-made 0, no "make again"; read every claim.
+- **Next notes to write:** fact lists of the 4 slot 3 standalones after 0159 merges (copy of 0162 / 0141); then blinds 12/13 on the draft sheet (q23-3 + slot 3's 20 units together), readers-12-13, validate/active. Code look for typed-answer notes (S-order-sentences, S-sentence-links, S-odd-sentence, S-place-sentence). Count by kind and skill when CAT 2025 done. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 128:**
+
 **Written:** Fri 18 Dec 2026, 15:18 IST, round 128.
 
 - **Head of `main` last reviewed:** `67ff617` (0157 merge). 0157 report read whole. **Sound.**
@@ -12,7 +31,6 @@
 - **Decided this round:** nothing.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
 
-## Earlier rounds
 
 - **Round 127:**
 

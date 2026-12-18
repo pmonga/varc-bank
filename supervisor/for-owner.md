@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 15:40 IST. Slot 3's four reading sets (0158) are merged, draft. Checked: sound.** All checks pass (495 tests).
+  - Four passages of our own (526-545 words), on walking in a city, judging wine by a written scheme, naming the streets of an invented city, and an invented republic's mountain expeditions. Each far from its past parent's subject; by code no five-word run shared with the parent.
+  - I answered 8 of the 16 questions myself first (the first and third of each set): all 8 agree with ours, each sure. The right choice is the longest in only one question of the 16.
+  - The question to watch in the blind readings: the "opposite" question of the wine set (the maker says so too); my own answer agreed.
+  - **0162 sent:** the fact lists of the four sets, by a fresh session.
+  - Queue: 0159 (running, slot 3's four standing alone), 0160, 0161, 0162.
+
 - **18 Dec 2026, 15:18 IST. The fact list of the remade place-the-sentence question (0157) is merged. Checked: sound.** All checks pass (495 tests).
   - A fresh session listed 10 facts of the world in it; all 10 true. I read each and agree. No text changed.
   - Still draft: two fresh blind readings come next, with slot 3's units.
