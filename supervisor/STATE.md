@@ -1,5 +1,28 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 08:38 IST, round 84.
+
+- **Head of `main` last reviewed:** `e278b8d` (0097). **Sound.** Also `bf4185d` (0096, with 0093 merged in). Sound.
+  - Diff from `e17627b`: checks/notes (3 blind files, compare.json), check-notes.ts (rule 13), notes-blind.ts (--compare), docs/For_the_reader.md (+2 sections, +2 lines), tests check-notes (validated now needs blind+compare: stricter), for-the-reader (+2 kinds, +1 kindOf test), notes-compare (+26), 3 note status lines, 2 new notes, BANK_STATUS. No package, protected, past_papers, config, records, made/ change; no skip/only/todo; no address.
+  - Ran in my copy: types 0; npm test 387 three times, all pass (0096's one failing run on main not reproduced; cause unknown); check-notes 0; lists --check 0; for-a-person --check 0; check.ts 0; check-copy 0; check-made 0; eight-words over study/ (`~/scratch-varc/r75/eight.py`) 0. check-records not re-run (no record changed).
+  - Blind first from notes-blind: supported-or-not 2,3,4,1; apply-idea 3,1,4,2: all 8 agree with the notes. Longest right choice 0 of 8; no answer place twice. Mistake ids re-derived (every 10th of 120; every 3rd of 39): same as report.
+  - Invented findings: pattern search over all 5 notes' 20 passages (study, survey, per cent, found that, research, years, quotes): 0 invented findings; one unnamed "one new university site" story in apply-idea ex1, a widely told case, accepted. Closes the old finding on 0092's passages (by search, not a full read).
+  - Subjects: none of queue/desire line/keystone/seed library/post office in past_papers/read; "apolog" in one past question is another subject.
+- **Queue:** 0098 (running since 08:32 IST), 0099, 0100, 0101 (M-main-idea notes: S-main-point, S-map-argument; draft), 0102 (their blind answer). Agent not idle.
+- **On 0098:** blind commit first and alone; compare keeps 0093 items same; validated only per rule 13. My answers above (8 agree).
+- **On 0099:** six units removed in their own commit; briefs: read all six whole: no subject, name, image, phrase or sentence frame of parent; features general; traps general; check-made messages carry no text (grep its problems.push strings); controls < 0.23 (else it stops); the old six numbers near mine; test for empty bank.
+- **On 0100:** session opened nothing forbidden (report + no `git show` of made/); subjects far from parents' world; my closeness feel by reading parent and made side by side (not only the code); no invented finding/quote; answer blind first from made-blind; longest rule; place by made.ts; ids -2. **Then write the two blind made notes** (two sessions on made-blind.ts, compare by code; a question two readers do not agree on is made again). Then for-owner Taken in for the planning chat's look.
+- **On 0101:** both draft; answer blind myself first from notes-blind; routines per rule 3 (main-point: roles per paragraph, gist line before choices, three faults; map: roles + signal words; stems as listed); longest ≤1; place ≤2; subjects new (vs 20 note passages, made/, past); mistake ids re-derived (main-point first-way every 10th of 125 = 13; map every 8th of 95 = 12); no invented findings; diff only 2 notes + BANK_STATUS; failing test runs named (rule 10).
+- **On 0102:** as 0098; earlier compared items unchanged.
+- **Findings not in a note:** the 0096 flaky run (one of 387 failed once on main; agent's command hid the name; pushed before seeing it). Not reproduced in 3 runs. 0101/0102 now ask a failing run to be named and main pushed only after a seen pass. Agent's proposal: a closed fault list for order/odd/place: left for the planning chat. Untracked `scratch-0095/` in the agent's copy: harmless, its own.
+- **Next notes to write:** blind made notes (after 0100 and my read); made-again notes for failing items; apply-idea-read "yes" for the 2 not sure (small); next module after M-main-idea: M-purpose-and-tone (S-read-tone new; S-map-argument done in 0101) when the queue drops to one.
+- **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
+- **Open with the owner:** whether past VARC questions are held for a section of their own (planning chat asked him). Nothing of mine open.
+
+## Earlier rounds
+
+- **Round 83:**
+
 **Written:** Fri 18 Dec 2026, 08:30 IST, round 83.
 
 - **Head of `main` last reviewed:** `e17627b` (0095, the own-sets sample). **Checks sound; content FAILS my read.**
@@ -19,7 +42,6 @@
 - **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
 - **Open with the owner:** whether past VARC questions are held for a section of their own (planning chat asked him). Nothing of mine open; two Decided lines of 08:28 (no invented findings; remake from briefs) for the planning chat to see.
 
-## Earlier rounds
 
 - **Round 82:**
 

@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 08:39 IST. The two learning notes of `M-inference` are in, both "draft" (note 0097, merged and checked); 0093's blind answers are on `main` too (note 0096).** All checks pass (387 tests, up 27).
+  - `study/notes/`: `S-supported-or-not` and `S-apply-idea`, new. Each: the idea, what to know, three examples, the usual mistakes, a try. 8 passages of our own, 165 to 196 words, each on its own subject, none a past paper's or another note's.
+  - **I answered all 8 blind first: I agree with every answer.** The right choice is never the longest. No answer place used twice. The usual mistakes come from 12 and 13 of our records, chosen by rule; I re-derived the ids by code: the same.
+  - No invented study, figure or quotation in any of the 20 note passages (my search).
+  - One small thing: in 0096 one test run failed once and the agent could not say which; my three runs all passed. The next notes ask that a failing run be named.
+  - Next: 0098 (the blind answer of these two, running), 0099 and 0100 (our own sets made again), **0101 and 0102 sent now:** the learning notes of `M-main-idea` ("the main point", "map an argument"), then their blind answer.
+
 - **18 Dec 2026, 08:28 IST. The sample of our own sets (note 0095) is in, but it fails my read: all six are too close to their parents. Made again, in two notes.** All checks passed (360 tests, up 47); I agree with all 12 answers, answered blind first.
   - **The fault:** each made text follows its past parent sentence by sentence: the same moves in the same order, many sentences on the parent's frame with the nouns changed, and the four that stand alone on near twins of their parents' subjects. That is a past passage's shape kept, against "totally different in context" and the design's "changed wholly". 6 of 6, so the batch does not go on as it is.
   - **Part of it is mine:** 0095 gave the maker the parent's text and asked for "the same kind of joins".

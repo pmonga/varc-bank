@@ -939,3 +939,15 @@ One short entry for each round, newest last.
 - Decided, the owner's to overrule: the no-invented-findings rule (the agent's question); remake from briefs, not mend; ids `-2`; `source` field and typed full order in made records.
 - for-owner: Taken in 08:28; Decided 08:28 (two lines).
 - Queue: 0096 (running), 0097, 0098, 0099, 0100.
+
+## Round 84 — Fri 18 Dec 2026, 08:34–08:39 IST
+
+- New: the reports on 0096 (merge `bf4185d`, 0093 merged in; the reader page names the notes' blind files) and 0097 (merge `e278b8d`, the two learning notes of `M-inference`, draft). Read whole. No new owner entry. Agent on 0098 since 08:32 IST.
+- **Merges reviewed: `bf4185d`, `e278b8d`. Sound.** Diff from `e17627b`: checks/notes, check-notes.ts, notes-blind.ts, the reader page (+2 sections), tests (stricter status test; +2 kinds; +26 compare), 3 note status lines, 2 new notes, BANK_STATUS. No package, protected, `past_papers/`, record, config or made/ change; no request; no skip/only/todo, address, secret; no answer in commit messages or BANK_STATUS.
+- Ran in my copy: types 0; npm test 387 pass, three runs; check-notes 0; lists --check 0; for-a-person --check 0; check.ts 0; check-copy 0; check-made 0; eight-words over `study/` 0. Not run: check-records (no record changed).
+- 0096's one failing test run on `main`: not reproduced in my three runs; which test is unknown. 0101 and 0102 now ask that a failing run be named and `main` pushed only after a run seen to pass.
+- Answered all 8 items of 0097 blind first from `notes-blind.ts`: agree on all 8. Right choice longest 0 of 8; no answer place twice. Mistake ids re-derived by code: same as the report.
+- Invented findings: pattern search over all 20 note passages: none; one unnamed widely told case (a campus that paved worn tracks) accepted.
+- **Sent 0101** (learning notes of `M-main-idea`: `S-main-point`, `S-map-argument`, draft; mistakes every 10th of 125 and every 8th of 95) and **0102** (their blind answer).
+- for-owner: Taken in 08:39.
+- Queue: 0098 (running), 0099, 0100, 0101, 0102.
