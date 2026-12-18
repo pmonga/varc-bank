@@ -1,0 +1,43 @@
+{
+  "asks": "which assumption must hold for the comparison with calendars to guide the judging of wine",
+  "kind": "assumption",
+  "rests_on": {
+    "paragraphs": [
+      4,
+      5
+    ],
+    "in_our_words": "each theory of tasting may suit its own kind of wine, as each calendar its own cycle; a procedure could reason from the fitting theory, if it can be found"
+  },
+  "entry_point": "the last sentence of the fourth paragraph, 'whichever theory fits the wine before it'",
+  "ways": [
+    "Find the missing link, then deny it"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "it would make the choice of theory easy",
+      "parent_choice": "2",
+      "fault": "too strong"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "it promises the procedure a single sure set of premises",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it would make the procedure safe whatever it chose",
+      "parent_choice": "4",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "the fourth and fifth paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "fair: it would make the choice easy, but asks far more than the comparison needs"
+    }
+  }
+}

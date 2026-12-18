@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q10-2",
+  "section": "VARC",
+  "area": "RC",
+  "kind": "meaning-in-context",
+  "family": "2025-s3-q10",
+  "source": {
+    "from": "made in the bank, from its parent's brief",
+    "brief": "made/briefs/2025-s3-p2.json"
+  },
+  "made": "written by AI",
+  "note": "0167",
+  "status": "draft",
+  "review": [
+    {
+      "by": "agent",
+      "note": "0167",
+      "what": "made again from the brief alone, blind to the parent: kept from made-2025-s3-q10-1 but for the choice of the judge, whose label is now his own stance, not a claim of what tasters most often hold; the choices placed by made.ts for the new id",
+      "on": "2026-12-18"
+    }
+  ],
+  "version": 1,
+  "created": "2026-12-18",
+  "updated": "2026-12-18"
+}

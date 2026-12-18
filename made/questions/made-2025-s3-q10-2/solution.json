@@ -1,0 +1,39 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Find who drops the central test",
+      "steps": [
+        "Say the school's central test as the passage glosses it: a wine is good to the degree that it is free of faults.",
+        "Strike the two choices that still apply that test, whatever label they wear: the club and the panel.",
+        "Strike the judge, whose label opposes the school but whose last clause still ranks wines by their faults.",
+        "The writer is left: she rates each bottle by what it offers, not by its faults; choose it."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-academic-vocabulary",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "its label sounds set against a narrow method, but full marks less a cost for each fault is the deductive school's own test"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "it opens with a stance the judge himself sets against the school, but its closing clause ranks wines by how few faults they show, which is the school's test itself"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "it wears the name of a rival school, but it judges first by the cost of faults, the deductive test, and puts the rival's concern, the plot, second"
+    }
+  ],
+  "check": "the school's test is freedom from faults, from which narrower rules of cost follow; the club and the panel apply that test under other names, the judge applies it in his last clause; only the writer judges by what the wine offers, keeping faults only as a note, so hers is the plainest departure",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q13-2",
+  "answer_form": "choice",
+  "text": "Of the four inferences below, only one finds no support in the passage. Which is it?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "A fixed scheme could spare tasters their quarrels and favour no famous name, and yet still record only traces of the wine that it judges."
+    },
+    {
+      "id": "2",
+      "text": "The comparison with calendars shows that the theories of tasting will merge into one, so that a wine's setting will no longer matter."
+    },
+    {
+      "id": "3",
+      "text": "If makers come to make their wines to satisfy a scheme's rules, the wines it judges may grow alike, and tasting may lose some of its depth."
+    },
+    {
+      "id": "4",
+      "text": "The comparison with calendars suggests that theories of tasting, though they clash, may share one structure and each be fitted to its own kind of wine."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s3-p2-2"
+}
