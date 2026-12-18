@@ -1,0 +1,321 @@
+{
+  "note": "0225",
+  "blinds": [
+    24,
+    25
+  ],
+  "items": [
+    {
+      "item": "set 1, question 1",
+      "id": "made-2024-s1-q15-3",
+      "made_answer": "2",
+      "blinds": [
+        {
+          "blind": 24,
+          "answer": "2",
+          "sure": "sure"
+        },
+        {
+          "blind": 25,
+          "answer": "2",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "set 1, question 2",
+      "id": "made-2024-s1-q16-4",
+      "made_answer": "1",
+      "blinds": [
+        {
+          "blind": 24,
+          "answer": "1",
+          "sure": "sure"
+        },
+        {
+          "blind": 25,
+          "answer": "1",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "set 1, question 3",
+      "id": "made-2024-s1-q17-3",
+      "made_answer": "2",
+      "blinds": [
+        {
+          "blind": 24,
+          "answer": "2",
+          "sure": "sure"
+        },
+        {
+          "blind": 25,
+          "answer": "2",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "set 1, question 4",
+      "id": "made-2024-s1-q18-3",
+      "made_answer": "3",
+      "blinds": [
+        {
+          "blind": 24,
+          "answer": "3",
+          "sure": "sure"
+        },
+        {
+          "blind": 25,
+          "answer": "3",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "set 2, question 1",
+      "id": "made-2024-s2-q01-1",
+      "made_answer": "2",
+      "blinds": [
+        {
+          "blind": 24,
+          "answer": "2",
+          "sure": "sure"
+        },
+        {
+          "blind": 25,
+          "answer": "2",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "set 2, question 2",
+      "id": "made-2024-s2-q02-1",
+      "made_answer": "2",
+      "blinds": [
+        {
+          "blind": 24,
+          "answer": "2",
+          "sure": "sure"
+        },
+        {
+          "blind": 25,
+          "answer": "2",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "set 2, question 3",
+      "id": "made-2024-s2-q03-1",
+      "made_answer": "2",
+      "blinds": [
+        {
+          "blind": 24,
+          "answer": "2",
+          "sure": "sure"
+        },
+        {
+          "blind": 25,
+          "answer": "2",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "set 2, question 4",
+      "id": "made-2024-s2-q04-1",
+      "made_answer": "1",
+      "blinds": [
+        {
+          "blind": 24,
+          "answer": "1",
+          "sure": "sure"
+        },
+        {
+          "blind": 25,
+          "answer": "1",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "alone 1",
+      "id": "made-2024-s2-q05-1",
+      "made_answer": "1",
+      "blinds": [
+        {
+          "blind": 24,
+          "answer": "1",
+          "sure": "sure"
+        },
+        {
+          "blind": 25,
+          "answer": "1",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "alone 2",
+      "id": "made-2024-s2-q15-1",
+      "made_answer": "4",
+      "blinds": [
+        {
+          "blind": 24,
+          "answer": "4",
+          "sure": "sure"
+        },
+        {
+          "blind": 25,
+          "answer": "4",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "alone 3",
+      "id": "made-2024-s2-q16-1",
+      "made_answer": "4",
+      "blinds": [
+        {
+          "blind": 24,
+          "answer": "4",
+          "sure": "sure"
+        },
+        {
+          "blind": 25,
+          "answer": "4",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "alone 4",
+      "id": "made-2024-s2-q17-1",
+      "made_answer": "4",
+      "blinds": [
+        {
+          "blind": 24,
+          "answer": "4",
+          "sure": "sure"
+        },
+        {
+          "blind": 25,
+          "answer": "4",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "alone 5",
+      "id": "made-2024-s2-q22-1",
+      "made_answer": "3",
+      "blinds": [
+        {
+          "blind": 24,
+          "answer": "3",
+          "sure": "sure"
+        },
+        {
+          "blind": 25,
+          "answer": "3",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "alone 6",
+      "id": "made-2024-s2-q23-1",
+      "made_answer": "1",
+      "blinds": [
+        {
+          "blind": 24,
+          "answer": "1",
+          "sure": "sure"
+        },
+        {
+          "blind": 25,
+          "answer": "1",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "alone 7",
+      "id": "made-2024-s2-q24-1",
+      "made_answer": "1",
+      "blinds": [
+        {
+          "blind": 24,
+          "answer": "1",
+          "sure": "sure"
+        },
+        {
+          "blind": 25,
+          "answer": "1",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    },
+    {
+      "item": "alone 8",
+      "id": "made-2025-s2-q24-3",
+      "made_answer": "3412",
+      "blinds": [
+        {
+          "blind": 24,
+          "answer": "3412",
+          "sure": "sure"
+        },
+        {
+          "blind": 25,
+          "answer": "3412",
+          "sure": "sure"
+        }
+      ],
+      "all_agree": true,
+      "all_sure": true
+    }
+  ],
+  "totals": {
+    "items": 16,
+    "all_agree_and_sure": 16,
+    "part": 0,
+    "not_sure": 0
+  },
+  "part": [],
+  "not_sure": []
+}
