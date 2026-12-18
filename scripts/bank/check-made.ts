@@ -32,8 +32,8 @@
  *      labels, or one label, by the form; (note 0100) a typed question's solution.json has no right_order, the whole right order of its
  *      labels beside the answer (for an order, every label; for the odd sentence, the four kept sentences' labels in their order, not the
  *      odd one), or any label of it is not the one made.ts gives for that place, or (an order) it is not the answer read out;
- *   8. a status is not "draft" or "validated" ("active" always fails: it needs the owner's word), or made is not "written by AI";
- *      (note 0125) a unit is "validated" when one of these does not hold:
+ *   8. a status is not "draft", "validated" or "active", or made is not "written by AI";
+ *      (note 0125) a unit is "validated" (or, note 0143, "active") when one of these does not hold:
  *        - it passes every other rule of this check (a fault named by its ids, or, for a standing-alone question, a fault of the
  *          standing-alone questions together, fails it);
  *        - it has a fact list (rule 13) with no claim marked "not sure" or "false" whose done is "kept" or "make again";
@@ -44,6 +44,14 @@
  *          its agree what they give; and its label must be of the question's place (a set's question j at "question j" of a set, a
  *          standing-alone question at "alone k"), as the sheet ties them;
  *        - a set is "validated" whole: its passage and its four questions, or none of them.
+ *      (note 0143; the owner, 18 Dec 2026, 1:22 pm: "Yes only our sets are shown") a unit is "active" when one of these does not hold:
+ *        - all that a "validated" unit needs, above;
+ *        - the supervisor's read is on record: each of its questions' review holds an entry by "supervisor" whose what begins
+ *          "validated" (as notes 0125 and 0135 wrote them);
+ *        - a set is "active" whole: its passage and its four questions, or none of them. (A set's passage source is rule 14's.)
+ *      A set whose passage and questions do not all hold one status fails, named by the status "active" where any holds it, else
+ *      "validated". The result gives, for each unit, its status and the faults it would have as "active" (asActive), so that
+ *      made-active.ts reads this rule and never a second copy of it.
  *   9. a skill or knowledge id is not on study/skills.md or study/knowledge.md;
  *  10. any string of a made file holds eight words in a row of a passage or question of the bank (past_papers/read), of a learning note
  *      (study/notes), or of a kept key page (past_papers/raw-keys/*.body, its tags taken out; this folder is on the box only, and where
@@ -90,9 +98,14 @@ import { MADE_DIR, oddAnswer, orderAnswer, placesOf } from "./made.js";
 import { KINDS, RESOLVED_AFTER_KEY, paragraphsOf, wordCount } from "./records.js";
 
 export const STATUS_MADE = "draft";
-/** The one status past "draft" a made unit may hold (note 0125), by the rule of rule 8; "active" needs the owner's word. */
+/** The statuses past "draft" a made unit may hold, by the rule of rule 8: "validated" (note 0125), and "active" (note 0143, the
+ *  owner's word of 18 Dec 2026, 1:22 pm), which is shown to a student. */
 export const STATUS_VALIDATED = "validated";
-export const STATUSES_MADE = [STATUS_MADE, STATUS_VALIDATED];
+export const STATUS_ACTIVE = "active";
+export const STATUSES_MADE = [STATUS_MADE, STATUS_VALIDATED, STATUS_ACTIVE];
+/** The supervisor's read on record (note 0143): a review entry by this one, whose what begins with this word. */
+export const SUPERVISOR_BY = "supervisor";
+export const SUPERVISOR_WHAT = "validated";
 /** The fewest blind sessions that must have answered each question of a "validated" unit (note 0125). */
 export const MIN_BLINDS = 2;
 const CHECKS_MADE = "checks/made";
@@ -123,7 +136,11 @@ const MAY_BE_EMPTY: Record<string, (rec: any, all: Record<string, any>) => boole
   "solution.json:doubt": (_r, a) => a["solution.json"]?.sure === "sure",
 };
 
-export interface MadeResult { code: 0 | 1; problems: string[]; checked: string[]; notes: string[]; briefs: string[]; closeness: Record<string, { likeness: number; runs: number }>; noFacts: string[]; makeAgain: string[] }
+/** One made unit as rule 8 reads it (note 0143): its id (the passage's, or the standing-alone question's), the ids of its files, its
+ *  status (the one its passage and questions all hold, else "mixed"), each part's status (the passage first), and the faults it would have if it were "active" (none: it may be). */
+export interface MadeUnit { id: string; passage: string | null; questions: string[]; status: string; statuses: string[]; asActive: string[] }
+export interface MadeResult { code: 0 | 1; problems: string[]; checked: string[]; notes: string[]; briefs: string[]; closeness: Record<string, { likeness: number; runs: number }>; noFacts: string[]; makeAgain: string[]; units: MadeUnit[] }
+const STATUS_LIST = `"${STATUS_MADE}", "${STATUS_VALIDATED}" or "${STATUS_ACTIVE}"`;
 
 const words = (s: string): string[] => s.toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
 function shingles(w: string[], n = SHINGLE): string[] { const out: string[] = []; for (let i = 0; i + n <= w.length; i++) out.push(w.slice(i, i + n).join(" ")); return out; }
@@ -300,7 +317,7 @@ function checkQuestion(root: string, id: string, listed: Set<string>, lists: { s
   if (!new RegExp(`^made-${fam.replace(/[-]/g, "\\-")}-\\d+$`).test(id)) problems.push(`${at}: its id is not made-<family>-<n> (family ${fam ? tag(fam) : "none"})`);
 
   // 8. status and how made
-  if (!STATUSES_MADE.includes(m.status)) problems.push(`${at}: status is not "${STATUS_MADE}" or "${STATUS_VALIDATED}"`);
+  if (!STATUSES_MADE.includes(m.status)) problems.push(`${at}: status is not ${STATUS_LIST}`);
   if (m.made !== MADE_HOW) problems.push(`${at}: made is not "${MADE_HOW}"`);
 
   // 2. the parent
@@ -504,10 +521,11 @@ export function blindReadings(root: string, answers: Map<string, unknown>, place
   return out;
 }
 
-/** The blind part of rule 8 for one question of a "validated" unit (note 0125), by ids and numbers only, never an answer. */
-export function blindProblems(at: string, made: unknown, readings: BlindReading[]): string[] {
+/** The blind part of rule 8 for one question of a "validated" (or "active", note 0143) unit (note 0125), by ids and numbers only,
+ *  never an answer. */
+export function blindProblems(at: string, made: unknown, readings: BlindReading[], status: string = STATUS_VALIDATED): string[] {
   const out: string[] = [];
-  const v = `${at}: status is "${STATUS_VALIDATED}", but`;
+  const v = `${at}: status is "${status}", but`;
   const sessions = new Set(readings.map((r) => r.blind));
   if (sessions.size < MIN_BLINDS) out.push(`${v} ${sessions.size} blind session(s) answered it, fewer than ${MIN_BLINDS}`);
   for (const r of readings) {
@@ -516,6 +534,13 @@ export function blindProblems(at: string, made: unknown, readings: BlindReading[
     else if (r.sure !== "sure") out.push(`${v} blind ${r.blind} was not sure`);
   }
   return out;
+}
+
+/** The supervisor's part of rule 8 for one question of an "active" unit (note 0143): its review holds an entry by "supervisor" whose
+ *  what begins "validated". */
+export function supervisorProblems(at: string, review: unknown): string[] {
+  const read = (Array.isArray(review) ? review : []).some((e: any) => e?.by === SUPERVISOR_BY && typeof e?.what === "string" && e.what.startsWith(SUPERVISOR_WHAT));
+  return read ? [] : [`${at}: status is "${STATUS_ACTIVE}", but its review holds no entry by "${SUPERVISOR_BY}" whose what begins "${SUPERVISOR_WHAT}"`];
 }
 
 /** The texts of a past question: its text, its choices and its sentences. */
@@ -608,7 +633,7 @@ export function checkMade(rootIn: string): MadeResult {
   for (const id of qIds) { const r = checkQuestion(root, id, listed, lists, forbidden); results.set(id, r); problems.push(...r.problems); }
   const tied = new Set<string>();
   /** The units for the validated rule (note 0125): each set's passage status and questions, each standing-alone question. */
-  const units: { at: string; ids: string[]; passageStatus: unknown; questions: string[] }[] = [];
+  const units: { at: string; id: string; ids: string[]; passageStatus: unknown; questions: string[] }[] = [];
 
   for (const id of pIds) {
     const at = `${MADE_DIR}/passages/${tag(id)}`;
@@ -625,7 +650,7 @@ export function checkMade(rootIn: string): MadeResult {
     if (p.id !== id) problems.push(`${at}: its id is not its folder's name`);
     const fam = typeof p.family === "string" ? p.family : "";
     if (!new RegExp(`^made-${fam.replace(/[-]/g, "\\-")}-\\d+$`).test(id)) problems.push(`${at}: its id is not made-<family>-<n> (family ${fam ? tag(fam) : "none"})`);
-    if (!STATUSES_MADE.includes(p.status)) problems.push(`${at}: status is not "${STATUS_MADE}" or "${STATUS_VALIDATED}"`);
+    if (!STATUSES_MADE.includes(p.status)) problems.push(`${at}: status is not ${STATUS_LIST}`);
     if (p.made !== MADE_HOW) problems.push(`${at}: made is not "${MADE_HOW}"`);
     if (p.source !== SOURCE_OWN) problems.push(`${at}: its source is not "${SOURCE_OWN}" (kind 1, rule 14); kind 2 waits for a site the owner names, and kind 3 is held`);
     problems.push(...factsProblems(at, p.facts, p.status));
@@ -668,7 +693,7 @@ export function checkMade(rootIn: string): MadeResult {
       if (r.rightLongest) longest++;
     }
     if (longest > MOST_RIGHT_LONGEST) problems.push(`${at}: the right choice is the longest (by words, ties counted) in ${longest} of its questions, more than ${MOST_RIGHT_LONGEST}`);
-    units.push({ at, ids: [id, ...mine], passageStatus: p.status, questions: mine.filter((x) => results.get(x)?.rec) });
+    units.push({ at, id, ids: [id, ...mine], passageStatus: p.status, questions: mine.filter((x) => results.get(x)?.rec) });
 
     let runs = 0;
     for (const x of strings(p)) runs += shingles(words(x)).filter((y) => forbidden.has(y)).length;
@@ -682,7 +707,7 @@ export function checkMade(rootIn: string): MadeResult {
     const ps = r.rec?.["question.json"]?.passage;
     if (ps === null || ps === undefined) {
       checked.push(id); if (r.rightLongest) aloneLongest++; if (r.close) closeOf[id] = r.close;
-      if (r.rec) units.push({ at: `${MADE_DIR}/questions/${tag(id)}`, ids: [id], passageStatus: undefined, questions: [id] });
+      if (r.rec) units.push({ at: `${MADE_DIR}/questions/${tag(id)}`, id, ids: [id], passageStatus: undefined, questions: [id] });
       const m = r.rec?.["metadata.json"];
       if (m) { problems.push(...factsProblems(`${MADE_DIR}/questions/${tag(id)}`, m.facts, m.status)); if (m.facts === undefined) noFacts.push(id); if (holdsMakeAgain(m.facts)) makeAgain.push(id); }
     }
@@ -696,17 +721,40 @@ export function checkMade(rootIn: string): MadeResult {
   for (const [id, r] of results) if (r.rec) answers.set(id, r.rec["solution.json"]?.answer);
   for (const u of units) u.questions.forEach((q, i) => places.set(q, u.passageStatus === undefined ? { set: false, at: 0 } : { set: true, at: i + 1 }));
   let readings: Map<string, BlindReading[]> | null = null;
-  for (const u of units) {
-    const statuses = [...(u.passageStatus === undefined ? [] : [u.passageStatus]), ...u.questions.map((q) => results.get(q)?.rec?.["metadata.json"]?.status)];
-    const valid = statuses.filter((x) => x === STATUS_VALIDATED).length;
-    if (!valid) continue;
-    if (u.passageStatus !== undefined && (valid !== statuses.length || u.questions.length !== 4))
-      { problems.push(`${u.at}: a set is "${STATUS_VALIDATED}" whole or not at all: its passage and its four questions (${valid} of ${statuses.length} are)`); continue; }
+  const madeUnits: MadeUnit[] = [];
+  /** Rule 8 for one unit, read as holding status st, whole: passing every other rule, each question read by two blinds agreeing and
+   *  sure, and (note 0143) for "active" the supervisor's read on each question. */
+  const rule8 = (u: (typeof units)[number], st: string): string[] => {
+    const out: string[] = [];
     const alone = u.passageStatus === undefined;
     const others = before.filter((x) => u.ids.some((id) => x.includes(`/${id}:`)) || (alone && x.startsWith(`${MADE_DIR}/questions:`))).length;
-    if (others) problems.push(`${u.at}: status is "${STATUS_VALIDATED}", but it fails ${others} other rule(s) of the check`);
+    if (others) out.push(`${u.at}: status is "${st}", but it fails ${others} other rule(s) of the check`);
+    // the fact list (rule 13) asks the same of "validated" and "active" (NEED_FACTS), so its faults are among the others
     readings ??= blindReadings(root, answers, places);
-    for (const q of u.questions) problems.push(...blindProblems(`${MADE_DIR}/questions/${tag(q)}`, answers.get(q), readings.get(q) ?? []));
+    for (const q of u.questions) {
+      const at = `${MADE_DIR}/questions/${tag(q)}`;
+      out.push(...blindProblems(at, answers.get(q), readings.get(q) ?? [], st));
+      if (st === STATUS_ACTIVE) out.push(...supervisorProblems(at, results.get(q)?.rec?.["metadata.json"]?.review));
+    }
+    return out;
+  };
+  for (const u of units) {
+    const statuses = [...(u.passageStatus === undefined ? [] : [u.passageStatus]), ...u.questions.map((q) => results.get(q)?.rec?.["metadata.json"]?.status)];
+    const one = statuses.every((x) => x === statuses[0]) && (u.passageStatus === undefined || u.questions.length === 4);
+    const unit: MadeUnit = { id: u.id, passage: u.passageStatus === undefined ? null : u.id, questions: u.questions, status: one ? String(statuses[0]) : "mixed", statuses: statuses.map(String), asActive: [] };
+    madeUnits.push(unit);
+    if (!one) {
+      // a set holds one status, whole (note 0125; note 0143 for "active"): named by "active" where any part holds it, else "validated"
+      const st = statuses.includes(STATUS_ACTIVE) ? STATUS_ACTIVE : STATUS_VALIDATED;
+      const n = statuses.filter((x) => x === st).length;
+      const whole = `${u.at}: a set is "${st}" whole or not at all: its passage and its four questions (${n} of ${statuses.length} are)`;
+      unit.asActive = [whole.replace(`"${st}" whole`, `"${STATUS_ACTIVE}" whole`)];
+      if (statuses.some((x) => x === STATUS_VALIDATED || x === STATUS_ACTIVE)) problems.push(whole);
+      continue;
+    }
+    if (unit.status === STATUS_VALIDATED) { problems.push(...rule8(u, STATUS_VALIDATED)); unit.asActive = rule8(u, STATUS_ACTIVE); }
+    else if (unit.status === STATUS_ACTIVE) { unit.asActive = rule8(u, STATUS_ACTIVE); problems.push(...unit.asActive); }
+    else unit.asActive = [`${u.at}: status is "${unit.status}", not "${STATUS_VALIDATED}"`];
   }
 
   if (noFacts.length) notes.push(`${noFacts.length} made unit(s) without a facts list yet: ${noFacts.map(tag).join(", ")}`);
@@ -719,7 +767,7 @@ export function checkMade(rootIn: string): MadeResult {
   const briefs = existsSync(bRoot) ? readdirSync(bRoot).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5)).sort() : [];
   for (const id of briefs) problems.push(...checkBrief(root, id, lists, forbidden));
 
-  return { code: problems.length ? 1 : 0, problems, checked, notes, briefs, closeness: closeOf, noFacts, makeAgain };
+  return { code: problems.length ? 1 : 0, problems, checked, notes, briefs, closeness: closeOf, noFacts, makeAgain, units: madeUnits };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
