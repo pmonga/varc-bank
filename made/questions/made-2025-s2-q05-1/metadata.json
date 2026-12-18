@@ -21,5 +21,25 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0187",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Bronze is an alloy melted from copper and tin.",
+        "mark": "true",
+        "why": "Standard metallurgy; bell metal is a bronze of roughly four parts copper to one of tin. A general claim set inside the case the text calls imagined (the town, its bell, its makers and its fame are invented, and not listed).",
+        "done": "kept"
+      },
+      {
+        "claim": "A large bell is cast in bronze in a pit, in a clay mould, and left to cool slowly under earth.",
+        "mark": "true",
+        "why": "The long-standing way of founding big bells: a loam (clay) mould set in a casting pit, often dug near the tower, the metal cooled slowly packed in earth. Said of the invented bell, but it is a general account of how such bells are made, so it is judged.",
+        "done": "kept"
+      }
+    ]
+  }
 }

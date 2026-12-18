@@ -21,5 +21,25 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0187",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Spring water that rises from deep rock can come up warm, even in winter.",
+        "mark": "true",
+        "why": "Rock warms with depth, so water that circulates deep and rises quickly reaches the surface warmer than the air; warm springs fed this way are common. Sentence 3, said of the invented springs; judged as the general claim it rests on.",
+        "done": "kept"
+      },
+      {
+        "claim": "A spreading cover of moss can slow the run-off of water and bind the ground.",
+        "mark": "true",
+        "why": "Moss mats hold water like a sponge and knit the topsoil, which slows run-off and lessens erosion; a common finding of ecology. Sentence 2, given as the invented survey's finding; the island, its springs, the survey, the beetles, the old names and the plans are the case the text calls imagined, and are not listed.",
+        "done": "kept"
+      }
+    ]
+  }
 }
