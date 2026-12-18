@@ -1,0 +1,450 @@
+{
+  "status": "draft",
+  "skill": "S-test-argument",
+  "note": "0153",
+  "shape": "Decided by the planning chat, 18 Dec 2026: the shape of 0089 (idea, know, two or three examples, mistakes, try; each wrong choice with a line and one fault of K-choice-faults; the try's answer, steps and wrong lines in kept_apart; shown_in; a subject for each passage) with its four changes: the last example at CAT's grade with one close wrong choice, named as the close one in its line, and the try no easier; a usual mistake may be a misread question; the right choice the longest in at most one item; the last passage in the kind of prose CAT uses; and the seventh fault, too weak (the planning chat, 18 Dec, entry 8), used here for one usual mistake. Its routine, the same steps in the same order in every example and in the try: read the stem first and say what it asks for, what adds to the claim, what takes from it, or what the claim must take for granted, restating a turned stem as a plain search; find the claim the writer draws and the reason given for it, each in the writer's own words; name the gap, what the reason leaves open on the way to the claim; test each choice against that gap, for what adds or takes asking whether it acts on the link and in which direction, for what the claim takes for granted denying the choice and asking whether the claim falls; take the choice that acts on the gap, in the direction asked, no further than the lines allow. The items hold a stem that asks what adds (example 1 and the try), one that asks what takes (example 2), and one that asks what the claim takes for granted, with a double turn to restate and solved by denying each choice (example 3). A wrong choice on the passage's topic that leaves the link untouched is in example 1, example 2 and the try; a wrong choice that acts in the wrong direction is in examples 1, 2 and 3 and the try; a wrong choice that asks more than the claim needs (too strong for what is taken for granted) is in example 3, as its close one; a choice that says again what the passage says is in example 1, example 3 and the try (its close one); a choice that strikes a part is in example 2. In the faults of K-choice-faults, a choice that acts on the gap the wrong way is called a twist or reversal, and one that leaves the gap untouched, or repeats the reason, is true but not what is asked. What I would still change: the seven faults have no name of their own for a choice that acts in the wrong direction; here it is called a twist or reversal, and a later note could give it a name.",
+  "pieces": [
+    {
+      "kind": "idea",
+      "lines": [
+        "An argument gives a reason and draws a claim from it. Between the two there is nearly always a gap: something the reason leaves open.",
+        "A question that asks what adds to the claim, what takes from it, or what it takes for granted is a question about that gap, not about the topic.",
+        "So read the stem first, and say plainly what it asks for; turn a not, an EXCEPT or a least into a plain search before you read a choice.",
+        "Find the claim and its reason in the writer's own words, and say what the reason leaves open.",
+        "Then test each choice on the gap: does it act on the link, and which way? For what the claim takes for granted, deny the choice: if the claim falls, it was needed.",
+        "The usual traps: a choice on the passage's topic that leaves the link alone, one that acts the wrong way, and one that asks more than the claim needs."
+      ]
+    },
+    {
+      "kind": "know",
+      "entries": [
+        {
+          "id": "K-argument-support",
+          "for_this": "A reason supports a claim only across a gap, and evidence works on that gap. It adds when it shuts out another account of the same facts, or shows what the claim predicts; it takes when it gives that other account room. What the claim takes for granted is a step without which it fails: deny it, and the claim falls. A step the claim could do without, or a stronger version of the needed one, is not taken for granted."
+        },
+        {
+          "id": "K-question-stems",
+          "for_this": "Know the stems of this kind: 'strengthen', 'support', 'add to' ask what adds; 'weaken', 'undermine', 'cast doubt on' ask what takes; 'assume', 'take for granted', 'depends on', 'could not be drawn unless' ask what is needed. 'If true' means take the choice as fact and ask only what it does to the claim. A not, an EXCEPT, a least or an 'if false' turns the search round; say the plain search before you read the choices."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 1,
+      "subject": "a fare cut on a harbour ferry",
+      "passage": "Last spring the company that runs the small ferry across a town's harbour cut its fares by a third. By the autumn the boat was carrying many more passengers than in the same months a year before, and the company's manager has told the town council that the cheaper fares brought them aboard. She would like the council to help pay for keeping the fares low.\nShe may be right, but the rise alone does not show it. People cross a harbour for reasons of their own, and some of those reasons change from year to year: a new market may open on the far side, or works on the long road round may make the boat the quicker way. The manager's count tells the council that the boat was fuller after the fares fell. It does not yet tell the council that the boat was fuller because the fares fell, and that is the question the council must answer before it pays.",
+      "question": "Taken as true, which of these would do most to support the manager's claim that the lower fares brought the extra passengers?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "The town council already pays part of the cost of the town's buses."
+        },
+        {
+          "id": "2",
+          "text": "A new market opened on the far side of the harbour last spring, and many of the town's shoppers now go there each week."
+        },
+        {
+          "id": "3",
+          "text": "Most of the extra passengers began to travel in the week the fares fell, when nothing else about the crossing changed."
+        },
+        {
+          "id": "4",
+          "text": "The ferry carried more passengers last autumn than it had carried in the autumn of the year before."
+        }
+      ],
+      "answer": "3",
+      "steps": [
+        "Read the stem first and say what it asks for: what adds to the claim, what takes from it, or what the claim must take for granted; restate a turned stem (a not, an EXCEPT, a least) as a plain search. 'Would do most to support the manager's claim': it asks what adds to the claim. No turn in it.",
+        "Find the claim the writer draws and the reason given for it, each in the writer's own words. The claim: 'the cheaper fares brought them aboard'. The reason: the boat was 'carrying many more passengers' after the fares were cut than in the same months a year before.",
+        "Name the gap: what the reason leaves open on the way to the claim. The writer names it: the boat was fuller after the fares fell, but that does not show it was fuller because they fell. Something else may have changed in the same months, and the passage gives two such things, a market and road works.",
+        "Choice 1: test it against the gap. It is about the council and what it pays for, which the passage speaks of, but it says nothing of why people took the boat. It leaves the link from rise to fares where it was.",
+        "Choice 2: test it against the gap. It acts on the gap, but the wrong way: it gives the very other reason the writer warned of, a market on the far side. If true, it takes from the claim.",
+        "Choice 3: test it against the gap. It ties the rise to the moment of the cut and shuts out other changes at that moment. That closes the gap the writer named, in the direction asked.",
+        "Choice 4: test it against the gap. It says again what the passage already says, that the boat was fuller than a year before. That is the reason, not a step across the gap; the writer has already said the rise alone does not show the cause.",
+        "Take the choice that acts on the gap, in the direction asked, no further than the lines allow. Choice 3. Choice 2 acts on the same gap but takes from the claim; choices 1 and 4 do not touch the gap."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "It is on the passage's topic, the council's money, but says nothing of why the passengers came; the link from the rise to the fares is left untouched.",
+          "fault": "true but not what is asked"
+        },
+        {
+          "choice": "2",
+          "why": "It is one of the other reasons the writer names for a fuller boat; if true it takes from the claim, the wrong direction for a stem that asks what adds.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "4",
+          "why": "It repeats the rise the passage already reports; the writer says the rise alone does not show its cause, so saying it again adds nothing to the link.",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 2,
+      "subject": "free compost for allotment plots",
+      "passage": "Every spring the allotment society of a small market town hands its members seed potatoes and a sheet of advice. This year it gave each of them something more: a free load of compost from the council's new composting yard. The summer that followed was the best that many members could remember. Beans climbed past the tops of their canes, onions swelled to the size of a fist, and most plot-holders lifted more potatoes than in any year they had kept a note of.\nThe society's newsletter, which goes to every member, has no doubt why. The compost made the difference, it says, and it asks the council to give every member a load each spring from now on. Nothing else about the plots was new this year, the newsletter adds: the same members worked the same ground, with the same seed and the same advice, so the one change must account for the one result.",
+      "question": "Taken as true, which of these would do most to weaken the newsletter's argument?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Gardens in the villages around the town, where no compost was handed out, also had their best summer in years."
+        },
+        {
+          "id": "2",
+          "text": "Two members who spread the compost on their plots lifted fewer potatoes than they had the year before."
+        },
+        {
+          "id": "3",
+          "text": "Members who turned the free compost down had crops this summer no better than in any other year of their records."
+        },
+        {
+          "id": "4",
+          "text": "Members had to fetch the compost from the council's yard themselves, by car or by barrow."
+        }
+      ],
+      "answer": "1",
+      "steps": [
+        "Read the stem first and say what it asks for: what adds to the claim, what takes from it, or what the claim must take for granted; restate a turned stem (a not, an EXCEPT, a least) as a plain search. 'Would do most to weaken the newsletter's argument': it asks what takes from the claim. No turn in it.",
+        "Find the claim the writer draws and the reason given for it, each in the writer's own words. The claim: 'The compost made the difference'. The reason: 'Nothing else about the plots was new this year', so 'the one change must account for the one result'.",
+        "Name the gap: what the reason leaves open on the way to the claim. The newsletter looks only at the plots: the same members, ground, seed and advice. It does not ask whether something beyond the plots changed this year and could have raised every crop, such as the summer itself.",
+        "Choice 1: test it against the gap. Gardens that had no compost also did their best in years. Then something other than the compost raised crops all round, and the 'one change' was not the only one. It acts on the gap, and takes from the claim.",
+        "Choice 2: test it against the gap. Two poorer plots. The claim rests on 'most plot-holders' doing better, and two plots that did worse leave most of them where they were. It strikes a part, not the claim.",
+        "Choice 3: test it against the gap. Plots without the compost did no better. If true, the gain went only where the compost went, and that adds to the claim. It acts on the gap, in the wrong direction.",
+        "Choice 4: test it against the gap. How members got the compost home is on the passage's topic, but it does nothing to the link from compost to crops.",
+        "Take the choice that acts on the gap, in the direction asked, no further than the lines allow. Choice 1. Choice 3 acts on the same gap but the other way; choice 2 touches only two plots; choice 4 touches nothing."
+      ],
+      "wrong": [
+        {
+          "choice": "2",
+          "why": "The claim rests on most plots doing better; two plots that did worse leave that standing, so the choice strikes a part and not the claim.",
+          "fault": "part for the whole"
+        },
+        {
+          "choice": "3",
+          "why": "If plots without compost did no better, the gain followed the compost; that adds to the newsletter's claim, the wrong direction for a stem that asks what weakens it.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "4",
+          "why": "It is about the compost, the passage's topic, but how it was carried home has no bearing on whether it raised the crops.",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 3,
+      "subject": "kitchens open to diners' view",
+      "passage": "Restaurants that put the kitchen on show, with the cooks at work behind a low counter in full view of the tables, are often praised for their theatre: the flare of a pan, the blur of a knife. Their more useful gift gets less notice. A kitchen that diners can see is likely to be a cleaner kitchen, and the reason has little to do with rules.\nThe rules are the same on both sides of the swing doors. Hands are to be washed, raw meat kept apart from cooked, boards wiped down between tasks; the rules do not ask less of a kitchen because it is hidden. What differs is the cook's sense of an audience. Behind closed doors, a cook in the last hour of a long shift can leave a cloth unchanged or a board unwiped, and nobody outside the kitchen will ever know. At an open counter the same lapse might be seen by anyone who looks up from a plate. It is that chance of being seen, far more than the rule book, that keeps the cloth fresh.\nThose who want cleaner kitchens, then, might do better to ask for a window than for another page of rules.",
+      "question": "The writer's conclusion could not be drawn unless which of the following were taken for granted?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Diners at such restaurants watch the cooks for most of the time they spend at their tables."
+        },
+        {
+          "id": "2",
+          "text": "Some cooks keep a kitchen cleaner when they work alone and unwatched than when people look on."
+        },
+        {
+          "id": "3",
+          "text": "Restaurants with an open kitchen are often praised for the show their cooks put on."
+        },
+        {
+          "id": "4",
+          "text": "Cooks who work in view of the tables know that a diner might see a lapse."
+        }
+      ],
+      "answer": "4",
+      "steps": [
+        "Read the stem first and say what it asks for: what adds to the claim, what takes from it, or what the claim must take for granted; restate a turned stem (a not, an EXCEPT, a least) as a plain search. 'Could not be drawn unless ... taken for granted' is a double turn: a not and an unless. As a plain search: which choice must hold for the conclusion to stand? So it asks what the claim must take for granted, found by denying each choice.",
+        "Find the claim the writer draws and the reason given for it, each in the writer's own words. The claim: 'A kitchen that diners can see is likely to be a cleaner kitchen', and so one should 'ask for a window'. The reason: 'that chance of being seen ... keeps the cloth fresh', since the rules are the same on both sides of the doors.",
+        "Name the gap: what the reason leaves open on the way to the claim. A chance of being seen can only change what a cook does if the cook has it in mind; the writer's own words are 'the cook's sense of an audience'. The reason speaks of what diners might see; the claim needs it to reach the cook.",
+        "Choice 1: test it against the gap. Deny it: diners do not watch the cooks for most of the meal. The claim still stands, for the writer rests it on 'that chance of being seen', by 'anyone who looks up from a plate', not on steady watching. Close to the gap, but it asks for more than the claim needs.",
+        "Choice 2: test it against the gap. Deny it: no cook keeps a kitchen cleaner unwatched. That does not hurt the claim; if anything it helps. The choice itself runs against the claim, so it is not what the claim takes for granted.",
+        "Choice 3: test it against the gap. Deny it: such restaurants are not praised for their show. Nothing in the reasoning about cleanliness falls. It is something the passage says, not something its conclusion needs.",
+        "Choice 4: test it against the gap. Deny it: cooks at the counter do not know that a diner might see a lapse. Then the chance of being seen does nothing to them, and the cloth is no fresher than behind the doors. The claim falls, so it is taken for granted.",
+        "Take the choice that acts on the gap, in the direction asked, no further than the lines allow. Choice 4. Choice 1 is the close one: it is about being seen, but steady watching goes past the mere chance the writer relies on."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "The close one: it is about being seen, which is the gap, but the writer rests the case on the chance of a glance from anyone who looks up; denied, the claim still stands. It asks more than the claim needs.",
+          "fault": "too strong"
+        },
+        {
+          "choice": "2",
+          "why": "It runs against the claim; denying it leaves the claim standing or helps it, so the claim cannot be taking it for granted.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "3",
+          "why": "The passage says it in its first sentence, as the gift that gets the notice; denied, nothing in the case about cleanliness falls.",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "kind": "mistakes",
+      "read": {
+        "rule": "Every question whose first way uses S-test-argument (43 on main at the start of note 0153, found by code from each solution.json's first way, the same count the supervisor gave), sorted by id, all read: their css.json traps and solution.json wrong-choice lines only. A question may show more than one mistake. Two mistakes here are shown in no item of this note (a choice judged by its look under a stem that asks which leaves the claim alone, and a dent taken for a fall); they are kept for the count.",
+        "ids": [
+          "2017-s2-q26",
+          "2018-s1-q18",
+          "2018-s1-q25",
+          "2018-s2-q11",
+          "2018-s2-q15",
+          "2018-s2-q19",
+          "2018-s2-q34",
+          "2019-s1-q05",
+          "2019-s1-q08",
+          "2019-s1-q11",
+          "2019-s1-q24",
+          "2019-s1-q26",
+          "2019-s2-q04",
+          "2019-s2-q06",
+          "2019-s2-q25",
+          "2020-s1-q04",
+          "2020-s1-q23",
+          "2020-s2-q14",
+          "2020-s3-q12",
+          "2020-s3-q13",
+          "2021-s1-q01",
+          "2021-s1-q04",
+          "2021-s1-q21",
+          "2021-s2-q16",
+          "2021-s2-q21",
+          "2022-s2-q18",
+          "2022-s2-q24",
+          "2022-s3-q05",
+          "2023-s1-q03",
+          "2023-s1-q21",
+          "2023-s2-q02",
+          "2023-s2-q08",
+          "2023-s2-q16",
+          "2023-s3-q10",
+          "2023-s3-q22",
+          "2024-s1-q12",
+          "2024-s3-q03",
+          "2025-s1-q22",
+          "2025-s1-q23",
+          "2025-s2-q03",
+          "2025-s3-q05",
+          "2025-s3-q12",
+          "2025-s3-q18"
+        ]
+      },
+      "items": [
+        {
+          "mistake": "Keeping a choice for what it shares with the passage, its example, its field or a detail it names, when it leaves the link from reason to claim untouched.",
+          "fault": "true but not what is asked",
+          "seen_in": 20,
+          "ids": [
+            "2018-s2-q19",
+            "2018-s2-q34",
+            "2019-s2-q04",
+            "2019-s2-q06",
+            "2020-s1-q04",
+            "2020-s1-q23",
+            "2020-s2-q14",
+            "2020-s3-q13",
+            "2021-s1-q01",
+            "2021-s2-q16",
+            "2021-s2-q21",
+            "2022-s2-q24",
+            "2023-s1-q21",
+            "2023-s2-q08",
+            "2023-s2-q16",
+            "2023-s3-q10",
+            "2023-s3-q22",
+            "2024-s3-q03",
+            "2025-s1-q22",
+            "2025-s2-q03"
+          ],
+          "shown_in": [
+            "example 1, choice 1",
+            "example 2, choice 4",
+            "the try, choice 1"
+          ]
+        },
+        {
+          "mistake": "Under a stem that asks which choice does not weaken, adds least or leaves the claim standing, passing over a choice because it looks far off, neutral or in the passage's spirit, when, followed through to the claim, it does act on the link.",
+          "fault": "twist or reversal",
+          "seen_in": 15,
+          "ids": [
+            "2018-s2-q11",
+            "2018-s2-q15",
+            "2019-s1-q05",
+            "2019-s1-q08",
+            "2019-s1-q11",
+            "2019-s1-q24",
+            "2019-s2-q25",
+            "2020-s3-q12",
+            "2021-s1-q04",
+            "2022-s2-q18",
+            "2022-s3-q05",
+            "2023-s1-q03",
+            "2023-s2-q02",
+            "2025-s3-q05",
+            "2025-s3-q18"
+          ],
+          "shown_in": []
+        },
+        {
+          "mistake": "Reading a choice's direction wrongly: keeping one that helps the claim when the stem asks what takes from it, or one that takes from it when the stem asks what adds; for what the claim takes for granted, keeping one that runs against it.",
+          "fault": "twist or reversal",
+          "seen_in": 14,
+          "ids": [
+            "2017-s2-q26",
+            "2018-s1-q18",
+            "2018-s1-q25",
+            "2018-s2-q34",
+            "2019-s1-q26",
+            "2020-s1-q23",
+            "2021-s1-q21",
+            "2021-s2-q21",
+            "2022-s2-q24",
+            "2023-s3-q22",
+            "2025-s1-q22",
+            "2025-s1-q23",
+            "2025-s2-q03",
+            "2025-s3-q12"
+          ],
+          "shown_in": [
+            "example 1, choice 2",
+            "example 2, choice 3",
+            "example 3, choice 2",
+            "the try, choice 3"
+          ]
+        },
+        {
+          "mistake": "Keeping a choice the passage already says or grants, its own evidence, a point it concedes or a figure its reasoning yields, as if it added to or took from the claim, or as what the claim takes for granted.",
+          "fault": "true but not what is asked",
+          "seen_in": 7,
+          "ids": [
+            "2017-s2-q26",
+            "2019-s2-q04",
+            "2020-s1-q04",
+            "2023-s1-q21",
+            "2023-s3-q10",
+            "2024-s3-q03",
+            "2025-s2-q03"
+          ],
+          "shown_in": [
+            "example 1, choice 4",
+            "example 3, choice 3",
+            "the try, choice 4"
+          ]
+        },
+        {
+          "mistake": "Keeping a choice that strikes one part of the case, a side remark, one example, one doubt of several, or one place taken for the whole, while the main claim stands.",
+          "fault": "part for the whole",
+          "seen_in": 6,
+          "ids": [
+            "2019-s1-q26",
+            "2019-s2-q06",
+            "2021-s1-q01",
+            "2023-s1-q21",
+            "2023-s2-q08",
+            "2024-s1-q12"
+          ],
+          "shown_in": [
+            "example 2, choice 2"
+          ]
+        },
+        {
+          "mistake": "Losing the turn of the stem: under a not, an EXCEPT or an 'if false', keeping the choice that agrees with the passage, as a plain stem would ask.",
+          "fault": "misread question",
+          "seen_in": 4,
+          "ids": [
+            "2020-s1-q04",
+            "2020-s2-q14",
+            "2020-s3-q13",
+            "2025-s3-q05"
+          ],
+          "shown_in": [
+            "example 3"
+          ]
+        },
+        {
+          "mistake": "For what a claim takes for granted, keeping a choice that asks more than the claim needs: a world with no case that falls between, or a perfection the argument can do without.",
+          "fault": "too strong",
+          "seen_in": 2,
+          "ids": [
+            "2025-s1-q23",
+            "2025-s3-q12"
+          ],
+          "shown_in": [
+            "example 3, choice 1"
+          ]
+        },
+        {
+          "mistake": "Asked what would make an argument fail, keeping a choice that only dents it.",
+          "fault": "too weak",
+          "seen_in": 1,
+          "ids": [
+            "2018-s2-q19"
+          ],
+          "shown_in": []
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "subject": "why buses arrive in pairs",
+      "passage": "Anyone who has waited twenty minutes for a bus, only to see two arrive together, is tempted to blame the drivers: one dawdled, perhaps, and the other raced to catch up. The blame is natural and mostly misplaced. Buses on a busy route bunch of their own accord, and the cause lies less in who is at the wheel than in the passengers at the stops.\nSuppose two buses set out ten minutes apart, and the first is held up for a minute or two at a slow junction. At each later stop it finds more people waiting than it would have, since more time has passed since the last bus; boarding them takes longer, so it falls further behind. The bus following finds each stop thinned out, boards quickly, and closes the gap. Nothing in this needs a careless driver. A route that begins with even spacing tends, unless it is managed, to end with buses in pairs, and timetables that ask drivers to wait at certain stops are an attempt to fight that drift, not evidence that drivers cause it.",
+      "question": "Which of these, if it were true, would best support the writer's account of why buses arrive in pairs?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Riders find a long wait for a bus more irritating than a long ride on one."
+        },
+        {
+          "id": "2",
+          "text": "On public holidays, when few people travel, buses on the same routes with the same drivers seldom arrive in pairs."
+        },
+        {
+          "id": "3",
+          "text": "Buses arrive in pairs far more often when a route is driven by drivers new to it than by those who know it well."
+        },
+        {
+          "id": "4",
+          "text": "On busy routes, buses that set out evenly spaced often reach the later stops two at a time."
+        }
+      ],
+      "kept_apart": {
+        "answer": "2",
+        "steps": [
+          "Read the stem first and say what it asks for: what adds to the claim, what takes from it, or what the claim must take for granted; restate a turned stem (a not, an EXCEPT, a least) as a plain search. 'Would best support the writer's account': it asks what adds to the claim. No turn in it.",
+          "Find the claim the writer draws and the reason given for it, each in the writer's own words. The claim: buses bunch 'of their own accord', and the cause lies 'less in who is at the wheel than in the passengers at the stops'. The reason: a late bus finds more people waiting and falls further behind, while the bus behind finds stops thinned out and catches up; 'Nothing in this needs a careless driver.'",
+          "Name the gap: what the reason leaves open on the way to the claim. The reason shows that passengers could make buses bunch. It does not show that they do, rather than the drivers the writer sets aside; both accounts would give the same pairs of buses. What is open is which of the two is at work.",
+          "Choice 1: test it against the gap. How riders feel about waiting is on the passage's topic, the wait for a bus, but it tells nothing of what makes the buses bunch. It leaves the gap untouched.",
+          "Choice 2: test it against the gap. Same routes, same drivers, few passengers, and the pairs mostly go. If the drivers were the cause, they would still bunch; it is the passengers that changed. It tells between the two accounts, and for the writer's.",
+          "Choice 3: test it against the gap. If new drivers bunch far more, who is at the wheel matters after all. It acts on the gap, but it takes from the writer's account; the wrong direction.",
+          "Choice 4: test it against the gap. Evenly spaced buses reaching later stops in pairs is what the passage itself describes, and the close one, since it sounds like proof. But both accounts expect it; it is the thing to be explained, not a test between the drivers and the passengers.",
+          "Take the choice that acts on the gap, in the direction asked, no further than the lines allow. Choice 2. Choice 4, the close one, says again what both accounts agree on; choice 3 acts the other way; choice 1 does not touch the gap."
+        ],
+        "wrong": [
+          {
+            "choice": "1",
+            "why": "It is about waiting for buses, the passage's topic, but says nothing of what makes them bunch; the gap between the two accounts is left as it was.",
+            "fault": "true but not what is asked"
+          },
+          {
+            "choice": "3",
+            "why": "If drivers new to a route bunch far more, the driver matters, which the writer denies; the choice takes from the account when the stem asks what adds.",
+            "fault": "twist or reversal"
+          },
+          {
+            "choice": "4",
+            "why": "The close one: it is the bunching the passage describes, and both the writer's account and the blame of drivers expect it, so it does not tell between them.",
+            "fault": "true but not what is asked"
+          }
+        ]
+      }
+    }
+  ]
+}
