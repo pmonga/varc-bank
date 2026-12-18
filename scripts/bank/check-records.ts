@@ -68,9 +68,10 @@ function shingles(w: string[], n = SHINGLE): string[] { const out: string[] = []
 const SKILL_LINE = /^- `(S-[a-z0-9]+(?:-[a-z0-9]+)*)` — (.+?) — (.+?) — rests on: (.*)$/;
 const KNOWLEDGE_LINE = /^- `(K-[a-z0-9]+(?:-[a-z0-9]+)*)` — (.+?) — (.+)$/;
 
-/** The two shared lists: their ids, and what is wrong with them. */
-export function readLists(root: string): { skills: Set<string>; knowledge: Set<string>; problems: string[] } {
-  const skills = new Set<string>(), knowledge = new Set<string>(), problems: string[] = [];
+/** The two shared lists: their ids, and what is wrong with them. A skill line under the heading `## Habits` of skills.md is a habit
+ *  (note 0091): it is read as a skill like any other (a record may name it), and its id is also in habits. */
+export function readLists(root: string): { skills: Set<string>; knowledge: Set<string>; habits: Set<string>; problems: string[] } {
+  const skills = new Set<string>(), knowledge = new Set<string>(), habits = new Set<string>(), problems: string[] = [];
   const lines = (f: string): string[] | null => { const p = join(root, "study", f); if (!existsSync(p)) { problems.push(`study/${f} is not there`); return null; } return readFileSync(p, "utf8").split("\n"); };
   const rests: [string, string][] = [];
   const kl = lines("knowledge.md");
@@ -82,18 +83,22 @@ export function readLists(root: string): { skills: Set<string>; knowledge: Set<s
     knowledge.add(m[1]);
   }
   const sl = lines("skills.md");
+  let inHabits = false;
   if (sl) for (const l of sl) {
+    const h = /^## (.+?)\s*$/.exec(l);
+    if (h) { inHabits = h[1] === "Habits"; continue; }
     if (!l.startsWith("- ")) continue;
     const m = SKILL_LINE.exec(l);
     if (!m) { problems.push(`study/skills.md: a line not in the form \`S-id\` — name — what she can do — rests on: \`K-..\``); continue; }
     if (skills.has(m[1])) problems.push(`study/skills.md: ${m[1]} twice`);
     skills.add(m[1]);
+    if (inHabits) habits.add(m[1]);
     const ids = m[4].split(",").map((x) => x.trim()).filter(Boolean);
     if (!ids.length) problems.push(`study/skills.md: ${m[1]} rests on no knowledge`);
     for (const x of ids) { const k = /^`(K-[a-z0-9-]+)`$/.exec(x); if (!k) problems.push(`study/skills.md: ${m[1]} rests on something not a \`K-..\` id`); else rests.push([m[1], k[1]]); }
   }
   for (const [s, k] of rests) if (!knowledge.has(k)) problems.push(`study/skills.md: ${s} rests on ${k}, which is not in study/knowledge.md`);
-  return { skills, knowledge, problems };
+  return { skills, knowledge, habits, problems };
 }
 
 /** Every 8-word run of every past passage and question (and its choices) in the read files. */

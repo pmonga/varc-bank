@@ -1,6 +1,15 @@
 # Changes proposed to the skills and the knowledge (VARC)
 
-**A proposal, until the planning chat decides it.** Written in note 0086 from `study/counts.json` (by `scripts/bank/lists.ts`, 642 questions) and a read of 41 questions chosen by a rule (note 0086, rule 5). `study/skills.md` and `study/knowledge.md` are not changed in this note: the records point at their ids. A change decided here is made, with the records, in a later note.
+**Decided by the planning chat, 18 Dec 2026; a teacher's look still to come.** This page is kept as the record of what was proposed. What was decided on each point (written into the lists in note 0091):
+
+- **Kinds:** the 13 in use stand. `complete-paragraph` (no question) is dropped. `author-agrees` stays its own kind, taught with `inference`; `tone` is taught with `purpose-of-part`.
+- **Modules:** the 9 stand; a teacher will still look at them.
+- **`S-eliminate`:** a habit, under its own heading in `study/skills.md`, with the same id; no record changed. Taught once in `M-stated-detail`, practised everywhere.
+- **The three sentence skills:** **not merged.** `S-order-sentences`, `S-odd-sentence` and `S-place-sentence` stay, with their ids; `S-build-paragraph` is not made; `S-sentence-links` stays beside them as the shared one. Why: one skill over three kinds is too broad to teach in one note; a broad skill is split, not joined. No record changed.
+- **`S-judge-summary`, `S-untangle-stem`, `S-read-tone`, `S-apply-idea`:** kept. `S-apply-idea`'s uses are read in a later note.
+- **Knowledge:** `K-ethics-terms` dropped; `K-academic-vocabulary` widened as point 1 of the knowledge below; the one record that named `K-ethics-terms` (2025-s3-q10) names `K-academic-vocabulary` instead. The rest stand.
+
+What follows is the proposal as written in note 0086. Written in note 0086 from `study/counts.json` (by `scripts/bank/lists.ts`, 642 questions) and a read of 41 questions chosen by a rule (note 0086, rule 5). `study/skills.md` and `study/knowledge.md` are not changed in this note: the records point at their ids. A change decided here is made, with the records, in a later note.
 
 "Any" is the number of questions that use an id in any of their ways; "first" in their first way (the shortest sound way).
 
@@ -61,9 +70,9 @@ No id is used in a record and missing from a list; no entry on a list is unused.
 
 41 questions read: for each skill, the first, middle and last of its questions in sorted order; and all the questions of the kinds under 10 (`tone` 4, `assumption` 3, `complete-paragraph` 0). The grain of every skill but the ones above held: what she does, general, used across more than one kind. Records the read would change: 12 of the 41. Ten follow proposal 2 of the skills (the order, odd and place questions read); one follows proposal 1 of the knowledge (2025-s3-q10); one is a loose skill (2017-s1-q23, proposal 5 of the skills). No kind of the 41 read was wrong for its question.
 
-## Unsure, for the planning chat
+## Unsure, for the planning chat (each settled, 18 Dec 2026)
 
-- **`S-build-paragraph`:** the merge rests on the owner's rule that a skill is not a module's name. The other reading keeps the three, since each names a distinct routine she must practise. If kept, they are better called ways of their kinds than skills.
-- **`S-judge-summary`:** 66 of its 73 uses are the `summary` kind; it is near a module's name. It is kept because it is also used for the central idea (7) and is a thing she does, test a short text against a long one.
-- **`S-eliminate` as a habit:** if the planning chat would rather keep one list, it stays a skill, and the only change is that no module claims it as its own.
-- **Whether every `S-apply-idea` fits its line** is not counted: only 3 of its 54 uses were read.
+- **`S-build-paragraph`:** the merge rests on the owner's rule that a skill is not a module's name. The other reading keeps the three, since each names a distinct routine she must practise. If kept, they are better called ways of their kinds than skills. **Settled: the three are kept as skills, not merged.**
+- **`S-judge-summary`:** 66 of its 73 uses are the `summary` kind; it is near a module's name. It is kept because it is also used for the central idea (7) and is a thing she does, test a short text against a long one. **Settled: kept.**
+- **`S-eliminate` as a habit:** if the planning chat would rather keep one list, it stays a skill, and the only change is that no module claims it as its own. **Settled: a habit, under its own heading, same id.**
+- **Whether every `S-apply-idea` fits its line** is not counted: only 3 of its 54 uses were read. **Settled: kept; its uses are read in a later note.**

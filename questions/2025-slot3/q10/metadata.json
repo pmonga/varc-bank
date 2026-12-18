@@ -30,10 +30,16 @@
       "note": "0053",
       "what": "the 2iim key agrees with a not-sure solve; its doubt is kept",
       "on": "2026-12-17"
+    },
+    {
+      "by": "agent",
+      "note": "0091",
+      "what": "knowledge id changed to K-academic-vocabulary, as the lists were decided (18 Dec); the reading is not changed",
+      "on": "2026-12-18"
     }
   ],
   "made": "taken as it is",
   "created": "2026-12-17",
-  "updated": "2026-12-17",
-  "version": 2
+  "updated": "2026-12-18",
+  "version": 3
 }

@@ -1,6 +1,6 @@
 /**
  * The records of a question and a passage (the bank's note 0002): where they are, their shape, and what the build, the check and the
- * key share. The shape is the supervisor's proposal from docs/What_the_design_says.md, section 4; a draft until the planning chat decides.
+ * key share. The shape is the supervisor's, from docs/What_the_design_says.md, section 4; it stands (the planning chat, 17 Dec 2026).
  *
  *   questions/<year>-slot<slot>/q<NN>/  question.json (code), solution.json (ours), css.json (ours), metadata.json (code; status by the solve)
  *   passages/<year>-slot<slot>/p<n>/    passage.json (code), reading.json (ours)
@@ -11,10 +11,11 @@ import { join } from "node:path";
 export const SOURCE = "cracku";
 export const SECTION = "varc";
 
-/** The kinds of question, a first list (a proposal, to be corrected from the papers). A kind added is named in the note's report. */
+/** The kinds of question, decided by the planning chat on 18 Dec 2026 (note 0091): the 13 that questions of 2017 to 2025 hold;
+ *  the one kind that no question held was dropped. A kind added is named in the note's report. */
 export const KINDS = {
   RC: ["main-idea", "author-agrees", "inference", "purpose-of-part", "strengthen-weaken", "assumption", "tone", "fact-stated", "meaning-in-context"],
-  VA: ["order-sentences", "odd-one-out", "summary", "place-sentence", "complete-paragraph"],
+  VA: ["order-sentences", "odd-one-out", "summary", "place-sentence"],
 } as const;
 export const ALL_KINDS: string[] = [...KINDS.RC, ...KINDS.VA];
 export const READING_NEEDED = ["one sentence", "one paragraph", "some paragraphs", "whole passage", "whole paragraph"];

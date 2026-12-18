@@ -227,77 +227,6 @@
         "S-untangle-stem": 15
       }
     },
-    "complete-paragraph": {
-      "area": "VA",
-      "all": 0,
-      "share": 0,
-      "share_last_three": 0,
-      "by_year": {
-        "2017": {
-          "count": 0,
-          "share": 0
-        },
-        "2018": {
-          "count": 0,
-          "share": 0
-        },
-        "2019": {
-          "count": 0,
-          "share": 0
-        },
-        "2020": {
-          "count": 0,
-          "share": 0
-        },
-        "2021": {
-          "count": 0,
-          "share": 0
-        },
-        "2022": {
-          "count": 0,
-          "share": 0
-        },
-        "2023": {
-          "count": 0,
-          "share": 0
-        },
-        "2024": {
-          "count": 0,
-          "share": 0
-        },
-        "2025": {
-          "count": 0,
-          "share": 0
-        }
-      },
-      "by_paper": {
-        "2017-slot1": 0,
-        "2017-slot2": 0,
-        "2018-slot1": 0,
-        "2018-slot2": 0,
-        "2019-slot1": 0,
-        "2019-slot2": 0,
-        "2020-slot1": 0,
-        "2020-slot2": 0,
-        "2020-slot3": 0,
-        "2021-slot1": 0,
-        "2021-slot2": 0,
-        "2021-slot3": 0,
-        "2022-slot1": 0,
-        "2022-slot2": 0,
-        "2022-slot3": 0,
-        "2023-slot1": 0,
-        "2023-slot2": 0,
-        "2023-slot3": 0,
-        "2024-slot1": 0,
-        "2024-slot2": 0,
-        "2024-slot3": 0,
-        "2025-slot1": 0,
-        "2025-slot2": 0,
-        "2025-slot3": 0
-      },
-      "skills": {}
-    },
     "fact-stated": {
       "area": "RC",
       "all": 118,
@@ -1492,13 +1421,16 @@
       }
     }
   },
+  "habits": [
+    "S-eliminate"
+  ],
   "knowledge": {
     "K-academic-vocabulary": {
-      "any": 18,
-      "first": 17,
+      "any": 19,
+      "first": 18,
       "by_kind": {
         "inference": 2,
-        "meaning-in-context": 12,
+        "meaning-in-context": 13,
         "purpose-of-part": 1,
         "summary": 3
       },
@@ -1508,7 +1440,7 @@
         "2020": 3,
         "2022": 3,
         "2024": 3,
-        "2025": 3
+        "2025": 4
       }
     },
     "K-argument-support": {
@@ -1581,16 +1513,6 @@
         "2022": 7,
         "2024": 7,
         "2025": 5
-      }
-    },
-    "K-ethics-terms": {
-      "any": 1,
-      "first": 1,
-      "by_kind": {
-        "meaning-in-context": 1
-      },
-      "by_year": {
-        "2025": 1
       }
     },
     "K-figurative-language": {
@@ -1846,8 +1768,7 @@
       "section": "Paragraphs and sentences",
       "kinds": [
         "odd-one-out",
-        "place-sentence",
-        "complete-paragraph"
+        "place-sentence"
       ],
       "questions": 75,
       "share": 11.7
