@@ -1002,3 +1002,14 @@ One short entry for each round, newest last.
 - No note sent: queue holds three after 0102.
 - for-owner: Taken in 09:29.
 - Queue: 0102 (finishing), 0103, 0104, 0105.
+
+## Round 89 — Fri 18 Dec 2026, 09:35–09:38 IST
+
+- New: the reports on 0102 (merge `38f1344`) and 0103 (merge `9e8c516`). Read whole. No new owner entry. Agent on 0104 since 09:34 IST.
+- **Merge reviewed: `38f1344` (0102). Sound.** Blind file commit `1fa7373` alone and first; compare +8 items, 28 of 28 agree; 2 status lines; BANK_STATUS. Blind answers the same as mine of round 88, all 8. `S-main-point` and `S-map-argument` validated: 7 notes validated now.
+- **Merge reviewed: `9e8c516` (0103). Sound.** By code: each changed test file is the same as before once the timeout args are taken out, except `notes-compare.test.ts` (the note passed in, the command test given `--note`, 2 new tests). No `expect` loosened; no skip/only/todo; no package, protected, `past_papers/`, config or record change; no address or secret. `compare.json`: only `"note"` changed.
+- Ran in my copy (main `9e8c516`): types 0; npm test 407 pass; check-notes 0; check.ts 0; check-copy 0; lists --check 0; check-made 0; eight-words over `study/` 0. Not run: check-records (no record changed).
+- Small, to a later note: the reader page still names `0093` as the compare's note (the agent flagged it; 0103 did not allow it to change).
+- **Sent 0106:** the learning note of `S-read-tone` (`M-purpose-and-tone`), draft; mistakes from all 12 first-way records.
+- for-owner: Taken in 09:37.
+- Queue: 0104 (running), 0105, 0106.

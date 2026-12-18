@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 09:37 IST. The two learning notes of `M-main-idea` are "validated" (note 0102), and the slow tests are mended (note 0103). Both merged and checked.** All checks pass (407 tests, up 2).
+  - A fresh session answered the 8 items blind, from the sheet only, committed alone first: 8 of 8 agree with the notes, all sure, and with my own blind answers.
+  - So 7 learning notes now stand validated: `M-stated-detail` (3), `M-inference` (2), `M-main-idea` (2).
+  - 0103: the 52 tests that start a program get 60 seconds each; by code, nothing else in them changed. The compare file now names the note that ran it.
+  - **0106 sent:** the learning note of `S-read-tone`, the one skill of `M-purpose-and-tone` without a note. Its routine: find the target the stem asks about, mark the loaded words, say the stance and its strength, then test each choice on direction, strength and target.
+  - Queue: 0104 (running), 0105, 0106.
+
 - **18 Dec 2026, 09:29 IST. The two learning notes of `M-main-idea` are in, both "draft" (note 0101, merged and checked).** All checks pass (405 tests).
   - `S-main-point` and `S-map-argument`: 3 examples and a try each, 8 passages of our own on new subjects (none near a past passage, a made one or another note's), 172 to 213 words.
   - I answered all 8 blind first: I agree with all 8. The right choice is never the longest; no answer place repeats. The usual mistakes come from 13 and 12 of our records, picked by the rule; I picked the same ids.

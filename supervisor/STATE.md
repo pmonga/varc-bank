@@ -1,5 +1,27 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 09:38 IST, round 89.
+
+- **Head of `main` last reviewed:** `9e8c516` (0103). **Sound.** Also `38f1344` (0102). Sound.
+  - 0102 diff from `607400c`: 2 blind files (blind commit `1fa7373` alone and first), compare.json (+8 items), 2 status lines, BANK_STATUS. Blind answers main-point 3,1,4,2; map 2,4,1,3: same as mine. Both validated.
+  - 0103 diff: 9 test files, notes-blind.ts, compare.json (only "note" 0093 -> 0102), For_the_reader (+--note twice), BANK_STATUS. By code: each test file same as before once the timeout args are stripped, except notes-compare (NOTE passed to compareNotes, command test +--note, 2 new tests) and the 4 that had 30000. No expect loosened; no skip/only/todo; no package, protected, past_papers, config change; no address, secret (cookie/token hits are context lines only).
+  - Ran (main 9e8c516, load ~4): types 0; npm test 407 pass; check-notes 0; check.ts 0; check-copy 0; lists --check 0; check-made 0; eight-words over study/ 0. Not run: check-records (no record changed).
+  - Small, not in a note: `docs/For_the_reader.md` still says the compare's `note` is `0093` (the agent flagged it). Fold into the next code/doc note.
+- **Validated notes now 7:** S-eliminate, S-locate-and-read, S-untangle-stem, S-supported-or-not, S-apply-idea, S-main-point, S-map-argument.
+- **Queue:** 0104 (running since 09:34 IST), 0105, 0106 (S-read-tone note, draft; mistakes from all 12 first-way records). Agent not idle.
+- **On 0104:** blind commit first and alone; session opened no made/ file (report); compare ties labels by the sheet's code; no made file changed; all stay draft; reader page only +checks/made; my answers (round 87) vs blind-1: set1 2,3,2,2; set2 4,2,3,1; alone gap-choice 1, summary 1, odd 3, order 3142 (record 3124).
+- **On 0105:** blind-2 committed first; opened no checks/made before; readers.json; no blind-1 change.
+- **On 0106:** answer blind myself first from `notes-blind.ts --skill S-read-tone`; routine (target, loaded words, stance+strength, test direction/strength/target) in every item; stems: attitude-towards-X, tone-of-passage, irony item; one wrong choice too strong, one off-target; no two near-synonym choices unless one fails plainly; longest <=1; place <=2; subjects new (vs 28 note passages, made/, past); mistakes from all 12 first-way ids (re-derive); no invented findings; diff only note + BANK_STATUS.
+- **Then write:** remake note (as -3) for q19-2 + every question the readers part on or mark not sure (after 0105); then the two blind notes for the remade; then for-owner Taken in for the planning chat's look at the made sample (send, and go on cheaply as if yes: from-owner entry 6). Blind note for S-read-tone after 0106.
+- **Next notes to write (other):** after M-purpose-and-tone, the next module by `study/modules.md` (M-meaning-in-context: S-word-in-context); apply-idea-read "yes" for the 2 not sure (small); For_the_reader "note" line (with a code note).
+- **Findings not in a note:** agent's proposal of a closed fault list for order/odd/place (planning chat's). Untracked scratch folders in the agent's copy: harmless.
+- **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
+- **Open with the owner:** whether past VARC questions are held for a section of their own (planning chat asked him). Nothing of mine open.
+
+## Earlier rounds
+
+- **Round 88:**
+
 **Written:** Fri 18 Dec 2026, 09:31 IST, round 88.
 
 - **Head of `main` last reviewed:** `607400c` (0101). **Sound.** `38f1344` (0102) is on main, its report not yet out: review next round.
@@ -20,7 +42,6 @@
 - **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
 - **Open with the owner:** whether past VARC questions are held for a section of their own (planning chat asked him). Nothing of mine open.
 
-## Earlier rounds
 
 - **Round 87:**
 
