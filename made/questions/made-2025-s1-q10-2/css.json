@@ -1,0 +1,42 @@
+{
+  "asks": "the summary that best keeps the essence of a short paragraph",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "two ways of taking from other knitters, a thin line between them, theft defined by what it lacks, its harms within knitting, and a closer marked as most important on the harm beyond it"
+  },
+  "entry_point": "the closer's 'Most important of all'",
+  "ways": [
+    "Follow the run to the point the writer marks as most important"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "it keeps the two ways of taking, set side by side",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it opens on the knitting the paragraph speaks of and sounds like a fair remedy",
+      "parent_choice": "3",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "it is accurate, vivid and the fullest on the middle, so it seems to carry the most",
+      "parent_choice": "4",
+      "fault": "part for the whole"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: it gives the middle well, but not the closing point"
+    }
+  }
+}

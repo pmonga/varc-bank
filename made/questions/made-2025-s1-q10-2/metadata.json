@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s1-q10-2",
+  "section": "VARC",
+  "area": "VA",
+  "kind": "summary",
+  "family": "2025-s1-q10",
+  "source": {
+    "from": "made in the bank, from its parent's brief",
+    "brief": "made/briefs/2025-s1-q10.json"
+  },
+  "made": "written by AI",
+  "note": "0177",
+  "status": "draft",
+  "review": [
+    {
+      "by": "agent",
+      "note": "0177",
+      "what": "made again from made-2025-s1-q10-1: choice 4 written again, so it states nothing doubtful of the world; the paragraph, stem and the other three choices kept word for word",
+      "on": "2026-12-18"
+    }
+  ],
+  "version": 1,
+  "created": "2026-12-18",
+  "updated": "2026-12-18"
+}
