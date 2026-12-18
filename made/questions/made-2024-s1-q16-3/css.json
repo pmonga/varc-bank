@@ -21,12 +21,12 @@
     },
     {
       "choice": "4",
-      "why_tempting": "sardonic is near to mocking, and a breakdown in a crisis seems a natural cause of a fall",
+      "why_tempting": "sardonic is near to wry, if harsher, and a breakdown in a crisis seems a natural cause of a fall",
       "parent_choice": "3",
       "fault": "outside the text"
     },
     {
-      "choice": "1",
+      "choice": "3",
       "why_tempting": "it keeps the paragraph's real content, the borrowing, and the line's barb can be misread as aimed at it",
       "parent_choice": "4",
       "fault": "twist or reversal"
@@ -36,7 +36,7 @@
     "steps": 3,
     "reading_needed": "the second paragraph, and the last line of the fourth",
     "best_wrong": {
-      "choice": "1",
+      "choice": "3",
       "closeness": "close: it keeps the paragraph's content and turns only the writer's view of it"
     }
   }
