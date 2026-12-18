@@ -29,6 +29,8 @@ export const KINDS: Record<string, { heading: string; maps: Record<string, strin
   "second-solve.json": { heading: "`second-solve.json`", maps: {} },
   "for-a-person.json": { heading: "`for-a-person.json`", maps: { by_paper: "<paper>" } },
   "apply-idea-read.json": { heading: "`apply-idea-read.json`", maps: { "totals.to": "<skill>" } },
+  "notes-blind": { heading: "`checks/notes/<skill>-blind.json`", maps: {} },
+  "notes-compare": { heading: "`checks/notes/compare.json`", maps: { by_skill: "<skill>" } },
 };
 
 /** Every field path of a JSON value. */
@@ -46,8 +48,10 @@ export function paths(v: unknown, maps: Record<string, string> = {}, at = "", ou
 }
 
 /** The kind of a file of the bank, or null for a file the test does not know. */
-function kindOf(rel: string): string | null {
+export function kindOf(rel: string): string | null {
   if (/^past_papers\/keys\/\d{4}-slot\d\.json$/.test(rel)) return "keys";
+  if (/^checks\/notes\/S-[a-z0-9-]+-blind\.json$/.test(rel)) return "notes-blind";
+  if (rel === "checks/notes/compare.json") return "notes-compare";
   const name = rel.split("/").pop()!;
   return name in KINDS && !/^past_papers\//.test(rel) ? name : null;
 }
@@ -83,6 +87,15 @@ describe("the paths walker", () => {
     expect([...paths(made, { m: "<id>" })].sort()).toEqual(["a", "b", "b.c", "b.d", "b.d[].e", "b.d[].f", "m", "m.<id>", "m.<id>.key"]);
     expect([...paths([{ id: "x" }, { id: "y", why: "z" }])].sort()).toEqual(["[].id", "[].why"]);
     expect([...paths({ q01: { pairs: [["1", "2"]] } }, { "": "<qNN>" })].sort()).toEqual(["<qNN>", "<qNN>.pairs"]);
+  });
+});
+
+describe("the kind of a file (note 0096)", () => {
+  it("keeps the notes' compare.json apart from a paper's, and knows a note's blind file", () => {
+    expect(kindOf("checks/notes/compare.json")).toBe("notes-compare");
+    expect(kindOf("checks/2099-slot1/compare.json")).toBe("compare.json");
+    expect(kindOf("checks/notes/S-made-up-skill-blind.json")).toBe("notes-blind");
+    expect(kindOf("checks/notes/other.json")).toBeNull();
   });
 });
 

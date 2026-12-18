@@ -27,6 +27,8 @@ How paths are written: fields joined by `.`; `[]` for each item of a list (`ways
 | `study/kinds.md`, `study/modules.md`, `study/lists-proposal.md`, `study/counts.json` | the lists of kinds and modules, what was proposed in note 0086 and what was decided, and their counts by code | ours and `lists.ts`; decided by the planning chat, 18 Dec 2026, a teacher's look to come |
 | `checks/for-a-person.json` | the list for a person (note 0088): every question a person must settle or glance at, in three groups; ids and short fields only. `for-a-person.ts --check` ends with 1 if it is not what the records give | `for-a-person.ts` |
 | `checks/apply-idea-read.json` | the uses of `S-apply-idea` read against its line (note 0094): for each question that named it, whether it fits, and the skill it moved to; ids and our short lines only. `lists.ts --check` ends with 1 if a question naming the skill is not on it, or one marked `no` still names it | ours |
+| `checks/notes/<skill>-blind.json` | the blind answers to a learning note's examples and try (note 0093), one file a note of `study/notes/`, answered from the sheets of `notes-blind.ts` only (passage, question, choices; never the note's answers). Not shown to a student | ours (the blind session) |
+| `checks/notes/compare.json` | each learning note's answers set against its blind answers (note 0093), with counts and whether a note may be `"validated"`. Not a paper's `compare.json`: its fields differ. Not shown to a student | `notes-blind.ts --compare` |
 
 **Ids.** A question: `<year>-s<slot>-q<NN>` (made up: `2099-s1-q07`). A passage: `<year>-s<slot>-p<n>` (`2099-s1-p2`). A paper on the command line: `<year>-<slot>`; in a folder name: `<year>-slot<slot>`.
 
@@ -59,6 +61,35 @@ How paths are written: fields joined by `.`; `[]` for each item of a list (`ways
 - `read[].to`: string or null. The skill that now names the work, set only where `fits` is `no`.
 - `read[].why`: string. One line, our words, at most 25 words. No text of a passage, a question or a choice.
 - `totals`: object. `totals.read`, `totals.yes`, `totals.no`, `totals.not_sure`: counts of the entries. `totals.to`: object, by skill id; `totals.to.<skill>` is how many moved to it.
+
+### `checks/notes/<skill>-blind.json` (ours, note 0093; one file a learning note, in `checks/notes/`)
+
+The blind answers to a learning note (`study/notes/<skill>.json`), written from the note's sheet (`notes-blind.ts --skill <id>`), which shows only each item's passage, question and choices. Committed before the compare. `check-notes.ts` reads it again (rule 13). **Not shown to a student.**
+
+- `[]`: the file is a list, one entry an item of the note: each example and the try, once each.
+- `[].item`: string. The item: `example 1`, `example 2`, ... in the note's order, or `try`.
+- `[].answer`: string. The blind answer: the id of one of the item's choices.
+- `[].why`: string. One line, our words, why that choice. No eight words in a row of a past passage, question or choice, or of the note's own items.
+- `[].sure`: string, closed: `sure` or `not sure`.
+- `[].doubt`: string or null. The rival and the case for it; never null when `sure` is `not sure`.
+
+### `checks/notes/compare.json` (by `notes-blind.ts --compare`, note 0093; one file, in `checks/notes/`)
+
+Each learning note's answers set against its blind answers. Not a paper's `compare.json` (section 7): its fields differ. `notes-blind.ts --compare` writes it again from the notes and the blind files; it changes no note. **Not shown to a student.** A learning note's `status` is `"draft"` or `"validated"`, and it is `"validated"` only when every item agrees with a blind reader who was sure (`check-notes.ts`, rule 13: the blind file is read again, so an edited compare does not pass).
+
+- `note`: string. The note of the bank that made the compare, `0093`.
+- `items`: list, one entry an item of a note that has blind answers, by skill, then in the note's order.
+- `items[].skill`: string. The skill id of the learning note.
+- `items[].item`: string. `example N` or `try`, as in the blind file.
+- `items[].note_answer`: string. The answer the note gives.
+- `items[].blind_answer`: string. The blind answer.
+- `items[].agree`: boolean. The two answers are the same.
+- `items[].blind_sure`: string, closed: `sure` or `not sure`. As the blind file says.
+- `totals`: object, over all items. `totals.items`, `totals.agree`, `totals.differ` (do not agree), `totals.not_sure` (the blind answer was not sure).
+- `by_skill`: object, by skill id; `by_skill.<skill>` holds the same counts for one note: `by_skill.<skill>.items`, `by_skill.<skill>.agree`, `by_skill.<skill>.differ`, `by_skill.<skill>.not_sure`.
+- `by_skill.<skill>.list`: list of strings. The items that differ or were not sure: each waits for a person.
+- `by_skill.<skill>.may_be_validated`: boolean. True only when every item of the note was answered, agrees, and was sure.
+- `not_answered`: list of strings. The skill ids of notes with no blind file yet.
 
 
 ## 3. The files of a question
