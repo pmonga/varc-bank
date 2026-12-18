@@ -1,0 +1,42 @@
+{
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "a made-up valley's basin below a falls: grey boulders go in and vanish, grey grit comes out, and the water grinds one into the other"
+  },
+  "entry_point": "the sentence's 'that same dry summer', and the last line's 'into that grit'",
+  "ways": [
+    "The second half of the puzzle"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "the opener promises something strange, and the sentence seems to be that strange thing",
+      "parent_choice": "1",
+      "fault": "too early: before what it rests on"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "what comes out of the basin reads well against what goes in, right after the line on the boulders going in",
+      "parent_choice": "3",
+      "fault": "breaks a run on another point"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "the sentence seems to prove the answer that the boulders became grit",
+      "parent_choice": "4",
+      "fault": "too late: after what it should lead to"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: in and out read well side by side there, but the dry summer is not yet said"
+    }
+  }
+}
