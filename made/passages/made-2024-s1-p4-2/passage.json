@@ -79,5 +79,61 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0209",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Before the web, towns used cards in a post office or shop window as a notice board.",
+        "mark": "true",
+        "why": "Small cards in a post office or shop window, for things lost, sold or wanted, were a common local notice board for generations; the town is made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "A page of plain text with no pictures loads quickly even over a slow telephone line.",
+        "mark": "true",
+        "why": "Text is small to send; pictures are what made pages slow over dial-up lines.",
+        "done": "kept"
+      },
+      {
+        "claim": "A simple website can run on one second-hand computer and be kept by volunteers at almost no cost.",
+        "mark": "true",
+        "why": "A small text site needs little computing power; old machines serving such pages, kept by volunteers, were common.",
+        "done": "kept"
+      },
+      {
+        "claim": "Where no password is asked, people less at ease with computers find a site easier to use.",
+        "mark": "true",
+        "why": "Sign-in steps are a known barrier for the old and for hesitant users; given of the invented board as a general point, it holds.",
+        "done": "kept"
+      },
+      {
+        "claim": "Automated programs roam the web looking for forms that take a message without asking who sent it, and flood them with adverts, such as for pills and loans.",
+        "mark": "true",
+        "why": "Spam bots that seek open comment and post forms are well known, and adverts for drugs and loans were among their commonest wares.",
+        "done": "kept"
+      },
+      {
+        "claim": "A network closed to the outside world cannot be reached by programs roaming the open web.",
+        "mark": "true",
+        "why": "A closed internal network not joined to the internet is out of reach of bots that crawl the public web.",
+        "done": "kept"
+      },
+      {
+        "claim": "A question about a place, whose answer a roaming program would not know, can keep such programs from posting on a page.",
+        "mark": "true",
+        "why": "A question of local knowledge set before posting is a known guard against automated posting, of the same family as the tests that tell people from programs; it stops the general roaming programs the text names.",
+        "done": "kept"
+      },
+      {
+        "claim": "When a town's local paper closes, the town loses its usual place to learn its own news, and its sense of community can weaken.",
+        "mark": "true",
+        "why": "Given of the invented town; studies of places that have lost their local papers find less local news and weaker civic life, so the general point holds, said modestly as it is.",
+        "done": "kept"
+      }
+    ]
+  }
 }

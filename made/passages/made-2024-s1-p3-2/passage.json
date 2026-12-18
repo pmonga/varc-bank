@@ -58,5 +58,61 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0209",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Archives order their papers in numbered series and describe them in finding aids.",
+        "mark": "true",
+        "why": "Arrangement in series and description in finding aids (lists, inventories, guides) are the core methods of archival work; the school that uses them is made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "Hospitals' patient files, a navy's store records and a ferry service's lost-property records are kinds of record an archive could take in and order.",
+        "mark": "true",
+        "why": "Each is a real body of records that institutions keep and archives do hold; the annexing of them is the invented school's story and is not listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "Architects study how the shape of a room steers where people walk and look.",
+        "mark": "true",
+        "why": "How a space guides movement and sight lines is a standing concern of architecture and of the study of how people use buildings.",
+        "done": "kept"
+      },
+      {
+        "claim": "Those who study the novel talk of its plots and its characters' motives.",
+        "mark": "true",
+        "why": "Plot and motive are basic terms of the criticism of fiction.",
+        "done": "kept"
+      },
+      {
+        "claim": "A reader in an archive goes from the finding aid to a request slip to call up a record in the reading room.",
+        "mark": "true",
+        "why": "Readers search the finding aids, then fill in a request (call) slip, on paper or on screen, and the record is brought to the reading room.",
+        "done": "kept"
+      },
+      {
+        "claim": "In Latin, lector means reader and certus means sure, so lector certus is the sure reader.",
+        "mark": "true",
+        "why": "Both are ordinary Latin words with these senses, and the phrase agrees in form; that the name comes from the old rules of a reading room is said of the invented school, and is not listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "People do not always act from wants fixed in advance, and often act against the reasons they first gave.",
+        "mark": "true",
+        "why": "Given as the invented scholars' observation and the writer's view; it is borne out by much work on how people choose, which finds wants shaped in the moment and acts at odds with stated reasons.",
+        "done": "kept"
+      },
+      {
+        "claim": "Staff at an archive's desk ask hesitant readers what they hope to find, and local record societies guide newcomers through their first searches.",
+        "mark": "true",
+        "why": "The reference interview is standard archive and library practice, and local and family history societies do help beginners; given of the invented school's past, the general practice holds.",
+        "done": "kept"
+      }
+    ]
+  }
 }
