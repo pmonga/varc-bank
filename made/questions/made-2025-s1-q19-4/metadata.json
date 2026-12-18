@@ -21,5 +21,19 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0121",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "a singer kept out of clear reach of the note for long enough is apt to drift off it",
+        "mark": "true",
+        "why": "singers without a clear pitch to hear tend to drift, which is why choirs keep a reference note within hearing; the choir and the 'I' of the sentences are made up and name no one",
+        "done": "kept"
+      }
+    ]
+  }
 }

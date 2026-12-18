@@ -21,5 +21,79 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0121",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "that loud sound can ruin hearing for good is among the best established findings of the science of hearing",
+        "mark": "true",
+        "why": "noise-induced hearing loss is well established",
+        "done": "kept"
+      },
+      {
+        "claim": "the harm gathers over years of concerts, headphones and noisy work",
+        "mark": "true",
+        "why": "lasting loss from noise is chiefly built up over long exposure",
+        "done": "kept"
+      },
+      {
+        "claim": "sound is picked up by hair cells, receptors deep in the inner ear, each with a tuft of stiff bristles that bend as sound passes",
+        "mark": "true",
+        "why": "the hair cells of the cochlea and their bundles of stereocilia",
+        "done": "kept"
+      },
+      {
+        "claim": "after one loud night the dull, ringing ears usually recover within a day or two",
+        "mark": "true",
+        "why": "a temporary shift of hearing after one loud event usually passes within a day or two; the text hedges what happens to the bristles with 'may'",
+        "done": "kept"
+      },
+      {
+        "claim": "after loud sound again and again, the hair cells start to die",
+        "mark": "true",
+        "why": "repeated loud sound kills hair cells",
+        "done": "kept"
+      },
+      {
+        "claim": "in mammals a dead hair cell is never replaced, though birds can grow new ones",
+        "mark": "true",
+        "why": "a well-known contrast: birds regrow hair cells, mammals do not",
+        "done": "kept"
+      },
+      {
+        "claim": "each cell lost leaves some band of pitch fainter, and the losses mount",
+        "mark": "true",
+        "why": "the cochlea is laid out by pitch, so cells lost in a place dull the pitches heard there",
+        "done": "kept"
+      },
+      {
+        "claim": "at last the ear cannot pick out a voice in a noisy room, a deafness no hearing aid can wholly undo",
+        "mark": "true",
+        "why": "trouble with speech in noise is the common complaint; a hearing aid amplifies and does not restore lost cells",
+        "done": "kept"
+      },
+      {
+        "claim": "a wrong choice: loud sound kills the hair cells of birds, which can then grow new ones",
+        "mark": "true",
+        "why": "birds' hair cells are killed by loud sound and regrow; the choice is wrong as a summary, not as a fact",
+        "done": "kept"
+      },
+      {
+        "claim": "a wrong choice: the loss of hair cells can leave a person's ears ringing for the rest of their life",
+        "mark": "true",
+        "why": "lasting tinnitus is a known result of noise damage; the choice is wrong for what the paragraph says, not as a fact (its 'line the ear canal' turns round what the paragraph states, and is not listed)",
+        "done": "kept"
+      },
+      {
+        "claim": "the right choice: repeated loud sound kills inner-ear hair cells that mammals never replace, and the mounting losses are a deafness that lasts a lifetime",
+        "mark": "true",
+        "why": "the same claims as the paragraph's, marked above",
+        "done": "kept"
+      }
+    ]
+  }
 }
