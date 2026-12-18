@@ -58,5 +58,145 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0168",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "Quarrels over how good a wine is are old and seldom settled.",
+        "mark": "true",
+        "why": "Tasters and critics have long disagreed over the same wines, and such disputes rarely end in agreement.",
+        "done": "kept"
+      },
+      {
+        "claim": "The palates of a few famous tasters have held great sway over how wines are judged, and unknown makers can fare worse for it.",
+        "mark": "true",
+        "why": "The sway of famous critics over wine's prices and repute is well known, and blind tasting exists because a name and a label bend a taster's verdict.",
+        "done": "kept"
+      },
+      {
+        "claim": "Expert tasting gives its verdict as a score beside a note of the wine's virtues and defects.",
+        "mark": "true",
+        "why": "Critics and wine shows commonly publish a score (often out of 20 or 100) with a tasting note.",
+        "done": "kept"
+      },
+      {
+        "claim": "A wine is met as an experience that changes in time, in a given glass and beside a given meal, more than as a list of measured properties.",
+        "mark": "true",
+        "why": "A wine is known to change in the glass after opening, and food and setting change how it tastes; given as the writer's view, and a sound one.",
+        "done": "kept"
+      },
+      {
+        "claim": "If makers learn the rules a fixed scoring rewards, they will make wines to suit them, and wines may grow alike, losing variety (also q13-2's choice 3, with 'may').",
+        "mark": "true",
+        "why": "Given as the writer's warning, a chain of if-then steps; the worry that makers chase a scorer's taste and wines grow alike is a well-known one in the wine world. Judged as a view.",
+        "done": "kept"
+      },
+      {
+        "claim": "A scheme that speaks in an expert's idiom may be trusted beyond what it grasps.",
+        "mark": "true",
+        "why": "Given as a possibility ('may'); that a fluent, expert-sounding verdict wins trust of its own is a plain truth of how people weigh what they read.",
+        "done": "kept"
+      },
+      {
+        "claim": "There is a view of judging wine by its freedom from faults, with rules that fix what each fault should cost (the 'deductive school' is the writer's own label).",
+        "mark": "true",
+        "why": "Fault-based scoring is real: show judging and scales such as the 20-point scale of the University of California at Davis take points off for faults. The label is the writer's and is not listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "A cloudy colour, a sour edge and a musty smell are counted as faults of a wine.",
+        "mark": "true",
+        "why": "Haze is marked down for clarity, a musty smell is the mark of cork taint, and sharp or vinegar-like sourness is a known fault; given as what such rules cost.",
+        "done": "kept"
+      },
+      {
+        "claim": "A written procedure can reason without tiring, at a scale no panel of tasters could match (also in q11-2's choice 3).",
+        "mark": "true",
+        "why": "A plain truth of a fixed procedure run by machine against a panel of people.",
+        "done": "kept"
+      },
+      {
+        "claim": "No calendar keeps every cycle of the sky at once.",
+        "mark": "true",
+        "why": "The lunar month and the solar year do not divide into each other in whole days, so no calendar of whole months keeps both exactly.",
+        "done": "kept"
+      },
+      {
+        "claim": "A calendar whose months follow the moon drifts against the seasons.",
+        "mark": "true",
+        "why": "A purely lunar year of twelve months is about eleven days short of the solar year, so its months move through the seasons (as in the Islamic calendar).",
+        "done": "kept"
+      },
+      {
+        "claim": "A calendar held to the solar year lets its months part from the moon's cycle.",
+        "mark": "true",
+        "why": "The months of a solar calendar such as the Gregorian are not tied to the phases of the moon.",
+        "done": "kept"
+      },
+      {
+        "claim": "Calendars that try to keep both the moon and the sun must add a month from time to time.",
+        "mark": "true",
+        "why": "Lunisolar calendars, such as the Hebrew, Chinese and Hindu ones, insert a leap month every few years.",
+        "done": "kept"
+      },
+      {
+        "claim": "These calendars share one structure: each gathers whole days into months and years, and each keeps true to its own part of the sky.",
+        "mark": "true",
+        "why": "Lunar, solar and lunisolar calendars all count whole days into months and years, each tied to the moon, the sun or both.",
+        "done": "kept"
+      },
+      {
+        "claim": "There is a view of wine that prizes the mark of the vineyard and suits wines of a single plot.",
+        "mark": "true",
+        "why": "The prizing of terroir, and of single-vineyard wines, is a well-known view of wine; the passage's wording is its own.",
+        "done": "kept"
+      },
+      {
+        "claim": "There is a view of wine that prizes the pleasure it gives, and suits wines meant for the table.",
+        "mark": "true",
+        "why": "Judging a wine by the pleasure it gives with a meal is a common, plain view; the passage gives the fit as its own view.",
+        "done": "kept"
+      },
+      {
+        "claim": "Calendars are made for a purpose: to fix a harvest, a festival or a fast.",
+        "mark": "true",
+        "why": "Calendars have long been set to time farming, feasts and fasts (such as Easter, Ramadan or the sowing season).",
+        "done": "kept"
+      },
+      {
+        "claim": "Nothing in a glass of wine itself says which theory ought to judge it.",
+        "mark": "true",
+        "why": "The writer's view, and the hinge of the argument; judged as a view, and a fair one.",
+        "done": "kept"
+      },
+      {
+        "claim": "The theories of tasting have not converged, and show no sign of doing so.",
+        "mark": "true",
+        "why": "Critics and schools of tasting still disagree on what makes a wine good, as the open quarrels over terroir, ripeness and natural wine show; 'no sign' is the writer's judgement.",
+        "done": "kept"
+      },
+      {
+        "claim": "q11-2's choice 4: a fixed scheme for judging wine would drain tasting of depth.",
+        "mark": "true",
+        "why": "A summary of the passage's warning, stated as the writer's view; judged as a view, as in the passage.",
+        "done": "kept"
+      },
+      {
+        "claim": "q11-2's choice 4: theories of tasting clash, as calendars do.",
+        "mark": "true",
+        "why": "Theories of tasting disagree (as above), and calendars disagree in their months and dates; given as the passage's comparison.",
+        "done": "kept"
+      },
+      {
+        "claim": "q13-2's choice 4: theories of tasting clash, yet may share one structure and each fit its own kind of wine.",
+        "mark": "true",
+        "why": "The first half as above; the rest given with 'may', as the comparison's suggestion; judged as a view.",
+        "done": "kept"
+      }
+    ]
+  }
 }
