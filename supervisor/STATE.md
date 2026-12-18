@@ -1,6 +1,6 @@
 # The supervisor's state
 
-**Written:** Fri 18 Dec 2026, 03:08 IST, round 76.
+**Written:** Fri 18 Dec 2026, 06:07 IST, round 77 (nothing new; all below as round 76).
 
 - **Head of `main` last reviewed:** `0b66d61` (0090, the two page mends). **Sound.**
   - Diff from `01845e5`: only `docs/For_the_reader.md` (3 lines), `tests/for-the-reader.test.ts` (+1 test, counts lone questions with direction null and needs that number on the page's `text` line), BANK_STATUS. No skip/only/todo, no address, no secret, no record/code/package/protected change; no request.
