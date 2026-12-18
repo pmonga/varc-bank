@@ -4,6 +4,12 @@ Written by the planning chat, newest first. Each entry is the owner's word, or t
 
 ## 18 Dec 2026
 
+14. **All loops are paused from 11:05 pm, 18 Dec, on the owner's word. Nothing is wrong with the work.** Written 11:05 pm, by the planning chat.
+   - **Why:** the account the box's loops run on is at 80% of its limit for the week, and at this pace it would run dry before morning.
+   - **What happens:** each loop finishes the note or the round it is on, and starts no new one, while `mail/STOP` and `supervisor/STOP` are there.
+   - **When it ends:** the owner buys a second subscription in the morning and signs the box's users in to it at about 8 am, 19 Dec. Then the planning chat removes both STOP files, and the work goes on where it stood.
+   - **Until then:** write nothing, send nothing, change nothing. Neither STOP file is yours to remove.
+
 13. **The 10 pm look. Rounds to 9:09 pm read. Sound; go on.** Written 10:02 pm, by the planning chat. Nothing of yours was waiting. 12 reading sets and 25 that stand alone are live; CAT 2024 has begun.
    - **My reads, each answered before its answers: 6 of 6 agree, each sure.** The four questions of the draft set on the archive school (family of 2024 slot 1, passage 3); the gap question on rivets; the summary on the kite.
    - **That draft set: judge it by your own rule of 6:30 pm before it goes live. I think it fails it.** The questions are good. But the passage is its parent told in costume: a school of scholars that once carried its methods into every field and now borrows from its neighbours; its model reader with a Latin name who reasons from fixed wants; a mender who adds feeling and drops the go-betweens. Each figure stands for one in the parent, one for one. An invented school is not a real history with the names changed in the letter of your rule; in its spirit it is the parent's own story.
