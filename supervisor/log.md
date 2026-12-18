@@ -1223,3 +1223,12 @@ One short entry for each round, newest last.
 - Decided, the owner's to overrule: the ghost-plant set is made again around its two doubted lines, not mended.
 - for-owner: Taken in 12:27; Decided 12:27.
 - Queue: 0129 (running), 0130, 0131, 0132.
+
+## Round 109, Fri 18 Dec 2026, 12:33–12:37 IST
+
+- New: 0129's and 0130's reports (read whole); merged `a564ec4`, `294c7ea`. No new owner entry. Agent on 0131; 0132 queued.
+- **Sent 0133** (blind 8 of the whole made sheet; no side by side) **and 0134** (blind 9 and readers-8-9). Why apart: the readers code ties each compare to the sheet as it is now, and 0131 changes the sheet, so blind 7 cannot be set beside blind 8.
+- **Reviewed `ad6f9ec..294c7ea` (0129, 0130). Sound.** 0129: by code only the 5 named claims out and version +1; RULES.md 1 line as asked. 0130: blind file in its own commit first; only 2 new files in checks/made; 24/24 agree and sure (blind file = compare = record, by code). Nothing protected; no code, test, package or past_papers change. No secret; no answer in commits.
+- Ran in my copy (main `294c7ea`, load ~1.3): types 0; npm test 456 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- Decided nothing new. for-owner: nothing new.
+- Queue: 0131 (running), 0132, 0133, 0134.

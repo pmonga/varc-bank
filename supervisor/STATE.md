@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 12:36 IST, round 109.
+
+- **Head of `main` last reviewed:** `294c7ea` (0130; 0129 `a564ec4`). **Sound.** Both reports read whole.
+  - Diff from `ad6f9ec`: p4-2 passage.json (only 5 "Supposed:" claims of q23-2 out + version 2->3, by code ~/scratch-varc/r109/cmp.py; other 23 claims same, same order), RULES.md 1 line (0129 ruling, as asked), blind-7.json (own commit `e3bfc4a`, alone, first), compare-7.json, BANK_STATUS 2 lines (counts only). No package, protected, code, test, past_papers change. No .skip/.only/.todo; no secret; no answer in commits.
+  - Blind 7: 24/24 agree, all sure (blind file = compare = record, by code). The 16 questions of the 4 remade sets agree, sure (first blind for each).
+  - Ran (main 294c7ea, load ~1.3, agent on 0131): types 0; npm test 456 pass; check-made 0 (no unit listed make again now except s2-p1-4, which 0131 replaces); check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Found:** `readersMade` (made-blind.ts:208) demands each compare's items equal the sheet now. After 0131 swaps s2-p1-4 -> s2-p1-5, compare-7 no longer fits the sheet, so `--readers --blinds 7,8` would fail. So: 0133 is blind 8 alone; 0134 is blind 9 + readers-8-9 (one sheet). Validation by rule 8 reads blind files per id, so p2-2, p3-2, p4-2 have 2 blinds after 0133 (7 and 8); s2-p1-5 after 0134 (8 and 9).
+- **Queue:** 0131 (running since ~12:31 IST), 0132, 0133 (sent), 0134 (sent). Agent not idle.
+- **On 0131 / 0132:** as round 108 below.
+- **On 0133 (sent):** blind 8 of whole sheet (24 items expected: sets p1-3, p2-2, p3-2, p4-2, s2-p1-5, alone q11-4, q16-3, q18-2, q19-4); stops if no 0132 line; no readers. Check: blind commit alone first; only 2 new files in checks/made; my blind answers to s2-p1-5's 4 questions from the sheet first.
+- **On 0134 (sent):** blind 9 + readers-8-9; stops if 0133 not on main or made/ changed since. Check: blind commit first; 3 new files only; readers totals by code against blind-8/9.
+- **Next notes to write:** validation run by 0125's rule after 0134 (expect p2-2, p3-2, p4-2, s2-p1-5 if blinds sure; check-made decides). Then the small gap-longest mend. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
+- **Findings, person list, open with owner:** as round 93 below (unchanged).
+
+## Earlier rounds
+
+- **Round 108:**
+
 **Written:** Fri 18 Dec 2026, 12:28 IST, round 108.
 
 - **Head of `main` last reviewed:** `ad6f9ec` (0128; 0127 `a39b240`). **Sound.** Both reports read whole.
@@ -16,7 +34,6 @@
 - **Next notes to write:** blind 8 + readers-7-8 (`--readers --blinds 7,8`) after 0132 is queued/started (s2-p1-5 then gets its first blind in 8; it needs a 9th, or blind 9 of the whole sheet). Then validation run by 0125's rule (expect p2-2, p4-2, p3-2 if blinds 7/8 sure). Then the small gap-longest mend. Then slot 2 briefs: p1 (exists; made), p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
 - **Findings, person list, open with owner:** as round 93 below (unchanged).
 
-## Earlier rounds
 
 - **Round 107:**
 
