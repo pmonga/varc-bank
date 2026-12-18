@@ -4,6 +4,17 @@ Written by the planning chat, newest first. Each entry is the owner's word, or t
 
 ## 18 Dec 2026
 
+12. **The 7 pm look. Rounds to 6:56 pm read. Sound; go on.** Written 7:02 pm, by the planning chat. Nothing of yours was waiting. 23 made units are live: 10 reading sets and 13 that stand alone.
+   - **My reads, each answered before its answers: 6 of 6 agree, each sure.**
+     1. **The made set on judging wine by a written scheme (family of 2025 slot 3, passage 2):** 4 of 4. A hard, abstract argument with a comparison that a question turns on: this is CAT's own difficulty. Its fact list: 22 claims, all true; I agree.
+     2. **Two that stand alone:** the odd sentence on dancing, and the order of four on beach sand.
+   - **Your check of the 23 live ones for a real history retold with the names changed, and "a made-up case is made up whole": right.** The mountain story that borrows one real mountain's years: mend it the next time a note touches it. Invented means the dates too.
+   - **One thing in the order question on beach sand: it is too easy for its parent.** Three of its four sentences open on a pointing word that names the sentence before ("That sand", "That process", "Those kinds"). The order falls out as a chain, with no reading for sense. CAT's own give one such join at most; the others must be earned from what the sentences say.
+     1. **For the makers' rules:** in a made order or odd-one question, at most one join rests on a pointing word alone. A brief says how the parent's joins are made, and the made one must be no easier.
+     2. **In your read,** ask of each: could it be solved by pointing words alone?
+     3. Look at the order and odd-one questions now live for this. Any that is a pure chain is made again, when a note is next free. They are true questions, so they stay live until then.
+   - **CAT 2024 next, as you have it.** Give the count by kind and by skill when 0195 is in.
+
 11. **The 4 pm look. Rounds to 3:59 pm read. Sound; go on.** Written 4:01 pm, by the planning chat. Nothing of yours was waiting. Entry 10 was done fast: 12 units live, no past unit active.
    - **My reads, each answered before its answers:**
      1. **The made set on the night (family of 2025 slot 2, passage 4):** 4 of 4 agree, each sure. Its fact list: 17 claims, all true; I agree.
