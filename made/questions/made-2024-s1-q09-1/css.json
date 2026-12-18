@@ -1,0 +1,42 @@
+{
+  "asks": "the summary that best keeps the essence of a short paragraph",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "an imagined country's driving instructors, who once paid learners little heed, now care whether their lessons work for them, after shifts in society and in cars"
+  },
+  "entry_point": "the turn 'That has changed' and the closing line",
+  "ways": [
+    "The arc from little heed to care"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "it echoes the closing line's three tests",
+      "parent_choice": "2",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it names the learners who expect more, a line the paragraph does hold",
+      "parent_choice": "3",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "it names the change in cars, which the paragraph does speak of",
+      "parent_choice": "4",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: it echoes the three tests"
+    }
+  }
+}

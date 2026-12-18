@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s1-q09-1",
+  "answer_form": "choice",
+  "text": "Read the paragraph, then pick the summary of it that keeps its essence best.\nDriving instruction is the work of turning nervous beginners into drivers who can go out alone and come home safe. In the imagined country of Varnland, instructors once seldom asked whom they were teaching. A little checking went on, as when one school counted first-time passes, yet instructors held they knew their trade. That has changed, driven by shifts in society and in cars. Learners now expect more, chiefly because their cars change gear, brake and even park by themselves. Swayed by the same shifts, instructors now seek to learn whether lessons work for learners, by three tests: calm driving, early solo trips and a crash-free first year.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Swayed by changes in cars, Varnland's instructors now take care to fit the newest aids for braking and parking into every lesson they give."
+    },
+    {
+      "id": "2",
+      "text": "Varnland's instructors, who once paid learners little heed, now care whether their lessons work for them, a change brought by shifts in society and cars."
+    },
+    {
+      "id": "3",
+      "text": "Learners in Varnland now expect more of their lessons, chiefly because friends and family who learned to drive lately have told them what good teaching is like."
+    },
+    {
+      "id": "4",
+      "text": "Varnland's instructors now score every learner at the end of each lesson, marking calm driving, early solo trips and a crash-free first year."
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}
