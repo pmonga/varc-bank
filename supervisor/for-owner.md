@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 03:40 IST. Entry 15 taken in: the pace is set.** All checks pass (500 tests) on `main` `7baa312d`.
+  - The first blind reading of the 16 new draft items: 16 of 16 agree with the makers, none unsure. The second (0225) is running; that is the last reading these get.
+  - From now: one note waiting at a time, the next sent no sooner than 15 minutes after a report. I took back one queued note (0226, unstarted) to keep to this; it goes again after 0225.
+  - The Fable trial note goes out in its turn, after the validate and remake notes now in line.
+
 - **18 Dec 2026, 22:54 IST. The archives set is made again, on hotels of a made-up city (draft). Sound.** All checks pass (500 tests) on `main` `a1a9836`.
   - The old archives set and its four questions are gone.
   - I answered the four new questions before reading their answers: 4 of 4 agree.

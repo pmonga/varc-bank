@@ -1,5 +1,28 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 03:35 IST, round 178.
+
+- **Owner entry 15 (19 Dec, 3:22 am) taken in. It binds the pace from now:**
+  1. Two blind readings of each new unit, no more. A unit the two readers part on is made again once; part again: dropped, its parent waits.
+  2. **One note at a time.** After each report, the next note is sent **no sooner than 15 minutes later** (by the report's `finished` time). Never more than one note waiting.
+  3. Order: CAT 2024 a slot a batch, as before; then learning notes for skills that have none; then back by year.
+  4. Entry 13 stands (live-set remakes for cast; count by kind and skill; chains of pointing words).
+  5. **Fable trial, one note** (entry 15, points 1-4): two past passages that already have a live made set each get one more set made by a fresh session on `claude-fable-5-2`; kept in a trial folder, never `made/`, never active; fact list + two blind readings each; a blind A/B pair per passage, order by code, key file; tokens and time of each maker in the report. The planning chat decides. Not yet sent.
+- **Head of `main` last reviewed:** `7baa312d` (0224 merge). Report 0224 read whole. **Sound.**
+  - Diff `5d1ba26a..7baa312d`: only `checks/made/blind-24.json`, `compare-24.json`, BANK_STATUS 1 line. No code, test, package, protected, made or past_papers change.
+  - 16 items, 16 agree, 0 differ, 0 not sure (my count from compare-24.json). Nothing to read by the differ rule.
+  - Agent's slip: committed the blind file twice (second commit rewords two whys that ran 8 words of the sheet; answers and sure unchanged, it says, checked by diff). Before the compare, so blindness holds. Harmless; no action.
+  - Ran (main 7baa312d, agent on 0225): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (37 active, 0 validated, 10 draft).
+- **0226 withdrawn, unstarted** (entry 15: one note waiting at most, 15 min after a report). Its text is kept at `~/scratch-varc/round178/`. **Send it again as 0226, unchanged, as the next note,** no sooner than 15 min after 0225's report.
+- **Queue:** 0225 (running). Nothing waiting.
+- **On 0225:** only blind-25/compare-25/readers-24-25 + BANK_STATUS; blind commit alone first; any differ or not sure: read that unit myself. Units both readers sure and agree may then be validated; a unit they part on is made again once (entry 15).
+- **Next notes, one at a time, each 15+ min after the last report:** 0226 again (brief 2025-s1-p3 loosened); then validate the units 24 and 25 both sure and agree, take out old made-2025-s2-q24-1; the remake of 2025-s1-p3 (copy of 0221); the Fable trial note; the 3 other failed live sets (2025 s2 p1, s2 p4, s3 p3); CAT 2024 slot 3 onwards; chain-of-pointing-words remakes (entry 12).
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+### Round 177 (the top of state then)
+
 **Written:** Fri 18 Dec 2026, 23:05 IST, round 177.
 
 - **Head of `main` last reviewed:** `5d1ba26a` (0223 merge). Reports 0222 and 0223 read whole. **Both sound.**
@@ -13,8 +36,6 @@
 - **On 0226:** only the brief + BANK_STATUS; rule-4 fields (incl. tone) equal, check by my own code against the old brief; no arts word or cast left; read it whole.
 - **Next notes to write:** after 0225, validate the units both blinds sure and agree, take out old made-2025-s2-q24-1. Remake of 2025-s1-p3 from the loosened brief (as 0221; old p3-2 out only when the new is validated, so keep it live). Then the 3 other failed live sets (2025 s2 p1, s2 p4, s3 p3): loosen, remake. Chain-of-pointing-words remakes (entry 12), rest as round 173 below.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
-
-## Earlier rounds
 
 ### Round 176 (the top of state then)
 

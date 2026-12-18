@@ -1903,3 +1903,13 @@ One short entry for each round, newest last.
 - Decided: nothing.
 - Sent: 0226 (brief 2025-s1-p3 loosened to moves, first of the 4 failed live sets).
 - Queue: 0224 (running), 0225, 0226.
+
+## Round 178 — Sat 19 Dec 2026, 03:28–03:40 IST
+
+- New: report 0224; merge `7baa312d`. Owner entry 15 (pace; Fable trial). Agent on 0225.
+- **Merge reviewed: `7baa312d` (0224). Sound.** Only blind-24, compare-24, BANK_STATUS line. 16 agree, 0 differ, 0 not sure (my count). Blind file committed twice before the compare (two whys reworded for the 8-word check); blindness holds.
+- Ran on 7baa312d: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 files (37/0/10).
+- Entry 15 taken in: one note at a time, next sent 15+ min after each report; two blind readings per unit, no more.
+- **Withdrew 0226 (unstarted)** to keep that pace; text kept in `~/scratch-varc/round178/`; to be sent again unchanged after 0225's report + 15 min.
+- Decided: nothing.
+- Sent: nothing. Queue: 0225 (running).
