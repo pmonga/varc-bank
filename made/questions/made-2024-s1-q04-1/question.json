@@ -1,0 +1,29 @@
+{
+  "id": "made-2024-s1-q04-1",
+  "answer_form": "typed",
+  "text": "Five sentences are given below, numbered 1 to 5. Four of them, put in order, make one paragraph. Key in the number of the sentence that does not belong.\n1. As a rule, when more people join a volunteer rota, each one's turns of duty come round less often.\n2. A second deep change works as well: would-be helpers now choose among far more causes, from charity runs to distant appeals.\n3. That decline is commonly blamed on busier mornings, heavier traffic and stricter checks on anyone who works with children.\n4. Yet busy mornings and checks are nothing new; a deeper cause is likelier: people now move so often that few feel a street is theirs, owing to short leases, roving jobs and scattered families.\n5. In the imagined town of Fallowmere, fewer people now see children across the road each morning: a puzzle, given more retired people than ever and loud praise for helpers.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "As a rule, when more people join a volunteer rota, each one's turns of duty come round less often."
+    },
+    {
+      "number": 2,
+      "text": "A second deep change works as well: would-be helpers now choose among far more causes, from charity runs to distant appeals."
+    },
+    {
+      "number": 3,
+      "text": "That decline is commonly blamed on busier mornings, heavier traffic and stricter checks on anyone who works with children."
+    },
+    {
+      "number": 4,
+      "text": "Yet busy mornings and checks are nothing new; a deeper cause is likelier: people now move so often that few feel a street is theirs, owing to short leases, roving jobs and scattered families."
+    },
+    {
+      "number": 5,
+      "text": "In the imagined town of Fallowmere, fewer people now see children across the road each morning: a puzzle, given more retired people than ever and loud praise for helpers."
+    }
+  ],
+  "passage": null
+}

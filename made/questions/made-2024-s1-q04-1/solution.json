@@ -1,0 +1,49 @@
+{
+  "answer": "1",
+  "right_order": [
+    5,
+    3,
+    4,
+    2
+  ],
+  "ways": [
+    {
+      "name": "The puzzle and its causes",
+      "steps": [
+        "The opener states the fall in helpers as a puzzle.",
+        "The sentence with 'That decline' gives the common blame; the next weighs it and offers a deeper, likelier cause.",
+        "The sentence on 'a second deep change' gives one more cause.",
+        "These four all explain the fall; the rule about what follows when more people sign up is left out."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "it opens 'A second deep change', which counts on the deeper cause given before it, and 'works as well' adds a further cause of the same fall: helpers spread over more causes"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "its 'That decline' needs the fall the opener states, and the next sentence answers it, weighing its busy mornings and checks"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the paragraph turns on it: it weighs the common blame ('nothing new') and gives the likelier, deeper cause, with what brought it"
+    },
+    {
+      "choice": "5",
+      "why_wrong": "it states the puzzle the others try to explain: the fall that 'That decline' points back to"
+    }
+  ],
+  "check": "opener: the fall in helpers, a puzzle against two trends; 'That decline' (the one join by a pointing word alone) gives the common blame; 'Yet ... nothing new' weighs that blame and gives a deeper cause (a turn, by sense); 'A second deep change ... as well' adds one more cause (an added cause, by sense). The rule on more people signing up speaks of the opposite movement and explains no part of the fall: first, it would open a paragraph about a fall with a rule about a rise; after the opener, it would stand between the fall and the blame of 'That decline' and explain nothing; after the blame, it would part the blame from the sentence that weighs it; after the deeper cause, it is no deep change, and it would part the first deep change from 'a second'; last, no sentence leads to it and it would close on the opposite movement. No sentence of the four needs it",
+  "sure": "sure",
+  "doubt": null
+}
