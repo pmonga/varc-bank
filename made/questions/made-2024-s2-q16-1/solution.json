@@ -1,0 +1,38 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "The bare 'They' and the group it needs",
+      "steps": [
+        "The line after the third gap opens on a bare 'They', who came by wagon on the new roads and changed and added to what had stood for centuries.",
+        "That 'They' cannot mean the herders and carvers of the early age, who met on foot before the roads; it needs the later troupes named just before it.",
+        "Only the given sentence names the troupes and says they did not start the spread: it goes just before that line; find the choice that names that gap."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "gap 1 parts the carvers' carrying from 'Those first journeys', which would then point to the troupes' journeys, not the first ones; and 'They came by wagon' later is left with no group named before it"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "gap 4 comes after 'They came by wagon on the new roads', a line that already needs the troupes named just before it; there the sentence comes too late, and only echoes the closer"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "gap 2 is followed by the turn to the early age, so 'They came by wagon on the new roads' would fall to the herders and carvers, who met on foot centuries before the roads"
+    }
+  ],
+  "check": "the opener moves the start of the spread centuries before the road age; two lines give the early exchange (the herders' wish, the far carvers who remade their puppets); 'Those first journeys' points back to it; the turn says the early age differed, its herders and carvers equal in means; then 'They came by wagon on the new roads' needs a later group named just before it, and only the given sentence names one; the closer says no troupe could have spread so fast had the spread not begun before. At gap 3 the bare 'They' is met; at gap 1 it parts 'Those first journeys' from the journeys it means; at gap 2 'They' falls to the herders and carvers; at gap 4 the line that needs the troupes has already come. The sentence makes a claim about the troupes, so it cannot sum up any later part",
+  "sure": "sure",
+  "doubt": null
+}

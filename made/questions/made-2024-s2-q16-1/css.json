@@ -1,0 +1,42 @@
+{
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "a made-up country's puppet shows spread first by herders and far carvers, then by touring troupes on the roads; a bare 'They' needs the troupes named"
+  },
+  "entry_point": "the bare 'They came by wagon on the new roads', and the given sentence's 'touring troupes'",
+  "ways": [
+    "The bare 'They' and the group it needs"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "the move from the carvers' journeys to the routes still used after the roads seems to invite a word on the later troupes",
+      "parent_choice": "1",
+      "fault": "too early: before what it rests on"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "the closer says the spread had begun long before, which the sentence seems to echo",
+      "parent_choice": "2",
+      "fault": "too late: after the line that needs it"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the routes still walked after the roads came seem a fit lead-in to a word on the road age's troupes",
+      "parent_choice": "3",
+      "fault": "a gap chosen by a shared theme, not by a link"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: the line on the routes seems to invite it"
+    }
+  }
+}
