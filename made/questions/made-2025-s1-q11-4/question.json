@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s1-q11-4",
+  "answer_form": "choice",
+  "text": "One sentence has been taken out of the paragraph below. Pick the gap, 1 to 4, where it fits best.\nSentence: 'Many hands make light work,' runs the old proverb, and a raising day put it to the test.\nParagraph: In many farming districts of North America in the 1800s, a new barn was often the work not of one family alone but of its neighbours together. ____(1)____ From first light on that day the neighbours lifted the timbers into place, and often by evening the whole frame stood on what had been a bare foundation. It is hard to think of a quicker way to turn good will into a building. ____(2)____ Yet the raising was only the last and shortest part of the work. For weeks beforehand, a skilled framer had shaped the heavy beams and cut the joints by which they would lock together. ____(3)____ He marked each piece as well, so that helpers who had never seen his plan could tell where it belonged. ____(4)____ Today such raisings are rare, though some Amish communities still hold them.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Gap 2"
+    },
+    {
+      "id": "2",
+      "text": "Gap 3"
+    },
+    {
+      "id": "3",
+      "text": "Gap 1"
+    },
+    {
+      "id": "4",
+      "text": "Gap 4"
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}

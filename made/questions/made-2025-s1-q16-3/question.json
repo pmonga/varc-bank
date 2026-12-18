@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s1-q16-3",
+  "answer_form": "choice",
+  "text": "Read the paragraph, then pick the summary of it that keeps its essence best.\nFew things in the science of hearing are better established than that loud sound can ruin hearing for good, and the point matters because the harm gathers quietly over years of concerts, headphones and noisy work. Sound is picked up by hair cells, tiny receptors deep in the inner ear, each crowned with a tuft of stiff bristles that bend as sound waves pass. After one loud night the bristles may only be strained, and the dull, ringing ears of the next morning usually recover within a day or two; after loud sound again and again, the cells themselves start to die. In mammals a hair cell that dies is never replaced, though birds can grow new ones. Each cell lost leaves some band of pitch a little fainter, and the losses mount. At last the ear can no longer pick out a voice in a noisy room, a deafness that no hearing aid can wholly undo.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "One loud night strains the ears for only a day or two, while loud sound heard again and again kills the hair cells of birds, which can then grow new ones."
+    },
+    {
+      "id": "2",
+      "text": "Repeated loud sound kills hair cells in the inner ear that mammals never replace, and as the losses mount they become a deafness that lasts a lifetime."
+    },
+    {
+      "id": "3",
+      "text": "Loud sound wears away the hair cells that line the ear canal, and their loss can leave a person's ears ringing for the rest of their life."
+    },
+    {
+      "id": "4",
+      "text": "Hair cells are tiny receptors deep in the inner ear, each crowned with a tuft of stiff bristles that bend as sound waves pass."
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}

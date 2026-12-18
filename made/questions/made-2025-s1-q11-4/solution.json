@@ -1,0 +1,39 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Claim, proverb, the day itself",
+      "steps": [
+        "Read the given sentence: a general claim about how the group works.",
+        "Find the general line it spells out and the example that follows.",
+        "The gap between them fits.",
+        "Find the choice that names that gap."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "by gap 2 the raising day has been told and praised; the sentence brings in 'a raising day' as new and looks ahead to a test already over, and 'that day' after gap 1 is left with no day before it"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "gap 3 cuts the framer off from 'He marked each piece', whose 'He' needs the framer just before it; the work there is one man's, not many hands', and 'that day' after gap 1 is left with no day before it"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the lines on either side of gap 4 are about the marked pieces and raisings today, with nothing on many people working together; the test the sentence looks ahead to does not follow, and 'that day' after gap 1 is left with no day before it"
+    }
+  ],
+  "check": "the first line says a barn was the work of neighbours together, not of one family; it names no day; the proverb puts that as a general claim about working together and brings in 'a raising day'; the next line's 'that day' points straight back to it and tells the day. Without the sentence at gap 1, 'that day' has no day before it, so every other gap fails; gap 2 also comes after the day is told and praised, gap 3 also parts 'He' from the framer, and gap 4 also sits among lines with no tie to working together. The sentence's 'a raising day' brings the day in as new, and its test is told after it, so it cannot sum up any later part",
+  "sure": "sure",
+  "doubt": null
+}

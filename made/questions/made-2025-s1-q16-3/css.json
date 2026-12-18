@@ -5,7 +5,7 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "the paragraph opens with a settled finding and why it matters, defines the receptors, contrasts a strain that passes with cells that die, and follows the dead cells to a deafness that lasts"
+    "in_our_words": "the paragraph opens with a settled finding and why it matters, defines the hair cells, sets one loud night against loud sound again and again, and follows the dying cells, never replaced in mammals, to a deafness that lasts"
   },
   "entry_point": "the chain of cause from the third sentence on",
   "ways": [
@@ -19,14 +19,14 @@
       "fault": "part for the whole"
     },
     {
-      "choice": "3",
-      "why_tempting": "its first half matches the paragraph's contrast of one loud evening with loud sound again and again",
+      "choice": "1",
+      "why_tempting": "its first half matches the paragraph's one loud night set against loud sound again and again",
       "parent_choice": "2",
       "fault": "twist or reversal"
     },
     {
-      "choice": "2",
-      "why_tempting": "it names the paragraph's key words, hair cells and loud sound",
+      "choice": "3",
+      "why_tempting": "it names the paragraph's key words, hair cells, loud sound and ringing ears",
       "parent_choice": "4",
       "fault": "outside the text"
     }
@@ -35,7 +35,7 @@
     "steps": 4,
     "reading_needed": "the whole paragraph",
     "best_wrong": {
-      "choice": "3",
+      "choice": "1",
       "closeness": "fair: half of it matches"
     }
   }

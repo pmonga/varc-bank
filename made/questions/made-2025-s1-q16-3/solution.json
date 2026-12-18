@@ -1,0 +1,38 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Follow the chain of cause to its end",
+      "steps": [
+        "Trace the chain of cause the text builds.",
+        "Take that chain as the essence.",
+        "Find the one choice that carries it to its end.",
+        "Accept a small addition when no other choice keeps the chain."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "it gives only the sentence that defines the hair cells and leaves out the whole chain from loud sound to lasting deafness"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "its first half matches the paragraph's one loud night, but it puts the dying cells in birds, which the paragraph names only as the ones that grow new cells, and so it stops before the deafness the chain ends in"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the paragraph puts the hair cells deep in the inner ear, not lining the ear canal, and it never says the ringing lasts for life; the ringing it names clears within a day or two"
+    }
+  ],
+  "check": "the chain runs loud sound again and again, hair cells die, mammals never replace them, the losses mount, a deafness no hearing aid undoes; the chosen summary keeps every link; 'lasts a lifetime' goes a little past 'never replaced' and 'no hearing aid can wholly undo', but no other choice keeps the chain",
+  "sure": "sure",
+  "doubt": null
+}

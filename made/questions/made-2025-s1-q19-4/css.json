@@ -5,22 +5,22 @@
     "paragraphs": [
       1
     ],
-    "in_our_words": "a common belief about children of big families, what a family meal shows, what changes once they leave home, and the turn that puts the cause in the crowded table, for anyone"
+    "in_our_words": "what a town says of its choir's back row, set against its front; the writer's winter among them; what changed once the piano was moved; and the turn that puts the cause in how clearly the note reached them, for anyone"
   },
-  "entry_point": "the closer's 'Yet' and 'that move', then the pointers 'such a family' and 'that lunch'",
+  "entry_point": "the closer's 'Yet' and 'that move', then the pointers 'those back-row singers' and 'that winter'",
   "ways": [
     "Closer, pair, change, read off"
   ],
   "traps": [
     {
       "choice": "1324",
-      "why_tempting": "its broad claim about anyone at a crowded table looks like a way to open",
+      "why_tempting": "its broad claim about anyone out of reach of the note looks like a way to open",
       "parent_choice": "1342",
       "fault": "a closing line put first"
     },
     {
       "choice": "3421",
-      "why_tempting": "the sentence on leaving home speaks of the same children, so it seems to follow the opener at once",
+      "why_tempting": "the sentence on the piano's move speaks of the same singers, so it seems to follow the opener at once",
       "parent_choice": "3241",
       "fault": "breaks a fixed pair"
     }

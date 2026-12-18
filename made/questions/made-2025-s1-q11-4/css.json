@@ -1,0 +1,42 @@
+{
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "the opening line makes a barn the work of neighbours together; the proverb states that as a claim about working together and brings in the day, which the next line tells; the proverb fits between the claim and its instance"
+  },
+  "entry_point": "the given sentence's 'a raising day', and 'that day' just after gap 1",
+  "ways": [
+    "Claim, proverb, the day itself"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "a proverb could seem to round off the paragraph just before its last turn to raisings today",
+      "parent_choice": "2",
+      "fault": "no tie to the lines around it"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "the praise of the raising just before gap 2 seems to invite a proverb",
+      "parent_choice": "3",
+      "fault": "repeats what is already shown"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "a proverb could seem to lead into the matter of the framer's marks",
+      "parent_choice": "4",
+      "fault": "breaks a run on another point"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: the praise invites a proverb"
+    }
+  }
+}
