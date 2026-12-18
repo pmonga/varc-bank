@@ -1,0 +1,39 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "Claim, motto, instance",
+      "steps": [
+        "Read the given sentence: a general claim about how the group works.",
+        "Find the general line it spells out and the example that follows.",
+        "The gap between them fits.",
+        "Find the choice that names that gap."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-reference-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "the lines before gap 4 are about slack in the rope, not about how the party works together, so the motto has nothing to tie to there"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "by then the example has already shown the party acting as one; the motto would only repeat it, and the next line turns to the rope's handling"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "gap 3 sits between the line that opens the matter of the rope's handling and the lines on slack that carry it on; the motto would break that run"
+    }
+  ],
+  "check": "the first line says the party is one body; the motto says the same as a maxim; the line after gap 1 is its instance, the others acting at once for the one who fell; no other gap has a line on how the party works on both sides",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s1-q11-2",
+  "answer_form": "choice",
+  "text": "One sentence has been taken out of the paragraph below. Pick the gap, 1 to 4, where it fits best.\nSentence: 'All for one, one for all,' as the musketeers in Dumas swore.\nParagraph: A roped party on a glacier is less a file of separate climbers than a single body. ____(1)____ When one of them breaks through a snow bridge, all the others drop at once and drive their axes into the snow, and the rope holds the one who fell. It is a simple drill, and few habits in the mountains do more good. ____(2)____ The rope itself needs care. ____(3)____ Too much slack lets a fall gather speed before anyone feels it. Too little, and a single stumble drags the next climber off his feet. ____(4)____ On steep rock, by contrast, many parties take the rope off altogether, since there a falling climber is likelier to pull the others down than to be held by them.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Gap 1"
+    },
+    {
+      "id": "2",
+      "text": "Gap 2"
+    },
+    {
+      "id": "3",
+      "text": "Gap 4"
+    },
+    {
+      "id": "4",
+      "text": "Gap 3"
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}
