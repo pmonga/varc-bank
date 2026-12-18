@@ -1,0 +1,30 @@
+[
+  {
+    "item": "set 1, question 1",
+    "answer": "3",
+    "why": "The school in question measures a wine's merit from the absence of faults, with lesser rules pricing each defect. Its opposite judges a bottle by positive qualities on its own terms. (3) does that: the faults are only noted, not used to rank or score. (1) claims a different stance in name but in practice ranks by fault count, so it is the school itself. (2) begins at a perfect mark and subtracts per defect, again the fault-counting view under a new label. (4) names the rival school but scores first by the cost of faults, so the method is still the fault-based one.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 2",
+    "answer": "4",
+    "why": "Checked against each paragraph: the appeal of fairness (first), the two doubts about grasp and lost variety (second), reasoning from premises (third), the calendar comparison of clashing theories each fit to its own kind (fourth), and the last paragraph's point that no wine signals its theory, so the scheme stays a tool for a taster. (4) carries all five. (1) is too extreme: the author does not call the scheme worthless or say no rules can ever be trusted. (2) reverses the second doubt (rules drain depth, not keep it) and the ending (theories have not converged). (3) treats the taster-like idiom as a strength when the author calls it a danger, and claims calendars show the scheme could judge all wine, which the last paragraph denies.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 3",
+    "answer": "1",
+    "why": "The plan is to pick, per wine, the theory that fits it. That only works if one can tell, by some principled means, which theory fits a given wine before judging; the last paragraph names exactly this as the missing condition. (2) would replace the plural picture with a single theory, which the comparison does not need and in fact cuts against. (3) is stronger than needed: a wine could share features of two kinds and the plan could still choose the closer fit. (4) is not needed and would make choosing a theory pointless; the comparison assumes the theories differ.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 4",
+    "answer": "2",
+    "why": "(2) has no support: the author says the theories have not come together and show no sign of it, and ends by saying context keeps its value, so neither half of (2) follows. (1) rests on the opening promise of fairness to the unknown and freedom from famous palates, plus the second paragraph's point that a scheme records only traces. (3) restates the second doubt, the chain from learning rules to uniform wines to lost variety. (4) follows from the fourth paragraph, where calendars clash yet share a structure and each theory is matched to a kind of wine.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
