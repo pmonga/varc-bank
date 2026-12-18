@@ -1275,3 +1275,11 @@ One short entry for each round, newest last.
 - Owner entry 9 taken in: **sent 0140** (four slot 2 units from 0139's briefs), **0141** (their fact lists), **0142** (made-blind `--draft`: blind readings of draft units only). Decided, the owner's to overrule: blind readings of draft units only from now.
 - for-owner: Taken in 13:08; Decided 13:08 (two).
 - Queue: 0139 (running), 0140, 0141, 0142.
+
+## Round 114, Fri 18 Dec 2026, 13:13–13:16 IST
+
+- New: 0139's report (read whole); merged `38a474f`. No new owner entry. Agent on 0140; 0141, 0142 queued.
+- **Reviewed `c683dc8..38a474f` (0139). Sound.** Only 4 draft briefs and one BANK_STATUS line. Read each brief against its parent (set p4 with q18-q21; q17; q23; q24): faithful; right answers and trap mapping correct. My 5-word search of brief against parent text: 0 runs.
+- Ran in my copy (main `38a474f`, load ~4.4): types 0; npm test 469 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- Decided nothing. Sent nothing (queue two behind the running note). for-owner: nothing new.
+- Queue: 0140 (running), 0141, 0142.

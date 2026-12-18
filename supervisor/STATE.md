@@ -1,5 +1,21 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 13:16 IST, round 114.
+
+- **Head of `main` last reviewed:** `38a474f` (0139 merge). **Sound.** 0139 report read whole.
+  - Diff from `c683dc8`: 4 new briefs (`made/briefs/2025-s2-p4`, `-q17`, `-q23`, `-q24`, all draft) + BANK_STATUS 1 line. No package, protected, code, test, past_papers, checks/, made unit change. No secret.
+  - Read each brief against its parent (passage p4 + q18-q21; q17; q23; q24): subject, frames, right answers, trap-to-choice mapping all right. My 5-word search brief vs parent text (~/scratch-varc/r114/runs.py): 0 runs in all 5 slot-2 briefs.
+  - Ran (main 38a474f, load ~4.4, agent on 0140): types 0; npm test 469 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Queue:** 0140 (running since ~13:10 IST), 0141, 0142 (sent r113). Agent not idle.
+- **On 0140 / 0141 / 0142:** as round 113 below.
+- **Next notes to write (when the queue drops to one):** as round 113 below: blind 10 of draft sheet (alone, committed first), blind 11 + readers-10-11 --draft (use 0142's actual CLI); then validation by rule 8 (or remake where readers part). Then slot 3 briefs: p1-p4, alone q07 q08 q09 q15 (re-check rule 2 by code first). Skill notes: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small mends as round 113.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: past VARC held for own section; teacher for person list.
+
+## Earlier rounds
+
+- **Round 113:**
+
 **Written:** Fri 18 Dec 2026, 13:09 IST, round 113.
 
 - **Head of `main` last reviewed:** `c683dc8` (0138 merge `c830637` + Planning chat's docs v1.05 `8114bd2` merged in; 0137 `19f19db`). **Sound.** 0137, 0138 reports read whole.
@@ -15,8 +31,6 @@
 - **Next notes to write:** blind 10 of draft sheet (alone, committed first) and blind 11 + readers-10-11 --draft; then validation by rule 8 (or remake where readers part). Then slot 3 briefs: p1-p4, alone q07 q08 q09 q15 (re-check rule 2 by code first). Notes for skills without one (entry 9/7): M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line; a "too weak" example for S-eliminate (S-eliminate.json lines 11, 22 and S-main-point.json line 34 say "six"). Write the next when the queue drops to one.
 - **Decided this round (the owner's to overrule):** one-word all-tie choices rightly not counted (q15-2); blind readings of draft units only from 0142. for-owner Decided 13:08.
 - **Findings, person list, open with owner:** as round 93 below. Open: past VARC held for own section; teacher for person list. Kinds 2/3 shut by entry 9 (no longer open).
-
-## Earlier rounds
 
 - **Round 112:**
 
