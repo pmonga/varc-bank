@@ -22,5 +22,91 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0218",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "Pearls are among the most prized and loved of jewels.",
+        "mark": "true",
+        "why": "Pearls have been valued as gems across many cultures for millennia; a plain, common judgement. Sentence 3.",
+        "done": "kept"
+      },
+      {
+        "claim": "A common story says a pearl is built by an oyster round a grain of sand.",
+        "mark": "true",
+        "why": "Judged as a belief, not a finding: the grain-of-sand account is the best-known popular story of how a pearl starts. Sentence 3.",
+        "done": "kept"
+      },
+      {
+        "claim": "A pearl seldom begins with a grain of sand.",
+        "mark": "true",
+        "why": "Gem and shell scientists agree sand is rarely the start: a mollusc flushes out sand easily, and natural pearls mostly begin with a parasite or displaced tissue. 'Seldom' fits. Sentence 4.",
+        "done": "kept"
+      },
+      {
+        "claim": "A pearl is grown slowly by the animal from within its own body.",
+        "mark": "true",
+        "why": "A pearl forms inside the mollusc's soft tissue, in a sac of its own cells, layer on layer over time. Sentence 4.",
+        "done": "kept"
+      },
+      {
+        "claim": "A pearl begins when a parasite or a scrap of tissue gets inside a shellfish.",
+        "mark": "true",
+        "why": "The standard account of natural pearls: a boring parasite or a bit of mantle tissue displaced by injury starts the pearl sac. 'Shellfish' covers the oysters and mussels that make them. Sentence 1.",
+        "done": "kept"
+      },
+      {
+        "claim": "The animal walls the intruder off by laying coat on coat round it.",
+        "mark": "true",
+        "why": "The pearl sac lays down concentric layers of nacre round the intruder; this is how a pearl grows. Sentence 1.",
+        "done": "kept"
+      },
+      {
+        "claim": "A pearl's coats are laid down over years.",
+        "mark": "true",
+        "why": "A natural pearl of any size takes years to build; cultured pearls can be grown in a year or two, but the sentence tells the natural start, by parasite or tissue. 'For years' fits. Sentence 1.",
+        "done": "kept"
+      },
+      {
+        "claim": "The coats are given off by mantle cells.",
+        "mark": "true",
+        "why": "The cells that lay down shell and pearl nacre are the outer cells of the mantle; the pearl sac is made of such cells. Sentence 1.",
+        "done": "kept"
+      },
+      {
+        "claim": "What those cells give off is aragonite crystals and a protein called conchiolin.",
+        "mark": "true",
+        "why": "Nacre is aragonite, a form of calcium carbonate, held in an organic matrix named conchiolin, which dictionaries call a scleroprotein; that it is a mix of proteins with some chitin is a finer point that 'a protein' does not deny. Sentence 1.",
+        "done": "kept"
+      },
+      {
+        "claim": "Aragonite is a mineral, and hard beside conchiolin.",
+        "mark": "true",
+        "why": "Aragonite is a crystal form of calcium carbonate, a mineral; about 3.5 to 4 on the Mohs scale, hard and brittle next to the organic matter. The sentence sets it against the softer conchiolin. Sentence 2.",
+        "done": "kept"
+      },
+      {
+        "claim": "In nacre, aragonite forms flat tablets stacked like bricks.",
+        "mark": "true",
+        "why": "The brick-and-mortar picture of nacre: thin flat aragonite tablets in stacked layers. Sentence 2.",
+        "done": "kept"
+      },
+      {
+        "claim": "Conchiolin is softer and flexible, and binds the tablets like mortar.",
+        "mark": "true",
+        "why": "The thin organic layers between the tablets are soft and give a little; they are the 'mortar' of the standard picture. Sentence 2.",
+        "done": "kept"
+      },
+      {
+        "claim": "Nacre is far tougher than aragonite alone.",
+        "mark": "true",
+        "why": "A well-known finding of materials science: nacre resists cracking hundreds to thousands of times better than plain aragonite, because the soft layers stop and turn cracks. 'Far' fits. Sentence 2.",
+        "done": "kept"
+      }
+    ]
+  }
 }
