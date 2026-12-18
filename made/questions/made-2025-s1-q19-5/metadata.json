@@ -22,5 +22,49 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0203",
+    "on": "2026-12-18",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Ink on a page smears if a hand is dragged across it while it is still wet.",
+        "mark": "true",
+        "why": "Plain experience of wet ink; dry ink does not lift. Sentence 3 says it of anyone's hand; listed as a general working.",
+        "done": "kept"
+      },
+      {
+        "claim": "A left-hander writing a script that runs left to right tends to trail the hand over what was just written, and so may smudge it and ink the side of the hand.",
+        "mark": "true",
+        "why": "The well-known cause of the left-hander's smudge and inky hand edge. Sentences 1 and 2 tell it of the imagined family; only the general working is listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "The smudging comes from how long the ink stays wet, not from the hand itself: with ink that dries fast, a left-hander's page smears little more than anyone's.",
+        "mark": "true",
+        "why": "The common advice to left-handers is a quick-drying ink or pen for this reason. Sentences 3 and 4; that the family's notebooks were clean within a month is of the made-up case and is not listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "Fountain pen ink dries more slowly on the page than the ink of quick-drying pens.",
+        "mark": "true",
+        "why": "Fountain pen ink is a thin water-based ink that soaks in and dries slowly; quick-drying pens are made to dry at once. Sentence 4.",
+        "done": "kept"
+      },
+      {
+        "claim": "Fountain pens were once the common pen at home and were later replaced by quick-drying pens.",
+        "mark": "true",
+        "why": "Ballpoints and later quick-drying pens took over everyday writing from fountain pens in the middle of the twentieth century. Sentence 4 says it of the imagined house; the general change is listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "Left-handers are often said to write a messier hand than right-handers.",
+        "mark": "true",
+        "why": "Sentence 2 gives it as the grandmother's belief; as a belief, it is a common one, and is judged as that, not as a finding.",
+        "done": "kept"
+      }
+    ]
+  }
 }
