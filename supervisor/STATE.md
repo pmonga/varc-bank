@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 17:40 IST, round 143.
+
+- **Head of `main` last reviewed:** `d29c3cf` (0180 merge; 0179 `e76bf13`). Reports 0178, 0179, 0180 read whole. **All sound.**
+  - Diff `7779954..d29c3cf`: 0179: q17-1 metadata.json only (status active, version 3, review entries supervisor 0179 + owner 0143) + BANK_STATUS. 0180: blind-18 (own commit `4d98c08`, alone, first), compare-18 (draft, 1 item, agree, sure) + BANK_STATUS. No code, test, package, protected, past_papers change; no secret; no skip/only/todo.
+  - 0179's agent printed some of draft q10-2's text on its own screen (said so in its report). Nothing in a file; it was not a blind session, so no blind is spoiled. Told 0182 to print none.
+  - Ran (main d29c3cf, load ~5, agent waiting for 0181): types 0; npm test 500 pass; check-made 0 (23 briefs); check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (22 active, 0 validated, 1 draft).
+- **Queue:** 0181 (next), 0182, 0183, 0184 (last three sent this round).
+- **On 0181:** blind 19 + readers-18-19. Only those 3 files + BANK_STATUS.
+- **On 0182 (sent):** q10-2 validated then active (copy of 0179). Stops if no 0181; leaves draft if readers-18-19 not all agree and sure. Expect q10-2 metadata.json + BANK_STATUS only; after: 23 active, 0 validated, 0 draft; draft sheet empty.
+- **On 0183 (sent):** briefs of 2025-s2-q05 (place), q06 (summary), q22 (odd one out); parent_close where parent not sure (q05 is not sure; check others). Only 3 briefs + BANK_STATUS. Read every line for the grain of 0152 (nothing of the parent's world) and that parent_close names roles only. check-made 26 briefs.
+- **On 0184 (sent):** briefs of 2025-s3-q06 (order) and q14 (odd one out); same checks. 28 briefs.
+- **Next notes to write:** units from 0183's briefs (copy of 0172, one paper; blind to parents, parent_close mark), then their fact lists, blinds, validate/active; same for slot 3 after 0184. Then count by kind and skill when CAT 2025 done (from-owner entry 10.4 / 11); then CAT 2024. Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 142:**
+
 **Written:** Fri 18 Dec 2026, 17:32 IST, round 142.
 
 - **Head of `main` last reviewed:** `7779954` (0178 merge; 0177 `4f59a12`). 0177's report read whole. **0178's report not yet in the mailbox** (merged on main; diff reviewed; read its report next round). **Both sound.**

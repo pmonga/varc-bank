@@ -1566,3 +1566,13 @@ One short entry for each round, newest last.
 - **Sent 0180** (blind 18 on q10-2) and **0181** (blind 19 and readings 18-19).
 - Decided nothing. for-owner: nothing new.
 - Queue: 0179, 0180, 0181.
+
+## Round 143, Fri 18 Dec 2026, 17:40 IST
+
+- New: reports 0178, 0179, 0180 (read whole); merged `e76bf13` (0179), `d29c3cf` (0180). No new owner entry.
+- **Reviewed `7779954..d29c3cf`.** 0179: only q17-1's metadata (active, two review entries) + BANK_STATUS. 0180: blind-18 alone and first, then compare-18 (1 item, agree, sure) + BANK_STATUS. No code, test, package, protected, checks-earlier or past_papers change; no secret; no skip/only/todo.
+- 0179's agent printed part of draft q10-2 on its own screen, and said so. Not a blind session; nothing kept. 0182 told to print none.
+- Ran in my copy (main `d29c3cf`, load ~5): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (22 active, 0 validated, 1 draft).
+- **Sent 0182** (q10-2 validated then active; copy of 0179; waits on 0181's readers), **0183** (briefs of 2025-s2-q05/q06/q22, with parent_close where not sure), **0184** (briefs of 2025-s3-q06/q14).
+- Decided nothing. for-owner: nothing new.
+- Queue: 0181, 0182, 0183, 0184.
