@@ -1,0 +1,42 @@
+{
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "a light piece cheering people who talk to themselves; a hedge softens an official verdict; an invented institute's modest study, held sound"
+  },
+  "entry_point": "the hedge's 'that verdict', and the given sentence's 'made official'",
+  "ways": [
+    "The verdict the hedge softens"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "the line saying the numbers hold up seems to lead into a verdict",
+      "parent_choice": "1",
+      "fault": "breaks a run on another point"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the bold claim can be read as the sum of the study just named",
+      "parent_choice": "2",
+      "fault": "a gap chosen by a shared theme, not by a link"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "the opener promises glad tidings, and the bold claim seems to be them",
+      "parent_choice": "3",
+      "fault": "too early: before what it rests on"
+    }
+  ],
+  "measures": {
+    "steps": 2,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: the study line seems to invite a verdict"
+    }
+  }
+}

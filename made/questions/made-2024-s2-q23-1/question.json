@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s2-q23-1",
+  "answer_form": "choice",
+  "text": "One sentence has been taken out of the paragraph below. Pick the gap, 1 to 4, where it fits best.\nSentence: It has been made official: the 'batty' ones are cleverer than the silent.\nParagraph: Attention, please, all of you who chatter to yourselves at the sink: I have glad tidings. ____(1)____ You have taken the blame for decades. Batty, people said. Not all there. Whispering at the kettle, the spanner, the crossword. And the tips, so many tips! Hush. Think inside your head, as the rest of us do. Yet the tables have turned, and the laugh is yours. ____(2)____ All right, that verdict is perhaps a touch more tangled than it sounds. Fresh work from the Pellmouth Institute of Mind and Habit, as imaginary as Pellmouth itself (do say this bit out loud), hints that naming a chore aloud may help the mind keep track of it. ____(3)____ Shoddy work? Far from it: the numbers hold up. ____(4)____ Its team set four hundred grown-ups to put together a flat-pack shelf, and reported, in its own words, that 'those who named each step aloud finished sooner and went wrong less often.'",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Gap 2"
+    },
+    {
+      "id": "2",
+      "text": "Gap 1"
+    },
+    {
+      "id": "3",
+      "text": "Gap 3"
+    },
+    {
+      "id": "4",
+      "text": "Gap 4"
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}
