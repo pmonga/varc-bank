@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 10:58 IST, round 97.
+
+- **Head of `main` last reviewed:** `ab1cc59` (0113). **Sound.**
+  - Diff from `a3ffec6`: 5 briefs (2025-s1-p2, p3, p4, q10, q17) + BANK_STATUS. No protected, package, scripts, tests, config, past_papers, checks change.
+  - Read p2 (whole), q10 (whole), p3/p4 features, q17 joins: general words, no subject; p3 says "an art form" and p4 one image a little near; check passes; maker must go far (0118 rule 4).
+  - Ran (main ab1cc59, load ~8): types 0; npm test 427 pass; check-made 0 (11 briefs); check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+  - q01, q24 not written (check-made rule 2 forbids). q10, q17 written but parents "not sure" (standalone): no child.
+- **Decided, the owner's to overrule:** rule 2 stays; a parent in doubt gets no made child for now. for-owner Decided 10:58.
+- **Rule-2 parents of 2025, by code (~/scratch-varc/r97-parents.py):** fail: s1 q01 q10 q17 q24 (alone); s2 alone q05 q06 q07 q12 q22, passage-q q09 (p2), q15 (p3), notsure-only q13 (passage q: allowed); s3 alone q01 q06 q14 q16, q10 notsure (passage q: allowed). So: s2 sets p1, p4 ok (p2, p3 blocked); s2 alone ok q17 q23 q24; s3 all 4 sets ok, alone ok q07 q08 q09 q15.
+- **Queue:** 0114 (running since 10:45 IST), 0115, 0116, 0117, 0118. Agent not idle.
+- **On 0118:** stops if 0115 not on main; diff only 3 passages + 12 questions + BANK_STATUS; ids made-2025-s1-p<n>-1, q<nn>-1; answer the 12 blind myself first from made-blind sheet; subjects far (search words listed; check vs past standalones); facts true (incl. wrong choices); right longest <=1 per set; wrong choices plain, like length; parent_doubt of p2's q06 followed; no answer in commits/BANK_STATUS; check-made 0 with closeness.
+- **On 0114 / 0115 / 0116 / 0117:** as round 96 below.
+- **Next notes to write:** after 0118: fact lists of the 3 (fresh session); then blind A, blind B (whole sheet); then the remakes (made-2025-s1-p1-2, s2-p1-2, q11-3, q19-3, q16-2, whatever 0115 lists). Then slot 2 briefs: p1, p4, alone q17 q23 q24 only (list the blocked in the note). Then slot 3: p1-p4, alone q07 q08 q09 q15. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
+- **Findings, person list, open with owner:** as round 93 below (unchanged). Read made facts harder (round 95). Search subjects against past standalones too (round 96).
+
+## Earlier rounds
+
+- **Round 96:**
+
 **Written:** Fri 18 Dec 2026, 10:45 IST, round 96.
 
 - **Head of `main` last reviewed:** `a3ffec6` (0112). **Sound, one fault (the try's subject).**
@@ -18,7 +37,7 @@
 - **Next notes to write:** the maker note for the 7 of slot 1 (after 0113; fact list by a fresh session after making, before blinds; wrong choices under the fact rule; `wrong`-list decision of round 94; subject search includes past standalones); then the 5 (or more) made again (`made-2025-s1-p1-2`, `made-2025-s2-p1-2`, `-q11-3`, `-q19-3`, `-q16-2`; whatever 0115 lists; lean: standalones made again whole as -4/-3; sets: passage + questions whole, new id -3); then fact lists and blinds A/B for all new ones. Then slot 2 briefs, slot 3. Notes after word-in-context: M-argument, M-summary, M-sentence-order, M-paragraph-fit. Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
 - **Findings, person list, open with owner:** as round 93 below (unchanged). Read made facts harder (round 95). Search subjects against past standalones too (round 96).
 
-## Earlier rounds
+
 
 - **Round 95:**
 

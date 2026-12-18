@@ -1087,3 +1087,14 @@ One short entry for each round, newest last.
 - **Sent 0116** (the try made again, new subject, search words reported) and **0117** (the note answered blind again, whole).
 - for-owner: Taken in 10:44; Decided 10:44.
 - Queue: 0113 (running), 0114, 0115, 0116, 0117.
+
+## Round 97 — Fri 18 Dec 2026, 10:47–10:58 IST
+
+- New: the report on 0113 (merged `ab1cc59`). No new owner entry. Agent on 0114 since 10:45 IST; 0115, 0116, 0117 queued.
+- 0113 read whole. 5 of 7 briefs written; q01, q24 refused by check-made rule 2 (on the person list); q10, q17 written but their parents were solved "not sure", so rule 2 refuses a child. My note picked parents the rule forbids: my fault.
+- Merge reviewed: diff only 5 briefs + BANK_STATUS; no protected/code/test/config/past_papers change. Read p2 and q10 whole, p3/p4 features, q17 joins: general, no subject. Ran types 0; npm test 427 pass; check-made 0 (11 briefs); check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- Counted rule-2 parents of 2025 by code: 13 of 24 standalones fail; slot 2 sets p2, p3 blocked.
+- Decided, the owner's to overrule: rule 2 stays; a parent in doubt gets no made child for now.
+- **Sent 0118** (the 3 reading sets of slot 1, p2-p4, made from briefs, blind; ids -1).
+- for-owner: Taken in 10:58; Decided 10:58.
+- Queue: 0114 (running), 0115, 0116, 0117, 0118.

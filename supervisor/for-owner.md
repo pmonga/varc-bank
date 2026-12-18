@@ -8,6 +8,14 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 10:58 IST. Briefs for 5 of the 7 remaining units of 2025 slot 1 are in (note 0113, merged and checked). The 3 reading sets go to the maker next (0118).** All checks pass (427 tests).
+  - Briefs: passages 2, 3, 4 and the standalone questions q10 and q17. They describe the logic in general words, with no subject. The brief check passes on all 11 briefs.
+  - Not written: q01 and q24. Both are on the list for a person, so the check refuses a brief of either.
+  - q10 and q17 have briefs, but no made unit will be built from them for now: our solve of each was "not sure" (the key agrees with it). The check allows only "sure" parents for standalone questions.
+  - So slot 1 gets 3 new made units now, not 7. In slots 2 and 3, 9 of the 16 standalone questions fail the same rule (counted by code). Their reading sets are fine, except slot 2's sets that hold q09 or q15.
+  - **0118 sent:** the 3 reading sets made from their briefs only, by a fresh session that never sees the parents. Fact lists and two blind readings follow.
+  - Queue: 0114 (running), 0115, 0116, 0117, 0118.
+
 - **18 Dec 2026, 10:44 IST. The learning note of `S-word-in-context` is in, "draft" (note 0112, merged and checked).** All checks pass (427 tests).
   - 3 examples and a try, 174 to 216 words, on subjects of our own (hedges as windbreaks, a litter sign in a made-up town, the city likened to a body, translating jokes). Facts in them are true by what I know.
   - I answered all 4 blind first, from the sheet: all agree with the note, sure. The right choice is never the longest. The usual mistakes come from all 43 of our records that use the skill first; I picked the same 43 by code.
@@ -381,6 +389,11 @@ Nothing.
 Also open, asked by the planning chat: whether past VARC questions are held for a section of their own.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 10:58 IST. A past question gets no made twin if its own answer is in doubt.** That means: on the list for a person, re-solved after its key, or (for a standalone question) solved "not sure". The check stays as strict as it is.
+  - Why: a made question copies its parent's logic. A parent that two readers might answer differently is a weak model.
+  - Cost: in 2025, 13 of 24 standalone questions have no twin for now. Each slot's 4 reading sets are not affected, except 2 in slot 2.
+  - If a person settles a parent, or you would rather loosen "sure", those parents can still be made later.
 
 - **18 Dec 2026, 10:44 IST. A learning note's passage on the subject of a past item that stands alone (an order, odd one, place or summary question) counts as on a past subject, and is made again.** Before, only past reading passages were searched. One try is made again for it (0116).
 
