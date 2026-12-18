@@ -1,19 +1,19 @@
 {
   "id": "2025-s1-p3",
   "of": "passage",
-  "note": "0113",
+  "note": "0226",
   "status": "draft",
-  "kind_of_writing": "an argued essay on an art form, from the middle of the last century, answering doubts about a new way of making that art",
+  "kind_of_writing": "an argued defence of a new way of doing a familiar thing, answering two doubts raised against it",
   "words": 486,
   "paragraphs": 4,
-  "reading_weight": "fairly dense: long sentences with asides and cuts, two cited authorities, a list of field terms, a borrowed foreign phrase; about twelve hard words",
+  "reading_weight": "fairly dense: long sentences with asides and breaks; about twelve hard words",
   "tone": "persuasive and patient, a little dismissive of one objection",
   "features": [
-    "the opening sets out two doubts people raise about the new way of making the art; the rest of the text answers the first, then, in the last paragraph, the second: the aim is a defence, though one contrast fills much of the first paragraph",
-    "in the first paragraph, an older idea of the art as feeling sent from maker to audience is set against a newer, cooler definition from a cited authority; accepting the newer one is said to bring the audience closer to the new work",
-    "in the second paragraph, a barrier that still remains: new terms stand in for the old ones; the paragraph ends by saying the barrier goes once the new methods are understood, which ties it back to the first doubt",
-    "in the third paragraph, a foreign phrase set against reusing old patterns; its sense, belonging to the medium alone, is fixed by that contrast and by the praise in the same sentence",
-    "a question asks which role the cited definition does not play; three roles are each borne out by the first paragraph, one is never given"
+    "the opening sets out two doubts raised against the new way: whether what it yields counts as the thing at all, and whether it leaves out the person; the rest of the text answers the first, then, in the last paragraph, the second: the aim is a defence, though one contrast fills much of the first paragraph; a question asks the aim of the whole",
+    "in the first paragraph, an older, popular idea of the thing as warm feeling passed from the one who does it to the one who receives it is set against a newer, cooler definition quoted from an outside source; accepting the newer one is said to bring the doubters closer to the new way, though it still seems strange to them",
+    "in the second paragraph, a barrier that still remains: new terms stand in for the old ones; the paragraph ends by saying the barrier goes once the new methods are understood, which ties it back to the first doubt; a question asks how this barrier stands to the opening doubts",
+    "in the third paragraph, those who take the new way seriously could reuse the old patterns but look for what belongs to the new way alone; a borrowed phrase or uncommon word names that, and its sense is fixed by the contrast with the old patterns and by the praise in the same sentence; a question asks what it suggests there",
+    "a question asks which role the quoted definition does not play; three roles are each borne out by the first paragraph, one is never given"
   ],
   "questions": [
     {
@@ -30,26 +30,26 @@
       "steps": [
         "Note the two doubts set out at the start.",
         "See that the middle answers the first and the end answers the second.",
-        "So the aim is to defend the new work from them.",
+        "So the aim is to defend the new way from them.",
         "Pick the choice that says so."
       ],
       "form": "four choices, each completing the stem in a short phrase",
       "asks": "what the writer aims at across the whole text",
-      "right_answer": "to answer the common charges against the new way of making the art",
+      "right_answer": "to answer the common charges against the new way",
       "traps": [
         {
           "parent_choice": "1",
-          "trap": "a contrast that fills much of the first paragraph, taken for the aim when it only serves the defence",
+          "trap": "the old-and-new contrast that fills much of the first paragraph, taken for the aim when it only serves the defence",
           "fault": "part for the whole"
         },
         {
           "parent_choice": "2",
-          "trap": "the text is about the new work, so setting it apart seems right; but the text brings it in under the art, not apart from it",
+          "trap": "the text is about the new way, so setting it apart from the old seems right; but the text brings it in under the same name, not apart from it",
           "fault": "twist or reversal"
         },
         {
           "parent_choice": "3",
-          "trap": "a figure praised in one paragraph, made the one defended, and the cited authorities made his opponents when they support the writer",
+          "trap": "takes one party the text praises in passing for the party defended, and turns the sources the text cites in support into that party's opponents",
           "fault": "twist or reversal"
         }
       ]
@@ -66,18 +66,18 @@
         "K-paragraph-roles"
       ],
       "steps": [
-        "Read the end of the first paragraph: the newer idea brings the audience closer.",
+        "Read the end of the first paragraph: the newer idea brings the doubters closer.",
         "Read the second paragraph: a barrier still remains, and it goes once the methods are understood.",
-        "So the barrier may stand between the audience and taking the work as art, for a time.",
+        "So the barrier may keep the doubters, for a time, from taking what the new way yields as the thing itself.",
         "Pick the choice that says that."
       ],
       "form": "four choices, each a sentence giving a relation",
       "asks": "how a problem named in the second paragraph stands to the doubts set out at the start",
-      "right_answer": "the barrier of new terms bears on the first doubt: for a time it blocks the audience, and understanding removes it",
+      "right_answer": "the barrier of new terms bears on the first doubt: for a time it keeps the doubters from accepting what the new way yields, and understanding removes it",
       "traps": [
         {
           "parent_choice": "2",
-          "trap": "repeats the paragraph's own idea of new terms, then makes the barrier final when the text says it lifts",
+          "trap": "repeats the paragraph's own point about new terms, then makes the barrier final when the text says it lifts",
           "fault": "too strong"
         },
         {
@@ -87,7 +87,7 @@
         },
         {
           "parent_choice": "4",
-          "trap": "does link the two, as asked, but on a claim about the art being hard that the text never makes",
+          "trap": "does link the two, as asked, but on a claim that the thing must be hard to grasp to count, which the text never makes",
           "fault": "outside the text"
         }
       ]
@@ -104,12 +104,12 @@
         "K-paragraph-roles"
       ],
       "steps": [
-        "See what the cited definition stands for: the newer view, against the older one.",
-        "Tick off what it does: answers the older view, changes what the art is taken to carry, lets the new work in.",
+        "See what the quoted definition stands for: the newer view, against the older one.",
+        "Tick off what it does: answers the older view, changes what the thing is taken to carry, lets the new way in.",
         "The role left over is the one it does not play."
       ],
       "form": "four choices, each a short phrase naming a role; the stem asks for the exception",
-      "asks": "which of four roles the mention of a cited definition does not play",
+      "asks": "which of four roles the mention of a quoted definition does not play",
       "right_answer": "a sorting test the definition never offers; the text gives no rule for telling what counts and what does not",
       "traps": [
         {
@@ -119,12 +119,12 @@
         },
         {
           "parent_choice": "3",
-          "trap": "its verb sounds like a fault rather than a role, but moving the art from feeling to form does change what it is taken to carry",
+          "trap": "its verb sounds like a fault rather than a role, but moving the thing from warm feeling to cool method does change what it is taken to carry",
           "fault": "true but not what is asked"
         },
         {
           "parent_choice": "4",
-          "trap": "the text speaks of coming closer, not of classing, so a strict reader strikes it; but drawing the audience in answers the first doubt",
+          "trap": "the text speaks of coming closer, not of classing, so a strict reader strikes it; but drawing the doubters in answers the first doubt",
           "fault": "true but not what is asked"
         }
       ]
@@ -140,27 +140,27 @@
         "K-academic-vocabulary"
       ],
       "steps": [
-        "Find the phrase in the third paragraph and see what it is set against: reusing old patterns.",
-        "Take the sense that makes the forms the medium's own.",
+        "Find the borrowed phrase in the third paragraph and see what it is set against: reusing the old patterns.",
+        "Take the sense that makes what it names the new way's own.",
         "Pick that word."
       ],
       "form": "four choices, each a single word",
-      "asks": "what a borrowed foreign phrase suggests where it stands",
+      "asks": "what a borrowed phrase, uncommon to the reader, suggests where it stands, its sense fixed by a contrast and by praise in its sentence",
       "right_answer": "a word for what belongs to one thing alone",
       "traps": [
         {
           "parent_choice": "2",
-          "trap": "looks like part of the phrase, so it seems to translate it, but it means the reverse",
+          "trap": "shares a root or a look with the phrase, so it seems to translate it, but it means the reverse",
           "fault": "twist or reversal"
         },
         {
           "parent_choice": "3",
-          "trap": "leans on a common prejudice about the medium rather than the sentence, which praises these very forms",
+          "trap": "leans on a common doubt about the new way rather than on the sentence, which praises the very things the phrase names",
           "fault": "outside the text"
         },
         {
           "parent_choice": "4",
-          "trap": "new forms might seem hard to put into words, but the text names their terms in the paragraph before",
+          "trap": "new things might seem beyond words, but the text gives their terms in the paragraph before",
           "fault": "outside the text"
         }
       ]
