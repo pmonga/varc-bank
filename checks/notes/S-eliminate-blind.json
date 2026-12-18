@@ -1,0 +1,6 @@
+[
+  {"item": "example 1", "answer": "3", "why": "The second paragraph says the fire costs so much effort that baking only a few loaves seems wasteful, so others add their dough. (1) and (2) state rules the passage never gives; (4) turns cause and effect round.", "sure": "sure", "doubt": null},
+  {"item": "example 2", "answer": "2", "why": "The elders say the rebuilding is when all four villages work together, and that a bridge built by all belongs to all. (1) explains yearly rebuilding, not why the elders keep it; (3) adds a claim about the steel bridge; (4) is not in the passage.", "sure": "sure", "doubt": null},
+  {"item": "example 3", "answer": "1", "why": "The core complaint is that a rushed jury picks the eye-catching image over the plan that suits users. (2) is one later consequence, not the fault in choosing; (3) contradicts the cost overruns; (4) overstates with never.", "sure": "sure", "doubt": null},
+  {"item": "try", "answer": "4", "why": "On the estates, grass that produced nothing showed that only the rich could leave land idle. (1) contradicts the passage; (2) describes the lawn's upkeep, not its old status; (3) is not said.", "sure": "sure", "doubt": null}
+]
