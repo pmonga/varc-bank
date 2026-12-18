@@ -77,19 +77,25 @@ The notes themselves are not in this repo. Lines from a note are taken from what
 
 ## Statuses
 
-- `"draft"`, then `"validated"` (the checks by code, the blind answer, the supervisor's read), then `"active"` (shown to a student), which needs a further word. (design copy)
-- Nothing is `"validated"` without the planning chat's or the supervisor's gate, and nothing `"active"` without the owner's word. (note 0111)
+- `"draft"`, then `"validated"` (the checks by code, the blind answer, the supervisor's read), then `"active"` (shown to a student). The further word came: a unit `"validated"` by the rule is fit to show, and is made `"active"` in the same step. (design copy v1.06, section 6; the owner, 18 Dec, 1:22 pm: "Yes only our sets are shown")
+- Nothing is `"validated"` without the planning chat's or the supervisor's gate. `"active"` is set by `made-active.ts` only, on the owner's word of 18 Dec, 1:22 pm, in the same step a unit is validated; it writes status, version and updated, and one review entry by `"owner"` on each question. (note 0111; note 0143)
 - A made unit may be `"validated"` only when all of these hold (the supervisor's rule, the owner's to overrule; note 0125; `check-made.ts` 8):
   - it passes every other rule of `check-made.ts`;
   - it has a fact list, with no claim marked `"not sure"` or `"false"` whose `done` is `"kept"` or `"make again"`;
   - each of its questions was answered by at least two blind sessions of `checks/made/`, and every one of them gave the record's answer and was `"sure"`; the answer and the sure are read from the blind files themselves, so an edited compare does not pass;
   - a set is validated whole: its passage and its four questions, or none of them.
-- `"active"` still fails, always; `made` stays `"written by AI"`. (note 0125)
+- A made unit may be `"active"` only when all of these hold (note 0143; `check-made.ts` 8):
+  - all that a `"validated"` unit needs, above;
+  - the supervisor's read is on record: each of its questions' `review` holds an entry by `"supervisor"` whose `what` begins `"validated"`;
+  - a set's passage is `"our own writing"` (`check-made.ts` 14);
+  - a set is active whole: its passage and its four questions, or none of them. A reading question is never active without its passage, nor a passage without all its questions.
+- A unit sent back to `"draft"` by a later read is no longer shown. (design copy v1.06, section 6)
+- `made` stays `"written by AI"`. (note 0125)
 
 ## Where the sources differed, and how each is settled
 
 - **How many blind readings.** Two fresh sessions, each blind, set side by side. (the planning chat's entry of 18 Dec, 7 am: "each answered blind by two fresh sessions"; notes 0095, 0105) The design copy says "a fresh session answers it blind"; the design copy is not changed.
 - **When the fact list is written.** By a fresh session, after the unit is made and before its blind readings; and in any case before "validated". (the owner's rule of 18 Dec, before validated; the supervisor, note 0111, before the blind readings)
 - **What the fact rule covers.** Made passages; standing-alone paragraphs and sentences; and choices, right and wrong. (the owner's rule of 18 Dec, passages; the supervisor, notes 0111 and 0115, the rest; the owner's to overrule)
-- **Who gates "validated".** For a new kind of work, the planning chat reads a sample first; after that, the supervisor's read is the gate. Nothing "active" without the owner's word. (the planning chat's entries of 18 Dec, 7 am and 10 am)
+- **Who gates "validated".** For a new kind of work, the planning chat reads a sample first; after that, the supervisor's read is the gate. A unit becomes "active" in the same step it is validated, on the owner's word. (the planning chat's entries of 18 Dec, 7 am and 10 am; the owner, 18 Dec, 1:22 pm; note 0143)
 - **A doubted claim a question rests on.** Note 0111's rule 4 (leave the text, keep the mark) and its rule 6 (the check fails a doubted claim kept) could not both pass. Settled by note 0115: the text is left, the claim keeps its mark and is marked `"make again"`, and the unit is made again in a later note; the check passes it on a draft unit only. (the supervisor, note 0115)

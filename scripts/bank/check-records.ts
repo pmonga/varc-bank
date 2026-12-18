@@ -25,7 +25,7 @@
  *   8. with --solved: no record of ours of the paper is still empty, and every metadata has its kind;
  *   9. the rule for "validated" (the planning chat's ruling, 17 Dec; note 0007; mended in note 0053 to from-owner.md entry 3 and the
  *      design copy v1.02, section 1). Two solves of ours that agree are weak proof in VARC: they come from the same reader. So a status
- *      of "validated" or "active" is allowed only when one of these holds:
+ *      of "validated" (or "active", which rule 11 fails on a past record whatever else) is allowed only when one of these holds:
  *        (a) the record has a key (key.value not null) and key.agrees_with_ours is true, whether the solve is "sure" or "not sure",
  *            and its review holds no entry "re-solved after the key was read"; or
  *        (b) review holds an entry by "person" (a person who settled it), with its note, what and on set.
@@ -39,6 +39,9 @@
  *      answer); every order-sentences question of the paper is listed, with at least one pair; way is the name of its solution's first
  *      way; each pair sits next to each other, in that order, in the answer; first, when given, is the answer's first digit. A problem
  *      names the question and the pair, never a text. No file: nothing more is checked.
+  11. (note 0143; the owner, 18 Dec 2026, 1:22 pm: "Yes only our sets are shown") a past record whose status is "active" fails, by
+ *      its id: past units are held, for a section of their own not built yet. "active" stays in STATUS, the field's closed list, but no
+ *      past record may hold it; rule 9 is still read for it, as for "validated". A past passage has no status, so none is checked.
  * Records left empty by the build pass without --solved.
  */
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
@@ -52,6 +55,8 @@ import {
 } from "./records.js";
 
 export const SHINGLE = 8;
+/** (note 0143) The status no past record may hold: past units are held, for a section of their own not built yet. */
+export const STATUS_HELD = "active";
 const FORBIDDEN_FIELD = /(^|_)(level|time)(_|$)/i;
 
 /** keyBeforeFill is for key.ts's guard only (note 0036), never the command line: a key as key.ts wrote it before note 0036 (the read
@@ -480,6 +485,8 @@ function checkMetadata(at: string, m: any, p: Paper, r: ReturnType<typeof readPa
         ? `${at}: status ${m.status}, but it was re-solved after the key was read and no person settled it (an entry by "person" with note, what and on)`
         : `${at}: status ${m.status}, but it has neither a key that agrees with our solve nor an entry by "person" with note, what and on`);
     }
+    // 11. (note 0143) past units are held: a past record is never "active"
+    if (m.status === STATUS_HELD) problems.push(`${at}: status active, but a past record is never "active" (note 0143: past units are held)`);
   }
   if (m.made !== "taken as it is") problems.push(`${at}: made is not "taken as it is"`);
   for (const k of ["created", "updated"]) if (typeof m[k] !== "string" || !/^\d{4}-\d{2}-\d{2}/.test(m[k])) problems.push(`${at}: ${k} not a date`);
