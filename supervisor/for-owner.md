@@ -8,6 +8,16 @@ Nothing.
 
 ## Taken in (no question)
 
+- **18 Dec 2026, 10:11 IST. Your entry of 10:02 taken in. The two doubtful made questions are made again (note 0108, merged and checked). Three notes sent.** All checks pass (423 tests).
+  - 0108: q19's twin (order) and q11's twin (which gap) made again from their briefs, on new subjects (big families at the lunch table; a barn raised by neighbours). The old pair is out in a commit of its own; git keeps it.
+  - I answered both blind first, from the sheet: I agree with both, sure. The maker tried every other order and every gap; each fails on a pointing word with nothing to point to.
+  - The facts in them (barn raising by neighbours in North America; the old saying) are sound by what I know.
+  - **0111 sent: your fact rule.** A fresh session lists every checkable claim of all six made units, marks each true, not sure or false, and cuts or softens what is not true. Where a cut would touch what a question rests on, it changes nothing and lists it. The check fails a doubted claim left standing, and a validated unit with no list. All the makers' rules gathered on one page, `made/RULES.md`, with your line on plain wrong choices (no rule by code; I watch it).
+  - **0112 sent:** the learning note of `S-word-in-context` (module `M-meaning-in-context`): its passages must state only true facts, or be plainly made up.
+  - **0113 sent:** the briefs of the rest of 2025 slot 1 (3 reading sets, 4 standing alone). Then a fresh session makes them from the briefs only; then the fact list, then two blind sessions; then the next slot.
+  - The `S-apply-idea` read was done earlier (note 0094); 2 of its "not sure" moves wait for a small note.
+  - Queue: 0109, 0110 (the two blind readings of the made sheet), 0111, 0112, 0113.
+
 - **18 Dec 2026, 10:00 IST. The learning note of `S-read-tone` is in and "validated" (notes 0106 and 0107, merged and checked).** All checks pass (423 tests).
   - One note for the skill of reading tone: 3 examples and a try, 4 passages of our own on new subjects (a pencil, needless warnings on goods, company mission statements, cooks who never measure), 189 to 215 words.
   - Its routine in every item: find the target the stem asks about, mark the loaded words, say the stance and its strength, then test each choice on direction, strength and target. Mock praise and irony are in two items; a too-strong choice in three; a wrong-target choice in three. The right choice is never the longest.
@@ -350,6 +360,12 @@ Nothing.
 Also open, asked by the planning chat: whether past VARC questions are held for a section of their own.
 
 ## Decided for you (yours to overrule)
+
+- **18 Dec 2026, 10:11 IST. How your fact rule is run** (note 0111).
+  - It covers the standing-alone made questions too, not only passages: their paragraphs teach facts the same way.
+  - The maker does not write its own fact list; a later fresh session does, before the blind readings. So the check lets a "draft" unit stand without a list (it counts them), and fails any "validated" one without it.
+  - A parent whose answer is in doubt (on the list for a person) is still briefed, with its doubt named; the made child must be one two readers agree on.
+  - Cheap to undo.
 
 - **18 Dec 2026, 09:53 IST. A made question a blind reader is not sure of is made again too,** not only one the readers part on (q11's twin, note 0108). The answer must be one two careful readers agree on, sure. Cheap to undo.
 

@@ -1045,3 +1045,14 @@ One short entry for each round, newest last.
 - The agent asked for a "too weak" fault: to for-owner Open (I say yes; nothing waits).
 - for-owner: Taken in 10:00; Open 10:00.
 - Queue: 0108 (running), 0109, 0110.
+
+## Round 93 — Fri 18 Dec 2026, 10:04–10:12 IST
+
+- New: from-owner entry 7 (10:02); merge `ab2a946` (0108) on main, its report not yet in the mailbox. Agent on 0108 at 09:56 IST; 0109, 0110 queued.
+- **Merge reviewed: `ab2a946` (0108). Sound.** The `-2` pair out in its own commit; q19-3, q11-3 in; BANK_STATUS. `41cc499` between is the planning chat's (design copy v1.03). No package, protected, scripts, tests, config, past_papers, checks change; no address or secret.
+- My blind answers from the sheet, first: equal the records on both, sure. Facts in both sound by what I know. Report to read whole next round.
+- Ran in my copy (main `ab2a946`, load ~6): types 0; npm test 423 pass; check-made 0; check-notes 0; check.ts 0; check-copy 0; lists --check 0. Not run: check-records (no record changed).
+- Decided, the owner's to overrule: the fact rule covers standing-alone made questions; the list is a fresh session's, so a draft without one is counted, a validated one without one fails; a doubtful parent is briefed with its doubt named.
+- **Sent 0111** (fact lists of the six, the check, `made/RULES.md`), **0112** (`S-word-in-context` note, draft), **0113** (briefs of the rest of 2025 slot 1: p2 p3 p4, q01 q10 q17 q24).
+- for-owner: Taken in 10:11; Decided 10:11.
+- Queue: 0109, 0110, 0111, 0112, 0113.

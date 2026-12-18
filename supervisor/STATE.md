@@ -1,5 +1,27 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 10:12 IST, round 93.
+
+- **Head of `main` last reviewed:** `ab2a946` (0108). **Sound.** (0108's report not yet in the mailbox at 10:12: read it whole next round; the merge is reviewed.)
+  - Diff from `5c530e1`: `b55991b` takes out q19-2, q11-2 (own commit); `85d9eef` q19-3; `2768c7c` q11-3; BANK_STATUS 1 line. `41cc499` is the planning chat's (design copy v1.03, fact rule). No package, protected, scripts, tests, config, past_papers, checks change; no address, secret.
+  - My blind answers from the sheet first: q11-3 gap 1 (choice 3), q19-3 3241. Records the same; both sure. Subjects: barn raising, big families at table. Facts sound (barn raising N. America; old saying).
+  - q19-3 wrong list names only 1324 and 3421; nearest 3214 weighed in `check`. Fine.
+  - Ran (main ab2a946, load ~6): types 0; npm test 423 pass; check-made 0; check-notes 0; check.ts 0; check-copy 0; lists --check 0. Not run: check-records (no record changed). compare-1/2 naming -2 ids broke nothing.
+- **From-owner entry 7 (10:02) taken in:** fact rule (0111); plain wrong choices (in RULES.md, my read); go on: rest of 2025 a slot a batch (0113 briefs first), notes for the 7 skills without (0112 first), apply-idea read done (0094).
+- **Queue:** 0109 (blind-3), 0110 (blind-4, readers-3-4), 0111 (fact lists of the 6, check, made/RULES.md), 0112 (note S-word-in-context, draft), 0113 (briefs of 2025-s1 p2 p3 p4 q01 q10 q17 q24). Agent not idle.
+- **On 0109/0110:** as round 92 said (blind commit first and alone; my answers: round 87 for the ten; q11-3 choice 3, q19-3 3241).
+- **On 0111:** stops if blind-3/4 not on main; lists cover all 6 (passages + alone + choices stating facts); nothing kept "not sure"/"false"; any text change touches nothing a question rests on (else unchanged + listed); check: shape, doubted-kept fails, validated-without-list fails, draft-without-list counted; tests failed first; RULES.md a gathering with sources, includes plain-wrong-choice line; reader page line; no checks/made change. Check the claims myself (Newton 1714 longitude act, Harrison, etc.).
+- **On 0112:** answer blind myself first (`notes-blind.ts --skill S-word-in-context`); routine in every item; old-sense item, figurative item, "most nearly means" stem; wrong choice fits sentence not paragraph; longest <=1; places <=2; subjects new; facts listed true; mistakes from all 43 first-way (re-derive by code); diff only note + BANK_STATUS.
+- **On 0113:** 7 briefs, shape of 0099; brief check 0; read each against its parent for subject/names/frames (my own five-word search); parent_doubt for 2025-1 q24 at least (on person list); no raw pages opened.
+- **Next notes to write:** after 0112: its blind note (`--note`). After 0113: the maker note for the 7 (fresh session, briefs only, made/RULES.md; ids `made-<parent>-1`, a first make; made.ts places by a hash of the id, no suffix rule), then its fact list note, then blind A, blind B (made-blind needs a way to give only the new batch's sheet, or whole sheet: decide then; whole sheet grows to 28 questions, still cheap). Then slot 2 briefs (p2 p3 p4; alone q05 q06 q07 q12 q17 q22 q23 q24), slot 3 (all 4 p + 8 alone). Notes after word-in-context: M-argument (S-test-argument), M-summary (S-judge-summary), M-sentence-order (S-sentence-links, S-order-sentences), M-paragraph-fit (S-odd-sentence, S-place-sentence). Small: apply-idea-read "yes" for the 2 not sure; For_the_reader "note 0093" line.
+- **Findings not in a note:** agent's proposal of a closed fault list for order/odd/place (planning chat's). Set 2 "forest's rotters" loose (leave). Set 1 q4: one wrong choice ~3x long and odd (planning chat): fold into any remake of set 1, or ask 0111's RULES line be applied when set 1 is next touched. Untracked scratch folders in the agent's copy: harmless.
+- **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
+- **Open with the owner:** "too weak" as a seventh fault (for-owner 10:00; I say yes; nothing waits). Whether past VARC questions are held for a section of their own. A teacher for the person list.
+
+## Earlier rounds
+
+- **Round 92:**
+
 **Written:** Fri 18 Dec 2026, 10:01 IST, round 92.
 
 - **Head of `main` last reviewed:** `5c530e1` (0107). **Sound.** Also `9ce9f59` (0106). Sound.
@@ -19,7 +41,6 @@
 - **For a person (30 settle):** 2025-1 q24, 2025-2 q09, 2025-3 q16, 2024-2 q08, 2024-3 q03, 2024-3 q14, 2023-1 q05, 2023-2 q19, 2023-2 q21, 2023-2 q22, 2022-1 q06, 2022-1 q09, 2022-1 q24, 2022-2 q13, 2022-3 q20, 2022-3 q22, 2021-1 q21, 2021-3 q03, 2020-1 q12, 2020-2 q09, 2020-2 q15, 2019-1 q09, 2019-1 q20, 2018-1 q01, 2018-2 q17, 2018-2 q27, 2017-1 q07, 2017-1 q19, 2017-1 q30 (I lean the key), 2017-2 q13 (I lean ours). Glance, where I lean our old answer: 2023-1 q21, 2018-1 q22, q28. 7 no key: 2017-1 q03 q05; 2018-1 q16; 2020-1 q21; 2020-2 q10; 2020-3 q05 q21.
 - **Open with the owner:** "too weak" as a seventh fault (for-owner 10:00; I say yes; nothing waits). Whether past VARC questions are held for a section of their own (planning chat asked him).
 
-## Earlier rounds
 
 - **Round 91:**
 
