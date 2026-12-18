@@ -1,0 +1,39 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "Match each channel to its condition, and note the limit of time",
+      "steps": [
+        "Find the three channels of the first paragraph: maturation, a second pass through the material, and classes closer in readiness.",
+        "Note the limit the studies put on the gain: it shows in the first year or two and then fades.",
+        "Say what the three are there to show: a gain under certain conditions, one for each channel, for a time.",
+        "Pick the choice that says that."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the paragraph limits the case: the second channel works only where the year is planned around the gaps, and the studies find the gain fading within a few years, so 'for good', 'whatever' and 'however' go too far"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "'young for the class' is the first channel's phrase, but that channel is about growing into the work; being left out by classmates is named nowhere in the first paragraph, so the aim is added"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "it takes the third channel's words but turns them round: the paragraph says readiness spread widely drags the pace down, not up"
+    }
+  ],
+  "check": "each condition in the chosen choice matches one channel, in order, and 'for a time' carries the fading the studies at the end of the paragraph report",
+  "sure": "sure",
+  "doubt": null
+}

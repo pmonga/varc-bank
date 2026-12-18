@@ -1,0 +1,43 @@
+{
+  "asks": "the option that best sums up the passage",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "the first paragraph gives three channels for repeating a year and a gain that fades; the second reports that most longer studies find little lasting benefit; the writer gives no verdict"
+  },
+  "entry_point": "the turn word at the head of the second paragraph, which marks the two halves",
+  "ways": [
+    "Map the two halves, then strike what each summary adds or turns"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "the passage does set short gains beside later costs, so a summary built on that contrast sounds faithful; the conclusion is the reader's, not the writer's",
+      "parent_choice": "1",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "its first half repeats two channels accurately, which earns trust before the false claim of something left out",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "it lists the concerns of the second paragraph correctly, so it seems to cover both halves",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "the whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: its first half is exact, and only the closing claim fails"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "asks": "which arrangement fits one named channel of the first paragraph",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "the second channel: a second pass lets gaps close, but only if the repeated year is not the same lessons again and is planned around what was missed"
+  },
+  "entry_point": "the word 'second' in the stem, which points to the material channel",
+  "ways": [
+    "State the channel's condition, then find the arrangement that meets it"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "a pass mark seems to secure what the channel promises, a pupil who has caught up",
+      "parent_choice": "2",
+      "fault": "half right"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "a second pass at the material sounds like the channel itself, and taking it again seems fair",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it is borne out by the passage, a few lines later",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: true to the passage, but the next channel"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "asks": "which case comes nearest to the reverse of a process the passage glosses near its end",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "near its end the second paragraph glosses a lowering of expectations as teachers, and then the pupil, asking less of a child because of the record"
+  },
+  "entry_point": "the phrase in the stem, glossed once near the end of the second paragraph",
+  "ways": [
+    "Gloss the process, reverse it, then judge each case by its acts"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "the director's phrase names an attitude of trust, the opposite of lowered expectations, and a reader goes by the name",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "the board's phrase sounds like high expectations, the very reverse asked for, though the acts ask less",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "it ends on the plainest wording of the reverse, raising what is expected, stated as the council's aim",
+      "parent_choice": "4",
+      "fault": "half right"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near: its stated aim is the reverse word for word, and only its acts give it away"
+    }
+  }
+}
