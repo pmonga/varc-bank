@@ -1474,3 +1474,12 @@ One short entry for each round, newest last.
 - **Sent 0166** (blind 13 and readings 12-13 side by side) and **0167** (s3-p2-1 made again as p2-2).
 - Decided (the owner's to overrule): the remake's shape, with q11's answer written again. for-owner: Taken in and Decided, 16:20.
 - Queue: 0165, 0166, 0167.
+
+## Round 134, Fri 18 Dec 2026, 16:25–16:28 IST
+
+- New: 0164's and 0165's reports (read whole); merged `550ce81`, `2968321`. No new owner entry.
+- **Reviewed `9f778c0..2968321` (0164, 0165).** 0164: blind-12 (alone, first), compare-12 (21/21 agree, all sure), one BANK_STATUS line. 0165: check-made rule 2 loosened and rule 12 asks parent_close, as entry 11 says; tests 495 -> 500 (1 changed, 5 added); RULES.md; two briefs given parent_close only. No protected, package or past_papers change; no secret; no skip/only/todo.
+- Ran in my copy (main `2968321`, load ~11): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Sent 0168** (fact list of s3-p2-2, fresh session; stops if 0167 not on main).
+- Decided nothing. for-owner: nothing new.
+- Queue: 0166 (running), 0167, 0168.

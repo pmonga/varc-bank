@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Fri 18 Dec 2026, 16:28 IST, round 134.
+
+- **Head of `main` last reviewed:** `2968321` (0165 merge; 0164 merge `550ce81`). Both reports read whole. **Both sound.**
+  - 0164 diff `9f778c0..550ce81`: blind-12.json, compare-12.json (21/21 agree, all sure), BANK_STATUS 1 line. Blind commit alone first. Blind's why of set 2 q2 (s3-q11-1) names the scheme left as a tool: it saw the close; 0167's mend still stands (answer should carry it).
+  - 0165 diff `550ce81..2968321`: check-made.ts (rule 2 "not sure" failure out; rule 12 parent_close asked of a standing-alone brief whose parent was not sure), test (1 changed, 5 added; 495 -> 500; no skip/only/todo), made/RULES.md first rule, 2 briefs (s1-q10, s1-q17: parent_close only), BANK_STATUS. No protected, package, past_papers change; no secret. parent_close lines general, our own words.
+  - Newly eligible standalones of CAT 2025 (report of 0165): s1-q10, s1-q17 (briefs ready), s2-q05, s2-q06, s2-q22, s3-q06, s3-q14 (no briefs). Person list keeps 6 out.
+  - Ran (main 2968321, load ~11, agent on 0166): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0.
+- **Queue:** 0166 (running since ~16:23 IST), 0167, 0168 (sent this round: fact list of s3-p2-2; stops if 0167 not on main; fresh session never opens p2-1).
+- **On 0166:** only blind-13, compare-13, readers-12-13, BANK_STATUS. Count units with record+12+13 agree, both sure. p2-1 cannot validate (make again) and is gone in 0167.
+- **On 0167:** by code passage text identical; q12/q13 identical but places; q10 only ch3 words; q11 answer new carrying the close; longest-right rule; check-made 0 with no make-again listed. Read q11-2 myself, answer first.
+- **On 0168:** only p2-2 passage.json facts + BANK_STATUS; read every claim; q10-2 ch3 no "most often"-like claim.
+- **Next notes to write:** validate/active (copy of 0155) for units record+12+13 agree both sure (q23-3, s3-p1/p3/p4, q07/q08/q09/q15) after 0166's report is read; blinds 14/15 for p2-2 after 0168; units for s1-q10 and s1-q17 (briefs ready, parent_close) then briefs+units for s2-q05/q06/q22, s3-q06/q14, a paper at a time; then CAT 2024. Code look for typed-answer notes. Small mends as round 113; brief 2025-s2-q21 step count small.
+- **Decided this round:** nothing.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+- **Round 133:**
+
+
 **Written:** Fri 18 Dec 2026, 16:21 IST, round 133.
 
 - **Head of `main` last reviewed:** `9f778c0` (0163 merge); 0162 (`8904e62`) and 0163 reports read whole. **Both sound.** `main` is now `550ce81` (0164 merged: 21 items, 21 agree, 0 not sure by its subject; **its report not in yet: review 0164 next round**).
