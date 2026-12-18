@@ -22,5 +22,43 @@
   ],
   "version": 1,
   "created": "2026-12-18",
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0209",
+    "on": "2026-12-18",
+    "made_up": false,
+    "claims": [
+      {
+        "claim": "The metric system is in use in nearly every country.",
+        "mark": "true",
+        "why": "Almost every country has adopted it as its official system; the few that keep other units (the United States chief among them) use it too in science, trade and much else.",
+        "done": "kept"
+      },
+      {
+        "claim": "The metric system was devised in France in the 1790s.",
+        "mark": "true",
+        "why": "It was worked out in revolutionary France: the metre was defined in 1791, the system set in law in 1795, and the standard metre and kilogram made in 1799.",
+        "done": "kept"
+      },
+      {
+        "claim": "The metric system bears the mark of the one culture that devised it.",
+        "mark": "true",
+        "why": "The writer's view, resting on the true point that it was devised in one country, by that country's savants, on choices of their own (such as a metre measured from a meridian through Paris); though meant for all peoples, it was made in one place, and judged as a view it holds.",
+        "done": "kept"
+      },
+      {
+        "claim": "Some systems of measure are so widespread and learned so early that they seem part of the world rather than made.",
+        "mark": "true",
+        "why": "A general claim of how habits of measure are felt; those raised on a system tend to take its units as natural. Given as the writer's view, it holds.",
+        "done": "kept"
+      },
+      {
+        "claim": "Systems of measure are made by people, not given by nature, and how well one works shows habit and reach rather than a special fit with the world (also choice 4).",
+        "mark": "true",
+        "why": "Units of measure are conventions set by people and states; any consistent unit can measure as well as another, so their ease comes from use, a standard view of the history of measurement.",
+        "done": "kept"
+      }
+    ]
+  }
 }
