@@ -12,10 +12,11 @@
  *              decimal) of each year's questions, of all, and of the last three years'; the skills its questions use, with counts.
  *   skills, knowledge: for each entry of the list: how many questions use it in any way ("any") and in the first way ("first"); by
  *              kind and by year (any way).
+ *   habits:    the ids of the skills list under `## Habits` (note 0091): done on every choice, still counted under skills.
  *   missing:   ids used in a record but not on a list. unused: entries on a list that no record uses.
  *   modules:   where study/modules.md is there: for each module, its section, its kinds, and the questions of those kinds, with share.
  *
- * The page study/modules.md is read in this form (a proposal, until the planning chat decides it):
+ * The page study/modules.md is read in this form (the modules decided by the planning chat, 18 Dec 2026):
  *
  *   ## <section name>
  *   ### `M-<id>` — <name>
@@ -140,6 +141,7 @@ export function counts(root: string) {
     years,
     kinds,
     skills: sk.out,
+    habits: [...lists.habits].sort(),
     knowledge: kn.out,
     missing: { skills: sk.missing, knowledge: kn.missing },
     unused: { skills: sk.unused, knowledge: kn.unused },
@@ -152,7 +154,7 @@ export function counts(root: string) {
   }
   result.problems = [...problems, ...lists.problems].sort();
   return result as {
-    made_by: string; total: number; years: typeof years; kinds: typeof kinds; skills: typeof sk.out; knowledge: typeof kn.out;
+    made_by: string; total: number; years: typeof years; kinds: typeof kinds; skills: typeof sk.out; habits: string[]; knowledge: typeof kn.out;
     missing: { skills: string[]; knowledge: string[] }; unused: { skills: string[]; knowledge: string[] };
     modules?: Record<string, { section: string | null; kinds: string[]; questions: number; share: number }>; problems: string[];
   };
@@ -221,7 +223,7 @@ function main(): void {
   }
   writeCounts(root);
   const c = counts(root);
-  console.log(`wrote ${COUNTS_FILE}: ${c.total} questions, ${Object.keys(c.kinds).length} kinds, ${Object.keys(c.skills).length} skills, ${Object.keys(c.knowledge).length} knowledge entries; missing ${c.missing.skills.length + c.missing.knowledge.length}, unused ${c.unused.skills.length + c.unused.knowledge.length}; problems ${c.problems.length}`);
+  console.log(`wrote ${COUNTS_FILE}: ${c.total} questions, ${Object.keys(c.kinds).length} kinds, ${Object.keys(c.skills).length} skills (${c.habits.length} a habit), ${Object.keys(c.knowledge).length} knowledge entries; missing ${c.missing.skills.length + c.missing.knowledge.length}, unused ${c.unused.skills.length + c.unused.knowledge.length}; problems ${c.problems.length}`);
   for (const x of c.problems) console.log(`PROBLEM ${x}`);
 }
 

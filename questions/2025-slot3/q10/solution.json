@@ -14,7 +14,7 @@
         "S-eliminate"
       ],
       "knowledge": [
-        "K-ethics-terms",
+        "K-academic-vocabulary",
         "K-choice-faults"
       ]
     },
@@ -30,7 +30,7 @@
         "S-supported-or-not"
       ],
       "knowledge": [
-        "K-ethics-terms"
+        "K-academic-vocabulary"
       ]
     }
   ],

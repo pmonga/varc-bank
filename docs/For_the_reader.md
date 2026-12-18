@@ -23,8 +23,8 @@ How paths are written: fields joined by `.`; `[]` for each item of a list (`ways
 | `passages/<year>-slot<slot>/p<n>/` | one folder a passage, two files: `passage.json` (code) and `reading.json` (ours). `n` is the passage's place in its paper, from 1, not padded. | as said |
 | `checks/<year>-slot<slot>/` | the paper's checks: `key-compare.json` (all 24 papers), `order-pairs.json` (22 papers; not 2025 slot 1 or 2025 slot 2), `second-solve.json` and `compare.json` (the 3 papers of 2025 only) | code, except `order-pairs.json` and `second-solve.json` (ours) |
 | `past_papers/keys/<year>-slot<slot>.json` | the second site's key, one file a paper, 24 files | `read-keys.ts` |
-| `study/skills.md`, `study/knowledge.md` | the shared lists of skill and knowledge ids that a way names | ours; a proposal |
-| `study/kinds.md`, `study/modules.md`, `study/lists-proposal.md`, `study/counts.json` | the lists proposed in note 0086, and their counts by code | ours and `lists.ts`; a proposal |
+| `study/skills.md`, `study/knowledge.md` | the shared lists of skill and knowledge ids that a way names; `S-eliminate` is a habit, under its own heading of `skills.md`, with the same id | ours; decided by the planning chat, 18 Dec 2026, a teacher's look to come |
+| `study/kinds.md`, `study/modules.md`, `study/lists-proposal.md`, `study/counts.json` | the lists of kinds and modules, what was proposed in note 0086 and what was decided, and their counts by code | ours and `lists.ts`; decided by the planning chat, 18 Dec 2026, a teacher's look to come |
 | `checks/for-a-person.json` | the list for a person (note 0088): every question a person must settle or glance at, in three groups; ids and short fields only. `for-a-person.ts --check` ends with 1 if it is not what the records give | `for-a-person.ts` |
 
 **Ids.** A question: `<year>-s<slot>-q<NN>` (made up: `2099-s1-q07`). A passage: `<year>-s<slot>-p<n>` (`2099-s1-p2`). A paper on the command line: `<year>-<slot>`; in a folder name: `<year>-slot<slot>`.
@@ -123,13 +123,13 @@ How paths are written: fields joined by `.`; `[]` for each item of a list (`ways
 - `key.agrees_with_ours`: boolean or null. Set by code only: true when `key.value` and `solution.json`'s `answer` agree (605), false when not (30), null with no key (7).
 - `status`: string, closed: `draft`, `solved`, `validated`, `active`. See section 4.
 - `review`: list. The record's history, oldest first. Never empty past "draft".
-- `review[].by`: string, closed: `agent` (the bank's agent, solving; 712 entries), `code` (`key.ts`; 566), `person` (a person who settled it; 0 so far).
+- `review[].by`: string, closed: `agent` (the bank's agent, solving; 713 entries), `code` (`key.ts`; 566), `person` (a person who settled it; 0 so far).
 - `review[].note`: string. The number of the note under which it was done (made up: `"0099"`).
-- `review[].what`: string. What was done, in a line. The lines that code reads or writes, word for word: `first blind solve` (642), `the 2iim key agrees with a sure solve` (491), `the 2iim key agrees with a not-sure solve; its doubt is kept` (75), `re-solved after the key was read` (69). One other line is in the bank (1 record, a note for a person).
+- `review[].what`: string. What was done, in a line. The lines that code reads or writes, word for word: `first blind solve` (642), `the 2iim key agrees with a sure solve` (491), `the 2iim key agrees with a not-sure solve; its doubt is kept` (75), `re-solved after the key was read` (69). Two other lines are in the bank (1 record each: a note for a person, and the change of a knowledge id in note 0091).
 - `review[].on`: string. The day, `YYYY-MM-DD`.
 - `made`: string, closed: `taken as it is` (642). How the item was made; our own questions will take other values.
 - `created`, `updated`: string. Days, `YYYY-MM-DD`.
-- `version`: whole number from 1. Raised by one each time the record is changed after its first solve: when `key.ts` validates it, when a re-solve after the key rewrites it, and when `key.ts` then writes that record's key again. Not a count of `review` (1: 7, 2: 601, 3: 34).
+- `version`: whole number from 1. Raised by one each time the record is changed after its first solve: when `key.ts` validates it, when a re-solve after the key rewrites it, and when `key.ts` then writes that record's key again; and when a note changes an id the record names (note 0091). Not a count of `review` (1: 7, 2: 600, 3: 35).
 
 ## 4. The status, `sure` and the key: what each allows
 
@@ -172,9 +172,9 @@ How paths are written: fields joined by `.`; `[]` for each item of a list (`ways
 A closed list in `records.ts` (`KINDS`), with the count of records of each:
 
 - RC (438): `main-idea` 49, `author-agrees` 34, `inference` 112, `purpose-of-part` 40, `strengthen-weaken` 41, `assumption` 3, `tone` 4, `fact-stated` 118, `meaning-in-context` 37.
-- VA (204): `order-sentences` 63 (typed), `odd-one-out` 48 (typed), `summary` 66, `place-sentence` 27, `complete-paragraph` 0.
+- VA (204): `order-sentences` 63 (typed), `odd-one-out` 48 (typed), `summary` 66, `place-sentence` 27. (`complete-paragraph`, held by no record, was dropped from the list on 18 Dec 2026.)
 
-Skills and knowledge: `study/skills.md` holds one line a skill, `` - `S-<id>` — name — what she can do — rests on: `K-..`, `K-..` ``; `study/knowledge.md` one line an entry, `` - `K-<id>` — name — what she must know ``. 15 skills and 14 knowledge entries; every id a way names is on them (`check-records.ts`).
+Skills and knowledge: `study/skills.md` holds one line a skill, `` - `S-<id>` — name — what she can do — rests on: `K-..`, `K-..` ``; `study/knowledge.md` one line an entry, `` - `K-<id>` — name — what she must know ``. 15 skills (one of them, `S-eliminate`, a habit: the line under `## Habits` of `skills.md`, read as a skill like the others) and 13 knowledge entries (`K-ethics-terms` was dropped on 18 Dec 2026); every id a way names is on them (`check-records.ts`).
 
 ## 7. The checks of a paper
 
@@ -259,7 +259,7 @@ The first and second blind solves compared, on the day it was written. Not kept 
 
 ## 8. What is not settled yet
 
-- **The lists** (kinds, skills, knowledge, modules) are a proposal until the planning chat decides (note 0086: `study/kinds.md`, `study/modules.md`, `study/lists-proposal.md`). Their ids may change: the proposal drops `complete-paragraph`, turns one skill into a habit, merges three skills into one and drops one knowledge entry. The records will be mended to match in a later note; a reader should take the ids from the files, not from this page.
-- **The shape of the records** (`records.ts`) is not open: it stands. The planning chat decided it on the owner's behalf on 17 Dec, after the sample paper ("the shape of the records: keep it"); the owner may change it. The lists above are still a proposal, as said.
+- **The lists** (kinds, skills, knowledge, modules) are decided by the planning chat, 18 Dec 2026; a teacher's look is still to come (`study/kinds.md`, `study/modules.md`; what was proposed and what was decided in `study/lists-proposal.md`). `complete-paragraph` and `K-ethics-terms` are gone; `S-eliminate` is a habit, with the same id; the three sentence skills were not merged. A reader should take the ids from the files, not from this page.
+- **The shape of the records** (`records.ts`) is not open: it stands. The planning chat decided it on the owner's behalf on 17 Dec, after the sample paper ("the shape of the records: keep it"); the owner may change it. The lists are decided, as said above.
 - **What a student is shown,** and **whether a passage may be shown word for word**: open (section 1).
 - **76 records are "solved", not settled:** 7 with no key, 30 where the key differs, 39 re-solved after the key that now agree. Each waits for a person.

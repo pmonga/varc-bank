@@ -1,12 +1,12 @@
 # Modules (VARC)
 
-**A proposal, until the planning chat decides it.** Written in note 0086. The course is course → sections → modules → lessons and assignments, with a check (the design copy, section 5). A module is the complete teaching of one kind of work, or of two or three small close ones; never a whole area. There is no fixed order: "Needs first" names only what a module cannot do without.
+**Decided by the planning chat, 18 Dec 2026; a teacher's look still to come.** Written in note 0086 as a proposal; the 9 modules stand, and a teacher will still look at them. The course is course → sections → modules → lessons and assignments, with a check (the design copy, section 5). A module is the complete teaching of one kind of work, or of two or three small close ones; never a whole area. There is no fixed order: "Needs first" names only what a module cannot do without.
 
 The share of each module is of the 642 questions, by code (`scripts/bank/lists.ts`, which also checks this page: `lists.ts --check`). A kind may sit in one module only here, so the counts add to 642.
 
-The ids of kinds, skills and knowledge are those the records hold now. Where `study/lists-proposal.md` or `study/kinds.md` proposes a rename or a merge, the module keeps its place and takes the new id.
+The ids of kinds, skills and knowledge are those the records hold.
 
-`S-eliminate` (striking out choices by their faults) is used by 570 of the 642 questions. It is first taught in `M-stated-detail`, with the faults of a wrong choice, and practised in every module after; `study/lists-proposal.md` proposes to call it a habit rather than a skill.
+`S-eliminate` (striking out choices by their faults) is a habit, not a skill to teach alone (`study/skills.md`, Habits); it is used by 570 of the 642 questions. It is taught once in `M-stated-detail`, with the faults of a wrong choice, and practised in every module after.
 
 ## Reading a passage
 
@@ -18,7 +18,7 @@ The ids of kinds, skills and knowledge are those the records hold now. Where `st
 - Needs first: none
 - Share: 18.4% (118 of 642)
 
-Go to the lines a question points to, read around them, and match; turn a "not" or an "except" stem into a plain search; strike out choices by their faults. The base of every reading module.
+Go to the lines a question points to, read around them, and match; turn a "not" or an "except" stem into a plain search; strike out choices by their faults (the habit `S-eliminate`, taught here once). The base of every reading module.
 
 ### `M-inference` — What follows from the passage, and what the writer would accept
 
@@ -94,10 +94,10 @@ Read what each pointing word and connective needs before it; find the opener, th
 
 ### `M-paragraph-fit` — The sentence that does not belong, and the gap a sentence fits
 
-- Kinds: `odd-one-out`, `place-sentence`, `complete-paragraph`
+- Kinds: `odd-one-out`, `place-sentence`
 - Skills: `S-sentence-links`, `S-odd-sentence`, `S-place-sentence`
 - Knowledge: `K-paragraph-unity`, `K-reference-words`, `K-signal-words`
 - Needs first: `M-sentence-order`
 - Share: 11.7% (75 of 642)
 
-Build the paragraph the links allow, keep one topic, and test what each gap needs on both sides. `complete-paragraph` is here only until the planning chat decides on dropping it (`study/kinds.md`); no question of 2017 to 2025 is of that kind.
+Build the paragraph the links allow, keep one topic, and test what each gap needs on both sides.
