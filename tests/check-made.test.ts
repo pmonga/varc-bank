@@ -119,7 +119,14 @@ describe("check-made: each fault", () => {
   it("a wrong choice naming no parent choice", () => { const r = sound(); edit(qFile(r, Q1, "css.json"), (c) => { delete c.traps[0].parent_choice; }); fails(r, /names no parent choice/); });
   it("a wrong choice naming a parent choice that is not a wrong one", () => { const r = sound(); edit(qFile(r, Q1, "css.json"), (c) => { c.traps[0].parent_choice = "1"; }); fails(r, /not a wrong choice of its parent/); });
   it("a wrong choice naming no fault", () => { const r = sound(); edit(qFile(r, Q1, "css.json"), (c) => { c.traps[1].fault = ""; }); fails(r, /fault/); });
-  it("a reading question's fault not of the six", () => { const r = sound(); edit(qFile(r, Q1, "css.json"), (c) => { c.traps[1].fault = "too dull"; }); fails(r, /not one of the six/); });
+  it("a reading question's fault not of the seven", () => { const r = sound(); edit(qFile(r, Q1, "css.json"), (c) => { c.traps[1].fault = "too dull"; }); fails(r, /not one of the seven/); });
+  it("a reading question's trap with fault too weak passes (note 0136)", () => {
+    const r = sound();
+    edit(qFile(r, Q1, "css.json"), (c) => { c.traps[1].fault = "too weak"; });
+    const out = checkMade(r);
+    expect(out.problems).toEqual([]);
+    expect(out.code).toBe(0);
+  });
   it("a wrong choice with no why_wrong", () => { const r = sound(); edit(qFile(r, Q1, "solution.json"), (s) => { delete s.wrong[0].why_wrong; }); fails(r, /no why_wrong/); });
   it("a passage outside 15% of its parent's words", () => {
     const r = sound();

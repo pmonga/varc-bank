@@ -11,7 +11,7 @@
  *   2. a piece is missing or out of order, or there are fewer than two or more than three examples;
  *   3. the idea is not one to six lines;
  *   4. an example or the try has not four choices with distinct ids, or its answer is not one of them, or a wrong choice has no line
- *      (each choice but the answer has a "why" and a "fault" from K-choice-faults' six); the try keeps its answer, steps and wrong
+ *      (each choice but the answer has a "why" and a "fault" from K-choice-faults' seven); the try keeps its answer, steps and wrong
  *      lines in a field of their own, "kept_apart";
  *   5. a passage of an example or of the try is outside 120 to 220 words (wordCount of records.ts);
  *   6. an id named anywhere in it (S-.. or K-..) is not on study/skills.md or study/knowledge.md;
@@ -21,11 +21,12 @@
  * And, from note 0092, over a note's examples and try together (its items):
  *   9. the right choice is the longest of its item's choices (by words, wordCount; a tie for longest counts) in more than one item;
  *  10. a choice id is the answer of more than two items;
- *  11. a mistake has no fault, or one that is neither of the six nor "misread question" (allowed in mistakes only); a mistake's
+ *  11. a mistake has no fault, or one that is neither of the seven nor "misread question" (allowed in mistakes only); a mistake's
  *      shown_in names a place that is not "example N, choice C" or "the try, choice C", or a choice that is not a wrong choice of that
  *      item, or one whose fault is not the mistake's; a "misread question" mistake points to anything but an example ("example N",
  *      whose steps show the stem read rightly);
- *  12. for the habit S-eliminate (by its id): one of the six faults is named on no wrong choice of its items.
+ *  12. for the habit S-eliminate (by its id): one of the six faults (HABIT_FAULTS, the first six; note 0136) is named on no wrong choice
+ *      of its items.
  * And, from note 0093:
  *  13. a note says "validated" and its blind answers (checks/notes/<id>-blind.json) are missing or at fault, or checks/notes/compare.json
  *      is missing, or an item of the note is not in it, or it is stale (its answers are not the note's and the blind file's now), or an
@@ -42,8 +43,11 @@ export const NOTES_DIR = join("study", "notes");
 /** A note is a draft until a blind session has answered its items (note 0093 says when "validated" may stand). */
 export const STATUSES = ["draft", "validated"];
 export const KINDS = ["idea", "know", "example", "mistakes", "try"] as const;
-/** The six faults of K-choice-faults (study/knowledge.md), by the names a note gives them. */
-export const FAULTS = ["too strong", "outside the text", "part for the whole", "twist or reversal", "half right", "true but not what is asked"];
+/** The faults the habit S-eliminate must name (rule 12): the first six of K-choice-faults. Kept apart by note 0136: the seventh, "too
+ *  weak", came after the habit's note was validated, so the habit is not asked for it. */
+export const HABIT_FAULTS = ["too strong", "outside the text", "part for the whole", "twist or reversal", "half right", "true but not what is asked"];
+/** The seven faults of K-choice-faults (study/knowledge.md), by the names a note gives them; the seventh, "too weak", from note 0136. */
+export const FAULTS = [...HABIT_FAULTS, "too weak"];
 export const PASSAGE_WORDS = { least: 120, most: 220 };
 /** The fault of a usual mistake that is a question read wrongly; allowed in mistakes only (note 0092). */
 export const MISREAD = "misread question";
@@ -142,7 +146,7 @@ function checkItems(at: string, skill: string, pieces: any[]): string[] {
     const mat = `${at} mistake ${i + 1}`;
     const fault = m?.fault;
     if (fault !== MISREAD && !FAULTS.includes(fault)) {
-      problems.push(`${mat}: its fault (${String(fault)}) is neither one of the six (${FAULTS.join(", ")}) nor "${MISREAD}"`);
+      problems.push(`${mat}: its fault (${String(fault)}) is neither one of the seven (${FAULTS.join(", ")}) nor "${MISREAD}"`);
       continue;
     }
     const shown: unknown[] = Array.isArray(m?.shown_in) ? m.shown_in : [];
@@ -165,10 +169,10 @@ function checkItems(at: string, skill: string, pieces: any[]): string[] {
     }
   }
 
-  // 12. the habit names each of the six faults
+  // 12. the habit names each of the six faults (HABIT_FAULTS: not "too weak", note 0136)
   if (skill === HABIT_ALL_FAULTS) {
     const named = new Set(items.flatMap((it) => it.wrong.map((w) => w.fault)));
-    const missing = FAULTS.filter((f) => !named.has(f));
+    const missing = HABIT_FAULTS.filter((f) => !named.has(f));
     if (missing.length) problems.push(`${at}: the habit ${skill} names no wrong choice of its examples and try with ${missing.join(", ")}`);
   }
   return problems;

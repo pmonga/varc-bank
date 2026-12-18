@@ -20,7 +20,7 @@
  *   3. the kind (metadata and css), the first way's skills or knowledge (as sets), the form (choices or typed, how many choices, how many
  *      sentences), or the steps (css measures.steps, and the first way's step count) differ from the parent's;
  *   4. a wrong choice has no why_wrong or no trap; a trap names no parent choice, a parent choice that is not a wrong choice of the
- *      parent, the same parent choice twice, or no fault (for a reading question or a summary, one of the six of K-choice-faults); the
+ *      parent, the same parent choice twice, or no fault (for a reading question or a summary, one of the seven of K-choice-faults); the
  *      traps do not carry every wrong choice of the parent, one each (so a typed question has as many wrong lines as its parent);
  *   5. a passage's words (by code) are more than 15% from its parent's; its word_count, paragraphs or paragraph_count are not what code
  *      makes from its text; a standing-alone question's text (its direction line, the first line, set aside) is more than 15% from its
@@ -341,7 +341,7 @@ function checkQuestion(root: string, id: string, listed: Set<string>, lists: { s
     if (named.includes(pc)) problems.push(`${at}: the parent choice ${tag(pc)} is named by two traps`);
     named.push(pc);
     if (empty(t?.fault)) problems.push(`${at}: trap ${tc} names no fault`);
-    else if (fromSix && !FAULTS.includes(t.fault)) problems.push(`${at}: trap ${tc}'s fault is not one of the six of K-choice-faults`);
+    else if (fromSix && !FAULTS.includes(t.fault)) problems.push(`${at}: trap ${tc}'s fault is not one of the seven of K-choice-faults`);
   }
   if (!setEq(named, [...parentWrong])) problems.push(`${at}: the traps do not carry every wrong choice of the parent, one each`);
 

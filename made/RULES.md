@@ -49,7 +49,7 @@ The notes themselves are not in this repo. Lines from a note are taken from what
 ## The answer and the choices
 
 - The answer is fixed first. Then the choices: one right; each wrong choice built on its parent's trap. (design copy; note 0095)
-- Each wrong choice names the parent's wrong choice whose trap it carries, and its fault (for a reading question or a summary, one of the six of `K-choice-faults`); the traps carry every wrong choice of the parent, one each. (note 0095; `check-made.ts` 4)
+- Each wrong choice names the parent's wrong choice whose trap it carries, and its fault (for a reading question or a summary, one of the seven of `K-choice-faults` (the seventh, too weak, from note 0136)); the traps carry every wrong choice of the parent, one each. (note 0095; `check-made.ts` 4)
 - Each wrong choice is wrong for a reason a student can see in the text, and has its line of why. (named in note 0111, rule 7; the line of why: note 0095, `check-made.ts` 4)
 - A wrong choice is as plain and as likely as the right one: about the same length, saying nothing odd. No check by code. (the planning chat, 18 Dec)
 - The right choice is the longest (by words, a tie counted) in at most one question of a set, and in at most one of the standing-alone questions with choices. (note 0095; `check-made.ts` 6)
