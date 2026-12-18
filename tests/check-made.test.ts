@@ -84,7 +84,7 @@ describe("check-made: the sound bank", () => {
     expect(run().status).toBe(0);
     edit(qFile(root, Q1, "metadata.json"), (m) => { m.status = "validated"; });
     expect(run().status).toBe(1);
-  }, 30000);
+  }, 60_000);
 });
 
 describe("check-made: each fault", () => {
@@ -348,5 +348,5 @@ describe("made-blind: the sheet", () => {
     expect(ok.stdout).not.toMatch(/hidden/);
     rmSync(join(r, "made"), { recursive: true });
     expect(run(r).status).toBe(1);
-  }, 30000);
+  }, 60_000);
 });

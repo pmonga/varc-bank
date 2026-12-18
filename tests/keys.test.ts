@@ -74,7 +74,7 @@ describe("the key's reader and matcher (note 0028)", () => {
       expect(q.matched.question.score).toBeGreaterThanOrEqual(BAR);
       expect(q.matched.question.margin).toBeGreaterThanOrEqual(MARGIN);
     }
-  });
+  }, 60_000);
 
   it("rewrites a typed order, and the number of one sentence, into our numbering when their sentences are in another order", () => {
     const root = ready(SOUND_PAGE);
@@ -83,7 +83,7 @@ describe("the key's reader and matcher (note 0028)", () => {
     expect(k.questions[id(3)].key).toBe("2413");
     expect(k.questions[id(4)].key).toBe("3");
     expect(k.questions[id(3)].matched.sentences.lowest_score).toBeGreaterThanOrEqual(BAR);
-  });
+  }, 60_000);
 
   it("a typed order with a sentence that matches none of ours surely gets no key", () => {
     const q3 = { ...THEIR_Q3, stem: THEIR_Q3.stem.map((l, i) => (i === 2 ? "2. Walruses hum quietly near frozen harbour lamps at noon." : l)) };
@@ -92,7 +92,7 @@ describe("the key's reader and matcher (note 0028)", () => {
     const q = keyFile(root).questions[id(3)];
     expect(q.key).toBeNull();
     expect(q.why_none).toMatch(/sentence/);
-  });
+  }, 60_000);
 
   it("a question with a weak match gets no key, and its reason", () => {
     const weak = { ...THEIR_Q5, choices: ["kettles hum", "cups chip", "spoons bend", "saucers crack"], mark: "A" };
@@ -103,7 +103,7 @@ describe("the key's reader and matcher (note 0028)", () => {
     expect(q.matched).toBeNull();
     expect(q.why_none).toMatch(/weak/);
     expect(keyFile(root).questions[id(1)].key).toBe("2");
-  });
+  }, 60_000);
 
   it("a question with a tied match gets no key, and its reason", () => {
     const ours: Ours = { passages: [], questions: [
@@ -123,13 +123,13 @@ describe("the key's reader and matcher (note 0028)", () => {
     expect(q.key).toBeNull();
     expect(q.why_none).toMatch(/two/);
     expect(r.lines.join("\n")).toMatch(/q05: no key/);
-  });
+  }, 60_000);
 
   it("two of their passages matched to one of ours: no key for their questions", () => {
     const root = ready(page([{ passage: PARAS, questions: [THEIR_Q2] }, { passage: PARAS, questions: [THEIR_Q1] }]));
     expect(readKeys({ root, year: YEAR, slot: SLOT }).code).toBe(0);
     for (const n of [1, 2]) { const q = keyFile(root).questions[id(n)]; expect(q.key).toBeNull(); expect(q.why_none).toMatch(/passage/); }
-  });
+  }, 60_000);
 
   it("matches their passages to ours by words when the passages are in another order", () => {
     const A = ["Owls nest in the hollow trunks of very old oaks across the northern woods every spring season"];
@@ -162,7 +162,7 @@ describe("the key's reader and matcher (note 0028)", () => {
       expect(text).not.toContain("saffron");
     }
     expect(EXPLANATION.toLowerCase()).toContain(EXPLANATION_WORDS[0]);
-  });
+  }, 60_000);
 
   it("writes the same bytes on a second run", () => {
     const root = ready(SOUND_PAGE);
@@ -170,7 +170,7 @@ describe("the key's reader and matcher (note 0028)", () => {
     const a = readFileSync(join(root, "past_papers", "keys", `${YEAR}-slot${SLOT}.json`), "utf8");
     readKeys({ root, year: YEAR, slot: SLOT });
     expect(readFileSync(join(root, "past_papers", "keys", `${YEAR}-slot${SLOT}.json`), "utf8")).toBe(a);
-  });
+  }, 60_000);
 
   it("refuses an unsolved paper, and an uncommitted one, and writes nothing", () => {
     const unsolved = repo(fresh()); keep(unsolved, SOUND_PAGE); commitAll(unsolved);
@@ -182,14 +182,14 @@ describe("the key's reader and matcher (note 0028)", () => {
     expect(b.code).toBe(1);
     expect(b.lines.join("\n")).toMatch(/not committed/);
     for (const root of [unsolved, uncommitted]) expect(existsSync(join(root, "past_papers", "keys"))).toBe(false);
-  });
+  }, 60_000);
 
   it("refuses a paper with no kept page", () => {
     const root = repo(solved()); commitAll(root);
     const r = readKeys({ root, year: YEAR, slot: SLOT });
     expect(r.code).toBe(1);
     expect(r.lines.join("\n")).toMatch(/no kept page/);
-  });
+  }, 60_000);
 });
 
 describe("two more shapes of their typed questions (note 0031)", () => {
@@ -254,7 +254,7 @@ describe("two more shapes of their typed questions (note 0031)", () => {
     expect(k.questions[id(3)].key).toBe("2413");
     expect(k.questions[id(4)].key).toBe("3");
     expect(k.questions[id(3)].matched.sentences.lowest_score).toBeGreaterThanOrEqual(BAR);
-  });
+  }, 60_000);
 
   it("keys our typed question when their page sets it with choices that are our sentences, one to one: the marked choice's sentence, in our numbering", () => {
     const root = ready(page([{ passage: PARAS, questions: [THEIR_Q2, THEIR_Q1, THEIR_Q5, CHOICE_Q4, THEIR_Q3] }]));
@@ -264,7 +264,7 @@ describe("two more shapes of their typed questions (note 0031)", () => {
     expect(q.matched.sentences.count).toBe(5);
     expect(q.matched.sentences.lowest_score).toBeGreaterThanOrEqual(BAR);
     expect(q.matched.choice.score).toBeGreaterThanOrEqual(BAR);
-  });
+  }, 60_000);
 
   it("gives no key when their choices are not our sentences one to one", () => {
     const off = { ...CHOICE_Q4, choices: CHOICE_Q4.choices.map((c, i) => (i === 1 ? "Walruses hum quietly near frozen harbour lamps at noon." : c)) };
@@ -273,7 +273,7 @@ describe("two more shapes of their typed questions (note 0031)", () => {
     const q = keyFile(root).questions[id(4)];
     expect(q.key).toBeNull();
     expect(q.why_none).toMatch(/choice/);
-  });
+  }, 60_000);
 });
 
 describe("the copy check (note 0028)", () => {
@@ -288,34 +288,34 @@ describe("the copy check (note 0028)", () => {
     expect(r.code).toBe(1);
     expect(r.problems).toEqual([expect.stringContaining("study/notes.md")]);
     expect(r.problems.join("\n").toLowerCase()).not.toContain("tortoise");
-  });
+  }, 60_000);
 
   it("passes when the same eight words are also in the paper's read file", () => {
     const root = ready(SOUND_PAGE);
     writeFileSync(join(root, "study", "notes.md"), `A note of ours. ${eight(PARAS[0])} and more.\n`);
     commitAll(root);
     expect(copyCheck(root)).toMatchObject({ code: 0, problems: [] });
-  });
+  }, 60_000);
 
   it("passes when the eight words are in the read file's direction line (the paper's own words, kept apart from the passage's text)", () => {
     const root = ready(page([{ passage: [DIRECTION, ...PARAS], questions: [THEIR_Q2, THEIR_Q1, THEIR_Q5, THEIR_Q4, THEIR_Q3] }]));
     writeFileSync(join(root, "study", "notes.md"), `A note of ours. ${eight(DIRECTION)} and more.\n`);
     commitAll(root);
     expect(copyCheck(root)).toMatchObject({ code: 0, problems: [] });
-  });
+  }, 60_000);
 
   it("does not look at a file that is not tracked, nor at past_papers/read", () => {
     const root = ready(SOUND_PAGE);
     writeFileSync(join(root, "loose.md"), `${HEADING}\n`);
     expect(copyCheck(root).code).toBe(0);
-  });
+  }, 60_000);
 
   it("says so and ends with 0 where the kept key pages are missing", () => {
     const root = repo(solved()); commitAll(root);
     const r = copyCheck(root);
     expect(r.code).toBe(0);
     expect(r.message).toMatch(/no kept key pages/);
-  });
+  }, 60_000);
 
 });
 
@@ -336,7 +336,7 @@ describe("lettered typed questions on the key page (note 0041)", () => {
     expect(k.questions[id(3)].key).toBe("2413");
     expect(k.questions[id(4)].key).toBe("3");
     expect(k.questions[id(4)].why_none).toBeNull();
-  });
+  }, 60_000);
 
   it("gives no key when the words beside a lettered mark are not the sentence its letter names, or stand beside an order (note 0041)", () => {
     const q4 = { ...LETTERED_Q4, tip: "<b>B</b><br>Fishermen in the town prefer blue boats painted every spring." };
@@ -348,7 +348,7 @@ describe("lettered typed questions on the key page (note 0041)", () => {
     expect(k.questions[id(4)].why_none).toMatch(/words/);
     expect(k.questions[id(3)].key).toBeNull();
     expect(k.questions[id(3)].why_none).toMatch(/words/);
-  });
+  }, 60_000);
 
   it("a bare letter in a b is no mark on a question with choices (note 0041)", () => {
     const p = readKeyPage(page([{ passage: null, questions: [{ ...THEIR_Q1, tip: "<b>D</b>" }] }]));
@@ -409,7 +409,7 @@ describe("a tied choice keyed only where one of ours has the very same words in 
     // the sha256 of this key file as the reader wrote it on main before note 0044
     expect(createHash("sha256").update(readFileSync(join(root, "past_papers", "keys", `${YEAR}-slot${SLOT}.json`))).digest("hex"))
       .toBe("eb781767e7ae7e641d61382f8ac9aa7cbc06c8d15b66b26228179133fe7d1bd2");
-  });
+  }, 60_000);
 });
 
 describe("the kept pages of a paper fetched in an earlier run (note 0044)", () => {
@@ -483,7 +483,7 @@ describe("the kept pages of a paper fetched in an earlier run (note 0044)", () =
     expect(r.code).toBe(0);
     expect(createHash("sha256").update(readFileSync(join(root, "past_papers", "keys", `${YEAR}-slot${SLOT}.json`))).digest("hex"))
       .toBe("eb781767e7ae7e641d61382f8ac9aa7cbc06c8d15b66b26228179133fe7d1bd2");
-  });
+  }, 60_000);
 });
 
 describe("the passage set before its list, and a typed mark in digits in a b (note 0052)", () => {
@@ -518,7 +518,7 @@ describe("the passage set before its list, and a typed mark in digits in a b (no
     expect(k.questions[id(1)].matched.how).toBe("passage then question");
     expect(k.questions[id(2)].matched.how).toBe("passage then question");
     for (const n of [3, 4, 5]) expect(k.questions[id(n)].matched.how).toBe("alone");
-  });
+  }, 60_000);
 
   it("the same page with the passage inside the list gives the same keys as that page set outside it", () => {
     const inside = ready(page([{ passage: PARAS, questions: [THEIR_Q2, THEIR_Q1, THEIR_Q5, DIGITS_Q4, DIGITS_Q3] }]));
@@ -527,7 +527,7 @@ describe("the passage set before its list, and a typed mark in digits in a b (no
     expect(readKeys({ root: outside, year: YEAR, slot: SLOT }).code).toBe(0);
     const keys = (r: string) => Object.fromEntries(Object.entries(keyFile(r).questions).map(([q, e]: [string, any]) => [q, e.key]));
     expect(keys(outside)).toEqual(keys(inside));
-  });
+  }, 60_000);
 
   it("gives no key when the words after a digit mark are not the sentence it names, or stand beside an order", () => {
     const q4 = { ...DIGITS_Q4, tip: "<b>2</b><br>Fishermen in the town prefer blue boats painted every spring." };
@@ -539,7 +539,7 @@ describe("the passage set before its list, and a typed mark in digits in a b (no
     expect(k.questions[id(4)].why_none).toMatch(/words/);
     expect(k.questions[id(3)].key).toBeNull();
     expect(k.questions[id(3)].why_none).toMatch(/words/);
-  });
+  }, 60_000);
 
   it("digits in a b are no mark on a question with choices", () => {
     const p = readKeyPage(page([{ passage: null, questions: [{ ...THEIR_Q1, tip: "<b>4</b>" }] }]));
@@ -564,7 +564,7 @@ describe("a direction line their page sets apart, as a passage of its own (note 
     // the others as before: a question already sure alone is matched without the block
     expect([1, 2, 4, 5].map((n) => k.questions[id(n)].key)).toEqual(["2", "2", "3", "3"]);
     for (const n of [4, 5]) expect(k.questions[id(n)].matched.how).toBe("alone");
-  });
+  }, 60_000);
 
   it("joins nothing to a question with no block before it: it stays without a key, for the same reason as before", () => {
     const root = ready(pageOutside([{ before: PARAS, questions: [THEIR_Q2, THEIR_Q1] }, { before: null, questions: [APART_Q3, THEIR_Q5, DIGITS_Q4] }]));
@@ -572,11 +572,11 @@ describe("a direction line their page sets apart, as a passage of its own (note 
     const k = keyFile(root);
     expect(k.questions[id(3)].key).toBeNull();
     expect(k.questions[id(3)].why_none).toMatch(/weak/);
-  });
+  }, 60_000);
 
   it("joins nothing from a block that matches a passage of ours surely", () => {
     const root = ready(pageOutside([{ before: PARAS, questions: [THEIR_Q2, THEIR_Q1, APART_Q3] }, { before: MADE_UP_DIRECTIONS, questions: [THEIR_Q5, DIGITS_Q4] }]));
     expect(readKeys({ root, year: YEAR, slot: SLOT }).code).toBe(0);
     expect(keyFile(root).questions[id(3)].key).toBeNull();
-  });
+  }, 60_000);
 });

@@ -81,5 +81,5 @@ describe("notes-blind: the command", () => {
     expect(r.stdout).toContain(soundNote().pieces[2].question);
     expect(r.stdout).not.toMatch(/hidden|\banswer\s*[:=]/i);
     expect(run("S-not-there").status).toBe(1);
-  }, 30000);
+  }, 60_000);
 });

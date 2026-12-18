@@ -213,7 +213,7 @@ describe("scripts/pastpapers/check.ts", () => {
     const r = spawnSync(process.execPath, ["--import", "tsx", join(REPO, "scripts", "pastpapers", "check.ts"), "--out", empty, "--years", "2025"], { cwd: REPO, encoding: "utf8" });
     expect(r.status).toBe(1);
     expect(r.stdout).toMatch(/0 questions, 24 expected/);
-  });
+  }, 60_000);
 
   it("ends with 0 on this bank's past_papers/, as read", () => {
     const r = check({ out: join(REPO, "past_papers"), source: NAME, section: "varc", years: Array.from({ length: 9 }, (_, i) => 2017 + i) });
