@@ -30,6 +30,8 @@ const put = (p: string, v: unknown): void => writeFileSync(p, JSON.stringify(v, 
 const edit = (p: string, f: (v: any) => void): void => { const v = get(p); f(v); put(p, v); };
 const parentFile = (root: string, id: string, f: string): string => join(root, "questions", "2099-slot1", `q${id.slice(-2)}`, f);
 const Q1 = madeId(TIED[0]);
+/** A parent_close in general words (note 0165): no word of the made-up parent. */
+const CLOSE = "two choices a careful reader could part on: the right one keeps the closing point, the near one keeps more of the middle";
 
 /** The check ends with 1 and names a problem that matches. */
 function fails(root: string, match: RegExp): void {
@@ -105,7 +107,14 @@ describe("check-made: each fault", () => {
     edit(parentFile(r, TIED[3], "metadata.json"), (m) => { m.review.push({ by: "agent", note: "0037", what: "re-solved after the key was read", on: "2099-01-01" }); });
     fails(r, /re-solved after its key/);
   });
-  it("a standing-alone parent not sure", () => { const r = sound(); edit(parentFile(r, ALONE_SUMMARY, "solution.json"), (s) => { s.sure = "not sure"; }); fails(r, /not solved "sure"/); });
+  it("a standing-alone parent not sure (note 0165: it may be a parent now; its brief says what made it close)", () => {
+    const r = sound();
+    edit(parentFile(r, ALONE_SUMMARY, "solution.json"), (s) => { s.sure = "not sure"; });
+    edit(bFile(r, ALONE_SUMMARY), (b) => { b.parent_close = CLOSE; });
+    const out = checkMade(r);
+    expect(out.problems.filter((p) => p.includes(madeId(ALONE_SUMMARY)))).toEqual([]);
+    expect(out.problems.some((p) => /not solved "sure"/.test(p))).toBe(false);
+  });
   it("a parent passage without four questions", () => { const r = sound(); edit(join(r, "passages", "2099-slot1", "p1", "passage.json"), (p) => { p.questions = TIED.slice(0, 3); }); fails(r, /3 questions, not four/); });
   it("the kind not the parent's", () => { const r = sound(); edit(qFile(r, Q1, "metadata.json"), (m) => { m.kind = "tone"; }); fails(r, /kind is not its parent's/); });
   it("the first way's skills not the parent's", () => { const r = sound(); edit(qFile(r, Q1, "solution.json"), (s) => { s.ways[0].skills = ["S-made-read"]; }); fails(r, /first way's skills/); });
@@ -362,6 +371,53 @@ describe("check-made: the closeness to the parent (note 0099)", () => {
     const r = sound();
     edit(bFile(r, ALONE_ORDER), (b) => { b.traps.pop(); });
     fails(r, /briefs\/2099-s1-q06\.json: its traps do not carry each wrong choice/);
+  });
+  describe("a parent solved not sure (note 0165)", () => {
+    const notSure = (r: string): void => edit(parentFile(r, ALONE_SUMMARY, "solution.json"), (s) => { s.sure = "not sure"; });
+    it("(a) a validated standing-alone parent solved not sure, with a brief that has parent_close: the unit and the brief pass", () => {
+      const r = sound();
+      notSure(r);
+      edit(bFile(r, ALONE_SUMMARY), (b) => { b.parent_close = CLOSE; });
+      const out = checkMade(r);
+      expect(out.problems).toEqual([]);
+      expect(out.code).toBe(0);
+      expect(out.checked).toContain(madeId(ALONE_SUMMARY));
+      expect(out.briefs).toContain(ALONE_SUMMARY);
+    });
+    it("(b) the same brief without parent_close, or with it empty: the brief fails", () => {
+      for (const v of [undefined, "", "   "]) {
+        const r = sound();
+        notSure(r);
+        if (v !== undefined) edit(bFile(r, ALONE_SUMMARY), (b) => { b.parent_close = v; });
+        fails(r, /briefs\/2099-s1-q05\.json: its parent was solved "not sure" and it has no parent_close, or it is empty/);
+      }
+    });
+    it("(c) a not-sure parent on the person list still fails, for the list alone", () => {
+      const r = sound();
+      notSure(r);
+      edit(bFile(r, ALONE_SUMMARY), (b) => { b.parent_close = CLOSE; });
+      put(join(r, "checks", "for-a-person.json"), { questions: [{ id: ALONE_SUMMARY }] });
+      const out = checkMade(r);
+      expect(out.code).toBe(1);
+      expect(out.problems.length).toBeGreaterThan(0);
+      expect(out.problems.every((p) => /2099-s1-q05 is on checks\/for-a-person\.json/.test(p)), out.problems.join("\n")).toBe(true);
+      expect(out.problems.some((p) => p.includes(madeId(ALONE_SUMMARY)))).toBe(true);
+      expect(out.problems.some((p) => p.includes("briefs/2099-s1-q05.json"))).toBe(true);
+    });
+    it("(d) a sure parent's brief without parent_close passes", () => {
+      const r = sound();
+      edit(bFile(r, ALONE_SUMMARY), (b) => { delete b.parent_close; });
+      const out = checkMade(r);
+      expect(out.problems).toEqual([]);
+      expect(out.code).toBe(0);
+      expect(get(bFile(r, ALONE_SUMMARY))).not.toHaveProperty("parent_close");
+    });
+    it("a parent_close is held to the brief's rules: five words in a row of its parent fail", () => {
+      const r = sound();
+      notSure(r);
+      edit(bFile(r, ALONE_SUMMARY), (b) => { b.parent_close = "made-up direction for a summary"; });
+      fails(r, /briefs\/2099-s1-q05\.json: holds \d+ run\(s\) of five words in a row/);
+    });
   });
   it("a brief of the wrong kind, or missing a question of its passage, fails", () => {
     const r = sound();
