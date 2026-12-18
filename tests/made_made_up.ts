@@ -1,15 +1,16 @@
 /**
  * A made-up bank for the proofs of the made units (the bank's note 0095): two made-up lists; one made-up past paper (year 2099) with a
- * passage of four questions and two questions that stand alone (a summary with four choices, an order that is typed), each validated;
+ * passage of four questions and three questions that stand alone (a summary with four choices, an order that is typed, and (note 0100)
+ * an odd sentence that is typed), each validated;
  * a made-up past passage and question in past_papers/read, a made-up learning note and a made-up kept key page, for the eight-words
- * test; and one sound made set and two sound made standing-alone questions, in made-up words of our own, their places set by made.ts.
+ * test; and one sound made set and three sound made standing-alone questions, in made-up words of our own, their places set by made.ts.
  * For the closeness check (note 0099): a made-up text of the parent passage, with a name in it; and a sound brief of each parent.
  * No text of a past paper is here.
  */
 import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { orderAnswer, placesOf } from "../scripts/bank/made.js";
+import { oddAnswer, orderAnswer, placesOf } from "../scripts/bank/made.js";
 
 export const PAST_PASSAGE = "The ferry to the outer island leaves twice a week when the harbour is calm and the captain keeps biscuits for the children.";
 export const PAST_QUESTION = "What does the captain keep in a tin for the children on the slow ferry crossing to the island?";
@@ -19,10 +20,10 @@ export const KEY_LINE = "Our made-up kept key page says the answer rests on the 
 const SKILLS = ["S-made-read", "S-made-strike"], KNOW = ["K-made-stems", "K-made-faults"];
 const json = (p: string, v: unknown): void => { mkdirSync(join(p, ".."), { recursive: true }); writeFileSync(p, JSON.stringify(v, null, 2) + "\n"); };
 
-/** The made-up parents: four tied to passage p1, then q05 (summary) and q06 (an order, typed) standing alone. */
+/** The made-up parents: four tied to passage p1, then q05 (summary), q06 (an order, typed) and q07 (the odd sentence, typed) standing alone. */
 export const PARENT_P = "2099-s1-p1";
 export const TIED = ["2099-s1-q01", "2099-s1-q02", "2099-s1-q03", "2099-s1-q04"];
-export const ALONE_SUMMARY = "2099-s1-q05", ALONE_ORDER = "2099-s1-q06";
+export const ALONE_SUMMARY = "2099-s1-q05", ALONE_ORDER = "2099-s1-q06", ALONE_ODD = "2099-s1-q07";
 const TIED_KINDS = ["inference", "fact-stated", "main-idea", "tone"];
 export const PARENT_WORDS = 60;
 /** The made-up parent passage's text: its frames are what a made unit must not follow; it holds a name. */
@@ -39,15 +40,18 @@ export const FRAMES_TEXT = [
 /** The words of a standing-alone parent's text, its direction line aside. */
 const PARENT_SUMMARY_TEXT = ["Made-up direction for a summary.", Array(40).fill("word").join(" ")].join("\n");
 const PARENT_ORDER_TEXT = ["Made-up direction for an order.", "1. " + Array(9).fill("aa").join(" "), "2. " + Array(9).fill("bb").join(" "), "3. " + Array(9).fill("cc").join(" "), "4. " + Array(9).fill("dd").join(" ")].join("\n");
+const PARENT_ODD_TEXT = ["Made-up direction for an odd sentence.", ...[1, 2, 3, 4, 5].map((x) => `${x}. ` + Array(7).fill(`o${x}`).join(" "))].join("\n");
 
 function parent(root: string, id: string, kind: string, passage: string | null, typed = false): void {
   const n = id.slice(-2), dir = join(root, "questions", "2099-slot1", `q${n}`);
+  const odd = kind === "odd-one-out";
   const q = typed
-    ? { id, answer_form: "typed", text: PARENT_ORDER_TEXT, choices: [], sentences: [1, 2, 3, 4].map((x) => ({ number: x, text: "made-up sentence" })), passage }
+    ? { id, answer_form: "typed", text: odd ? PARENT_ODD_TEXT : PARENT_ORDER_TEXT, choices: [], sentences: (odd ? [1, 2, 3, 4, 5] : [1, 2, 3, 4]).map((x) => ({ number: x, text: "made-up sentence" })), passage }
     : { id, answer_form: "choice", text: passage ? "Made-up parent question?" : PARENT_SUMMARY_TEXT, choices: ["1", "2", "3", "4"].map((x) => ({ id: x, text: `made-up choice ${x}` })), sentences: [], passage };
-  const wrong = typed ? [{ choice: "2134", why_wrong: "made-up" }, { choice: "1243", why_wrong: "made-up" }] : ["2", "3", "4"].map((x) => ({ choice: x, why_wrong: "made-up" }));
+  const wrong = odd ? ["1", "2", "3", "4"].map((x) => ({ choice: x, why_wrong: "made-up" }))
+    : typed ? [{ choice: "2134", why_wrong: "made-up" }, { choice: "1243", why_wrong: "made-up" }] : ["2", "3", "4"].map((x) => ({ choice: x, why_wrong: "made-up" }));
   json(join(dir, "question.json"), q);
-  json(join(dir, "solution.json"), { answer: typed ? "1234" : "1", ways: [{ name: "made-up way", steps: ["one", "two", "three"], skills: SKILLS, knowledge: KNOW }], wrong, check: "made-up", sure: "sure", doubt: null });
+  json(join(dir, "solution.json"), { answer: odd ? "5" : typed ? "1234" : "1", ways: [{ name: "made-up way", steps: ["one", "two", "three"], skills: SKILLS, knowledge: KNOW }], wrong, check: "made-up", sure: "sure", doubt: null });
   json(join(dir, "css.json"), { kind, measures: { steps: 3 }, traps: wrong.map((w) => ({ choice: w.choice, why_tempting: "made-up" })) });
   json(join(dir, "metadata.json"), { id, kind, status: "validated", review: [{ by: "agent", note: "0001", what: "first blind solve", on: "2099-01-01" }] });
 }
@@ -69,6 +73,7 @@ export function madeRepo(): string {
   TIED.forEach((id, i) => parent(root, id, TIED_KINDS[i], PARENT_P));
   parent(root, ALONE_SUMMARY, "summary", null);
   parent(root, ALONE_ORDER, "order-sentences", null, true);
+  parent(root, ALONE_ODD, "odd-one-out", null, true);
   return root;
 }
 
@@ -116,7 +121,7 @@ function writeOrder(root: string): void {
   const w1 = answer.split("").reverse().join(""), w2 = answer.slice(1) + answer[0];
   json(join(dir, "question.json"), { id, answer_form: "typed", text, choices: [], sentences: sentences.map((s) => ({ number: s.number, text: s.text })), passage: null });
   json(join(dir, "solution.json"), {
-    answer, ways: [{ name: "made-up way", steps: ["first", "second", "third"], skills: SKILLS, knowledge: KNOW }],
+    answer, right_order: places, ways: [{ name: "made-up way", steps: ["first", "second", "third"], skills: SKILLS, knowledge: KNOW }],
     wrong: [{ choice: w1, why_wrong: "made-up" }, { choice: w2, why_wrong: "made-up" }], check: "made-up", sure: "sure", doubt: null,
   });
   json(join(dir, "css.json"), {
@@ -130,7 +135,31 @@ function writeOrder(root: string): void {
   });
 }
 
-/** The sound made units: one set (the passage and its four questions) and two standing-alone questions. */
+/** The made odd sentence (note 0100): four sentences that make a paragraph, in their right order, then the odd one, labelled by made.ts. */
+function writeOdd(root: string): void {
+  const id = madeId(ALONE_ODD), dir = join(root, "made", "questions", id);
+  const places = placesOf(id, 5);
+  const items = ["The baker lights the oven before dawn.", "It takes an hour to warm.", "So the dough is shaped while it heats.", "By six the first loaves are out.", "Kites fly well on the hill in March."];
+  const sentences = items.map((t, i) => ({ number: places[i], text: t })).sort((a, b) => a.number - b.number);
+  const text = ["Our test direction: key in the odd one.", ...sentences.map((s) => `${s.number}. ${s.text}`)].join("\n");
+  const answer = oddAnswer(id, 5), kept = places.slice(0, 4).map(String);
+  json(join(dir, "question.json"), { id, answer_form: "typed", text, choices: [], sentences, passage: null });
+  json(join(dir, "solution.json"), {
+    answer, right_order: places.slice(0, 4), ways: [{ name: "made-up way", steps: ["first", "second", "third"], skills: SKILLS, knowledge: KNOW }],
+    wrong: kept.map((c) => ({ choice: c, why_wrong: "made-up" })), check: "made-up", sure: "sure", doubt: null,
+  });
+  json(join(dir, "css.json"), {
+    asks: "made-up", kind: "odd-one-out", rests_on: { paragraphs: [1], in_our_words: "made-up" }, entry_point: "made-up", ways: ["made-up way"],
+    traps: kept.map((c, i) => ({ choice: c, why_tempting: "made-up", parent_choice: String(i + 1), fault: "a link taken for a stray" })),
+    measures: { steps: 3, reading_needed: "whole paragraph", best_wrong: { choice: kept[0], closeness: "near" } },
+  });
+  json(join(dir, "metadata.json"), {
+    id, section: "VARC", area: "VA", kind: "odd-one-out", family: ALONE_ODD, made: "written by AI", note: "0100", status: "draft",
+    review: [{ by: "agent", note: "0100", what: "made", on: "2099-01-02" }], version: 1, created: "2099-01-02", updated: "2099-01-02",
+  });
+}
+
+/** The sound made units: one set (the passage and its four questions) and three standing-alone questions. */
 export function writeSound(root: string): void {
   const paragraphs = MADE_PASSAGE.split("\n");
   json(join(root, "made", "passages", MADE_P, "passage.json"), {
@@ -141,6 +170,7 @@ export function writeSound(root: string): void {
   TIED.forEach((p, i) => writeQuestion(root, p, TIED_KINDS[i], MADE_P, `Made-up question ${i + 1} on the sheep?`));
   writeQuestion(root, ALONE_SUMMARY, "summary", null, ["Our test direction for a summary.", Array(42).fill("ours").join(" ")].join("\n"));
   writeOrder(root);
+  writeOdd(root);
 }
 
 /** A sound brief's part for one parent question, in made-up general words. */

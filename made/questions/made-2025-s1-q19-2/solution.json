@@ -1,0 +1,41 @@
+{
+  "answer": "3124",
+  "right_order": [
+    3,
+    1,
+    2,
+    4
+  ],
+  "ways": [
+    {
+      "name": "Closer, pair, change, read off",
+      "steps": [
+        "Find the closer: it turns and widens to everyone.",
+        "Pair the pointer sentence after the sentence that names its group.",
+        "Put the sentence of the change after the experience it follows.",
+        "Read off the order."
+      ],
+      "skills": [
+        "S-order-sentences",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4312",
+      "why_wrong": "it opens with 'Yet' and speaks of 'the fault', both of which need the view and the evidence before them; it cannot open"
+    },
+    {
+      "choice": "3214",
+      "why_wrong": "'the short temper you saw' needs the months spent beside them first; put before them, it has nothing to point to, and 'them' in the next sentence then points to people already back on days"
+    }
+  ],
+  "check": "the view of night workers names the group; 'beside them' points to it; 'the short temper you saw' points to what was seen there; 'Yet the fault was the hours' turns on that evidence and widens to anyone; read in that order, every pointer finds its partner",
+  "sure": "sure",
+  "doubt": null
+}

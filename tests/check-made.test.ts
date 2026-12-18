@@ -10,7 +10,7 @@ import { LIKENESS_LINE, checkMade, closeness, lcs, likeness, namesOf, sentencesO
 import { madeSheet } from "../scripts/bank/made-blind.js";
 import { oddAnswer, orderAnswer, orderOf, placesOf, rightChoice } from "../scripts/bank/made.js";
 import {
-  ALONE_ORDER, ALONE_SUMMARY, FRAMES_TEXT, KEY_LINE, MADE_P, NOTE_LINE, PARENT_NAME, PARENT_P, PARENT_TEXT, PAST_PASSAGE, TIED, madeId, madeRepo,
+  ALONE_ODD, ALONE_ORDER, ALONE_SUMMARY, FRAMES_TEXT, KEY_LINE, MADE_P, NOTE_LINE, PARENT_NAME, PARENT_P, PARENT_TEXT, PAST_PASSAGE, TIED, madeId, madeRepo,
   writeBriefs, writeSound,
 } from "./made_made_up.js";
 
@@ -59,11 +59,11 @@ describe("made.ts: the place rule", () => {
 });
 
 describe("check-made: the sound bank", () => {
-  it("ends with 0 on one sound set and two sound standing-alone questions", () => {
+  it("ends with 0 on one sound set and three sound standing-alone questions", () => {
     const r = checkMade(sound());
     expect(r.problems).toEqual([]);
     expect(r.code).toBe(0);
-    expect(r.checked).toEqual([MADE_P, madeId(ALONE_SUMMARY), madeId(ALONE_ORDER)]);
+    expect(r.checked).toEqual([MADE_P, madeId(ALONE_SUMMARY), madeId(ALONE_ORDER), madeId(ALONE_ODD)]);
     expect(r.briefs).toEqual([PARENT_P, ALONE_SUMMARY, ALONE_ORDER].sort());
   });
   it("ends with 0 on an empty made bank, and on a bank with no made folder", () => {
@@ -168,6 +168,42 @@ describe("check-made: each fault", () => {
     const r = sound(), id = madeId(ALONE_ORDER);
     edit(qFile(r, id, "solution.json"), (s) => { s.answer = s.answer.split("").reverse().join(""); });
     fails(r, /order's labels are not the ones made\.ts gives/);
+  });
+  it("a typed question with no right_order (note 0100)", () => {
+    const r = sound();
+    for (const id of [madeId(ALONE_ORDER), madeId(ALONE_ODD)]) edit(qFile(r, id, "solution.json"), (s) => { delete s.right_order; });
+    const res = checkMade(r);
+    expect(res.code).toBe(1);
+    expect(res.problems.filter((p) => /has no right_order/.test(p)).length).toBe(2);
+  });
+  it("every label of a typed order's right_order is tested, one place at a time (note 0100)", () => {
+    for (let i = 0; i < 4; i++) {
+      const r = sound(), id = madeId(ALONE_ORDER);
+      edit(qFile(r, id, "solution.json"), (s) => { s.right_order[i] = 9; });
+      fails(r, new RegExp(`label ${i + 1} of its right_order is not the one made\\.ts gives`));
+      fails(r, /right_order is not its answer read out/);
+      roots.splice(roots.indexOf(r), 1); rmSync(r, { recursive: true, force: true });
+    }
+  });
+  it("every label of an odd sentence's right_order is tested, and it may not hold the odd one (note 0100)", () => {
+    for (let i = 0; i < 4; i++) {
+      const r = sound(), id = madeId(ALONE_ODD);
+      edit(qFile(r, id, "solution.json"), (s) => { s.right_order[i] = Number(s.answer); });
+      fails(r, new RegExp(`label ${i + 1} of its right_order is not the one made\\.ts gives`));
+      fails(r, /right_order holds the odd sentence/);
+      roots.splice(roots.indexOf(r), 1); rmSync(r, { recursive: true, force: true });
+    }
+  });
+  it("a right_order of the wrong length, or with a label twice (note 0100)", () => {
+    const r = sound();
+    edit(qFile(r, madeId(ALONE_ODD), "solution.json"), (s) => { s.right_order.push(s.right_order[0]); });
+    fails(r, /holds 5 label\(s\), not 4/);
+    fails(r, /right_order holds a label twice/);
+  });
+  it("the odd sentence's label not the one made.ts gives", () => {
+    const r = sound(), id = madeId(ALONE_ODD);
+    edit(qFile(r, id, "solution.json"), (s) => { s.answer = String(s.right_order[0]); });
+    fails(r, /odd sentence's label is not the one made\.ts gives/);
   });
   it("a status not draft", () => { const r = sound(); edit(pFile(r), (p) => { p.status = "active"; }); fails(r, /status is not "draft"/); });
   it("made not written by AI", () => { const r = sound(); edit(qFile(r, Q1, "metadata.json"), (m) => { m.made = "taken as it is"; }); fails(r, /made is not "written by AI"/); });
@@ -275,7 +311,7 @@ describe("made-blind: the sheet", () => {
   /** The sound bank with every hidden string made unique, so the sheet can be searched for it. */
   function marked(): string {
     const r = sound();
-    for (const id of [...TIED.map(madeId), madeId(ALONE_SUMMARY), madeId(ALONE_ORDER)]) {
+    for (const id of [...TIED.map(madeId), madeId(ALONE_SUMMARY), madeId(ALONE_ORDER), madeId(ALONE_ODD)]) {
       edit(qFile(r, id, "solution.json"), (s) => {
         s.ways = s.ways.map((w: any) => ({ ...w, name: `hidden way ${id}`, steps: w.steps.map((x: string) => `hidden step ${x}`) }));
         s.wrong.forEach((w: any) => { w.why_wrong = `hidden why ${w.choice}`; });
@@ -289,18 +325,18 @@ describe("made-blind: the sheet", () => {
   it("holds the passage, each question and its choices, or that it is typed", () => {
     const r = marked(), sheet = madeSheet(r);
     expect(sheet).toContain(get(pFile(r)).text);
-    for (const id of [...TIED.map(madeId), madeId(ALONE_SUMMARY), madeId(ALONE_ORDER)]) {
+    for (const id of [...TIED.map(madeId), madeId(ALONE_SUMMARY), madeId(ALONE_ORDER), madeId(ALONE_ODD)]) {
       const q = get(qFile(r, id, "question.json"));
       expect(sheet).toContain(q.text);
       for (const c of q.choices) expect(sheet).toContain(`(${c.id}) ${c.text}`);
     }
-    expect(sheet).toMatch(/set 1[\s\S]*set 1, question 4[\s\S]*alone 1[\s\S]*alone 2/);
+    expect(sheet).toMatch(/set 1[\s\S]*set 1, question 4[\s\S]*alone 1[\s\S]*alone 2[\s\S]*alone 3/);
     expect(sheet).toContain("(typed answer)");
   });
   it("holds no answer, way, wrong line, trap, family, parent id, made id, kind or subject", () => {
     const r = marked(), sheet = madeSheet(r);
     expect(sheet).not.toMatch(/hidden|answer\s*[:=]|"answer"/i);
-    expect(sheet).not.toMatch(/made-|2099-s1|family|parent|draft|written by AI|inference|fact-stated|main-idea|order-sentences/);
+    expect(sheet).not.toMatch(/made-|2099-s1|family|parent|draft|written by AI|inference|fact-stated|main-idea|order-sentences|odd-one-out|right_order/);
     expect(sheet).not.toContain(PARENT_P);
   });
   it("runs from the command line, and ends with 1 where made/ is not there", () => {

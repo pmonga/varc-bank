@@ -1,0 +1,49 @@
+{
+  "answer": "3",
+  "right_order": [
+    5,
+    2,
+    4,
+    1
+  ],
+  "ways": [
+    {
+      "name": "Build the thread, find the one left over",
+      "steps": [
+        "Build the thread of four from their pointers and joins.",
+        "Check that each pointer finds its partner.",
+        "The sentence left over, with a conclusion word that rests on nothing given, is odd."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-paragraph-unity",
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "it opens with 'Hence', drawing on chess as a world sealed by its rules, and the closer's 'That label' points back to its sorting of chess"
+    },
+    {
+      "choice": "5",
+      "why_wrong": "it is the opener: the short sentence's 'this' points back to its claim and carries it to chess"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "'That label' needs the sorting of chess as a pure contest before it; it draws the point of that idea"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "its 'this' carries the general claim over to chess, which the rest is about; without it the paragraph jumps from all games to chess"
+    }
+  ],
+  "check": "general claim about games; 'this' carries it to chess; 'Hence' draws a second scholar's sorting of chess as a pure contest; 'That label' draws the point; the sentence on chess spreading opens on 'Thus', but no sentence gives a reason for its spread, and it is about another side of chess",
+  "sure": "sure",
+  "doubt": null
+}

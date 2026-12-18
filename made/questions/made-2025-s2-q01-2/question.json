@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s2-q01-2",
+  "answer_form": "choice",
+  "text": "Which one of the following lines from the passage does NOT describe how the ghost plant has adapted to its way of life?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Its roots are wrapped in a sheath of fungus."
+    },
+    {
+      "id": "2",
+      "text": "It has stopped paying for leaves it could never use."
+    },
+    {
+      "id": "3",
+      "text": "It grows where the light has run out."
+    },
+    {
+      "id": "4",
+      "text": "Under a closed canopy, most green plants slowly starve."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s2-p1-2"
+}

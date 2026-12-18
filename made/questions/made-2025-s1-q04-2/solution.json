@@ -1,0 +1,39 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Say the theme, then test each set",
+      "steps": [
+        "Before the choices, say in a line what the text is about.",
+        "Look for the set whose every item sits inside that.",
+        "Check that the chosen set has no item that is only a passing mention.",
+        "Strike each set that carries one."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "curiosity belongs to the spectators, quadrants are one item of a list of furniture, and rank and schooling are two items of one list of differences; the core of finding longitude and whose knowledge is trusted is missing"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "logarithms are a passing item of a list, and dead reckoning and the partisans are details, not concerns of the whole"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the joiners are a passing item of a list of trades, and the text says outright that it is less the history of an invention than of a jurisdiction"
+    }
+  ],
+  "check": "the text is about finding longitude, two methods for it, and which party's knowledge the navy would trust; each item of the chosen set is one of these, and each other set holds a passing item",
+  "sure": "sure",
+  "doubt": null
+}

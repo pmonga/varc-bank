@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s2-q03-2",
+  "answer_form": "choice",
+  "text": "Which one of the following results, had the botanist found it in place of the one the passage supposes, would undo her conclusion?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Both pale, scaly grandchildren and green, leafy grandchildren turned up in large numbers."
+    },
+    {
+      "id": "2",
+      "text": "Some grandchildren were green but bore only scales."
+    },
+    {
+      "id": "3",
+      "text": "Pale grandchildren always bore scales, and scaly ones were always pale."
+    },
+    {
+      "id": "4",
+      "text": "Some grandchildren were pale but fully leaved."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s2-p1-2"
+}

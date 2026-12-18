@@ -1,0 +1,48 @@
+{
+  "asks": "which of five sentences does not belong in the paragraph the other four make",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "four sentences run from a claim about all games, to chess as its instance, to chess as a pure contest, to why losing at it stings; the fifth is about how far chess has spread"
+  },
+  "entry_point": "the pointer words: 'this', 'Hence', 'That label'",
+  "ways": [
+    "Build the thread, find the one left over"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "it brings in a second scholar's name, which can look like a fresh topic",
+      "parent_choice": "2",
+      "fault": "a new name taken for a new topic"
+    },
+    {
+      "choice": "5",
+      "why_tempting": "it speaks of all games, not of chess, so it can seem to stand apart",
+      "parent_choice": "3",
+      "fault": "a general opener taken for a stray"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "it sounds like a conclusion that could stand by itself",
+      "parent_choice": "4",
+      "fault": "a closing line taken for one that stands alone"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "it is short and can seem a passing remark",
+      "parent_choice": "5",
+      "fault": "a short link taken for a stray detail"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "all five sentences",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "fair: a new name"
+    }
+  }
+}

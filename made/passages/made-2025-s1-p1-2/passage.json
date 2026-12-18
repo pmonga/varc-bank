@@ -1,0 +1,55 @@
+{
+  "id": "made-2025-s1-p1-2",
+  "family": "2025-s1-p1",
+  "source": "our own writing",
+  "text": "For most of the eighteenth century a ship out of sight of land could know its latitude well enough and its longitude hardly at all, and the remedy was sought in two quarters that had seldom found occasion to speak. The astronomer, a salaried servant of learning, looked to the heavens for a clock no storm could jar; the clockmaker, a tradesman of the city, proposed to carry the clock aboard. Newton, consulted by Parliament in 1714, allowed that a watch might in principle serve, but judged that a ship's motion and the swings of heat and damp had so far defeated every such device, and his preference for the sky gave the astronomers an advantage of authority before anything was built. What follows is therefore less the history of an invention than of a jurisdiction: whose knowledge the navy would consent to trust.\nThe astronomers' method was arithmetic on a heroic scale. The moon moves against the fixed stars quickly enough to serve as the hand of a celestial dial, so an officer who measured its distance from a bright star, and looked up when that distance had been predicted for Greenwich, could recover the Greenwich time and so his longitude. The prediction was the labour. From the 1760s a nautical almanac printed it well ahead, its sums given out to reckoners paid by the piece and working at home, the computers, as the usage of the day called them, each sheet worked twice by different hands so that a slip would betray itself. Quadrants, telescopes and logarithm tables were the furniture of the enterprise; its capital was method, and its boast that a method, once published, belonged to nobody and could be checked by anybody.\nThe clockmakers answered with capital of another sort. The London trades, the joiners, the cutlers and the watchmakers among them, each kept its company, its apprentices and its mystery, and a youth bound to a master learned by hand what no table could set down. John Harrison, a Yorkshire-born carpenter who had taught himself the craft, spent the better part of forty years on a series of sea clocks, and his partisans held that a thing which kept time at sea was its own proof. What parted the observatory from the workshop was thus less a quarrel of persons than a difference of schooling, of rank and of mystery, and each side, in the sailors' phrase, held to its own dead reckoning. The contest had its spectators: coffee-house lecturers and fashionable buyers of orreries followed it as a curiosity, and a public that liked its science seasoned with scandal relished the spectacle.\nBy the century's end the two parties had become what we may call rival keepers of the hour. They had much in common: a patron in the Admiralty, a board that weighed their claims, a fondness for brass and glass, a habit of printing their results. Yet what bound them was the very thing that set them apart: the right to tell the navy, with its trust, where a ship was. The astronomers wanted that right vested in a table any careful clerk could check; the clockmakers, in an instrument only a master could make. The sea officers, meanwhile, wry witnesses of both, went on trusting their own dead reckoning until one method or the other was proved in their hands.",
+  "paragraphs": [
+    "For most of the eighteenth century a ship out of sight of land could know its latitude well enough and its longitude hardly at all, and the remedy was sought in two quarters that had seldom found occasion to speak. The astronomer, a salaried servant of learning, looked to the heavens for a clock no storm could jar; the clockmaker, a tradesman of the city, proposed to carry the clock aboard. Newton, consulted by Parliament in 1714, allowed that a watch might in principle serve, but judged that a ship's motion and the swings of heat and damp had so far defeated every such device, and his preference for the sky gave the astronomers an advantage of authority before anything was built. What follows is therefore less the history of an invention than of a jurisdiction: whose knowledge the navy would consent to trust.",
+    "The astronomers' method was arithmetic on a heroic scale. The moon moves against the fixed stars quickly enough to serve as the hand of a celestial dial, so an officer who measured its distance from a bright star, and looked up when that distance had been predicted for Greenwich, could recover the Greenwich time and so his longitude. The prediction was the labour. From the 1760s a nautical almanac printed it well ahead, its sums given out to reckoners paid by the piece and working at home, the computers, as the usage of the day called them, each sheet worked twice by different hands so that a slip would betray itself. Quadrants, telescopes and logarithm tables were the furniture of the enterprise; its capital was method, and its boast that a method, once published, belonged to nobody and could be checked by anybody.",
+    "The clockmakers answered with capital of another sort. The London trades, the joiners, the cutlers and the watchmakers among them, each kept its company, its apprentices and its mystery, and a youth bound to a master learned by hand what no table could set down. John Harrison, a Yorkshire-born carpenter who had taught himself the craft, spent the better part of forty years on a series of sea clocks, and his partisans held that a thing which kept time at sea was its own proof. What parted the observatory from the workshop was thus less a quarrel of persons than a difference of schooling, of rank and of mystery, and each side, in the sailors' phrase, held to its own dead reckoning. The contest had its spectators: coffee-house lecturers and fashionable buyers of orreries followed it as a curiosity, and a public that liked its science seasoned with scandal relished the spectacle.",
+    "By the century's end the two parties had become what we may call rival keepers of the hour. They had much in common: a patron in the Admiralty, a board that weighed their claims, a fondness for brass and glass, a habit of printing their results. Yet what bound them was the very thing that set them apart: the right to tell the navy, with its trust, where a ship was. The astronomers wanted that right vested in a table any careful clerk could check; the clockmakers, in an instrument only a master could make. The sea officers, meanwhile, wry witnesses of both, went on trusting their own dead reckoning until one method or the other was proved in their hands."
+  ],
+  "word_count": 560,
+  "paragraph_count": 4,
+  "subject": "how astronomers and clockmakers in eighteenth-century Britain came to contend over finding a ship's longitude, and whose knowledge the navy would trust",
+  "kind_of_writing": "scholarly history of two professions and how their work came to overlap",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "sets the problem of longitude at sea and the two parties that took it up; an older authority's judgment gives the astronomers an early edge; states the theme: whose knowledge would be trusted"
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "the astronomers' way: predictions of the moon's place worked out at home by paid reckoners, the computers; its claim rests on published method"
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "the clockmakers' way: craft learned by the hand, and one maker's sea clocks; what set the two sides apart; the curious public as onlookers"
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "what the two had in common, then the one matter they contended over; the sea officers wait for proof"
+    }
+  ],
+  "tone": "measured and analytic, with a dry, slightly wry edge",
+  "questions": [
+    "made-2025-s1-q02-2",
+    "made-2025-s1-q03-2",
+    "made-2025-s1-q04-2",
+    "made-2025-s1-q05-2"
+  ],
+  "made": "written by AI",
+  "note": "0100",
+  "status": "draft",
+  "version": 1,
+  "created": "2026-12-18",
+  "updated": "2026-12-18"
+}

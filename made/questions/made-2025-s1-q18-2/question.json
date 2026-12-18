@@ -1,0 +1,29 @@
+{
+  "id": "made-2025-s1-q18-2",
+  "answer_form": "typed",
+  "text": "Five sentences are given below, numbered 1 to 5. Four of them, put in order, make one paragraph. Key in the number of the sentence that does not belong.\n1. That label explains why a lost game of chess stings as no lost hand of cards does: there is nothing and no one to blame but oneself.\n2. Chess shows this in its purest form.\n3. Thus chess has spread to almost every country on earth, and is taught in schools from one continent to the next.\n4. Hence Roger Caillois, sorting games by what drives them, could set chess among the pure contests, where no dice or card intrudes and the better player ought to win.\n5. The historian Johan Huizinga held that every game marks out a world of its own, fenced by its own rules and set apart from ordinary life.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "That label explains why a lost game of chess stings as no lost hand of cards does: there is nothing and no one to blame but oneself."
+    },
+    {
+      "number": 2,
+      "text": "Chess shows this in its purest form."
+    },
+    {
+      "number": 3,
+      "text": "Thus chess has spread to almost every country on earth, and is taught in schools from one continent to the next."
+    },
+    {
+      "number": 4,
+      "text": "Hence Roger Caillois, sorting games by what drives them, could set chess among the pure contests, where no dice or card intrudes and the better player ought to win."
+    },
+    {
+      "number": 5,
+      "text": "The historian Johan Huizinga held that every game marks out a world of its own, fenced by its own rules and set apart from ordinary life."
+    }
+  ],
+  "passage": null
+}

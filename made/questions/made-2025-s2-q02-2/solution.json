@@ -1,0 +1,38 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Read the reason that follows the waste",
+      "steps": [
+        "Find the seeming waste.",
+        "Read the reason given next.",
+        "Match the choice the reason rests on.",
+        "Choose it."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "it explains why the leaves went, not why the scales must still be built"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the text calls the scales tissue built for nothing and never says they catch light"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "the savings offset the cost of losing leaves; they do not explain why the scales cannot be helped"
+    }
+  ],
+  "check": "the text says that in the plant's family each joint of a shoot begins with a leaf and that evolution has stopped the leaves growing but not starting; this holds only if the plant begins its shoot as its relatives do, which the chosen choice says",
+  "sure": "sure",
+  "doubt": null
+}
