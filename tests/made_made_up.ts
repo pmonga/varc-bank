@@ -3,6 +3,7 @@
  * passage of four questions and two questions that stand alone (a summary with four choices, an order that is typed), each validated;
  * a made-up past passage and question in past_papers/read, a made-up learning note and a made-up kept key page, for the eight-words
  * test; and one sound made set and two sound made standing-alone questions, in made-up words of our own, their places set by made.ts.
+ * For the closeness check (note 0099): a made-up text of the parent passage, with a name in it; and a sound brief of each parent.
  * No text of a past paper is here.
  */
 import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
@@ -24,6 +25,17 @@ export const TIED = ["2099-s1-q01", "2099-s1-q02", "2099-s1-q03", "2099-s1-q04"]
 export const ALONE_SUMMARY = "2099-s1-q05", ALONE_ORDER = "2099-s1-q06";
 const TIED_KINDS = ["inference", "fact-stated", "main-idea", "tone"];
 export const PARENT_WORDS = 60;
+/** The made-up parent passage's text: its frames are what a made unit must not follow; it holds a name. */
+export const PARENT_NAME = "Brandt";
+export const PARENT_TEXT = [
+  `Though the river might seem calm in summer, the boatmen of the delta, unlike the farmers upstream, are often taught to fear its moods. Old Tomas ${PARENT_NAME} keeps a rope by his door for that reason.`,
+  "Many of them can tell a coming flood from the colour of the water alone, and once the rains have come they pull the boats high onto the bank.",
+].join("\n");
+/** The same frames with the nouns changed: too close, though it is on another subject. */
+export const FRAMES_TEXT = [
+  "Though the market might seem quiet in winter, the weavers of the town, unlike the potters uphill, are often taught to dread its slumps. Young Pia keeps a ledger by her loom for that reason.",
+  "Many weavers can tell a coming slump from the shade of the cloth alone, and once the fairs have come they carry the looms high into the loft.",
+].join("\n");
 /** The words of a standing-alone parent's text, its direction line aside. */
 const PARENT_SUMMARY_TEXT = ["Made-up direction for a summary.", Array(40).fill("word").join(" ")].join("\n");
 const PARENT_ORDER_TEXT = ["Made-up direction for an order.", "1. " + Array(9).fill("aa").join(" "), "2. " + Array(9).fill("bb").join(" "), "3. " + Array(9).fill("cc").join(" "), "4. " + Array(9).fill("dd").join(" ")].join("\n");
@@ -53,7 +65,7 @@ export function madeRepo(): string {
   mkdirSync(join(root, "past_papers", "raw-keys"), { recursive: true });
   writeFileSync(join(root, "past_papers", "raw-keys", "made-up.body"), `<html><body><p>${KEY_LINE}</p></body></html>`);
   json(join(root, "checks", "for-a-person.json"), { questions: [] });
-  json(join(root, "passages", "2099-slot1", "p1", "passage.json"), { id: PARENT_P, word_count: PARENT_WORDS, questions: TIED });
+  json(join(root, "passages", "2099-slot1", "p1", "passage.json"), { id: PARENT_P, text: PARENT_TEXT, word_count: PARENT_WORDS, paragraph_count: 2, questions: TIED });
   TIED.forEach((id, i) => parent(root, id, TIED_KINDS[i], PARENT_P));
   parent(root, ALONE_SUMMARY, "summary", null);
   parent(root, ALONE_ORDER, "order-sentences", null, true);
@@ -129,4 +141,33 @@ export function writeSound(root: string): void {
   TIED.forEach((p, i) => writeQuestion(root, p, TIED_KINDS[i], MADE_P, `Made-up question ${i + 1} on the sheep?`));
   writeQuestion(root, ALONE_SUMMARY, "summary", null, ["Our test direction for a summary.", Array(42).fill("ours").join(" ")].join("\n"));
   writeOrder(root);
+}
+
+/** A sound brief's part for one parent question, in made-up general words. */
+function briefQ(parentId: string, kind: string, typed = false): Record<string, unknown> {
+  const wrong = typed ? ["2134", "1243"] : ["2", "3", "4"];
+  return {
+    parent: parentId, kind, skills: SKILLS, knowledge: KNOW, steps: ["one", "two", "three"], form: typed ? "typed, four sentences" : "four choices",
+    asks: "our general words on what is asked", right_answer: "our general words on how the right answer stands to the text",
+    traps: wrong.map((c) => ({ parent_choice: c, trap: "our general words on the trap", fault: "outside the text" })),
+  };
+}
+
+/** A sound brief of each made-up parent: the passage, and the two that stand alone. */
+export function writeBriefs(root: string): void {
+  const dir = join(root, "made", "briefs");
+  json(join(dir, `${PARENT_P}.json`), {
+    id: PARENT_P, of: "passage", note: "0099", status: "draft", kind_of_writing: "a short report of a working life", words: PARENT_WORDS, paragraphs: 2,
+    reading_weight: "plain, few hard words", tone: "calm and fond",
+    features: ["a contrast of two groups that a question tests", "a reason given for a habit"],
+    questions: TIED.map((id, i) => briefQ(id, TIED_KINDS[i])),
+  });
+  json(join(dir, `${ALONE_SUMMARY}.json`), {
+    id: ALONE_SUMMARY, of: "question", note: "0099", status: "draft", sentences: 1, words: 40, joins: ["one sentence carries the whole claim"],
+    ...briefQ(ALONE_SUMMARY, "summary"), parent: undefined,
+  });
+  json(join(dir, `${ALONE_ORDER}.json`), {
+    id: ALONE_ORDER, of: "question", note: "0099", status: "draft", sentences: 4, words: 40, joins: ["a pointer back to a group the opener names"],
+    ...briefQ(ALONE_ORDER, "order-sentences", true), parent: undefined,
+  });
 }

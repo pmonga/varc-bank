@@ -6,18 +6,22 @@ import { spawnSync } from "node:child_process";
 import { readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
-import { checkMade } from "../scripts/bank/check-made.js";
+import { LIKENESS_LINE, checkMade, closeness, lcs, likeness, namesOf, sentencesOf } from "../scripts/bank/check-made.js";
 import { madeSheet } from "../scripts/bank/made-blind.js";
 import { oddAnswer, orderAnswer, orderOf, placesOf, rightChoice } from "../scripts/bank/made.js";
 import {
-  ALONE_ORDER, ALONE_SUMMARY, KEY_LINE, MADE_P, NOTE_LINE, PARENT_P, PAST_PASSAGE, TIED, madeId, madeRepo, writeSound,
+  ALONE_ORDER, ALONE_SUMMARY, FRAMES_TEXT, KEY_LINE, MADE_P, NOTE_LINE, PARENT_NAME, PARENT_P, PARENT_TEXT, PAST_PASSAGE, TIED, madeId, madeRepo,
+  writeBriefs, writeSound,
 } from "./made_made_up.js";
 
 const REPO = join(import.meta.dirname, "..");
 const roots: string[] = [];
 afterEach(() => { while (roots.length) rmSync(roots.pop()!, { recursive: true, force: true }); });
 
-function sound(): string { const r = madeRepo(); roots.push(r); writeSound(r); return r; }
+function sound(): string { const r = madeRepo(); roots.push(r); writeSound(r); writeBriefs(r); return r; }
+const bFile = (root: string, id: string): string => join(root, "made", "briefs", `${id}.json`);
+/** A passage's text set, with its counts made again by code. */
+const setText = (root: string, text: string): void => edit(pFile(root), (p) => { p.text = text; p.paragraphs = text.split("\n"); p.word_count = text.split(/\s+/).length; p.paragraph_count = p.paragraphs.length; });
 const qFile = (root: string, id: string, f: string): string => join(root, "made", "questions", id, f);
 const pFile = (root: string): string => join(root, "made", "passages", MADE_P, "passage.json");
 const get = (p: string): any => JSON.parse(readFileSync(p, "utf8"));
@@ -60,6 +64,19 @@ describe("check-made: the sound bank", () => {
     expect(r.problems).toEqual([]);
     expect(r.code).toBe(0);
     expect(r.checked).toEqual([MADE_P, madeId(ALONE_SUMMARY), madeId(ALONE_ORDER)]);
+    expect(r.briefs).toEqual([PARENT_P, ALONE_SUMMARY, ALONE_ORDER].sort());
+  });
+  it("ends with 0 on an empty made bank, and on a bank with no made folder", () => {
+    const r = madeRepo(); roots.push(r);
+    const a = checkMade(r);
+    expect(a.problems).toEqual([]);
+    expect(a.code).toBe(0);
+    expect(a.checked).toEqual([]);
+    writeBriefs(r);
+    const b = checkMade(r);
+    expect(b.problems).toEqual([]);
+    expect(b.code).toBe(0);
+    expect(b.briefs.length).toBe(3);
   });
   it("runs from the command line, ending with 0 then 1", () => {
     const root = sound();
@@ -169,6 +186,88 @@ describe("check-made: each fault", () => {
     const res = checkMade(r);
     expect(res.code).toBe(0);
     expect(res.notes.join("\n")).toMatch(/raw-keys\/ is not here/);
+  });
+});
+
+describe("check-made: the closeness to the parent (note 0099)", () => {
+  it("measures likeness as 2 x LCS / the words of both, and the unit as the mean of each long sentence's best", () => {
+    expect(lcs(["a", "b", "c", "d"], ["a", "c", "d", "x"])).toBe(3);
+    expect(likeness(["a", "b", "c"], ["a", "c"])).toBeCloseTo(0.8);
+    expect(sentencesOf("1. One two three. Four five!\n____(2)____. Six")).toEqual([["one", "two", "three"], ["four", "five"], ["six"]]);
+    expect(closeness(PARENT_TEXT, PARENT_TEXT).likeness).toBe(1);
+  });
+  it("a unit of its own frames on another subject passes, and its likeness is reported", () => {
+    const r = checkMade(sound());
+    expect(r.code).toBe(0);
+    expect(r.closeness[MADE_P].likeness).toBeLessThan(LIKENESS_LINE);
+    expect(r.closeness[MADE_P].runs).toBe(0);
+    expect(r.notes.some((n) => n.startsWith(`${MADE_P}: likeness to its parent 0.`))).toBe(true);
+  });
+  it("a unit on its parent's sentence frames with the nouns changed fails", () => {
+    const r = sound();
+    setText(r, FRAMES_TEXT);
+    expect(closeness(FRAMES_TEXT, PARENT_TEXT).likeness).toBeGreaterThanOrEqual(LIKENESS_LINE);
+    fails(r, new RegExp(`${MADE_P}: its likeness to its parent ${PARENT_P} is 0\\.\\d{3}, at or above 0\\.23`));
+  });
+  it("five words in a row of the parent fail, though the likeness is low", () => {
+    const r = sound();
+    const text = get(pFile(r)).text.replace("counting each animal at the gate", "who pull the boats high onto");
+    setText(r, text);
+    expect(closeness(text, PARENT_TEXT).likeness).toBeLessThan(LIKENESS_LINE);
+    fails(r, /shares 1 run\(s\) of five words in a row with its parent 2099-s1-p1/);
+  });
+  it("a standing-alone question on its parent's sentences fails", () => {
+    const r = sound(), id = madeId(ALONE_ORDER);
+    const parentText = get(parentFile(r, ALONE_ORDER, "question.json")).text;
+    edit(qFile(r, id, "question.json"), (q) => { q.text = ["Our test direction: key in the order.", ...parentText.split("\n").slice(1)].join("\n"); });
+    fails(r, new RegExp(`${id}: its likeness to its parent ${ALONE_ORDER} is 1\\.000`));
+    fails(r, /shares \d+ run\(s\) of five words in a row with its parent 2099-s1-q06/);
+  });
+  it("finds the parent's names: a word with a capital letter inside a sentence, never in lower case", () => {
+    expect([...namesOf([PARENT_TEXT])].sort()).toEqual(["brandt", "tomas"]);
+  });
+  it("a brief with a name of its parent fails", () => {
+    const r = sound();
+    edit(bFile(r, PARENT_P), (b) => { b.tone = `calm, as of ${PARENT_NAME.toLowerCase()}`; });
+    fails(r, /briefs\/2099-s1-p1\.json: holds 1 word\(s\) its parent writes as a name/);
+  });
+  it("a brief with five words in a row of its parent fails", () => {
+    const r = sound();
+    edit(bFile(r, PARENT_P), (b) => { b.features.push("from the colour of the water"); });
+    fails(r, /briefs\/2099-s1-p1\.json: holds 2 run\(s\) of five words in a row of its parent's text/);
+  });
+  it("a brief with five words in a row of its parent's question fails", () => {
+    const r = sound();
+    edit(bFile(r, ALONE_SUMMARY), (b) => { b.asks = "made-up direction for a summary"; });
+    fails(r, /briefs\/2099-s1-q05\.json: holds 2 run\(s\) of five words in a row/);
+  });
+  it("a brief whose traps miss a wrong choice of its parent fails", () => {
+    const r = sound();
+    edit(bFile(r, ALONE_ORDER), (b) => { b.traps.pop(); });
+    fails(r, /briefs\/2099-s1-q06\.json: its traps do not carry each wrong choice/);
+  });
+  it("a brief of the wrong kind, or missing a question of its passage, fails", () => {
+    const r = sound();
+    edit(bFile(r, PARENT_P), (b) => { b.questions.pop(); b.questions[0].kind = "tone"; });
+    fails(r, /its questions are not its parent's 4, one each/);
+    fails(r, /question 1: its kind is not its parent's \(inference\)/);
+  });
+  it("names ids and numbers only, never a word of a text, in every message", () => {
+    const r = sound();
+    const secret = "the quiet heron waits";
+    edit(qFile(r, Q1, "metadata.json"), (m) => { m.family = secret; });
+    edit(qFile(r, madeId(TIED[1]), "solution.json"), (s) => { s.ways[0].skills = [secret]; s.wrong[0].choice = secret; });
+    edit(qFile(r, madeId(TIED[2]), "css.json"), (c) => { c.traps[0].parent_choice = secret; c.traps[1].choice = secret; c.measures[secret] = ""; });
+    edit(pFile(r), (p) => { p.questions[3] = secret; p.run[0].paragraphs = [secret]; p.family = "heron"; });
+    edit(bFile(r, ALONE_SUMMARY), (b) => { b.skills = [secret]; b.traps[0].parent_choice = secret; });
+    setText(r, FRAMES_TEXT);
+    const res = checkMade(r);
+    expect(res.code).toBe(1);
+    const all = [...res.problems, ...res.notes].join("\n");
+    expect(all).not.toMatch(/heron|quiet|waits|weaver|market|boat/i);
+    // nor a word of the made or parent text
+    for (const w of ["though", "summer", "winter", "colour", "ledger"]) expect(all.toLowerCase()).not.toContain(w);
+    expect(all).toMatch(/\(not an id\)/);
   });
 });
 
