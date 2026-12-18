@@ -1,0 +1,54 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "trace the chain of cause",
+      "steps": [
+        "The paragraph's chain: higher up, the air's drag clears dead craft only slowly; they pile up; they break apart; their fragments strike working satellites and can leave whole bands unusable.",
+        "The essence is that chain.",
+        "Only one choice carries it through to the fragments and the harm they do.",
+        "Choose it."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    },
+    {
+      "name": "strike out",
+      "steps": [
+        "The definition is accurate but stops at the start.",
+        "The choice on low and high orbits makes the craft resist the drag and drops the fragments.",
+        "The choice on fragments thinning the air says what the paragraph does not.",
+        "The one left keeps the chain: choose it."
+      ],
+      "skills": [
+        "S-eliminate",
+        "S-judge-summary"
+      ],
+      "knowledge": [
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "It puts the change in the craft, resisting the pull, where the paragraph puts it in the weaker drag higher up, and it leaves out the fragments and the harm they do."
+    },
+    {
+      "choice": "3",
+      "why_wrong": "Only a definition; it misses the build-up, the break-up and the harm to working satellites."
+    },
+    {
+      "choice": "4",
+      "why_wrong": "The paragraph does not say fragments thin the air; it turns the chain of cause round."
+    }
+  ],
+  "check": "Read back: weaker drag higher up, so a build-up, so break-ups, so strikes on working craft and orbits lost. The chosen summary holds each link.",
+  "sure": "sure",
+  "doubt": null
+}
