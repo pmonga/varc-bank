@@ -1,0 +1,42 @@
+{
+  "asks": "the summary that best keeps the essence of a short paragraph",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "an argument about animal prints in mud: all of a print lies in the mud as it now is; in logic it needs no real maker; a riverbank of prints of an animal that never was is not ruled out; so a print's being a trace is, in logic, free of the animal"
+  },
+  "entry_point": "the last 'So', and the first point's 'all that makes up a print'",
+  "ways": [
+    "The conclusion with its ground"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "it states the first point rightly, so it feels safe",
+      "parent_choice": "1",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it keeps the vivid riverbank of a deer that never lived, so it feels close",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "it follows the paragraph's own order and its opening frame, so it seems faithful",
+      "parent_choice": "3",
+      "fault": "half right"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: it follows the paragraph's own run"
+    }
+  }
+}

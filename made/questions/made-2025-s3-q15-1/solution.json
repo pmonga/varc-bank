@@ -1,0 +1,38 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "The conclusion with its ground",
+      "steps": [
+        "Find the conclusion, marked by the last 'So': what passes for a print's being a trace needs none of the animal, in logic.",
+        "Find its ground: all of a print lies in the mud as it now is, and needs nothing of its maker to be real.",
+        "Find the choice that gives both, and choose it."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "3",
+      "why_wrong": "the paragraph never says how a print comes to be in the mud, by a foot's weight or by drying; and it leaves out the conclusion, that a print's tie to an animal is free of the animal in logic"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the paragraph says all of a print lies in the mud and none with the animal; this makes it rest on the animal too, and turns the logical point into a mere likeness of look"
+    },
+    {
+      "choice": "1",
+      "why_wrong": "it keeps the opener and the picture, but drops the ground, that all of a print lies in the mud as it now is, and the conclusion that its tie to the animal is free of the animal in logic"
+    }
+  ],
+  "check": "the paragraph opens on points to keep in mind when studying animal prints; first, all of a print lies in the mud as it is now; second, in logic it needs no real maker nor anything beyond the mud; it pictures a riverbank of prints of a deer that never was; mud and animal are not tied in logic, so nothing in the mud rules that out; so a print's being a trace is free of the animal in logic and breaks down into the mud's shape. The chosen summary gives that conclusion with its ground",
+  "sure": "sure",
+  "doubt": null
+}
