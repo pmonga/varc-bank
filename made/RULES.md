@@ -16,6 +16,7 @@ The notes themselves are not in this repo. Lines from a note are taken from what
 - The maker works from a brief only (`made/briefs/<parent id>.json`), never from the parent's text. (note 0099)
 - A brief is in our own general words: no five words in a row of the parent's passage or questions, and no word the parent writes as a name. (note 0099; `check-made.ts` 12)
 - A brief keeps what is carried over: the kind, skills, knowledge, steps, form, what is asked, how the right answer stands to the text, and each wrong choice's trap and fault; for a passage, its kind of writing, words, paragraphs, weight of reading, tone and features. (note 0099)
+- A brief names nothing of the parent's world: its kind of writing in at most 20 words, at the grain of a broad area; each thing of the parent by its role in the argument, never by what it is. (note 0113; the supervisor, note 0152; the owner's to overrule)
 
 ## What is kept, and what is changed wholly
 
