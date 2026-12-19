@@ -2230,3 +2230,14 @@ One short entry for each round, newest last.
 - Ran on bfd9324f: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/0).
 - Decided, the owner's to overrule: p4 brief's stand-in fault label stays; the maker writes the exact K-choice-faults label (the agent's question in 0259). In 0260 and for-owner.
 - Queue: 0260.
+
+## Round 214 — Sat 19 Dec 2026, 13:04–13:05 IST
+
+- New: report 0260; merge `491451c0`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0261 (fact list of set `made-2024-s3-p2-1`; copy of 0254, checked by diff: only set, ids, note numbers, brief, branch and scratch differ; the old live-set bar dropped as not fitting).
+- **Merge reviewed: `491451c0` (0260). Sound.** Only the set's 17 files (passage + q09-1..q12-1, draft) and BANK_STATUS 1 line. No code, test, package, protected, brief, other unit or past_papers change; no secret. Subject (a shared building's cellars) is off rule 5's bars; names made up and the text says so.
+- My own answers first: 4 of 4 agree with the record. Right longest: 0 of 4. No finding.
+- 8-word check (`r214/ng.py`, the set's 17 files vs all of `past_papers/read/`): 0 in all.
+- Ran on 491451c0: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
+- Decided: nothing new.
+- Queue: 0261.

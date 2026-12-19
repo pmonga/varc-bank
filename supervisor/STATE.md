@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 13:10 IST, round 214.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `491451c0` (0260 merge). Report 0260 read whole. **Sound.**
+  - Diff `bfd9324f..491451c0`: only the 17 files of `made-2024-s3-p2-1` + q09-1..q12-1 (draft) + BANK_STATUS 1 line. No code, test, package, protected, brief, other unit or past_papers change; no secret.
+  - Passage read whole: a made-up block of workshops, its cellars, a few old tenants and a rumoured bricked-up room; the text says all is made up. Off rule 5's bars. Moves carried, cast its own.
+  - My own answers first: 4 of 4 agree with the record. Right longest: 0. No finding.
+  - 8-word check (`r214/ng.py`, the set vs all of `past_papers/read/`): 0 in all 17 files.
+  - Ran (main 491451c0): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/1).
+- **Still to repeat:** the p4 label rule (round 213) goes into the p4 make note.
+- **Sent this round:** 0261, fact list of `made-2024-s3-p2-1` (copy of 0254; old live-set bar dropped, none exists for this parent).
+- **Queue:** 0261 (waiting).
+- **On 0261:** only the set's `facts` (and text only by rule 6) + BANK_STATUS 1 line; claims judged by me (the made-up case is said in the text; general claims few: builders tapping walls for a hollow note, rent and builder prices); check-made shows no make-again. Then two blind readings (copies of 0256/0257, base `491451c0`), validate+active (copy of 0258 without the take-out). Then set p4 (with the label rule), then the 6 alone (as 0217), each with fact lists and two blinds.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 213 (the top of state then)
 **Written:** Sat 19 Dec 2026, 12:51 IST, round 213.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -13,8 +32,6 @@
 - **On 0260:** only the set's 17 files + BANK_STATUS 1 line; check-made 0; made-active --dry 46/0/1; subject off rule 5's bars; I answer its 4 questions myself first, then the 8-word check vs past_papers/read. Then: its fact list (copy of 0254), two blind readings (copies of 0256/0257), validate+active (copy of 0258 without the take-out). Then set p4 (with the label rule), then the 6 alone (as 0217), each with fact lists and two blinds.
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
-
-## Earlier rounds
 
 ### Round 212 (the top of state then)
 **Written:** Sat 19 Dec 2026, 12:31 IST, round 212.
