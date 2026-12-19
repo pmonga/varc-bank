@@ -1,0 +1,167 @@
+{
+  "id": "2024-s3-p4",
+  "of": "passage",
+  "note": "0259",
+  "status": "draft",
+  "kind_of_writing": "a warning: an old fear turned to a new side, the danger traced step by step, a first rule urged",
+  "words": 507,
+  "paragraphs": 5,
+  "reading_weight": "light to middling: short plain sentences, a few names and one date, cuts marked in the text; few hard words; many questions put for effect",
+  "tone": "urgent and warning, sure of itself, with a teasing last line",
+  "features": [
+    "a striking label for the medium a shared life is built from, set at the close of the first paragraph; its grounds come in the next: the goods a people holds in common are made of that medium, shown by two cases; a question asks for the one ground of the label the text does not give",
+    "a run of harms said to follow once a new power masters that medium, spread over several paragraphs: it outdoes people at their own making, floods a coming contest with false matter, makes wholly new things of its own, and forms a false closeness that shifts views; a question asks for the harm not named, and the answer stretches the false closeness to a further effect the text never draws",
+    "a close that ties the new power, left unruled, to a chaos that helps those who rule alone and ruins rule by the many, since such rule rests on talk; a small, common worry waved aside earlier as missing the larger picture; a question asks for the view the writer would most likely hold",
+    "a whole that names harm after harm and ends in a call for quick rules, with questions put for effect and a teasing doubt at the end; a question asks the tone of the whole and the reason for it"
+  ],
+  "questions": [
+    {
+      "parent": "2024-s3-q21",
+      "kind": "fact-stated",
+      "skills": [
+        "S-locate-and-read",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ],
+      "steps": [
+        "Turn the stem: three choices are harms the text names; find the one it does not.",
+        "Tick off the harms across the paragraphs: outdoing people at their own making; false matter in a coming contest that ends in the loss of rule by the many; wholly new things of its own.",
+        "The choice left takes the false closeness, which the text names, and adds a deeper split between camps, which it never says: choose it."
+      ],
+      "form": "four choices, each a clause completing the stem; the stem asks for the exception",
+      "asks": "the one harm of the new power's hold on the medium that the text does not name",
+      "right_answer": "the false closeness the text does name, carried on to a sharper split between camps of opinion, an effect the text never draws",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader takes making wholly new things as a neutral power, or even a good one, not a harm; but the text sets it out as the danger of a takeover",
+          "fault": "true but not the thing asked"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "the reader sees that the text only asks, as a question, about the sequel once people are outdone, and thinks it claims nothing; but the question is put as a harm",
+          "fault": "true but not the thing asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the reader finds the false matter in one paragraph and the loss of rule by the many in another, misses the join, and thinks the pair not stated",
+          "fault": "true but not the thing asked"
+        }
+      ]
+    },
+    {
+      "parent": "2024-s3-q22",
+      "kind": "fact-stated",
+      "skills": [
+        "S-map-argument",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-paragraph-roles"
+      ],
+      "steps": [
+        "Turn the stem: three choices are grounds for the label; find the one the text does not give.",
+        "The label closes the first paragraph; the next gives its grounds: the goods held in common are made of the medium, shown by two cases.",
+        "Two choices say that; one ties the medium's power to sway views to the closeness the third paragraph speaks of.",
+        "The choice left makes the medium the base of the new tools and of their output, a point about the tools, and its case is the small worry the writer waves aside: choose it."
+      ],
+      "form": "four choices, each a clause completing the stem; the stem quotes the label and asks for the exception",
+      "asks": "the one ground for the writer's label for the medium that the text does not give",
+      "right_answer": "a point about the base and output of the new tools, not about the stuff a shared life is built of; its case is the very worry the writer sets aside",
+      "parent_doubt": "our first solve marked this not sure; the key holds the same answer. The rival is the choice on close ties that sway views: the text gives such closeness as a bond the new power forms with people, not one the medium forms among people, and never ties it to the label, so a strict reader may call it the ground not given. Our reading, which the key holds, takes it as resting at least on the medium's power to sway, which the text speaks of, and takes the right choice as about the tools, not the medium. Make the child so the right choice has no line behind the label at all, and every other ground is plainly given in the text as a ground for the label itself, so no two choices stand close.",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader sees that the close ties are the new power's work with people, not the medium's among people, and that the text never joins them to the label, so takes it as the ground not given; but it rests on the medium's power to sway, which the text speaks of, and the right choice is further off",
+          "fault": "true but not the thing asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the reader finds the claim put so broadly, values and all, that it seems more than the text says; but it is the next paragraph's point in general words",
+          "fault": "true but not the thing asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "the reader takes the making of shared goods by tales and texts as a mere case, not a ground; but it is the ground the label rests on",
+          "fault": "true but not the thing asked"
+        }
+      ]
+    },
+    {
+      "parent": "2024-s3-q23",
+      "kind": "author-agrees",
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ],
+      "steps": [
+        "Go to the close: the unruled power would bring chaos that helps those who rule alone and ruins rule by the many, which rests on talk.",
+        "Choose the choice that names rule by the many as among the worst losses."
+      ],
+      "form": "four choices, each one sentence",
+      "asks": "which claim the writer would most likely accept, by inference from the text",
+      "right_answer": "that rule by the many is among the worst losses if the new power spreads unruled, as the close says",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader sees the small worry waved aside and takes the writer as calling it groundless; he says only that it misses the larger picture",
+          "fault": "too strong"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "the reader sees the writer set old fears of force aside and takes him as calling all fear of mortal harm groundless; but he says the danger now comes from another side, and warns of it",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the reader takes the writer's grant of good uses as a claim of good already done in some wider field; he leaves the good uses aside and names no such gain",
+          "fault": "outside the text"
+        }
+      ]
+    },
+    {
+      "parent": "2024-s3-q24",
+      "kind": "tone",
+      "skills": [
+        "S-read-tone",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-tone-words",
+        "K-paragraph-roles"
+      ],
+      "steps": [
+        "The writer lists harms of the unruled power and asks for rules at once: a warning.",
+        "Choose the choice that names a warning and gives that reason for it."
+      ],
+      "form": "four choices, each a tone word with a reason after it",
+      "asks": "the tone of the whole text, with the right reason for it",
+      "right_answer": "warning, because the writer sets out harms that follow if the new power spreads unruled",
+      "traps": [
+        {
+          "parent_choice": "2",
+          "trap": "the reader finds the reason fair and takes the word as praise of the forecast; but the word judges whether the forecast proves true, which the text cannot show, and is not the writer's attitude",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the reader feels the many harms as fright and accepts a word for needless alarm; but the writer argues his case and gives a remedy, and the reason offered would fit any study of the future",
+          "fault": "too strong"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "the reader counts the questions and the teasing last line and takes the whole as puzzled; but the questions are put for effect by a writer sure of his view",
+          "fault": "part for the whole"
+        }
+      ]
+    }
+  ]
+}
