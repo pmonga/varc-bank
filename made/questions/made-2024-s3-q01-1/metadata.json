@@ -22,5 +22,31 @@
   ],
   "version": 1,
   "created": "2026-12-19",
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0273",
+    "on": "2026-12-19",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "A yo-yo's inner parts, such as its axle or bearing, can be changed by its maker to change how it plays.",
+        "mark": "true",
+        "why": "Yo-yos have long been sold with fixed axles, sleeves or ball bearings, and the choice changes how long and how freely they spin. The town, its makers, its club, its rulebook and its new models are a pictured case, said plainly to be made up, and are not listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "Yo-yo contests are held, where players compete with their yo-yos.",
+        "mark": "true",
+        "why": "Yo-yo contests run from local clubs up to national and world contests held each year.",
+        "done": "kept"
+      },
+      {
+        "claim": "A toy one maker brings out can be copied by rival makers.",
+        "mark": "true",
+        "why": "Copying a rival's design is common in the toy trade, as in most trades; nothing more is claimed.",
+        "done": "kept"
+      }
+    ]
+  }
 }
