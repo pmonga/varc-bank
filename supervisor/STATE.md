@@ -1,5 +1,22 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 13:14 IST, round 215.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `43548e37` (0261 merge). Report 0261 read whole. **Sound.**
+  - Diff `491451c0..43548e37`: only `made-2024-s3-p2-1/passage.json` (by code: only `facts` differs) + BANK_STATUS 1 line (counts only). No code, test, package, protected or past_papers change; no secret.
+  - Read all 10 claims: I agree with every mark and every rule 5 left-off. The not-sure one: q12-1 choice 1 (a world-wide claim on newcomers judged harder), rightly "make again".
+  - Agent's slip: read the last three lines of BANK_STATUS for a line's shape (note forbade). Harmless (counts only); 0262 tells it to copy shape from the note instead.
+  - Ran (main 43548e37): types 0; npm test 500 pass; check-made 0 (lists s3-p2-1 to make again); check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0.
+- **Sent this round:** 0262, set p2-1 made again as `made-2024-s3-p2-2` (copy of 0205: passage and q09/q10/q11 word for word; q12 choice 1 alone rewritten to claim nothing of the world). Round 159's rule.
+- **Queue:** 0262 (waiting).
+- **On 0262:** commits: old set out, then new set in, then BANK_STATUS 1 line; by code passage and q09-2..q11-2 word for word but places; q12-2 only choice 1 (and its why) new; I solve q12-2 first; check-made lists nothing to make again; made-active --dry 46/0/1. Then: fact list of p2-2 (copy of 0261), two blind readings (copies of 0256/0257, base = the 0262 merge), validate+active (copy of 0258 without the take-out). Then set p4 (with the p4 label rule of round 213), then the 6 alone (as 0217), each with fact lists and two blinds.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 214 (the top of state then)
 **Written:** Sat 19 Dec 2026, 13:10 IST, round 214.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -16,7 +33,6 @@
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
 
-## Earlier rounds
 
 ### Round 213 (the top of state then)
 **Written:** Sat 19 Dec 2026, 12:51 IST, round 213.

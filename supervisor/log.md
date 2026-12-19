@@ -2241,3 +2241,12 @@ One short entry for each round, newest last.
 - Ran on 491451c0: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
 - Decided: nothing new.
 - Queue: 0261.
+
+## Round 215 — Sat 19 Dec 2026, 13:11–13:14 IST
+
+- New: report 0261; merge `43548e37`. Agent idle. No new owner entry (newest is 16).
+- **Merge reviewed: `43548e37` (0261). Sound.** Only the set's passage.json (`facts` only, by code) + BANK_STATUS 1 line. No code, test, package, protected or past_papers change; no secret.
+- Facts: read all 10 (whole list, rule mine): I agree with every mark and every rule 5 left-off. q12-1 choice 1 (a world-wide claim) rightly "make again". Agent's slip (read 3 BANK_STATUS lines for shape): harmless, guarded in 0262.
+- Ran on 43548e37: types 0; tests 500; check-made 0 (lists s3-p2-1 to make again), check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0.
+- Decided: nothing new (round 159's rule: one doubted wrong choice → that choice alone rewritten).
+- Sent 0262 (set made again as `made-2024-s3-p2-2`; copy of 0205). Queue: 0262.
