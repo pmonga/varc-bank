@@ -1,5 +1,26 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 11:38 IST, round 207.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `0289f67b` (0253 merge). Report 0253 read whole. **Sound.**
+  - Diff `6aab0c59..0289f67b`: only the 17 files of `made-2025-s3-p3-2` + q17-2..q20-2 (draft) + BANK_STATUS 1 line. No code, test, package, protected, brief, other made unit or past_papers change; no secret; no answer in commit or report.
+  - Passage read whole: a made-up family firm's produce hall and its shared crates; the text says all is made up; outside public life and the bar list. Cast is of the moves only.
+  - My own answers first: 4 of 4 agree with the record. Right longest: 0.
+  - **Finding (q20-2):** stem asks which change the firm "has not yet even begun"; choice 4 (hand over the whole hall) is, taken literally, also not begun; its why-wrong ("not reported, not asked") is not a reason it fails the stem. Two careful readers could part. Mend: the stem names the set, "of the changes the Table asked for" (as 0248 named the riders). Decided, the owner's to overrule.
+  - 8-word check (`r207/ng.py`, new set vs all of `past_papers/read/`): 0 in all 17 files.
+  - Ran (main 0289f67b): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/1).
+- **Sent this round:** 0254, fact list of `made-2025-s3-p3-2` (copy of 0245, names changed; live p3-1 and 0252/0253 reports forbidden).
+- **Queue:** 0254 (waiting).
+- **On 0254:** only the set's `facts` (and text only where its rule 6 allows) + BANK_STATUS 1 line. Count of claims; the "made_up" said in text; no make-again; rule 7 answer.
+- **Next, one note at a time:** 0255 q20-2 made again as q20-3 with the stem naming "the changes the Table asked for" (copy of 0248; choices, passage and other 3 questions unchanged; stop if 0254 not on main). Then blinds 2 (copy of 0249, 0250 with readers; text-change rule names 0254 and 0255), validate + take out p3-1 (copy of 0251). Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 206 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 11:25 IST, round 206.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.

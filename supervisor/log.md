@@ -2167,3 +2167,12 @@ One short entry for each round, newest last.
 - Ran on 6aab0c59: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/0).
 - Decided: nothing new.
 - Queue: 0253.
+
+## Round 207 — Sat 19 Dec 2026, 11:36–11:38 IST
+
+- New: report 0253; merge `0289f67b`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0254 (fact list of `made-2025-s3-p3-2`; copy of 0245).
+- **Merge reviewed: `0289f67b` (0253). Sound.** Only the new draft set (17 files) + BANK_STATUS 1 line. Passage read whole; made up whole and said so; outside public life. My answers first: 4 of 4 agree. 8-word check vs all past papers: 0. No code, test, package, protected or past_papers change; no secret.
+- Ran on 0289f67b: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
+- Decided, the owner's to overrule: q20-2's stem is made again before its blind readings, to name "the changes the Table asked for"; a choice outside the text is also, by the stem's words, "not begun". Note after 0254.
+- Queue: 0254.

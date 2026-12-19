@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 11:38 IST. The reading set of 2025 slot 3 passage 3 is made again (0253). Sound.** All checks pass (500 tests) on `main` `0289f67b`.
+  - New subject: a family firm's produce market and its shared crates, all made up, and the text says so. Outside public life.
+  - I answered its 4 questions myself first: 4 of 4 agree with the maker.
+  - **Decided for you (overrule if you wish):** question 4 (made q20-2) asks which change the firm has "not yet even begun". One wrong choice is a step nobody asked for; by the stem's words it is also not begun. Its stem will name "the changes the stallholders asked for", as was done for q20 of slot 2 passage 4. Before its blind readings, so they test the mended question.
+  - **Sent:** 0254, its fact list. Then that mend, two blind readings, and it goes live in place of the old set.
+
 - **19 Dec 2026, 11:25 IST. The brief of 2025 slot 3 passage 3 is loosened (0252). Sound.** All checks pass (500 tests) on `main` `6aab0c59`.
   - It now names the moves of the argument (a side with the say over a shared thing, the side that uses it, an earlier and a later plan), not the parent's setting in public life. What the questions test is unchanged, by my code.
   - **Sent:** 0253, the set made again from it, outside public life, as a draft. The live set stays until the new one is validated.
