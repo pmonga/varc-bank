@@ -1,0 +1,38 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "The pointers on both sides",
+      "steps": [
+        "The line after the third gap needs a list of outlays and idle years, and only the given sentence names them.",
+        "Before the third gap, the takings lag behind the rising fees: that is the shortfall of takings against fees the given sentence opens on.",
+        "So it goes in the third gap: find the choice that names that gap."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "gap 1 comes before anything is told, so 'That shortfall of takings against fees' has nothing to point back to; and the line on idle years and such outlays would still come before the sentence that names them"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "gap 2 comes after the rising fees but before the takings are shown lagging; there is no shortfall yet for the sentence's 'That shortfall' to take up, and the sentence would part the fees from 'though', which turns against them"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "gap 4 comes after the line on 'those idle years' and 'such outlays', which already needs the sentence's four shut years and list; placed here the sentence comes too late, and that line has nothing to point to"
+    }
+  ],
+  "check": "the first line gives the rising fees and, by 'so', the climb in the cost of busking again; the next turns ('though') to takings that have not kept up; the third line's 'those idle years' and 'such outlays' need a span of idle years and a list of outlays named just before it, and only the given sentence names them; the closer gives one juggler's case. The given sentence's 'That shortfall of takings against fees' needs that shortfall already told: fees outrunning takings, which stands only after the second line. At gap 3 both hold; at gap 1 'That shortfall' has nothing before it; at gap 2 the takings are not yet shown lagging, and the sentence would part the fees from the turn against them; at gap 4 the third line's pointers come before what they need. The sentence names one strain and its outlays, so it cannot sum up any later part",
+  "sure": "sure",
+  "doubt": null
+}

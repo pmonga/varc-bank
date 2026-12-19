@@ -1,0 +1,38 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "The seeming misfit and the turn",
+      "steps": [
+        "Find the paragraph's move: running alone without a watch is private, so it seems unfit for what a school bent on rebuilding club running asks; but a strand of that school finds in it a stand against the stopwatch's harsh rule.",
+        "A summary must keep the seeming misfit and the turn that follows it.",
+        "Choose the one choice that keeps both and adds nothing."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "it says the coaches overlook the habit's quiet worth, where the paragraph says a strand of those very coaches finds worth in it: a picture of a club less harshly ruled by the stopwatch"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the paragraph sets no condition that the runner must turn outward, and it counts the quiet hope for a better club as a strength, not a weakness"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the paragraph never says any strand finds no worth at all in the habit; it says only that the school would seem to ask of the habit more than it can give, and its point is the habit, not a split among the coaches"
+    }
+  ],
+  "check": "the paragraph places running alone without a watch on the private side; says that an imagined school bent on rebuilding club running would seem to ask of such a habit more than it can give; turns ('however') to a strand of that school that finds in it a picture of a club less harshly ruled by the stopwatch; and closes weighing both: the runner may turn away, but can also judge the club quietly and hope for a better one. The chosen summary keeps the seeming misfit and the turn; the others reverse the strand's view, add a condition and make the hope a fault, or invent a strand that finds no worth",
+  "sure": "sure",
+  "doubt": null
+}

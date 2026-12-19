@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s3-q18-1",
+  "answer_form": "choice",
+  "text": "Read the paragraph, then pick the summary of it that keeps its essence best.\nIn the picture drawn here, running alone without a watch is a private habit, turned inward, a promise made to nobody. To an imagined school of coaches bent on rebuilding club running, a pursuit it thinks rotten at root for prizing times and rankings, the school would seem to ask of such a habit more than so small, personal and odd a thing can give. One strand of that school, however, finds in the untimed run a picture of a club the stopwatch no longer rules so harshly, or a way to expose how the club's settled beliefs about speed keep their hold. The lone runner may turn from the wider club, but in turning away can also judge it quietly, and hope for a better one.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Coaches who would rebuild club running expect too much of running alone without a watch, and they overlook the quiet worth that the habit has as something private and inward."
+    },
+    {
+      "id": "2",
+      "text": "Running alone without a watch can serve the coaches' plan to rebuild club running only if the runner turns outward, since a quiet hope for a better club is a weakness."
+    },
+    {
+      "id": "3",
+      "text": "Running alone without a watch seems too private to serve coaches who would rebuild club running, yet a strand of them sees in it a quiet stand against the stopwatch's harsh rule."
+    },
+    {
+      "id": "4",
+      "text": "Coaches who would rebuild club running are split over running alone without a watch: one strand finds no worth in it whatever, while another strand prizes it as a quiet stand against the stopwatch."
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}

@@ -1,0 +1,42 @@
+{
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "an imagined town's pier reopens: fees climb, buskers' takings lag behind, the strain is harder on those who saved in the idle years, and one juggler's case closes it"
+  },
+  "entry_point": "the given sentence's 'That shortfall of takings against fees', and the third line's 'those idle years' and 'such outlays'",
+  "ways": [
+    "The pointers on both sides"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "it names the buskers, the permit and the four shut years, and so looks like an opener that sets the scene",
+      "parent_choice": "4",
+      "fault": "a pointer with nothing before it"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the line before it tells of rising costs, and a list of costs seems to follow at once",
+      "parent_choice": "3",
+      "fault": "a gap chosen by a shared theme, not by a link"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it would lead into the juggler's own account, and a list of costs seems to set it up",
+      "parent_choice": "1",
+      "fault": "too late: after the line that needs it"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: the juggler's case seems to want a lead-in"
+    }
+  }
+}

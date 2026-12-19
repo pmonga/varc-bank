@@ -1,0 +1,48 @@
+{
+  "answer": "2",
+  "right_order": [
+    5,
+    4,
+    3,
+    1
+  ],
+  "ways": [
+    {
+      "name": "The pitch over time",
+      "steps": [
+        "The opener states that the guy lines are pegged long before the guests come.",
+        "The sentence that names the dry pitch restates that early pegging; the sentence on doublers tells the excess pegged during it; the closer asks why lines pegged with such pains are pulled up.",
+        "These four tell how the whole tent is pegged early, overbuilt and trimmed; the sentence on how one single guy line is made is not needed: it is the odd one."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "it closes the run: it asks why a crew pulls up lines it took pains to peg, which only the sentence on doublers and stripping sets up, and gives the likeliest reason"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "it carries the dry pitch on to the excess pegged during it and the stripping before opening, which is just what the closer asks the reason for"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "it restates the opener's early pegging in new words and names it the dry pitch, the name the sentence on doublers then takes up"
+    },
+    {
+      "choice": "5",
+      "why_wrong": "it opens the paragraph: it states the early pegging that the dry pitch renames and that the rest build on"
+    }
+  ],
+  "check": "opener: the guy lines are pegged days before the guests, so the tent works from its first hour; the next sentence restates that early pegging in new words, 'pegging ahead of the guests', names it the dry pitch and adds that it is vital (a restatement, by sense); 'During the dry pitch' (the one join by a pointing word alone) tells the excess pegged and the stripping before opening; the closer asks why lines pegged with such pains are pulled up, which needs that excess and stripping (a reason sought, by sense). The sentence on one guy line's cord, loop, slider and peg is at a finer grain than this run of the whole over time, and none of the four needs it: first, it would open on the parts of one line before the tent and its pegging are set out, and nothing after takes up the cord, loop or slider; after the opener, it would part the early pegging from the sentence that restates it; after the dry pitch, it would break the run from the early work to the excess pegged during it; after the doublers, it would part the stripping from the closer that asks why it is done; last, it would close on how one line is made after the reason has been given, answering no question the paragraph raised. Its shared term, guy line, is its lure",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,42 @@
+{
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "kind": "place-sentence",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "an imagined slate town's crisis: its cause, hardship spreading, the loss of jobs, a general line that the harm runs wider, two trades lost, and a closer that needs people gone"
+  },
+  "entry_point": "the closer's 'may never come back', and the given sentence's 'both trades gone'",
+  "ways": [
+    "Those who left, and why"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "a wave of leaving looks like a first case of the harm that runs wider",
+      "parent_choice": "3",
+      "fault": "too early: before what it rests on"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "it sits among the town's losses, and leaving looks like one more of them",
+      "parent_choice": "2",
+      "fault": "a gap chosen by a shared theme, not by a link"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the opener names the crisis, and its gravest effect seems to belong straight after",
+      "parent_choice": "4",
+      "fault": "too early: before what it rests on"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: the general line seems to invite a first case of wider harm"
+    }
+  }
+}

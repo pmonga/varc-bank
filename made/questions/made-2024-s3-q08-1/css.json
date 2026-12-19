@@ -1,0 +1,48 @@
+{
+  "asks": "which of five sentences does not belong in the paragraph the other four make",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "four sentences: in an imagined town, dating pewter by eye draws the untrained; their pooled dates beat trained valuers'; a made-up test shows it; it held though the valuers had closed books; the fifth gives why one body first took the method up"
+  },
+  "entry_point": "the conceding sentence's 'They won' and 'the valuers', and the opener's appeal",
+  "ways": [
+    "The appeal and its proof"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "it is long and can read as a case standing on its own, and it names the Assay House, as the odd sentence does",
+      "parent_choice": "4",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "talk of why newcomers are drawn can look like a frame off the point of whose dates are better",
+      "parent_choice": "1",
+      "fault": "a general opener taken for a stray"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it is short and leans on pointers, so it can look loose",
+      "parent_choice": "3",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "choice": "5",
+      "why_tempting": "it can look like the test said over again in general words",
+      "parent_choice": "5",
+      "fault": "a needed link taken for a stray"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "all five sentences",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "fair: it shares the Assay House with the odd sentence"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s3-q01-1",
+  "answer_form": "choice",
+  "text": "Read the paragraph, then pick the summary of it that keeps its essence best.\nIn the made-up town of Pellam, toy makers have learned to alter a yo-yo at its very core, and now sell new models made that way. The town's yo-yo club, however, struggles to rule on them, for its rulebook is old and too stiff to bend to the new. Whether any rulebook could ever keep pace is an open question, since each model behaves in ways nobody can foresee, unlike the one before, and since much could go wrong once one is let loose in a contest or copied, changes and all, by rival makers.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The club's old, stiff rulebook lags behind the new yo-yos, and whether any rulebook could ever meet every risk that such models bring is still in doubt."
+    },
+    {
+      "id": "2",
+      "text": "The club's rulebook is too old and stiff for the new yo-yos that makers now turn out, so the club needs a fresh rulebook written to fit those models."
+    },
+    {
+      "id": "3",
+      "text": "Since each new yo-yo behaves in ways nobody can foresee, no rulebook the club might write will ever be able to meet the risks that these new models bring."
+    },
+    {
+      "id": "4",
+      "text": "Because the new yo-yos behave in ways nobody can foresee, the club should keep its rulebook under constant review and leave the writing of it to the makers alone."
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}
