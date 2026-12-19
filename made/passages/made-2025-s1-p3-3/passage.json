@@ -51,5 +51,91 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-19",
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0229",
+    "on": "2026-12-19",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Massage chairs exist and are set out for use in spas and bath-houses, beside the tables where masseurs work.",
+        "mark": "true",
+        "why": "Massage chairs are a common product, found in spas, salons, airports and homes; the town and its bath-houses are made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "Spas and bath-houses offer massage given by hand on a table.",
+        "mark": "true",
+        "why": "Table massage by a masseur is the ordinary service of a spa.",
+        "done": "kept"
+      },
+      {
+        "claim": "Many people think of massage as care passed by touch from one person's hands to another's body.",
+        "mark": "true",
+        "why": "A claim of what people believe: massage is widely tied to the warmth and care of human touch; the passage itself calls the picture sentimental, as its own view.",
+        "done": "kept"
+      },
+      {
+        "claim": "People commonly object to massage chairs that they lack a masseur's human touch, and that what they give is not real massage.",
+        "mark": "true",
+        "why": "A claim of what people believe, also set in the first question's choices as the charges 'commonly' brought: that a chair is no match for a person's hands, and not the real thing, is a widespread view of such chairs.",
+        "done": "kept"
+      },
+      {
+        "claim": "Massage can be defined, without any word of care or of who gives it, as working the body's soft tissues by pressure and movement to loosen and ease them.",
+        "mark": "true",
+        "why": "Usual dictionary and trade definitions speak of rubbing, kneading and pressing the muscles and soft tissue; the council and its wording are made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "A massage chair works the back with rollers that travel up and down it.",
+        "mark": "true",
+        "why": "Rollers on a track up the back are the core of a massage chair's working.",
+        "done": "kept"
+      },
+      {
+        "claim": "Massage-chair panels offer settings by preset programs, body areas and levels of strength, often with a picture of the body.",
+        "mark": "true",
+        "why": "Chair remotes and screens offer auto programs, area choice and intensity levels, many with a body diagram. That Velmar's makers never speak of kneading is said only of the made-up makers and is not listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "A chair's program is a run of strokes in a set order, an area is a stretch of body, and the strength setting is how hard it presses.",
+        "mark": "true",
+        "why": "This is how those settings work on a chair: a program runs set techniques in sequence over chosen areas at a chosen pressure.",
+        "done": "kept"
+      },
+      {
+        "claim": "A masseur works the back area by area, in turn.",
+        "mark": "true",
+        "why": "Hand massage works through the body region by region.",
+        "done": "kept"
+      },
+      {
+        "claim": "A machine can keep the same pressure and pace for an hour, where a person's hands tire and vary.",
+        "mark": "true",
+        "why": "Machines do not tire; human hands do, and their pressure varies. A general claim of how things work, set in the made-up case.",
+        "done": "kept"
+      },
+      {
+        "claim": "A massage chair can work the whole spine in one pass, and the body from neck to feet at once, which a masseur with two hands cannot.",
+        "mark": "true",
+        "why": "Chairs with long rollers run the length of the spine, and full-body chairs with air cells and foot rollers work neck, legs and feet together; two hands can work only one or two places at a time.",
+        "done": "kept"
+      },
+      {
+        "claim": "A massage-chair user can choose the area, slow the roller and stop it at once.",
+        "mark": "true",
+        "why": "Chairs give the user area choice, speed and strength settings and a stop button.",
+        "done": "kept"
+      },
+      {
+        "claim": "A client on a massage table may be shy to ask the masseur to ease off when it hurts.",
+        "mark": "true",
+        "why": "A claim of how people behave, said as a 'may': clients often hold back from speaking up during a massage, which is why masseurs are taught to ask.",
+        "done": "kept"
+      }
+    ]
+  }
 }
