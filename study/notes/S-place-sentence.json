@@ -1,0 +1,429 @@
+{
+  "status": "draft",
+  "skill": "S-place-sentence",
+  "note": "0277",
+  "shape": "Decided by the planning chat, 18 Dec 2026, as for the note of S-judge-summary (0160): the shape of 0089 (idea, know, two or three examples, mistakes, try; each wrong choice with a line and one fault of K-choice-faults; the try's answer, steps and wrong lines in kept_apart; shown_in; a subject for each passage) with its four changes: the last example at CAT's grade with one close wrong choice, named as the close one in its line, and the try no easier; a usual mistake may be a misread question; the right choice the longest in at most one item (here every choice is a gap label of two words, so no item counts, by the mend of note 0277 to check-notes); the last passage in the kind of prose CAT uses; and the seventh fault, too weak, where it fits, which here is nowhere: no wrong gap goes less far than a right one, so it is not used. Unlike the notes of S-main-point and S-judge-summary, which read a paragraph for its point, this note works on CAT's place-the-sentence question: one paragraph with four gaps marked as the made gap questions mark them, the sentence to place in the question, and four choices, Gap 1 to Gap 4. It reads what the sentence needs before it and what it offers to the line after; S-sentence-links is the skill under it. Its routine, the same steps in the same order in every example and in the try: read the stem, then the sentence alone, marking what it needs and what it offers; say what each line of the paragraph does; test each gap on both sides, the line before giving what the sentence needs and the line after still finding its own links; strike each gap that breaks a link, naming it; take the one gap where both sides hold and read the paragraph through once. The grade climbs: example 1 turns on one plain pointing word; in example 2 the pointing word seems to allow two wrong gaps, struck on sense (the next line loses its link; a cause would follow its effect); example 3 and the try are earned from what the lines say, with at most one join resting on a pointing word. Where each kind of wrong gap sits: one that leans on what is not yet given is in example 1, example 3 and the try; one where one side holds and the other breaks is in examples 1 and 2 and in example 3 as its close one; one that turns the order of ideas round is in every example and in the try, where it is the close one; one on the subject but not on the step is in example 2; one taken on a single echoing word is in the try. Examples 1 and 2 are set in a plainly invented station and valley; example 3 and the try are general essays in CAT's kind of prose. The passage's word count is of the paragraph with its gap marks, without the sentence to place.",
+  "pieces": [
+    {
+      "kind": "idea",
+      "lines": [
+        "A gap question takes one sentence out of a paragraph and marks four places it might go. The test is not whether the sentence is on the subject, since it is on the subject at every gap, but whether it joins at both ends.",
+        "So read the sentence alone first: what does it need before it (a this or such with its thing, a but or so with its relation, a term used as if known), and what does it offer to the line after (a new term, a question, a reason)?",
+        "Then say what each line of the paragraph does: opens, gives a case, turns, explains, sums up.",
+        "At each gap test both sides: the line before must give what the sentence needs, and the line after must still find its own links.",
+        "A pointing word can seem to allow two gaps; the one that holds is the one where the ideas run in order, nothing comes before what it rests on, and no line after loses what it points to.",
+        "Take the gap where both sides hold, and read the paragraph through once with the sentence in it."
+      ]
+    },
+    {
+      "kind": "know",
+      "entries": [
+        {
+          "id": "K-reference-words",
+          "for_this": "A sentence that opens on this, these, such or the latter points back, so its thing must be named in the line just before; and when the sentence goes into a gap, the pointing words of the line after it must still land on their own things."
+        },
+        {
+          "id": "K-signal-words",
+          "for_this": "A connective fixes the relation with the line before: a yet or but needs something to turn against, a so or hence needs a reason, an in short needs what it sums up. A gap where the relation runs the wrong way is out, even if the words match."
+        },
+        {
+          "id": "K-paragraph-unity",
+          "for_this": "A paragraph follows one line of thought in order: a claim before its case, a question before its answer, a cause before its effect. A sentence dropped into a run on another step breaks it, however true it is of the subject."
+        },
+        {
+          "id": "K-choice-faults",
+          "for_this": "Each wrong gap fails in a way that can be named: outside the text, when it leans on what has not yet been given; half right, when one side holds and the other breaks; twist or reversal, when the order of ideas runs backwards or a pointing word lands on the wrong thing; true but not what is asked, when it sits on the subject but not on the step; part for the whole, when one word echoes and the rest has nothing to join."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 1,
+      "subject": "a station's lost-property office",
+      "passage": "The lost-property office at Quillmere, a railway station invented for this example, keeps a ledger of everything found on its trains. ____(1)____ Umbrellas fill more of its pages than anything else, and after them come gloves, scarves and paperback books, most of which wait on the shelves until the office gives them away at the end of the year. ____(2)____ Keys, spectacles and purses turn up far less often. ____(3)____ The staff read the difference simply: people come back for what they cannot manage without, and quietly replace what they can. ____(4)____ Telephones, however, have upset that rule. They are found in great numbers, and few owners manage well without one, yet the office says that fewer than half of them are ever asked for. The staff have stopped guessing why, and now keep every telephone for a full year before letting it go.",
+      "question": "A sentence has been lifted out of the paragraph below, and four places where it might go are marked. Which gap does it fit best? The sentence to place: These few, by contrast, are nearly always claimed within the week.",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Gap 1"
+        },
+        {
+          "id": "2",
+          "text": "Gap 2"
+        },
+        {
+          "id": "3",
+          "text": "Gap 3"
+        },
+        {
+          "id": "4",
+          "text": "Gap 4"
+        }
+      ],
+      "answer": "3",
+      "steps": [
+        "Read the stem, then the given sentence alone: what it says, what it needs before it, and what it offers to what comes after. The stem asks for the one gap where the sentence fits best, not any gap where it could stand; each choice names a gap by the number marked in the paragraph, so the answer is that number. The sentence says a small set of things is almost always claimed. It needs, just before it, a small set of things named ('these few') and a set it can be set against ('by contrast'). It offers a difference, claimed against unclaimed, for the next line to take up.",
+        "Read the paragraph with its gaps, and say in a few words what each sentence does. The first line opens: the office and its ledger. The next gives the many things found, most never claimed. The next names keys, spectacles and purses as rarer finds. The next explains a difference. Then the turn: telephones upset the rule. The last says what the staff now do.",
+        "Gap 1, both sides: does the line before give what the sentence needs, and can the line after follow on from it? Before it, only the ledger and 'everything' have been named: no few things for 'these few' to point to, nothing to set them against. This side breaks.",
+        "Gap 2, both sides: does the line before give what the sentence needs, and can the line after follow on from it? After it, the line on keys could follow. But before it stand the umbrellas, gloves and books, which are many and mostly wait unclaimed; 'these few ... nearly always claimed' would land on them and say the opposite of that line. The side before breaks.",
+        "Gap 3, both sides: does the line before give what the sentence needs, and can the line after follow on from it? Before it, keys, spectacles and purses, 'far less often' found: a few things, set against the many unclaimed ones. After it, 'the difference' that the staff explain is now there: the few claimed, the many left. Both sides hold.",
+        "Gap 4, both sides: does the line before give what the sentence needs, and can the line after follow on from it? Before it is the staff's reading of the difference, but the difference has not yet been told; the sentence would come after its own explanation. After it, 'that rule' would land on this sentence, which is a fact and not a rule. Both sides break.",
+        "Strike each gap that breaks a link on either side, naming the link it breaks. Gap 1: 'these few' has nothing to point to. Gap 2: 'these few' lands on the many unclaimed things. Gap 4: the fact would follow its own explanation, and 'that rule' would lose the rule.",
+        "Take the one gap where both sides hold, and read the whole paragraph through once with the sentence in it. Gap 3. The ledger; the many things left unclaimed; the few rarer ones, nearly always claimed; the staff's reading of that difference; and then the telephones, which break the rule. Each line now takes up the one before it."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "At gap 1 nothing countable has been named yet, only the ledger and 'everything', so 'these few' and 'by contrast' lean on things the paragraph has not given.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "2",
+          "why": "The line after could follow it, but the line before names the many things that mostly wait unclaimed, so 'these few' would land on them and contradict it: one side holds, the other breaks.",
+          "fault": "half right"
+        },
+        {
+          "choice": "4",
+          "why": "Here the order turns round: the staff's reading of the difference would come before the difference it explains, and 'that rule' in the next line would land on a plain fact.",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 2,
+      "subject": "a snow plough shared by farms",
+      "passage": "The six farms at the head of Carrow Dale, a valley invented for this example, own one snow plough between them. ____(1)____ For years the order in which it cleared their tracks was set by a rota pinned up in the dairy of the lowest farm, and each winter the first turn passed one farm further up the dale. ____(2)____ Nobody thought it fair in any given week, since the farm last on that week's list might wait a whole day to be dug out. Over a run of winters, though, the waits evened out, and that was enough to keep the peace. ____(3)____ The arrangement was tested only once, in the winter of the long drifts, when the plough broke down at the third farm and the three above it were cut off for eight days. ____(4)____ After that the farms bought spare parts and trained a second driver, but they kept the rota; what had failed, they agreed, was the machine and not the bargain.",
+      "question": "A sentence has been lifted out of the paragraph below, and four places where it might go are marked. Which gap does it fit best? The sentence to place: Such a machine costs more than any one of them could pay for alone, and it is needed for only a few weeks of the year.",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Gap 1"
+        },
+        {
+          "id": "2",
+          "text": "Gap 2"
+        },
+        {
+          "id": "3",
+          "text": "Gap 3"
+        },
+        {
+          "id": "4",
+          "text": "Gap 4"
+        }
+      ],
+      "answer": "1",
+      "steps": [
+        "Read the stem, then the given sentence alone: what it says, what it needs before it, and what it offers to what comes after. The stem asks for the best gap. The sentence gives the reason for sharing: the machine is dear and seldom needed. It needs a machine named just before ('such a machine') and a group of owners ('any one of them'). It offers a reason for owning one plough together, so what follows should be how the sharing is run.",
+        "Read the paragraph with its gaps, and say in a few words what each sentence does. The first line opens: six farms, one plough. The next sets out the rota. The next judges the rota unfair week by week; the next says it evens out over the years. The turn: one hard winter tested it. The last gives what the farms did after, and their verdict.",
+        "Gap 1, both sides: does the line before give what the sentence needs, and can the line after follow on from it? Before it, the plough and the six farms that own it together: 'such a machine' and 'any one of them' both land. After it, 'the order in which it cleared their tracks' still finds the machine and the farms, and a rota is the natural next step once the reason for sharing is given. Both sides hold.",
+        "Gap 2, both sides: does the line before give what the sentence needs, and can the line after follow on from it? Before it, the rota line speaks of the plough as 'it', so 'such a machine' can find it: the pointing word seems to allow this gap. After it, 'Nobody thought it fair' needs the rota as its 'it'; with the cost line between, 'it' would land on the machine or its cost. The side after breaks.",
+        "Gap 3, both sides: does the line before give what the sentence needs, and can the line after follow on from it? Before it, the paragraph is weighing the rota, unfair each week, even over the years: no machine near for 'such a machine', and the cost is not what this step is about. After it, the test of 'the arrangement' would follow a line on price. It is true of the plough, but not what this place needs.",
+        "Gap 4, both sides: does the line before give what the sentence needs, and can the line after follow on from it? Before it, the plough has just broken down, so 'such a machine' finds it; again the pointing word seems to allow the gap. But the reason six farms share one plough would come after years of sharing and its one failure: a cause set after its effect. And it would split the breakdown from what the farms did about it, in the line after.",
+        "Strike each gap that breaks a link on either side, naming the link it breaks. Gap 2: the next line's 'it' loses the rota. Gap 3: a line on cost in the middle of the rota's fairness and its test. Gap 4: the reason for sharing comes after the story of the sharing, and parts the breakdown from the farms' response.",
+        "Take the one gap where both sides hold, and read the whole paragraph through once with the sentence in it. Gap 1. Six farms own one plough; it costs too much for one and is seldom needed; so a rota orders its turns; unfair by the week, fair over the years; tested once when the plough broke; the rota kept. Each line takes up the one before."
+      ],
+      "wrong": [
+        {
+          "choice": "2",
+          "why": "'Such a machine' finds the plough in the line before, so that side holds; but the next line's 'Nobody thought it fair' would then take the machine or its cost as its 'it', not the rota.",
+          "fault": "half right"
+        },
+        {
+          "choice": "3",
+          "why": "The sentence is true of the plough, but at gap 3 the paragraph is judging whether the rota is fair and is about to test it; the cost of the machine is not what this step asks for.",
+          "fault": "true but not what is asked"
+        },
+        {
+          "choice": "4",
+          "why": "The reason the farms share one plough would come after the years of sharing and the breakdown, a cause after its effect, and it would part the breakdown from what the farms did about it.",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 3,
+      "subject": "reading a novel twice",
+      "passage": "Plenty of keen readers never open a novel a second time, and their reason sounds sensible: once you know how the story ends, what is left to find? The question takes a book's worth to lie in what happens in it, as a puzzle's worth lies in its answer. ____(1)____ Those who do go back often report something the question does not allow for. ____(2)____ On a second reading the plot, no longer pressing, steps aside, and they begin to see how the thing is made: a remark early on that quietly foretold the end, a minor figure carrying more weight than it seemed to, the mood a chapter keeps. ____(3)____ The answer is that the reader has moved instead. A third reading, years on, can show a different book again, as when a parent finds in a story's stern father a fear that the young reader took for mere obstruction. ____(4)____ What the rereader goes back for, then, is less the book than the measure it takes of the person who reads it.",
+      "question": "A sentence has been lifted out of the paragraph below, and four places where it might go are marked. Which gap does it fit best? The sentence to place: Yet nothing in the pages has moved between one reading and the next, so where does the difference come from?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Gap 1"
+        },
+        {
+          "id": "2",
+          "text": "Gap 2"
+        },
+        {
+          "id": "3",
+          "text": "Gap 3"
+        },
+        {
+          "id": "4",
+          "text": "Gap 4"
+        }
+      ],
+      "answer": "3",
+      "steps": [
+        "Read the stem, then the given sentence alone: what it says, what it needs before it, and what it offers to what comes after. The stem asks for the best gap. The sentence grants that the text stays the same and asks what, then, has changed. It needs a difference between readings already shown ('the difference'), and something it can turn against ('Yet'): a reading that found more. It offers a question, so the line after it should begin to answer.",
+        "Read the paragraph with its gaps, and say in a few words what each sentence does. The first line opens on the readers who do not reread and their question. The next names what that question assumes. The next turns: rereaders report something else. The next gives it: a second reading sees how the book is made. Then an answer, the reader has moved, with a third reading as its case. The last sums up.",
+        "Gap 1, both sides: does the line before give what the sentence needs, and can the line after follow on from it? Before it, no one has read anything twice yet: there is no difference for 'the difference' to land on. After it, 'the question' of the next line would take this new question as its own. The side before breaks.",
+        "Gap 2, both sides: does the line before give what the sentence needs, and can the line after follow on from it? Before it, rereaders 'report something', but what they report has not been said; 'the difference' only seems to find it. After it, the difference would be shown a line after the question about where it comes from, and the answer two lines later still. The order is turned round: the question before the thing it asks about.",
+        "Gap 3, both sides: does the line before give what the sentence needs, and can the line after follow on from it? Before it, the second reading has just been shown seeing what the first could not, a difference between readings, and 'Yet' sets the unchanged pages against it. After it, 'the reader has moved instead' answers exactly this question: the pages have not moved, the reader has. Both sides hold, and on what the lines say, not on a pointing word.",
+        "Gap 4, both sides: does the line before give what the sentence needs, and can the line after follow on from it? Before it, the third reading has just shown a different book: a difference, so this side holds. But the line above it, 'the reader has moved instead', would then answer a question not yet asked, and after the sentence comes only the summing-up 'then'. The question would follow its own answer.",
+        "Strike each gap that breaks a link on either side, naming the link it breaks. Gap 1: nothing has yet differed. Gap 2: the question comes before the difference it asks about. Gap 4, the close one: the need before it is met, but the question would follow its own answer, leaving 'moved instead' with nothing to answer.",
+        "Take the one gap where both sides hold, and read the whole paragraph through once with the sentence in it. Gap 3. Readers who will not reread, and what they assume; rereaders who find more; what the second reading sees; yet the pages have not changed, so where is the difference? In the reader, who has moved, as a third reading shows; and so the summing-up. Each line takes up the one before."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "At gap 1 nobody has read a book twice yet, so 'the difference' points to a change the paragraph has not given.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "2",
+          "why": "Here the question of where the difference comes from would be asked before the difference is shown, in the next line; the order of question and what it asks about is turned round.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "4",
+          "why": "The close one: the side before holds, since the third reading has just shown a difference; but the question would come after its own answer, 'the reader has moved instead', and only a summing-up would follow it.",
+          "fault": "half right"
+        }
+      ]
+    },
+    {
+      "kind": "mistakes",
+      "read": {
+        "rule": "Every question whose first way uses S-place-sentence (27 on main at the start of note 0277, found by code from each solution.json's first way, the same count the supervisor gave), sorted by id, all read: their css.json traps and solution.json wrong-choice lines only, no kept page, key page or site's explanation. A question may show more than one mistake. A wrong gap is counted under the link its line says breaks: something needed not yet given; one side holding and the other not; a run broken on the subject; the order of ideas turned; or a trap built on one echoing word.",
+        "ids": [
+          "2022-s1-q01",
+          "2022-s1-q24",
+          "2022-s2-q01",
+          "2022-s2-q20",
+          "2022-s3-q11",
+          "2022-s3-q24",
+          "2023-s1-q08",
+          "2023-s1-q23",
+          "2023-s2-q07",
+          "2023-s2-q24",
+          "2023-s3-q07",
+          "2023-s3-q12",
+          "2024-s1-q01",
+          "2024-s1-q10",
+          "2024-s1-q24",
+          "2024-s2-q16",
+          "2024-s2-q17",
+          "2024-s2-q23",
+          "2024-s3-q17",
+          "2024-s3-q19",
+          "2024-s3-q20",
+          "2025-s1-q11",
+          "2025-s1-q24",
+          "2025-s2-q05",
+          "2025-s2-q23",
+          "2025-s3-q09",
+          "2025-s3-q16"
+        ]
+      },
+      "items": [
+        {
+          "mistake": "Placing the sentence before what it needs has been given: its pointing word, its 'also' or 'yet', a person, a term or a finding it takes as known, none of which the paragraph has yet named.",
+          "fault": "outside the text",
+          "seen_in": 18,
+          "ids": [
+            "2022-s1-q01",
+            "2022-s1-q24",
+            "2022-s2-q01",
+            "2022-s2-q20",
+            "2022-s3-q11",
+            "2023-s1-q23",
+            "2023-s2-q07",
+            "2023-s2-q24",
+            "2023-s3-q07",
+            "2023-s3-q12",
+            "2024-s1-q01",
+            "2024-s1-q24",
+            "2024-s2-q16",
+            "2024-s2-q17",
+            "2024-s3-q19",
+            "2024-s3-q20",
+            "2025-s2-q23",
+            "2025-s3-q09"
+          ],
+          "shown_in": [
+            "example 1, choice 1",
+            "example 3, choice 1",
+            "the try, choice 1"
+          ]
+        },
+        {
+          "mistake": "Taking a gap because one side of it holds, most often the line before, without testing the other: the next line's own pointing word or 'yet' would land on the placed sentence, or two lines that belong together would be split.",
+          "fault": "half right",
+          "seen_in": 16,
+          "ids": [
+            "2022-s1-q01",
+            "2022-s1-q24",
+            "2022-s3-q11",
+            "2022-s3-q24",
+            "2023-s1-q08",
+            "2023-s2-q24",
+            "2023-s3-q12",
+            "2024-s1-q10",
+            "2024-s2-q16",
+            "2024-s2-q17",
+            "2024-s2-q23",
+            "2024-s3-q17",
+            "2024-s3-q20",
+            "2025-s2-q23",
+            "2025-s3-q09",
+            "2025-s3-q16"
+          ],
+          "shown_in": [
+            "example 1, choice 2",
+            "example 2, choice 2",
+            "example 3, choice 4"
+          ]
+        },
+        {
+          "mistake": "Choosing a gap on the paragraph's subject where the sentence would cut into a run of lines on another step, step back after the paragraph has moved on, or say again what a neighbouring line has just said.",
+          "fault": "true but not what is asked",
+          "seen_in": 17,
+          "ids": [
+            "2022-s1-q01",
+            "2022-s2-q01",
+            "2022-s2-q20",
+            "2022-s3-q11",
+            "2022-s3-q24",
+            "2023-s1-q08",
+            "2023-s2-q07",
+            "2023-s3-q07",
+            "2023-s3-q12",
+            "2024-s1-q01",
+            "2024-s1-q10",
+            "2024-s3-q19",
+            "2025-s1-q11",
+            "2025-s1-q24",
+            "2025-s2-q05",
+            "2025-s2-q23",
+            "2025-s3-q16"
+          ],
+          "shown_in": [
+            "example 2, choice 3"
+          ]
+        },
+        {
+          "mistake": "Putting the sentence where the order of ideas runs backwards: a verdict or summing-up before what it sums, a general claim after the detail that explains it, a puzzle after its answer, or a line after another that already leans on it.",
+          "fault": "twist or reversal",
+          "seen_in": 9,
+          "ids": [
+            "2022-s1-q24",
+            "2022-s3-q24",
+            "2023-s1-q23",
+            "2024-s1-q24",
+            "2024-s2-q16",
+            "2024-s2-q17",
+            "2024-s3-q17",
+            "2024-s3-q20",
+            "2025-s3-q09"
+          ],
+          "shown_in": [
+            "example 1, choice 4",
+            "example 2, choice 4",
+            "example 3, choice 2",
+            "the try, choice 3"
+          ]
+        },
+        {
+          "mistake": "Taking a gap because one word or image of the sentence echoes the line beside it (a matching place, a matching mood, a repeated word), while the rest of the sentence has nothing to join there.",
+          "fault": "part for the whole",
+          "seen_in": 11,
+          "ids": [
+            "2022-s1-q01",
+            "2022-s2-q01",
+            "2022-s3-q11",
+            "2023-s1-q08",
+            "2023-s2-q07",
+            "2023-s3-q12",
+            "2024-s1-q10",
+            "2024-s3-q17",
+            "2024-s3-q19",
+            "2025-s1-q11",
+            "2025-s3-q16"
+          ],
+          "shown_in": [
+            "the try, choice 4"
+          ]
+        },
+        {
+          "mistake": "Reading a choice's place in the list as the gap's number, where the choices name the gaps in another order; the answer is the gap a choice names, as marked in the paragraph.",
+          "fault": "misread question",
+          "seen_in": 1,
+          "ids": [
+            "2023-s2-q24"
+          ],
+          "shown_in": [
+            "example 1"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "subject": "giving directions to a stranger",
+      "passage": "Asked the way by a stranger, most of us are glad to help, and a good many of us help badly. ____(1)____ We give the route as it lives in our own heads, marked by what matters to us: the corner where a bakery used to stand, the gate of a friend, the yard we cut through as children. ____(2)____ So we add more of the same, as if the trouble were too few names: another shop long closed, another house known by the family who lived there once. ____(3)____ The fault is seldom a want of goodwill, of which there is plenty; it is that a route walked a thousand times can no longer be seen as it looks to someone walking it for the first time. ____(4)____ Hence a newcomer to a town can sometimes give clearer directions than someone born there, since the newcomer still remembers which turnings were easy to miss. A resident can guide as well, but only by going back in thought to that first walk, and naming the few things that someone who has never been there could not fail to see.",
+      "question": "A sentence has been lifted out of the paragraph below, and four places where it might go are marked. Which gap does it fit best? The sentence to place: The stranger, who has never seen any of these, hears not a route but a string of names that point to nothing.",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Gap 1"
+        },
+        {
+          "id": "2",
+          "text": "Gap 2"
+        },
+        {
+          "id": "3",
+          "text": "Gap 3"
+        },
+        {
+          "id": "4",
+          "text": "Gap 4"
+        }
+      ],
+      "kept_apart": {
+        "answer": "2",
+        "steps": [
+          "Read the stem, then the given sentence alone: what it says, what it needs before it, and what it offers to what comes after. The stem asks for the best gap. The sentence says the stranger cannot use what we tell. It needs places only we know, named just before ('any of these'). It offers a failure: names that lead nowhere, so what follows should be our response to that failure, or its cause.",
+          "Read the paragraph with its gaps, and say in a few words what each sentence does. The first line opens: we help gladly and badly. The next gives the route by our own marks. The next tells how we respond, with more of the same, as if the trouble were too few names. The turn: the fault is not goodwill but a route too well known. Then a result, the newcomer; and how a resident can do as well.",
+          "Gap 1, both sides: does the line before give what the sentence needs, and can the line after follow on from it? Before it, no place has been named yet, only the stranger's question: 'any of these' has nothing to point to. The side before breaks.",
+          "Gap 2, both sides: does the line before give what the sentence needs, and can the line after follow on from it? Before it, the bakery corner, the friend's gate and the old yard: places only we know, which the stranger cannot have seen. After it, 'So we add more of the same, as if the trouble were too few names' now has its reason: the names pointed to nothing, and we take that for a shortage of names. Both sides hold.",
+          "Gap 3, both sides: does the line before give what the sentence needs, and can the line after follow on from it? Before it, the closed shop and the old house: 'these' can find them, so this side seems to hold. But the line before it then comes too early: 'So we add more ... as if the trouble were too few names' would answer a failure the paragraph has not yet told, and the failure would be told after our response to it.",
+          "Gap 4, both sides: does the line before give what the sentence needs, and can the line after follow on from it? Before it, 'someone walking it for the first time' looks like 'the stranger', but no places are named there for 'these' to find. After it, 'Hence' would draw the newcomer's clearer directions from the stranger's confusion, when it follows from the line on the resident's memory.",
+          "Strike each gap that breaks a link on either side, naming the link it breaks. Gap 1: no places named yet. Gap 3: our response would come before the failure it responds to. Gap 4: only the word 'stranger' fits; 'these' has nothing, and 'Hence' loses its ground.",
+          "Take the one gap where both sides hold, and read the whole paragraph through once with the sentence in it. Gap 2. We help badly; we name our own places; the stranger, who knows none of them, hears names that point to nothing; so we add more names; the fault is memory, not goodwill; hence the newcomer; and how a resident can learn. Each line takes up the one before."
+        ],
+        "wrong": [
+          {
+            "choice": "1",
+            "why": "At gap 1 no place has been named yet, so 'any of these' leans on marks the paragraph has not given.",
+            "fault": "outside the text"
+          },
+          {
+            "choice": "3",
+            "why": "'These' could find the closed shop, but the line before would then answer a failure not yet told: our response, more names, would come before the failure it responds to, the order turned round.",
+            "fault": "twist or reversal"
+          },
+          {
+            "choice": "4",
+            "why": "Only one part fits, 'the stranger' after 'someone walking it for the first time'; 'these' finds no places there, and 'Hence' would draw the newcomer's clearer directions from the wrong line.",
+            "fault": "part for the whole"
+          }
+        ]
+      }
+    }
+  ]
+}
