@@ -1,5 +1,22 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 10:02 IST, round 197.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `d9a4b972` (0243 merge). Report 0243 read whole. **Sound.**
+  - Diff `0eece121..d9a4b972`: only `made/briefs/2025-s2-p4.json` + BANK_STATUS 1 line. No made unit, code, test, package, protected or past_papers change; no secret.
+  - Brief read whole: moves only; no kind of book, no field of learning (word search by my code: only "academic" in `tone`, kept by rule 4). Rule-4 fields equal by my own script from git (`~/scratch-varc/r197/rule4.py`): 0 differ.
+  - Ran (main d9a4b972): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/0).
+- **Sent this round:** 0244, remake of 2025 s2 p4 from the loosened brief as `made-2025-s2-p4-2` + q18-2..q21-2, draft (copy of 0238; live p4-1 barred; "not on" list adds laundries, night/darkness, sleep, weather, humanities, history as a study; tone "academic" read as a register only).
+- **Queue:** 0244 (waiting).
+- **On 0244:** only the new set (5 records, 16+1 files) + BANK_STATUS 1 line; read passage and 4 questions myself, answer first; subject another walk of life, not a field of learning; invented manual/body said to be so; claims about the real practice true; made-active --dry 46/0/1.
+- **Next, one note at a time:** fact list of p4-2 (as 0239), blinds (0240, 0241), validate + take out p4-1 (0242). Then the same cycle for s3 p3 (loosen brief first). Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 196 (the top of state then)
 **Written:** Sat 19 Dec 2026, 09:52 IST, round 196.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -13,8 +30,6 @@
 - **Next, one note at a time:** remake of 2025 s2 p4 from the loosened brief (copy of 0238: new set made-2025-s2-p4-2 + q18-2..q21-2 as draft; live p4-1 stays), its fact list (0239), blinds (0240, 0241), validate + take out p4-1 (0242). Then the same cycle for s3 p3. Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
-
-## Earlier rounds
 
 ### Round 195 (the top of state then)
 **Written:** Sat 19 Dec 2026, 09:41 IST, round 195.

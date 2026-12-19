@@ -2077,3 +2077,12 @@ One short entry for each round, newest last.
 - Ran on 0eece121: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/0).
 - Decided: nothing.
 - Queue: 0243.
+
+## Round 197 — Sat 19 Dec 2026, 09:58–10:02 IST
+
+- New: report 0243; merge `d9a4b972`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0244 (remake of 2025 s2 p4 from the loosened brief as made-2025-s2-p4-2, draft; as 0238; live p4-1 barred).
+- **Merge reviewed: `d9a4b972` (0243). Sound.** Only the brief + BANK_STATUS 1 line. Brief read whole: moves, no cast; word search by my code finds only "academic" in `tone` (kept by rule 4). Rule-4 fields: 0 differ by my own script from git. No made unit, code, test, package, protected or past_papers change; no secret.
+- Ran on d9a4b972: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/0).
+- Decided: nothing.
+- Queue: 0244.
