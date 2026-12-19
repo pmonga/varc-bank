@@ -2104,3 +2104,12 @@ One short entry for each round, newest last.
 - Decided: nothing new. Round 198's steps ruling now listed in `for-owner.md` under "Decided for you" and told to the agent in 0246.
 - Sent: 0246 (blind 30 of the p4-2 draft sheet; as 0240).
 - Queue: 0246.
+
+## Round 200 — Sat 19 Dec 2026, 10:25–10:36 IST
+
+- New: report 0246; merge `d9f709d7`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0247 (blind 31 of the p4-2 draft sheet + readers 30-31; copy of 0241).
+- **Merge reviewed: `d9f709d7` (0246). Sound.** Only blind-30, compare-30 + BANK_STATUS 1 line; blind commit alone first. 4 agree, 0 differ, 1 not sure (made-2025-s2-q20-2), by my code. No made, code, test, package, protected or past_papers change; no secret. 8-word check by my code: 0.
+- Ran on d9f709d7: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
+- My read of q20-2: the doubt is real (choice 1 restates a sentence inside the example's paragraph). It cannot validate; made again after 0247, by the round-105 rule. Nothing new decided.
+- Queue: 0247.

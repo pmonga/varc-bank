@@ -1,6 +1,23 @@
 # The supervisor's state
 
-**Written:** Sat 19 Dec 2026, 10:20 IST, round 199.
+**Written:** Sat 19 Dec 2026, 10:35 IST, round 200.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `d9f709d7` (0246 merge). Report 0246 read whole. **Sound.**
+  - Diff `f34a3601..d9f709d7`: only blind-30, compare-30 + BANK_STATUS 1 line; blind commit `22dce4e3` alone first. No code, test, package, protected, made or past_papers change; no secret.
+  - compare-30 by my code: 4 agree, 0 differ, 1 not sure (made-2025-s2-q20-2). 8-word check (my `r200/ng.py`, against p4-2 texts, its questions, past read files): 0 in blind-30, compare-30.
+  - Ran (main d9f709d7): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/1).
+  - **q20-2's doubt is real (my read):** choice 1 restates the "Moreover" sentence, which sits inside the example paragraph; with "among other things" a careful reader can pick it. The watch of round 198 came true. q20-2 cannot validate (one reading not sure). By the round-105 rule (a question a blind reader is not sure of is made again) and the q23-2 precedent (0151 → 0155/0156), it is made again after 0247.
+- **Sent this round:** 0247, blind 31 + readers-30-31 (copy of 0241; stop if 0246 not on main; text fixed since `f85993e9` save 0245; live p4-1 + q18-1..q21-1 barred). Nothing primed about q20-2.
+- **Queue:** 0247 (waiting).
+- **On 0247:** only blind-31, compare-31, readers-30-31 + BANK_STATUS 1 line; blind commit alone first. Check whether 31 is sure on q18-2, q19-2, q21-2.
+- **Next, one note at a time:** 0248 q20-2 made again as q20-3 (choice 1 replaced by a wrong choice plainly outside the example, or the stem bound to the four riders; passage kept; pointing back), 0249 its facts if the note needs it, then two blind readings of q20-3. If 31 is sure and agrees on q18-2, q19-2, q21-2: validate set p4-2 with those three once q20-3 stands, take out p4-1 (as 0242). If 31 differs or is not sure on another: that one is made again too; if readers part twice, drop it (entry 15). Then the same cycle for s3 p3 (loosen brief first). Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 199 (the top of state then)
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
 - **Head of `main` last reviewed:** `f34a3601` (0245 merge). Report 0245 read whole. **Sound.**
@@ -14,7 +31,7 @@
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
 
-## Earlier rounds
+
 
 ### Round 198 (the top of state then)
 **Written:** Sat 19 Dec 2026, 10:20 IST, round 198.
