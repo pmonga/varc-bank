@@ -58,5 +58,103 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-19",
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0239",
+    "on": "2026-12-19",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "An ordinary laundry that washes on its premises is a hot, noisy room of washing machines, tumble driers and a press.",
+        "mark": "true",
+        "why": "A plain account of a laundry that washes on site: the machines, the driers' heat and a steam press are its usual kit; the town is made up, the trade is not.",
+        "done": "kept"
+      },
+      {
+        "claim": "A shop can take clothes in over the counter, send them to a central works to be washed, and hand them back a day or two later.",
+        "mark": "true",
+        "why": "Receiving shops that send work out to a central plant are a long-standing practice of laundries and dry cleaners.",
+        "done": "kept"
+      },
+      {
+        "claim": "A laundry's machines are the costliest things it owns.",
+        "mark": "true",
+        "why": "Commercial washers, driers and presses are a laundry's chief outlay of capital; its premises are most often rented, not owned.",
+        "done": "kept"
+      },
+      {
+        "claim": "In a small shop, a full set of laundry machines can take up most of the floor, as much as two thirds of it.",
+        "mark": "true",
+        "why": "Said as a 'can', of a small shop: washers, driers and a press need floor and room around them, and fill most of a small unit.",
+        "done": "kept"
+      },
+      {
+        "claim": "Where shop floor is scarce and rents are high, a trade may give up kit that eats floor, to use the room for other work.",
+        "mark": "true",
+        "why": "The writer's account of the motive, given as such; space costs money, and freeing it for selling is a common reason to send work out.",
+        "done": "kept"
+      },
+      {
+        "claim": "Laundry machines sold second hand fetch only a fraction of what they cost new.",
+        "mark": "true",
+        "why": "Used commercial equipment sells well below its new price; the loss on resale is ordinary.",
+        "done": "kept"
+      },
+      {
+        "claim": "A shop with no washing machines or driers no longer runs hot, and so is easier to keep open long hours.",
+        "mark": "true",
+        "why": "The heat of a laundry comes from its driers, presses and hot water; without them the room is cool. That this helps longer hours is the writer's fair account, given as such.",
+        "done": "kept"
+      },
+      {
+        "claim": "A shop that sends its washing out uses far less power than one that washes and dries on site.",
+        "mark": "true",
+        "why": "Washing, heating water and drying are the bulk of a laundry's power use; a counter shop uses little beside them.",
+        "done": "kept"
+      },
+      {
+        "claim": "A works washing for many shops at once can keep large machines full, which one small shop could not.",
+        "mark": "true",
+        "why": "Pooling the work of many shops so that big machines run full loads is the usual reason for a central plant.",
+        "done": "kept"
+      },
+      {
+        "claim": "Running driers means cleaning their lint filters, a chore of the day for a laundry.",
+        "mark": "true",
+        "why": "Tumble driers gather lint in a filter that must be cleared often; in a busy laundry that is daily work.",
+        "done": "kept"
+      },
+      {
+        "claim": "Many people fear that washing from many shops put through the same machines will get mixed up and items be lost.",
+        "mark": "true",
+        "why": "Given as the doubters' fear, not as fact; mixing many customers' washing is a real risk that laundries guard against.",
+        "done": "kept"
+      },
+      {
+        "claim": "Socks go missing in the wash now and then.",
+        "mark": "true",
+        "why": "A light joke on a common experience, given as such; single socks do go astray in washing.",
+        "done": "kept"
+      },
+      {
+        "claim": "A mark sewn or fixed on each garment lets a shared works sort mixed washing back to the shop or owner it came from.",
+        "mark": "true",
+        "why": "Laundry marks and tags on each item are an old and common way of sorting pooled washing back to its owners; the coloured loop of the text is the made-up case's own form of it.",
+        "done": "kept"
+      },
+      {
+        "claim": "Lint gathering in a hot tumble drier can set a laundry on fire.",
+        "mark": "true",
+        "why": "Built-up lint in driers is a well-known cause of fires in laundries and homes; how often it happens in the made-up town is the case's own.",
+        "done": "kept"
+      },
+      {
+        "claim": "A shop with no driers cannot have a drier fire.",
+        "mark": "true",
+        "why": "It follows plainly: with no drier there is no lint in a hot drier to catch.",
+        "done": "kept"
+      }
+    ]
+  }
 }
