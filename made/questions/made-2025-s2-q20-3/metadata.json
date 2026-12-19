@@ -10,7 +10,7 @@
   },
   "made": "written by AI",
   "note": "0248",
-  "status": "validated",
+  "status": "active",
   "review": [
     {
       "by": "agent",
@@ -23,9 +23,15 @@
       "note": "0251",
       "what": "validated: fact list holds no doubted claim; blinds 32,33 agree and sure; the supervisor's read",
       "on": "2026-12-19"
+    },
+    {
+      "by": "owner",
+      "note": "0143",
+      "what": "active: the owner's word, 18 Dec 2026, 1:22 pm: only our sets are shown",
+      "on": "2026-12-19"
     }
   ],
-  "version": 2,
+  "version": 3,
   "created": "2026-12-19",
   "updated": "2026-12-19"
 }
