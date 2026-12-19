@@ -2314,3 +2314,15 @@ One short entry for each round, newest last.
 - Ran on 9feb476e: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (47/0/1).
 - Agent asked whether the 2024 slot 3 briefs' step counts should be mended: no. Already decided 10:20 today (steps follow the parent's count; brief step lines only guide). Nothing new decided.
 - Queue: 0268.
+
+## Round 222 — Sat 19 Dec 2026, 14:33–14:37 IST
+
+- New: report 0268; merge `e7130eb5`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0269 (blind session 38 of the draft sheet, set `made-2024-s3-p4-1`; copy of 0264, checked by diff; base `e7130eb5`).
+- **Merge reviewed: `e7130eb5` (0268). Sound.** Only the set's passage.json (`facts` alone, by code) + BANK_STATUS 1 line (counts only). No code, test, package, protected, checks or past_papers change; no secret.
+- Read all 12 claims: agree with every mark; every choice claim rightly left off under rule 5.
+- 8-word check (`r222/ng.py`): 0.
+- Ran on e7130eb5: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (47/0/1).
+- Agent's point 7 (the set's run of moves reads close to its parent's public argument): answered by the ruling of 18 Dec 21:17 (archives set): a brief carries the parent's moves by design; made-up case, no real story retold; kept by the test in use (likeness 0.183, 0 shared 5-word runs). Nothing new decided.
+- Agent's slip: printed the start of 3 BANK_STATUS lines (counts only). Harmless.
+- Queue: 0269.
