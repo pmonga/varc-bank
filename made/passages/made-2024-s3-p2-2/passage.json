@@ -1,5 +1,5 @@
 {
-  "id": "made-2024-s3-p2-1",
+  "id": "made-2024-s3-p2-2",
   "family": "2024-s3-p2",
   "source": "our own writing",
   "text": "Morrow Buildings, a block of workshops in the town of Coldbrook, is made up, like the town and every name here. In its cellars lives a coterie: the Cellar Five, the tenants of longest standing, who have kept those cellars for twenty years as their private larder. Now that the House Board means to cut the front cellars into forty storerooms to let, the Five have found a cause worthy of them: \"not one wall cut until it is shown there is no strongroom.\" The strongroom is a chamber that Silas Morrow, who built the block, is said to have bricked up somewhere below. Proving it absent means opening every wall, at a price the Five call prudence. That is lavish care for a phantom.\nConsider the evidence for this chamber. There is none. No plan of the building shows it; no deed mentions it. Two builders have tapped every wall of the front cellars for a hollow note and heard none. I grant that a room might yet hide behind some stretch of brick no hammer reached. But a guess is a guess, and the Five would have us spend real money guarding one. Wherever it is, it is not under the pump room, which stands on one slab of concrete poured with the foundations; no chamber could be sunk there.\nNext, the neighbours. Harl Yard, which shares our north wall, is cutting its own cellars into storerooms this spring, and no rule of our Board binds it; if the chamber lies along that wall, Harl Yard's saws will find it first. Nor will the rule hold at home. In 2019 Ned Varley, one of the Five, knocked a doorway through a cellar wall to join his two bays; his four fellows said nothing. Last winter a young firm of sign makers knocked just such a doorway between its own bays, and the whole building rose in uproar. Varley's doorway is no model; it warns us what any rule will be worth.\nLast, the deed the Five dread has been done before. In 1998 the heating firm cut a dozen holes through the walls of the back cellars, under the yard, for its pipes. It took no care, I grant, and nothing came of it: no hidden door, no complaint. The builder's price for opening every wall, as the Five ask, is more than the Board collects in rent in nine years. That would not strain the Board's accounts; it would ruin them, while the roof the storerooms are meant to mend went on leaking.\nSo here is a compromise, which the Five will call surrender and the rest of us sense. Split the front cellars by use: the half nearer the street left as it is, for tenants' own goods; the half nearer the yard cut into storerooms. Agnes Fell, of the Board's bulletin, called the strongroom \"a room that appears [...] whenever someone wishes to say no.\" A building is not a reliquary; it must pay its keep or fall about our ears. Shall forty workshops sit under a leaking roof so that five tenants may keep their larder, and a phantom its room?",
@@ -48,83 +48,15 @@
   ],
   "tone": "scornful and combative toward the old tenants, closing on a grand appeal and a question put for effect",
   "questions": [
-    "made-2024-s3-q09-1",
-    "made-2024-s3-q10-1",
-    "made-2024-s3-q11-1",
-    "made-2024-s3-q12-1"
+    "made-2024-s3-q09-2",
+    "made-2024-s3-q10-2",
+    "made-2024-s3-q11-2",
+    "made-2024-s3-q12-2"
   ],
   "made": "written by AI",
-  "note": "0260",
+  "note": "0262",
   "status": "draft",
   "version": 1,
   "created": "2026-12-19",
-  "updated": "2026-12-19",
-  "facts": {
-    "checked_by": "fresh session",
-    "note": "0261",
-    "on": "2026-12-19",
-    "made_up": true,
-    "claims": [
-      {
-        "claim": "Builders may tap a wall and listen for a hollow sound to find a space hidden behind it.",
-        "mark": "true",
-        "why": "Sounding a wall for a hollow is an old and common way to find a void; the text itself grants it can miss one.",
-        "done": "kept"
-      },
-      {
-        "claim": "Where a floor is one slab of concrete poured with the foundations, no room can be dug out under it later without breaking the slab.",
-        "mark": "true",
-        "why": "A solid slab cast with the footings leaves nothing to dig into from above without cutting it; the writer's wider inference about the made-up building is its own argument, not listed.",
-        "done": "kept"
-      },
-      {
-        "claim": "The rules a body makes for its own building do not bind the owners of the building next door.",
-        "mark": "true",
-        "why": "A board's rules reach only what it governs; a neighbouring property is under its own owner and the general law.",
-        "done": "kept"
-      },
-      {
-        "claim": "A firm laying heating pipes may cut holes through a building's walls to carry them.",
-        "mark": "true",
-        "why": "Pipe runs are commonly taken through walls by cutting or boring holes for them.",
-        "done": "kept"
-      },
-      {
-        "claim": "A rule kept loosely for some and strictly for others is not one that can be relied on to hold.",
-        "mark": "true",
-        "why": "The writer's view, drawn from the made-up doorways; that a rule applied unevenly loses its force is a fair and common judgment.",
-        "done": "kept"
-      },
-      {
-        "claim": "A single cost larger than many years of a body's income would ruin a body that lives on that income.",
-        "mark": "true",
-        "why": "Plain arithmetic of accounts; the nine years and the Board are made up.",
-        "done": "kept"
-      },
-      {
-        "claim": "Letting space for rent brings in money that can pay for repairs such as a leaking roof.",
-        "mark": "true",
-        "why": "Rent is the usual way a building pays for its upkeep.",
-        "done": "kept"
-      },
-      {
-        "claim": "A building that earns nothing towards its upkeep falls into disrepair.",
-        "mark": "true",
-        "why": "The writer's view, put as a figure; that buildings decay without money spent on their upkeep is plainly so.",
-        "done": "kept"
-      },
-      {
-        "claim": "A reliquary is a vessel for keeping holy relics, kept for reverence and not for use.",
-        "mark": "true",
-        "why": "The word's meaning; a reliquary is a casket or shrine that holds relics.",
-        "done": "kept"
-      },
-      {
-        "claim": "Everywhere in the world, newcomers to a building are judged more harshly than those long settled in it.",
-        "mark": "not sure",
-        "why": "A choice of the fourth question states it as a fact of the world; favour to one's own group is well known, but a rule holding in every building the world over is more than I would stake the bank's name on. It is wrong in the question because the text does not say it, not because it is false, so note 0119's rule does not take it off the list. A choice is never mended by a fact change, so the text is left and the set is to be made again.",
-        "done": "make again"
-      }
-    ]
-  }
+  "updated": "2026-12-19"
 }

@@ -1,5 +1,5 @@
 {
-  "answer": "4",
+  "answer": "1",
   "ways": [
     {
       "name": "Read what each circle did",
@@ -20,15 +20,15 @@
   ],
   "wrong": [
     {
-      "choice": "1",
-      "why_wrong": "the text sets one circle beside another in one building; it says nothing of a bias held everywhere"
-    },
-    {
       "choice": "2",
-      "why_wrong": "the text calls the two doorways alike and never weighs the harm of either"
+      "why_wrong": "the text sets one pair of doorways side by side; it says nothing of how any later cut will be met, let alone always or never"
     },
     {
       "choice": "3",
+      "why_wrong": "the text calls the two doorways alike and never weighs the harm of either"
+    },
+    {
+      "choice": "4",
       "why_wrong": "the writer says Varley's doorway is no model but a warning of what any rule will be worth"
     }
   ],

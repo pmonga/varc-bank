@@ -16,18 +16,18 @@
   "traps": [
     {
       "choice": "1",
-      "why_tempting": "the earlier holes were cut under the yard, not in the front cellars at stake, so they may seem not to count",
-      "parent_choice": "4",
-      "fault": "true but not what is asked"
-    },
-    {
-      "choice": "2",
       "why_tempting": "it can read as a side remark on the neighbours rather than as a reason",
       "parent_choice": "2",
       "fault": "true but not what is asked"
     },
     {
-      "choice": "4",
+      "choice": "2",
+      "why_tempting": "the earlier holes were cut under the yard, not in the front cellars at stake, so they may seem not to count",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
       "why_tempting": "the text grants that the room might still hide behind some wall, so it may seem to give no such ground",
       "parent_choice": "1",
       "fault": "true but not what is asked"
@@ -37,7 +37,7 @@
     "steps": 3,
     "reading_needed": "three paragraphs",
     "best_wrong": {
-      "choice": "1",
+      "choice": "2",
       "closeness": "near: the earlier holes were in another part of the cellars, but the text gives them as a ground all the same"
     }
   }

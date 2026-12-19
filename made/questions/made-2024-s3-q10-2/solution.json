@@ -1,5 +1,5 @@
 {
-  "answer": "3",
+  "answer": "4",
   "ways": [
     {
       "name": "Tick off the grounds the text gives",
@@ -21,14 +21,14 @@
   "wrong": [
     {
       "choice": "1",
-      "why_wrong": "the fourth paragraph gives the heating firm's holes in the back cellars as a deed done before with nothing coming of it"
-    },
-    {
-      "choice": "2",
       "why_wrong": "the third paragraph says Harl Yard is cutting its cellars and no rule of the Board binds it, as one more ground"
     },
     {
-      "choice": "4",
+      "choice": "2",
+      "why_wrong": "the fourth paragraph gives the heating firm's holes in the back cellars as a deed done before with nothing coming of it"
+    },
+    {
+      "choice": "3",
       "why_wrong": "the second paragraph finds no evidence of the chamber, grants it might yet hide, and calls it a guess not worth the money"
     }
   ],

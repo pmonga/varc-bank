@@ -1,5 +1,5 @@
 {
-  "answer": "4",
+  "answer": "1",
   "ways": [
     {
       "name": "Find the view the whole run argues against",
@@ -20,16 +20,16 @@
   ],
   "wrong": [
     {
-      "choice": "1",
-      "why_wrong": "the writer grants in the fourth paragraph that the heating firm took no care"
-    },
-    {
       "choice": "2",
-      "why_wrong": "the fourth paragraph says the builder's price would not strain the Board's accounts but ruin them"
+      "why_wrong": "the writer offers this very split as the compromise in the last paragraph"
     },
     {
       "choice": "3",
-      "why_wrong": "the writer offers this very split as the compromise in the last paragraph"
+      "why_wrong": "the writer grants in the fourth paragraph that the heating firm took no care"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the fourth paragraph says the builder's price would not strain the Board's accounts but ruin them"
     }
   ],
   "check": "the rule in the chosen choice is the one quoted from the Five in the first paragraph, which every later paragraph argues against; each other choice is said or offered by the writer",
