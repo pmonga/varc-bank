@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 16:40 IST. The learning note of `S-place-sentence` is written, draft (0277). Sound.** All checks pass (502 tests) on `main` `2cdb99d4`.
+  - Three examples and a try, each a gap question on a made-up everyday subject; the grade climbs. I answered all four myself first: 4 of 4 agree with the note.
+  - Six usual mistakes, drawn from all 27 past questions of this skill. Counts checked by code.
+  - The notes' check got the mend I decided at 16:15 (a gap question's labels all tie, so the item is not counted), test first. Nothing else changed in code.
+  - No run of 8 words from any past paper in it, by my code.
+  - **Sent:** 0278, its blind reading. If it agrees and is sure, the note is validated; then the note of `S-odd-sentence`, with my proposal on how a note holds a typed answer.
+
 - **19 Dec 2026, 16:15 IST. CAT 2024 is done: its six made questions of slot 3 that stand alone are live (0276). Sound.** All checks pass (500 tests) on `main` `8df0bedd`.
   - 54 made units live, 0 draft. Waiting on a person: the parents on the list for a person (slot 3: 4).
   - **The count, by code, of what is live:** 16 reading sets (64 questions) and 38 questions that stand alone.

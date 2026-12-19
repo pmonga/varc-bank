@@ -2413,3 +2413,13 @@ One short entry for each round, newest last.
 - **Decided, the owner's to overrule:** check-made's rule of note 0138 (all choices equal length: item not counted) carried into check-notes point 9, test first.
 - Sent: 0277 (learning note of S-place-sentence, draft, with that mend; mistakes from all 27 first-way records, my count).
 - Queue: 0277.
+
+## Round 231 — Sat 19 Dec 2026, 16:36–16:40 IST
+
+- New: report 0277; merge `2cdb99d4`. Agent idle. No new owner entry (newest is 16).
+- **Merge reviewed: `8df0bedd..2cdb99d4` (0277). Sound.** Only check-notes.ts (point 9: all-equal counts not counted, part tie counts), its test (2 added, failing first), the new note S-place-sentence (draft), BANK_STATUS 1 line. No protected, package, past_papers or made change; no secret.
+- Read the note whole; answered the 4 items first: 4 of 4 agree. Mistake counts by code match. 8-word: 0 vs past papers; vs made only gap labels and a fault name.
+- Ran on 2cdb99d4 (logs `~/scratch-varc/r231`): types 0; tests 502; check-made, check-notes, check.ts, check-copy, lists --check 0; made-active --dry 54/0/0.
+- Decided: nothing new.
+- Sent: 0278 (blind reading of the S-place-sentence note; copy of 0161).
+- Queue: 0278.

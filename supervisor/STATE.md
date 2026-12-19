@@ -1,5 +1,26 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 16:40 IST, round 231.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `2cdb99d4` (0277 merge). Report 0277 read whole. **Sound.**
+  - Diff `8df0bedd..2cdb99d4`: only `scripts/bank/check-notes.ts` (point 9 only: all-equal word counts not counted, part tie still counts), `tests/check-notes.test.ts` (2 tests added, none removed; failing test first, `605cdfe9`), `study/notes/S-place-sentence.json` (new, draft), BANK_STATUS 1 line. No protected, package, past_papers or made change; no secret.
+  - Read the note whole. My answers first: ex1 gap 3, ex2 gap 1, ex3 gap 3, try gap 2: 4 of 4 agree. Grade climbs; ex3 and try not settled by a pointing word alone (try turns on "So" losing its reason at gap 3). Wrong-gap faults fit. Mistakes: 6 items, id counts by code 18/16/17/9/11/1 = seen_in. Small: "misread question" shown_in "example 1" (no such trap there; check allows it). Not worth a mend.
+  - 8-word check: vs past_papers/read 0; vs made/ only gap labels and a fault name (6 grams).
+  - Ran (logs `~/scratch-varc/r231`): types 0; tests 502; check-made, check-notes, check.ts, check-copy, lists --check 0; made-active --dry 54/0/0.
+  - My note 0277 named `check-records --paper 2025-slot1`; the tool takes `2025-1`. My slip; use `2025-1` in later notes.
+- **Sent this round:** 0278, blind reading of the S-place-sentence note (copy of 0161; 44 items compared before; twelve notes).
+- **Queue:** 0278 (waiting).
+- **On 0278:** blind file committed alone first; compare 48 items, 44 before unchanged save note line; diff only blind file, compare.json, note status, BANK_STATUS. If 4/4 agree and sure: validated. Else the item is made again in a later note.
+- **Next after 0278:** note of S-odd-sentence. Odd-one and order are typed answers; check-notes holds only four-choice items. Propose (planning chat's to decide, entry 6 cheap-to-undo way): a note item with a typed answer, needs a check-notes change, test first. Or teach S-sentence-links first (four-choice items fit) to keep the agent busy while that is asked. Then S-order-sentences; then back by year (2023), making for assumption first.
+- **CAT 2024 is done** (4 parents of slot 3 on the person list wait). CAT 2025 done earlier. Entry 13/16 items done (log line 2219). Fable trial waits on the planning chat.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 230 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 16:20 IST, round 230.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -14,7 +35,6 @@
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
 
-## Earlier rounds
 
 ### Round 229 (the top of state then)
 
