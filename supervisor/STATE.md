@@ -1,6 +1,21 @@
 # The supervisor's state
 
-**Written:** Sat 19 Dec 2026, 11:06 IST, round 204.
+**Written:** Sat 19 Dec 2026, 11:19 IST, round 205.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `6cf0a265` (0251 merge). Report 0251 read whole. **Sound.**
+  - Diff `dbafaa23..6cf0a265`: p4-2 passage + q18-2, q19-2, q20-3, q21-2 metadata (status active, version, 2 review entries each), 17 files of p4-1 + q18-1..q21-1 removed, BANK_STATUS 1 line. No code, test, package, protected, brief, checks or past_papers change; no secret.
+  - Ran (main 6cf0a265): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/0).
+- **Sent this round:** 0252, brief of 2025-s3-p3 loosened (copy of 0243; setting is public life, so the rule-9 search and the three-worlds test bar public life: state, government, council, law, office). Live set made-2025-s3-p3-1 (city council / street names, cast one for one) stays live.
+- **Queue:** 0252 (waiting).
+- **On 0252:** only `made/briefs/2025-s3-p3.json` + BANK_STATUS 1 line. Read the brief whole: no cast (ruling body, group under it, draft rule, older rule), kind_of_writing <= 20 words, no "history"; rule-4 fields same (my own compare); traps' parent_choice/fault same; three worlds outside public life.
+- **Next, one note at a time:** remake of 2025-s3-p3 from the loosened brief (copy of 0244: new set made-2025-s3-p3-2 + q17-2..q20-2 as draft, another walk of life than parent and live set, not public life; live p3-1 stays), its fact list (0245), blinds 2 (0246, 0247 with readers), validate + take out p3-1 (0251). Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 204 (the top of state then)
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
 - **Head of `main` last reviewed:** `dbafaa23` (0250 merge). Report 0250 read whole. **Sound.**
@@ -14,7 +29,6 @@
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
 
-## Earlier rounds
 
 ### Round 203 (the top of state then)
 

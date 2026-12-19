@@ -2149,3 +2149,12 @@ One short entry for each round, newest last.
 - Ran on dbafaa23: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
 - Decided: nothing new.
 - Queue: 0251.
+
+## Round 205 — Sat 19 Dec 2026, 11:16–11:19 IST
+
+- New: report 0251; merge `6cf0a265`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0252 (brief of 2025-s3-p3 loosened to moves, not cast; copy of 0243; the bar is public life: no state, government, council, law or office in the brief or the three worlds).
+- **Merge reviewed: `6cf0a265` (0251). Sound.** Only the 5 units of set p4-2 (status active, version, review entries), the 17 files of p4-1 + q18-1..q21-1 removed, BANK_STATUS 1 line. No code, test, package, protected, brief, checks or past_papers change; no secret.
+- Ran on 6cf0a265: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/0).
+- Decided: nothing new.
+- Queue: 0252.
