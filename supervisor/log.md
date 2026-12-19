@@ -2453,3 +2453,13 @@ One short entry for each round, newest last.
 - Ran on 177781ee (logs `~/scratch-varc/r234`): types 0; tests 502; check-notes, check-made, check.ts, check-copy, lists --check 0.
 - Decided: nothing new (0281 uses the 16:47 decision).
 - Queue: 0281.
+
+## Round 235 — Sat 19 Dec 2026, 17:22–17:24 IST
+
+- New: report 0281; merge `3593b744`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0282 (blind reading of the S-order-sentences note; copy of 0280, rule 4 steps for opener and order items).
+- **Merge reviewed: `177781ee..3593b744` (0281). Sound.** Only the new note S-order-sentences (draft) + BANK_STATUS 1 line. No code, test, protected, package, past_papers or made change; no secret.
+- Answered the 4 items first: 4 of 4 agree. One order only in each set. Mistakes by code: 63 ids, every second = the note's 32, counts = seen_in. 8-word: 0 vs past papers, 0 vs made, 0 vs other notes' passages and choices.
+- Ran on 3593b744 (logs `~/scratch-varc/r235`): types 0; tests 502; check-notes, check-made, check.ts, check-copy, lists --check 0.
+- Decided: nothing new.
+- Queue: 0282.

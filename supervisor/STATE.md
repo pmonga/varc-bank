@@ -1,5 +1,26 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 17:24 IST, round 235.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `3593b744` (0281 merge). Report 0281 read whole. **Sound.**
+  - Diff `177781ee..3593b744`: only `study/notes/S-order-sentences.json` (new, draft) + BANK_STATUS 1 line. No code, test, protected, package, past_papers or made change; no secret; no answer in commit messages.
+  - Answered the 4 items myself first, from the blind sheet: ex1 2, ex2 4, ex3 1, try 3: 4 of 4 agree with the note. Read each choice through: one order only in each set. Grade climbs (opener; rest after a given opener; whole order twice). Pointing-word-only joins: ex3 none, try one. Faults fit.
+  - Mistakes by code (`r235`): 63 first-way ids, every second = 32, same list as the note; each item's ids count = seen_in, all inside the 32.
+  - 8-word (`r235/ng.py`): 0 vs past_papers/read, 0 vs made/; passages+choices 0 vs other notes.
+  - Ran (logs `~/scratch-varc/r235`): types 0; tests 502; check-notes, check-made, check.ts, check-copy, lists --check 0.
+- **Sent this round:** 0282, blind reading of the S-order-sentences note (copy of 0280 by sed, checked by diff; rule 4 steps rewritten for opener and order items; 14 notes, 52 items before).
+- **Queue:** 0282 (waiting).
+- **On 0282:** blind file committed alone first; compare 56 items, 52 before unchanged save note line; diff only blind file, compare.json, note status, BANK_STATUS. If 4/4 agree and sure: validated. Else the item is made again in a later note.
+- **Next after 0282:** S-odd-sentence (five choices "Sentence 1".."Sentence 5"; check-notes rule 4 allows five for that skill only, test first). Decided, owner's to overrule (for-owner 16:47). Agent's 0279 point: ex3/try framing ("which two side by side") may want a look once the order/odd shape is ruled. Then back by year (2023), making for assumption first.
+- **CAT 2024 is done** (4 parents of slot 3 on the person list wait). CAT 2025 done earlier. Entry 13/16 items done (log line 2219). Fable trial waits on the planning chat.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed this round; still watched.
+
+## Earlier rounds
+
+### Round 234 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 17:13 IST, round 234.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -15,8 +36,6 @@
 - **CAT 2024 is done** (4 parents of slot 3 on the person list wait). CAT 2025 done earlier. Entry 13/16 items done (log line 2219). Fable trial waits on the planning chat.
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed this round; still watched.
-
-## Earlier rounds
 
 ### Round 233 (the top of state then)
 
