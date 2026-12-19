@@ -1,5 +1,21 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 06:37 IST, round 180.
+
+- **Owner entry 16 (19 Dec, 6:33 am) taken in: the 15-minute rule is withdrawn.** Send the next note as soon as a report is read. One note at a time, never more than one waiting: stays. Two blind readings a unit, no more: stays.
+- **Order (entry 16):** the units in hand (0227); the remake of 2025-s1-p3 from the loosened brief (copy of 0221; old p3-2 live until the new is validated); the Fable trial (entry 15); the other live sets whose cast stands one for one with the parent (2025 s2 p1, s2 p4, s3 p3): loosen, remake; then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **If a limit stops a note or a round:** write the time under Urgent in `for-owner.md` (entry 16).
+- **Head of `main` last reviewed:** `fd63d222` (0226 merge), unchanged since round 179. Nothing new to review.
+- **Sent this round:** 0227 (validate + active the 10 draft units both blinds sure and agree; take out old `made-2025-s2-q24-1`), as drafted in round 179, unchanged.
+- **Queue:** 0227 (waiting; agent idle since 03:36 IST). Nothing else may wait.
+- **On 0227:** expect 46 active, 0 validated, 0 draft; only the 10 units' passage/metadata.json, q24-1 removed (git rm, own commit), BANK_STATUS 1 line. Review entry by "supervisor", note "0227". If a unit fails check-made it stays draft: then a fact-list note. Check no file still names old q24-1 except earlier `checks/made/` records.
+- **Next note, on 0227's report:** remake of 2025-s1-p3 from the loosened brief (copy of 0221 with ids changed: old set `made-2025-s1-p3-2` stays live; new set made draft beside it). Check 0221's text in `mail/to-agent/` and adapt.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+### Round 179 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 03:40 IST, round 179.
 
 - **Owner entry 15 binds the pace** (as round 178 below): two blind readings a unit, no more; one note at a time; next note **no sooner than 15 min after the last report's `finished`**; never more than one waiting; CAT 2024 a slot a batch, then learning notes for skills with none, then back by year; Fable trial one note, not yet sent.

@@ -1923,3 +1923,11 @@ One short entry for each round, newest last.
 - Decided: nothing.
 - Sent: nothing (entry 15: 0226's report finished 03:36 IST; next note no sooner than 03:52). 0227 (validate the 10 draft units, take out old q24-1) drafted in `~/scratch-varc/round179/`, to send next round.
 - Queue: empty.
+
+## Round 180 — Sat 19 Dec 2026, 06:36–06:37 IST
+
+- New: owner entry 16 (15-minute rule withdrawn; send on reading a report). No new report; agent idle since 03:36 IST. Main still `fd63d222`, reviewed in round 179.
+- Reviewed: nothing new to review. Ran nothing.
+- Decided: nothing.
+- Sent: 0227 (validate + active the 10 draft units both blinds sure and agree; take out old `made-2025-s2-q24-1`), as drafted in round 179.
+- Queue: 0227.
