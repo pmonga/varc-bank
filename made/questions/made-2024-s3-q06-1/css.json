@@ -1,0 +1,48 @@
+{
+  "asks": "which of five sentences does not belong in the paragraph the other four make",
+  "kind": "odd-one-out",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "four sentences: an imagined hire firm pegs a marquee's guy lines long before the guests, names that early work, pegs far more lines than needed and strips them, and may do so to keep the lines that bear load; the fifth gives the make of one single guy line"
+  },
+  "entry_point": "the opener's early pegging, and the closer's lines pulled up after such pains",
+  "ways": [
+    "The pitch over time"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "it turns to a question no manual answers, and can look like a drift from the account",
+      "parent_choice": "3",
+      "fault": "a closing line taken for one that stands alone"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it stops to define a trade word, doublers, and can seem to open a new topic",
+      "parent_choice": "5",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "its claim that the early work is vital to how the tent stands can read as a remark from outside the account",
+      "parent_choice": "2",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "choice": "5",
+      "why_tempting": "it is broad and plain beside the detailed lines on doublers and stripping, and can look loose",
+      "parent_choice": "4",
+      "fault": "a general opener taken for a stray"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "all five sentences",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "fair: its open question can look like a drift"
+    }
+  }
+}

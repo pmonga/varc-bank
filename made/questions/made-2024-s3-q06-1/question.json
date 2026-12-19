@@ -1,0 +1,29 @@
+{
+  "id": "made-2024-s3-q06-1",
+  "answer_form": "typed",
+  "text": "Five sentences are given below, numbered 1 to 5. Four of them, put in order, make one paragraph. Key in the number of the sentence that does not belong.\n1. No manual of the firm says why crews pull up lines they took pains to peg, but the likeliest reason is that this keeps the lines bearing real load and drops the slack.\n2. A single guy line in the firm's tents is braided cord with a loop at the canvas end, a slider that sets its tautness, and a steel peg.\n3. During the dry pitch, crews peg far more lines than a tent needs, adding doublers, their word for a line beside one that already holds, then strip many before opening.\n4. The firm calls pegging ahead of the guests the dry pitch, a tent made fast before anyone walks in, and crews count it vital to how well the tent later stands.\n5. At Brennock and Daw, an invented marquee-hire firm, guy lines are pegged days before any guest comes, so each tent can hold a crowd from its first hour.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "No manual of the firm says why crews pull up lines they took pains to peg, but the likeliest reason is that this keeps the lines bearing real load and drops the slack."
+    },
+    {
+      "number": 2,
+      "text": "A single guy line in the firm's tents is braided cord with a loop at the canvas end, a slider that sets its tautness, and a steel peg."
+    },
+    {
+      "number": 3,
+      "text": "During the dry pitch, crews peg far more lines than a tent needs, adding doublers, their word for a line beside one that already holds, then strip many before opening."
+    },
+    {
+      "number": 4,
+      "text": "The firm calls pegging ahead of the guests the dry pitch, a tent made fast before anyone walks in, and crews count it vital to how well the tent later stands."
+    },
+    {
+      "number": 5,
+      "text": "At Brennock and Daw, an invented marquee-hire firm, guy lines are pegged days before any guest comes, so each tent can hold a crowd from its first hour."
+    }
+  ],
+  "passage": null
+}
