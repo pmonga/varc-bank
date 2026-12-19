@@ -1985,3 +1985,12 @@ One short entry for each round, newest last.
 - Ran on 603929eb: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 files (46/0/0).
 - Decided, the owner's to overrule: the two trial passages are 2025-s1-p3 (newest brief, moves only) and 2025-s3-p2 (the hard abstract set the planning chat praised); the trial sets checked by the bank's own check on a copy of the repo, not in `made/`.
 - Queue: 0233.
+
+## Round 187 — Sat 19 Dec 2026, 08:07–08:10 IST
+
+- New: report 0233; merge `545ef2be`. Agent idle. No new owner entry (newest is 16).
+- **Merge reviewed: `545ef2be` (0233). Sound.** Only `trial/fable/` (40 files) + BANK_STATUS 1 line; made/ unchanged; pairs hold no ids or answers; key by code; makers 3.27 and 4.26 min, 64k and 72k tokens. No code, test, package, protected or past_papers change; no secret.
+- Ran on 545ef2be: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 files (46/0/0).
+- Noted: one run of the robots test "(a)" failed for the agent under load, not again; watched, no note yet.
+- Decided, the owner's to overrule: a trial set's text is never changed by its fact list; a doubted claim is "make again" and is reported, so the sets are judged as the maker left them.
+- Sent: 0234 (fact lists of the two trial sets). Queue: 0234.

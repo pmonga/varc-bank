@@ -1,5 +1,22 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 08:09 IST, round 187.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `545ef2be` (0233 merge). Report 0233 read whole. **Sound.**
+  - Diff `603929eb..545ef2be`: only `trial/fable/` (40 files: 2 sets of 17, 2 prompts, 2 pairs, key.json, makers.json) + BANK_STATUS 1 line. No made/, code, test, package, protected or past_papers change; no secret, no address.
+  - Pairs hold no ids, answers or kinds. key.json: in both pairs the Fable set is B (by code; 1 in 4 chance, not a fault). makers.json: s1-p3 3.27 min, 64,164 tokens; s3-p2 4.26 min, 72,406 tokens. Both makers first wrote ~600 words and cut to within a tenth.
+  - Ran (main 545ef2be): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0 (covers trial/); made-active --dry 0 (46 active, 0 validated, 0 draft).
+  - **Finding (small, not in a note yet):** the agent saw test "(a) robots.txt first, every run" (tests/pastpapers.test.ts:435, the key fetcher's) fail once, code 3 for 0, at load ~11; not again. Likely a timing flake of the local test server, not a manner change. Watch: if it fails again, a note to find the cause (mend, never loosen).
+- **Sent this round:** 0234, the fact lists of the two trial sets (as 0229, but no text change at all: a doubted claim is "make again"; checked by check-made --root on a scratch root with one set copied in; roots deleted before npm test). Pairs, key, prompts, makers.json and live sets barred.
+- **Queue:** 0234 (waiting).
+- **On 0234:** only the two trial `passage.json` files (`facts` only, no version change) + BANK_STATUS 1 line; no made/ change; each check-made --root 0.
+- **Next trial notes, one at a time:** blind reading 1 of the 8 trial items (made-blind --draft --root on a scratch root holding only the 2 trial sets as draft), sheet answers committed alone first, written into `trial/fable/checks/`; then blind reading 2 + readers; then for-owner: the pairs ready for the planning chat (pair files, then key.json last), with facts and readings. Then: the other live sets with a one-for-one cast (2025 s2 p1, s2 p4, s3 p3): loosen brief, remake; CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+### Round 186 (the top of state then)
 **Written:** Sat 19 Dec 2026, 07:47 IST, round 186.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -12,7 +29,7 @@
 - **Next trial notes, one at a time:** fact lists of the two trial sets (as 0229, on a scratch root, facts written into `trial/fable/`); blind A and B of the trial sheet (made-blind --draft --root on a scratch root holding only the 2 trial sets as draft: 8 items), compares and readers copied into `trial/fable/checks/`; then for-owner: the pairs ready for the planning chat. Then: the other live sets with a one-for-one cast (2025 s2 p1, s2 p4, s3 p3): loosen brief, remake; CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
 
-## Earlier rounds
+
 
 ### Round 185 (the top of state then)
 

@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 08:09 IST. The two Fable trial sets are made (0233).** All checks pass (500 tests) on `main` `545ef2be`.
+  - Each maker took about 3 to 4 minutes and 64,000 to 72,000 tokens. Both wrote too long at first and cut to length. Both sets pass the bank's own check.
+  - They sit apart in `trial/fable/`; nothing live changed. The two pairs (A and B) and the key are there; please open the key last.
+  - **Decided for you (overrule if you wish):** a trial set's text is not mended by its fact list; a doubted claim is only marked and reported, so each set is judged as its maker left it.
+  - **Sent:** 0234, the fact lists of the two sets. Then two blind readings, one note at a time; then the pairs come to you.
+
 - **19 Dec 2026, 07:47 IST. The Fable trial is sent (0233).** All checks pass (500 tests) on `main` `603929eb`. 46 made units live; none waiting.
   - The remade set of 2025 slot 1 passage 3 is live (both blind readings agree, both sure); its old set is taken out.
   - **Decided for you (overrule if you wish):** the two passages are 2025 slot 1 passage 3 (its brief is the newest, moves only) and 2025 slot 3 passage 2 (the hard set on comparing two fields).
