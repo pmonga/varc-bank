@@ -51,5 +51,121 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-19",
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0234",
+    "on": "2026-12-19",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "In water-bath cooking, food sealed in a bag is held, often for hours, in water kept at one set temperature.",
+        "mark": "true",
+        "why": "This is how sous-vide cooking works: a bagged food in water held at a fixed heat by a circulator, for times often running to hours.",
+        "done": "kept"
+      },
+      {
+        "claim": "Two doubts are often raised against the method: whether its food is really cooked, and whether it leaves room for the cook's skill.",
+        "mark": "true",
+        "why": "A claim of what people say, framed by the writer; both the 'not real cooking' jibe and the worry that it takes the skill out of cooking are common.",
+        "done": "kept"
+      },
+      {
+        "claim": "A popular, older idea holds that a meal carries the cook's affection to the one who eats it.",
+        "mark": "true",
+        "why": "A claim of what people believe; that cooking for someone is an act of love is a widely held and often voiced idea.",
+        "done": "kept"
+      },
+      {
+        "claim": "Cooking can be put as the deliberate change of raw food, by heat over time, into food ready to eat.",
+        "mark": "true",
+        "why": "A definition given in the made-up handbook's words but offered as a general account; it fits cooking by heat, which is the kind in question.",
+        "done": "kept"
+      },
+      {
+        "claim": "The method is run by thermometer and clock.",
+        "mark": "true",
+        "why": "Sous-vide is set by a temperature and a holding time; that is its whole control.",
+        "done": "kept"
+      },
+      {
+        "claim": "Raw food held in a bag at a steady heat is changed, that is cooked, as surely as by a flame.",
+        "mark": "true",
+        "why": "At the heats used, proteins set and tissues change as in any cooking; the food comes out cooked, if not browned.",
+        "done": "kept"
+      },
+      {
+        "claim": "A cook trained at the stove thinks in terms such as sear, simmer, resting and reducing.",
+        "mark": "true",
+        "why": "These are the common words of stove cooking.",
+        "done": "kept"
+      },
+      {
+        "claim": "Water-bath recipes are given in core temperatures, holding times and fine tolerances of about half a degree.",
+        "mark": "true",
+        "why": "Sous-vide recipes give a water temperature, often to a tenth or half of a degree, and a time; core temperature is the target they aim at.",
+        "done": "kept"
+      },
+      {
+        "claim": "To a newcomer, a water-bath recipe reads like the settings of a machine.",
+        "mark": "true",
+        "why": "The writer's view of how such recipes strike the unused reader; fair, since they are lists of numbers for a device.",
+        "done": "kept"
+      },
+      {
+        "claim": "The long holding time does the work that a stove cook's patience does.",
+        "mark": "true",
+        "why": "The writer's comparison, given as such; long, low cooking stands in for slow, patient cooking at the stove.",
+        "done": "kept"
+      },
+      {
+        "claim": "The water bath could be used to make old dishes such as a roast, a braise or poached fish more reliably.",
+        "mark": "true",
+        "why": "Sous-vide is widely used for roast-like meats finished with a sear, braise-like cuts held long, and gently poached fish, with even results.",
+        "done": "kept"
+      },
+      {
+        "claim": "Beef cooked in the bath can be pink from edge to edge, with scarcely a grey band under a seared crust.",
+        "mark": "true",
+        "why": "The best-known result of sous-vide steak: even doneness through, with only a thin grey layer from the final sear.",
+        "done": "kept"
+      },
+      {
+        "claim": "An egg held in the bath can have its yolk thickened to a custard that can be spooned.",
+        "mark": "true",
+        "why": "Eggs held near 63 to 65 degrees give a thick, custard-like yolk; it is a common sous-vide dish.",
+        "done": "kept"
+      },
+      {
+        "claim": "Such textures the stove gives rarely, if at all.",
+        "mark": "true",
+        "why": "Even edge-to-edge doneness and set custard yolks need a long hold at an exact low heat, which a stove gives poorly; 'rarely' leaves room for the cook who manages it.",
+        "done": "kept"
+      },
+      {
+        "claim": "With the bath, someone must still choose the cut, the heat and the time, taste, and judge the result.",
+        "mark": "true",
+        "why": "A device holds a temperature; it does not choose the food or the settings, or taste.",
+        "done": "kept"
+      },
+      {
+        "claim": "The bath takes away the need to watch over the pot and keep lifting lids.",
+        "mark": "true",
+        "why": "Sous-vide is largely left alone once set, and is forgiving of time; constant watching is not needed.",
+        "done": "kept"
+      },
+      {
+        "claim": "A cook freed from watching the pot has more attention for the rest of the work.",
+        "mark": "true",
+        "why": "The writer's reasoning, given as such; it is a fair and plain one.",
+        "done": "kept"
+      },
+      {
+        "claim": "The Latin phrase 'sui generis' means of its own kind, one of a kind.",
+        "mark": "true",
+        "why": "The standard meaning of the phrase in English use.",
+        "done": "kept"
+      }
+    ]
+  }
 }
