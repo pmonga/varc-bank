@@ -1,1 +1,1 @@
-2026-12-19T03:06:50Z  finished 0236-the-two-fable-trial-sets-answered-blind-a-second-time.md (exit 0); waiting for notes
+2026-12-19T03:15:01Z  working on 0237-the-brief-of-2025-s2-p1-loosened-to-moves-not-cast.md
