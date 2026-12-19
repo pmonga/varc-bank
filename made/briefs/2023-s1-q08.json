@@ -1,0 +1,56 @@
+{
+  "id": "2023-s1-q08",
+  "of": "question",
+  "note": "0285",
+  "status": "draft",
+  "kind_of_writing": "warns that an activity unsettles, steps up from a hard blow to a worse one, then readies the reader",
+  "kind": "place-sentence",
+  "sentences": 8,
+  "words": 174,
+  "joins": [
+    "an opener: the activity is often unsettling",
+    "a line on how: the values one has lived by may come to look small, wrong or worse",
+    "a line on the result: when beliefs once held true are made doubtful, new ones may be needed",
+    "a line joined by a word that marks a worse step: those who practise the activity urge each other to stay open and unhealed until a sound new answer comes; its image of a wound left open takes up a cut",
+    "a line joined by a word of going further: some such work even tears down a belief and puts nothing in its place",
+    "a line that the reader must be ready for this",
+    "a closer joined by a grant and a turn: the activity can clear up one's values and give reasons for them, but can also leave doubt hard to live with",
+    "the given sentence: names the shaking of one's deepest beliefs and way of life by the image of a cut, and says this alone is hard enough",
+    "the gaps: one after the line on how, one after the line on the result, one after the line on tearing down, one after the closer; the choices list them out of their order",
+    "how the right gap is found: by sense, not by a pointing word alone. The given sentence's hard enough calls for a next line that steps up to something worse, and only the line after the second gap opens with that step and carries the same image of a wound; its pointing word could also take up the line on how, before the first gap, so the pointer does not settle it"
+  ],
+  "skills": [
+    "S-place-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-signal-words",
+    "K-figurative-language"
+  ],
+  "steps": [
+    "The given sentence calls something a cut at one's beliefs and says it is hard enough.",
+    "Hard enough calls for a next line that says what is worse; the line after the second gap opens with a worse step and keeps the image of a wound left open.",
+    "Before the second gap, old beliefs are made doubtful and new ones may be needed: that is the cut.",
+    "So the sentence goes in the second gap: find the choice that names it."
+  ],
+  "form": "four choices, each naming a gap, listed out of their order",
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "right_answer": "the second gap: after the loss of held beliefs, which is the cut, and just before the line that steps up to something worse in the same image",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader sees values shaken just before and puts the cut there; but the need for new beliefs has not yet come, and the next line does not take up hard enough with a worse step",
+      "fault": "a gap chosen by a shared theme, not by a link"
+    },
+    {
+      "parent_choice": "2",
+      "trap": "the reader takes a line on hardship as a fit close for a paragraph on doubt; but at the end its hard enough leads to nothing worse",
+      "fault": "too late: after what should follow it"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader sees a belief torn down with nothing in its place and calls that the cut; but the worse step has already come, so the rising run is broken",
+      "fault": "too late: after what should follow it"
+    }
+  ]
+}

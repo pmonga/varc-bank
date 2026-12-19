@@ -1,0 +1,50 @@
+{
+  "id": "2023-s1-q06",
+  "of": "question",
+  "note": "0285",
+  "status": "draft",
+  "kind_of_writing": "grants a practice is old, then names the turn that changed it and what that turn made possible",
+  "kind": "summary",
+  "sentences": 5,
+  "words": 114,
+  "joins": [
+    "an opener that denies the practice is new",
+    "a line of old, general cases: the practice done slowly, in a small way, close at hand",
+    "a line joined by a turn in time: at one point the practice changed sharply, because a new means let it reach much farther",
+    "a line on what the new means allowed: doing it on a large scale at great range, and keeping hold in spite of the distance",
+    "a closer that says what the term now names: that later, far-reaching form, with its harms listed"
+  ],
+  "skills": [
+    "S-judge-summary",
+    "S-main-point"
+  ],
+  "knowledge": [
+    "K-summary-tests",
+    "K-choice-faults"
+  ],
+  "steps": [
+    "Find the text's run: the practice is old, but at one point a new means changed it, letting one set of actors do it at great range and keep hold far away.",
+    "Find the choice that keeps the turn, its cause and what it allowed.",
+    "Keep it."
+  ],
+  "form": "four choices, each a one-sentence summary",
+  "asks": "the summary that best keeps the essence of a short text",
+  "right_answer": "the only choice that keeps the turn, the new means that caused it, and the far-reaching hold it allowed, and adds nothing",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader sees a cause and its results and accepts; but it makes the new means cause the harm to others and the wide change within that one span, and drops the change from the older form",
+      "fault": "half right"
+    },
+    {
+      "parent_choice": "2",
+      "trap": "the reader sees the turn and its date and accepts; but it says the practice was first thought up then, where the text opens by saying it is old",
+      "fault": "twist or reversal"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader sees the surge and its cause and accepts; but it pins the practice on one actor, where the text names a wider group",
+      "fault": "outside the text"
+    }
+  ]
+}
