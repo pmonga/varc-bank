@@ -1,0 +1,39 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Sort each line by what it is about",
+      "steps": [
+        "Restate the stem: find the one line that tells neither how the dry shops changed nor what conditions they trade in.",
+        "Check each line for what it is about: the shops' streets, their machines, their washing, or something else.",
+        "Find the line about a harm that falls on laundries in general, a harm the dry shops have escaped, not about a change in the dry shops.",
+        "Choose that line."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "it tells the conditions the dry shops meet, scarce floor and high rents, which the second paragraph gives as the chief reason for the change"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "it tells of the very change, the machines given up; that they go for a fraction of their price is the cost of the change, not a different subject"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "it tells how the dry shops now work for good, sending their washing out each night, which is part of the change itself"
+    }
+  ],
+  "check": "the chosen line is about laundries in general and a fire, and the next sentence says the dry shops escape it; the other three lines are each about the dry shops' streets, their machines given up, or their washing sent out",
+  "sure": "sure",
+  "doubt": null
+}

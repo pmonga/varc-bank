@@ -1,0 +1,42 @@
+{
+  "asks": "why the loss the passage calls dead money cannot be avoided: the point its reason takes for granted",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "the machines are sold off at a loss; this cannot be avoided because the town trusts only a laundry it has watched at work; that holds only if a dry shop starts out washing on its premises, as the other laundries still do"
+  },
+  "entry_point": "the words 'dead money' and the sentence after 'It cannot be avoided'",
+  "ways": [
+    "Find what the reason takes for granted"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "the gains are in the passage and they balance the loss, so they seem to answer the question",
+      "parent_choice": "3",
+      "fault": "half right"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it is the passage's own main reason for shedding the machines, so it feels like the reason for the loss too",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it is the cause most readers would guess for buying machines first, but the passage never gives it",
+      "parent_choice": "2",
+      "fault": "outside the text"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: it is the passage's own reason for shedding the machines"
+    }
+  }
+}

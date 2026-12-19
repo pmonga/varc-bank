@@ -1,0 +1,38 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "Find what the reason takes for granted",
+      "steps": [
+        "Find the loss that looks like waste: the machines sold off for a fraction of their price, which traders call dead money.",
+        "Read the reason given next: the town hands its washing only to a laundry it has watched at work.",
+        "Match the choice that states what that reason needs but leaves unsaid: that a dry shop first works as an ordinary laundry, washing where it can be watched.",
+        "Choose it."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "the third paragraph does give these gains, but they make up for the loss; they do not say why the loss is forced"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "this is the text's chief reason for giving the machines up at all; it says why they go, not why buying them first, and losing the money, cannot be helped"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the passage says nothing of banks or of what a lender asks; the reason it gives is the town's trust, earned by washing in sight"
+    }
+  ],
+  "check": "if a dry shop did not begin by washing on its premises, the town's watching could not require machines, and the loss would not be forced; the chosen point is the link, and the passage never states it",
+  "sure": "sure",
+  "doubt": null
+}

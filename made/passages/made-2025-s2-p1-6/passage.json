@@ -1,0 +1,62 @@
+{
+  "id": "made-2025-s2-p1-6",
+  "family": "2025-s2-p1",
+  "source": "our own writing",
+  "text": "In Marrowick, a town made up for this essay, a laundry has always been a hot, loud room: a wall of washing machines, a row of tumble driers, a steam press hissing in the corner. Lately a stranger kind has spread along its shopping streets. The town calls it a dry shop, a fine name for a laundry that washes nothing. It takes your shirts over the counter and hands them back clean two days later. Each night a dry shop's bundles go out to a large works at the edge of town. It has given up the dearest things a laundry owns: its machines.\nWhy give them up? Chiefly for room. Floor on Marrowick's shopping streets is scarce, and rents are high. A full set of machines can swallow two thirds of a small shop. Yet the shedding is strangely done. Every dry shop sells off its machines, a year or two after buying them, for a fraction of their price. Traders call the lost sum dead money, and to an outsider it looks like plain waste. It cannot be avoided, though. Marrowick hands its washing only to a laundry it has watched at work, and that trust is not to be had any other way.\nWhat comes back is worth more. The floor the machines held becomes a long counter, a rail of finished work, a table where a torn hem is mended while the customer waits. The shop no longer swelters, so it can open early and close late; its power bill falls to almost nothing; and the works, washing for forty shops at once, keeps its great machines full, as no single shop could. An owner now spends the day with customers rather than with lint filters, and most owners call that the better bargain.\nNot everyone was charmed. Forty shops' shirts going into the same machines, the doubters said, must come back as forty shops' muddle, and a shop that had sold its machines would surely start losing things. The Traders' Board of Marrowick, an invented body, put this to the test. For a year it counted every item reported lost, both at the dry shops and at the laundries that still washed on the premises. The dry shops lost no more than the others; a sock went missing now and then from both, as socks will. \"Whether a laundry keeps its machines,\" the Board wrote, \"has nothing to do with whether it loses your washing.\"\nOne more habit of the dry shops puzzled the Board. Each sews a small loop of coloured cloth, in a colour all its own, inside the collar or waistband of everything it takes in. The Board's first guess was that the loop served as a kind of advertisement, a reminder of where to come back to. But when it asked a hundred customers, hardly one had ever noticed a loop, and none could name its colour. An old hand at the works, who asked not to be named, saw it more plainly: \"Forty shops' washing goes in together, and forty colours bring it out apart.\" Most winters, lint gathering in a hot drier sets some laundry in Marrowick alight. The dry shops, with no driers left to catch, sleep soundly.",
+  "paragraphs": [
+    "In Marrowick, a town made up for this essay, a laundry has always been a hot, loud room: a wall of washing machines, a row of tumble driers, a steam press hissing in the corner. Lately a stranger kind has spread along its shopping streets. The town calls it a dry shop, a fine name for a laundry that washes nothing. It takes your shirts over the counter and hands them back clean two days later. Each night a dry shop's bundles go out to a large works at the edge of town. It has given up the dearest things a laundry owns: its machines.",
+    "Why give them up? Chiefly for room. Floor on Marrowick's shopping streets is scarce, and rents are high. A full set of machines can swallow two thirds of a small shop. Yet the shedding is strangely done. Every dry shop sells off its machines, a year or two after buying them, for a fraction of their price. Traders call the lost sum dead money, and to an outsider it looks like plain waste. It cannot be avoided, though. Marrowick hands its washing only to a laundry it has watched at work, and that trust is not to be had any other way.",
+    "What comes back is worth more. The floor the machines held becomes a long counter, a rail of finished work, a table where a torn hem is mended while the customer waits. The shop no longer swelters, so it can open early and close late; its power bill falls to almost nothing; and the works, washing for forty shops at once, keeps its great machines full, as no single shop could. An owner now spends the day with customers rather than with lint filters, and most owners call that the better bargain.",
+    "Not everyone was charmed. Forty shops' shirts going into the same machines, the doubters said, must come back as forty shops' muddle, and a shop that had sold its machines would surely start losing things. The Traders' Board of Marrowick, an invented body, put this to the test. For a year it counted every item reported lost, both at the dry shops and at the laundries that still washed on the premises. The dry shops lost no more than the others; a sock went missing now and then from both, as socks will. \"Whether a laundry keeps its machines,\" the Board wrote, \"has nothing to do with whether it loses your washing.\"",
+    "One more habit of the dry shops puzzled the Board. Each sews a small loop of coloured cloth, in a colour all its own, inside the collar or waistband of everything it takes in. The Board's first guess was that the loop served as a kind of advertisement, a reminder of where to come back to. But when it asked a hundred customers, hardly one had ever noticed a loop, and none could name its colour. An old hand at the works, who asked not to be named, saw it more plainly: \"Forty shops' washing goes in together, and forty colours bring it out apart.\" Most winters, lint gathering in a hot drier sets some laundry in Marrowick alight. The dry shops, with no driers left to catch, sleep soundly."
+  ],
+  "word_count": 541,
+  "paragraph_count": 5,
+  "subject": "the dry shops of a made-up town: laundries that give up their own machines and send their washing out to a shared works",
+  "kind_of_writing": "a light essay on a trade that sheds a costly part, with the loss called unavoidable, a test that unlinks two qualities, and a likely use after a dropped guess",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "sets the ordinary laundry of a made-up town against the dry shop, which takes washing in, sends it out to a works each night, and has given up its machines"
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "gives the chief reason, scarce and dear floor; tells of the machines sold off at a loss, named dead money, which looks like waste; calls it unavoidable and gives a reason, the town's trust in a laundry it has watched at work"
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "sets out the gains that balance the loss: room for counter and mending, longer hours, small power bills, a works that keeps its machines full"
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "the doubters fear lost washing; an invented board counts losses for a year and writes that keeping machines and losing washing are not linked"
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "a coloured loop sewn into every garment; the board's first guess, an advertisement, set aside by asking customers; a works hand's view that the colours sort the washing apart; a harm, drier fires, that strikes other laundries and that the dry shops escape"
+    }
+  ],
+  "tone": "lively and curious, with a light joke or two",
+  "questions": [
+    "made-2025-s2-q01-6",
+    "made-2025-s2-q02-6",
+    "made-2025-s2-q03-6",
+    "made-2025-s2-q04-6"
+  ],
+  "made": "written by AI",
+  "note": "0238",
+  "status": "draft",
+  "version": 1,
+  "created": "2026-12-19",
+  "updated": "2026-12-19"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s2-q01-6",
+  "answer_form": "choice",
+  "text": "Three of these lines from the passage tell how the dry shops changed to suit their conditions, or what those conditions are. Which line does not?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Floor on Marrowick's shopping streets is scarce, and rents are high."
+    },
+    {
+      "id": "2",
+      "text": "Every dry shop sells off its machines, a year or two after buying them, for a fraction of their price."
+    },
+    {
+      "id": "3",
+      "text": "Most winters, lint gathering in a hot drier sets some laundry in Marrowick alight."
+    },
+    {
+      "id": "4",
+      "text": "Each night a dry shop's bundles go out to a large works at the edge of town."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s2-p1-6"
+}

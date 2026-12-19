@@ -1,0 +1,43 @@
+{
+  "asks": "the most likely use of the dry shops' coloured loop, on the passage's evidence",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      4,
+      5
+    ],
+    "in_our_words": "the doubters feared forty shops' washing in one works would come back a muddle; the loop's first guessed use was set aside by asking customers; the old hand says the colours bring each shop's washing out apart"
+  },
+  "entry_point": "the old hand's quoted words in the last paragraph",
+  "ways": [
+    "Join the quoted view to the harm it answers"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "the loop and the hot drier sit close together in the last paragraph, so a link seems likely",
+      "parent_choice": "2",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "it is the first guess the passage reports, before the test set it aside",
+      "parent_choice": "1",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it names an outward mark of the loop that the passage does state",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near: it is the first guess the passage gives"
+    }
+  }
+}
