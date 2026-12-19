@@ -357,6 +357,33 @@ describe("check-made: the closeness to the parent (note 0099)", () => {
     edit(bFile(r, PARENT_P), (b) => { b.tone = `calm, as of ${PARENT_NAME.toLowerCase()}`; });
     fails(r, /briefs\/2099-s1-p1\.json: holds 1 word\(s\) its parent writes as a name/);
   });
+  describe("the name test passes over the brief's own field names (note 0286)", () => {
+    // the parent writes "Writing" only as a name, where its other name stood; "writing" is a part of the field name kind_of_writing
+    const nameInField = (): string => {
+      const r = sound();
+      edit(join(r, "passages", "2099-slot1", "p1", "passage.json"), (p) => { p.text = p.text.replace(PARENT_NAME, "Writing"); });
+      expect([...namesOf([get(join(r, "passages", "2099-slot1", "p1", "passage.json")).text])]).toContain("writing");
+      return r;
+    };
+    it("(a) a set brief whose parent writes a word only as a name, where that word is part of a known field name, passes the name test", () => {
+      const r = nameInField();
+      expect(get(bFile(r, PARENT_P))).toHaveProperty("kind_of_writing");
+      const out = checkMade(r);
+      expect(out.problems).toEqual([]);
+      expect(out.code).toBe(0);
+      expect(out.briefs).toContain(PARENT_P);
+    });
+    it("(b) the same word in a value of the brief still fails it", () => {
+      const r = nameInField();
+      edit(bFile(r, PARENT_P), (b) => { b.tone = "calm, as of writing"; });
+      fails(r, /briefs\/2099-s1-p1\.json: holds 1 word\(s\) its parent writes as a name/);
+    });
+    it("(c) the same word as a key that is not a known field name still fails it", () => {
+      const r = nameInField();
+      edit(bFile(r, PARENT_P), (b) => { b.style_of_writing = "plain"; });
+      fails(r, /briefs\/2099-s1-p1\.json: holds 1 word\(s\) its parent writes as a name/);
+    });
+  });
   it("a brief with five words in a row of its parent fails", () => {
     const r = sound();
     edit(bFile(r, PARENT_P), (b) => { b.features.push("from the colour of the water"); });
