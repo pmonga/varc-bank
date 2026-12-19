@@ -1,5 +1,5 @@
 {
-  "note": "0161",
+  "note": "0278",
   "items": [
     {
       "skill": "S-apply-idea",
@@ -194,6 +194,38 @@
       "blind_sure": "sure"
     },
     {
+      "skill": "S-place-sentence",
+      "item": "example 1",
+      "note_answer": "3",
+      "blind_answer": "3",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-place-sentence",
+      "item": "example 2",
+      "note_answer": "1",
+      "blind_answer": "1",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-place-sentence",
+      "item": "example 3",
+      "note_answer": "3",
+      "blind_answer": "3",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-place-sentence",
+      "item": "try",
+      "note_answer": "2",
+      "blind_answer": "2",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
       "skill": "S-read-tone",
       "item": "example 1",
       "note_answer": "3",
@@ -355,8 +387,8 @@
     }
   ],
   "totals": {
-    "items": 44,
-    "agree": 44,
+    "items": 48,
+    "agree": 48,
     "differ": 0,
     "not_sure": 0
   },
@@ -402,6 +434,14 @@
       "may_be_validated": true
     },
     "S-map-argument": {
+      "items": 4,
+      "agree": 4,
+      "differ": 0,
+      "not_sure": 0,
+      "list": [],
+      "may_be_validated": true
+    },
+    "S-place-sentence": {
       "items": 4,
       "agree": 4,
       "differ": 0,

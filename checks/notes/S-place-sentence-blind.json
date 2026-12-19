@@ -1,0 +1,30 @@
+[
+  {
+    "item": "example 1",
+    "answer": "3",
+    "why": "The sentence needs a short list of things just named that it can call 'these few', and something kept long to stand against. Gap 3 follows the line on keys, glasses and purses being rare, against the coats and books left for the year, and the next line then reads 'the difference' between the two. At gap 4 'these few' would point back past the staff's reading, and gaps 1 and 2 come before the rare things are named.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "example 2",
+    "answer": "1",
+    "why": "The sentence needs a machine just named and a 'them' who share it; it offers the reason for owning one plough together. Gap 1 follows the line that the six farms own one plough between them, and the rota line after it still opens cleanly. At gaps 2 to 4 the talk is of turns, fairness and the breakdown, and the cost of the machine would break in with nothing to hang on.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "example 3",
+    "answer": "3",
+    "why": "The sentence needs a difference between two readings just shown, and it asks a question that the next line must answer. Gap 3 follows the line on what a second reading lets one see, and the next line, which says it is the reader who has moved, answers it and needs it; without the sentence that line has no question and its 'instead' no contrast. At gaps 1 and 2 no difference has yet been shown.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "try",
+    "answer": "2",
+    "why": "The sentence needs landmarks just listed for 'these' to name, and it offers the stranger's puzzlement. Gap 2 follows the list of the bakery, the friend's gate and the yard, and gives the reason for the next line's 'So we add more of the same'; with the sentence out, that 'So' has no cause. Gap 3 also follows a list of names, but there it would leave 'So' at gap 2 unexplained and cut the turn to 'the fault' with a repeat.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
