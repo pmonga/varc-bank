@@ -2423,3 +2423,13 @@ One short entry for each round, newest last.
 - Decided: nothing new.
 - Sent: 0278 (blind reading of the S-place-sentence note; copy of 0161).
 - Queue: 0278.
+
+## Round 232 — Sat 19 Dec 2026, 16:44–16:48 IST
+
+- New: report 0278; merge `9809cebf`. Agent idle. No new owner entry (newest is 16).
+- **Merge reviewed: `2cdb99d4..9809cebf` (0278). Sound.** Only the blind file (committed alone first), compare.json (4 items added, earlier items unchanged), note status draft→validated, BANK_STATUS 1 line. No code, test, protected, package, past_papers or made change; no secret.
+- Blind: 4 of 4 agree, all sure. Read the 4 whys: sound. S-place-sentence validated.
+- Ran on 9809cebf (logs `~/scratch-varc/r232`): types 0; tests 502; check-notes, check-made, check.ts, check-copy, lists --check all 0.
+- **Decided, the owner's to overrule (for-owner 16:47):** order notes hold four choices, each a whole order (no code change); odd-one notes hold five choices "Sentence 1".."Sentence 5", check-notes allows five for that skill only, test first.
+- Sent: 0279 (learning note of S-sentence-links, draft, no code change; mistakes from 37 of 140 ids by rule).
+- Queue: 0279.

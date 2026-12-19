@@ -8,6 +8,15 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 16:47 IST. The learning note of `S-place-sentence` is validated (0278). Sound.** All checks pass (502 tests) on `main` `9809cebf`.
+  - A fresh session answered its 4 items blind: 4 of 4 agree, all sure. Thirteen notes' items compared: 48 of 48 agree.
+  - **Sent:** 0279, the learning note of `S-sentence-links` (the shared skill under place, odd one and order). Its items are four-choice teaching questions (what a pointing word points to; which connective fits; which pair of numbered sentences must sit together), so no code change.
+  - **Decided for you (overrule if you wish): how the odd-one and order notes hold their items.**
+    - Order: each item has four choices, each a whole order ("2 then 4 then 1 then 3"), as CAT's older papers set them. It fits the shape notes have now; no code change.
+    - Odd one: CAT gives five sentences, so an item has five choices, "Sentence 1" to "Sentence 5". The notes' check allows five for that skill only, test first; four stays for every other note.
+    - Why: a student meets the same routine; a typed answer needs a new item shape and a new blind sheet, which is more to build and to check. Cheap to undo: one rule of the check and one note.
+    - I go on this way after 0279 unless you say otherwise.
+
 - **19 Dec 2026, 16:40 IST. The learning note of `S-place-sentence` is written, draft (0277). Sound.** All checks pass (502 tests) on `main` `2cdb99d4`.
   - Three examples and a try, each a gap question on a made-up everyday subject; the grade climbs. I answered all four myself first: 4 of 4 agree with the note.
   - Six usual mistakes, drawn from all 27 past questions of this skill. Counts checked by code.
