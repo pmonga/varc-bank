@@ -2348,3 +2348,12 @@ One short entry for each round, newest last.
 - Ran on f32c1b6b: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (47/0/1).
 - Decided: nothing new.
 - Queue: 0271.
+
+## Round 225 — Sat 19 Dec 2026, 14:59–15:02 IST
+
+- New: report 0271; merge `df7121f6`. Agent idle. No new owner entry (newest is 16).
+- **Merge reviewed: `df7121f6` (0271). Sound.** Only the set's 5 passage/metadata files (status, version, review entries) + BANK_STATUS 1 line (counts only). No code, test, package, protected, checks or past_papers change; no git rm; no secret. No new text.
+- Ran on df7121f6: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (48/0/0).
+- 2024 slot 3's two sets are now live. Sent: 0272 (the 6 alone of 2024 slot 3 made from briefs, draft; copy of 0217 brought up to date: walk of life, exact fault labels, steps by the parent's count, at most one pointer-only join though brief q06 says 2; each parent's world barred, read from the parents' stems by me, none of their text in the note).
+- Decided: nothing new.
+- Queue: 0272.

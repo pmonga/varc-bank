@@ -1,6 +1,21 @@
 # The supervisor's state
 
-**Written:** Sat 19 Dec 2026, 14:48 IST, round 224.
+**Written:** Sat 19 Dec 2026, 15:02 IST, round 225.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `df7121f6` (0271 merge). Report 0271 read whole. **Sound.**
+  - Diff `f32c1b6b..df7121f6`: only the 5 units' passage.json/metadata.json (status draft→active, version 1→3, review entries 0271 supervisor + 0143 owner, as earlier sets) + BANK_STATUS 1 line (counts only). No code, test, package, protected, checks or past_papers change; no git rm; no secret. No new text, so no 8-word check.
+  - Ran (main df7121f6, logs in `~/scratch-varc/r225`): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (48/0/0).
+- **2024 slot 3 sets done:** p2 (as p2-2) and p4 (p4-1) both active. Left: the 6 alone.
+- **Sent this round:** 0272, the 6 alone of 2024 slot 3 made from briefs (copy of 0217, updated): `q01`, `q18` summary; `q06` odd one (brief pointer_joins 2, rule caps at 1); `q08` odd one (1); `q19`, `q20` gap. Parent worlds barred (I read the parents' stems): q01 regulating engineered life; q06 brain wiring pruned; q08 forecasting/intelligence, untrained beat trained; q18 lyric poetry and a political creed; q19 drought, a real country, displacement; q20 return-to-office costs, inflation, wages. Walk of life (entry 13); exact K-choice-faults labels; steps follow parent count (19 Dec 10:20).
+- **Queue:** 0272 (waiting).
+- **On 0272:** only the 6 new unit folders (24 files) + BANK_STATUS 1 line; draft; made-active --dry 48/0/6. Read each text whole; subjects off the bars and not the parent in costume; my own answers first; q06/q08 at most 1 pointer-only join and not a chain; gaps each ruled out by a mark; summaries' right longest count stays ≤1 bank-wide; trap labels exact; 8-word check vs past_papers/read. Then the fact lists of the six (as 0222), two blinds (as 0224/0225-style sheet notes), validate + active. Then: the next step of the owner's order (entry 16: CAT 2024 done → notes for the skills with none; then back by year) — check what of entry 13/16 is still owed before choosing.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 224 (the top of state then)
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
 - **Head of `main` last reviewed:** `f32c1b6b` (0270 merge). Report 0270 read whole. **Sound.**
@@ -13,8 +28,6 @@
 - **On 0271:** commits: validated, then made-active run, then BANK_STATUS 1 line; only the 5 units' passage.json/metadata.json + BANK_STATUS; no git rm; made-active after 48/0/0; made-blind --draft 0 items. Then the 6 alone of 2024 slot 3 (as 0217), each with fact lists and two blinds.
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
-
-## Earlier rounds
 
 ### Round 223 (the top of state then)
 
