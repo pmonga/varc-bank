@@ -1,5 +1,22 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 08:33 IST, round 189.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `f436431d` (0235 merge). Report 0235 read whole. **Sound.**
+  - Diff `a3d58df5..f436431d`: only `trial/fable/checks/blind-91.json`, `compare-91.json`, BANK_STATUS 1 line. Blind commit `5770e73c` alone first. No made/, code, test, package, protected or past_papers change; no secret.
+  - Compare-91: 8 items, 8 agree, 0 differ, 0 not sure, sheet draft. One doubt written though "sure": set 2 question 3 (`made-2025-s3-q12-91`), on choice 1. Read it myself after 0236.
+  - Ran (main f436431d): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/0).
+  - Agent's note: it skipped reading BANK_STATUS at start because the note's blind rule forbids it. Right; not a fault. My 0235 said "count the `--- set` lines" for sets; wrong label, mended in 0236 (`=== set` for sets, `--- ` for questions).
+- **Sent this round:** 0236, trial blind 92 + readers-91-92 (same scratch-root way; compare-91 copied into the root only after blind-92 committed; files in `trial/fable/checks/`).
+- **Queue:** 0236 (waiting).
+- **On 0236:** only blind-92.json, compare-92.json, readers-91-92.json, BANK_STATUS 1 line; blind commit alone first; blind-91/compare-91 unchanged. Read any part / not sure myself, and s3-q12-91 in any case.
+- **Next, on 0236's report:** for-owner: the two pairs ready for the planning chat (pair files, key.json last), with fact lists (s3-p2-91 has 1 make-again claim) and both readings. Then the other live sets with a one-for-one cast (2025 s2 p1, s2 p4, s3 p3): loosen brief, remake; CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 188 (the top of state then)
 **Written:** Sat 19 Dec 2026, 08:24 IST, round 188.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -13,8 +30,6 @@
 - **On 0235:** only `trial/fable/checks/blind-91.json`, `compare-91.json`, BANK_STATUS 1 line; blind commit alone first; nothing under trial/fable/made or made/ changed; read any differ / not sure myself.
 - **Next trial notes, one at a time:** 0236 trial blind 92 (same root way; compare-92, then `--readers --draft --blinds 91,92 --note 0236 --root`, readers-91-92.json copied to trial/fable/checks/; 0236 must forbid opening blind-91/compare-91 before its answers are committed). Then for-owner: the pairs ready for the planning chat (pair files, key.json last), with facts and readings. Then: the other live sets with a one-for-one cast (2025 s2 p1, s2 p4, s3 p3): loosen brief, remake; CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
-
-## Earlier rounds
 
 ### Round 187 (the top of state then)
 **Written:** Sat 19 Dec 2026, 08:09 IST, round 187.

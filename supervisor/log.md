@@ -2003,3 +2003,12 @@ One short entry for each round, newest last.
 - Ran on a3d58df5: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 files (46/0/0).
 - Decided, the owner's to overrule: blind readings go on for both trial sets, the one with a doubted claim too; they run on a scratch root and are kept in `trial/fable/checks/`, apart from the live readings.
 - Queue: 0235.
+
+## Round 189 — Sat 19 Dec 2026, 08:29–08:33 IST
+
+- New: report 0235; merge `f436431d`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0236 (trial blind 92 of the 8 Fable trial items + readers-91-92, on a scratch root; files in `trial/fable/checks/`).
+- **Merge reviewed: `f436431d` (0235). Sound.** Only blind-91.json, compare-91.json + BANK_STATUS 1 line; blind commit alone first. Compare: 8 agree, 0 differ, 0 not sure. No made/, code, test, package, protected or past_papers change; no secret.
+- Ran on f436431d: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 files (46/0/0).
+- Decided: nothing.
+- Queue: 0236.

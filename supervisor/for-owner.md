@@ -8,6 +8,10 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 08:33 IST. The first blind reading of the Fable sets is done (0235). Sound.** All checks pass (500 tests) on `main` `f436431d`.
+  - 8 of 8 trial questions answered blind agree with the makers; none marked unsure.
+  - **Sent:** 0236, the second and last blind reading, set side by side with the first. Then the pairs come to you.
+
 - **19 Dec 2026, 08:23 IST. The fact lists of the two Fable sets are done (0234). Sound.** All checks pass (500 tests) on `main` `a3d58df5`.
   - Slot 1 passage 3 set: 18 claims, all true. Slot 3 passage 2 set: 18 claims, 17 true, 1 not sure (a claim on how fiddles are built for dance music). I agree with both lists. The text is not mended; the doubt counts against that set in your read.
   - **Decided for you (overrule if you wish):** the two blind readings go on for both sets, the doubted one too, so you see the whole picture. They run on a scratch copy of the bank, and their answers are kept in `trial/fable/checks/`, never with the live readings.
