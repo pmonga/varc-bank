@@ -1,0 +1,51 @@
+{
+  "id": "2024-s3-q20",
+  "of": "question",
+  "note": "0259",
+  "status": "draft",
+  "kind_of_writing": "comment on a squeeze: costs rise faster than pay as people take up a routine again after a long pause",
+  "kind": "place-sentence",
+  "sentences": 5,
+  "words": 125,
+  "joins": [
+    "a line: prices rise fast, and so the costs of taking up the routine again have climbed; a cause and its result, joined by a word of result",
+    "a line that turns by a contrast word: pay has not kept up, even with recent gains; a turn against the rising costs",
+    "a line with pointers back: this is harsher still for those who saved during the long pause, when such costs did not arise; it needs a list of costs and the pause named just before it",
+    "a closer: one person's own account as a case, a large share of each day's pay spent on such costs",
+    "the given sentence: it opens on a pointer to a state of things just told, names the strain on those who must pay a list of costs, and says those costs were absent for a long pause",
+    "the gaps: one before the first line, one after it, one after the turn on pay, one before the closer; the choices list them out of their order"
+  ],
+  "skills": [
+    "S-place-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-reference-words",
+    "K-signal-words"
+  ],
+  "steps": [
+    "The line after the third gap needs a list of costs and a long pause, and only the given sentence names them.",
+    "Before the third gap, pay lags behind prices: that is the state of things the given sentence's pointer takes up.",
+    "So it goes in the third gap: find the choice that names that gap."
+  ],
+  "form": "four choices, each naming a gap, listed out of their order",
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "right_answer": "the third gap: after pay is shown lagging behind prices, and just before the line whose pointers need the given sentence's list and pause",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader puts the strain just before the single case, as its lead-in; but the line before that gap already needs the list of costs, so the sentence comes too late",
+      "fault": "too late: after the line that needs it"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader sees rising costs and adds the list of costs at once; but the turn on pay is set against the costs, and the strain would split the two",
+      "fault": "a gap chosen by a shared theme, not by a link"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader takes the given sentence for an opener that sets the scene; but its pointer needs a state of things already told, and nothing comes before the first gap",
+      "fault": "a pointer with nothing before it"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "2024-s3-p2",
+  "of": "passage",
+  "note": "0259",
+  "status": "draft",
+  "kind_of_writing": "a polemic: mocks a cautious camp's aim, doubts the harm it fears, counts the cost, offers a middle way",
+  "words": 493,
+  "paragraphs": 5,
+  "reading_weight": "middling: lively sentences with loaded and figurative words, a few names and one cited writer, cuts marked in the text; about six hard words",
+  "tone": "scornful and combative toward the other side, closing on a grand appeal and a question put for effect",
+  "features": [
+    "an opening paragraph whose loaded words cast the cautious camp as a closed few keeping a reserve for themselves, and its care as costly and spent on something only imagined; a question asks the tone of that paragraph",
+    "a run of grounds for setting the camp's worry aside, spread over three paragraphs: no sign of the thing the care would shield, rivals who will ignore any rule, and earlier ventures that already did the feared thing with little notice; a question asks for the one ground not given, and the answer joins a place the text names only as hostile to the feared harm to a claim of no harm the text never makes",
+    "two like acts by two different parties set side by side, one met by silence from its own peers, the other by uproar in the wider circle; a question asks what the contrast shows, and the answer is that different circles care differently, not a verdict on either party nor a bias held the world over",
+    "a whole run against holding a venture back for the sake of something not shown to exist, with a cost that would ruin the budget and a middle way that splits the ground by use; a question asks for the one view the writer would oppose, which is the camp's own rule of care until the harm is ruled out"
+  ],
+  "questions": [
+    {
+      "parent": "2024-s3-q09",
+      "kind": "author-agrees",
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ],
+      "steps": [
+        "Turn the stem: it has two turns; three choices are views the writer holds, and one is a view he would oppose.",
+        "His whole run fights holding the venture back to guard something not shown to exist.",
+        "The choice that keeps the care until that thing is ruled out is the other camp's rule: choose it."
+      ],
+      "form": "four choices, each a clause or phrase completing the stem; the stem stacks two turns",
+      "asks": "the one view, of four, the writer would disagree with",
+      "right_answer": "the cautious camp's own rule, to keep the feared harm down until the thing it would harm is ruled out, which the whole text argues against",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader takes the split of the ground by use as a curb on the venture and thinks the writer would oppose it; but it is the middle way he offers himself",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "the reader sees a grant that the earlier ventures fell short and thinks a writer so sure would grant no fault; but he says they took no care and little came of it",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "the reader finds the strong word on cost more than the writer would say; but he says full care would ruin the budget",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "parent": "2024-s3-q10",
+      "kind": "fact-stated",
+      "skills": [
+        "S-locate-and-read",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ],
+      "steps": [
+        "Turn the stem: three choices are grounds the writer gives for setting the worry aside; find the one he does not give.",
+        "Tick off the grounds: no sign of the thing to be shielded; rivals who ignore the rules; earlier ventures that already did the feared thing.",
+        "The choice left claims a place was shown unharmed, where the text only calls that place hostile to the harm: choose it."
+      ],
+      "form": "four choices, each a clause completing the stem; the stem asks for the exception",
+      "asks": "the one ground for setting the worry aside that the text does not give",
+      "right_answer": "a claim that the venture's tools did little to another place, which the text names only as a place hostile to the harm, never as shown unharmed",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader recalls that the text grants the shielded thing might still exist somewhere hidden, and thinks it gives no such ground; but it calls that thing a guess and so sets the worry aside",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "the reader reads the rivals as a side remark on how rules fail, not as a reason; but the text gives it as one more ground",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "the reader sees that the earlier harm was done in another place than the one at stake and thinks it does not count; but the text gives it as a ground all the same",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "parent": "2024-s3-q11",
+      "kind": "tone",
+      "skills": [
+        "S-read-tone",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-tone-words",
+        "K-context-clues"
+      ],
+      "steps": [
+        "Go to the opening paragraph and mark its loaded words: a closed few, a reserve, costly care, a thing only imagined.",
+        "Those words doubt and mock the care spent where nothing is shown to live.",
+        "Choose the choice that names that doubt of needless care."
+      ],
+      "form": "four choices, each a tone word with a phrase saying of what",
+      "asks": "the writer's attitude in one paragraph",
+      "right_answer": "doubting, with scorn, the costly care spent where nothing has been shown to live",
+      "traps": [
+        {
+          "parent_choice": "2",
+          "trap": "the reader sees the camp's case set out in its own terms and takes the writer as torn; but he plainly takes a side",
+          "fault": "too weak"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the reader sees the closed few named flatly, in passing, and takes that as no feeling; but they are named to be scorned",
+          "fault": "too weak"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "the reader reads the cost as merely reported; but it is held up as waste, the reverse of approval",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2024-s3-q12",
+      "kind": "inference",
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ],
+      "steps": [
+        "Go to the two like acts: one drew silence from its own peers, the other drew uproar in the wider circle.",
+        "The point drawn is that different circles care differently about the harm.",
+        "Choose the choice that says so, and no more."
+      ],
+      "form": "four choices, each a clause completing the stem",
+      "asks": "what a contrast of two reactions shows, by inference from the text",
+      "right_answer": "that different circles in the same pursuit may care differently about the harm",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader looks for a reason the uproar was just and takes a weighing of which source does more harm; but the text never weighs them",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "the reader takes the silent party as held up for praise; but the writer cites it to show that rules will be ignored, a warning, not a model",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "the reader swells a contrast between two circles into a bias the whole world holds against some parties",
+          "fault": "too strong"
+        }
+      ]
+    }
+  ]
+}

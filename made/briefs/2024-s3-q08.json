@@ -1,0 +1,56 @@
+{
+  "id": "2024-s3-q08",
+  "of": "question",
+  "note": "0259",
+  "status": "draft",
+  "kind_of_writing": "comment on judgement: a short text on why a practice draws people who lack special training",
+  "kind": "odd-one-out",
+  "sentences": 5,
+  "words": 137,
+  "joins": [
+    "an opener: a practice draws people partly because it looks effective, and partly because success at it looks open to those with no special training. It opens by sense: it states the appeal the rest bear out; it points back to nothing.",
+    "a line with a general claim: the pooled views of the untrained have proved a better guide than the pooled views of the trained. Joined by sense: a claim given its backing (the ground behind the opener's appeal); no pointing word.",
+    "a line on an often-cited study: when the guesses of the best untrained were pooled, they beat a trained body put to the very same items in private. Joined by sense: a claim and its case (the study proves the general claim); no pointing word.",
+    "a short line that concedes: this held even though the trained side had sources closed to others. Joined by a pointing word alone in the parent: its pointing words need the two sides just compared, and only the study line gives them. The made one may keep this one join so.",
+    "the odd sentence: a line that a tie between the practice and building a picture of the world explains why early interest came from one body. Told apart by sense: it turns to why one body first took the practice up, and leans on a tie no other line names; it names the same body as the study line, which is its lure. In the parent it also opens with a 'the' for a tie none of the four states; the made one is told apart by sense, not by that."
+  ],
+  "pointer_joins": 1,
+  "skills": [
+    "S-odd-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-reference-words",
+    "K-paragraph-unity"
+  ],
+  "steps": [
+    "The conceding line's pointers need the two sides of the study: the study comes just before it.",
+    "The study backs the general claim; the general claim explains the opener's appeal.",
+    "These four are about the untrained beating the trained; the line on why one body first took the practice up is the odd one."
+  ],
+  "form": "typed: five numbered sentences, the answer the number of the odd one",
+  "asks": "which of five sentences does not belong in the paragraph the other four make",
+  "right_answer": "the line on why one body first took an interest: a separate point on a tie none of the four names, though it shares a party with the study",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader takes talk of appeal as a frame off the point of results and drops it; but it opens the paragraph, and the rest bear it out",
+      "fault": "a general opener taken for a stray"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader finds a short line made of pointers loose and drops it; but it adds the concession that sharpens the study's finding",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader reads the long study as a case standing on its own, and sees it share a party with the odd line; but it is the proof of the general claim",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "parent_choice": "5",
+      "trap": "the reader thinks it only repeats the study in general words; but it states the claim the study backs and ties it to the opener",
+      "fault": "a needed link taken for a stray"
+    }
+  ]
+}
