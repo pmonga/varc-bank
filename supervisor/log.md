@@ -2262,3 +2262,13 @@ One short entry for each round, newest last.
 - Ran on 892fc72d: types 0; tests 500; check-made 0 (p2-2 without list), check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
 - Decided: nothing new.
 - Queue: 0263.
+
+## Round 217 — Sat 19 Dec 2026, 13:36–13:40 IST
+
+- New: report 0263; merge `7a40338e`. Agent idle. No new owner entry (newest is 16).
+- **Merge reviewed: `7a40338e` (0263). Sound.** Only the set's passage.json (`facts` only, by code) + BANK_STATUS 1 line. No code, test, package, protected or past_papers change; no secret.
+- Facts: read all 17 (whole list): I agree with every mark and every rule 5 left-off.
+- 8-word check (`r217/ng.py`): 0.
+- Ran on 7a40338e: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
+- Decided: nothing new.
+- Sent 0264 (blind session 36; copy of 0256, checked by diff). Queue: 0264.
