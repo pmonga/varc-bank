@@ -10,16 +10,22 @@
   },
   "made": "written by AI",
   "note": "0228",
-  "status": "draft",
+  "status": "validated",
   "review": [
     {
       "by": "agent",
       "note": "0228",
       "what": "made from the brief alone, blind to the parent; our own writing; no facts list yet",
       "on": "2026-12-19"
+    },
+    {
+      "by": "supervisor",
+      "note": "0232",
+      "what": "validated: fact list holds no doubted claim; blinds 26,27 agree and sure; the supervisor's read",
+      "on": "2026-12-19"
     }
   ],
-  "version": 1,
+  "version": 2,
   "created": "2026-12-19",
   "updated": "2026-12-19"
 }
