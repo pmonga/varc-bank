@@ -1,0 +1,30 @@
+[
+  {
+    "item": "example 1",
+    "answer": "3",
+    "why": "5 sets up the hand-wound clock; 1's 'that someone' is the winder it asks for; 4 takes up 'the crank' from 1; 2's 'which drum' needs the two drums of 4. Without 3 the four run 5, 1, 4, 2 on the one point of who winds the clock and how. 3 is about the stone and the vane of the tower, and taking out any other sentence leaves a pointing word with nothing to point to.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "example 2",
+    "answer": "5",
+    "why": "3 brings in the village and its one cistern; 4 sets the ration and the notched stick; 1 reads 'the sticks' and sends a house that drew too much down for more; 2's 'that climb' is that carry. Without 5 the four run 3, 4, 1, 2 on how the water is shared. 5 is about the sound of rain at night, which no other sentence needs.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "example 3",
+    "answer": "1",
+    "why": "3 shows the crowd copying the postcard view; 5 gives the critics' name for 'this'; 2 answers 'the charge' by saying the picture need not show the view; 4's 'What it keeps instead' follows from that. Without 1 the four run 3, 5, 2, 4 as one argument; 1 turns to the cost of glass plates in the past, which the argument never uses.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "try",
+    "answer": "2",
+    "why": "5 names the spare key as a small act of trust; 4's 'Such trust' is offered after a small rescue; 1's 'The offer' opens a debt kept unpaid; 3's 'So the account is never closed' follows from that debt. Without 2 the four run 5, 4, 1, 3 on trust and favours; 2 is about the safest place to hide a key, a practical point none of the others leans on.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
