@@ -1,0 +1,30 @@
+[
+  {
+    "item": "set 1, question 1",
+    "answer": "4",
+    "why": "The task is the one claim with no ground in the text. Choice 1 has ground: the third paragraph sets the long ride round the road against the near club cut off by the yards and a locked bridge. Choice 2 has ground: men chose sides and picked up tricks, yet when the works shut its men were scattered, so both choice and force, liveliness and hardship, are there. Choice 3 has ground: the writer says no map fixed the edges, and the shared rule book, shield and boot lending did. Choice 4 has none: the text never says the best men went chiefly to Crown's ground; its movement is among the small clubs, and the swapping is said to be the Ring's own, not a pull toward the big club.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 2",
+    "answer": "3",
+    "why": "Three pairs join a thing to a trait the text gives it; one joins a thing to the trait of its rival. Choice 1 holds: movement among the small clubs is said to be full of hardship. Choice 2 holds: the second view is said to face outward. Choice 4 holds: the club's own books were sold at the gates to raise money for the stand, which is the useful work the writer grants that view. Choice 3 is the odd one: crossing is what marks the Ring view, the opposite of the inward club view, so the pair is a contrast, not a mark.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 3",
+    "answer": "1",
+    "why": "The contrast is that most histories look from the big club and measure by takings and trophies, while the gathered minutes count games, lent boots and debts and show the quarrels too. Choice 2 would undercut it by denying that most histories took the big club's view. Choice 3 would undercut it by making the small clubs' records the work of scornful big club men, so not a view from the Ring at all. Choice 4 would undercut it by making the records a fond, cleaned up memory, against the writer's point that they hide no rows or debts. Choice 1 only restates the writer's own claim about most histories, so it leaves the contrast standing.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 4",
+    "answer": "4",
+    "why": "The last paragraph lists what the records show in taking the big club from the middle. Choice 1 is there: the trade in players was never the big club's alone. Choice 2 is there: the records take us past a story from one ground. Choice 3 is there: the first league began in a back room at the Kettle Lane pavilion in 1909. Choice 4 is not: the Ring's own rule book is named as something its clubs shared, but nowhere is it said to have started at the big club's ground; that would put the big club back at the centre, against the paragraph's point.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
