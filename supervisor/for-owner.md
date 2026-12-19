@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 17:57 IST. Every skill now has a validated learning note: 15 of 15 (0284). Sound.** All checks pass (507 tests) on `main` `68486620`.
+  - A fresh session answered the `S-odd-sentence` note blind: 4 of 4 agree, all sure, the same as my own answers. All notes: 60 of 60 items agree.
+  - **Next, by your order: back by year.** CAT 2023 slot 1 gives 3 reading sets and 5 questions that stand alone; 4 of its questions wait on the list for a person.
+  - CAT 2023 has no assumption question, the kind with fewest made (2). Only one more is in the bank, in 2017. I go on by year; say if you want that one made out of turn.
+  - **Sent:** 0285, the 8 briefs of CAT 2023 slot 1.
+
 - **19 Dec 2026, 17:49 IST. The learning note of `S-odd-sentence` is written, draft (0283). Sound.** All checks pass (507 tests) on `main` `4d66e698`.
   - Three examples and a try, on made-up subjects, each five numbered sentences, one that does not belong; five choices an item, as decided at 16:47. The notes' check now asks five for this skill only, four for every other; its tests were written first. The grade climbs. I answered all four myself first: 4 of 4 agree, and each has one odd sentence only.
   - Five usual mistakes, from 24 of the 48 past questions that use this skill (chosen by my rule). Counts checked by code.

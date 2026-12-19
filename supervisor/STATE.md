@@ -1,5 +1,26 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 17:56 IST, round 238.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `68486620` (0284 merge). Report 0284 read whole. **Sound.**
+  - Diff `4d66e698..68486620`: only the blind file (alone first, `b6009ae5`), compare.json, note status draft→validated, BANK_STATUS 1 line. No code, test, protected, package, past_papers or made change; no secret.
+  - Blind 4/4 agree, sure (3, 5, 1, 2), equal to my own answers of round 237. compare.json by code: 56 old rows unchanged, 4 added, other skills' by_skill unchanged, totals 60/60/0/0.
+  - Ran (logs `~/scratch-varc/r238`): types 0; tests 507; check-notes, check-made (54 briefs), check.ts, check-copy, lists --check 0; made-active --dry: 54 active, 0 validated, 0 draft.
+- **All 15 skills have a validated note.**
+- **Sent this round:** 0285, briefs of CAT 2023 slot 1 (copy of 0259 by shape). Allowed by rule 2 (my code `~/scratch-varc/r238/elig.py <slot dir>`): sets p1, p2, p3; alone q06 (summary), q08 (place), q17 (summary), q18 (odd), q23 (place). Blocked (person list, re-solved after key): q05, q07, q21 (so p4), q24. All 17 parents solved sure. New in the note: every trap's fault an exact K-choice-faults label (0259's bent label), checked by code.
+- **Queue:** 0285 (waiting).
+- **On 0285:** diff only 8 new briefs + BANK_STATUS 1 line; check-made counts 62 briefs, 0. Read each brief whole: no subject, cast, names, numbers or phrases of parent (8-word check vs passages/ and questions/ of 2023-slot1); moves not cast; the three kinds of world far from the parent; q18 pointer_joins; fault labels exact. Then: make the 3 sets, one a note (as 0260/0267), each with fact list and two blind readings; then the 5 alone in one note (as 0272), fact lists, two blind readings, active.
+- **Assumption (under three live):** no assumption parent in 2023 (all 3 in the bank: 2017-s2-q26, 2025-s1-q23, 2025-s3-q12). So "making for assumption first" cannot be met by year; go on by year. 2017-s2-q26 can be made out of turn if the planning chat wants more assumption units.
+- **Agent's 0279 point** (ex3/try framing "which two side by side"): not acted on; the note is validated. Left as is.
+- **CAT 2024 is done** (4 parents of slot 3 on the person list wait). CAT 2025 done earlier. Entry 13/16 items done (log line 2219). Fable trial waits on the planning chat.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed this round; still watched.
+
+## Earlier rounds
+
+### Round 237 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 17:49 IST, round 237.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -17,8 +38,6 @@
 - **CAT 2024 is done** (4 parents of slot 3 on the person list wait). CAT 2025 done earlier. Entry 13/16 items done (log line 2219). Fable trial waits on the planning chat.
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed this round; still watched.
-
-## Earlier rounds
 
 ### Round 236 (the top of state then)
 

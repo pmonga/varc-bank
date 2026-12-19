@@ -2485,3 +2485,14 @@ One short entry for each round, newest last.
 - Ran on 4d66e698 (logs `~/scratch-varc/r237`): types 0; tests 507; check-notes, check-made, check.ts, check-copy, lists --check 0.
 - Decided: nothing new (0283 used the 16:47 decision).
 - Queue: 0284.
+
+## Round 238 — Sat 19 Dec 2026, 17:54–17:57 IST
+
+- New: report 0284; merge `68486620`. Agent idle. No new owner entry (newest is 16).
+- **Merge reviewed: `4d66e698..68486620` (0284). Sound.** Only the blind file (alone first, `b6009ae5`), compare.json, note status draft→validated, BANK_STATUS 1 line. No code, test, protected, package, past_papers or made change; no secret.
+- Blind 4 of 4 agree, all sure, equal to my own answers of round 237. compare.json by code: 56 old rows unchanged, 4 added, totals 60/60/0/0. All 15 notes validated.
+- Ran on 68486620 (logs `~/scratch-varc/r238`): types 0; tests 507; check-notes, check-made, check.ts, check-copy, lists --check 0; made-active --dry 54 active.
+- Parents of 2023 slot 1 by my code (`r238/elig.py`, rule 2 of check-made): sets p1–p3, alone q06 q08 q17 q18 q23; blocked q05 q07 q21 (p4) q24. No assumption parent in 2023.
+- Sent: 0285 (briefs of 2023 slot 1, 8 briefs, shape of 0259; fault labels exact, by code).
+- Decided: nothing new.
+- Queue: 0285.
