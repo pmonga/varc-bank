@@ -2185,3 +2185,12 @@ One short entry for each round, newest last.
 - Ran on 479a4c87: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
 - Decided: nothing new (the q20 ruling was round 207's).
 - Queue: 0255.
+
+## Round 209 — Sat 19 Dec 2026, 11:56–11:58 IST
+
+- New: report 0255; merge `874710dc`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0256 (draft sheet of set `made-2025-s3-p3-2` answered blind, session 34; copy of 0249).
+- **Merge reviewed: `874710dc` (0255). Sound.** q20-2 out in its own commit; q20-3 in; passage only `questions` + version. By my code: stem 5 words in, 0 out; choices the same word for word; traps' parent_choice/fault same. No code, test, package, protected or past_papers change; no secret; no answer in BANK_STATUS.
+- Ran on 874710dc: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
+- Decided: nothing new.
+- Queue: 0256.

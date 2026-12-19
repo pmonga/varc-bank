@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 11:58 IST, round 209.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `874710dc` (0255 merge). Report 0255 read whole. **Sound.**
+  - Diff `479a4c87..874710dc`: q20-2 out (own commit `8e6cc9a2`), q20-3 in (4 files, git rename), passage `questions` list + version 1→2 only, BANK_STATUS 1 line. No code, test, package, protected, other unit or past_papers change; no secret; no answer in BANK_STATUS line.
+  - By my code (`r209/cmp.py`): stem 0 words out, 5 in; the four choices the same set word for word; question keys same; traps' (parent_choice, fault) same; passage differs only in `questions` and `version`. q20-3 draft. Stem now names the Table's changes: my round-207 finding is mended.
+  - Ran (main 874710dc): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/1).
+- **Sent this round:** 0256, draft sheet of set `made-2025-s3-p3-2` answered blind, session 34 (copy of 0249; base `0289f67b`, text changes only by 0254/0255; live p3-1 and old q20-2 barred).
+- **Queue:** 0256 (waiting).
+- **On 0256:** only blind-34 (own commit, first), compare-34, BANK_STATUS 1 line; sheet 4 items; nothing of rule 2 opened; agree/differ/not-sure counts; 8-word check of blind-34 vs the set's text.
+- **Next, one note at a time:** blind 35 + readers-34-35 (copy of 0250), validate + take out p3-1 (copy of 0251). Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 208 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 11:50 IST, round 208.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -14,7 +32,6 @@
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
 
-## Earlier rounds
 
 ### Round 207 (the top of state then)
 
