@@ -2048,3 +2048,13 @@ One short entry for each round, newest last.
 - Sent 0240: blind 28 of the draft sheet (as 0230; live p1-5 barred).
 - Decided: nothing.
 - Queue: 0240.
+
+## Round 194 — Sat 19 Dec 2026, 09:31–09:34 IST
+
+- New: report 0240; merge `66c215c4`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0241 (blind 29 of the draft sheet + readers-28-29, as 0231; live p1-5 barred).
+- **Merge reviewed: `66c215c4` (0240). Sound.** Only blind-28.json, compare-28.json + BANK_STATUS 1 line; blind commit alone first. 4 agree, 0 differ, 0 not sure; matches my own answers of round 192. No made, code, test, package, protected or past_papers change; no secret.
+- 8-word check by my code: one 9-word run in blind-28 shared by chance with q02-6's solution record, which the reader could not see; not passage or question text. No note.
+- Ran on 66c215c4: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0.
+- Decided: nothing.
+- Queue: 0241.

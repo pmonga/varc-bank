@@ -8,6 +8,10 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 09:34 IST. The new reading set of 2025 slot 2 passage 1: first blind reading done (0240). Sound.** All checks pass (500 tests) on `main` `66c215c4`.
+  - 4 of 4 answered blind agree with the maker; none marked unsure.
+  - **Sent:** 0241, the second and last blind reading, set side by side with the first. Then it can go live in place of the old set.
+
 - **19 Dec 2026, 09:10 IST. The reading set of 2025 slot 2 passage 1 is made again (0238). Sound.** All checks pass (500 tests) on `main` `d52ed7c4`.
   - New subject: a trade (laundries in a made-up town), not living things. The town and its board are said in the text to be made up.
   - I answered its 4 questions myself first: 4 of 4 agree with the maker, each sure.
