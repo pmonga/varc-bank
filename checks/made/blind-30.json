@@ -1,0 +1,30 @@
+[
+  {
+    "item": "set 1, question 1",
+    "answer": "3",
+    "why": "The third paragraph treats the joining as the way in and the fuller grasp as the goal. Choice 3 keeps that order: combining both kinds of knowing is the route to a fuller understanding. Choice 1 makes the lift the thing that does the joining; the line says the two sources are joined by the manager and the lift is what gets understood. Choice 2 brings in the feel of waiting as the key to seeing the joining; nothing in the line says so, and it turns the result into a precondition. Choice 4 swaps means and end, making the fuller grasp the method of joining, against the paragraph's own ordering.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 2",
+    "answer": "2",
+    "why": "The second paragraph insists that the riders' accounts cannot replace the count and only stand beside it, so a claim that careful accounts let a manager drop the controller's figures runs against it; that is choice 2. Choice 1 is borne out: the manager must turn to what riders write or tell. Choice 3 is borne out: the stuck car lives on in their memory and they picture the stop before pressing. Choice 4 is borne out: riders' experience is called fully as real as the log.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 3",
+    "answer": "2",
+    "why": "The example walks through the cleaner, the courier, the visitor and the late tenant, each meeting the same rush in a different way; that is what choice 2 says. Choice 3 fails: the closing line says neither source is worth more, so the riders' word telling more than the controller goes against the text. Choice 4 fails: the inspectors appear only once, earlier, as outside the handbook's concern, and nothing ties them to riders' accounts. Choice 1 is stated in the paragraph, in the sentence begun with Moreover, but it reads as an added point after the example of the four riders rather than what that example itself shows.",
+    "sure": "not sure",
+    "doubt": "Choice 1 is also true to the last paragraph: the year-later retelling sits in the same paragraph that opens by announcing an example, and the question says among other things. A careful reader could count it as part of the example and pick 1. I pick 2 because the four riders are the example proper and 1 restates a separate added remark."
+  },
+  {
+    "item": "set 1, question 4",
+    "answer": "1",
+    "why": "Choice 1 is the bare-form view the handbook rejects, so denying it sides with the handbook and causes no clash. Denying choice 2 clashes: the handbook says the log alone leaves half a lift. Denying choice 3 clashes: timing waits is part of the record the handbook calls indispensable. Denying choice 4 clashes: the handbook holds that riders' experience is real and true in its own right, beside the count.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
