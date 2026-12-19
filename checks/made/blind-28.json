@@ -1,0 +1,30 @@
+[
+  {
+    "item": "set 1, question 1",
+    "answer": "3",
+    "why": "The fire line is an aside about towns' driers catching alight; it is a side gain the shops enjoy, not a pressure they bent to nor a change they made. (1) states the pressure itself: little floor, dear rent. (2) is a change made to meet the town's demand to see a laundry at work before trusting it. (4) is the core change: washing sent off to the works instead of done in the shop.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 2",
+    "answer": "1",
+    "why": "The loss is called unavoidable because the town trusts only a laundry it has seen washing; that reason holds only if each dry shop first ran as a normal washing laundry, which the text never says outright. (2) is about whether the loss is repaid, not why it must happen. (3) is stated in the text and explains shedding the machines, not why buying them first is forced. (4) brings in banks and loans, which the passage never touches.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 3",
+    "answer": "3",
+    "why": "The Board claimed that keeping or selling machines has no bearing on losses; if every loss fell at shops without machines, the two would plainly go together. (1) one shop with machines losing most says little about the groups and leans, if anything, the other way. (2) losses varying among dry shops says nothing about dry shops against the rest. (4) is what the Board in fact found, so it supports the claim.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 4",
+    "answer": "3",
+    "why": "The worker's remark ties the loops to the forty shops' washing being mixed at the works and then parted by colour, so they are tags for sorting. (2) is the Board's first guess, undone by the survey: customers hardly saw the loops. (1) fails since dry shops keep no driers and the loop is on every item, not some. (4) only restates what the loop is and gives no purpose.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
