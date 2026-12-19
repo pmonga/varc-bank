@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q12-91",
+  "answer_form": "choice",
+  "text": "The last paragraph likens the traditions of fiddle making to map projections: several rival accounts, each with its own premises, any one of which a gauge book could follow from fixed premises. If this likeness is to be of use to the guild when instruments are actually graded, what must be taken for granted?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "No instrument ever falls between two kinds, so that each fiddle brought to the guild belongs wholly to one tradition and has no feature that a second tradition would also claim."
+    },
+    {
+      "id": "2",
+      "text": "There is some reasoned way of telling which tradition's premises suit each kind of instrument, so that the book can be given them before its reasoning begins."
+    },
+    {
+      "id": "3",
+      "text": "The traditions of making, if each were applied with enough care, would reach the same verdict on every instrument, so that it matters little which of them the book is given."
+    },
+    {
+      "id": "4",
+      "text": "One tradition of making will in the end be accepted as governing all the others, which can then be treated as special cases of it and written into a single book."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s3-p2-91"
+}

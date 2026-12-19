@@ -1,0 +1,38 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "Map the run, then match it",
+      "steps": [
+        "Map the run: the inviting gauge book; the doubt that it grasps what it judges and the loss of depth when judgement is codified; fixed premises it can reason from at scale; rival traditions of one form, as with map projections.",
+        "Find the one account that keeps every one of these steps and leaves the traditions many and lasting.",
+        "Choose it."
+      ],
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "4",
+      "why_wrong": "the fourth paragraph says none of this makes the book useless and that it reasons from fixed premises without fatigue; the last paragraph says it could follow any one tradition faithfully"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the third paragraph says codifying cuts a judgement down and loses depth, and the last says the rival accounts will go on diverging, not settle into one"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the second paragraph calls that resemblance a danger and no comfort, and the essay's doubts and its warning about depth are left out"
+    }
+  ],
+  "check": "paragraph by paragraph the essay gives the appeal, the doubt, the loss of depth, the reasoning from fixed premises that a book does well, and a comparison with projections that leaves several diverging traditions of one structure; the chosen account has each of these and adds no ban, no kept depth, no single final account and no trust in resemblance",
+  "sure": "sure",
+  "doubt": null
+}

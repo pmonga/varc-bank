@@ -1,0 +1,44 @@
+{
+  "asks": "the one of four statements that the passage does not support",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      5
+    ],
+    "in_our_words": "the book's merits and the doubt about its grasp; the clerk who cannot hear; rival accounts that keep diverging, share one form, and leave context its worth"
+  },
+  "entry_point": "the last two sentences of the passage",
+  "ways": [
+    "Untangle the stem, then test each statement"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "it ties the comparison to a claim about shared form, which can read like a step the essay never takes",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "its chain of if and then looks like reasoning added by the choice",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "the essay never uses these names for the book's merits, so the statement can look brought in from outside",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "far: every part of it is stated in the last paragraph"
+    }
+  }
+}
