@@ -1,5 +1,22 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 07:13 IST, round 183.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `cbc1fa4b` (0229 merge). Report 0229 read whole. **Sound.**
+  - Diff `f1ec68c4..cbc1fa4b`: only p3-3 passage.json (`facts` added, no text, version or word_count change) + BANK_STATUS 1 line. No code, test, package, protected or past_papers change; no secret.
+  - Fact list read whole: 13 claims, all general and true by my reading; made_up true; the made-up town, council and definition kept off as claims. The agent's judgement call (q13 choice 1 left off: the passage states the true view, choice turns it round, rule 0119): I agree.
+  - Ran (main cbc1fa4b): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46 active, 0 validated, 1 draft set).
+- **Sent this round:** 0230 (blind 26 of the draft sheet: 4 items, set `made-2025-s1-p3-3`; copy of 0224 with ids changed; live p3-2 and its questions barred).
+- **Queue:** 0230 (waiting).
+- **On 0230:** only blind-26.json, compare-26.json, BANK_STATUS 1 line; blind answers committed alone first; sheet 4 items.
+- **Next notes, one at a time, each on reading the last report:** blind 27 + readers-26-27 (copy of 0225, 4 items, ids changed); then validate + active p3-3 set and take out old `made-2025-s1-p3-2` (as 0227; if the two readers part: made again once, then dropped). Then the Fable trial (entry 15); the other live sets with a one-for-one cast (2025 s2 p1, s2 p4, s3 p3): loosen brief, remake; then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+### Round 182 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 07:02 IST, round 182.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
