@@ -1,0 +1,39 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Ask of each pair whether the passage gives the second term as a mark of the first",
+      "steps": [
+        "For each pair, ask whether the passage gives the second term as a mark of the first.",
+        "Three pairs join a thing to a mark the passage gives it: the Ring view faces outward; moving between the Ring clubs was full of hardship; the Garrow Park view served the stand fund in the club's lean early years.",
+        "The fourth joins the Garrow Park view to crossing, which the second paragraph gives only to the Ring view, set against the Garrow Park view that looks inward.",
+        "So that pair is the odd one: its relation is a contrast, not a mark."
+      ],
+      "skills": [
+        "S-supported-or-not",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the third paragraph says moving between the Ring clubs was lively and also full of hardship; hardship is a mark the passage gives it"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the second paragraph says the Ring view faces outward; the pair gives the view a mark the passage gives it"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the first paragraph says the Garrow Park view did real work: its books were sold at the turnstiles for the stand fund; the cause it served is a mark like the others"
+    }
+  ],
+  "check": "the first paragraph calls the Garrow Park view parochial, its books inward-looking; crossing is the second paragraph's mark of the Ring view, set against it",
+  "sure": "sure",
+  "doubt": null
+}

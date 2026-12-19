@@ -1,0 +1,44 @@
+{
+  "asks": "the one pair whose two terms stand in a different relation from the other three",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3
+    ],
+    "in_our_words": "the first paragraph marks the Garrow Park view as inward-looking and parochial, though it served the stand fund; the second marks the Ring view as facing outward and all crossing; the third gives moving between the Ring clubs hardship beside liveliness"
+  },
+  "entry_point": "the two views set side by side in the first two paragraphs",
+  "ways": [
+    "Ask of each pair whether the passage gives the second term as a mark of the first"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "a pair that only praises the Ring view may look like a turned pair; but the second paragraph says the Ring view faces outward",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "a grim trait may seem out of place in a world the writer admires; but the third paragraph says plainly that moving between those clubs was full of hardship",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "a cause served may read as a purpose, not a mark, and so as a different relation; but the first paragraph says the Garrow Park view did serve the stand fund, a mark like the others",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "three paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: the stand fund reads like a purpose, but the first paragraph gives it as what the view served"
+    }
+  }
+}

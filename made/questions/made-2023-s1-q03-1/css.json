@@ -1,0 +1,42 @@
+{
+  "asks": "the one fact, of four, that would not weaken the contrast between most accounts and the gathered records",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "the fourth paragraph sets most accounts, written from Garrow Park and taking its yardsticks for granted, against the gathered records of the Ring clubs, which face elsewhere and do not paint the Ring rosy"
+  },
+  "entry_point": "the fourth paragraph's contrast",
+  "ways": [
+    "State the contrast, then test each fact against it"
+  ],
+  "traps": [
+    {
+      "choice": "4",
+      "why_tempting": "a fond longing can sound like warmth toward the records; but it would make their picture rosy, which the fourth paragraph denies, so it undercuts the contrast",
+      "parent_choice": "1",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "a scornful eye can sound like one more harsh fact the writer grants; but it would put the records under the very view they are said to face away from, so it undercuts the contrast",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "a count of where the histories were written can look like a side fact; but it overturns the passage's picture of most accounts, so it undercuts the contrast",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near: it speaks of the same histories as the right choice, but turns the passage's picture of them round"
+    }
+  }
+}
