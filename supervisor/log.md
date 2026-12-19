@@ -2518,3 +2518,14 @@ One short entry for each round, newest last.
 - Sent: 0287 (set `made-2023-s1-p1-1` from its brief; shape of 0267; parent world barred in general words, no text; rule 7 per question).
 - Decided: nothing new.
 - Queue: 0287.
+
+## Round 241 — Sat 19 Dec 2026, 18:36–18:39 IST
+
+- New: report 0287; merge `a169cabd`. Agent idle. No new owner entry (newest is 16).
+- **Merge reviewed: `01ba0410..a169cabd` (0287). Sound.** Only the set `made-2023-s1-p1-1` (17 files) + BANK_STATUS 1 line, no answer in it. No code, test, brief, protected, package or past_papers change; no secret.
+- Passage read whole: a made-up city's amateur football, said made up; off every bar; moves, not the parent in costume. Answered the 4 myself first: equal to the made answers. Right longest 0 of 4. Fault labels exact.
+- 8-word check (`r241/ng.py`) vs past_papers/read: 0 in all 17 files.
+- Ran on a169cabd (logs `~/scratch-varc/r241`): types 0; tests 510; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 54/0/1.
+- Sent: 0288 (fact list of the set; copy of 0268).
+- Decided: nothing new.
+- Queue: 0288.

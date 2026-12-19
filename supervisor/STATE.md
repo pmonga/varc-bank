@@ -1,5 +1,26 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 18:39 IST, round 241.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `a169cabd` (0287 merge). Report 0287 read whole. **Sound.**
+  - Diff `01ba0410..a169cabd`: only the set (passage + 4 questions x 4 files = 17) + BANK_STATUS 1 line (no answer). No code, test, brief, protected, package or past_papers change; no secret.
+  - Passage read whole: amateur football in a made-up city, said made up in its first line; off every bar of rule 5; not the parent in costume (moves only). Names all made up.
+  - My answers first (q01 4, q02 3, q03 1, q04 4): equal to the made answers, all sure. Right longest 0 of 4 (by words). Faults: 9 "true but not what is asked", 3 "twist or reversal".
+  - 8-word check (`~/scratch-varc/r241/ng.py`, copy of r221) vs past_papers/read: 0 in all 17 files.
+  - Ran (logs `~/scratch-varc/r241`): types 0; tests 510; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 54/0/1.
+- **Sent this round:** 0288: fact list of `made-2023-s1-p1-1` (copy of 0268, ids changed; forbidden reports 0285-0287).
+- **Queue:** 0288 (waiting).
+- **On 0288:** diff only passage.json `facts` (and text only where rule 6 allows) + BANK_STATUS 1 line. Text says its case is made up (line 1). Watch: dates 1909/1928/1931 are of the made case; general claims (clubs sharing pitches, lending posts/boots, works teams) judged. Then two blind readings (as 0269/0270), then validated and active (as 0271).
+- **Next after p1:** sets p2, p3 (p3's q16 not sure: parent_doubt; made unit must not be close the same way); then the 5 alone in one note (as 0272), fact lists, two blind readings, active.
+- **Assumption (under three live):** no assumption parent in 2023 (all 3 in the bank: 2017-s2-q26, 2025-s1-q23, 2025-s3-q12). Go on by year; 2017-s2-q26 can be made out of turn if the planning chat wants.
+- **CAT 2024 is done** (4 parents of slot 3 on the person list wait). CAT 2025 done earlier. Fable trial waits on the planning chat.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed this round; still watched.
+
+## Earlier rounds
+
+### Round 240 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 18:23 IST, round 240.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -15,8 +36,6 @@
 - **Assumption (under three live):** no assumption parent in 2023 (all 3 in the bank: 2017-s2-q26, 2025-s1-q23, 2025-s3-q12). Go on by year; 2017-s2-q26 can be made out of turn if the planning chat wants.
 - **CAT 2024 is done** (4 parents of slot 3 on the person list wait). CAT 2025 done earlier. Fable trial waits on the planning chat.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed this round; still watched.
-
-## Earlier rounds
 
 ### Round 239 (the top of state then)
 
