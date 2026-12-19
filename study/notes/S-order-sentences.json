@@ -1,0 +1,421 @@
+{
+  "status": "draft",
+  "skill": "S-order-sentences",
+  "note": "0281",
+  "shape": "Decided by the planning chat, 18 Dec 2026, as for the note of S-judge-summary (0160), and for this skill's items by the supervisor, 19 Dec 2026 (the owner's to overrule): the shape of 0089 (idea, know, two or three examples, mistakes, try; each wrong choice with a line and one fault of K-choice-faults; the try's answer, steps and wrong lines in kept_apart; shown_in; a subject for each passage) with its four changes: the last example at CAT's grade with one close wrong choice, named as the close one in its line, and the try no easier; a usual mistake may be a misread question (here none was seen in the questions read, so none is listed); the right choice the longest in at most one item (here in none: within each item every choice has the same number of words, a sentence's number or an order of numbers, so no item is counted); the last passage in the kind of prose CAT uses; and the seventh fault, too weak, where it fits, which here is nowhere: an order is right or it breaks a need, and no wrong order is right in direction but less than the sentences hold, so it is not used. CAT asks the order as a typed answer; in this note each item is a four-choice question, as CAT's older papers set it, on four or five numbered sentences of our own given out of order: example 1 asks which sentence opens the paragraph, each choice one sentence; example 2 gives the opener and asks which order of the other four follows it, each choice an order of four; example 3 and the try give five sentences and ask which whole order makes the paragraph, each choice an order of five, earned from what the sentences say, with at most one join of each set resting mostly on a pointing word. Its routine, the same steps in the same order in every example and in the try: read the stem for what is asked (the opener, the rest, the whole order); find the opener, the sentence that brings in the subject and leans on nothing before it; mark every link (pointing words, connectives, terms used as if already known) and say what each needs before it; fix the pairs that must sit together, and find the close; test each choice against the opener, the pairs and the close, striking each that breaks one and naming it; read the paragraph through once in the order left. Where each kind of wrong choice sits: a sentence taken for an opener by one word that sounds like a start is in example 1; a link that leans on what is not yet given (a pointing word, a term or a door with nothing before it) is in examples 1, 2 and 3 and in the try; a step run backwards (an outcome, a rule or a verdict set before what it rests on) is in examples 1, 2 and 3 and in the try; one pair holding while another need breaks is in example 2, and in example 3 and the try as the close one of each, one move from the right order. Examples 1 and 2 are set in a plainly invented town and valley; example 3 and the try are general essays in CAT's kind of prose. A passage's word count is of its sentences with their numbers.",
+  "pieces": [
+    {
+      "kind": "idea",
+      "lines": [
+        "A paragraph has one order because its sentences lean on each other: a pointing word needs its thing named before it, a connective needs the step it names, and a term used as if known needs the line that brings it in.",
+        "The opener is the one sentence that leans on nothing: it brings in the subject itself. A sentence that opens on this, the, then or yet, or uses a name or a term as known, cannot open, however much it sounds like a start.",
+        "Some sentences must sit side by side: one needs the other just before it, and nothing else in the set can give it. Fix those pairs first; they leave few places for the rest.",
+        "The close is the sentence that the others lead to and that leads to nothing more: a verdict, an outcome or a turn drawn from what came before. A line that merely sounds final is not a close if a later sentence still needs it.",
+        "Test each choice against the opener, the pairs and the close: an order that breaks one, even while keeping another, is out. Name what it breaks.",
+        "Read the paragraph through once in the order left; each line should take up the one before."
+      ]
+    },
+    {
+      "kind": "know",
+      "entries": [
+        {
+          "id": "K-reference-words",
+          "for_this": "This, these, they, such and the latter point back, so a sentence that opens on one cannot open the paragraph, and it must sit after the thing it points to, most often just after. A pointing word may stand for a whole line, not only its nearest noun."
+        },
+        {
+          "id": "K-signal-words",
+          "for_this": "A connective names the step from the line before: yet and but need something to turn from, then and so need the ground a conclusion is drawn from, since then needs a time already named. The line before must hold that step, not its opposite."
+        },
+        {
+          "id": "K-paragraph-roles",
+          "for_this": "Each sentence has a role with a usual place: the opener brings in the subject, a case or a reason follows the claim it serves, a turn follows what it turns from, and an outcome, a verdict or a summing-up closes. A role set before what it rests on runs the paragraph backwards."
+        },
+        {
+          "id": "K-choice-faults",
+          "for_this": "Each wrong order fails in a way that can be named: part for the whole, when one word that sounds like a start or an end is taken for the whole of what a sentence needs; outside the text, when a sentence leans on something not yet given; twist or reversal, when a step runs backwards; half right, when one pair or the opener holds while another need breaks."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 1,
+      "subject": "a piano in a market hall",
+      "passage": "1. With so many hands on it, the piano needed looking after, so the stallholders now keep a jar on its lid, and what is dropped in pays for a tuner to come twice a year. 2. The custom began nine years ago, when a family moving abroad could find no buyer for the instrument and left it with the hall's caretaker rather than see it broken up. 3. The jar has never once run dry, and the tuner, who comes in on the morning train, says the keys worn smoothest are those of the same three or four songs. 4. In the market hall of Dunlow, a town invented for this example, an old upright piano stands against the wall beside the fish stalls, with a card on its lid that reads: anyone may play. 5. Since then it has been played by children on their way home from school, by a retired music teacher every Thursday, and, late one night, by a man nobody had seen before or has seen since.",
+      "question": "The five numbered sentences below, given out of order, make one paragraph when put in order. Which sentence opens the paragraph?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Sentence 2"
+        },
+        {
+          "id": "2",
+          "text": "Sentence 4"
+        },
+        {
+          "id": "3",
+          "text": "Sentence 1"
+        },
+        {
+          "id": "4",
+          "text": "Sentence 3"
+        }
+      ],
+      "answer": "2",
+      "steps": [
+        "Read the stem: what is asked. Only the opener: the one sentence that can begin the paragraph. Each choice names one sentence by its number; the answer is the choice's id, not the sentence's number.",
+        "Find the opener: the sentence that brings in the subject and leans on nothing before it. Sentence 4 names the place, the hall, the piano and the card on its lid, and needs nothing said before it to be understood.",
+        "Mark every link and say what each needs before it. Sentence 2: 'The custom' and 'the instrument' need the piano and its use already named. Sentence 5: 'Since then' needs a beginning in time, and 'it' a thing. Sentence 1: 'With so many hands on it' needs the players already listed, and 'the piano' needs the piano. Sentence 3: 'The jar' and 'the tuner' need the jar and the tuner already brought in.",
+        "Fix the pairs, and find the close. 2 must come just before 5, since 'Since then' answers the start that 2 tells; 5 must come just before 1, since 'so many hands' sums up 5's players; 1 must come just before 3, since 1 brings in the jar and the tuner that 3 names. 4 gives 2 its custom and its instrument. Sentence 3, an outcome after years, leads to nothing more: it is the close. The order is 4, 2, 5, 1, 3.",
+        "Test each choice, and strike each that breaks one, naming it. Choice 1, sentence 2: 'began' sounds like a start, but 'The custom' and 'the instrument' need the piano before them; one word taken for the whole. Choice 3, sentence 1: its 'it' and 'so many hands' lean on players not yet named. Choice 4, sentence 3: the close, the outcome of years, set first, before the jar it names is brought in. Choice 2, sentence 4, leans on nothing.",
+        "Read the paragraph through once in the order left. Choice 2. A piano with a card that says anyone may play (4); how it came to the hall (2); who has played it since (5); the jar for the tuner that so many players made needful (1); and what the tuner has found (3). Each line takes up the one before."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "'The custom began' sounds like a beginning, and that one word is taken for the whole; but 'The custom' and 'the instrument' lean on a piano and its use that sentence 2 does not name.",
+          "fault": "part for the whole"
+        },
+        {
+          "choice": "3",
+          "why": "'With so many hands on it' and 'the piano' lean on a piano and its players that no line before has given; a sentence that needs them cannot come first.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "4",
+          "why": "Sentence 3 is the outcome of years, the close; set first, the paragraph would begin with what the jar and the tuner came to before either is brought in, the order run backwards.",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 2,
+      "subject": "a valley's post van",
+      "passage": "1. Because the names on the parcels hardly change, the driver has come to know where each of them likes a parcel left, and he leaves it there without knocking: in the porch, in the barn, under the bench. 2. The post office has now told its drivers to knock at every door and hand each parcel over, a rule the farms think a pity and the newcomers have not yet noticed. 3. The post van that serves Ambry Vale, a valley invented for this example, reaches its last farm a little after noon, and for most of the year it brings parcels to the same dozen houses. 4. This kindness has a cost: when a parcel comes for a house that is new to him, the driver must remember to knock again, and twice last winter he forgot, leaving a box out in the rain. 5. They are mostly farms set well back from the road: a sheep farm, two dairies, and a cottage at the head of the valley where a potter works alone.",
+      "question": "Sentence 3 opens the paragraph made by the five numbered sentences below. Which order of the other four sentences follows it?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "1 then 4 then 5 then 2"
+        },
+        {
+          "id": "2",
+          "text": "5 then 4 then 1 then 2"
+        },
+        {
+          "id": "3",
+          "text": "5 then 1 then 2 then 4"
+        },
+        {
+          "id": "4",
+          "text": "5 then 1 then 4 then 2"
+        }
+      ],
+      "answer": "4",
+      "steps": [
+        "Read the stem: what is asked. The opener is given, sentence 3; the question asks for the order of the other four after it. Each choice is an order of four, read from left to right after 3.",
+        "Find the opener: it is given, and it holds. Sentence 3 names the valley, the van and the same dozen houses, and leans on nothing before it.",
+        "Mark every link and say what each needs before it. Sentence 5: 'They' needs a plural just before it that can be farms. Sentence 1: 'the names on the parcels hardly change' needs the same people already named, and 'each of them' a group. Sentence 4: 'This kindness' needs a kindness just before it. Sentence 2: 'now', a rule to knock at every door, needs the trouble it answers.",
+        "Fix the pairs, and find the close. 3 then 5: 'They' finds the dozen houses, and 5 says what they are. 1 then 4: the kindness of 4 is the leaving without knocking of 1. 4 then 2: the rule to knock answers the forgotten knock of 4, and 2's newcomers are 4's new house. 2, the post office's answer, leads to nothing more: it is the close. The order after 3 is 5, 1, 4, 2.",
+        "Test each choice, and strike each that breaks one, naming it. Choice 1, 1 then 4 then 5 then 2: the pair 1 and 4 holds, but 5's 'They' then follows a box left in the rain, cut off from the dozen houses, and 2 loses the cost it answers. Choice 2, 5 then 4 then 1 then 2: 'This kindness' would follow a list of farms, with no kindness yet told. Choice 3, 5 then 1 then 2 then 4: the rule comes before the cost that called for it. Choice 4 keeps every pair, and closes on 2.",
+        "Read the paragraph through once in the order left. Choice 4. The van and its dozen houses (3); who they are (5); the driver leaves parcels where each likes them (1); that kindness costs a box in the rain (4); and the post office's rule answers it (2). Each line takes up the one before."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "The pair 1 then 4 holds, since 'This kindness' finds the parcels left without knocking; but 'They' in 5 then follows a box in the rain and loses the dozen houses it describes, and the rule of 2 loses the cost it answers.",
+          "fault": "half right"
+        },
+        {
+          "choice": "2",
+          "why": "'This kindness' in 4 would come straight after a list of farms, before 1 has told of any kindness: it leans on something not yet given.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "3",
+          "why": "The post office's rule, the answer, comes before the forgotten knock and the wet box that called for it: the step from cost to answer runs backwards.",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 3,
+      "subject": "keeping the boxes goods came in",
+      "passage": "1. The reason usually given is a practical one: should the thing fail within its guarantee it will have to be sent back, and it will travel more safely in the shape that was cut to hold it. 2. What is being kept, then, is less the chance of a return than a sense of a door left open, of a choice not yet wholly made. 3. Many households keep, at the back of a cupboard or under a bed, the boxes that their larger purchases came in: the kettle's, the printer's, the box of a lamp long since moved to another room. 4. On this view, throwing the box out is the moment the door closes and the purchase becomes final, which may be why so many people put it off for years. 5. Yet guarantees run out and the boxes stay, flattened or not, and a good many of them outlast the very things they were made to protect.",
+      "question": "The five numbered sentences below, given out of order, make one paragraph when put in order. Which order of the five makes the paragraph?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "3 then 1 then 5 then 2 then 4"
+        },
+        {
+          "id": "2",
+          "text": "3 then 1 then 2 then 5 then 4"
+        },
+        {
+          "id": "3",
+          "text": "1 then 3 then 5 then 2 then 4"
+        },
+        {
+          "id": "4",
+          "text": "3 then 1 then 5 then 4 then 2"
+        }
+      ],
+      "answer": "1",
+      "steps": [
+        "Read the stem: what is asked. The whole order of all five sentences. Each choice is an order of five, read from left to right; the one to pick is the order in which every sentence finds what it needs.",
+        "Find the opener: the sentence that brings in the subject and leans on nothing before it. Sentence 3 brings in the habit itself, keeping the boxes things came in, and names its own cases. Sentence 1 opens on 'The reason', which needs something to be the reason for; 2 on 'then', 4 on 'this view', 5 on 'Yet': none can begin.",
+        "Mark every link and say what each needs before it. 1: 'The reason usually given' needs a habit to explain. 5: 'Yet guarantees run out' needs guarantees already named and a reason to turn from. 2: 'then' needs the ground its conclusion is drawn from, and 'less the chance of a return' answers a reason about returns that has already failed. 4: 'this view' needs a view just before it, and 'the door closes' needs a door already opened.",
+        "Fix the pairs, and find the close. 3 then 1: the reason is the reason for 3's habit. 1 then 5: 'Yet' turns from 1's guarantee to its running out. 5 then 2: if the boxes outlast their guarantees, what is kept, then, is not the chance of a return. 2 then 4: 4's view and its door are 2's. 4, which draws what follows from the view, leads to nothing more: it is the close.",
+        "Test each choice, and strike each that breaks one, naming it. Choice 3 opens on 1, whose 'reason' has nothing to be the reason for. Choice 2 sets 2's conclusion, that the boxes are not kept for a return, straight after 1 gives return as the reason, before 5 shows that reason failing: a verdict before its ground. Choice 4, the close one, differs from the right order by one move: 3, 1 and 5 run rightly and 2 might pass as a last line, but 4's 'this view' and its door then come before 2 has given either. Choice 1 keeps the opener, every pair and the close.",
+        "Read the paragraph through once in the order left. Choice 1. Households keep the boxes (3); the practical reason given (1); yet the boxes outlast the guarantees (5); so what is kept is a door left open (2); and throwing the box out closes it, which is why people wait (4). Each line takes up the one before, and no join rests on a pointing word alone."
+      ],
+      "wrong": [
+        {
+          "choice": "2",
+          "why": "2 draws its conclusion with 'then', that the boxes are not kept for a return, straight after 1 has given return as the reason; the verdict comes before 5, the fact it rests on, and runs the argument backwards.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "3",
+          "why": "It opens on 1, whose 'The reason usually given' leans on a habit not yet brought in; a sentence that needs something before it cannot begin.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "4",
+          "why": "The close one, one move from the right order: the opener and the pairs 3 then 1 and 1 then 5 hold, and 2 can sound like an ending; but 4's 'this view' and its closing door come before 2 has given the view or the door.",
+          "fault": "half right"
+        }
+      ]
+    },
+    {
+      "kind": "mistakes",
+      "read": {
+        "rule": "The past questions whose first way (solution.json, ways[0].skills) names S-order-sentences: 63 on main at the start of note 0281, found by code, the same count the supervisor gave, all typed answers of the kind order-sentences. Their ids sorted as text; read the first, the third, the fifth and so on (every second, from the first): 32, the same count the supervisor gave. Read: their css.json traps, their solution.json wrong-choice lines, and where the solve was unsure its doubt; no kept page, key page or site's explanation. A question may show more than one mistake. A wrong order is counted under the need its line says it breaks: a sentence chosen for its look; a sentence that leans on what is not yet given; a step run backwards; or one pair kept while another need breaks. No question read showed the stem itself misread.",
+        "ids": [
+          "2017-s1-q19",
+          "2017-s1-q27",
+          "2017-s2-q01",
+          "2017-s2-q19",
+          "2018-s1-q02",
+          "2018-s1-q21",
+          "2018-s2-q17",
+          "2018-s2-q26",
+          "2019-s1-q14",
+          "2019-s1-q27",
+          "2019-s2-q17",
+          "2019-s2-q19",
+          "2020-s1-q03",
+          "2020-s1-q26",
+          "2020-s2-q08",
+          "2020-s3-q05",
+          "2020-s3-q26",
+          "2021-s1-q06",
+          "2021-s2-q06",
+          "2021-s2-q18",
+          "2021-s3-q14",
+          "2022-s1-q07",
+          "2022-s1-q11",
+          "2022-s2-q08",
+          "2022-s3-q01",
+          "2022-s3-q22",
+          "2023-s1-q24",
+          "2023-s2-q19",
+          "2023-s3-q20",
+          "2025-s1-q19",
+          "2025-s2-q24",
+          "2025-s3-q06"
+        ]
+      },
+      "items": [
+        {
+          "mistake": "Placing a sentence by its look, not by what it needs: a striking, general or fully named sentence taken for the opener, one that sounds final or like a summing-up taken for the close, or two sentences joined because they share a word, an image or a shape.",
+          "fault": "part for the whole",
+          "seen_in": 27,
+          "ids": [
+            "2017-s1-q19",
+            "2017-s1-q27",
+            "2017-s2-q01",
+            "2017-s2-q19",
+            "2018-s1-q21",
+            "2018-s2-q17",
+            "2019-s1-q14",
+            "2019-s1-q27",
+            "2019-s2-q17",
+            "2019-s2-q19",
+            "2020-s1-q26",
+            "2020-s2-q08",
+            "2020-s3-q05",
+            "2020-s3-q26",
+            "2021-s1-q06",
+            "2021-s2-q06",
+            "2021-s2-q18",
+            "2021-s3-q14",
+            "2022-s1-q07",
+            "2022-s1-q11",
+            "2022-s2-q08",
+            "2022-s3-q01",
+            "2023-s1-q24",
+            "2023-s2-q19",
+            "2023-s3-q20",
+            "2025-s1-q19",
+            "2025-s2-q24"
+          ],
+          "shown_in": [
+            "example 1, choice 1"
+          ]
+        },
+        {
+          "mistake": "Running a step backwards: a case, a finding, a result, a reply or a verdict set before the claim, question, cause or matter it rests on, or a summing-up or an answer set before what it sums or answers.",
+          "fault": "twist or reversal",
+          "seen_in": 23,
+          "ids": [
+            "2017-s1-q19",
+            "2017-s1-q27",
+            "2017-s2-q01",
+            "2018-s1-q02",
+            "2018-s2-q17",
+            "2018-s2-q26",
+            "2019-s1-q14",
+            "2019-s2-q17",
+            "2019-s2-q19",
+            "2020-s1-q03",
+            "2020-s1-q26",
+            "2020-s3-q26",
+            "2021-s1-q06",
+            "2021-s2-q06",
+            "2021-s2-q18",
+            "2022-s1-q11",
+            "2022-s2-q08",
+            "2022-s3-q01",
+            "2023-s1-q24",
+            "2023-s2-q19",
+            "2023-s3-q20",
+            "2025-s1-q19",
+            "2025-s2-q24"
+          ],
+          "shown_in": [
+            "example 1, choice 4",
+            "example 2, choice 3",
+            "example 3, choice 2",
+            "the try, choice 4"
+          ]
+        },
+        {
+          "mistake": "Letting a sentence lean on what is not yet given: a pointing word, a turning word, a correction or a term used as known, placed first or before the sentence that brings in what it needs.",
+          "fault": "outside the text",
+          "seen_in": 19,
+          "ids": [
+            "2017-s1-q27",
+            "2017-s2-q01",
+            "2017-s2-q19",
+            "2018-s2-q17",
+            "2018-s2-q26",
+            "2019-s1-q14",
+            "2019-s1-q27",
+            "2019-s2-q17",
+            "2019-s2-q19",
+            "2020-s2-q08",
+            "2020-s3-q05",
+            "2021-s1-q06",
+            "2021-s2-q06",
+            "2021-s3-q14",
+            "2022-s1-q07",
+            "2022-s2-q08",
+            "2022-s3-q22",
+            "2025-s1-q19",
+            "2025-s3-q06"
+          ],
+          "shown_in": [
+            "example 1, choice 3",
+            "example 2, choice 2",
+            "example 3, choice 3",
+            "the try, choice 2"
+          ]
+        },
+        {
+          "mistake": "Keeping one true pair, or every pointing link, and stopping there: the order splits two sentences that must sit together, sets a sentence between a pointing word and its thing, or ends on a line that sounds final while a need elsewhere breaks.",
+          "fault": "half right",
+          "seen_in": 17,
+          "ids": [
+            "2017-s1-q19",
+            "2017-s1-q27",
+            "2017-s2-q01",
+            "2017-s2-q19",
+            "2018-s1-q21",
+            "2018-s2-q17",
+            "2018-s2-q26",
+            "2019-s1-q14",
+            "2019-s1-q27",
+            "2019-s2-q19",
+            "2020-s1-q26",
+            "2020-s3-q26",
+            "2022-s1-q07",
+            "2022-s1-q11",
+            "2022-s3-q22",
+            "2023-s1-q24",
+            "2025-s2-q24"
+          ],
+          "shown_in": [
+            "example 2, choice 1",
+            "example 3, choice 4",
+            "the try, choice 1"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "subject": "rehearsing a conversation in advance",
+      "passage": "1. The real exchange seldom keeps to the script; the other side answers a question we did not ask, and the practised line, waiting for a cue that never comes, often goes unsaid. 2. Many of us have, at one time or another, rehearsed a conversation that has not yet taken place: the request for a rise, the hard word to an old friend, the complaint at a counter. 3. Yet what the rehearsal trains may never have been the words at all, but the nerve to begin, and that survives the loss of every line. 4. In these rehearsals the other person is unfailingly obliging, saying more or less what we expected and leaving a pause exactly where our best line fits. 5. It is tempting to conclude from this that the rehearsing was so much wasted effort, a play put on for an audience of one.",
+      "question": "The five numbered sentences below, given out of order, make one paragraph when put in order. Which order of the five makes the paragraph?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "2 then 1 then 4 then 5 then 3"
+        },
+        {
+          "id": "2",
+          "text": "4 then 2 then 1 then 5 then 3"
+        },
+        {
+          "id": "3",
+          "text": "2 then 4 then 1 then 5 then 3"
+        },
+        {
+          "id": "4",
+          "text": "2 then 5 then 3 then 4 then 1"
+        }
+      ],
+      "kept_apart": {
+        "answer": "3",
+        "steps": [
+          "Read the stem: what is asked. The whole order of all five sentences. Each choice is an order of five, read from left to right; the one to pick is the order in which every sentence finds what it needs.",
+          "Find the opener: the sentence that brings in the subject and leans on nothing before it. Sentence 2 brings in the habit, rehearsing a conversation not yet held, with its own cases. 4 opens on 'these rehearsals', 1 on 'the script', 5 on 'from this', 3 on 'Yet': none can begin.",
+          "Mark every link and say what each needs before it. 4: 'these rehearsals' needs rehearsing already named. 1: 'the script' and 'the practised line' need the rehearsed lines and their cues already set out. 5: 'conclude from this that the rehearsing was wasted' needs a failure just before it to draw that from. 3: 'Yet' needs a judgment to turn from, and 'the words' and 'every line' need lines that were lost.",
+          "Fix the pairs, and find the close. 2 then 4: 'these rehearsals' finds 2's rehearsing; this join rests mostly on the pointing word. 4 then 1: the obliging partner and the pause for our best line are the script that the real exchange does not keep. 1 then 5: the unsaid line is the failure from which waste is concluded. 5 then 3: 'Yet' turns from that verdict. 3, the turn that answers the verdict, leads to nothing more: it is the close.",
+          "Test each choice, and strike each that breaks one, naming it. Choice 2 opens on 4, whose 'these rehearsals' has nothing to point to. Choice 4 sets 5's verdict of waste and 3's answer to it straight after 2, before anything has gone wrong: a verdict before what it judges. Choice 1, the close one, differs from the right order by one move: 2 then 1 reads, and 5 then 3 holds; but 1's 'script' comes before 4 sets out the rehearsed lines, and 5's 'this' then falls on the obliging partner of 4, which shows no waste. Choice 3 keeps the opener, every pair and the close.",
+          "Read the paragraph through once in the order left. Choice 3. We rehearse conversations (2); in rehearsal the other person obliges (4); the real exchange does not, and the line goes unsaid (1); so the rehearsing looks wasted (5); yet what it trained was the nerve to begin (3). Each line takes up the one before, and only the join of 2 and 4 rests mostly on a pointing word."
+        ],
+        "wrong": [
+          {
+            "choice": "1",
+            "why": "The close one, one move from the right order: 2 then 1 reads and 5 then 3 holds; but 1's 'script' comes before 4 has set out the rehearsed lines, and 5's 'from this' then lands on an obliging partner, which gives no ground for calling the rehearsing wasted.",
+            "fault": "half right"
+          },
+          {
+            "choice": "2",
+            "why": "It opens on 4, whose 'these rehearsals' points back to rehearsing that no line before has named.",
+            "fault": "outside the text"
+          },
+          {
+            "choice": "4",
+            "why": "5's verdict of waste, and 3's answer to it, come straight after 2, before 4 and 1 have shown anything go wrong; the verdict is set before what it judges, the order run backwards.",
+            "fault": "twist or reversal"
+          }
+        ]
+      }
+    }
+  ]
+}
