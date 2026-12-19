@@ -51,5 +51,85 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-19",
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0254",
+    "on": "2026-12-19",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "In a produce market, the traders may share a common pool of reusable crates among their stalls.",
+        "mark": "true",
+        "why": "Shared and returnable crate pools are common in produce trading; the hall and its pool are made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "A stock of crates can be gathered into one depot, stamped with a mark, and hired out to users by the day.",
+        "mark": "true",
+        "why": "Crate and pallet pooling works this way: marked returnable containers are kept centrally and hired out for a fee by the period.",
+        "done": "kept"
+      },
+      {
+        "claim": "The owner of a market hall commonly controls its stalls, what is charged for them and the hall's rules.",
+        "mark": "true",
+        "why": "A market's owner or operator lets the stalls, sets the rents and makes the market rules; this is how such halls are run.",
+        "done": "kept"
+      },
+      {
+        "claim": "Market traders often run their common affairs through a body of their own.",
+        "mark": "true",
+        "why": "Traders' and stallholders' associations are common in markets; the Table itself is made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "Wooden crates for produce were in use, and could be bought and shared by traders, by the 1890s.",
+        "mark": "true",
+        "why": "Wooden boxes and crates were the usual containers for fruit and vegetables through the nineteenth century.",
+        "done": "kept"
+      },
+      {
+        "claim": "Returnable crates are lost when buyers carry them off and do not bring them back.",
+        "mark": "true",
+        "why": "Loss to customers who keep or do not return containers is the well-known leak of any returnable crate or pallet system.",
+        "done": "kept"
+      },
+      {
+        "claim": "Those who own shared crates mark them so as to know whose each one is.",
+        "mark": "true",
+        "why": "Branding or stamping crates and pallets with an owner's mark is long and common practice.",
+        "done": "kept"
+      },
+      {
+        "claim": "An owner may seek to make a hall pay its way by charging fees for the crates it hires out.",
+        "mark": "true",
+        "why": "Charging users for hired equipment is a plain way to raise income; here it is a stated aim in the made-up case.",
+        "done": "kept"
+      },
+      {
+        "claim": "Workers in a market, such as carters, may walk out in protest at a new rule laid on them.",
+        "mark": "true",
+        "why": "Walkouts and strikes by market porters and carters against owners' rules are a common kind of labour dispute.",
+        "done": "kept"
+      },
+      {
+        "claim": "A users' body may set out its case against an owner in a printed pamphlet.",
+        "mark": "true",
+        "why": "Campaign pamphlets are an ordinary means for such a body to state its case.",
+        "done": "kept"
+      },
+      {
+        "claim": "Users may argue that their long prior use of a thing gives them a claim to it older than an owner's deeds.",
+        "mark": "true",
+        "why": "Given as the stallholders' argument; claims of right by old custom or long use against a landowner are a recognised kind of argument.",
+        "done": "kept"
+      },
+      {
+        "claim": "Workers may leave a trade when a new employer nearby, such as a cold store, offers steadier work.",
+        "mark": "true",
+        "why": "A general account of how labour moves; cold stores were common well before 1949. The cold store and the carters are made up.",
+        "done": "kept"
+      }
+    ]
+  }
 }
