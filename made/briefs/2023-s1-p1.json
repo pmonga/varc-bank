@@ -1,0 +1,171 @@
+{
+  "id": "2023-s1-p1",
+  "of": "passage",
+  "note": "0286",
+  "status": "draft",
+  "kind_of_writing": "sets an old, inward frame against a wider, linked one the writer proposes, grounds it, then paints its fuller picture",
+  "words": 506,
+  "paragraphs": 5,
+  "reading_weight": "middling: long sentences with lists, many names of people and places, bracketed insertions and cuts marked in the text; about six hard words",
+  "tone": "warm and persuasive toward the wider frame, fair in granting its dark side",
+  "features": [
+    "an opening pair of paragraphs that set two frames side by side, each with its own marks: the old one narrow, fixed on one ground and looking inward, though it served a cause of its day; the new one looking outward, full of crossing and links; a question pairs a frame with a mark and asks for the odd pair, and the answer gives the old frame a mark the text gives only to the new",
+    "the new frame said to move the reader's sense of the centre to a neglected, linked side and the links within it, with movement in that space shown as both active and harsh; a question asks which claim about movement there is not true, and the answer brings in a link across to the dominant side that the text never makes",
+    "a contrast between the usual run of such work, centred on the dominant side's own settings and assumptions, and the works the writer gathers, which centre the neglected side's; with a later line that the fuller picture is not made rosy; a question asks for the one fact that would not weaken this contrast, and the answer restates the text's own picture of the usual run",
+    "a word the text gives for what the works do to the reader's sense of where the centre lies, with grounds spread over three paragraphs: going past the narrow frame, the old exchanges not one group's alone, and the first wide web of links begun on the neglected side; a question asks for the one claim that does not serve it, and the answer turns the direction of flow round"
+  ],
+  "questions": [
+    {
+      "parent": "2023-s1-q01",
+      "kind": "fact-stated",
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ],
+      "steps": [
+        "Turn the stem: three choices are true of movement in the wider space; find the one the text does not support.",
+        "One choice joins that space to the dominant side, but the text stresses links within the neglected side and a centre placed there.",
+        "Each of the other three has a line behind it: far points linked more easily than near ones, by where they lay; a space marked by what its people held and did in common; and movement shown as both active and harsh.",
+        "So the choice of a link across to the dominant side is the one not true: choose it."
+      ],
+      "form": "four choices, each one sentence; the stem asks for the one not true",
+      "asks": "the one claim about movement in the wider space that the text does not support",
+      "right_answer": "a claim that the space's links joined it to the dominant side, where the text speaks only of links within the neglected side",
+      "traps": [
+        {
+          "parent_choice": "2",
+          "trap": "the reader finds the contrast of position against nearness odd and takes it as unsupported; but the text says far points were easier to reach than near ones, by the way they lay",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the reader finds no line that says in so many words what shaped the movement and picks it; but the text's picture of the space carries both strands the choice names",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "the reader takes the text's warm tone as a wholly bright picture and doubts a mixed one; but the text sets forced moves and harshness beside an active part",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "parent": "2023-s1-q02",
+      "kind": "fact-stated",
+      "skills": [
+        "S-supported-or-not",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-choice-faults"
+      ],
+      "steps": [
+        "For each pair, ask whether the text gives the second item as a mark of the first.",
+        "Three pairs join a thing to a mark the text gives it: the new frame to its outward look, the wider space to a dark trait, the old frame to the cause it served.",
+        "The fourth joins the old frame to a mark the text gives only to the new.",
+        "So that pair is the odd one: its relation is a contrast, not a trait."
+      ],
+      "form": "four choices, each a pair of two short terms joined by a colon; the stem asks for the pair whose relation differs",
+      "asks": "the one pair whose two items stand in a different relation from the other three",
+      "right_answer": "the pair that gives the old frame a mark the text gives to the new frame set against it",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader suspects a pair that simply praises the new frame of being a reversal; but the text gives that very mark",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the reader thinks a grim trait cannot be a mark of a space the text admires and calls it the odd pair; but the text names it plainly",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "the reader takes a cause served as a purpose rather than a mark, and so as a different relation; but the text says the old frame did serve it, a mark like the others",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "parent": "2023-s1-q03",
+      "kind": "strengthen-weaken",
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ],
+      "steps": [
+        "State the claim: the usual run centres the dominant side's own settings and assumptions, while the gathered works centre the neglected side's, and do not make it rosy.",
+        "Two choices say the works' picture of one region rests on a fond longing or on the dominant side's own scornful gaze; either undoes the contrast, so both weaken.",
+        "One choice says few of the usual run were set in the dominant side's chief centres, which cuts against the text's picture of that run, so it weakens.",
+        "The last says the usual run favoured the dominant side's view, which agrees with the claim: it is the exception."
+      ],
+      "form": "four choices, each a clause completing the stem; the stem asks for the exception",
+      "asks": "the one fact, of four, that would not weaken the text's contrast between the usual run and the gathered works",
+      "right_answer": "a fact that repeats the text's own picture of the usual run as favouring the dominant side's view",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader hears a fond longing as praise of the works; but it would make their picture rosy, which the text denies, so it weakens",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "the reader takes a scornful gaze as a harsh fact the text grants; but it would put the works under the very view they are said to leave, so it weakens",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the reader takes a count of settings as a side fact; but it overturns the text's picture of the usual run, so it weakens",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2023-s1-q04",
+      "kind": "inference",
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ],
+      "steps": [
+        "The re-centring moves the reader's centre to the linked, neglected side, outward and past the narrow frame.",
+        "Three choices serve it: going past the narrow frame, the old exchanges not one group's alone, and the first wide web of links begun on that side.",
+        "One choice has a shared way of life born on the dominant side and flowing out to the other, which puts the centre back where it was.",
+        "So that one is the exception."
+      ],
+      "form": "four choices, each a clause completing the stem; the stem quotes one word of the text and asks for the exception",
+      "asks": "the one claim, of four, that does not feed the re-centring the text describes",
+      "right_answer": "a claim that a wide, mixed way of life began on the dominant side and spread to the other, the reverse of the text's direction",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader takes going past the narrow frame as a point about the old frame only; but leaving it behind is where the re-centring starts",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "the reader takes a claim about who took part in the old exchanges as a side fact; but widening who acts in that world is part of the re-centring",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "the reader finds the claim of a first centre too bold to be the text's; but the text says the first wide web of links began there",
+          "fault": "true but not what is asked"
+        }
+      ]
+    }
+  ]
+}
