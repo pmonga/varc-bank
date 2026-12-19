@@ -1,0 +1,58 @@
+[
+  {
+    "item": "set 1, question 1",
+    "answer": "1",
+    "why": "The essay opens by naming two objections to the water bath and spends its length meeting them: the vocabulary and the novel results speak to the first, the last paragraph to the second. Choice 2 is wrong: the essay never sets the thoughtful cooks against the guild's wording; it uses that wording itself. Choice 3 turns the thesis upside down: the essay says what leaves the bag is cooked food. Choice 4 is only one step inside the first paragraph, a contrast the writer draws on, not the aim of the whole.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 2",
+    "answer": "2",
+    "why": "The second paragraph ties the new terms to the conclusion that bath food is hardly cooked, which is the first objection, and says the obstacle goes away once one grasps what the bath does. Choice 1 is wrong: the paragraph links the obstacle straight to the first doubt. Choice 3 brings in a claim, that true cooking must be hard to follow, which the essay never makes, and says the matter is settled when the essay calls the obstacle passing. Choice 4 says the doubters can never come round, against the essay's word that the barrier is not permanent.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 3",
+    "answer": "2",
+    "why": "The guild's wording is used to oppose the warmer view (it is set against it), to bring its holder part of the way to the bath (the writer says so outright), and to leave a dish carrying a change rather than feeling. Nowhere is it used to rank cooks as better or worse; it defines the act, not the skill. So choice 2 is the job it does not do, and choices 1, 3 and 4 each match a stated move in the first paragraph.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 4",
+    "answer": "3",
+    "why": "The sense rests on the words around the phrase: the results are textures the stove gives seldom or never, and they owe nothing to copying the stove; the cooks are praised for seeking them. So the results are of their own kind, one of a kind. Choice 1 is the reverse of that. Choice 2 clashes with the praise the writer gives these cooks. Choice 4 fails because the writer goes on to describe the results closely, the evenly pink beef and the custard yolk.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 2, question 1",
+    "answer": "3",
+    "why": "The school holds that a single first rule exists and that every narrower rule is deduced from it. The contrary is a method with no ruling principle at all that works from case to case, which is choice 3; sharing the wish to treat like alike does not bring it near the school. Choice 1, whatever its name, works down from one master rule, which is the school's own method. Choice 2 also derives from one first rule, with custom only as a fallback. Choice 4 lets an impression stand only if it follows from one founding rule, again the school's method.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 2, question 2",
+    "answer": "1",
+    "why": "Choice 1 carries each stage: the appeal and the doubt, the loss of depth when judgement is put into rules, the grant that the book reasons well from fixed premises, and the map comparison of lasting rival traditions sharing one form. Choice 2 says careful rules keep the depth, which the essay denies, and that the traditions will merge, against its word that they will keep apart. Choice 3 makes the likeness to a master a reason for trust, where the essay calls it a danger. Choice 4 says formal grading has no value, against the essay's plain statement that the book is not useless.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 2, question 3",
+    "answer": "2",
+    "why": "The essay says the book cannot supply its own premises, and that which tradition fits depends on the player and the place. For the comparison to help in actual grading, someone must be able to tell, on grounds, which tradition's premises go with a given instrument and hand them to the book first; that is choice 2. Choice 1 is stronger than needed: an instrument could share features with two kinds and still be assigned to one. Choice 3 denies the lasting divergence the essay asserts. Choice 4 likewise says one tradition will rule the rest, which the comparison with projections denies.",
+    "sure": "sure",
+    "doubt": "A reader might hold that choice 1 is also needed for a clean sort of instruments; I think it overstates what the comparison requires."
+  },
+  {
+    "item": "set 2, question 4",
+    "answer": "2",
+    "why": "Choice 2 cannot be drawn: the essay says the traditions will go on diverging, and that which one applies turns on who plays and where, so it expects neither a merger nor an end to that question. Choice 1 restates the last paragraph's comparison. Choice 3 restates the second paragraph's point about the clerk who cannot hear. Choice 4 matches the first paragraph's praise of the book's steadiness and fairness and the second paragraph's doubt about its grasp.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
