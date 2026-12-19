@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 11:50 IST, round 208.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `479a4c87` (0254 merge). Report 0254 read whole. **Sound.**
+  - Diff `0289f67b..479a4c87`: only `facts` added to `made-2025-s3-p3-2/passage.json` (by code, no other key differs) + BANK_STATUS 1 line. No code, test, package, protected, question or past_papers change; no secret.
+  - 12 claims read: all general, all true as I know them; made_up true, said in the text. No claim rests on q20's stem.
+  - Ran (main 479a4c87): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/1).
+- **Sent this round:** 0255, q20-2 of 2025-s3 made again as q20-3, stem naming "the changes the Table asked for" (copy of 0248; choices, passage, other 3 questions unchanged; stops if 0254 not on main).
+- **Queue:** 0255 (waiting).
+- **On 0255:** old q20-2 out in its own commit; q20-3 in (4 files), passage `questions` list + version 2 + updated only; choices word for word (check by code against `git show`); stem change only the naming; css traps' parent_choice/fault same; 46/0/1; no answer in commit/report.
+- **Next, one note at a time:** blinds 2 of set p3-2 (copy of 0249, 0250 with readers; text-change rule names 0254 and 0255), validate + take out p3-1 (copy of 0251). Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 207 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 11:38 IST, round 207.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -16,8 +34,6 @@
 - **Next, one note at a time:** 0255 q20-2 made again as q20-3 with the stem naming "the changes the Table asked for" (copy of 0248; choices, passage and other 3 questions unchanged; stop if 0254 not on main). Then blinds 2 (copy of 0249, 0250 with readers; text-change rule names 0254 and 0255), validate + take out p3-1 (copy of 0251). Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
-
-## Earlier rounds
 
 ### Round 206 (the top of state then)
 

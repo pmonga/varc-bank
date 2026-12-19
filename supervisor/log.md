@@ -2176,3 +2176,12 @@ One short entry for each round, newest last.
 - Ran on 0289f67b: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
 - Decided, the owner's to overrule: q20-2's stem is made again before its blind readings, to name "the changes the Table asked for"; a choice outside the text is also, by the stem's words, "not begun". Note after 0254.
 - Queue: 0254.
+
+## Round 208 — Sat 19 Dec 2026, 11:49–11:50 IST
+
+- New: report 0254; merge `479a4c87`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0255 (`made-2025-s3-q20-2` made again as `q20-3`, the stem naming the changes the Table asked for; copy of 0248; the ruling of round 207).
+- **Merge reviewed: `479a4c87` (0254). Sound.** Only the set's `facts` (by code, no other key changed) + BANK_STATUS 1 line. 12 claims read: general, true, made-up said in text. No code, test, package, protected, question or past_papers change; no secret.
+- Ran on 479a4c87: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
+- Decided: nothing new (the q20 ruling was round 207's).
+- Queue: 0255.
