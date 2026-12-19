@@ -1,0 +1,30 @@
+[
+  {
+    "item": "set 1, question 1",
+    "answer": "2",
+    "why": "The widening is tied in the text to the news that the new order was a copy of the grandfather's older rule. Choice 1 is one of the Table's first two charges, made before the widening, so it is not what widened things. Choice 3 gives the fee aim to the wrong order: that aim was Walter's, and the text says Ida never claimed it. Choice 4 adds a verdict the account declines to give, and names no cause of the widening.",
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "item": "set 1, question 2",
+    "answer": "3",
+    "why": "The Table's account calls the rule control from outside and leans on three points: no precedent, one cause of the losses (buyers not returning crates), and a pool older than the deeds. Choice 3, a rule drawn up far off by an owner who never visited, fits the outside-control picture and so leaves it standing. Choice 1 gives another cause of loss, wear, so the one-cause point falls. Choice 2 gives an earlier takeover in Hask, so the no-precedent point falls. Choice 4 puts the losses on the carters, not on buyers, so the one-cause point falls again.",
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "item": "set 1, question 3",
+    "answer": "1",
+    "why": "Choice 1 holds for neither: the yard lost its carters in 1949, to the cold store, before the 1958 rule; and the hall order never took effect, so it drove nobody out. Choice 2 holds for both: each put the crates in a depot of the firm's (the hall order's depot the firm would run; Walter, heading the firm, took the yard's crates into his own). Choice 3 holds for both, since the later order copied the older one clause for clause. Choice 4 holds for both: the hall order brought a bitter dispute with the stallholders, the yard rule a bitter walkout by the carters.",
+    "sure": "sure",
+    "doubt": ""
+  },
+  {
+    "item": "set 1, question 4",
+    "answer": "4",
+    "why": "The Table's chief demand, a say in making the hall's rules, is the one the firm still turns down, so it has not begun on it. Choice 1 is what the firm does now, not a change the Table seeks. Choice 2 is never asked for by the Table in the text. Choice 3 is a change the firm has already started.",
+    "sure": "sure",
+    "doubt": ""
+  }
+]
