@@ -1,0 +1,44 @@
+[
+  {
+    "item": "alone 1",
+    "answer": "1",
+    "why": "The paragraph has three moves: makers now change the toy at its heart; the club cannot rule on these because its code is dated and rigid; and it is unsure whether any code could ever keep up, as each model acts unpredictably and harm may follow in play or in copying. The last move is a doubt, not a verdict. Choice 1 holds all three: the lag of the old code, and the open doubt about any code meeting the risks. Choice 2 keeps the lag but turns the doubt into a fix (write a new code fitted to the models), which the paragraph never offers and which its last sentence puts in question. Choice 3 hardens the open question into a flat 'never', so it overstates the last sentence. Choice 4 brings in a remedy (constant review, handing the writing to makers) that the paragraph does not hold, and drops the lag of the old code.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 2",
+    "answer": "2",
+    "why": "The line the four make: a firm pegs its tent lines early, calls that early pegging by a name, over-pegs with extra lines in that phase and then removes many, and the likely reason for removing them. Links: 5 brings in the firm and its early pegging; 4 gives that early pegging its name and says crews value it, so 5 to 4; 3 opens with 'during' that named phase and tells of the extra lines put in and then taken out, so 4 to 3; 1 asks why crews take out lines they worked to put in and gives the likely reason, so 3 to 1. Order 5-4-3-1. Sentence 2 only lists the parts of one line (cord, loop, slider, peg); nothing before it calls for an anatomy of a line and nothing after picks up any of those parts, so it breaks the line from timing to pruning.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 3",
+    "answer": "4",
+    "why": "The line the four make: amateurs take up judging the age of pewter by eye because it seems to work and needs no training; the claim that the pooled guesses of untrained people beat the pooled guesses of experts; the trial that showed it; and the edge the experts had yet still lost. Links: 2 gives the method's appeal to newcomers, 5 states the finding behind that appeal (untrained averages beat trained ones), 1 is the best-known test of that finding, where the amateurs' averages came out ahead, and 3 opens with 'They won', picking up the amateurs of 1 and adding that only the experts had the old records. Order 2-5-1-3. Sentence 4 tells which body adopted the method first and why it fitted that body's long work on the town's history; that is a history of adoption by the experts, not part of the case that amateurs in a crowd do better, and no sentence leads into it or picks it up.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 4",
+    "answer": "3",
+    "why": "The paragraph's moves: the watch-free solo run is a private, inward habit; the reforming coaches would seem to demand more of so small a habit than it can bear; yet one wing of them sees in it an image of a club less ruled by the clock, or a means to lay bare the club's fixed ideas about speed; the runner who withdraws can still judge the club and hope for better. Choice 3 holds the contrast at the core: too private to serve the reformers, yet one wing reads it as a quiet challenge to the clock. Choice 1 says the coaches miss the habit's private worth, which the paragraph never charges, and it leaves out the wing that finds value in it. Choice 2 calls the runner's quiet hope a flaw and makes turning outward a condition; the last sentence treats that quiet hope as worth, so it reverses the paragraph. Choice 4 says one wing sees no value at all; the paragraph says only that the habit seems too small for what the school asks, not that a wing finds it worthless, and it casts the school as split in two camps, which overstates.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 5",
+    "answer": "4",
+    "why": "The sentence speaks of 'both trades' being lost and of families leaving in large numbers. The two trades are named only in the sentence before gap 4 (the men who split the stone and the men who carted it), so the sentence must come after that. After gap 4, the next sentence says some, like the carters, may never return; 'return' needs a going-away first, which the taken-out sentence supplies. So gap 4. Gap 1 comes before any trade or job loss is named. Gap 2 sits between the fall in orders and the job figures, with no two trades yet named. Gap 3 comes after 'the harm runs wider', just before the two trades are first named, so 'both trades' would point ahead to nothing yet said, and the sentence that follows would lose its job of naming the wider harm.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 6",
+    "answer": "1",
+    "why": "The sentence opens with 'that shortfall' of hat money against charges, so it must follow the line that says busking income has lagged behind the higher fees; that is the sentence just before gap 3. After gap 3 the next sentence turns to savers during the closed spell who had no such costs: its 'idle years' picks up the years the pier was closed, and its 'such outlays' picks up the list of costs, both first given in the taken-out sentence. So gap 3. Gap 1 opens the paragraph, before the pier or any shortfall is mentioned. Gap 2 follows the fee rise but comes before the income is said to lag, so there is no shortfall yet to point back to. Gap 4 comes after the savers' sentence, too late: that sentence already leans on the closed years and the outlays, which would then be unexplained.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
