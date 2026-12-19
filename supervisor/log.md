@@ -2194,3 +2194,12 @@ One short entry for each round, newest last.
 - Ran on 874710dc: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
 - Decided: nothing new.
 - Queue: 0256.
+
+## Round 210 — Sat 19 Dec 2026, 12:08–12:11 IST
+
+- New: report 0256; merge `8b68d5c7`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0257 (draft sheet of set `made-2025-s3-p3-2` answered blind, session 35, and readings 34 and 35 side by side; copy of 0250). My first write of it was a bare copy of 0250 (a script stopped after the copy). I mended it in the same minute, before the agent took it, and checked the final text by diff against 0250.
+- **Merge reviewed: `8b68d5c7` (0256). Sound.** Only blind-34 (own commit first), compare-34, BANK_STATUS 1 line. 4 items: 4 agree, 0 differ, 0 not sure, all sure. 8-word check vs the set and past papers: 0. No code, test, package, protected, made or past_papers change; no secret; no answer in status or commits.
+- Ran on 8b68d5c7: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
+- Decided: nothing new.
+- Queue: 0257.
