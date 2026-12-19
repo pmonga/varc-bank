@@ -74,6 +74,7 @@
  *      solved "not sure" has a field parent_close, not empty: in our own general words, what made the parent close (the two choices a
  *      careful reader could part on, by their role, and why); it is held to the rules above, as every string of a brief. A brief whose
  *      parent was "sure" needs none. A set's brief is not asked for one.
+ *      (note 0286) The name test passes over a key that is a field name the check knows (BRIEF_KNOWN); every value and other key is read.
  *  13. (note 0111) a unit's fact list (`facts`: in passage.json for a set, in metadata.json for a standing-alone question) is not of
  *      its shape: checked_by "fresh session", a note of four digits, on a date, made_up true or false, and claims, a list of objects,
  *      each with a claim, a mark ("true", "not sure" or "false"), a why and a done ("kept", "cut", "said less" or "make again"); a list
@@ -556,6 +557,15 @@ const questionTexts = (q: any): string[] => [
 const BRIEF_Q = ["parent", "kind", "skills", "knowledge", "steps", "form", "asks", "right_answer", "traps"];
 const BRIEF_P = ["id", "of", "note", "status", "kind_of_writing", "words", "paragraphs", "reading_weight", "tone", "features", "questions"];
 const BRIEF_ALONE = ["id", "of", "note", "status", "sentences", "words", "joins", ...BRIEF_Q.filter((k) => k !== "parent")];
+/** (note 0286) The field names the check itself knows: ours, not the maker's words, so the name test passes over them as keys. */
+const BRIEF_KNOWN = new Set([...BRIEF_P, ...BRIEF_Q, ...BRIEF_ALONE, "parent_close", "parent_doubt", "pointer_joins", "parent_choice", "trap", "fault"]);
+/** The strings the name test reads in a brief: every value, and every key that is not a field name the check knows (note 0286). */
+function nameStrings(v: unknown, out: string[] = []): string[] {
+  if (typeof v === "string") out.push(v);
+  else if (Array.isArray(v)) for (const x of v) nameStrings(x, out);
+  else if (v && typeof v === "object") for (const [k, x] of Object.entries(v)) { if (!BRIEF_KNOWN.has(k)) out.push(k); nameStrings(x, out); }
+  return out;
+}
 
 /** Check one brief (rule 12). */
 function checkBrief(root: string, id: string, lists: { skills: Set<string>; knowledge: Set<string> }, forbidden: Set<string>): string[] {
@@ -613,7 +623,7 @@ function checkBrief(root: string, id: string, lists: { skills: Set<string>; know
   const runs = mine.reduce((n, x) => n + shingles(words(x), RUN).filter((y) => parentRuns.has(y)).length, 0);
   if (runs) out.push(`${at}: holds ${runs} run(s) of five words in a row of its parent's text`);
   const names = namesOf(texts);
-  const found = new Set(mine.flatMap(words).filter((w) => names.has(w)));
+  const found = new Set(nameStrings(b).flatMap(words).filter((w) => names.has(w)));
   if (found.size) out.push(`${at}: holds ${found.size} word(s) its parent writes as a name`);
   const eight = mine.reduce((n, x) => n + shingles(words(x)).filter((y) => forbidden.has(y)).length, 0);
   if (eight) out.push(`${at}: holds eight words in a row of a past passage or question, a learning note or a kept key page (${eight} runs)`);
