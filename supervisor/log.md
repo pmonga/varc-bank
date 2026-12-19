@@ -2433,3 +2433,13 @@ One short entry for each round, newest last.
 - **Decided, the owner's to overrule (for-owner 16:47):** order notes hold four choices, each a whole order (no code change); odd-one notes hold five choices "Sentence 1".."Sentence 5", check-notes allows five for that skill only, test first.
 - Sent: 0279 (learning note of S-sentence-links, draft, no code change; mistakes from 37 of 140 ids by rule).
 - Queue: 0279.
+
+## Round 233 — Sat 19 Dec 2026, 17:02–17:05 IST
+
+- New: report 0279; merge `2abb5ba5`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0280 (blind reading of the S-sentence-links note; copy of 0278).
+- **Merge reviewed: `9809cebf..2abb5ba5` (0279). Sound.** Only the new note S-sentence-links (draft) + BANK_STATUS 1 line. No code, test, protected, package, past_papers or made change; no secret.
+- Read the note whole; answered the 4 items first: 4 of 4 agree. Mistakes by code: 140 ids, rule gives the same 37, counts = seen_in. 8-word: 0 vs past papers, 0 vs made, 0 vs other notes' passages and choices.
+- Ran on 2abb5ba5 (logs `~/scratch-varc/r233`): types 0; tests 502; check-notes, check-made, check.ts, check-copy, lists --check 0.
+- Decided: nothing new.
+- Queue: 0280.
