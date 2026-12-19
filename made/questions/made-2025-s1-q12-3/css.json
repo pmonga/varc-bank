@@ -1,0 +1,45 @@
+{
+  "asks": "what the writer aims at across the whole passage",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "two charges set out at the start; the first answered in the first three paragraphs, the second in the last"
+  },
+  "entry_point": "the first sentence, which names the two charges",
+  "ways": [
+    "Map the argument from its two charges"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "the contrast of the warm picture and the council's definition fills much of the first paragraph, so it looks like the point",
+      "parent_choice": "1",
+      "fault": "part for the whole"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "the masseurs are praised in the last paragraph, and the council's definition is quoted at length",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the passage is all about the chair, so setting it apart from the old practice seems a fair aim",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: it names what fills most of the first paragraph"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "asks": "what an uncommon word in the third paragraph suggests where it stands, its sense fixed by a contrast and by praise in its sentence",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "the chair could copy the old routines, but the better bath-houses seek what it alone can do; the pleasures are not poor copies, and the best chairs are prized for them"
+  },
+  "entry_point": "the sentence that sets 'poor copies of the hand' against the word",
+  "ways": [
+    "Earn the word from its contrast and its praise"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "new pleasures from a machine might seem beyond words",
+      "parent_choice": "4",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it shares a root with the word, so it looks like its plain form",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "the second charge, that the chair leaves out the person, makes its pleasures seem cold",
+      "parent_choice": "3",
+      "fault": "outside the text"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near: new pleasures can seem beyond words"
+    }
+  }
+}

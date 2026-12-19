@@ -1,0 +1,43 @@
+{
+  "asks": "how the barrier of new names in the second paragraph stands to the two charges set out at the start",
+  "kind": "purpose-of-part",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "the doubters come closer once they accept the cooler definition; a barrier of new names still remains, and it falls with understanding, taking much of the first charge with it"
+  },
+  "entry_point": "the turn word that opens the second paragraph, and its last sentence",
+  "ways": [
+    "Read the turn into the second paragraph"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "it does link the barrier to the charges, as the question asks",
+      "parent_choice": "4",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it repeats the paragraph's own point about the new names, which sounds faithful",
+      "parent_choice": "2",
+      "fault": "too strong"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "the second charge is indeed answered in the last paragraph, so the second paragraph can seem to stand on its own",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: it keeps the paragraph's point about new names"
+    }
+  }
+}

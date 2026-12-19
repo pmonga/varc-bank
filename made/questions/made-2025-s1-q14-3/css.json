@@ -1,0 +1,42 @@
+{
+  "asks": "which of four roles the quoting of the council's definition does not play",
+  "kind": "purpose-of-part",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "the cooler definition set against the warm picture; it speaks of no care or hands; with it, the chair's work falls within the word"
+  },
+  "entry_point": "the quoted definition in the first paragraph and the sentence after it",
+  "ways": [
+    "Tick off each role the first paragraph gives"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "'takes out' sounds like a fault rather than a role the writer wants",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "the passage speaks of doubters coming closer to the chair, which sounds less than placing it within the word",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "'challenges' sounds stronger than the passage's own words, so a strict reader strikes it",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: its verb sounds like a fault, not a role"
+    }
+  }
+}

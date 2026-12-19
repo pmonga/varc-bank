@@ -1,0 +1,38 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "Tick off each role the first paragraph gives",
+      "steps": [
+        "See what the council's definition stands for: the cooler view, set against the popular picture of warmth passed by hand.",
+        "Tick off what it does in the first paragraph: it stands against the warm picture, it speaks of no care, and it lets the chair's rollers fall within the word.",
+        "The role left over, a scale of good and poor massage, is the one it does not play."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the passage says nothing in the definition speaks of care; moving massage from warmth to cool method changes what it is taken to carry, so this is a role it plays"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the passage says that, with the definition accepted, the chair's rollers fall within the word; this is a role it plays"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the definition is set against the warm picture, which the writer calls sentimental, and it widens the word beyond it; this is a role it plays, so it is not the exception"
+    }
+  ],
+  "check": "the first paragraph sets the definition against the sentimental picture, says nothing in it speaks of care, and says the rollers fall within the word once it is accepted; nowhere does the passage use it, or anything else, to rank one massage above another",
+  "sure": "sure",
+  "doubt": null
+}

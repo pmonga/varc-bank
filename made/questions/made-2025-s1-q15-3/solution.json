@@ -1,0 +1,37 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "Earn the word from its contrast and its praise",
+      "steps": [
+        "Find the uncommon word in the third paragraph and see what it is set against: poor copies of the hand, the old routines the chair could have copied.",
+        "Take the sense that makes the pleasures the chair's own, which the same sentence praises.",
+        "Choose that word."
+      ],
+      "skills": [
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "the same sentence and the paragraph before give the chair's work plain names and describe each pleasure; nothing says they cannot be described"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the sentence sets the pleasures against 'poor copies of the hand'; they are what cannot be copied, the reverse of imitative"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the sentence praises these pleasures, and says the best chairs are prized for them; the charge comes from the doubters, not from this sentence"
+    }
+  ],
+  "check": "the third paragraph seeks 'what the chair alone can do', and the sentence says the pleasures are not poor copies but inimitable, and prized; the chosen word means of which there is no other like it, and adds nothing",
+  "sure": "sure",
+  "doubt": null
+}
