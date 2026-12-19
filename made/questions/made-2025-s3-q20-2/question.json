@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q20-2",
+  "answer_form": "choice",
+  "text": "Which of the following changes has the firm not yet even begun to make, as the passage tells it?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Sharing the setting of Lantern Hall's rules with the Table"
+    },
+    {
+      "id": "2",
+      "text": "Marking every crate with the name of the stall that first bought it"
+    },
+    {
+      "id": "3",
+      "text": "Keeping the setting of Lantern Hall's rules in its own hands"
+    },
+    {
+      "id": "4",
+      "text": "Handing the whole of Lantern Hall over to the stallholders"
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s3-p3-2"
+}

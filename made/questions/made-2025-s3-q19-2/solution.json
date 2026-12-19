@@ -1,0 +1,39 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "Test each feature against both rules",
+      "steps": [
+        "Test the bitter dispute: the Crate Order's is in the first paragraph and the Sallow Rule's walkout in the second, so it is shared.",
+        "Test the matching clauses: the second paragraph says the order was copied clause for clause, so it is shared.",
+        "Test the depot run by the firm: each rule takes the crates into the firm's keeping, so it is shared.",
+        "Users leaving is tied to a cold store in 1949, and the Crate Order never took effect; choose it."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "both did: the Crate Order would gather the crates into a depot the firm would run, and the Sallow Rule took the yard's crates into a depot of Walter Haddow's own"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the second paragraph says the Crate Order was copied clause for clause from the Sallow Rule, so the match holds for both"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "both did: the Crate Order's bitter dispute with the stallholders is in the first paragraph, the Sallow Rule's bitter walkout by the carters in the second"
+    }
+  ],
+  "check": "the last paragraph ties the carters' leaving to the cold store of 1949, nine years before the Sallow Rule, and says the Crate Order never took effect; the other three hold for both rules",
+  "sure": "sure",
+  "doubt": null
+}
