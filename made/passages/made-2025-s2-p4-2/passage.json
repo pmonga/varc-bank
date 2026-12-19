@@ -51,5 +51,145 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-19",
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0245",
+    "on": "2026-12-19",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "A lift's controller can log each trip, time the waits, count how often the doors open and weigh the load in the car.",
+        "mark": "true",
+        "why": "Lift controllers and their monitoring keep trip counts, door cycles and call waiting times; load-weighing devices are common, for overload and dispatch. The tower is made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "Lifts in an office building are most crowded when people arrive at the start of the working day.",
+        "mark": "true",
+        "why": "The morning up-peak is the standard heavy load that office lift systems are designed around.",
+        "done": "kept"
+      },
+      {
+        "claim": "At its barest, a lift is a car moved up and down a shaft.",
+        "mark": "true",
+        "why": "That is what a lift is; office lifts are mostly roped traction lifts, drawn up and down.",
+        "done": "kept"
+      },
+      {
+        "claim": "Some who run buildings treat a lift as machinery only, and what riders feel as noise.",
+        "mark": "true",
+        "why": "A claim of what some people believe, set up by the writer as the view to be rejected; it claims only that some hold it, and a purely mechanical stance is common enough.",
+        "done": "kept"
+      },
+      {
+        "claim": "How a wait feels to the person standing through it is real, beside the length the timer gives.",
+        "mark": "true",
+        "why": "The writer's view, given as such; it fits the well-known finding that felt waiting differs from clock time and matters to riders.",
+        "done": "kept"
+      },
+      {
+        "claim": "Riders' notes, comments and complaints are a way for a manager to learn how riders find the lift.",
+        "mark": "true",
+        "why": "Complaints and feedback are the usual way any building or service learns how its users find it.",
+        "done": "kept"
+      },
+      {
+        "claim": "A bad event in a lift, such as being stuck, can stay in riders' memory and colour what they expect on later trips.",
+        "mark": "true",
+        "why": "Fear and memory after such an event are well known; people who have been stuck often feel uneasy in lifts afterwards.",
+        "done": "kept"
+      },
+      {
+        "claim": "Riders' accounts cannot take the place of the measured record.",
+        "mark": "true",
+        "why": "The writer's argument, given as such; it is sound, since accounts do not give counts or times.",
+        "done": "kept"
+      },
+      {
+        "claim": "Knowing a thing both by measure and by how people meet it gives a fuller grasp than either way alone.",
+        "mark": "true",
+        "why": "The writer's argument, given as such; it is the usual case made for joining measured and lived accounts.",
+        "done": "kept"
+      },
+      {
+        "claim": "Architects decide where a building's lift shafts go.",
+        "mark": "true",
+        "why": "Placing the cores and shafts is part of a building's design, done by its architects with engineers.",
+        "done": "kept"
+      },
+      {
+        "claim": "Lifts are inspected by inspectors at set times, in many places once a year.",
+        "mark": "true",
+        "why": "Periodic inspection of lifts is required in most places; yearly is common, though some places ask for it more often. Said here of the made-up tower.",
+        "done": "kept"
+      },
+      {
+        "claim": "Riders in a lift may hear the hum of its motor.",
+        "mark": "true",
+        "why": "A lift's drive and motor make a sound that carries to the car, more or less loudly.",
+        "done": "kept"
+      },
+      {
+        "claim": "A lift may sound a chime as it reaches a floor.",
+        "mark": "true",
+        "why": "Arrival chimes and gongs are common, and required by some codes.",
+        "done": "kept"
+      },
+      {
+        "claim": "Lifts often have a mirror, and riders in a full car tend to avoid each other's eyes.",
+        "mark": "true",
+        "why": "Mirrors in lift cars are common; avoiding eye contact in a crowded lift is well-known behaviour.",
+        "done": "kept"
+      },
+      {
+        "claim": "Office cleaners often work outside office hours, and may be leaving as the day's workers arrive.",
+        "mark": "true",
+        "why": "Office cleaning is commonly done at night or early in the morning.",
+        "done": "kept"
+      },
+      {
+        "claim": "Lift doors close after a set time and can close against something slow to pass, such as a trolley's wheels.",
+        "mark": "true",
+        "why": "Doors close on a timer; their sensors reopen them, but low or slow loads are often struck first. A detail of the made-up case, true of lifts in general.",
+        "done": "kept"
+      },
+      {
+        "claim": "A visitor can be unsure which button on a lift's panel stands for the street floor.",
+        "mark": "true",
+        "why": "Panels mark the street floor in different ways (G, L, 0, 1 and others), and visitors are known to be confused by them.",
+        "done": "kept"
+      },
+      {
+        "claim": "A person in a hurry feels each stop of a lift as a delay.",
+        "mark": "true",
+        "why": "A well-known fact of how waiting feels: hurry and worry make waits feel longer.",
+        "done": "kept"
+      },
+      {
+        "claim": "People asked again about the same experience a year later tell it differently.",
+        "mark": "true",
+        "why": "Memory is rebuilt each time it is recalled; accounts of the same event shift over time. Said here of the made-up tower's riders.",
+        "done": "kept"
+      },
+      {
+        "claim": "One person's account of a thing can touch on several matters that separate meters each measure alone.",
+        "mark": "true",
+        "why": "The writer's view, given as such; plainly true, since an account is not bound to one measure.",
+        "done": "kept"
+      },
+      {
+        "claim": "How long a rider waits for a lift is worth timing and keeping.",
+        "mark": "true",
+        "why": "A choice of question 21 stated as a general claim (note 0129); waiting time is a standard measure of a lift's service.",
+        "done": "kept"
+      },
+      {
+        "claim": "A rider's own account, with no meter behind it, can tell a manager something true.",
+        "mark": "true",
+        "why": "A choice of question 21 stated as a general claim (note 0129); riders' reports of faults and trouble are a common and true source of knowledge.",
+        "done": "kept"
+      }
+    ]
+  }
 }
