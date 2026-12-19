@@ -2012,3 +2012,13 @@ One short entry for each round, newest last.
 - Ran on f436431d: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 files (46/0/0).
 - Decided: nothing.
 - Queue: 0236.
+
+## Round 190 — Sat 19 Dec 2026, 08:41–08:46 IST
+
+- New: report 0236; merge `44309168`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0237 (brief 2025-s2-p1 loosened to the moves of its argument, as 0220/0226; no unit made; live p1-5 untouched).
+- **Merge reviewed: `44309168` (0236). Sound.** Only blind-92.json, compare-92.json, readers-91-92.json + BANK_STATUS 1 line; blind commit alone first. Readers: 8 all agree and sure. I answered s3-q12-91 first myself: agree, sure. No made/, code, test, package, protected or past_papers change; no secret.
+- Ran on 44309168: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 files (46/0/0).
+- for-owner: the Fable trial pairs are ready for the planning chat.
+- Decided: nothing.
+- Queue: 0237.

@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 08:46 IST, round 190.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `44309168` (0236 merge). Report 0236 read whole. **Sound.**
+  - Diff `f436431d..44309168`: only `trial/fable/checks/blind-92.json`, `compare-92.json`, `readers-91-92.json`, BANK_STATUS 1 line. Blind commit `44cf6da5` alone first. blind-91/compare-91 unchanged. No made/, code, test, package, protected or past_papers change; no secret.
+  - readers-91-92 (by code): 8 items, all agree and all sure; part 0, not sure 0.
+  - Read s3-q12-91 myself (answer first): 2, agrees with maker; choice 1 is more than the likeness needs. Sure.
+  - Ran (main 44309168): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/0).
+  - Agent copied blind-91.json into the scratch root unopened (the readers run needs it); fine.
+- **Trial done:** for-owner entry 08:44 says the pairs are ready for the planning chat (pair files, key.json last). Bank stays on its own model until it decides.
+- **Sent this round:** 0237, brief `made/briefs/2025-s2-p1.json` loosened to moves (as 0220/0226; no RULES.md change; no word of nature/creature/researcher cast; rule-4 fields equal by agent's script; three walks of life outside the study of living things).
+- **Queue:** 0237 (waiting).
+- **On 0237:** only the brief + BANK_STATUS 1 line; read the brief whole myself; rule-4 fields equal by my own code against `44309168` (id, of, status, words, paragraphs, tone, keys, feature count, each question's parent/kind/skills/knowledge/form, trap counts, parent_choice, fault). Live `made-2025-s2-p1-5` untouched.
+- **Next, one note at a time:** remake of 2025-s2-p1 from the loosened brief (copy of 0228; new id -6; live p1-5 stays until new is validated); its fact list (as 0229); blinds (as 0230/0231); validate + take out p1-5 (as 0232). Then the same for 2025 s2 p4 and s3 p3. Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Note file 0226 is missing from `mail/to-agent/`:** taken back in round ~176 (for-owner 03:40) and sent again under the same number; the report exists. Not a fault; noted only.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 189 (the top of state then)
 **Written:** Sat 19 Dec 2026, 08:33 IST, round 189.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -13,8 +33,6 @@
 - **On 0236:** only blind-92.json, compare-92.json, readers-91-92.json, BANK_STATUS 1 line; blind commit alone first; blind-91/compare-91 unchanged. Read any part / not sure myself, and s3-q12-91 in any case.
 - **Next, on 0236's report:** for-owner: the two pairs ready for the planning chat (pair files, key.json last), with fact lists (s3-p2-91 has 1 make-again claim) and both readings. Then the other live sets with a one-for-one cast (2025 s2 p1, s2 p4, s3 p3): loosen brief, remake; CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
-
-## Earlier rounds
 
 ### Round 188 (the top of state then)
 **Written:** Sat 19 Dec 2026, 08:24 IST, round 188.

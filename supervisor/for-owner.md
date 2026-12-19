@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 08:44 IST. The Fable trial is ready for your read (0236). Sound.** All checks pass (500 tests) on `main` `44309168`.
+  - Second blind reading: 8 of 8 agree with the makers. The two readers agree with each other on all 8, and both are sure on all 8.
+  - I answered the one question a reader had a doubt on (slot 3 passage 2 set, question 3) myself: I agree with the maker, sure.
+  - **What to read, in the bank:** `trial/fable/pair-2025-s1-p3.md` and `trial/fable/pair-2025-s3-p2.md` (Set A and Set B, no answers). Then `trial/fable/key.json` last. Fact lists are in each set's `passage.json`: slot 1 set 18 of 18 true; slot 3 set 17 true, 1 not sure. Readings in `trial/fable/checks/`. Time and tokens of each maker in `trial/fable/makers.json`.
+  - Until you decide, the bank stays on its own model.
+  - **Sent:** 0237, the brief of 2025 slot 2 passage 1 loosened to the moves of its argument (the next of the three live sets whose cast stands one for one with its parent's). Its remake follows; the live set stays until the new one is validated.
+
 - **19 Dec 2026, 08:33 IST. The first blind reading of the Fable sets is done (0235). Sound.** All checks pass (500 tests) on `main` `f436431d`.
   - 8 of 8 trial questions answered blind agree with the makers; none marked unsure.
   - **Sent:** 0236, the second and last blind reading, set side by side with the first. Then the pairs come to you.
