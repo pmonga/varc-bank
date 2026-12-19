@@ -2357,3 +2357,14 @@ One short entry for each round, newest last.
 - 2024 slot 3's two sets are now live. Sent: 0272 (the 6 alone of 2024 slot 3 made from briefs, draft; copy of 0217 brought up to date: walk of life, exact fault labels, steps by the parent's count, at most one pointer-only join though brief q06 says 2; each parent's world barred, read from the parents' stems by me, none of their text in the note).
 - Decided: nothing new.
 - Queue: 0272.
+
+## Round 226 — Sat 19 Dec 2026, 15:22–15:35 IST
+
+- New: report 0272; merge `0fa67b13`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0273 (fact lists of the six alone of 2024 slot 3; copy of 0222, brought up to 0268's rules; shape units `made-2024-s2-q05-1`, `q16-1`).
+- **Merge reviewed: `0fa67b13` (0272). Sound.** Only the 6 new unit folders (24 files, all added) + BANK_STATUS 1 line (counts only). No code, test, package, protected, checks or past_papers change; no secret.
+- Read all 6 texts whole and answered each first: 6 of 6 agree with the record, all sure. Every wrong choice, gap and sentence ruled out by its mark. Summaries' right choice not longest (0 of 2). All cases made up and said so; off the barred parent worlds; moves carried, no real story retold (as ruled 18 Dec 21:17).
+- 8-word check (`r226/ng.py`, 24 files vs `past_papers/read/`): 0.
+- Ran on 0fa67b13: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (48/0/6).
+- Decided: nothing new.
+- Queue: 0273.

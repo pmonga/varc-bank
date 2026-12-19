@@ -1,6 +1,23 @@
 # The supervisor's state
 
-**Written:** Sat 19 Dec 2026, 15:02 IST, round 225.
+**Written:** Sat 19 Dec 2026, 15:35 IST, round 226.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `0fa67b13` (0272 merge). Report 0272 read whole. **Sound.**
+  - Diff `df7121f6..0fa67b13`: only the 6 new unit folders (24 files, all added) + BANK_STATUS 1 line (counts only). No code, test, package, protected, checks or past_papers change; no secret.
+  - Read all 6 texts whole; answered each first: 6 of 6 agree with the record (all "sure"). Trap labels as the brief. q06/q08 orders sound, odd one clear. q19/q20 each wrong gap ruled out by a mark. Summaries: right choice longest 0 of 2 (q01 27 vs 29; q18 32 vs 34).
+  - Subjects: yo-yo club, marquee firm, pewter dating, lone running, slate town, buskers; all made up and said so; off the barred parent worlds. Each carries its parent's moves (as the brief means to), no cast one for one with a real story: same case as the ruling of 18 Dec 21:17. Nothing new decided.
+  - 8-word check (`r226/ng.py`, 24 files vs `past_papers/read/`): 0.
+  - Ran (main 0fa67b13, logs in `~/scratch-varc/r226`): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (48/0/6).
+- **Sent this round:** 0273, the fact lists of the six (copy of 0222, brought up to 0268's rules: shape units `made-2024-s2-q05-1`, `q16-1`; reports/scratch of 0259–0272 barred; no choice words in the report).
+- **Queue:** 0273 (waiting).
+- **On 0273:** only the six metadata.json `facts` (+ text only under rule 6) + BANK_STATUS 1 line; no make-again (or named); made-active --dry 48/0/6. Then two blind sessions of the draft sheet (6 items, as 0224/0225 and 0269/0270) and readers; then validate + active (as 0227/0271). Then the next step of the owner's order (entry 16: CAT 2024 done → notes for the skills with none; then back by year): check what of entry 13/16 is still owed before choosing.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 225 (the top of state then)
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
 - **Head of `main` last reviewed:** `df7121f6` (0271 merge). Report 0271 read whole. **Sound.**
@@ -13,7 +30,6 @@
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
 
-## Earlier rounds
 
 ### Round 224 (the top of state then)
 
