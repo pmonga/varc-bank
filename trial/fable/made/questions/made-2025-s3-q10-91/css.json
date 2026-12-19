@@ -1,0 +1,42 @@
+{
+  "asks": "which described method comes nearest to the opposite of a school of thought the passage names",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "the keystone school holds that there is one first rule of good making and that every narrower rule follows from it by deduction"
+  },
+  "entry_point": "the sentence of the first paragraph that names the keystone school",
+  "ways": [
+    "The school's test, then each method against it"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "its name sounds like the reverse of a narrow, one-rule view, and it welcomes every kind of instrument",
+      "parent_choice": "1",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it opens with the ear and the first impression, the very thing usually set against a rule book",
+      "parent_choice": "2",
+      "fault": "half right"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "it carries the name of custom, the old makers' side of the quarrel",
+      "parent_choice": "4",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: it opens with the ear, the usual rival of a rule, and only its last clause brings the first rule back"
+    }
+  }
+}

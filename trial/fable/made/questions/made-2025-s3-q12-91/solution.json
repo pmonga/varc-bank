@@ -1,0 +1,38 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Chain, gap, and the denial test",
+      "steps": [
+        "Lay out the chain: several rival traditions, each starting from its own premises about use; a gauge book that reasons faithfully from whatever fixed premises it is given.",
+        "Find the gap: for the instrument on the bench, which tradition's premises is the book to be given?",
+        "Pick the choice that fills the gap with a reasoned way of matching kinds of instrument to traditions.",
+        "Deny it: with no reasoned way to match them, nobody can hand the book its premises and the likeness guides no grading. Choose it."
+      ],
+      "skills": [
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-argument-support",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the likeness needs only a way to choose premises for a case; it does not need a world with no instrument between two kinds, and a mixed case can still be assigned by reasons"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the likeness rests on many accounts, none expected to absorb the rest, and the essay says they will go on diverging; one governing tradition would end what the comparison stands on"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the essay calls them rival accounts that will go on diverging; agreement on every instrument would contradict that and make the choice of premises pointless"
+    }
+  ],
+  "check": "the fourth paragraph says the book cannot supply its premises, and the last says the rival accounts start from different premises about use; so the likeness helps in practice only if the right account can be picked for each instrument by reasons; denied, the book has nothing settled to start from; the other three either ask for more than this or undo the many diverging accounts",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,38 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Tick off each job against the first paragraph",
+      "steps": [
+        "See what the handbook's definition stands for: the cooler, newer view of cooking, set against the older idea of a meal as affection.",
+        "Tick off what it does: it stands against the older idea; it makes a dish carry only a change where it once carried feeling; whoever accepts it has moved some way towards the water bath.",
+        "The job left over, a test of good and poor cooks, is nowhere in the paragraph: that is the one it does not do."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "this is a job it does: the paragraph says 'Against it stands a cooler definition', where 'it' is the popular idea of a meal as affection"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "this is a job it does: whoever accepts the handbook's wording 'has already moved some way towards the water bath'"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "this is a job it does: on the older view a dish carries feeling, on the newer 'only a change, soberly brought about'"
+    }
+  ],
+  "check": "the definition says what cooking is, a change of raw food by heat over time; neither it nor the paragraph ranks one cook above another; each of the other three jobs has its own sentence in the paragraph",
+  "sure": "sure",
+  "doubt": null
+}

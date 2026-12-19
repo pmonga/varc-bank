@@ -1,0 +1,39 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "The school's test, then each method against it",
+      "steps": [
+        "Say the keystone school's test as the first paragraph gives it: there is one first rule of good making, and every narrower rule follows from it.",
+        "Strike the 'open door' guild and the 'custom' panel: under their names, each still draws its rulings from a single first rule.",
+        "Strike the writer who trusts the ear: her name and her opening oppose the school, but her last clause keeps an impression only when her one founding rule yields it.",
+        "The panel that grades by cases admits no rule above remembered instruments, so it turns from the test itself; its hope of like gradings is only a shared concern. Choose it."
+      ],
+      "skills": [
+        "S-apply-idea",
+        "S-eliminate"
+      ],
+      "knowledge": [
+        "K-academic-vocabulary",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "its breadth is only in what it admits; it still grades by working down from one master rule, which is the keystone school's own way"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "its closing clause lets the impression stand only when it can be deduced from one founding rule, so the verdict still comes from a first rule"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "it derives each ruling from one first rule and turns to custom only where that rule is silent; custom comes second to the school's own test"
+    }
+  ],
+  "check": "the first paragraph glosses the school as holding one first rule from which every narrower rule follows, the rest being deduction; three of the methods still draw each ruling from a single first rule, whatever they are called; only the method that compares case with case and sets no rule above the cases gives up that way of reaching a verdict",
+  "sure": "sure",
+  "doubt": null
+}

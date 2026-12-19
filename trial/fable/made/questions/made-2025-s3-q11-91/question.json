@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q11-91",
+  "answer_form": "choice",
+  "text": "Which of these two-sentence accounts gives the fullest and most faithful outline of the essay as a whole?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The essay weighs the appeal of grading by a written book against the doubt that a book can grasp what it grades, and warns that turning a master's judgement into rules strips out its depth. It grants that a book reasons well from given premises across many instruments, and uses map projections to suggest that making has several lasting traditions of one form."
+    },
+    {
+      "id": "2",
+      "text": "The essay weighs the appeal of grading by a written book against the doubt that a book can grasp what it grades, and holds that rules, if carefully drafted, keep the depth of a master's judgement. It grants that a book reasons well from given premises across many instruments, and uses map projections to foretell that the traditions of making will one day settle into a single account."
+    },
+    {
+      "id": "3",
+      "text": "The essay welcomes the gauge book because its verdicts so closely resemble a master's, and takes that likeness as a sign that the book may be trusted to grade the town's instruments unaided. It adds that a book reasons without fatigue from given premises across many instruments, and that map projections show how several traditions of making can share one form."
+    },
+    {
+      "id": "4",
+      "text": "The essay argues that a written book cannot grasp what it grades, and that turning a master's judgement into rules strips out its depth. It concludes that formal methods of grading have no value to a guild and should be kept out of its work in every case, since the traditions of making differ too widely for any schedule to follow even one of them."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s3-p2-91"
+}

@@ -1,0 +1,45 @@
+{
+  "asks": "what the writer aims at across the whole passage",
+  "kind": "main-idea",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "two doubts about the water bath set out at the start; the first met through three paragraphs, the second in the last"
+  },
+  "entry_point": "the first sentence, which lists the two doubts, and the opening of the last paragraph, which turns to the second",
+  "ways": [
+    "The two doubts and where each is answered"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "it names people the passage praises and a source the passage quotes",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the passage is about a new method, and shows results that belong to it alone",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "the contrast of the two ideas of cooking fills much of the long first paragraph",
+      "parent_choice": "1",
+      "fault": "part for the whole"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "the whole passage",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: the contrast is really there, but it is one step of the defence"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "asks": "which assumption must hold for the comparison with map projections to guide actual grading",
+  "kind": "assumption",
+  "rests_on": {
+    "paragraphs": [
+      4,
+      5
+    ],
+    "in_our_words": "the book reasons from fixed premises but cannot supply them; the traditions are many, each with its own premises about use, and context decides which one an instrument calls for"
+  },
+  "entry_point": "the last paragraph's comparison, read with the last sentence of the fourth paragraph",
+  "ways": [
+    "Chain, gap, and the denial test"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "sorting instruments by tradition would be simplest if every one fell cleanly into a single kind",
+      "parent_choice": "2",
+      "fault": "too strong"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "a single book for all instruments is what the gauge book's backers hope for",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "if all traditions agreed, the book could be used at once with no further question",
+      "parent_choice": "4",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: it also concerns matching instruments to traditions, but demands far more than is needed"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Untangle the stem, then test each statement",
+      "steps": [
+        "Restate the stem: three statements follow from the essay; find the one that does not.",
+        "Find the statement that has the essay foretell a single account of the good fiddle and makes the player and the place beside the point.",
+        "The last paragraph says the rival accounts will go on diverging and that context is rightly prized; that statement is the exception. Choose it."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the last paragraph says the projections share one structure and that the makers' traditions may be like this, each beginning from premises about use and reasoning to a verdict; it is supported, so it is not the exception"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "it restates the second paragraph: one who cannot hear cannot know what the numbers are for, and his verdicts copy the form of judgement without its ground; it is supported"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the first paragraph says the book does not tire or favour and gives the same verdict each day, and the second doubts that it grasps what it judges; the statement follows from both"
+    }
+  ],
+  "check": "the last paragraph says the accounts of excellence will go on diverging and that which one an instrument calls for depends on who will play it and where, a knowledge the old makers were right to prize; a statement that foretells one merged account and drops the player and the place reverses both points; each of the other three restates a paragraph",
+  "sure": "sure",
+  "doubt": null
+}

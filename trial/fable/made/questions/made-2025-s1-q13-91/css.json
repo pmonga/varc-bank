@@ -1,0 +1,43 @@
+{
+  "asks": "how the barrier named in the second paragraph stands to the doubts set out at the start",
+  "kind": "purpose-of-part",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "the barrier of new terms that for a time keeps the bath's food from seeming cooked, and that understanding removes"
+  },
+  "entry_point": "the turn word in the second paragraph's first sentence, and that paragraph's last sentence",
+  "ways": [
+    "From the end of the first paragraph to the end of the second"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "the barrier is about words, and the doubts seem to be about food and the cook",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it does link the barrier to the first doubt, and the new terms are indeed hard for the newcomer",
+      "parent_choice": "4",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "the paragraph does say that each old word has been supplanted",
+      "parent_choice": "2",
+      "fault": "too strong"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: right about the terms and the doubt, wrong only in making the barrier final"
+    }
+  }
+}

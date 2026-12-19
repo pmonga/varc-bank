@@ -1,0 +1,55 @@
+{
+  "id": "made-2025-s1-p3-91",
+  "family": "2025-s1-p3",
+  "source": "our own writing",
+  "text": "Two doubts are commonly raised against cooking in a water bath, where food sealed in a bag is held for hours in water kept at one exact temperature: first, whether what comes out of the bag has been cooked at all; second, whether a method that runs by thermometer and clock leaves any place for the cook. The first doubt rests on an older and still popular idea of cooking, in which a meal is affection made edible: warmth that passes, by way of the pot, from the one who stands at the stove to the one who sits at the table. Against it stands a cooler definition, which I take from the handbook of the Guild of Cooks of Verrow (town, guild and handbook are all invented for this essay): cooking is 'the deliberate change of raw food, by heat applied over time, into food ready to be eaten'. On the older view a dish carries feeling; on the newer it carries only a change, soberly brought about. Whoever accepts the handbook's wording has already moved some way towards the water bath, since a bag held at a steady heat changes raw food as surely as any flame does; yet the method still strikes such a person as strange.\nA barrier, however, remains, and it is one of vocabulary. The cook raised at the stove thinks in sear and simmer, in resting and reducing; the water bath answers in core temperatures, holding times and tolerances of half a degree. None of the old words has been translated; each has simply been supplanted, so that a recipe for the bath reads, to the uninitiated, like the settings of a machine, and what is set on a machine, the doubter concludes, can scarcely be called cooked. But the barrier is not permanent. Once it is understood what the bath in fact does (the holding time is merely the old cook's patience given a number) the estrangement dissolves, and with it the suspicion that what leaves the bag is something other than cooked food.\nThose who take the bath seriously, moreover, do not use it to counterfeit the stove. They could, of course, go on reproducing the old patterns (the roast, the braise, the poached fish) only more reliably. The most thoughtful among them, however, look, to their great credit, for results that are sui generis: a cut of beef rosy from edge to edge, with scarcely a grey band beneath its seared crust; an egg whose yolk has thickened to a spoonable custard; textures that the stove yields rarely, if at all, and that owe nothing to the imitation of it.\nAs for the second doubt, that the bath dispenses with the cook, it need not detain us long. The thermometer chooses nothing. Someone must still decide which cut, at what temperature and for how many hours; someone must taste, and judge, and begin again when the judgement was wrong. What the method removes is not the person but a certain vigilance, the hovering and the anxious lifting of lids, and a cook freed from hovering is a cook with more attention to spare for everything else.",
+  "paragraphs": [
+    "Two doubts are commonly raised against cooking in a water bath, where food sealed in a bag is held for hours in water kept at one exact temperature: first, whether what comes out of the bag has been cooked at all; second, whether a method that runs by thermometer and clock leaves any place for the cook. The first doubt rests on an older and still popular idea of cooking, in which a meal is affection made edible: warmth that passes, by way of the pot, from the one who stands at the stove to the one who sits at the table. Against it stands a cooler definition, which I take from the handbook of the Guild of Cooks of Verrow (town, guild and handbook are all invented for this essay): cooking is 'the deliberate change of raw food, by heat applied over time, into food ready to be eaten'. On the older view a dish carries feeling; on the newer it carries only a change, soberly brought about. Whoever accepts the handbook's wording has already moved some way towards the water bath, since a bag held at a steady heat changes raw food as surely as any flame does; yet the method still strikes such a person as strange.",
+    "A barrier, however, remains, and it is one of vocabulary. The cook raised at the stove thinks in sear and simmer, in resting and reducing; the water bath answers in core temperatures, holding times and tolerances of half a degree. None of the old words has been translated; each has simply been supplanted, so that a recipe for the bath reads, to the uninitiated, like the settings of a machine, and what is set on a machine, the doubter concludes, can scarcely be called cooked. But the barrier is not permanent. Once it is understood what the bath in fact does (the holding time is merely the old cook's patience given a number) the estrangement dissolves, and with it the suspicion that what leaves the bag is something other than cooked food.",
+    "Those who take the bath seriously, moreover, do not use it to counterfeit the stove. They could, of course, go on reproducing the old patterns (the roast, the braise, the poached fish) only more reliably. The most thoughtful among them, however, look, to their great credit, for results that are sui generis: a cut of beef rosy from edge to edge, with scarcely a grey band beneath its seared crust; an egg whose yolk has thickened to a spoonable custard; textures that the stove yields rarely, if at all, and that owe nothing to the imitation of it.",
+    "As for the second doubt, that the bath dispenses with the cook, it need not detain us long. The thermometer chooses nothing. Someone must still decide which cut, at what temperature and for how many hours; someone must taste, and judge, and begin again when the judgement was wrong. What the method removes is not the person but a certain vigilance, the hovering and the anxious lifting of lids, and a cook freed from hovering is a cook with more attention to spare for everything else."
+  ],
+  "word_count": 526,
+  "paragraph_count": 4,
+  "subject": "a defence of cooking in a water bath against two doubts: that its food is not really cooked, and that it leaves out the cook; a made-up guild's handbook gives the cooler definition",
+  "kind_of_writing": "an argued defence of a new way of cooking, answering two doubts raised against it",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "sets out the two doubts about the water bath; sets the older, popular idea of a meal as affection passed from cook to eater against a cooler definition from a made-up guild's handbook; accepting the definition brings a doubter nearer the bath, which still seems strange"
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "names a barrier that remains: the bath's new terms have taken the place of the stove's old words, so its food hardly seems cooked; the barrier goes once what the bath does is understood, and the first doubt with it"
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "those who take the bath seriously could copy the stove's old dishes but, to their credit, look for results that are the bath's alone, named by a borrowed Latin phrase and shown in three cases"
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "answers the second doubt briefly and a little dismissively: the cook still decides, tastes and judges; the bath removes only the hovering"
+    }
+  ],
+  "tone": "persuasive and patient, a little dismissive of the second doubt",
+  "questions": [
+    "made-2025-s1-q12-91",
+    "made-2025-s1-q13-91",
+    "made-2025-s1-q14-91",
+    "made-2025-s1-q15-91"
+  ],
+  "made": "written by AI",
+  "note": "0233",
+  "status": "draft",
+  "version": 1,
+  "created": "2026-12-19",
+  "updated": "2026-12-19"
+}

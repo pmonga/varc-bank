@@ -1,0 +1,39 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "From the end of the first paragraph to the end of the second",
+      "steps": [
+        "Read how the first paragraph closes: whoever accepts the handbook's wording has moved some way towards the bath, though it still seems strange.",
+        "Read the second paragraph: a barrier of vocabulary remains, the doubter concludes the bath's food can scarcely be called cooked, but the barrier is not permanent and goes once what the bath does is understood.",
+        "So the barrier holds the doubters back, for a time, from taking the bath's food as cooked, which is the first doubt.",
+        "Choose the choice that ties the barrier to the first doubt and says that understanding removes it."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-signal-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the paragraph opens 'A barrier, however, remains', tying it to the doubters of the paragraph before, and it ends with the suspicion that the bag's food is not cooked food, which is the first doubt"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the passage never says cooking must be hard to follow; it says the strangeness of the terms dissolves once the bath is understood"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the paragraph says 'the barrier is not permanent' and that the estrangement dissolves; 'never again' turns a passing barrier into a final one"
+    }
+  ],
+  "check": "the second paragraph has the doubter conclude that what is set on a machine can scarcely be called cooked, then says the barrier is not permanent and that, once the bath is understood, the suspicion about what leaves the bag dissolves; the chosen choice says the same and no more",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q13-91",
+  "answer_form": "choice",
+  "text": "Three of the statements below can be drawn from the essay, and one cannot. Which is the one that the essay gives no ground for?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The essay treats the rival traditions of making as resembling map projections in that their results conflict while their form is shared: each starts from premises about use and reasons its way to a verdict."
+    },
+    {
+      "id": "2",
+      "text": "Since the traditions share a single form, the essay expects them to merge into one account of the good fiddle. A grader would then have no need to ask who will play an instrument or where."
+    },
+    {
+      "id": "3",
+      "text": "A clerk unable to hear what the measurements are meant to secure would not know their purpose. His gradings might then match a master's in appearance while lacking the basis that makes the master's sound."
+    },
+    {
+      "id": "4",
+      "text": "The gauge book would be even-handed and dependable in bulk, which is why the proposal deserves a hearing. Yet such merits do not show that the book understands the instruments that it is being used to grade."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s3-p2-91"
+}

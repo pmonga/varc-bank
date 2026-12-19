@@ -1,0 +1,4 @@
+{
+  "2025-s1-p3": { "model": "fable (the model asked of the Agent tool; its result names no model)", "minutes": 3.27, "tokens": 64164 },
+  "2025-s3-p2": { "model": "fable (the model asked of the Agent tool; its result names no model)", "minutes": 4.26, "tokens": 72406 }
+}

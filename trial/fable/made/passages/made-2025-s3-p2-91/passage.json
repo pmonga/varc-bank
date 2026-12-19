@@ -1,0 +1,62 @@
+{
+  "id": "made-2025-s3-p2-91",
+  "family": "2025-s3-p2",
+  "source": "our own writing",
+  "text": "Picture a town of fiddle makers, made up for this essay and called Carrowmere, whose guild must grade every instrument. The grading has been done by old makers who play a few bars, turn the fiddle in the light, and pronounce. Now some younger members propose a gauge book: a written schedule of measurements and tests that any clerk could apply. The picture is inviting. A book does not tire by the fortieth instrument, does not favour a nephew's work, and gives on Friday the verdict it gave on Tuesday. Its boldest advocates belong to what the town calls the keystone school, which holds that there is one first rule of good making and that every narrower rule, about a plate's thickness or a neck's set, follows from it by deduction.\nThe doubt is whether a book can grasp what it judges. An old maker's verdict is not an inference from measurements; it rests on a tacit knowledge of how wood answers a bow, never wholly put into words. A clerk with a gauge has the numbers and not the hearing. If he cannot hear, he cannot know what the numbers are for; and if he does not know that, his verdicts, however closely they resemble a master's, copy the outward form of judgement without its ground. That resemblance is a danger and no comfort: a ruling that sounds like understanding will be trusted as though it were.\nA further loss would remain even if the clerk were gifted. To codify a judgement is to cut it down to what a rule can carry. The master who passes a fiddle heavier than custom allows, because its maker meant it for a dance band, is weighing purpose, player and occasion together; the book, which must speak beforehand and in general, can record only that the plates are thick. What is lost is depth: the reasons that made the exception right.\nNone of this makes the book useless; it shows what the book is for. Give it fixed premises, that an instrument of this kind is meant for this use and that such a use demands these properties, and it will reason from them without fatigue or partiality across a thousand instruments. What it cannot do is supply the premises.\nHere mapmaking offers a comparison. No flat map can keep every property of the globe, so cartographers work with many projections whose pictures of the same lands cannot be reconciled: one keeps compass bearings straight and swells the lands near the poles, another keeps areas true and bends the shapes. Each serves its own part of the work, none is expected to absorb the rest, and yet all share one structure, a strict rule for carrying the points of the globe to the sheet. The makers' traditions may be like this. The dance fiddle and the chamber fiddle answer to rival accounts of excellence that will go on diverging, each beginning from premises about use and reasoning to a verdict. A gauge book could follow any one of them faithfully. Which account an instrument calls for depends on who will play it and where, and that is the knowledge of context the old makers were right to prize.",
+  "paragraphs": [
+    "Picture a town of fiddle makers, made up for this essay and called Carrowmere, whose guild must grade every instrument. The grading has been done by old makers who play a few bars, turn the fiddle in the light, and pronounce. Now some younger members propose a gauge book: a written schedule of measurements and tests that any clerk could apply. The picture is inviting. A book does not tire by the fortieth instrument, does not favour a nephew's work, and gives on Friday the verdict it gave on Tuesday. Its boldest advocates belong to what the town calls the keystone school, which holds that there is one first rule of good making and that every narrower rule, about a plate's thickness or a neck's set, follows from it by deduction.",
+    "The doubt is whether a book can grasp what it judges. An old maker's verdict is not an inference from measurements; it rests on a tacit knowledge of how wood answers a bow, never wholly put into words. A clerk with a gauge has the numbers and not the hearing. If he cannot hear, he cannot know what the numbers are for; and if he does not know that, his verdicts, however closely they resemble a master's, copy the outward form of judgement without its ground. That resemblance is a danger and no comfort: a ruling that sounds like understanding will be trusted as though it were.",
+    "A further loss would remain even if the clerk were gifted. To codify a judgement is to cut it down to what a rule can carry. The master who passes a fiddle heavier than custom allows, because its maker meant it for a dance band, is weighing purpose, player and occasion together; the book, which must speak beforehand and in general, can record only that the plates are thick. What is lost is depth: the reasons that made the exception right.",
+    "None of this makes the book useless; it shows what the book is for. Give it fixed premises, that an instrument of this kind is meant for this use and that such a use demands these properties, and it will reason from them without fatigue or partiality across a thousand instruments. What it cannot do is supply the premises.",
+    "Here mapmaking offers a comparison. No flat map can keep every property of the globe, so cartographers work with many projections whose pictures of the same lands cannot be reconciled: one keeps compass bearings straight and swells the lands near the poles, another keeps areas true and bends the shapes. Each serves its own part of the work, none is expected to absorb the rest, and yet all share one structure, a strict rule for carrying the points of the globe to the sheet. The makers' traditions may be like this. The dance fiddle and the chamber fiddle answer to rival accounts of excellence that will go on diverging, each beginning from premises about use and reasoning to a verdict. A gauge book could follow any one of them faithfully. Which account an instrument calls for depends on who will play it and where, and that is the knowledge of context the old makers were right to prize."
+  ],
+  "word_count": 536,
+  "paragraph_count": 5,
+  "subject": "whether a written gauge book could grade fiddles in place of the old makers of a made-up town; what such a book can and cannot do, and what map projections suggest about rival traditions of making",
+  "kind_of_writing": "an essay of philosophy that weighs a hope against its doubts, then argues by comparing two fields",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "an inviting picture: a made-up guild of fiddle makers is offered a gauge book any clerk could apply, tireless and even-handed; its boldest backers, the keystone school, hold that one first rule yields every narrower rule"
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "the doubt: a book and its clerk have the numbers and not the hearing, so their verdicts may copy the form of a judgement without its ground; the likeness to a master is called a danger"
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "a warning: to put a judgement into rules cuts it down to what a rule can carry, and the reasons behind a right exception are lost"
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "what the book suits: reasoning from fixed premises across very many instruments; it cannot supply the premises"
+    },
+    {
+      "paragraphs": [
+        5
+      ],
+      "what_it_does": "a comparison with mapmaking: many projections that cannot be reconciled, each for its own part, all of one structure; the traditions of making may be the same, they will keep diverging, and context decides which applies"
+    }
+  ],
+  "tone": "measured, questioning, analytical",
+  "questions": [
+    "made-2025-s3-q10-91",
+    "made-2025-s3-q11-91",
+    "made-2025-s3-q12-91",
+    "made-2025-s3-q13-91"
+  ],
+  "made": "written by AI",
+  "note": "0233",
+  "status": "draft",
+  "version": 1,
+  "created": "2026-12-19",
+  "updated": "2026-12-19"
+}

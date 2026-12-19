@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q10-91",
+  "answer_form": "choice",
+  "text": "The first paragraph names the keystone school and says what it holds. Each choice below describes an imagined body or writer and the method it takes up. Which method stands furthest from that school, as its nearest thing to a contrary?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "A guild in another town that calls its method 'the open door', because it admits instruments of every kind and country, and that grades each of them by working down from a single master rule about evenness of tone."
+    },
+    {
+      "id": "2",
+      "text": "A panel that calls its method 'grading by custom', after the habits of the old makers, and that derives each ruling from one first rule about the wood, turning to custom only where that rule gives no answer."
+    },
+    {
+      "id": "3",
+      "text": "A panel that calls its method 'grading by cases', setting each new instrument beside remembered ones and admitting no rule above them, though it shares the hope that like instruments be graded alike."
+    },
+    {
+      "id": "4",
+      "text": "A writer who calls her method 'trusting the ear', beginning from what she hears in an instrument's first few bars, and who lets that impression stand only when it can be deduced from her one founding rule."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s3-p2-91"
+}

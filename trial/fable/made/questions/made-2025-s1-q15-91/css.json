@@ -1,0 +1,42 @@
+{
+  "asks": "what a borrowed Latin phrase suggests where it stands in the third paragraph",
+  "kind": "meaning-in-context",
+  "rests_on": {
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "the cooks who could copy the stove's dishes but look for results that are the bath's alone"
+  },
+  "entry_point": "the sentence of the third paragraph that holds the phrase, and the one before it",
+  "ways": [
+    "Read the phrase against what it is set beside"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "it shares a root and a look with the phrase, and seems to translate it",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "a method run by thermometer and clock is commonly thought cold",
+      "parent_choice": "3",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "what is wholly new might seem to have no words for it",
+      "parent_choice": "4",
+      "fault": "outside the text"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "far: it looks like the phrase but the contrast in the sentence rules it out"
+    }
+  }
+}

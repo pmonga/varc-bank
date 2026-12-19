@@ -1,0 +1,37 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Read the phrase against what it is set beside",
+      "steps": [
+        "Find 'sui generis' in the third paragraph and see what it is set against: going on reproducing the roast, the braise and the poached fish.",
+        "Take the sense that fits both that contrast and the sentence's praise ('to their great credit'): results that are the bath's own, which owe nothing to imitation of the stove.",
+        "Choose the word for what belongs to one thing alone."
+      ],
+      "skills": [
+        "S-word-in-context"
+      ],
+      "knowledge": [
+        "K-context-clues",
+        "K-academic-vocabulary"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "it looks like the second word of the phrase but means the reverse: the results are set against the common patterns any stove gives, and 'owe nothing to the imitation of it'"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the sentence praises these results, 'to their great credit', and describes them with relish; the charge of coldness is the doubters', not the sentence's"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the sentence itself describes them (rosy beef, a custard yolk), and the paragraph before gives the bath's own terms for its work"
+    }
+  ],
+  "check": "the sentence turns on 'however' from reproducing the old patterns to results that owe nothing to imitation of the stove and that the stove yields rarely, if at all; only a word for what is the bath's alone fits both the contrast and the praise",
+  "sure": "sure",
+  "doubt": null
+}
