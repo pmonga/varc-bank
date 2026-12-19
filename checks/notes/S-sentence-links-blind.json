@@ -1,0 +1,30 @@
+[
+  {
+    "item": "example 1",
+    "answer": "2",
+    "why": "Sentence 7 gives a reason for keeping the book out in the quiet season, so 'This' must be something that makes even a few entries worth having. Sentences 5 and 6 say the warden watches the brief entries and show them warning of a path fault; that lesson is the reason. The flood is only the case that shows it, the long entries are set aside in 5, and the second book comes after 7.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "example 2",
+    "answer": "4",
+    "why": "The line before states a general habit: the leader rewrites every piece to fit the voices on hand. The line after names one carol and shows that rewrite done, part by part, so it is a case of the habit. 'For instance' fits; there is no turn for 'However', the carol is not a result of the habit but a showing of it, and it does not restate the rule in other words.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "example 3",
+    "answer": "1",
+    "why": "The order runs 2, 5, 4, 1, 3: the usual defence of lists, then 'Yet' the oldest entries are not forgotten, then 'them' kept there by their size, then 'such an entry' cut to a first step, then 'That breaking-down' named as thinking. 5's 'Yet' turns only against 2's claim that nothing written slips away, so 2 then 5 holds. 5 then 1 fails because 4 must come between them to give 'such an entry' its size and to give 'them' in 4 its entries; 3 then 2 and 2 then 3 break the open and the close.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "try",
+    "answer": "3",
+    "why": "The order runs 3, 5, 1, 4, 2: the corridor scene, then 'this' called clumsiness but really guessing, then 'the guess' the same on both sides, then how the dance ends when one stops guessing, then the moral about courtesy needing bluntness. 1 states the trouble and 4 answers it at once, so 1 then 4 holds. 3 then 1 fails because 'the guess' needs 5 to name the guessing first; 5 then 4 and 3 then 4 would leave 1 with no place, and 4's 'guesses better' needs 5 before it. 2 could just about sit between 1 and 4, but its 'turns out' and its 'bluntness' read back to the planted foot in 4, and with that order no choice would hold.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
