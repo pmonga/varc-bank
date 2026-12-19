@@ -58,5 +58,115 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-19",
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0263",
+    "on": "2026-12-19",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "An owner may cut a large cellar into small storerooms and let them for rent.",
+        "mark": "true",
+        "why": "Self-storage and let storerooms carved out of cellars and basements are a common way to earn from unused space; the block itself is made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "A body that runs a building may let its space, collect the rents, keep accounts and put out a bulletin to its tenants.",
+        "mark": "true",
+        "why": "Managing boards of shared buildings commonly do all of these; the board in the text is made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "A builder may close off a room by walling it up with brick.",
+        "mark": "true",
+        "why": "Bricking up doorways and rooms is ordinary building work, and old buildings often have rooms closed off so.",
+        "done": "kept"
+      },
+      {
+        "claim": "A building's plans and its deeds are records in which one of its rooms might be drawn or named.",
+        "mark": "true",
+        "why": "Plans draw a building's rooms; deeds describe a property, if seldom room by room. The text says only that neither shows the chamber.",
+        "done": "kept"
+      },
+      {
+        "claim": "Tapping a wall and listening for a hollow note is a way to look for a space behind it.",
+        "mark": "true",
+        "why": "A long-used, simple test of builders and surveyors: a void behind a wall sounds different from solid fill.",
+        "done": "kept"
+      },
+      {
+        "claim": "Tapping tests only where the hammer falls, so a space behind an untested stretch of brick can be missed.",
+        "mark": "true",
+        "why": "Plain sense of how the test works; the text grants this itself.",
+        "done": "kept"
+      },
+      {
+        "claim": "To show for certain that no room is hidden behind any brick, every wall would have to be opened.",
+        "mark": "true",
+        "why": "Tapping and surveys find likely voids but cannot prove there is none; only opening the wall settles it. Given as the writer's reading of what the Five's rule demands.",
+        "done": "kept"
+      },
+      {
+        "claim": "A building may stand on a solid slab of concrete poured with its foundations.",
+        "mark": "true",
+        "why": "Slab foundations of concrete are common building practice.",
+        "done": "kept"
+      },
+      {
+        "claim": "No chamber can be sunk beneath such a slab without breaking through it.",
+        "mark": "true",
+        "why": "A solid slab leaves no way down to dig beneath it from inside without cutting it; the writer uses this to rule one room out.",
+        "done": "kept"
+      },
+      {
+        "claim": "Neighbouring buildings may share a wall.",
+        "mark": "true",
+        "why": "Shared or party walls between adjoining buildings are common, above all in towns.",
+        "done": "kept"
+      },
+      {
+        "claim": "The rules of one building's board bind that building only, not the neighbour next door.",
+        "mark": "true",
+        "why": "A body's own rules reach only what it runs; the text says only that no rule of the Board binds the neighbour, not that no law does.",
+        "done": "kept"
+      },
+      {
+        "claim": "Brick walls can be cut with saws, and a doorway knocked through a wall to join two rooms.",
+        "mark": "true",
+        "why": "Masonry saws and the knocking through of doorways are ordinary building work.",
+        "done": "kept"
+      },
+      {
+        "claim": "Firms that lay heating pipes cut holes through walls to run them.",
+        "mark": "true",
+        "why": "Pipe runs through walls are routine in heating work.",
+        "done": "kept"
+      },
+      {
+        "claim": "A charge of many years' income would ruin, not just strain, a body that lives on that income.",
+        "mark": "true",
+        "why": "Plain arithmetic of accounts, given as the writer's judgment; the figure of years is of the made-up case.",
+        "done": "kept"
+      },
+      {
+        "claim": "Rent from let space may pay for repairs such as mending a leaking roof.",
+        "mark": "true",
+        "why": "Owners commonly pay for upkeep and repair out of rents.",
+        "done": "kept"
+      },
+      {
+        "claim": "A building needs money for its upkeep, or it falls into disrepair.",
+        "mark": "true",
+        "why": "Given as the writer's view, and a common, sound one: a building that is not kept up decays.",
+        "done": "kept"
+      },
+      {
+        "claim": "A reliquary is a vessel made to keep holy relics.",
+        "mark": "true",
+        "why": "The word's ordinary sense; the text uses it as a figure for a building kept only to guard a relic.",
+        "done": "kept"
+      }
+    ]
+  }
 }
