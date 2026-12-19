@@ -1,0 +1,45 @@
+{
+  "asks": "the one statement whose denial would not go against the handbook's argument",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "the text rejects the view that a lift is no more than its bare form, and holds that the record and the riders' word are both needed, both real and joined"
+  },
+  "entry_point": "the end of the first paragraph, where the bare-form view is set out and rejected",
+  "ways": [
+    "Deny each statement and test it against the text"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "it echoes the text closely, so a reader who drops one of the stem's two turns picks it as the one that fits",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "timing the wait is the controller's task, not the riders', so it can seem outside the argument for the riders' word",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "the text never says outright that an account needs no meter, so denying it can seem harmless",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "whole passage",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near: it echoes the text, so a reader who drops a turn takes it"
+    }
+  }
+}

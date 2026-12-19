@@ -1,0 +1,39 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "Deny each statement and test it against the text",
+      "steps": [
+        "Restate the stem of two turns: for three choices, denying them clashes with the text; find the one whose denial does not.",
+        "Deny each choice and test it against the text.",
+        "The choice that states the view the text rejects, denied, agrees with the text.",
+        "Choose it."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "denied, it says the log alone gives the whole lift, which clashes with the third paragraph"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "denied, it says the wait is not worth timing, which clashes with the text's need for the record, and with its claim that the riders' word adds to what the timer measures"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "denied, it says a rider's account alone tells nothing true, which goes against the text's claim that what riders feel is every bit as real"
+    }
+  ],
+  "check": "the first paragraph sets out the bare-form view and says the handbook holds otherwise; denying it gives the text's own view; denying any other choice goes against a claim the text makes",
+  "sure": "sure",
+  "doubt": null
+}

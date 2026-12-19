@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s2-q21-2",
+  "answer_form": "choice",
+  "text": "Denying three of the statements below would set the denier against the handbook's argument. Which statement could be denied with no such clash?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "There is nothing more to a lift than a car moving up and down its shaft."
+    },
+    {
+      "id": "2",
+      "text": "A manager who reads only the controller's log is left with half a lift."
+    },
+    {
+      "id": "3",
+      "text": "How long a rider waits for a car is a thing worth timing and keeping."
+    },
+    {
+      "id": "4",
+      "text": "A rider's own account, with no meter behind it, can tell a manager something true."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s2-p4-2"
+}

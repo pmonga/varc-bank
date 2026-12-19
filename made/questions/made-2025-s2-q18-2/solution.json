@@ -1,0 +1,37 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Restate the line as means and end",
+      "steps": [
+        "Restate the quoted line in plain words: joining the log and the riders' word is the means, and a fuller grasp of the lift is the end.",
+        "Find the choice that keeps that means and that end, in that order.",
+        "Choose it."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the line does not say the lift joins anything; it is the two ways of knowing that are joined, and the grasp is of the lift"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the line's grasp is of the whole lift, not of one felt part, and what is grasped is the lift, not how the two ways are joined"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "it swaps means and end: in the line the joining is the means and the fuller grasp the end; here the grasp becomes the method and the joining the aim"
+    }
+  ],
+  "check": "the line and the paragraph's last sentence both put the joining as the means and the fuller grasp as the end; the chosen choice keeps both in that order and adds nothing",
+  "sure": "sure",
+  "doubt": null
+}
