@@ -1,0 +1,30 @@
+[
+  {
+    "item": "set 1, question 1",
+    "answer": "2",
+    "why": "The second paragraph opens by tying the widening to the news that the new order was a copy of an earlier rule; that is choice 2. Choice 1 is the Table's first charge, made before the widening, and it concerns one hall only. Choice 3 gives the grandfather's stated aim to the granddaughter's order, which the passage says she never claimed. Choice 4 judges the merits, which the account declines to do, and is not the cause of the widening anyway.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 2",
+    "answer": "3",
+    "why": "The pamphlet's account: the rule was imposed from outside by an owner who did not consult the carters, plus three points (no precedent in either town, one sole cause of losses, the pool older than the deeds). Choice 3, an owner writing the rule elsewhere and never visiting, fits the outside-imposition picture, so the account stands. Choice 1 gives a second cause of loss (wear), against the sole-cause point. Choice 4 gives another cause (carters themselves), same fault. Choice 2 gives a Hask precedent before 1958, against the no-precedent point.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 3",
+    "answer": "1",
+    "why": "Choice 1 fails for both: the yard's loss of carters is dated to 1949, before the old rule, and put down to a rival employer; the new order never took effect, so it drove nobody out. Choice 2 holds for both: each put the shared crates into a depot of the owner's. Choice 3 holds for both, since one was copied from the other in every clause. Choice 4 holds for both: a bitter walkout at the yard, and a bitter quarrel with the stallholders at the hall.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 4",
+    "answer": "4",
+    "why": "The Table's chief demand, a voice in making the hall's rules, is the one the firm still turns down: choice 4. Choice 1 is the firm's present practice, not a change the Table seeks. Choice 2, giving the whole building away, is never said to be asked for. Choice 3, marking crates by their first stall, the firm has already started doing.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
