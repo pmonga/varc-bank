@@ -1,0 +1,42 @@
+{
+  "asks": "the summary that best keeps the essence of a short text",
+  "kind": "summary",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "running alone without a watch is private; an imagined school of coaches bent on rebuilding club running would seem to ask of it more than it can give; yet a strand of that school finds in it a quiet stand against the stopwatch"
+  },
+  "entry_point": "the turn 'One strand of that school, however'",
+  "ways": [
+    "The seeming misfit and the turn"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "it keeps the demand that asks too much, and the habit's private worth, both of which the paragraph names",
+      "parent_choice": "4",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "it uses the paragraph's own ideas, the plan to rebuild club running and the hope for a better club, from its close",
+      "parent_choice": "1",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "the paragraph does single out one strand of the school, so a split between two strands seems to follow",
+      "parent_choice": "2",
+      "fault": "too strong"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: it keeps the demand and the habit's worth, and turns only who sees it"
+    }
+  }
+}
