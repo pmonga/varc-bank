@@ -8,6 +8,10 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 08:51 IST. The brief of 2025 slot 2 passage 1 is loosened (0237). Sound.** All checks pass (500 tests) on `main` `d11ceecd`.
+  - It now names the moves of the argument, not its cast. The fields that must not change are unchanged (73 checked by my own code).
+  - **Sent:** 0238, the set made again from it, on another walk of life, as a draft. The live set stays until the new one is validated.
+
 - **19 Dec 2026, 08:44 IST. The Fable trial is ready for your read (0236). Sound.** All checks pass (500 tests) on `main` `44309168`.
   - Second blind reading: 8 of 8 agree with the makers. The two readers agree with each other on all 8, and both are sure on all 8.
   - I answered the one question a reader had a doubt on (slot 3 passage 2 set, question 3) myself: I agree with the maker, sure.

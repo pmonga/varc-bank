@@ -2022,3 +2022,10 @@ One short entry for each round, newest last.
 - for-owner: the Fable trial pairs are ready for the planning chat.
 - Decided: nothing.
 - Queue: 0237.
+
+## Round 191 — Sat 19 Dec 2026, 08:49–08:51 IST
+
+- New: report 0237. Agent idle.
+- **Merge reviewed: `d11ceecd` (0237). Sound.** Diff only the brief and BANK_STATUS 1 line. Brief read whole: moves, no cast. Rule-4 fields by my own code: 73 compared, 0 differ. Ran on main: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 46/0/0. Agent's own slip: status line says 12 trap lines loosened, 8 changed; left as is.
+- Sent 0238: remake of 2025-s2-p1 as made-2025-s2-p1-6 (as 0228).
+- Queue: 0238.

@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 08:51 IST, round 191.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `d11ceecd` (0237 merge). Report 0237 read whole. **Sound.**
+  - Diff `44309168..d11ceecd`: only `made/briefs/2025-s2-p1.json` + BANK_STATUS 1 line. No made unit, code, test, package, protected or past_papers change; no secret.
+  - Brief read whole: moves only; no cast word (creature, species, researcher, nature, body, living...) left. note "0237".
+  - Rule-4 fields by my own code (`~/scratch-varc/r191/r4.mjs`, 44309168 vs d11ceecd): 73 compared, 0 differ.
+  - Ran (main d11ceecd): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/0).
+  - Small slip (agent's own): BANK_STATUS line says "12 trap lines" loosened; 8 of 12 changed. Not mended; not worth a note.
+- **Sent this round:** 0238, remake of 2025-s2-p1 as `made-2025-s2-p1-6` (copy of 0228; shape unit made-2025-s1-p3-3; not on living things/nature/science/arts or other made subjects; q01 must not be a chain of pointing words).
+- **Queue:** 0238 (waiting).
+- **On 0238:** only made/passages/made-2025-s2-p1-6 + 4 question folders (q01-6..q04-6) + BANK_STATUS 1 line; p1-5 untouched; made-active --dry 46/0/5; read the passage and 4 questions myself, answer first; check walk of life and rule 6 (invented test/body said to be so).
+- **Next, one note at a time:** fact list of p1-6 (as 0229); blinds (as 0230/0231, two only); validate + take out p1-5 (as 0232). Then the same for 2025 s2 p4 and s3 p3 (loosen brief, remake). Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 190 (the top of state then)
 **Written:** Sat 19 Dec 2026, 08:46 IST, round 190.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -16,8 +35,6 @@
 - **Next, one note at a time:** remake of 2025-s2-p1 from the loosened brief (copy of 0228; new id -6; live p1-5 stays until new is validated); its fact list (as 0229); blinds (as 0230/0231); validate + take out p1-5 (as 0232). Then the same for 2025 s2 p4 and s3 p3. Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
 - **Note file 0226 is missing from `mail/to-agent/`:** taken back in round ~176 (for-owner 03:40) and sent again under the same number; the report exists. Not a fault; noted only.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
-
-## Earlier rounds
 
 ### Round 189 (the top of state then)
 **Written:** Sat 19 Dec 2026, 08:33 IST, round 189.
