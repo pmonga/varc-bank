@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q20-3",
+  "section": "VARC",
+  "area": "RC",
+  "kind": "fact-stated",
+  "family": "2025-s3-q20",
+  "source": {
+    "from": "made in the bank, from its parent's brief",
+    "brief": "made/briefs/2025-s3-p3.json"
+  },
+  "made": "written by AI",
+  "note": "0255",
+  "status": "draft",
+  "review": [
+    {
+      "by": "agent",
+      "note": "0255",
+      "what": "made again from made-2025-s3-q20-2: only the stem changed, to name the set it asks about (the changes the Table sought); the four choices word for word, placed by made.ts for the new id; the passage and its other questions not changed",
+      "on": "2026-12-19"
+    }
+  ],
+  "version": 1,
+  "created": "2026-12-19",
+  "updated": "2026-12-19"
+}

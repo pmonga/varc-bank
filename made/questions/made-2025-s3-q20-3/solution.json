@@ -1,0 +1,36 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "Read the third paragraph's list of changes",
+      "steps": [
+        "Go to the third paragraph's list of the changes the Table sought.",
+        "Find the one demand the firm still refuses.",
+        "Choose the choice that names it."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "this is what the firm already holds, and what the Table wants it to give up; it is not a change at all, let alone one the Table sought"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the Table never sought it: the passage neither reports such a step nor says that anyone asked for it"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the third paragraph says the firm has begun this marking, so it is not a change the firm has yet to begin"
+    }
+  ],
+  "check": "the third paragraph lists the changes made, the one begun, and the main demand the firm still refuses; the chosen choice names that demand",
+  "sure": "sure",
+  "doubt": null
+}

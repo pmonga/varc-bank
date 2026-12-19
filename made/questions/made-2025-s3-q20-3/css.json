@@ -1,0 +1,42 @@
+{
+  "asks": "which change sought by the Stallholders' Table the firm has not yet begun to make",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "the third paragraph lists the changes the Table sought: crates mended and the count posted (made), marking begun, and the Table's main demand, a share in setting the hall's rules, still refused"
+  },
+  "entry_point": "the third paragraph's list of the changes the Table sought",
+  "ways": [
+    "Read the third paragraph's list of changes"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "it uses the words of the Table's main demand",
+      "parent_choice": "1",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "it sounds like the kind of sweeping change critics might want",
+      "parent_choice": "2",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the marking is not yet finished",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: the marking is not finished, but the passage says it has begun"
+    }
+  }
+}

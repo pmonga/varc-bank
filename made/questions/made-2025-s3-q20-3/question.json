@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q20-3",
+  "answer_form": "choice",
+  "text": "Which of the following changes sought by the Stallholders' Table has the firm not yet even begun to make, as the passage tells it?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Keeping the setting of Lantern Hall's rules in its own hands"
+    },
+    {
+      "id": "2",
+      "text": "Handing the whole of Lantern Hall over to the stallholders"
+    },
+    {
+      "id": "3",
+      "text": "Marking every crate with the name of the stall that first bought it"
+    },
+    {
+      "id": "4",
+      "text": "Sharing the setting of Lantern Hall's rules with the Table"
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s3-p3-2"
+}
