@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 10:20 IST. The new reading set of 2025 slot 2 passage 4 has its fact list (0245). Sound.** All checks pass (500 tests) on `main` `f34a3601`.
+  - 22 claims about the real world, all true; none cut. The text says its tower is made up.
+  - **Decided for you (overrule if you wish):** a made question's number of steps follows its parent's, as the check counts it; a brief's step lines only guide the moves. The agent asked (0244); nothing changes in the code.
+  - **Sent:** 0246, the first of its two blind readings.
+
 - **19 Dec 2026, 10:20 IST. The reading set of 2025 slot 2 passage 4 is made again (0244). Sound.** All checks pass (500 tests) on `main` `e5ff96d9`.
   - New subject: running a building (the lifts of a made-up office tower), not a field of learning. The tower and its handbook are said in the text to be made up.
   - I answered its 4 questions myself first: 4 of 4 agree with the maker, each sure.

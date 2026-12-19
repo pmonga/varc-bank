@@ -2095,3 +2095,12 @@ One short entry for each round, newest last.
 - Ran on e5ff96d9: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
 - Decided, the owner's to overrule: a made question's step count follows its parent (check-made, by code); a brief's step lines guide the moves, not the count. The agent's split on q21-2 stands. Goes to the agent in 0246.
 - Queue: 0245.
+
+## Round 199 — Sat 19 Dec 2026, 10:18–10:20 IST
+
+- New: report 0245; merge `f34a3601`. Agent idle. No new owner entry (newest is 16).
+- **Merge reviewed: `f34a3601` (0245). Sound.** Only p4-2 passage.json `facts` + BANK_STATUS 1 line. Facts read whole: 22 true, all kept, made_up true. No text, code, test, package, protected or past_papers change; no secret.
+- Ran on f34a3601: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
+- Decided: nothing new. Round 198's steps ruling now listed in `for-owner.md` under "Decided for you" and told to the agent in 0246.
+- Sent: 0246 (blind 30 of the p4-2 draft sheet; as 0240).
+- Queue: 0246.
