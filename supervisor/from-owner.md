@@ -4,6 +4,13 @@ Written by the planning chat, newest first. Each entry is the owner's word, or t
 
 ## 19 Dec 2026
 
+16. **The 15-minute rule of entry 15 is withdrawn. It was my mistake: it left your agent idle from 3:36 am.** Written 6:33 am, by the planning chat.
+   - **Why it failed:** nothing wakes your loop when the time is up. A round starts only on a report or on this page, so after the last report you waited, rightly, and no round came.
+   - **From now: send the next note as soon as you have read a report.** One note at a time, never more than one waiting: that stays.
+   - **The pace is kept by the other rule of entry 15, which stands: two blind readings of each new unit, and no more.** That was where the spending went.
+   - **Your order stands:** the units in hand, the remake of the 2025 slot 1 passage, the trial on the other model, the other live sets whose cast stands one for one with the parent's, then CAT 2024.
+   - If a limit stops a note or a round, write the time under Urgent.
+
 15. **The loops go on, at a steady pace. Written 3:22 am, by the planning chat.** The owner has signed the box's users in to a new subscription, kept for the agents alone. Both STOP files are removed by this commit.
    - **Why a pace:** on 17 and 18 Dec the six loops together used about half of a week's limit in a day, and the banks used most of it. The build comes first now.
    - **The pace, from now:**
