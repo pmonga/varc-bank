@@ -22,5 +22,37 @@
   ],
   "version": 1,
   "created": "2026-12-19",
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0273",
+    "on": "2026-12-19",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Buskers are paid by what passers-by drop into a hat or case.",
+        "mark": "true",
+        "why": "That is how busking is paid. The town, its pier, its pier company, its fees, the four shut years and the juggler and the share of takings are a pictured case, said plainly to be made up, and are not listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "In some places a busker must hold a permit to play, and some permits cost a fee.",
+        "mark": "true",
+        "why": "Many towns and site owners license busking pitches, some free and some for a fee.",
+        "done": "kept"
+      },
+      {
+        "claim": "Buskers may pay for gear such as a stand, a battery amplifier and storage for their kit.",
+        "mark": "true",
+        "why": "Battery-run amplifiers are common among buskers, and gear must be kept somewhere; these are ordinary costs of the trade.",
+        "done": "kept"
+      },
+      {
+        "claim": "A reopened attraction can draw larger crowds.",
+        "mark": "true",
+        "why": "A plain general claim, claiming only 'can'; the size of Saltby's crowds is of the made-up case.",
+        "done": "kept"
+      }
+    ]
+  }
 }

@@ -22,5 +22,25 @@
   ],
   "version": 1,
   "created": "2026-12-19",
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0273",
+    "on": "2026-12-19",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Runners in clubs are timed, and their times are used to rank them.",
+        "mark": "true",
+        "why": "Club races, league tables and club records rank runners by their times, and a stopwatch or watch is the usual tool. That the club pursuit is rotten at root is the view of the imagined school, judged as a view and not listed; the school, its strands and the lone runner are a pictured case, said plainly to be imagined.",
+        "done": "kept"
+      },
+      {
+        "claim": "Some people run alone without timing themselves.",
+        "mark": "true",
+        "why": "Running untimed, by feel, is a common habit; the text's reading of it as private and inward is its own picture, not a claim of fact.",
+        "done": "kept"
+      }
+    ]
+  }
 }

@@ -22,5 +22,37 @@
   ],
   "version": 1,
   "created": "2026-12-19",
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0273",
+    "on": "2026-12-19",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "A marquee is held up and down by guy lines pegged into the ground.",
+        "mark": "true",
+        "why": "Guy lines from the canvas to ground pegs are the usual way a marquee or tent is made fast against wind. The firm, its manual, its crews, the dry pitch and the doublers are a pictured case, said plainly to be invented, and are not listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "A guy line is commonly a cord with a loop or fixing at the canvas end, a slider that sets how taut it is, and a peg, often of steel for a marquee.",
+        "mark": "true",
+        "why": "A runner or slider (a tensioner) on the cord is the common way to set a guy line's tension, and steel pegs are usual for larger tents and marquees.",
+        "done": "kept"
+      },
+      {
+        "claim": "A slack line bears little or no load, and when extra lines are taken away the lines that remain bear more of it.",
+        "mark": "true",
+        "why": "Plain mechanics: load is shared among the taut lines only, so fewer lines each carry more. That this is why the firm's crews strip lines is the text's likely account of its own invented case, judged as that.",
+        "done": "kept"
+      },
+      {
+        "claim": "Marquees for an event are put up and made fast before the guests arrive.",
+        "mark": "true",
+        "why": "Hire firms pitch a marquee ahead of the event, often a day or more before; how many days, and the firm's name for it, are of the invented case.",
+        "done": "kept"
+      }
+    ]
+  }
 }
