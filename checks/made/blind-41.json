@@ -1,0 +1,44 @@
+[
+  {
+    "item": "alone 1",
+    "answer": "1",
+    "why": "The paragraph has three steps: makers now change the toy at its core; the club cannot rule on these because its rules are dated and rigid; and it is unsettled whether any set of rules could keep up, since each model is unpredictable and harm may follow in contests or through copying. Choice 1 keeps all three: the lag of the old rules and the open doubt about any rules meeting the risks. Choice 2 drops the open doubt of the last sentence and adds a remedy (a new rulebook) the paragraph never proposes. Choice 3 turns the open question into a flat 'never', which the last sentence does not claim. Choice 4 adds advice (constant review, makers writing the rules) found nowhere in the paragraph.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 2",
+    "answer": "2",
+    "why": "The line the four make is a practice and its puzzle: 5 brings in the firm and its habit of staking lines down days early; 4 names that habit and says crews value it; 3 tells what happens in it, too many lines set and many removed before opening; 1 asks why they remove them and offers the likeliest reason. 5 to 4 is joined by 'the firm' and 'pegging ahead of the guests'; 4 to 3 by the name of the habit, used again at the start of 3; 3 to 1 by the stripping of lines, which 1 then explains. Sentence 2 only describes the parts of one line (cord, loop, slider, peg); it says nothing of the early pitch, the extra lines or why they are pulled, so it breaks the line.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 3",
+    "answer": "4",
+    "why": "The line the four make is that the untrained, averaged together, date old pewter better than experts: 2 says newcomers take up dating by eye because it seems to work without training; 5 gives the claim that pooled lay guesses beat pooled expert guesses; 1 gives the town's famous test where the hobbyists' average won; 3 adds that they won though only the experts had the old records. 2 to 5 is joined by the untrained and the good results; 5 to 1 by the trial that shows the claim; 1 to 3 by 'won' taken up as 'They won'. Sentence 4 tells which body used the method first and why it fit its record work; that is the history of who adopted it, not the contest of lay against expert, and 1 names the Assay House as though for the first time, so 4 does not belong.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 4",
+    "answer": "3",
+    "why": "The paragraph has four steps: the untimed lone run is a private, inward habit; to the reforming coaches, who think club running is spoiled by times and rankings, the habit seems too small and personal for what they want; yet one strand of them reads it as a picture of a club less ruled by the watch, or a way to expose its fixed beliefs about speed; and the lone runner, in turning away, can quietly judge the club and hope for a better one. Choice 3 keeps both turns: too private for the school, yet one group of them reads it as quiet resistance to the watch. Choice 1 keeps only the first half and adds that the coaches miss the habit's private worth, while the paragraph says one strand does see worth in it. Choice 2 sets a condition (turning outward) and calls the hope a weakness, against the last sentence. Choice 4 says one strand finds no worth at all; the paragraph says only that the school seems to ask too much, not that a strand rejects it outright.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 5",
+    "answer": "4",
+    "why": "The sentence speaks of 'both trades' being gone and of families leaving the town. Before gap 4 the two trades are named (the splitters and the hauliers) and both are said to have lost their work, so 'both trades' has its antecedent there; after gap 4, 'Some ... may never come back' needs people who have left, which the sentence supplies. Gap 1 comes before any trade is named; gap 2 sits between the spread of hardship and the jobs lost, with no two trades yet in view; gap 3 comes just before the sentence that first names the two trades, so the sentence would point to them before they appear, and 'Some' after gap 4 would lack the leavers. Gap 4 is the fourth choice.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "alone 6",
+    "answer": "1",
+    "why": "The sentence opens with 'That shortfall of takings against fees', so it needs before it both the rise in fees and the takings lagging; the sentence just before gap 3 gives the lag, after the fees were given earlier. After gap 3, 'those idle years' and 'any such outlays' need the four shut years and the list of costs, which only this sentence gives, and 'harder still' builds on its 'bears hardest'. Gap 1 opens the paragraph with nothing for 'That shortfall' to point to; gap 2 comes after the fees but before the takings are said to lag, so there is no shortfall yet; gap 4 comes after the sentence about 'those idle years', which would then have no antecedent. Gap 3 is the first choice.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
