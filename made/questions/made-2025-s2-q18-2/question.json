@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s2-q18-2",
+  "answer_form": "choice",
+  "text": "The handbook says: \"Joined, the two give a knowledge that serves a fuller grasp of the lift itself.\" Which of the following may safely be drawn from this line?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The lift itself is what joins the two kinds of knowledge, so that each one serves the managers' fuller grasp."
+    },
+    {
+      "id": "2",
+      "text": "Grasping how riders feel the wait is what lets a manager see how the log and the riders' word are joined."
+    },
+    {
+      "id": "3",
+      "text": "Putting the log and the riders' word together is how a manager comes to understand the lift more fully."
+    },
+    {
+      "id": "4",
+      "text": "A fuller grasp of the lift is the method by which a manager brings the log and the riders' word together."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s2-p4-2"
+}

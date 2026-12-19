@@ -1,0 +1,42 @@
+{
+  "asks": "which conclusion may safely be drawn from the line on joining quoted in the stem",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      3
+    ],
+    "in_our_words": "the third paragraph's line joins the two ways of knowing as the means; a fuller grasp of the lift is the end; the paragraph's last sentence says the same"
+  },
+  "entry_point": "the quoted line, and the paragraph's last sentence, which names the means and the end",
+  "ways": [
+    "Restate the line as means and end"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "it reuses the line's own words (joined, knowledge, serves, fuller grasp, the lift), so it sounds like the line",
+      "parent_choice": "1",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "the wait is one of the felt things the passage dwells on, and the line speaks of grasping",
+      "parent_choice": "4",
+      "fault": "part for the whole"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it keeps every part of the line: the joining, the fuller grasp, the lift",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: it keeps all the line's parts and only swaps their roles"
+    }
+  }
+}

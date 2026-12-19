@@ -1,0 +1,42 @@
+{
+  "asks": "the one statement that the second paragraph does not bear out",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "the felt side is as real as the log and stands beside it; managers learn it from riders' own accounts; the past lives on in them; none of it can stand in for the count"
+  },
+  "entry_point": "the paragraph's first two sentences and its last",
+  "ways": [
+    "Test each statement against the paragraph's claims"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "reading what riders write may seem a step beyond a paragraph about what is real",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it adds a link between the past and what riders expect, which may seem more than the paragraph says",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "putting the felt side level with the record sounds bold enough to be false",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: it sounds too bold for the paragraph, yet the paragraph says it"
+    }
+  }
+}

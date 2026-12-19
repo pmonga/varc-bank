@@ -1,0 +1,38 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Test each statement against the paragraph's claims",
+      "steps": [
+        "Restate the stem: find the one statement that the second paragraph does not bear out.",
+        "Read the paragraph's claims: what riders feel, which their own accounts bring, is fully real and stands beside the controller's record.",
+        "The choice that turns equally real into able to take the record's place is the one; choose it."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the paragraph says it: a manager must read what riders set down, the notes, the remarks and the complaints told to the guard"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the paragraph says the stuck car lives on in the accounts and that riders who remember it imagine the stop before they press the button"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "it is the paragraph's own claim: what riders feel is every bit as real, and stands beside the log"
+    }
+  ],
+  "check": "the paragraph's last sentence says none of the riders' side can stand in for the count; the chosen choice says it can, so it alone is not borne out; the other three are each found in the paragraph",
+  "sure": "sure",
+  "doubt": null
+}

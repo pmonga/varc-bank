@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s2-q19-2",
+  "answer_form": "choice",
+  "text": "Every statement below but one is borne out by the second paragraph. Which one is not?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "To find out how riders feel the lift, a manager has to read what the riders themselves write or say."
+    },
+    {
+      "id": "2",
+      "text": "Where riders' accounts are full and careful enough, a manager may safely set the controller's count aside."
+    },
+    {
+      "id": "3",
+      "text": "Riders' accounts can keep an old fault alive and shape what riders expect before they board."
+    },
+    {
+      "id": "4",
+      "text": "How riders meet and feel the lift is as real as anything the controller records."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s2-p4-2"
+}

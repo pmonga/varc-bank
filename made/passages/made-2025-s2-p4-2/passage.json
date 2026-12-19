@@ -1,0 +1,55 @@
+{
+  "id": "made-2025-s2-p4-2",
+  "family": "2025-s2-p4",
+  "source": "our own writing",
+  "text": "This handbook, written for the managers of the Orme Tower, an office building invented for its pages, opens with a plain claim: a lift can be known in two ways, and whoever runs it needs both. The first is the record: the controller that drives the tower's cars can count every trip, time each wait, tally how often each door opens, and weigh each load. The second is the way people meet the lift and feel it: the crush at nine, the hush between floors, the small relief when the doors draw back. Some managers hold that a lift is no more than its bare form, a car hauled up and down a shaft, and that whatever its riders feel is mere noise around the machinery. This handbook holds otherwise.\nWhat riders feel is not a softer copy of the log. It is every bit as real, and it stands beside the log. A wait the timer puts at forty seconds is also a wait someone stood through; both are true of the same morning. To learn the second truth, a manager must read what riders themselves set down: notes left at the front desk, remarks in the comment book, complaints told to the night guard. In such accounts the past persists. A car that once stuck between floors lives on in them long after the log has marked the fault cleared, and riders who remember it imagine the stop before they press the button. None of this can stand in for the count; it stands next to it, no less true.\nThe argument of these pages, then, is for conjunction. The log alone tells how the cars behave; the riders' word alone tells how they are lived with; either without the other leaves a manager with half a lift. Joined, the two give a knowledge that serves a fuller grasp of the lift itself. The architects who placed the shafts, and the inspectors who call each year, are mentioned here only once, since their concerns lie elsewhere. For those who run the cars daily, the joining is the means and the fuller grasp the end, and neither way of knowing is set above the other.\nAn example shows how widely the riders' word reaches. The timer, the door tally and the scale each measure one thing; a single account can touch all three. Take the morning rush as riders recount it: the hum of the motor, the chime at every floor, the smell of new carpet, the mirror nobody meets. The cleaner leaving at that hour finds the cars full and slow; the courier with a trolley lets three pass, then has the doors snap at its wheels; the visitor reads the panel twice, unsure which button is the street; the tenant late for a meeting hears each chime as a fresh delay. Moreover, riders asked again a year later recount the same rush otherwise, so the lift they feel can change while the log stays flat. Record and account are each indispensable, and neither is worth more.",
+  "paragraphs": [
+    "This handbook, written for the managers of the Orme Tower, an office building invented for its pages, opens with a plain claim: a lift can be known in two ways, and whoever runs it needs both. The first is the record: the controller that drives the tower's cars can count every trip, time each wait, tally how often each door opens, and weigh each load. The second is the way people meet the lift and feel it: the crush at nine, the hush between floors, the small relief when the doors draw back. Some managers hold that a lift is no more than its bare form, a car hauled up and down a shaft, and that whatever its riders feel is mere noise around the machinery. This handbook holds otherwise.",
+    "What riders feel is not a softer copy of the log. It is every bit as real, and it stands beside the log. A wait the timer puts at forty seconds is also a wait someone stood through; both are true of the same morning. To learn the second truth, a manager must read what riders themselves set down: notes left at the front desk, remarks in the comment book, complaints told to the night guard. In such accounts the past persists. A car that once stuck between floors lives on in them long after the log has marked the fault cleared, and riders who remember it imagine the stop before they press the button. None of this can stand in for the count; it stands next to it, no less true.",
+    "The argument of these pages, then, is for conjunction. The log alone tells how the cars behave; the riders' word alone tells how they are lived with; either without the other leaves a manager with half a lift. Joined, the two give a knowledge that serves a fuller grasp of the lift itself. The architects who placed the shafts, and the inspectors who call each year, are mentioned here only once, since their concerns lie elsewhere. For those who run the cars daily, the joining is the means and the fuller grasp the end, and neither way of knowing is set above the other.",
+    "An example shows how widely the riders' word reaches. The timer, the door tally and the scale each measure one thing; a single account can touch all three. Take the morning rush as riders recount it: the hum of the motor, the chime at every floor, the smell of new carpet, the mirror nobody meets. The cleaner leaving at that hour finds the cars full and slow; the courier with a trolley lets three pass, then has the doors snap at its wheels; the visitor reads the panel twice, unsure which button is the street; the tenant late for a meeting hears each chime as a fresh delay. Moreover, riders asked again a year later recount the same rush otherwise, so the lift they feel can change while the log stays flat. Record and account are each indispensable, and neither is worth more."
+  ],
+  "word_count": 509,
+  "paragraph_count": 4,
+  "subject": "the lifts of a made-up office tower, known by the controller's record and by how riders meet them, from the opening of an invented managers' handbook",
+  "kind_of_writing": "argues for knowing one thing two ways at once, a measured record and how people meet it, neither replacing the other",
+  "run": [
+    {
+      "paragraphs": [
+        1
+      ],
+      "what_it_does": "an invented handbook for a made-up tower's managers sets out two ways of knowing a lift, the controller's record and how riders meet and feel it, and rejects the view that a lift is no more than its bare form"
+    },
+    {
+      "paragraphs": [
+        2
+      ],
+      "what_it_does": "holds that what riders feel is every bit as real as the log and stands beside it; managers learn it from riders' own accounts, in which the past lives on; it cannot stand in for the count"
+    },
+    {
+      "paragraphs": [
+        3
+      ],
+      "what_it_does": "argues for joining the two: joined, they serve a fuller grasp of the lift; names two other parties once in passing; the joining is the means, the fuller grasp the end, neither way ranked higher"
+    },
+    {
+      "paragraphs": [
+        4
+      ],
+      "what_it_does": "an example of the morning rush, its sense details and four kinds of rider who meet it differently, shows one account reaching across several measures; an adding word brings in a further point; ends with neither way worth more"
+    }
+  ],
+  "tone": "earnest, persuasive, academic in register: the opening of a made-up manual",
+  "questions": [
+    "made-2025-s2-q18-2",
+    "made-2025-s2-q19-2",
+    "made-2025-s2-q20-2",
+    "made-2025-s2-q21-2"
+  ],
+  "made": "written by AI",
+  "note": "0244",
+  "status": "draft",
+  "version": 1,
+  "created": "2026-12-19",
+  "updated": "2026-12-19"
+}
