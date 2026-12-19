@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 08:23 IST. The fact lists of the two Fable sets are done (0234). Sound.** All checks pass (500 tests) on `main` `a3d58df5`.
+  - Slot 1 passage 3 set: 18 claims, all true. Slot 3 passage 2 set: 18 claims, 17 true, 1 not sure (a claim on how fiddles are built for dance music). I agree with both lists. The text is not mended; the doubt counts against that set in your read.
+  - **Decided for you (overrule if you wish):** the two blind readings go on for both sets, the doubted one too, so you see the whole picture. They run on a scratch copy of the bank, and their answers are kept in `trial/fable/checks/`, never with the live readings.
+  - **Sent:** 0235, the first blind reading of the 8 trial questions. Then the second; then the pairs come to you.
+
 - **19 Dec 2026, 08:09 IST. The two Fable trial sets are made (0233).** All checks pass (500 tests) on `main` `545ef2be`.
   - Each maker took about 3 to 4 minutes and 64,000 to 72,000 tokens. Both wrote too long at first and cut to length. Both sets pass the bank's own check.
   - They sit apart in `trial/fable/`; nothing live changed. The two pairs (A and B) and the key are there; please open the key last.

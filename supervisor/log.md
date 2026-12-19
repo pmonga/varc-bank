@@ -1994,3 +1994,12 @@ One short entry for each round, newest last.
 - Noted: one run of the robots test "(a)" failed for the agent under load, not again; watched, no note yet.
 - Decided, the owner's to overrule: a trial set's text is never changed by its fact list; a doubted claim is "make again" and is reported, so the sets are judged as the maker left them.
 - Sent: 0234 (fact lists of the two trial sets). Queue: 0234.
+
+## Round 188 — Sat 19 Dec 2026, 08:20–08:25 IST
+
+- New: report 0234; merge `a3d58df5`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0235 (trial blind 91 of the 8 Fable trial items, on a scratch root; files in `trial/fable/checks/`).
+- **Merge reviewed: `a3d58df5` (0234). Sound.** Only the two trial passage.json (`facts` only, other fields equal by my code) + BANK_STATUS 1 line. Fact lists read whole: 18/18 true; 17 true + 1 not sure (make again). I agree.
+- Ran on a3d58df5: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 files (46/0/0).
+- Decided, the owner's to overrule: blind readings go on for both trial sets, the one with a doubted claim too; they run on a scratch root and are kept in `trial/fable/checks/`, apart from the live readings.
+- Queue: 0235.
