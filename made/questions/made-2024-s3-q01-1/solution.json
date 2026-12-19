@@ -1,0 +1,37 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "The fault and the open doubt",
+      "steps": [
+        "Find the paragraph's two moves: the club's rulebook is old and stiff, and whether any rulebook can ever keep pace with the new models is left an open question.",
+        "A summary must keep both: the lag of the present rules, and the doubt that any rules could meet every risk.",
+        "Choose the one choice that keeps the lag and leaves the doubt open, as a doubt."
+      ],
+      "skills": [
+        "S-judge-summary",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-summary-tests"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "it keeps the old, stiff rulebook and turns it into a call for a new one, but drops the paragraph's open question whether any rulebook could ever keep pace, which is where the paragraph ends"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the paragraph asks whether any rulebook could keep pace and leaves it open; this choice settles it, saying no rulebook ever will"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the paragraph never proposes handing the writing of the rules to the makers, nor any constant review; it only doubts that any rulebook could keep pace"
+    }
+  ],
+  "check": "the paragraph has three moves: makers can now change a yo-yo at its core and turn out new models; the club's old, stiff rulebook struggles to rule on them; and whether any rulebook could keep pace is left an open question, given models nobody can foresee and what could go wrong once one is used or copied. The chosen summary keeps the lag and leaves the doubt open; one other keeps the lag but drops the doubt, one settles the doubt as a flat no, and one adds a remedy the paragraph never offers",
+  "sure": "sure",
+  "doubt": null
+}
