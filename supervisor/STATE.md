@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 10:20 IST, round 198.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `e5ff96d9` (0244 merge). Report 0244 read whole. **Sound.**
+  - Diff `d9a4b972..e5ff96d9`: only the new set (passage.json + q18-2..q21-2, 4 files each = 17) + BANK_STATUS 1 line. No code, test, package, protected, brief or past_papers change; no secret.
+  - Read passage and 4 questions myself, answer first: 4 of 4 agree with the maker. Subject: lifts of a made-up office tower (building services), handbook and tower said to be invented. Real claims (controller counts trips, waits, door openings, weighs loads) true.
+  - Watch on blinds: q20-2 choice 1 is the "Moreover" sentence after the example; a reader may take it as part of the example. Maker's reason sound; let the blinds test it.
+  - "Right choice longest only in q21": true by words (16 vs 15), not by characters (choice 4 longer). Not a fault.
+  - Ran (main e5ff96d9): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/1).
+- **Agent's question (0244, q21 steps):** brief has 3 steps (it had 3 before 0243 too), check-made wants the parent's 4. **Decided, the owner's to overrule:** check-made's count (the parent's, by code) stands; a brief's step lines are a guide to the moves, not a count. The agent's split ("Choose it." as its own step) is right; no code change. **Tell the agent in note 0246** (0245 was already out when I read it).
+- **Sent this round:** 0245, fact list of made-2025-s2-p4-2 (copy of 0239; live p4-1 barred; shape lists made-2024-s2-p1-1 and made-2025-s2-q23-3, both on main).
+- **Queue:** 0245 (waiting).
+- **On 0245:** only p4-2 passage.json `facts` (+ text if rule 6) + BANK_STATUS 1 line; made_up named and said so in text; check-made 0; 46/0/1.
+- **Next, one note at a time:** 0246 blind 30 (as 0240; add the steps ruling as a line under "Where this stands"), 0247 blind 31 + readers (as 0241), 0248 validate p4-2 + take out p4-1 (as 0242). Then the same cycle for s3 p3 (loosen brief first). Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 197 (the top of state then)
 **Written:** Sat 19 Dec 2026, 10:02 IST, round 197.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -13,8 +33,6 @@
 - **Next, one note at a time:** fact list of p4-2 (as 0239), blinds (0240, 0241), validate + take out p4-1 (0242). Then the same cycle for s3 p3 (loosen brief first). Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
-
-## Earlier rounds
 
 ### Round 196 (the top of state then)
 **Written:** Sat 19 Dec 2026, 09:52 IST, round 196.

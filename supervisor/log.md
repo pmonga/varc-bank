@@ -2086,3 +2086,12 @@ One short entry for each round, newest last.
 - Ran on d9a4b972: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/0).
 - Decided: nothing.
 - Queue: 0244.
+
+## Round 198 — Sat 19 Dec 2026, 10:11–10:20 IST
+
+- New: report 0244; merge `e5ff96d9`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0245 (fact list of made-2025-s2-p4-2; as 0239; live p4-1 barred).
+- **Merge reviewed: `e5ff96d9` (0244). Sound.** Only the new set (17 files) + BANK_STATUS 1 line. No code, test, package, protected, brief or past_papers change; no secret. Read passage and 4 questions myself, answer first: 4 of 4 agree with the maker, all sure. Subject: lifts in a made-up office tower; text says handbook and tower are invented. Watch: q20-2 choice 1 (the "Moreover" sentence) for the blinds.
+- Ran on e5ff96d9: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
+- Decided, the owner's to overrule: a made question's step count follows its parent (check-made, by code); a brief's step lines guide the moves, not the count. The agent's split on q21-2 stands. Goes to the agent in 0246.
+- Queue: 0245.

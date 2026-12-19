@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 10:20 IST. The reading set of 2025 slot 2 passage 4 is made again (0244). Sound.** All checks pass (500 tests) on `main` `e5ff96d9`.
+  - New subject: running a building (the lifts of a made-up office tower), not a field of learning. The tower and its handbook are said in the text to be made up.
+  - I answered its 4 questions myself first: 4 of 4 agree with the maker, each sure.
+  - It is a draft; the live set stays until the new one is validated.
+  - **Sent:** 0245, its fact list. Then two blind readings, then it goes live in place of the old.
+
 - **19 Dec 2026, 09:53 IST. The new reading set of 2025 slot 2 passage 1 is live (0242). Sound.** All checks pass (500 tests) on `main` `0eece121`.
   - The old set on the same passage is taken out (git keeps it). 46 made units live; none waiting.
   - **Sent:** 0243, the brief of 2025 slot 2 passage 4 loosened: it will name the moves of the argument, not the parent's kind of book or its fields of learning. Its remake follows; the live set stays until the new one is validated.
@@ -764,6 +770,10 @@ Nothing.
 Nothing new. Still with you, asked by the planning chat: a teacher for the list for a person.
 
 ## Decided for you (yours to overrule)
+
+- **19 Dec 2026, 10:20 IST. A made question has as many steps as its parent; a brief's step lines guide what the steps do, not how many there are.** (2025 slot 2 q21 made again; the agent asked in 0244: the brief gave 3 steps, the check wants the parent's 4.)
+  - Why: the check by code holds the "same complexity" rule; the brief's lines were written loosely and joined the last two steps.
+  - What waits: nothing. The agent split one step in two; no code changed.
 
 - **18 Dec 2026, 21:09 IST. When a wrong choice is written again, its kind of trap follows what it now does; the brief stays as it is.** (The summary on systems of measure, 2024 slot 1 q19; the agent asked in 0208.)
   - Why: the brief records the past paper's own trap; the made question only needs a trap as hard, not the same label.
