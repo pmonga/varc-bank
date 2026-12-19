@@ -2122,3 +2122,12 @@ One short entry for each round, newest last.
 - Ran on 15f254ca: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
 - Decided, the owner's to overrule: q20-2 made again with its stem naming the example (answer to the agent's question in 0247).
 - Queue: 0248.
+
+## Round 202 — Sat 19 Dec 2026, 10:45–10:47 IST
+
+- New: report 0248; merge `53830b04`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0249 (blind 32 of the p4-2 draft sheet, now with q20-3; copy of 0246).
+- **Merge reviewed: `53830b04` (0248). Sound.** q20-2 out in its own commit, q20-3 in, p4-2 lists it (version 2), BANK_STATUS 1 line. By my code: passage text, facts and the 4 choices' words unchanged; steps 4. My read of q20-3: sound (answer seen in the diff first). No code, test, package, protected, checks/made or past_papers change; no secret.
+- Ran on 53830b04: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
+- Decided: nothing new.
+- Queue: 0249.

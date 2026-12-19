@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 10:47 IST, round 202.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `53830b04` (0248 merge). Report 0248 read whole. **Sound.**
+  - Diff `15f254ca..53830b04`: q20-2 out (own commit `77bde314`), q20-3 in (`b19c5c29`), p4-2 passage.json `questions` + version 2 only, BANK_STATUS 1 line. No code, test, package, protected, checks/made or past_papers change; no secret.
+  - By my code: passage text and facts unchanged; the 4 choices' words the same set (places moved by made.ts); steps 4 = 4; solution/css changed only where the example is found, traps' parent_choice/fault kept with their choice text.
+  - My read of q20-3 (I saw the answer in the diff before reading; honest): choice 1 is right; the year-later choice is now plainly outside the four named riders; inspectors and "worth more" choices plainly wrong. Sound. **Watch:** naming the four riders in the stem makes it easier; not a fault by the rules; see if blinds say so.
+  - Ran (main 53830b04): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/1).
+- **Sent this round:** 0249, blind 32 of the draft sheet (copy of 0246; stop if 0248 not on main; text changed since `f85993e9` only by 0245 and 0248).
+- **Queue:** 0249 (waiting).
+- **On 0249:** only blind-32, compare-32 + BANK_STATUS 1 line; blind commit alone first; 4 items; read any differ / not sure myself.
+- **Next, one note at a time:** 0250 blind 33 + readers-32-33 (as 0247, numbers +2, text-change rule names 0245 and 0248). If both sure and agree on all 4: 0251 validate p4-2 + q18-2, q19-2, q20-3, q21-2, take out p4-1 (as 0242). If readers part on q20-3 or are not sure again: entry 15 (q20 was made again once; if again, dropped and its parent waits). Then the same cycle for s3 p3 (loosen brief first). Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 201 (the top of state then)
 **Written:** Sat 19 Dec 2026, 10:34 IST, round 201.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
