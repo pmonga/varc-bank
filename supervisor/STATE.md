@@ -1,5 +1,22 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 06:49 IST, round 181.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `89e302c7` (0227 merge). Report 0227 read whole. **Sound.**
+  - Diff `fd63d222..89e302c7`: 16 metadata.json + 2 passage.json (status, version, updated, review entries supervisor/0227 and owner/0143 only, by my count of changed keys); old `made-2025-s2-q24-1` out (4 files); BANK_STATUS 1 line. No code, test, package, protected, brief or past_papers change; no skip/only/todo; no secret.
+  - Old q24-1 still named only in BANK_STATUS and earlier `checks/made/` records (compare-10, compare-11, readers-10-11). As expected.
+  - Ran (main 89e302c7, agent idle): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 files (46 active, 0 validated, 0 draft).
+- **Sent this round:** 0228 (remake of 2025-s1-p3 from the loosened brief as `made-2025-s1-p3-3` + q12-3, q13-3, q14-3, q15-3, draft, no facts; live set `made-2025-s1-p3-2` stays live, untouched; arts and other made subjects barred; quoted definition invented and said so).
+- **Queue:** 0228 (waiting).
+- **On 0228:** only the new set's 17 files + BANK_STATUS; live p3-2 untouched; expect 46 active, 0 validated, 5 draft. Solve the 4 myself from question.json before reading solutions. Check entry 13 (cast not one for one; walk of life other than arts and learned fields). Right longest at most 1 of 4.
+- **Next notes, one at a time, each on reading the last report:** fact list of `made-2025-s1-p3-3` (as 0223); blind 26 and 27 of the draft sheet (as 0224/0225: two readings, no more) + readers file; then validate + active it and take out old `made-2025-s1-p3-2` (if the two readers part: made again once, then dropped). Then the Fable trial (entry 15); the other live sets with a one-for-one cast (2025 s2 p1, s2 p4, s3 p3): loosen brief, remake; then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+### Round 180 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 06:37 IST, round 180.
 
 - **Owner entry 16 (19 Dec, 6:33 am) taken in: the 15-minute rule is withdrawn.** Send the next note as soon as a report is read. One note at a time, never more than one waiting: stays. Two blind readings a unit, no more: stays.
