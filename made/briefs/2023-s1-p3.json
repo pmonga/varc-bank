@@ -1,0 +1,171 @@
+{
+  "id": "2023-s1-p3",
+  "of": "passage",
+  "note": "0285",
+  "status": "draft",
+  "kind_of_writing": "defends a neglected kind of cause, shows it through cases at two ends, then three reasons others reject it",
+  "words": 479,
+  "paragraphs": 6,
+  "reading_weight": "middling: plain sentences, several names of places and peoples, quoted labels in a row, cuts marked in the text; about five hard words",
+  "tone": "firm and impatient with the other side, plain and at times mocking",
+  "features": [
+    "cases at two ends: one gap said to come wholly from the choices of those in charge, and others said outright to come from the setting alone, not from custom or chance; a question asks what the setting cases are there to show",
+    "a run of three reasons the other side brushes off this kind of cause, one paragraph each: an old taint from bad early uses of it, a habit of stressing chance and single choices, and a lack of the technical training it needs; a question asks for the one not given as a reason, and the answer only restates the brushing-off itself",
+    "the writer's charges against the other side, spread over several paragraphs: rejecting the cause, crying a label that ends thought, and leaning on single choices where they do not fit; a question asks for the one charge not made, and the answer is a charge the text never lays",
+    "several claims a reader may draw from the text: a mock case of one leader's whim ruled out, a sharp change after outsiders brought new stock to a place that had none of its own, and old tainted accounts in many fields; a question asks for the one claim that cannot be drawn, and the answer ranks one kind of cause above the other, where the text says only that both act"
+  ],
+  "questions": [
+    {
+      "parent": "2023-s1-q13",
+      "kind": "fact-stated",
+      "skills": [
+        "S-untangle-stem",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-paragraph-roles"
+      ],
+      "steps": [
+        "The last three paragraphs give three reasons for the brushing-off: an old taint, a stress on chance and single choices, and missing training.",
+        "Three choices are these three, one each.",
+        "The fourth only restates the brushing-off itself, the thing to be explained, not a reason for it.",
+        "Choose the fourth."
+      ],
+      "form": "four choices, each a noun phrase completing the stem; the stem asks for the exception",
+      "asks": "the one choice, of four, the text does not give as a reason the other side sets this kind of cause aside",
+      "right_answer": "a restatement of the rejection itself, which is what the reasons explain, not one of them",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader sees a charged word for the old taint and thinks the text never puts it so; but it is the first reason given",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "the reader takes a stress on people's own doings as too broad to be a reason; but it is the second reason given",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the reader misses the short last paragraph and thinks training is not named; but it is the third reason",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "parent": "2023-s1-q14",
+      "kind": "fact-stated",
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ],
+      "steps": [
+        "The writer faults the other side for rejecting the cause, for crying a label that ends thought, and for leaning on single choices where they do not apply.",
+        "Three choices are these.",
+        "Nothing faults the other side for reading past events in a way now out of date.",
+        "Choose that one."
+      ],
+      "form": "four choices, each a noun phrase completing the stem; the stem asks for the exception",
+      "asks": "the one charge, of four, the writer does not lay against the other side",
+      "right_answer": "a charge of dated readings of the past, which the text never makes",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader takes the narrower word for the cause as more than the text says; but rejecting it in any form is just what the writer attacks",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the reader recalls that the writer grants single choices often matter and thinks this is no charge; but the writer faults leaning on them where the setting explains",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "the reader takes the label as a mere name the other side uses; but the writer faults the cry that ends thought",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "parent": "2023-s1-q15",
+      "kind": "inference",
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ],
+      "steps": [
+        "Test the first: the mock case of one leader's whim makes plain that no single order explains the custom; supported.",
+        "Test the second: a place with no stock of its own now trades in what outsiders brought; supported.",
+        "Test the fourth: the text says many old accounts in several fields were tainted; supported.",
+        "The third ranks one kind of cause above the other, which the text never does; it says both act. Choose it."
+      ],
+      "form": "four choices, each a clause; the stem asks for the exception",
+      "asks": "the one claim, of four, that cannot be drawn from the text",
+      "right_answer": "a claim that most outcomes come from one kind of cause and only some from the other, a ranking the text never makes",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader takes the mock case as a joke, not a claim; but it rules out a single whim as the cause",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "the reader finds the strong word for the change too much; but going from none to a trade is a sharp change",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "the reader thinks only the writer's own field is said to be tainted; but the text names several fields",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "parent": "2023-s1-q16",
+      "kind": "purpose-of-part",
+      "skills": [
+        "S-map-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-question-stems"
+      ],
+      "steps": [
+        "The paragraph sets cases at two ends: one gap explained by the choices of those in charge alone, these cases by the setting alone.",
+        "The writer says outright that the explanation here is the setting, not custom or a quirk of the past.",
+        "So the cases show that the physical setting can decide what people do and how they live: choose that."
+      ],
+      "form": "four choices, each a clause completing the stem",
+      "asks": "what a pair of cases is offered to show",
+      "right_answer": "that the physical setting can decide how people behave and live",
+      "parent_doubt": "our solve was marked not sure. The rival is the choice that reads the cases as the setting sending groups down different paths of living and growth: two of the cases do diverge, so a careful reader can take it. Our answer rests on the writer's stated aim, that the cause is the setting and not custom, and on the rival's word for growth, which the text never weighs, while one case is of a missing resource, not a comparison. The made question must not be close this way: no wrong choice may also be a fair reading of the cases.",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader takes the cases as praise of people's skill at fitting their setting; but they are given as causes, not as cleverness",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the reader brings in being cut off and getting by alone, which the text does not discuss",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "the reader sees two cases diverge and takes divergence as the point; but the text does not speak of paths of growth, and one case is of a missing resource",
+          "fault": "half right"
+        }
+      ]
+    }
+  ]
+}
