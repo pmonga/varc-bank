@@ -2302,3 +2302,15 @@ One short entry for each round, newest last.
 - Ran on 008e2e35: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (47/0/0).
 - Decided: nothing new.
 - Queue: 0267.
+
+## Round 221 — Sat 19 Dec 2026, 14:22–14:28 IST
+
+- New: report 0267; merge `9feb476e`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0268 (fact list of `made-2024-s3-p4-1`; copy of 0263, checked by diff).
+- **Merge reviewed: `9feb476e` (0267). Sound.** Only the new set's 17 files (draft) + BANK_STATUS 1 line (no answer in it). No code, test, package, protected, checks or past_papers change; no secret.
+- Read the passage whole: made-up darts club and firm, said so in the text; off every bar; not its parent's cast in costume (a sport, not public life).
+- Answered the 4 myself first: 4 of 4 agree with the record. Trap labels exact. Right longest by words 0 of 4.
+- 8-word check (`r221/ng.py`): 0.
+- Ran on 9feb476e: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (47/0/1).
+- Agent asked whether the 2024 slot 3 briefs' step counts should be mended: no. Already decided 10:20 today (steps follow the parent's count; brief step lines only guide). Nothing new decided.
+- Queue: 0268.

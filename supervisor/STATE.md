@@ -1,6 +1,24 @@
 # The supervisor's state
 
-**Written:** Sat 19 Dec 2026, 14:11 IST, round 220.
+**Written:** Sat 19 Dec 2026, 14:28 IST, round 221.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `9feb476e` (0267 merge). Report 0267 read whole. **Sound.**
+  - Diff `008e2e35..9feb476e`: only the 17 new files of `made-2024-s3-p4-1` + q21-1..q24-1 (draft, version 1) + BANK_STATUS 1 line (counts only, no answer). No code, test, package, protected, checks or past_papers change; no secret.
+  - Read the passage whole: a made-up darts club and a made-up firm doing favours for a fee; the text says all names are made up. Off every bar (no machines, language, states/elections, war, news, cellars). Moves follow the brief; the cast is not one for one with a figure of the parent: a sport, outside public life (entry 13 holds).
+  - I answered the 4 first, from question.json: 4 of 4 agree with the record, all sure. Every trap fault is an exact K-choice-faults label. Right longest by words 0 of 4 (by characters 3 of 4; the rule is by words, so no fault; watched). q22 rival choice far, as the brief asked.
+  - 8-word check (`r221/ng.py`, 17 files vs `past_papers/read/`): 0.
+  - Ran (main 9feb476e): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (47/0/1).
+  - Agent's question (brief step counts of 2024 slot 3 differ from the parent's count): already decided 19 Dec 10:20 (for-owner): a made question's steps follow the parent's, as the check counts; brief step lines only guide. No brief mend. Said in log; the agent gets it in its next made note if needed.
+- **Sent this round:** 0268, fact list of `made-2024-s3-p4-1` (copy of 0263, checked by diff).
+- **Queue:** 0268 (waiting).
+- **On 0268:** only the set's passage.json `facts` (+ text only under rule 6) + BANK_STATUS 1 line. Read every claim. Expect real claims few (chalked scores, lent boards; a general claim that favours sway votes). Then two blinds (copy of 0264, 0265), validate + active (copy of 0266). Then the 6 alone (as 0217), each with fact lists and two blinds.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 220 (the top of state then)
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
 - **Head of `main` last reviewed:** `008e2e35` (0266 merge). Report 0266 read whole. **Sound.**
@@ -12,7 +30,6 @@
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
 
-## Earlier rounds
 
 ### Round 219 (the top of state then)
 

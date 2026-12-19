@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 14:28 IST. The second reading set of CAT 2024 slot 3 is made from its brief (0267). Sound.** All checks pass (500 tests) on `main` `9feb476e`.
+  - New subject: favours in a darts club, and a firm that does favours for a fee. All made up, and the text says so. A sport, outside public life.
+  - I answered its 4 questions myself first: 4 of 4 agree with the maker.
+  - No run of 8 words from any past paper in it, by my code.
+  - The agent asked if the briefs' step counts need mending: no, already decided at 10:20 today.
+  - **Sent:** 0268, its fact list. Then two blind readings, and it goes live.
+
 - **19 Dec 2026, 12:50 IST. The briefs of CAT 2024 slot 3 are written (0259). Sound.** All checks pass (500 tests) on `main` `bfd9324f`.
   - 8 briefs: 2 reading sets and 6 questions that stand alone. 4 parents wait, as they are on the list for a person.
   - No run of 8 words from any past paper in them, by my code.
