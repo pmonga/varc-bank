@@ -2368,3 +2368,14 @@ One short entry for each round, newest last.
 - Ran on 0fa67b13: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (48/0/6).
 - Decided: nothing new.
 - Queue: 0273.
+
+## Round 227 — Sat 19 Dec 2026, 15:35–15:37 IST
+
+- New: report 0273; merge `59aed848`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0274 (blind session 40 of the draft sheet, the six alone of 2024 slot 3; copy of 0269, checked by diff; base `59aed848`).
+- **Merge reviewed: `59aed848` (0273). Sound.** Only the six metadata.json `facts` + BANK_STATUS 1 line (counts only). No code, test, package, protected, checks, past_papers or text change; no secret.
+- Counted by code: 20 claims, all true and kept, all made up; matches the report. Read all 20: agree with every mark.
+- 8-word check (`r227/ng.py`, 6 files vs `past_papers/read/`): 0.
+- Ran on 59aed848: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (48/0/6); draft sheet 6 items.
+- Decided: nothing new.
+- Queue: 0274.

@@ -1,6 +1,23 @@
 # The supervisor's state
 
-**Written:** Sat 19 Dec 2026, 15:35 IST, round 226.
+**Written:** Sat 19 Dec 2026, 15:37 IST, round 227.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `59aed848` (0273 merge). Report 0273 read whole. **Sound.**
+  - Diff `0fa67b13..59aed848`: only the six `metadata.json` `facts` (q01, q06, q08, q18, q19, q20 of 2024 s3) + BANK_STATUS 1 line (counts only). No code, test, package, protected, checks or past_papers change; no text change; no secret.
+  - Counted by code: 3+4+3+2+4+4 = 20 claims, all true, all kept, all `made_up`, all still draft. Matches the report.
+  - Read all 20 claims: I agree with every mark (general claims: yo-yo axles and contests, marquee guy lines and load, pewter dating and averaged guesses, club timing, slate vs tiles and one-trade slumps, busker pay and permits). Summary choices left off under rule 5: rightly.
+  - 8-word check (`r227/ng.py`, 6 files vs `past_papers/read/`): 0.
+  - Ran (main 59aed848, logs in `~/scratch-varc/r227`): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (48/0/6). Draft sheet: 6 items.
+- **Sent this round:** 0274, blind session 40 of the draft sheet (the six alone; copy of 0269, checked by diff; base `59aed848`; why-rules for summary, odd one, gap as 0224; reports/scratch of 0259–0273 barred).
+- **Queue:** 0274 (waiting).
+- **On 0274:** blind-40 committed alone first; compare-40 sheet draft; 6 items only; BANK_STATUS 1 line. Then blind 41 + readers-40-41 (copy of 0270, 6 items). If both sure and agree: validate + active (copy of 0271 for six alone, as 0227 did alone units). Then the next step of the owner's order (entry 16: CAT 2024 done → notes for the skills with none; then back by year): check what of entry 13/16 is still owed before choosing.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 226 (the top of state then)
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
 - **Head of `main` last reviewed:** `0fa67b13` (0272 merge). Report 0272 read whole. **Sound.**
@@ -15,7 +32,6 @@
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
 
-## Earlier rounds
 
 ### Round 225 (the top of state then)
 
