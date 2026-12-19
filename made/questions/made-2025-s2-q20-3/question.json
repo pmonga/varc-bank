@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s2-q20-3",
+  "answer_form": "choice",
+  "text": "Among other things, the example of the morning rush's four riders (the cleaner, the courier, the visitor and the tenant) shows that",
+  "choices": [
+    {
+      "id": "1",
+      "text": "different kinds of riders meet the very same lift in quite different ways"
+    },
+    {
+      "id": "2",
+      "text": "the inspectors who call each year judge a lift by what its riders recount"
+    },
+    {
+      "id": "3",
+      "text": "the riders' word can tell a manager more about a lift than the controller can"
+    },
+    {
+      "id": "4",
+      "text": "riders asked again a year later recount the same morning rush in other terms"
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s2-p4-2"
+}
