@@ -1,0 +1,30 @@
+[
+  {
+    "item": "example 1",
+    "answer": "2",
+    "why": "Sentence 4 sets the scene from nothing: it names the town and brings in the piano and its card as new things. Sentence 2 leans on 'the custom', 1 on 'the piano' and its many players, and 3 on 'the jar', so none of them can stand first; the order then runs 4, 2, 5, 1, 3.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "example 2",
+    "answer": "4",
+    "why": "5's 'They' needs the dozen houses of 3, and 1's names that hardly change follow from the same few houses. 4's 'This kindness' is the leaving without a knock in 1, and 2's new rule to knock ends it. In choice 3 the rule comes before 'This kindness', which then has no kindness to point to; choice 1 leaves 5's 'They' pointing at the forgotten box; choice 2 puts 4 before the habit it names.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "example 3",
+    "answer": "1",
+    "why": "3 opens with the kept boxes; 1 gives the usual reason; 5's 'Yet' undoes that reason; 2's 'then' draws the true motive, the open door; 4's 'On this view' takes up that door and shuts it. Choice 4 has 4 close a door that 2 has not yet opened; choice 2 puts 2's 'then' straight after the reason it has not yet refuted; choice 3 starts on 'The reason' with nothing to give a reason for.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "try",
+    "answer": "3",
+    "why": "2 opens with the habit of rehearsing; 4's 'these rehearsals' shows the obliging partner in them; 1 turns to the real talk that breaks the script; 5's 'from this' draws the hasty verdict of waste; 3's 'Yet' answers that the nerve, not the words, was trained. Choice 1 puts 4 after 1, so 5's 'this' points at the obliging partner, from which no waste follows; choice 2 opens on 'these'; choice 4 draws the verdict before any failure is told.",
+    "sure": "sure",
+    "doubt": null
+  }
+]

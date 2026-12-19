@@ -1,5 +1,5 @@
 {
-  "note": "0280",
+  "note": "0282",
   "items": [
     {
       "skill": "S-apply-idea",
@@ -187,6 +187,38 @@
     },
     {
       "skill": "S-map-argument",
+      "item": "try",
+      "note_answer": "3",
+      "blind_answer": "3",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-order-sentences",
+      "item": "example 1",
+      "note_answer": "2",
+      "blind_answer": "2",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-order-sentences",
+      "item": "example 2",
+      "note_answer": "4",
+      "blind_answer": "4",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-order-sentences",
+      "item": "example 3",
+      "note_answer": "1",
+      "blind_answer": "1",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-order-sentences",
       "item": "try",
       "note_answer": "3",
       "blind_answer": "3",
@@ -419,8 +451,8 @@
     }
   ],
   "totals": {
-    "items": 52,
-    "agree": 52,
+    "items": 56,
+    "agree": 56,
     "differ": 0,
     "not_sure": 0
   },
@@ -466,6 +498,14 @@
       "may_be_validated": true
     },
     "S-map-argument": {
+      "items": 4,
+      "agree": 4,
+      "differ": 0,
+      "not_sure": 0,
+      "list": [],
+      "may_be_validated": true
+    },
+    "S-order-sentences": {
       "items": 4,
       "agree": 4,
       "differ": 0,
