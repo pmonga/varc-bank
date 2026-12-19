@@ -1,6 +1,20 @@
 # The supervisor's state
 
-**Written:** Sat 19 Dec 2026, 13:58 IST, round 219.
+**Written:** Sat 19 Dec 2026, 14:11 IST, round 220.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `008e2e35` (0266 merge). Report 0266 read whole. **Sound.**
+  - Diff `77a43e48..008e2e35`: only the 5 units' passage.json/metadata.json (status draft→active, version 1→3, review entries 0266 supervisor + 0143 owner, as earlier sets) + BANK_STATUS 1 line (counts only). No code, test, package, protected, checks or past_papers change; no git rm; no secret. No new text, so no 8-word check.
+  - Ran (main 008e2e35): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (47/0/0).
+- **Sent this round:** 0267, set `2024-s3-p4` made from its brief as `made-2024-s3-p4-1` + q21-1..q24-1, draft (copy of 0260 with this brief's moves; exact label "true but not what is asked" in every trap; shape unit p2-2; bars add machines that think/write, language as subject, states/elections, war, news, and the cellars subject; rule 3 reads "coming contest / rule by the many / rule alone" as a members' choice and a club's way of deciding; q22 per the brief's parent_doubt: right choice has no line behind the label, other three plainly grounds of the label, none on the false closeness).
+- **Queue:** 0267 (waiting).
+- **On 0267:** only the 17 new files + BANK_STATUS 1 line; draft; 47/0/1. Read passage whole: subject off the bars, names made up and said so. My own answers first. Check every trap fault is an exact K-choice-faults label; right longest at most 1; q22 rival choice not close. 8-word check vs past_papers/read. Then its fact list (copy of 0261/0263), two blinds (copy of 0264, 0265), validate + active (copy of 0266). Then the 6 alone (as 0217), each with fact lists and two blinds.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 219 (the top of state then)
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
 - **Head of `main` last reviewed:** `77a43e48` (0265 merge). Report 0265 read whole. **Sound.**
@@ -14,8 +28,6 @@
 - **On 0266:** commits: validated, then made-active run, then BANK_STATUS 1 line; review entry note "0266", blinds 36,37; only the 5 units' passage.json/metadata.json + BANK_STATUS; no git rm; made-active after 47/0/0; made-blind --draft 0 items. Then set p4 of 2024 slot 3 (with the p4 label rule of round 213), then the 6 alone (as 0217), each with fact lists and two blinds.
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
-
-## Earlier rounds
 
 ### Round 218 (the top of state then)
 

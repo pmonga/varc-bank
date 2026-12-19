@@ -2293,3 +2293,12 @@ One short entry for each round, newest last.
 - Ran on 77a43e48: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
 - Decided: nothing new.
 - Queue: 0266.
+
+## Round 220 — Sat 19 Dec 2026, 14:08–14:11 IST
+
+- New: report 0266; merge `008e2e35`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0267 (set `made-2024-s3-p4-1` made from brief `2024-s3-p4`; copy of 0260 with this brief's moves and bars; exact label "true but not what is asked", per round 213).
+- **Merge reviewed: `008e2e35` (0266). Sound.** Only the set's 5 passage/metadata files (status, version, review entries) + BANK_STATUS 1 line. No code, test, package, protected, checks or past_papers change; no git rm; no secret. No new text.
+- Ran on 008e2e35: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (47/0/0).
+- Decided: nothing new.
+- Queue: 0267.
