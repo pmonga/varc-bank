@@ -1,0 +1,43 @@
+{
+  "asks": "what the example of the morning rush is used to show",
+  "kind": "purpose-of-part",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4
+    ],
+    "in_our_words": "the example lists the sense details of the rush and four kinds of rider who each meet it differently; the further point after 'Moreover', on riders asked a year later, stands outside it"
+  },
+  "entry_point": "the four riders the stem names, from 'Take the morning rush' to the adding word that follows them",
+  "ways": [
+    "Mark where the example begins and ends"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "the inspectors are named in the text, so the choice seems to rest on it",
+      "parent_choice": "3",
+      "fault": "outside the text"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the paragraph praises how widely the riders' word reaches",
+      "parent_choice": "1",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "the text does say it, in the same paragraph",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "some paragraphs",
+    "best_wrong": {
+      "choice": "4",
+      "closeness": "near: the text says it, in the very next sentence"
+    }
+  }
+}

@@ -1,10 +1,10 @@
 {
-  "answer": "2",
+  "answer": "1",
   "ways": [
     {
       "name": "Mark where the example begins and ends",
       "steps": [
-        "Find the example in the last paragraph and what it lists: sounds, smells and sights of the rush, and the cleaner, the courier, the visitor and the tenant.",
+        "Find the example the stem names, in the last paragraph, and what it lists: sounds, smells and sights of the rush, and the cleaner, the courier, the visitor and the tenant.",
         "Read the point stated just before it: one rider's account reaches across the timer, the door tally and the scale at once.",
         "Of the choices, keep the one that is part of what the example itself holds.",
         "Choose it."
@@ -20,8 +20,8 @@
   ],
   "wrong": [
     {
-      "choice": "1",
-      "why_wrong": "it comes in the next sentence after the example, brought in with 'Moreover' as a further point; it is not part of the example"
+      "choice": "2",
+      "why_wrong": "the inspectors are named once in the third paragraph, with no method at all; nothing says how they judge a lift"
     },
     {
       "choice": "3",
@@ -29,7 +29,7 @@
     },
     {
       "choice": "4",
-      "why_wrong": "the inspectors are named once in the third paragraph, with no method at all; nothing says how they judge a lift"
+      "why_wrong": "it comes in the next sentence after the example, brought in with 'Moreover' as a further point, and speaks of riders asked a year later, not the four the stem names; it is not part of the example"
     }
   ],
   "check": "the cleaner, the courier, the visitor and the tenant each meet the same rush in their own way; the chosen choice says just that, and it lies inside the example",

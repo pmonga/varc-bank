@@ -1,5 +1,5 @@
 {
-  "id": "made-2025-s2-q20-2",
+  "id": "made-2025-s2-q20-3",
   "section": "VARC",
   "area": "RC",
   "kind": "purpose-of-part",
@@ -9,13 +9,13 @@
     "brief": "made/briefs/2025-s2-p4.json"
   },
   "made": "written by AI",
-  "note": "0244",
+  "note": "0248",
   "status": "draft",
   "review": [
     {
       "by": "agent",
-      "note": "0244",
-      "what": "made from the brief alone, blind to the parent; our own writing; no facts list yet",
+      "note": "0248",
+      "what": "made again from made-2025-s2-q20-2 by the supervisor's ruling: the stem names the example by its four riders in place of where it sits; the four choices word for word; places set by made.ts for the new id",
       "on": "2026-12-19"
     }
   ],
