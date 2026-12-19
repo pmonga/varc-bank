@@ -1,0 +1,45 @@
+{
+  "asks": "the one feature the passage does not give to both rules",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "the first two paragraphs give each rule its dispute, its depot and the copying; the third says the Crate Order was never adopted; the fourth ties the carters' leaving to another cause in 1949"
+  },
+  "entry_point": "the fourth paragraph, on the carters who left",
+  "ways": [
+    "Test each feature against both rules"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "the passage never says it of both rules in one place",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "it sounds like a charge made by critics, not a feature of each rule",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "the two disputes are told far apart, so a reader may see only one",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "the whole passage",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near: the passage gives the depot for each rule in different sentences, never in one place"
+    }
+  }
+}

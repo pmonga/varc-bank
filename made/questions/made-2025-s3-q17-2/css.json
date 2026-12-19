@@ -1,0 +1,43 @@
+{
+  "asks": "what turned the first quarrel into a wider one, on the passage's telling",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2
+    ],
+    "in_our_words": "the second paragraph opens by saying the quarrel grew wider once it was known that the order copied an older rule; the first paragraph holds the first quarrel's charges and leaves its verdict to the two sides"
+  },
+  "entry_point": "the opening sentence of the second paragraph",
+  "ways": [
+    "Find the ground the second paragraph gives"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "the charge is true in the passage and is the heart of the quarrel",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the fee aim is in the second paragraph, near the news that the order was copied",
+      "parent_choice": "4",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it rightly tells the stallholders' fight over their crates, and the passage is critical of the firm's line",
+      "parent_choice": "2",
+      "fault": "half right"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "two paragraphs",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: it is a true charge of the passage, but it began the quarrel and did not widen it"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q17-2",
+  "answer_form": "choice",
+  "text": "The passage says the quarrel \"grew wider\", into \"a quarrel about two halls\". On the passage's telling, what brought this about?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The Table charged that the Crate Order would stretch the firm's hold over the hall's crates."
+    },
+    {
+      "id": "2",
+      "text": "It came out that the Crate Order repeated, clause for clause, an older rule of the firm's."
+    },
+    {
+      "id": "3",
+      "text": "It came out that the Crate Order was meant to make Lantern Hall pay its way through fees."
+    },
+    {
+      "id": "4",
+      "text": "The stallholders opposed an order that took their crates, and theirs was the stronger case."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s3-p3-2"
+}

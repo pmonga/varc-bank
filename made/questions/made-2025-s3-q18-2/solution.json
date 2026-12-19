@@ -1,0 +1,40 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Test each finding against the account's three points",
+      "steps": [
+        "Restate the stem: three findings cut against the Table's account; find the one that does not.",
+        "Test the finding about carters taking crates home: it makes the users a cause of the loss and undercuts their claim.",
+        "Test the finding about a hall owner in Hask in 1950: it gives the takeover a precedent the account denies.",
+        "Test the finding about crates worn out with use: it takes away the one cause of loss the account names.",
+        "The finding about where the Sallow Rule was drawn up fits the picture of control laid on from outside; choose it."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the account names one cause of the yard's losses, buyers who carried crates off; this takes that cause away"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the account says no hall owner in Fennick or Hask had ever taken its users' crates; this gives the takeover the precedent the account denies"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "it makes the carters a cause of the loss, which cuts against both the single cause the account names and the carters' claim to the pool"
+    }
+  ],
+  "check": "the account's three points are no precedent, a single cause of loss and the carters' older claim; the chosen finding strikes none of them and fits the picture of control laid on the yard from outside",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q19-2",
+  "answer_form": "choice",
+  "text": "Three of the following are true of both the Sallow Rule and the Crate Order, as the passage tells them. Which one is not?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "It led many of those who worked its hall to leave."
+    },
+    {
+      "id": "2",
+      "text": "Its terms put the crates into a depot run by the firm itself."
+    },
+    {
+      "id": "3",
+      "text": "Its clauses match the other rule's, clause for clause."
+    },
+    {
+      "id": "4",
+      "text": "It set off a bitter dispute with the crates' users."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s3-p3-2"
+}

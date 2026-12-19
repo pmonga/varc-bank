@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s3-q19-2",
+  "section": "VARC",
+  "area": "RC",
+  "kind": "fact-stated",
+  "family": "2025-s3-q19",
+  "source": {
+    "from": "made in the bank, from its parent's brief",
+    "brief": "made/briefs/2025-s3-p3.json"
+  },
+  "made": "written by AI",
+  "note": "0253",
+  "status": "draft",
+  "review": [
+    {
+      "by": "agent",
+      "note": "0253",
+      "what": "made from the brief alone, blind to the parent; our own writing; no facts list yet",
+      "on": "2026-12-19"
+    }
+  ],
+  "version": 1,
+  "created": "2026-12-19",
+  "updated": "2026-12-19"
+}

@@ -1,0 +1,38 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Find the ground the second paragraph gives",
+      "steps": [
+        "Go to the opening of the second paragraph.",
+        "Note the ground it gives at once for the wider quarrel: the Crate Order was copied from an older rule.",
+        "Choose the choice that names that ground."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the charge is in the first paragraph, as the start of the quarrel; the second paragraph gives a different ground for its growing wider"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the aim of paying its way through fees is Walter Haddow's, for the Sallow Rule; the passage says Ida has never claimed it for her order"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "it tells the first quarrel, not what widened it, and adds a verdict for the stallholders; the first paragraph leaves the verdict to the two sides"
+    }
+  ],
+  "check": "the second paragraph's first sentence says the quarrel grew wider once the copying was known; the chosen choice names just that and adds nothing",
+  "sure": "sure",
+  "doubt": null
+}

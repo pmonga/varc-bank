@@ -1,0 +1,42 @@
+{
+  "asks": "the one finding, of four, that would not weaken the Table's account of the Sallow Rule",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      2
+    ],
+    "in_our_words": "the second paragraph gives the Table's account: control laid on the yard from outside, by an owner who never asked the carters, resting on three points (no precedent, a single cause of loss, the carters' pool older than the firm's deeds)"
+  },
+  "entry_point": "the Table's pamphlet and its three points in the second paragraph",
+  "ways": [
+    "Test each finding against the account's three points"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "it seems a small detail about the crates themselves",
+      "parent_choice": "3",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "it looks like a remark about another hall in an earlier year",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it can read as a side detail about the carters' habits",
+      "parent_choice": "1",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 5,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near: it reads as a remark on another hall, but it gives the precedent the account denies"
+    }
+  }
+}
