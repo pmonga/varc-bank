@@ -1,0 +1,422 @@
+{
+  "status": "draft",
+  "skill": "S-odd-sentence",
+  "note": "0283",
+  "shape": "Decided by the planning chat, 18 Dec 2026, as for the note of S-judge-summary (0160), and for this skill's items by the supervisor, 19 Dec 2026 (the owner's to overrule): the shape of 0089 (idea, know, two or three examples, mistakes, try; each wrong choice with a line and one fault of K-choice-faults; the try's answer, steps and wrong lines in kept_apart; shown_in; a subject for each passage) with its four changes: the last example at CAT's grade with one close wrong choice, named as the close one in its line, and the try no easier; a usual mistake may be a misread question (here none was seen in the questions read, so none is listed); the right choice the longest in at most one item (here in none: every choice is a sentence's number, two words each, so no item is counted); the last passage in the kind of prose CAT uses; and the seventh fault, too weak, where it fits, which here is nowhere: a sentence either belongs or does not, and no wrong choice is right in direction but less than the sentences hold, so it is not used. CAT gives five sentences and asks which does not belong, as a typed answer; in this note each item gives five numbered sentences of our own, out of order, asks which one does not belong to the paragraph the other four make, and has five choices, Sentence 1 to Sentence 5, each choice's id the number of its sentence (check-notes.ts asks five choices for this skill only, from note 0283). Example 1: the odd sentence is on the same broad subject but another point of it, and the four make a plain chain. Example 2: the odd sentence shares key words with the opener and could follow it, but the four close without it. Example 3 and the try: the odd sentence is on the subject, in the same tone and shares terms, and fails by shifting the time (example 3) or the focus (the try), needed by none of the four and needing what they do not give; at most one join of each four rests mostly on a pointing word (in example 3 none, in the try one). Its routine, the same steps in the same order in every example and in the try: read the stem (one sentence is to come out); find what the paragraph is about, and its opener; mark every link (pointing words, connectives, terms used as if known) and say what each needs before it; build the chain the links allow, and set aside the sentence nothing needs and that needs nothing the others give; test each choice, naming what ties each sentence in, or that nothing does; read the four left through once as a paragraph. Where each kind of wrong choice sits: a sentence picked for one mark that makes it look like an aside (part for the whole) is in examples 1 and 2 and the try; the opener, or a sentence that could stand alone, picked as the stray (true but not what is asked) is in every item; a pointing word, or new things in a close, taken to reach outside the set (outside the text) is in examples 1, 2 and 3; a turn taken for a step off the subject (twist or reversal) is in examples 1 and 3 and the try; an overlap or a real shift taken for a break (half right) is in example 2, the try, and example 3 as its close one, a sentence of another speaker that the next sentence needs. Examples 1 and 2 are set in a plainly invented town and village; example 3 and the try are general essays in CAT's kind of prose. A passage's word count is of its sentences with their numbers.",
+  "pieces": [
+    {
+      "kind": "idea",
+      "lines": [
+        "Five sentences, one stray: four make a paragraph and the fifth does not belong to it, though it is most often on the same subject, in the same voice, and shares words with the rest.",
+        "Do not hunt for the sentence that looks most different. Build the paragraph first: find the opener, then follow each link, a pointing word, a connective or a term used as known, to what it needs before it.",
+        "The stray is the sentence that no link needs and that leans on nothing the others give. Often it shifts something the four keep: their point, their time, their scale or their speaker.",
+        "A sentence that looks like an aside, a detail, an example, a fact, another voice or a turn, is not the stray if another sentence needs it. Say which sentence needs it, and by what word.",
+        "A shared word is not a link. The stray often shares a key word with the others and could follow one of them; ask whether the four close without it.",
+        "Then read the four through once as a paragraph: it should be whole, with nothing missing and nothing left over."
+      ]
+    },
+    {
+      "kind": "know",
+      "entries": [
+        {
+          "id": "K-paragraph-unity",
+          "for_this": "A paragraph keeps one topic and one line of thought. That is the test of the stray: the four keep one point, one time, one scale and one speaker, and the fifth moves off one of them, or is needed by no link of the four."
+        },
+        {
+          "id": "K-reference-words",
+          "for_this": "This, that, such, it, and a 'the' before a thing not yet named point back, so each sentence that holds one is tied to the sentence that gives its thing. A pointing word alone is a thin tie: look for what the content carries across as well."
+        },
+        {
+          "id": "K-signal-words",
+          "for_this": "Yet, but, so, since and instead name the step from the line before, so a sentence that opens on one needs that step among the four. A turn is often what the paragraph argues, not a step away from it."
+        },
+        {
+          "id": "K-choice-faults",
+          "for_this": "Each wrong choice is a sentence that belongs, and it tempts for a reason that can be named: part for the whole, when one mark of a sentence (a detail, a name, a fact) is taken for all it does; outside the text, when a link is read as reaching outside the set though its thing is there; twist or reversal, when a turn is read as a step off the subject; half right, when a real overlap or shift is taken for a break; true but not what is asked, when the sentence that could stand most alone, an opener, is taken for the one the others do not need."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 1,
+      "subject": "a town clock wound by hand",
+      "passage": "1. For forty years that someone has been a retired joiner, who climbs the ladder every Sunday after breakfast with an iron crank in his coat pocket. 2. On the one Sunday he was ill, nobody else knew which drum was which, and by Tuesday the bell had fallen silent and the hands stood still at twenty past four. 3. The tower itself was raised in grey stone from the quarry on the hill above the town, and the vane on its roof is cut in the shape of a running hare. 4. The crank fits two drums behind the clock face, one for the hands and one for the hour bell, and each wants about a hundred turns before its weight is wound back to the top. 5. The clock on the market tower of Hesketh, a town invented for this example, has never been given a motor, so someone must climb up each week and wind it by hand.",
+      "question": "Of the five sentences below, numbered and set out of order, four make one paragraph and one does not belong. Which sentence does not belong to the paragraph that the other four make?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Sentence 1"
+        },
+        {
+          "id": "2",
+          "text": "Sentence 2"
+        },
+        {
+          "id": "3",
+          "text": "Sentence 3"
+        },
+        {
+          "id": "4",
+          "text": "Sentence 4"
+        },
+        {
+          "id": "5",
+          "text": "Sentence 5"
+        }
+      ],
+      "answer": "3",
+      "steps": [
+        "Read the stem: one sentence is to come out, the one that does not belong to the paragraph the other four make. Each choice names one sentence by its number, and its id is that number.",
+        "Find what the paragraph is about, and its opener. It is about a clock that must be wound by hand, and who winds it. Sentence 5 names the town, the tower and the clock, says it has no motor and must be wound each week, and leans on nothing before it: it opens.",
+        "Mark every link and say what each needs before it. Sentence 1: 'that someone' needs a someone already called for, and 5's 'someone must climb up' gives it. Sentence 4: 'The crank' needs the crank of 1. Sentence 2: 'he' needs the joiner of 1, and 'which drum was which' needs the two drums of 4. Sentence 3: 'The tower itself' needs the tower of 5.",
+        "Build the chain: 5, then 1 (who climbs), then 4 (what the crank turns), then 2 (what happened the week he could not). Sentence 3 leans on 5's tower, but no sentence needs 3: its stone, its quarry and its hare are another point of the tower, the building, not the winding. Set it aside.",
+        "Test each choice. Choice 1, sentence 1: needed by 4's 'The crank' and by 2's 'he'. Choice 2, sentence 2: it closes the chain, taking 'he' from 1 and the drums from 4. Choice 4, sentence 4: needed by 2's 'which drum was which'. Choice 5, sentence 5: the opener, needed by 1's 'that someone'. Choice 3, sentence 3: nothing needs it.",
+        "Read 5, 1, 4, 2 through once: a clock that must be wound, the man who winds it, how it is done, and what happened the one week he could not. It is whole, with nothing missing."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "Its 'that someone' can look as if it points at nothing in the set; it takes up 5's 'someone must climb up', and 4's 'The crank' and 2's 'he' both need it.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "2",
+          "why": "It turns from the weekly routine to the one week it failed, which can read like a new story; but that turn is where the paragraph lands, and it needs 1's 'he' and 4's drums.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "4",
+          "why": "Its drums and its hundred turns look like a technical aside; but its crank is 1's, and 2's 'which drum was which' needs its two drums.",
+          "fault": "part for the whole"
+        },
+        {
+          "choice": "5",
+          "why": "It calls the town invented and can read like a lead-in that stands apart, which is not what is asked; it is the opener, and 1's 'that someone' needs its 'someone must climb up'.",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 2,
+      "subject": "a hill village's rainwater cistern",
+      "passage": "1. The sticks are read each Saturday, and a house that has drawn more than its share must carry the extra up from the valley on foot before the next rain. 2. Few houses have ever made that climb twice, and in most dry summers the ration has carried the village through to the autumn storms. 3. Ardlow, a hill village invented for this example, has no spring and no stream, and for its water it relies on one stone cistern that fills from the roofs whenever it rains. 4. In a dry summer the cistern falls fast, so the village sets a ration of two buckets a day for each house, and every bucket drawn is marked with a notch on a stick kept by the door. 5. Rain on the slate roofs of Ardlow drums so loudly at night that visitors often say they lay awake listening to it.",
+      "question": "Of the five sentences below, numbered and set out of order, four make one paragraph and one does not belong. Which sentence does not belong to the paragraph that the other four make?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Sentence 1"
+        },
+        {
+          "id": "2",
+          "text": "Sentence 2"
+        },
+        {
+          "id": "3",
+          "text": "Sentence 3"
+        },
+        {
+          "id": "4",
+          "text": "Sentence 4"
+        },
+        {
+          "id": "5",
+          "text": "Sentence 5"
+        }
+      ],
+      "answer": "5",
+      "steps": [
+        "Read the stem: one sentence is to come out, the one that does not belong to the paragraph the other four make. Each choice names one sentence by its number, and its id is that number.",
+        "Find what the paragraph is about, and its opener. It is about how a village with one cistern gets through a dry summer. Sentence 3 names the village, says it has no spring or stream and relies on one cistern filled from the roofs, and leans on nothing before it: it opens.",
+        "Mark every link and say what each needs before it. Sentence 4: 'the cistern' needs 3's cistern; it brings in the ration and the notched stick. Sentence 1: 'The sticks' needs 4's stick, and 'its share' needs 4's ration. Sentence 2: 'that climb' needs 1's carry up from the valley, and 'the ration' needs 4. Sentence 5 shares 'roofs', 'rain' and the village's name with 3 and could follow it, but no word of it needs anything the others give, and no word of theirs takes it up.",
+        "Build the chain: 3, 4, 1, 2: the cistern, the ration and its stick, the weekly check and its penalty, the outcome. Sentence 5, on the noise of rain at night, is another point; the four close on the village reaching the autumn without it. Set it aside.",
+        "Test each choice. Choice 1, sentence 1: needed by 2's 'that climb'. Choice 2, sentence 2: it closes the chain, needing 1 and 4. Choice 3, sentence 3: the opener, needed by 4's 'the cistern'. Choice 4, sentence 4: needed by 1's 'The sticks' and 'its share'. Choice 5, sentence 5: it shares words with 3, but no link runs either way.",
+        "Read 3, 4, 1, 2 through once: one cistern, a ration in dry weather, how the ration is kept, and how it has served. It is whole, with nothing left over."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "It speaks of the sticks a second time and may pass for a repeat of 4; it does share the stick, but it adds the weekly reading and the carry from the valley, which 2's 'that climb' needs.",
+          "fault": "half right"
+        },
+        {
+          "choice": "2",
+          "why": "Its 'that climb' can look as if it points at nothing in the set; it points at 1's carry up from the valley, and its 'the ration' is 4's.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "3",
+          "why": "It is plain scene-setting that could stand alone, which is not what is asked; it is the opener, and 4's 'the cistern' needs it.",
+          "fault": "true but not what is asked"
+        },
+        {
+          "choice": "4",
+          "why": "It brings in a ration and a notched stick, a rule that can look like a new matter; but its 'the cistern' is 3's, and 1's sticks and share need it.",
+          "fault": "part for the whole"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 3,
+      "subject": "everyone photographing the same famous view",
+      "passage": "1. When each picture cost a glass plate, a traveller took far fewer of them, and the heavy box of plates was a burden of its own on the journey home. 2. The charge would hold if the picture were meant to show the view, but that is the one thing it need not do, since the postcard already shows it better. 3. At any famous viewpoint the scene repeats itself: a crowd raises its phones, takes the picture that the postcards on the rack below took long ago, and moves on. 4. What it keeps instead is the visitor's own day, the weather, the queue, the stranger who offered to hold a bag, and a record of one's own day is not spoiled because thousands of others stood on the same spot. 5. Critics are quick to call this copying, a way of proving that one was there rather than of seeing what was there.",
+      "question": "Of the five sentences below, numbered and set out of order, four make one paragraph and one does not belong. Which sentence does not belong to the paragraph that the other four make?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Sentence 1"
+        },
+        {
+          "id": "2",
+          "text": "Sentence 2"
+        },
+        {
+          "id": "3",
+          "text": "Sentence 3"
+        },
+        {
+          "id": "4",
+          "text": "Sentence 4"
+        },
+        {
+          "id": "5",
+          "text": "Sentence 5"
+        }
+      ],
+      "answer": "1",
+      "steps": [
+        "Read the stem: one sentence is to come out, the one that does not belong to the paragraph the other four make. Each choice names one sentence by its number, and its id is that number.",
+        "Find what the paragraph is about, and its opener. It is about the same picture taken by every visitor at a famous view, and what that picture is for. Sentence 3 sets the scene, the crowd, the phones, the picture the postcards took long ago, and leans on nothing before it: it opens.",
+        "Mark every link and say what each needs before it. Sentence 5: 'this' needs a habit already shown, and 'copying' needs a picture taken again; 3 gives both. Sentence 2: 'The charge' is a term used as known and needs a charge already made, which 5 makes; 'the postcard' needs 3's rack. Sentence 4: 'instead' needs something the picture need not do, which 2 gives, and its 'it' is 2's picture. Sentence 1 shares 'picture' and a traveller with 3, but it opens a matter of cost and number, how few pictures could be taken, that no other sentence takes up.",
+        "Build the chain: 3, 5, 2, 4: the scene, the critics' charge, the charge answered, what the picture keeps. No join rests on a pointing word alone: 5's 'this' is backed by 'copying', 2's 'The charge' by its answer to it, 4's 'instead' by 2's 'need not do'. Sentence 1 shifts the time, to the days of glass plates; none of the four needs it, and it needs a contrast of plenty and scarcity that they never draw. Set it aside.",
+        "Test each choice. Choice 2, sentence 2: needed by 4's 'instead'. Choice 3, sentence 3: the opener, needed by 5's 'this copying'. Choice 4, sentence 4: the close, needing 2. Choice 5, sentence 5: it shifts the speaker to the critics, and so looks like the stray, but 2's 'The charge' needs it. Choice 1, sentence 1: nothing needs it.",
+        "Read 3, 5, 2, 4 through once: the habit, the charge against it, why the charge misses, and what the picture is for. It is whole, and its time is the present throughout."
+      ],
+      "wrong": [
+        {
+          "choice": "2",
+          "why": "Its 'but' and its 'need not' can read as a turn against the visitor's picture, a step off the line; the turn sets the charge aside, answers 5, and 4's 'instead' needs it.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "3",
+          "why": "It is a scene that could stand alone, like a lead-in, which is not what is asked; it is the opener, and 5's 'this copying' needs its crowd and its postcard picture.",
+          "fault": "true but not what is asked"
+        },
+        {
+          "choice": "4",
+          "why": "Its weather, its queue and its stranger can seem to come from outside what the others have said; they are what the picture keeps 'instead' of the view 2 says it need not show, and the paragraph closes on them.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "5",
+          "why": "The close one. It does shift the speaker, to the critics, which is how a stray often fails; but 2's 'The charge' needs a charge already made, and only 5 makes it: without 5, sentence 2 answers no one.",
+          "fault": "half right"
+        }
+      ]
+    },
+    {
+      "kind": "mistakes",
+      "read": {
+        "rule": "The past questions whose first way (solution.json, ways[0].skills) names S-odd-sentence: 48 on main at the start of note 0283, found by code, the same count the supervisor gave, all of the kind odd-one-out. Their ids sorted as text; read the first, the third, the fifth and so on (every second, from the first): 24, the same count the supervisor gave. Read: their css.json traps, their solution.json wrong-choice lines, and where the solve was unsure its doubt; no kept page, key page or site's explanation. A question may show more than one mistake. A sentence wrongly taken for the stray is counted under the reason its trap or line gives: one mark that looks like an aside; standing most alone, as an opener or a frame; a link read as reaching outside the set; a turn read as a step off the subject; an overlap read as a repeat. No question read showed the stem itself misread.",
+        "ids": [
+          "2017-s1-q08",
+          "2017-s1-q29",
+          "2017-s2-q10",
+          "2018-s1-q04",
+          "2018-s1-q27",
+          "2018-s2-q25",
+          "2019-s1-q01",
+          "2019-s1-q20",
+          "2019-s2-q33",
+          "2020-s1-q13",
+          "2020-s2-q07",
+          "2020-s3-q06",
+          "2021-s1-q16",
+          "2021-s2-q01",
+          "2021-s3-q06",
+          "2023-s1-q05",
+          "2023-s2-q05",
+          "2023-s3-q14",
+          "2024-s1-q03",
+          "2024-s2-q14",
+          "2024-s3-q06",
+          "2025-s1-q17",
+          "2025-s2-q07",
+          "2025-s3-q07"
+        ]
+      },
+      "items": [
+        {
+          "mistake": "Picking a sentence for one mark that makes it look like an aside: a technical detail, an example, a date or a name, a dry fact or a quotation, a list, a new group, or a topic a little wider or narrower than the rest, without asking whether another sentence needs it.",
+          "fault": "part for the whole",
+          "seen_in": 23,
+          "ids": [
+            "2017-s1-q08",
+            "2017-s1-q29",
+            "2017-s2-q10",
+            "2018-s1-q04",
+            "2018-s2-q25",
+            "2019-s1-q01",
+            "2019-s1-q20",
+            "2019-s2-q33",
+            "2020-s1-q13",
+            "2020-s2-q07",
+            "2020-s3-q06",
+            "2021-s1-q16",
+            "2021-s2-q01",
+            "2021-s3-q06",
+            "2023-s1-q05",
+            "2023-s2-q05",
+            "2023-s3-q14",
+            "2024-s1-q03",
+            "2024-s2-q14",
+            "2024-s3-q06",
+            "2025-s1-q17",
+            "2025-s2-q07",
+            "2025-s3-q07"
+          ],
+          "shown_in": [
+            "example 1, choice 4",
+            "example 2, choice 4",
+            "the try, choice 4"
+          ]
+        },
+        {
+          "mistake": "Picking the sentence that could stand most alone, the opener, a broad claim, a frame or a closing flourish, as if the question asked which sentence stands apart; a frame stands apart and is still the one the others lean on.",
+          "fault": "true but not what is asked",
+          "seen_in": 8,
+          "ids": [
+            "2017-s1-q08",
+            "2017-s1-q29",
+            "2018-s1-q04",
+            "2018-s1-q27",
+            "2021-s2-q01",
+            "2024-s1-q03",
+            "2025-s1-q17",
+            "2025-s3-q07"
+          ],
+          "shown_in": [
+            "example 1, choice 5",
+            "example 2, choice 3",
+            "example 3, choice 3",
+            "the try, choice 5"
+          ]
+        },
+        {
+          "mistake": "Taking a pointing word or a time word (it, that, thus, now, although, an abrupt start) as reaching outside the five, so that its sentence seems to dangle, when the thing it needs is in one of the others.",
+          "fault": "outside the text",
+          "seen_in": 7,
+          "ids": [
+            "2017-s1-q29",
+            "2020-s1-q13",
+            "2021-s1-q16",
+            "2023-s2-q05",
+            "2023-s3-q14",
+            "2024-s2-q14",
+            "2025-s3-q07"
+          ],
+          "shown_in": [
+            "example 1, choice 1",
+            "example 2, choice 2"
+          ]
+        },
+        {
+          "mistake": "Taking a turn for a step off the subject: a sentence that answers back, qualifies, opens on but, or seems to clash with another is picked as the stray, when the turn is what the paragraph argues and a sentence after it needs it.",
+          "fault": "twist or reversal",
+          "seen_in": 6,
+          "ids": [
+            "2019-s1-q01",
+            "2020-s2-q07",
+            "2021-s1-q16",
+            "2021-s2-q01",
+            "2023-s3-q14",
+            "2024-s2-q14"
+          ],
+          "shown_in": [
+            "example 1, choice 2",
+            "example 3, choice 2",
+            "the try, choice 1"
+          ]
+        },
+        {
+          "mistake": "Picking a sentence because it seems to say again what another says: the overlap is real, but the sentence adds the step that a later one needs.",
+          "fault": "half right",
+          "seen_in": 4,
+          "ids": [
+            "2018-s1-q27",
+            "2019-s1-q01",
+            "2024-s1-q03",
+            "2025-s3-q07"
+          ],
+          "shown_in": [
+            "example 2, choice 1",
+            "the try, choice 3"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "subject": "a spare key left with a neighbour",
+      "passage": "1. The offer opens a debt that both sides take care never to settle in full, since a neighbour who has been wholly repaid is free to become a stranger again. 2. A key under the mat is the first hiding place anyone would try, which makes a neighbour's kitchen drawer the safer home for a spare. 3. So the account is never closed: the key goes on passing between the two doors, each favour a fresh reason to knock, and it is used less to open a door than to keep the favours going. 4. Such trust is seldom asked for in words; more often it is offered after some small rescue, a parcel taken in, or a cat fed through a week away. 5. Leaving a spare key with a neighbour is among the smallest acts of trust a household makes, and among the least talked about.",
+      "question": "Of the five sentences below, numbered and set out of order, four make one paragraph and one does not belong. Which sentence does not belong to the paragraph that the other four make?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "Sentence 1"
+        },
+        {
+          "id": "2",
+          "text": "Sentence 2"
+        },
+        {
+          "id": "3",
+          "text": "Sentence 3"
+        },
+        {
+          "id": "4",
+          "text": "Sentence 4"
+        },
+        {
+          "id": "5",
+          "text": "Sentence 5"
+        }
+      ],
+      "kept_apart": {
+        "answer": "2",
+        "steps": [
+          "Read the stem: one sentence is to come out, the one that does not belong to the paragraph the other four make. Each choice names one sentence by its number, and its id is that number.",
+          "Find what the paragraph is about, and its opener. It is about the spare key a household leaves with a neighbour, as a bond between them. Sentence 5 names the act and calls it an act of trust, and leans on nothing before it: it opens.",
+          "Mark every link and say what each needs before it. Sentence 4: 'Such trust' needs a trust already named, and 5's 'acts of trust' gives it; this join rests mostly on the pointing word, the one such join of the four. Sentence 1: 'The offer' is a term used as known and needs 4's 'it is offered after some small rescue'. Sentence 3: 'So' needs a ground and 'the account' a debt already named, and 1's debt never settled in full gives both; 'each favour' takes up 4's rescues. Sentence 2 shares 'key', 'neighbour' and 'spare' with 5, but turns to where a key is safest, which no other sentence takes up.",
+          "Build the chain: 5, 4, 1, 3: the act, how it comes to be offered, the debt it opens, the favours that follow. Sentence 2 shifts the focus from the bond between neighbours to the safety of the key; nothing needs it, and it needs nothing the others give. Set it aside.",
+          "Test each choice. Choice 1, sentence 1: needed by 3's 'So' and 'the account'. Choice 3, sentence 3: the close, needing 1. Choice 4, sentence 4: needed by 1's 'The offer'. Choice 5, sentence 5: the opener, needed by 4's 'Such trust'. Choice 2, sentence 2: nothing needs it.",
+          "Read 5, 4, 1, 3 through once: a small act of trust, how it is offered, the debt it opens, and how the debt is kept going. It is whole, on one focus throughout."
+        ],
+        "wrong": [
+          {
+            "choice": "1",
+            "why": "Its debt kept unpaid can seem to turn against the trust of 5, as if off the line; but that turn is the paragraph's point, its 'The offer' takes up 4, and 3's 'the account' needs it.",
+            "fault": "twist or reversal"
+          },
+          {
+            "choice": "3",
+            "why": "It can read as a summing-up that says again what 1 says of the debt; it does carry the debt on, but it adds the favours that keep passing, and the paragraph closes on it.",
+            "fault": "half right"
+          },
+          {
+            "choice": "4",
+            "why": "Its parcel and its cat look like a homely aside; but 1's 'The offer' needs its 'offered', and its 'Such trust' is 5's act of trust.",
+            "fault": "part for the whole"
+          },
+          {
+            "choice": "5",
+            "why": "It could stand alone as a general remark, which is not what is asked; it is the opener, and 4's 'Such trust' needs it.",
+            "fault": "true but not what is asked"
+          }
+        ]
+      }
+    }
+  ]
+}

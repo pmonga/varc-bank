@@ -3,7 +3,7 @@
  * own (tests/notes_made_up.ts). One sound note passes; each fault the notes name makes the check end with 1. No text of a past paper is here.
  */
 import { spawnSync } from "node:child_process";
-import { mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { appendFileSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import { BLIND_DIR, checkNotes } from "../scripts/bank/check-notes.js";
@@ -219,6 +219,65 @@ describe("check-notes (note 0092): the habit names each of the six faults", () =
     n.skill = SKILL;
     n.pieces[1].entries = soundNote().pieces[1].entries;
     expect(check(n, SKILL).code).toBe(0);
+  });
+});
+
+describe("check-notes (note 0283): five choices in a note of S-odd-sentence, four in every other", () => {
+  const ODD = "S-odd-sentence";
+  /** The made-up repo, its skills list holding S-odd-sentence too (on the same made-up knowledge as the sound note's skill). */
+  const oddRepo = (): string => {
+    const root = repo();
+    appendFileSync(join(root, "study", "skills.md"), `- \`${ODD}\` — The odd sentence — find the one that does not belong — rests on: \`K-made-stems\`, \`K-made-faults\`\n`);
+    return root;
+  };
+  /** Give every item of a note a fifth choice, "5", wrong, with its own line and fault. */
+  const fifth = (n: any): void => {
+    for (const it of items(n)) {
+      it.choices.push({ id: "5", text: "a fifth made-up choice" });
+      it.wrong.push({ choice: "5", why: "made-up line: choice 5 says what the orchard lines do not", fault: "outside the text" });
+    }
+  };
+  const check = (n: any, skill: string, root = oddRepo()) => { writeNote(root, n, skill); return checkNotes(root, skill); };
+  it("(a) a note of S-odd-sentence whose items have five choices, each its own id, passes", () => {
+    const n = soundNote();
+    n.skill = ODD;
+    fifth(n);
+    expect(items(n).every((it) => it.choices.length === 5 && new Set(it.choices.map((c: any) => c.id)).size === 5)).toBe(true);
+    expect(check(n, ODD)).toEqual({ code: 0, problems: [], checked: [ODD] });
+  });
+  it("(b) a note of S-odd-sentence with an item of four choices ends with 1", () => {
+    const n = soundNote();
+    n.skill = ODD;
+    fifth(n);
+    const e = firstExample(n);
+    e.choices.pop();
+    e.wrong = e.wrong.filter((w: any) => w.choice !== "5");
+    const r = check(n, ODD);
+    expect(r.code).toBe(1);
+    expect(r.problems.join("\n")).toMatch(/piece 3 \(example\).*five choices/);
+  });
+  it("(b) a note of S-odd-sentence with four choices in every item ends with 1", () => {
+    const n = soundNote();
+    n.skill = ODD;
+    const r = check(n, ODD);
+    expect(r.code).toBe(1);
+    expect(r.problems.join("\n")).toMatch(/five choices/);
+  });
+  it("(c) a note of another skill with an item of five choices still ends with 1", () => {
+    const n = soundNote();
+    fifth(n);
+    const r = check(n, SKILL);
+    expect(r.code).toBe(1);
+    expect(r.problems.join("\n")).toMatch(/four choices/);
+  });
+  it("(a) the five-choice note's items, with the same five ids twice, still end with 1", () => {
+    const n = soundNote();
+    n.skill = ODD;
+    fifth(n);
+    firstExample(n).choices[4].id = "4";
+    const r = check(n, ODD);
+    expect(r.code).toBe(1);
+    expect(r.problems.join("\n")).toMatch(/five choices/);
   });
 });
 

@@ -12,7 +12,8 @@
  *   3. the idea is not one to six lines;
  *   4. an example or the try has not four choices with distinct ids, or its answer is not one of them, or a wrong choice has no line
  *      (each choice but the answer has a "why" and a "fault" from K-choice-faults' seven); the try keeps its answer, steps and wrong
- *      lines in a field of their own, "kept_apart";
+ *      lines in a field of their own, "kept_apart"; (note 0283) five choices, not four, in a note of S-odd-sentence (FIVE_CHOICES), whose
+ *      items give one choice for each of five numbered sentences; four in every other note, as before;
  *   5. a passage of an example or of the try is outside 120 to 220 words (wordCount of records.ts);
  *   6. an id named anywhere in it (S-.. or K-..) is not on study/skills.md or study/knowledge.md;
  *   7. the knowledge entries the skill rests on (study/skills.md) are not all in know;
@@ -58,6 +59,11 @@ export const HABIT_ALL_FAULTS = "S-eliminate";
 /** The most items a choice id may be the answer of, and the most items whose right choice may be the longest (note 0092). */
 export const MOST_SAME_ANSWER = 2;
 export const MOST_RIGHT_LONGEST = 1;
+/** The skill whose items have five choices, "Sentence 1" to "Sentence 5", and its number (note 0283); every other note's items have four. */
+export const FIVE_CHOICES = { skill: "S-odd-sentence", choices: 5 };
+export const DEFAULT_CHOICES = 4;
+const choicesFor = (skill: string): number => (skill === FIVE_CHOICES.skill ? FIVE_CHOICES.choices : DEFAULT_CHOICES);
+const NUMBER_WORDS: Record<number, string> = { 4: "four", 5: "five" };
 
 export interface NotesResult { code: 0 | 1; problems: string[]; checked: string[] }
 
@@ -86,13 +92,13 @@ function strings(v: unknown, out: string[] = []): string[] {
 }
 
 /** Choices, answer and wrong lines of an example or of the try. */
-function checkItem(at: string, passage: unknown, choices: unknown, answer: unknown, wrong: unknown, problems: string[]): void {
+function checkItem(at: string, passage: unknown, choices: unknown, answer: unknown, wrong: unknown, problems: string[], want: number): void {
   const n = typeof passage === "string" ? wordCount(passage) : 0;
   if (n < PASSAGE_WORDS.least || n > PASSAGE_WORDS.most) problems.push(`${at}: the passage has ${n} words, not ${PASSAGE_WORDS.least} to ${PASSAGE_WORDS.most}`);
   const cs = Array.isArray(choices) ? choices : [];
   const ids = cs.map((c: any) => (typeof c?.id === "string" ? c.id : ""));
-  if (cs.length !== 4 || new Set(ids).size !== 4 || ids.includes("") || cs.some((c: any) => typeof c?.text !== "string" || !c.text.trim()))
-    problems.push(`${at}: not four choices, each with its own id and a text`);
+  if (cs.length !== want || new Set(ids).size !== want || ids.includes("") || cs.some((c: any) => typeof c?.text !== "string" || !c.text.trim()))
+    problems.push(`${at}: not ${NUMBER_WORDS[want] ?? want} choices, each with its own id and a text`);
   if (typeof answer !== "string" || !ids.includes(answer)) problems.push(`${at}: the answer is not one of its choices`);
   const ws = Array.isArray(wrong) ? wrong : [];
   for (const id of ids) {
@@ -276,14 +282,14 @@ function checkOne(root: string, skill: string, lists: { skills: Set<string>; kno
       for (const k of rests.get(skill) ?? []) if (!ids.includes(k)) problems.push(`${pat}: ${k}, which ${skill} rests on, is not in know`);
       for (const e of Array.isArray(p.entries) ? p.entries : []) if (typeof e?.for_this !== "string" || !e.for_this.trim()) problems.push(`${pat}: ${String(e?.id)} has no line of what she needs from it`);
     } else if (p?.kind === "example") {
-      checkItem(pat, p.passage, p.choices, p.answer, p.wrong, problems);
+      checkItem(pat, p.passage, p.choices, p.answer, p.wrong, problems, choicesFor(skill));
       if (!Array.isArray(p.steps) || !p.steps.length) problems.push(`${pat}: no steps`);
     } else if (p?.kind === "try") {
       const k = p.kept_apart;
       if (!k || typeof k !== "object") problems.push(`${pat}: its answer and steps are not in a field of their own (kept_apart)`);
       else if (!Array.isArray(k.steps) || !k.steps.length) problems.push(`${pat}: no steps in kept_apart`);
       if ("answer" in p || "steps" in p || "wrong" in p) problems.push(`${pat}: answer, steps or wrong lines outside kept_apart`);
-      checkItem(pat, p.passage, p.choices, k?.answer, k?.wrong, problems);
+      checkItem(pat, p.passage, p.choices, k?.answer, k?.wrong, problems, choicesFor(skill));
     }
   }
 
