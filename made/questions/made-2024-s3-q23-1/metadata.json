@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s3-q23-1",
+  "section": "VARC",
+  "area": "RC",
+  "kind": "author-agrees",
+  "family": "2024-s3-q23",
+  "source": {
+    "from": "made in the bank, from its parent's brief",
+    "brief": "made/briefs/2024-s3-p4.json"
+  },
+  "made": "written by AI",
+  "note": "0267",
+  "status": "draft",
+  "review": [
+    {
+      "by": "agent",
+      "note": "0267",
+      "what": "made from the brief alone, blind to the parent; the choices placed by made.ts; no facts list yet",
+      "on": "2026-12-19"
+    }
+  ],
+  "version": 1,
+  "created": "2026-12-19",
+  "updated": "2026-12-19"
+}

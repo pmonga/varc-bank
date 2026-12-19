@@ -1,0 +1,38 @@
+{
+  "answer": "2",
+  "ways": [
+    {
+      "name": "Find the grounds in the paragraph after the label",
+      "steps": [
+        "Turn the stem: three choices are grounds the writer gives for the label; find the one the text does not give.",
+        "The label closes the first paragraph; the second gives its grounds: the roof and the tournament made of favours, the rest of what members share in general words, and a favour's sway at the meeting; three choices say these.",
+        "The choice left is a point about the firm's own trade, which comes only in the third paragraph, and its case is the worry the writer waves aside in the fourth: choose it."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the second paragraph says the rest of what the members share, down to their customs and their pride in the club's name, is made of favours"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the second paragraph says a favour sways: a member driven home will hear the driver out at the meeting and often vote with the driver"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the second paragraph gives the mended roof and the spring tournament as made of favours done and repaid"
+    }
+  ],
+  "check": "the grounds of the label are all in the second paragraph; the firm comes only in the third, and the worry about the service cup in the fourth, where the writer says it misses the larger picture; neither is tied to the label",
+  "sure": "sure",
+  "doubt": null
+}

@@ -1,0 +1,45 @@
+{
+  "asks": "which claim the writer would most likely accept, by inference from the passage",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "the first paragraph turns the old fear to a new side; the third grants the good and sets it aside; the fourth waves the small worry aside; the close names the loss of the say of all as the worst"
+  },
+  "entry_point": "the close, in the fifth paragraph",
+  "ways": [
+    "Read what the close says"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "the writer waves the worry aside, so a reader may take the writer as calling it groundless; the writer calls it fair and says only that it misses the larger picture",
+      "parent_choice": "1",
+      "fault": "too strong"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the writer sets the old fear of a rich buyer aside, so a reader may take the writer as calling all fear of a firm groundless; but the writer says the danger now comes from another side, and warns of it",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "the writer grants that such a firm could do much good, so a reader may take it as good already done; the writer leaves the good aside and names none done",
+      "parent_choice": "3",
+      "fault": "outside the text"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole passage",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: the writer waves the worry aside, but calls it fair"
+    }
+  }
+}

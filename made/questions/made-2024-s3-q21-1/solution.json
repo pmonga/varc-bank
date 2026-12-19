@@ -1,0 +1,38 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "Tick off the harms the text names",
+      "steps": [
+        "Turn the stem: three choices are harms the passage names; find the one it does not.",
+        "Tick off the harms across the paragraphs: the firm outdoes members at their own favours (the third paragraph's question); forged favours in next month's vote, which the close says take the say of all with them; favours of its own making (the fourth paragraph).",
+        "The choice left takes the staff's friendliness, which the fourth paragraph names as turning members' views, and adds a split into hostile camps, which the passage never says: choose it."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-untangle-stem"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the fourth paragraph opens 'Worse is coming' and names favours of the firm's own making, owed to a giver members cannot name, as a harm"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the third paragraph has forged favours arrive before next month's vote, and the close says that forged favours in that vote make the talk fail, and the say of all with it"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the third paragraph asks what will be left for members to do for one another when the firm does every favour better; the question is put as a harm"
+    }
+  ],
+  "check": "the fourth paragraph says only that the staff turn a member's view of the back room round; no line speaks of camps or a split in the club",
+  "sure": "sure",
+  "doubt": null
+}

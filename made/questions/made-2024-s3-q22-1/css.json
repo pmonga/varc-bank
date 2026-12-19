@@ -1,0 +1,45 @@
+{
+  "asks": "the one ground for the writer's label for favours that the passage does not give",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "in_our_words": "the label closes the first paragraph; the second gives its grounds, two cases, a general claim and the sway of a favour; the firm comes in the third and the small worry in the fourth"
+  },
+  "entry_point": "the label at the close of the first paragraph",
+  "ways": [
+    "Find the grounds in the paragraph after the label"
+  ],
+  "traps": [
+    {
+      "choice": "3",
+      "why_tempting": "a reader may think the sway of a favour is a point about the meeting, not about what the club is made of; but the second paragraph gives it among the grounds",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "the claim is put so broadly, customs and pride and all, that it may seem more than the text says; but it is the second paragraph's own point in general words",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "the roof and the tournament may read as mere cases, not a ground; but they are the ground the label rests on",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "four paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "far: the sway of a favour is given in the second paragraph, among the label's grounds"
+    }
+  }
+}

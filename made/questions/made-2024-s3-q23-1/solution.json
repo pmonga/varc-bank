@@ -1,0 +1,38 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "Read what the close says",
+      "steps": [
+        "Go to the close: left unruled, the firm brings a muddle that suits the few who would run the club alone and ruins deciding by the say of all, which rests on members talking.",
+        "Check the rest against the text: the small worry is called fair; the old fear is turned to a new side, not called groundless; the firm's good is set aside, and none is named as done.",
+        "Choose the choice that names deciding by the say of all as among the worst losses."
+      ],
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the writer calls the worry fair enough and says only that it misses the larger picture, never that it has no ground"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the writer grants that such a firm could do much good and leaves it aside; no line says the firm has done good for any clubs"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the writer says the old fear looked the wrong way and that the danger now comes from the other side, a firm, and warns of it"
+    }
+  ],
+  "check": "the close says the say of all fails with the talk, and that of all the club could lose this would be the worst",
+  "sure": "sure",
+  "doubt": null
+}
