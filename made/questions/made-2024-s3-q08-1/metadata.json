@@ -22,5 +22,31 @@
   ],
   "version": 1,
   "created": "2026-12-19",
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0273",
+    "on": "2026-12-19",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Old pewter can be roughly dated by eye, from its shape, marks and wear.",
+        "mark": "true",
+        "why": "Collectors and dealers date pewter by its form, its makers' marks and its wear. The town, its newcomers, its hobbyists, its Assay House and its trial of forty pieces are a pictured case, said plainly to be made up, and are not listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "The average of many people's separate guesses can come nearer the true value than the guesses of trained experts.",
+        "mark": "true",
+        "why": "The so-called wisdom of crowds is a known finding for many estimates: separate errors tend to cancel when averaged. It does not always hold, and the text claims it only for its own made-up town and trial, which is all it needs; the general 'can' is true.",
+        "done": "kept"
+      },
+      {
+        "claim": "A maker's old order books can help date a piece the maker made.",
+        "mark": "true",
+        "why": "A maker's records of what was made and when are a known aid in dating and placing old pieces; whose books the valuers could read is of the invented case.",
+        "done": "kept"
+      }
+    ]
+  }
 }
