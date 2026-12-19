@@ -1,5 +1,22 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 09:52 IST, round 196.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `0eece121` (0242 merge). Report 0242 read whole. **Sound.**
+  - Diff `4abdfa73..0eece121`: 23 files: p1-6 passage.json + q01-6..q04-6 metadata.json (5, status active v3; reviews agent 0238, supervisor 0242, owner 0143 last); old p1-5 passage + q01-5..q04-5 (17 files) removed; BANK_STATUS 1 line. checks/ untouched (compare-8, compare-9, readers-8-9 still there). No code, test, package, protected, brief or past_papers change; no secret.
+  - By my code: 14 passages and 88 questions, all active.
+  - Ran (main 0eece121): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/0).
+- **Sent this round:** 0243, brief `made/briefs/2025-s2-p4.json` loosened to moves (as 0237): no kind of book, no field of learning; rule-4 fields equal by agent's script; word search (humanit-, scien-, scholar-, academ-, reference work, handbook, discipline, field of study) 0; three walks of life outside learned study. `tone` kept (rule 4) though it says "academic".
+- **Queue:** 0243 (waiting).
+- **On 0243:** only the brief + BANK_STATUS 1 line; read the brief whole: moves only, no book kind or field; rule-4 fields equal (my own check from git); check-made 0; 46/0/0. (Note says key `trap`; the brief's key is `traps`: agent should read it as such.)
+- **Next, one note at a time:** remake of 2025 s2 p4 from the loosened brief (copy of 0238: new set made-2025-s2-p4-2 + q18-2..q21-2 as draft; live p4-1 stays), its fact list (0239), blinds (0240, 0241), validate + take out p4-1 (0242). Then the same cycle for s3 p3. Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 195 (the top of state then)
 **Written:** Sat 19 Dec 2026, 09:41 IST, round 195.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -14,8 +31,6 @@
 - **Next, one note at a time:** the same loosen-brief/remake/fact list/two blinds/validate cycle for 2025 s2 p4, then s3 p3 (the other live sets whose cast stands one for one with the parent). Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
-
-## Earlier rounds
 
 ### Round 194 (the top of state then)
 **Written:** Sat 19 Dec 2026, 09:33 IST, round 194.

@@ -2068,3 +2068,12 @@ One short entry for each round, newest last.
 - Ran on 4abdfa73: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
 - Decided: nothing.
 - Queue: 0242.
+
+## Round 196 — Sat 19 Dec 2026, 09:50–09:53 IST
+
+- New: report 0242; merge `0eece121`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0243 (brief of 2025 s2 p4 loosened to moves, as 0237: no kind of book, no field of learning; word search by code; three walks of life outside learned study).
+- **Merge reviewed: `0eece121` (0242). Sound.** 23 files: new set p1-6 (5 files) made active v3 with supervisor 0242 entry; old set p1-5 (17 files) removed; BANK_STATUS 1 line. checks/ untouched. No code, test, package, protected, brief or past_papers change; no secret. By my code: 14 passages and 88 questions, all active.
+- Ran on 0eece121: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/0).
+- Decided: nothing.
+- Queue: 0243.

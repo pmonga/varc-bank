@@ -8,6 +8,10 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 09:53 IST. The new reading set of 2025 slot 2 passage 1 is live (0242). Sound.** All checks pass (500 tests) on `main` `0eece121`.
+  - The old set on the same passage is taken out (git keeps it). 46 made units live; none waiting.
+  - **Sent:** 0243, the brief of 2025 slot 2 passage 4 loosened: it will name the moves of the argument, not the parent's kind of book or its fields of learning. Its remake follows; the live set stays until the new one is validated.
+
 - **19 Dec 2026, 09:41 IST. The new reading set of 2025 slot 2 passage 1: second blind reading done (0241). Sound.** All checks pass (500 tests) on `main` `4abdfa73`.
   - Both blind readers agree with the maker on all 4 questions, and both are sure on all 4.
   - **Sent:** 0242, the set made live, and the old set on the same passage taken out.
