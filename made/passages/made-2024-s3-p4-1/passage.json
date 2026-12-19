@@ -58,5 +58,85 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-19",
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0268",
+    "on": "2026-12-19",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "A members' club may lose its hall if a buyer with money takes the building and turns the club out.",
+        "mark": "true",
+        "why": "Clubs that rent or lease their rooms are often put out when the building is sold or put to other use; the club and its fear are made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "A members' club often runs on unpaid help: members mend its rooms, give lifts and lend kit for its events.",
+        "mark": "true",
+        "why": "Volunteer work is the common base of small sports and social clubs; the roof and the tournament are made-up cases of it.",
+        "done": "kept"
+      },
+      {
+        "claim": "At a darts match the score is often chalked on a board by someone standing by.",
+        "mark": "true",
+        "why": "Chalking the score on a board beside the dartboard, often by a player or onlooker, is the long-standing pub and club practice.",
+        "done": "kept"
+      },
+      {
+        "claim": "What a group shares, down to its customs and its pride in its name, is built up by help given and returned.",
+        "mark": "true",
+        "why": "The writer's view, set in the made-up club; it matches the common account that a group's shared life rests on give and take.",
+        "done": "kept"
+      },
+      {
+        "claim": "A person you have done a favour for is more ready to hear you out, and often to side with you.",
+        "mark": "true",
+        "why": "The writer's view, given with 'often'; the pull to return a favour is a well-known finding of the study of persuasion.",
+        "done": "kept"
+      },
+      {
+        "claim": "Firms exist that do small jobs and errands, such as lifts and repairs, for a fee.",
+        "mark": "true",
+        "why": "Paid errand, odd-job and ride services are common; the firm here, its founder and its year are made up, as the text says.",
+        "done": "kept"
+      },
+      {
+        "claim": "Where a paid service does every favour better, people may find less to do for one another.",
+        "mark": "true",
+        "why": "The writer's argument, put as a question; that paid services can push out help between neighbours is a common and fair argument.",
+        "done": "kept"
+      },
+      {
+        "claim": "Paid friendliness can shift a person's view over time without that person noticing.",
+        "mark": "true",
+        "why": "The writer's forecast for the made-up firm; that liking makes people easier to sway, often unawares, is a known finding of persuasion.",
+        "done": "kept"
+      },
+      {
+        "claim": "Confusion over who did what serves the few who would like to run a body alone.",
+        "mark": "true",
+        "why": "The writer's argument, given as such; that muddled accounts favour those who would rule unchecked is a common and fair argument.",
+        "done": "kept"
+      },
+      {
+        "claim": "A body that decides by the say of all its members rests on their talking openly together.",
+        "mark": "true",
+        "why": "The writer's argument; that open talk among members underpins deciding by vote of all is the usual case made for it.",
+        "done": "kept"
+      },
+      {
+        "claim": "A members' club may vote at a meeting on whether to let out one of its rooms.",
+        "mark": "true",
+        "why": "Members' clubs commonly settle such matters by a vote at a general meeting; the vote here is of the made-up club.",
+        "done": "kept"
+      },
+      {
+        "claim": "A club may give a yearly cup or award for service to the club.",
+        "mark": "true",
+        "why": "Yearly awards for service to the club are common in sports and social clubs.",
+        "done": "kept"
+      }
+    ]
+  }
 }
