@@ -8,6 +8,10 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 09:41 IST. The new reading set of 2025 slot 2 passage 1: second blind reading done (0241). Sound.** All checks pass (500 tests) on `main` `4abdfa73`.
+  - Both blind readers agree with the maker on all 4 questions, and both are sure on all 4.
+  - **Sent:** 0242, the set made live, and the old set on the same passage taken out.
+
 - **19 Dec 2026, 09:34 IST. The new reading set of 2025 slot 2 passage 1: first blind reading done (0240). Sound.** All checks pass (500 tests) on `main` `66c215c4`.
   - 4 of 4 answered blind agree with the maker; none marked unsure.
   - **Sent:** 0241, the second and last blind reading, set side by side with the first. Then it can go live in place of the old set.
