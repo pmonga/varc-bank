@@ -8,6 +8,10 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 17:13 IST. The learning note of `S-sentence-links` is validated (0280). Sound.** All checks pass (502 tests) on `main` `177781ee`.
+  - A fresh session answered its 4 items blind: 4 of 4 agree, all sure, and the same as my own answers. Thirteen notes' items compared: 52 of 52 agree.
+  - **Sent:** 0281, the learning note of `S-order-sentences`, its items four-choice as decided at 16:47 (each choice an opener, or a whole order). Then its blind reading, then the last one, `S-odd-sentence`.
+
 - **19 Dec 2026, 17:05 IST. The learning note of `S-sentence-links` is written, draft (0279). Sound.** All checks pass (502 tests) on `main` `2abb5ba5`.
   - Three examples and a try, on made-up subjects: what a pointing word points back to; which connective fits; then twice, which two of five numbered sentences must sit side by side. The grade climbs. I answered all four myself first: 4 of 4 agree.
   - Six usual mistakes, from 37 of the 140 past questions that use this skill (chosen by my rule). Counts checked by code.

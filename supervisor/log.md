@@ -2443,3 +2443,13 @@ One short entry for each round, newest last.
 - Ran on 2abb5ba5 (logs `~/scratch-varc/r233`): types 0; tests 502; check-notes, check-made, check.ts, check-copy, lists --check 0.
 - Decided: nothing new.
 - Queue: 0280.
+
+## Round 234 — Sat 19 Dec 2026, 17:09–17:13 IST
+
+- New: report 0280; merge `177781ee`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0281 (learning note of S-order-sentences, draft, no code change; four-choice items, each a whole order or part of it, as decided 16:47; mistakes from every second of the 63 ids whose first way names it = 32, by `~/scratch-varc/r234/mk.py`; all 63 are typed answers).
+- **Merge reviewed: `2abb5ba5..177781ee` (0280). Sound.** Only the blind file (alone first, `87850e3c`), compare.json, note status draft→validated, BANK_STATUS 1 line. No code, test, protected, package, past_papers or made change; no secret.
+- Blind answers 4 of 4 = note = my own answers of round 233, all sure. compare.json by code: 48 old items unchanged, 4 added, old by_skill unchanged, totals 52/52/0/0.
+- Ran on 177781ee (logs `~/scratch-varc/r234`): types 0; tests 502; check-notes, check-made, check.ts, check-copy, lists --check 0.
+- Decided: nothing new (0281 uses the 16:47 decision).
+- Queue: 0281.
