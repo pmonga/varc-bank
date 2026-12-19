@@ -2131,3 +2131,12 @@ One short entry for each round, newest last.
 - Ran on 53830b04: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
 - Decided: nothing new.
 - Queue: 0249.
+
+## Round 203 — Sat 19 Dec 2026, 10:57–10:59 IST
+
+- New: report 0249; merge `7dfd375a`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0250 (blind 33 of the p4-2 draft sheet + readers 32-33; copy of 0247, numbers +2).
+- **Merge reviewed: `7dfd375a` (0249). Sound.** Only blind-32, compare-32 + BANK_STATUS 1 line; blind commit alone first. 4 agree, 0 differ, 0 not sure. Blind 32 named the same doubt on q20-3 but set it aside by the stem's four riders: the remake did its work. No made, code, test, package, protected or past_papers change; no secret. 8-word check by my code: 0.
+- Ran on 7dfd375a: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
+- Decided: nothing.
+- Queue: 0250.

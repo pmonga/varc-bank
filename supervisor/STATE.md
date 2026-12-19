@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 10:59 IST, round 203.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `7dfd375a` (0249 merge). Report 0249 read whole. **Sound.**
+  - Diff `53830b04..7dfd375a`: only blind-32, compare-32 + BANK_STATUS 1 line; blind commit `fb094397` alone first. No code, test, package, protected, made or past_papers change; no secret.
+  - compare-32: 4 agree, 0 differ, 0 not sure (all sure). Blind 32 wrote a doubt on q20-3 but set it aside (the other true choice is outside the four named riders), so the remake did its work.
+  - 8-word check (`r203/ng.py`, r200's with q20-3 added): 0 in blind-32, compare-32.
+  - Ran (main 7dfd375a): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/1).
+- **Sent this round:** 0250, blind 33 + readers-32-33 (copy of 0247, numbers +2; stop if 0249 not on main; text changed since `f85993e9` only by 0245 and 0248).
+- **Queue:** 0250 (waiting).
+- **On 0250:** only blind-33, compare-33, readers-32-33 + BANK_STATUS 1 line; blind commit alone first. Read any differ / not sure myself.
+- **Next, one note at a time:** if 32 and 33 both sure and agree on all 4: 0251 validate p4-2 + q18-2, q19-2, q20-3, q21-2, take out p4-1 and q18-1..q21-1 (as 0242). If readers part on q20-3 or are not sure: entry 15 (q20 made again once already; dropped and its parent waits). If they part on another: that one made again once. Then the same cycle for s3 p3 (loosen brief first). Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 202 (the top of state then)
 **Written:** Sat 19 Dec 2026, 10:47 IST, round 202.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
