@@ -1,0 +1,61 @@
+{
+  "note": "0275",
+  "blind": 41,
+  "sheet": "draft",
+  "items": [
+    {
+      "item": "alone 1",
+      "id": "made-2024-s3-q01-1",
+      "made_answer": "1",
+      "blind_answer": "1",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "item": "alone 2",
+      "id": "made-2024-s3-q06-1",
+      "made_answer": "2",
+      "blind_answer": "2",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "item": "alone 3",
+      "id": "made-2024-s3-q08-1",
+      "made_answer": "4",
+      "blind_answer": "4",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "item": "alone 4",
+      "id": "made-2024-s3-q18-1",
+      "made_answer": "3",
+      "blind_answer": "3",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "item": "alone 5",
+      "id": "made-2024-s3-q19-1",
+      "made_answer": "4",
+      "blind_answer": "4",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "item": "alone 6",
+      "id": "made-2024-s3-q20-1",
+      "made_answer": "1",
+      "blind_answer": "1",
+      "agree": true,
+      "blind_sure": "sure"
+    }
+  ],
+  "totals": {
+    "items": 6,
+    "agree": 6,
+    "differ": 0,
+    "not_sure": 0
+  }
+}
