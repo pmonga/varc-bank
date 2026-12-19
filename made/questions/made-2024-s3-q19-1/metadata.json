@@ -22,5 +22,37 @@
   ],
   "version": 1,
   "created": "2026-12-19",
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0273",
+    "on": "2026-12-19",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Roof tiles are cheaper than roofing slate, and builders have turned from slate to tiles for that reason.",
+        "mark": "true",
+        "why": "Clay and above all concrete roof tiles cost less than natural slate, and the slate trade has lost much of its market to them. The town, its sixty-year slump, its three years of falling orders, its share of homes in hardship and its nine hundred lost jobs are a pictured case, said plainly to be made up, and are not listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "When work is cut, firms often let their newest workers go first, so the young are hit hardest.",
+        "mark": "true",
+        "why": "Last in, first out is a common rule for cutting staff, and the newest hands are most often the young.",
+        "done": "kept"
+      },
+      {
+        "claim": "Slate is split into roofing slates by hand by splitters, and hauled from the quarry by others.",
+        "mark": "true",
+        "why": "Splitting slate along its grain is a skilled trade of its own in slate quarrying, and carting it away is another.",
+        "done": "kept"
+      },
+      {
+        "claim": "A slump in a town's main trade takes down the trades that serve it, and drives families away to look for work.",
+        "mark": "true",
+        "why": "Known of one-trade towns everywhere: suppliers and carriers lose their living with the main trade, and people move away for work.",
+        "done": "kept"
+      }
+    ]
+  }
 }
