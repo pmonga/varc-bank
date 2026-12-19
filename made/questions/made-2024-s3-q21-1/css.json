@@ -1,0 +1,44 @@
+{
+  "asks": "the one harm of the made-up firm's hold on favours that the passage does not name",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "the third paragraph has the firm outdo the members, put as a question, and forged favours arrive before the vote; the fourth names favours of the firm's own making and a paid friendliness that turns views; the close ties forged favours in the vote to the loss of the say of all"
+  },
+  "entry_point": "the harms named across the third to fifth paragraphs",
+  "ways": [
+    "Tick off the harms the text names"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "favours of the firm's own making may read as a new service, not a harm; but the fourth paragraph sets them out under 'Worse is coming'",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the text only asks, as a question, what will be left for members to do, so a reader may think it claims nothing; but the question is put as a harm",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "the forged favours are in the third paragraph and the loss of the say of all in the fifth, so a reader who misses the join may think the pair not stated",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "three paragraphs",
+    "best_wrong": {
+      "choice": "2",
+      "closeness": "near: the forged favours and the loss of the say of all sit in two paragraphs, but the close joins them"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "Name the attitude of the whole",
+      "steps": [
+        "The writer lists harm after harm of the firm left unruled and asks for a first rule now: a warning.",
+        "The questions and the last line are put for effect by a writer sure of the view, who argues from grounds and gives a remedy.",
+        "Choose the choice that names a warning and gives that reason for it."
+      ],
+      "skills": [
+        "S-read-tone",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-tone-words",
+        "K-paragraph-roles"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the questions are put for effect and the last line teases; the writer is sure of the view throughout, so puzzled takes a part for the whole"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the writer argues the case from grounds and offers a remedy, which needless alarm would not; and looking ahead fits any forecast"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "whether the forecast proves right is not something the passage can show, and the word judges the forecast, not the writer's attitude"
+    }
+  ],
+  "check": "each paragraph after the first adds a harm, and the close asks for a rule before the vote",
+  "sure": "sure",
+  "doubt": null
+}
