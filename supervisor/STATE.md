@@ -1,5 +1,22 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 07:02 IST, round 182.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `f1ec68c4` (0228 merge). Report 0228 read whole. **Sound.**
+  - Diff `89e302c7..f1ec68c4`: only the new set's 17 files (passage + q12-3..q15-3, draft, no facts) + BANK_STATUS 1 line. No code, test, package, protected, brief, live p3-2 or past_papers change; no skip/only/todo; no secret.
+  - Solved the 4 myself from passage + question.json before the solutions: agree 4 of 4. Right longest 1 of 4 (q14, a tie). Entry 13 holds: a trade of body care, not arts or learned fields; cast not one for one; the made-up town, council and quoted definition said to be made up in the text.
+  - Ran (main f1ec68c4, agent idle): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46 active, 0 validated, 1 draft set of 5 records).
+- **Sent this round:** 0229 (fact list of `made-2025-s1-p3-3`; copy of 0223 with ids changed; live set p3-2 and 0226/0228 reports barred to it).
+- **Queue:** 0229 (waiting).
+- **On 0229:** only p3-3 passage.json `facts` (+ text only by rule 6) and BANK_STATUS; made_up for Velmar, its council and the quoted definition; general claims about massage chairs (rollers, programs, makers' panels) judged; any "make again" stops the line.
+- **Next notes, one at a time, each on reading the last report:** blind 26 and 27 of the draft sheet (as 0224/0225: two readings, no more) + readers file; then validate + active the set and take out old `made-2025-s1-p3-2` (if the two readers part: made again once, then dropped). Then the Fable trial (entry 15); the other live sets with a one-for-one cast (2025 s2 p1, s2 p4, s3 p3): loosen brief, remake; then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+### Round 181 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 06:49 IST, round 181.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
