@@ -138,6 +138,25 @@ describe("check-notes (note 0092): the right choice is the longest in at most on
   it("a tie for longest counts", () => fails((n) => { rightLongest(items(n)[0], true); rightLongest(items(n)[1], true); }, /longest/));
 });
 
+describe("check-notes (note 0277, as check-made in note 0138): an item whose choices all have the same number of words is not counted", () => {
+  /** Give every choice of an item the same number of words: the labels of a gap question. */
+  const gapLabels = (it: ReturnType<typeof items>[number]): void => { it.choices.forEach((c: any) => { c.text = `Gap ${c.id}`; }); };
+  it("a note whose items all have four choices of equal word count passes point 9", () => {
+    const r = withFault((n) => { for (const it of items(n)) gapLabels(it); });
+    expect(r.problems.filter((x) => /longest/.test(x))).toEqual([]);
+    expect(r.code).toBe(0);
+  });
+  it("two items whose right choice is the longest, the others not all equal (a part tie), still end with 1", () => fails((n) => {
+    for (const it of items(n).slice(0, 2)) {
+      rightLongest(it);
+      const right = it.choices.find((c: any) => c.id === it.answer());
+      const other = it.choices.find((c: any) => c.id !== it.answer());
+      other.text = right.text;
+      expect(new Set(it.choices.map((c: any) => wordCount(c.text))).size).toBeGreaterThan(1);
+    }
+  }, /longest/));
+});
+
 describe("check-notes (note 0092): no choice id is the answer more than twice", () => {
   it("one id the answer twice passes", () => expect(withFault((n) => moveAnswer(items(n)[1], "1")).code).toBe(0));
   it("one id the answer three times ends with 1", () => fails((n) => { moveAnswer(items(n)[1], "1"); moveAnswer(items(n)[2], "1"); }, /answer.*more than twice/));
