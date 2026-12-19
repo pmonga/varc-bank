@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 18:23 IST, round 240.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `01ba0410` (0286 merge). Report 0286 read whole. **Sound.**
+  - Diff `8649f334..01ba0410`: check-made.ts (BRIEF_KNOWN + nameStrings, name test only; head comment 1 line), tests 3 added (commit 52d8d726 before the mend 6411c2dc), brief 2023-s1-p1, BANK_STATUS 1 line. No protected, package, past_papers or made-unit change; no secret.
+  - Mend read whole: not loosened. Values and unknown keys still read; five/eight-word tests still use `mine` (keys and values).
+  - p1 brief read whole: moves, not cast; no names. My 5-word (and 4-word) check (`~/scratch-varc/r240/ng6.py`, prints counts and source files only): 0 vs p1 passage, 0 vs `r239/qt`. All 4 parents sure; 12 traps, exact labels.
+  - Ran (logs `~/scratch-varc/r240`): types 0; tests 510; check-made (62 briefs), check-notes, lists --check, check.ts, check-copy 0; made-active --dry 54/0/0.
+- **Sent this round:** 0287: set `made-2023-s1-p1-1` from brief 2023-s1-p1 (copy of 0267 by shape; shape unit made-2024-s3-p4-1). Parent world barred (books/novels, nations/empire, sea trade/ports/migration, history of a land) in general words; brief's three far worlds barred; darts club added to the made subjects. Rule 7 per question: q01 claim not true; q02 odd pair, terms the text's own words; q03 the fact that would not weaken; q04 turned flow.
+- **Queue:** 0287 (waiting).
+- **On 0287:** diff only 17 new files (passage + 4 questions x 4) + BANK_STATUS 1 line (no answer). Read the passage whole: off every bar, not the parent in costume (two ways of seeing a field; left-out side). Names made up and said so. Answer the 4 myself first. Right longest at most 1 of 4. q02 terms each with one home. 8-word check (copy `r221/ng.py`) vs past papers. made-active --dry 54/0/1. Then the fact list (copy of 0268), two blind readings (0269/0270), validated and active (0271).
+- **Next after p1:** sets p2, p3 (p3's q16 not sure: parent_doubt; made unit must not be close the same way); then the 5 alone in one note (as 0272), fact lists, two blind readings, active.
+- **Assumption (under three live):** no assumption parent in 2023 (all 3 in the bank: 2017-s2-q26, 2025-s1-q23, 2025-s3-q12). Go on by year; 2017-s2-q26 can be made out of turn if the planning chat wants.
+- **CAT 2024 is done** (4 parents of slot 3 on the person list wait). CAT 2025 done earlier. Fable trial waits on the planning chat.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed this round; still watched.
+
+## Earlier rounds
+
+### Round 239 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 18:11 IST, round 239.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -16,8 +36,6 @@
 - **Agent's 0279 point** (ex3/try framing): left as is.
 - **CAT 2024 is done** (4 parents of slot 3 on the person list wait). CAT 2025 done earlier. Fable trial waits on the planning chat.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed this round; still watched.
-
-## Earlier rounds
 
 ### Round 238 (the top of state then)
 

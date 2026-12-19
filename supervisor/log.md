@@ -2508,3 +2508,13 @@ One short entry for each round, newest last.
 - p1 held: check-made name test reads keys (`strings()` pushes keys); `kind_of_writing` hits a word p1 writes only capitalised. **Decided, the owner's to overrule:** the name test passes over known field names only; five/eight-word tests unchanged. In for-owner.
 - Sent: 0286 (name-test mend, tests first (a)(b)(c); then the p1 brief).
 - Queue: 0286.
+
+## Round 240 — Sat 19 Dec 2026, 18:19–18:23 IST
+
+- New: report 0286; merge `01ba0410`. Agent idle. No new owner entry (newest is 16).
+- **Merge reviewed: `8649f334..01ba0410` (0286). Sound.** check-made.ts: BRIEF_KNOWN + nameStrings for the name test only (read whole, not loosened: values and unknown keys still read; five/eight-word tests unchanged); head comment 1 line. Tests 3 added, alone first (52d8d726 before 6411c2dc), none removed, no skip/only/todo. Brief 2023-s1-p1; BANK_STATUS 1 line. No protected, package, past_papers or made-unit change; no secret.
+- p1 brief read whole: moves, not cast; no names; 12 traps, exact labels. My 5- and 4-word check (`r240/ng6.py`, counts only): 0 vs the p1 passage and vs the questions' text.
+- Ran on 01ba0410 (logs `~/scratch-varc/r240`): types 0; tests 510; check-made (62 briefs), check-notes, lists --check, check.ts, check-copy 0; made-active --dry 54/0/0.
+- Sent: 0287 (set `made-2023-s1-p1-1` from its brief; shape of 0267; parent world barred in general words, no text; rule 7 per question).
+- Decided: nothing new.
+- Queue: 0287.
