@@ -2401,3 +2401,15 @@ One short entry for each round, newest last.
 - Decided: nothing new.
 - Sent: 0276 (the six alone of 2024 slot 3 validated and made active; copy of 0271, checked by diff).
 - Queue: 0276.
+
+## Round 230 — Sat 19 Dec 2026, 16:12–16:20 IST
+
+- New: report 0276; merge `8df0bedd`. Agent idle. No new owner entry (newest is 16).
+- **Merge reviewed: `215a3f63..8df0bedd` (0276). Sound.** Only the six `metadata.json` (status draft→active, version 1→3, review entries 0276 supervisor + 0143 owner) + BANK_STATUS 1 line (counts only). No code, test, package, protected, checks or past_papers change; no text change; no secret. No new text, so no 8-word check.
+- Ran on 8df0bedd (logs `~/scratch-varc/r230`): types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (54/0/0).
+- Count by code (`r230/count.py`): 16 sets (64 q) + 38 alone = 54 live. Under three: assumption 2. Given in for-owner.
+- CAT 2024 done (4 parents of slot 3 wait on the person list). Entry 13/16 items all done (log 2219); Fable trial waits on the planning chat. Next by entry 15: notes for the 4 skills with none (place, odd, order, links).
+- Found: check-notes point 9 counts a tie for longest, so a gap note (labels "Gap 1".."Gap 4") cannot pass; check-notes holds only four-choice items, so odd-one and order (typed) do not fit a note's shape yet.
+- **Decided, the owner's to overrule:** check-made's rule of note 0138 (all choices equal length: item not counted) carried into check-notes point 9, test first.
+- Sent: 0277 (learning note of S-place-sentence, draft, with that mend; mistakes from all 27 first-way records, my count).
+- Queue: 0277.

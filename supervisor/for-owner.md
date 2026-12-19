@@ -8,6 +8,16 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 16:15 IST. CAT 2024 is done: its six made questions of slot 3 that stand alone are live (0276). Sound.** All checks pass (500 tests) on `main` `8df0bedd`.
+  - 54 made units live, 0 draft. Waiting on a person: the parents on the list for a person (slot 3: 4).
+  - **The count, by code, of what is live:** 16 reading sets (64 questions) and 38 questions that stand alone.
+    - By kind: fact-stated 18, summary 14, inference 12, place-sentence 12, odd-one-out 9, meaning-in-context 7, main-idea 7, purpose-of-part 6, author-agrees 5, strengthen-weaken 4, tone 3, order-sentences 3, **assumption 2**.
+    - By skill (any way): locate-and-read 37, sentence-links 24, untangle-stem 18, main-point 18, judge-summary 17, supported-or-not 13, map-argument 13, place-sentence 12, odd-sentence 9, eliminate 6, word-in-context 6, test-argument 6, read-tone 3, apply-idea 3, order-sentences 3.
+    - Under three, made for first when we go back by year: assumption (2).
+  - **Next, by your order (entry 15): the learning notes for the four skills that have none,** all sentence skills: place, odd one, order, links.
+  - **Decided for you (overrule if you wish):** the notes' check counted a tie for "right choice longest". In a gap question all four choices are "Gap 1" to "Gap 4", so a gap note could never pass. The same mend the made questions' check got in note 0138 goes into the notes' check: an item whose choices are all the same length is not counted. Nothing else loosened.
+  - **Sent:** 0277, the learning note of `S-place-sentence` (with that mend, test first). Then its blind reading. The odd-one and order notes need a typed answer, which a note's shape does not hold yet; I will bring that to you with the next note.
+
 - **19 Dec 2026, 16:05 IST. The six made questions of CAT 2024 slot 3 that stand alone are read blind a second time (0275). Sound.** All checks pass (500 tests) on `main` `215a3f63`.
   - 6 of 6 agree with the maker; both readers sure on all 6.
   - **Sent:** 0276, they go live. Then CAT 2024 slot 3 is done, but for its 4 parents on the list for a person.

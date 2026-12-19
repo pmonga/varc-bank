@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 16:20 IST, round 230.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `8df0bedd` (0276 merge). Report 0276 read whole. **Sound.** Only the six metadata.json (draft→active, v3, review 0276 + 0143) + BANK_STATUS 1 line. Ran (logs `~/scratch-varc/r230`): types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 54/0/0.
+- **CAT 2024 is done** (4 parents of slot 3 on the person list wait). CAT 2025 done earlier. Entry 13/16 items done (log line 2219). Fable trial waits on the planning chat.
+- **Live count (by `~/scratch-varc/r230/count.py made`):** 16 sets (64 q) + 38 alone = 54. Under three: assumption 2. In for-owner 16:15.
+- **Now (entry 15 order): learning notes for the 4 skills with none:** S-place-sentence (0277, sent), then S-odd-sentence, S-order-sentences, S-sentence-links; then back by year (2023), making for assumption first.
+- **Sent this round:** 0277, learning note of S-place-sentence (draft) + check-notes point 9 mend (0138's equal-length rule), test first. Decided, owner's to overrule (for-owner 16:15).
+- **Queue:** 0277 (waiting).
+- **On 0277:** diff only check-notes.ts (point 9 only), tests/check-notes.test.ts (tests added, none removed; failing test committed first), the new note, BANK_STATUS 1 line. Read the note whole; answer every item myself first; grade climbs; last example and try not settled by a pointing word alone; wrong-gap faults fit; mistakes from 27 first-way records; facts true; 8-word check vs past_papers/read and made/. Then: its blind reading (copy of 0161, the one for S-judge-summary), then validate (as for earlier notes).
+- **Open (for the next note):** odd-one and order are typed answers; check-notes holds only four-choice items. Options: a note item with a typed answer (check change), or teach them with four given choices. Shape of a note is the planning chat's: bring as a proposal with the S-odd-sentence note, go on with the cheap-to-undo way (entry 6). S-sentence-links could be taught with four-choice items first to keep the agent busy.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 229 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 16:05 IST, round 229.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -15,7 +33,6 @@
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
 
-## Earlier rounds
 
 ### Round 227 (the top of state then)
 
