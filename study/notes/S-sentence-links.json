@@ -1,0 +1,429 @@
+{
+  "status": "draft",
+  "skill": "S-sentence-links",
+  "note": "0279",
+  "shape": "Decided by the planning chat, 18 Dec 2026, as for the note of S-judge-summary (0160): the shape of 0089 (idea, know, two or three examples, mistakes, try; each wrong choice with a line and one fault of K-choice-faults; the try's answer, steps and wrong lines in kept_apart; shown_in; a subject for each passage) with its four changes: the last example at CAT's grade with one close wrong choice, named as the close one in its line, and the try no easier; a usual mistake may be a misread question; the right choice the longest in at most one item (here in none: in examples 1 and 2 the right choice is not the longest, and in example 3 and the try every choice names two sentence numbers in three words, so they are not counted); the last passage in the kind of prose CAT uses; and the seventh fault, too weak, where it fits, which here is nowhere: no wrong choice names a link that is right in direction but less than the lines hold, so it is not used. S-sentence-links is the shared skill under CAT's order, odd-one and place questions, and CAT never asks it alone; so this note's items are teaching questions of four choices, each on a paragraph or a set of numbered sentences of our own, climbing toward CAT's sentence questions: example 1 asks what a pointing word in a named sentence points back to, each choice a thing the paragraph names; example 2 asks which connective fits a marked place, the four choices a turn, a result, a restating and a case; example 3 and the try give five numbered sentences out of order and ask which two must sit side by side, in the order given, earned from what the sentences say, with at most one join of each set resting mostly on a pointing word. Its routine, the same steps in the same order in every example and in the try: read the stem for the link it asks about; mark every link word in the sentences in play (pointing words, connectives, terms used as if known); say what each needs on the other side; test each choice against those needs, striking each that leaves a need unmet or lands a link on the wrong thing, naming it; take the one choice where every need is met and read the lines through once with it. Where each kind of wrong choice sits: a link that leans on what is not given, or claims a relation the lines do not hold, is in examples 1 and 2 and in the try; a link that lands on the opposite thing or turns the order round is in examples 1, 2 and 3; one join holding while another breaks is in example 3 and the try, as the close one of each; a link taken from the nearest thing or one echoing word is in examples 1 and 2 and in the try; a pair truly linked but not side by side is in example 3. Examples 1 and 2 are set in a plainly invented hut and village; example 3 and the try are general essays in CAT's kind of prose. A passage's word count is of its sentences with their numbers, or of the paragraph with its mark.",
+  "pieces": [
+    {
+      "kind": "idea",
+      "lines": [
+        "Sentences in a paragraph hold on to each other by small words: a this or such that points back, a but or for instance that names the step from the line before, a term used as if already known.",
+        "Each of these needs something on the other side: a pointing word needs its thing already named; a connective needs the relation it names (a claim to turn against, a cause, a general claim for its case); a bare term needs the line that brings it in.",
+        "So read the stem for the link it asks about, then mark every link word in the sentences in play and say what each one needs.",
+        "Test each choice against those needs: a pointing word can stand for what a line says as a whole, not only its nearest noun, and it never reaches forward; a connective must name the relation the lines really hold.",
+        "In a set of sentences out of order, a pair must sit side by side when one needs the other just before it and nothing else can give it; a pair merely linked, or joined by one echoing word, need not.",
+        "Take the choice where every need is met, and read the lines through once with it."
+      ]
+    },
+    {
+      "kind": "know",
+      "entries": [
+        {
+          "id": "K-reference-words",
+          "for_this": "This, these, such, it and the latter point back, so their thing must already be named, most often in the line just before. A pointing word may stand for the whole of that line, not only its nearest noun, and it can never reach forward to a thing named later."
+        },
+        {
+          "id": "K-signal-words",
+          "for_this": "A connective names the step from the line before: however and yet need something to turn against, as a result needs a cause, for instance needs a general claim, in other words needs the same thing said again. The right one names the relation the lines hold, not one they would hold if they said something else."
+        },
+        {
+          "id": "K-choice-faults",
+          "for_this": "Each wrong choice fails in a way that can be named: outside the text, when a link leans on what is not given or on a relation the lines do not hold; twist or reversal, when a link lands on the opposite thing or the order runs backwards; half right, when one side of a join holds and another breaks; part for the whole, when the nearest thing or one echoing word is taken for the link; true but not what is asked, when two sentences are linked but need not sit side by side."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 1,
+      "subject": "a mountain hut's visitor book",
+      "passage": "(1) The hut below Skarrow Pike, a peak invented for this example, keeps a visitor book on a shelf beside the stove. (2) Walkers write in it their names, the way they came up and the weather they met, and the warden reads it each Sunday, when the week's supplies are carried up. (3) Most entries are short: a name, a date, a word about the wind. (4) A few run to a page or more, and these are seldom about the walk; people write about who came with them, or who used to. (5) The long entries are the ones that visitors stop to read, but it is the short ones that the warden has learnt to watch. (6) When three parties in one week each noted that the second ford was hard to cross, the warden went down and found that a flood had shifted the stepping stones, a month before anyone wrote to complain. (7) This is why the book stays on its shelf all winter, when only a handful of walkers come. (8) Next summer the hut's owners mean to put a second book at the lower car park, so that the paths can be watched from both ends.",
+      "question": "In sentence 7 of the paragraph below, what does the word 'This' point back to?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "the long entries that visitors stop to read"
+        },
+        {
+          "id": "2",
+          "text": "what the short entries tell the warden about the paths"
+        },
+        {
+          "id": "3",
+          "text": "the flood that shifted the stepping stones at the second ford"
+        },
+        {
+          "id": "4",
+          "text": "the second book planned for the lower car park"
+        }
+      ],
+      "answer": "2",
+      "steps": [
+        "Read the stem: what link is asked about. The stem names one pointing word, 'This' at the head of sentence 7, and asks what it points back to. Each choice is a thing the paragraph names; the answer is the thing the word stands for, not merely the one nearest to it.",
+        "Mark every link word in the sentences in play. Sentence 7 opens on 'This is why', a pointing word joined to a claim of cause. Before it, sentence 6 is a case, and sentence 5 turns with 'but' from the long entries to the short ones. Sentence 4 has a pointing word of its own, 'these', which lands on the few long entries. Sentence 8 comes after, so nothing in it can be what 'This' points back to.",
+        "For each, say what it needs on the other side. 'This is why' needs, before it, something that explains keeping the book out all winter, when few walkers come: a reason the book is worth keeping even for a handful of entries. 'But' in sentence 5 needs the long entries to turn from, and it sets the short ones, which the warden watches, against them. Sentence 6 shows what watching the short ones gives: early news of a change on the paths.",
+        "Test each choice against those needs, and strike each that leaves a need unmet or lands a link on the wrong thing, naming it. Choice 1, the long entries: sentence 5 set them aside with 'but'; 'This' landing on them would turn the paragraph's point round, and long entries give no reason to keep the book out in winter. Choice 3, the flood: it is the nearest thing named, but one flood does not explain why the book stays out every winter; it is a part of the case in sentence 6, not what the case shows. Choice 4, the second book: it is named only in sentence 8, after 'This', and a pointing word reaches back, not forward. Choice 2, what the short entries tell the warden about the paths: it is the point of sentences 5 and 6, and it explains a book kept out for a handful of walkers, since three short notes were enough to give the warning.",
+        "Take the one choice where every need is met, and read the lines through once with it. Choice 2. The short entries are the ones to watch; three of them gave early word of the shifted stones; that use is why the book stays out all winter; and the owners mean to watch the paths from both ends. Each line takes up the one before."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "Sentence 5 sets the long entries against the short ones with 'but'; 'This' landing on them would turn the paragraph's point round, and long entries give no reason to keep the book out through the winter.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "3",
+          "why": "The flood is only the nearest thing named, one part of the case in sentence 6; a single flood does not explain why the book stays out every winter, and what the short entries tell the warden does.",
+          "fault": "part for the whole"
+        },
+        {
+          "choice": "4",
+          "why": "The second book is named only in sentence 8, after 'This'; a pointing word reaches back, so this choice leans on something the paragraph has not yet given.",
+          "fault": "outside the text"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 2,
+      "subject": "a village choir short of low voices",
+      "passage": "The choir of Lenhallow, a village invented for this example, has been short of low voices for as long as anyone there remembers. Most of its members are women, and the few men who join tend to be young and to move away when work takes them to the towns. For some years the choir sang only pieces written for high voices, but there are not many of those, and the same few came round every season. Rather than wait for basses who never come, the choir's leader now rewrites each piece so that its lowest part falls within the voices the choir has. ____ last December's carol, written for four parts, was rewritten for three: its bass line was folded into the tenor line where the two lie close, and cut where they do not. Some listeners say the music sounds thinner this way. The choir's answer is that a song sung thin is better than a song not sung at all.",
+      "question": "Which word or phrase fits best at the place marked ____ in the paragraph below?",
+      "choices": [
+        {
+          "id": "1",
+          "text": "However,"
+        },
+        {
+          "id": "2",
+          "text": "As a result,"
+        },
+        {
+          "id": "3",
+          "text": "In other words,"
+        },
+        {
+          "id": "4",
+          "text": "For instance,"
+        }
+      ],
+      "answer": "4",
+      "steps": [
+        "Read the stem: what link is asked about. The stem asks which word or phrase fits the place marked ____, at the head of the sentence on last December's carol. Each choice names one relation to the line before: a turn, a result, a restating, a case.",
+        "Mark every link word in the sentences in play. The line before opens 'Rather than wait for basses who never come' and says the leader now rewrites each piece for the voices the choir has. The line after the mark names one piece, last December's carol, and tells how it was rewritten. The line after that has 'this way', which points back to the rewriting.",
+        "For each, say what it needs on the other side. A turn (However) needs a line before that the next one goes against. A result (As a result) needs a cause before it and a further thing that cause brings about after. A restating (In other words) needs the line after to say the same as the line before, in other terms. A case (For instance) needs a general claim before it and one instance of that claim after.",
+        "Test each choice against those needs, and strike each that leaves a need unmet or lands a link on the wrong thing, naming it. Choice 1, However: the carol was rewritten, just as the line before says every piece now is; nothing turns, so the turn would set two agreeing lines against each other. Choice 2, As a result: the line after is not a further thing the habit brings about but the habit itself, at work on one piece; the cause and effect it claims are nowhere in the lines. Choice 3, In other words: the line after does not say the general claim again; it gives one carol in one December, so a restating would make a single case stand for the whole habit. Choice 4, For instance: the line before is general, 'each piece', and the line after is one piece rewritten in just that way.",
+        "Take the one choice where every need is met, and read the lines through once with it. Choice 4. The leader rewrites each piece for the voices there are; for instance, last December's carol went from four parts to three; some hear the music as thinner this way; the choir would rather sing it thin than not at all. Each line takes up the one before."
+      ],
+      "wrong": [
+        {
+          "choice": "1",
+          "why": "The carol was rewritten just as the line before says every piece now is; 'However' would set two agreeing lines against each other, turning their relation round.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "2",
+          "why": "The line after is the habit at work on one piece, not something the habit brings about; 'As a result' claims a cause and an effect that the lines do not give.",
+          "fault": "outside the text"
+        },
+        {
+          "choice": "3",
+          "why": "The line after names one carol in one December, not the whole habit again; 'In other words' would make that single case stand for the general claim.",
+          "fault": "part for the whole"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "order": 3,
+      "subject": "lists of things to do",
+      "passage": "1. A list does its real work only when such an entry is broken into a first step small enough to take without further thought: a number to ring, a form to find. 2. The list of things to do is usually defended as a crutch for memory: what has been written down need not be held in mind, and so cannot slip out of it. 3. That breaking-down is a piece of thinking, not of remembering, and it is just the part of keeping a list that the usual defence leaves out. 4. What keeps them there is their size, since 'sort out the house' or 'deal with the bank' names a whole region of a life rather than a thing anyone could begin before lunch. 5. Yet the entries that sit longest on a list have often not been forgotten at all; they are read every morning, and every morning passed over.",
+      "question": "The five numbered sentences below, given out of order, make one paragraph when put in order. Which two of them must sit side by side, in the order the choice gives? In each choice the first sentence named comes just before the second.",
+      "choices": [
+        {
+          "id": "1",
+          "text": "2 then 5"
+        },
+        {
+          "id": "2",
+          "text": "3 then 2"
+        },
+        {
+          "id": "3",
+          "text": "5 then 1"
+        },
+        {
+          "id": "4",
+          "text": "2 then 3"
+        }
+      ],
+      "answer": "1",
+      "steps": [
+        "Read the stem: what link is asked about. The stem asks for the one pair that must sit side by side, in the order the choice gives: the first sentence named comes just before the second. A pair that may sit near each other is not enough, and the right two in the wrong order are wrong. The answer is the choice's id, not the numbers of the sentences it names.",
+        "Mark every link word in the sentences in play. Sentence 2 opens on a claim that leans on nothing: the usual defence of a list. Sentence 5 opens on 'Yet'. Sentence 4 opens on 'What keeps them there', with 'them' and 'there'. Sentence 1 has 'such an entry' and 'small enough'. Sentence 3 opens on 'That breaking-down' and ends on 'the usual defence'.",
+        "For each, say what it needs on the other side. 'Yet' in 5 needs a claim before it that the lasting entries go against; only 2's account of the list as an aid to memory is one, since entries read every morning have not been forgotten. 'Them' and 'there' in 4 need entries that stay on a list: 5 gives them. 'Such an entry' and 'small enough' in 1 need an entry too large to begin: 4 gives it. 'That breaking-down' in 3 needs the breaking just before it: 1 gives it; and 'the usual defence' needs 2 somewhere before.",
+        "Test each choice against those needs, and strike each that leaves a need unmet or lands a link on the wrong thing, naming it. Choice 2, 3 then 2: sentence 3 would judge the usual defence before sentence 2 has stated it, and 2, which opens the matter, would follow its own verdict; the order is turned round. Choice 3, 5 then 1, the close one: 'such an entry' does find the entries of 5, so that side holds; but 'small enough' answers a size that only 4 gives, and 4 would then have to follow 1, where 'them' would land on a number to ring and a form to find. Choice 4, 2 then 3: the two are linked, since 'the usual defence' points back to 2; but 'That breaking-down' needs 1 just before it, and 2 needs 5's 'Yet' just after it, so they belong in one paragraph, not side by side. Choice 1, 2 then 5: 'Yet' needs a claim to turn against, and 2's is the only one that the lasting entries go against.",
+        "Take the one choice where every need is met, and read the lines through once with it. Choice 1. Lists are defended as aids to memory (2); yet the entries that last are not forgotten (5); their size keeps them there (4); the list works when such an entry is broken into a first step (1); and that is thinking, which the usual defence leaves out (3). Each line takes up the one before, and only the join of 1 and 3 leans mostly on a pointing word."
+      ],
+      "wrong": [
+        {
+          "choice": "2",
+          "why": "Sentence 3 would judge the usual defence before sentence 2 has stated it, and 2, which opens the matter, would follow its own verdict: the order turned round.",
+          "fault": "twist or reversal"
+        },
+        {
+          "choice": "3",
+          "why": "The close one: 'such an entry' does find the lasting entries of 5, so that side holds; but 'small enough' answers a size that only 4 gives, and 4 would lose its place, its 'them' landing on a number to ring and a form to find.",
+          "fault": "half right"
+        },
+        {
+          "choice": "4",
+          "why": "The two are truly linked, since 'the usual defence' in 3 points back to 2; but the stem asks which must sit side by side, and 3 needs 1 just before it while 2 needs 5 just after it.",
+          "fault": "true but not what is asked"
+        }
+      ]
+    },
+    {
+      "kind": "mistakes",
+      "read": {
+        "rule": "The past questions whose first way (solution.json, ways[0].skills) names S-sentence-links: 140 on main at the start of note 0279, found by code, the same count the supervisor gave (63 order, 47 odd-one, 27 place, and three of other kinds). Their ids sorted as text; read the first, the fifth, the ninth and so on (every fourth, from the first), and the three whose kind is not order, odd-one or place: 37, the same count the supervisor gave. Read: their css.json traps and solution.json wrong-choice lines only, no kept page, key page or site's explanation. A question may show more than one mistake. A wrong choice is counted under the link its line says breaks: something needed not yet given; a link run the wrong way; one join holding and another breaking; a link taken from a surface feature; or a link true but not the one asked about.",
+        "ids": [
+          "2017-s1-q08",
+          "2017-s1-q27",
+          "2017-s2-q09",
+          "2017-s2-q27",
+          "2018-s1-q21",
+          "2018-s2-q01",
+          "2018-s2-q26",
+          "2019-s1-q09",
+          "2019-s1-q17",
+          "2019-s1-q21",
+          "2019-s2-q17",
+          "2019-s2-q33",
+          "2020-s1-q14",
+          "2020-s2-q07",
+          "2020-s3-q02",
+          "2020-s3-q23",
+          "2021-s1-q15",
+          "2021-s2-q06",
+          "2021-s3-q01",
+          "2021-s3-q24",
+          "2022-s1-q11",
+          "2022-s2-q08",
+          "2022-s2-q13",
+          "2022-s3-q01",
+          "2022-s3-q24",
+          "2023-s1-q18",
+          "2023-s2-q07",
+          "2023-s2-q24",
+          "2023-s3-q14",
+          "2024-s1-q03",
+          "2024-s2-q14",
+          "2024-s2-q24",
+          "2024-s3-q19",
+          "2025-s1-q17",
+          "2025-s2-q05",
+          "2025-s2-q23",
+          "2025-s3-q07"
+        ]
+      },
+      "items": [
+        {
+          "mistake": "Taking a link from one surface feature: a word or an image two sentences share, the thing that sits just before a pointing word, or a sentence's look (a name, a quote, a figure, the ring of an opener or a close), without reading what its links need.",
+          "fault": "part for the whole",
+          "seen_in": 29,
+          "ids": [
+            "2017-s1-q08",
+            "2017-s1-q27",
+            "2017-s2-q09",
+            "2017-s2-q27",
+            "2018-s1-q21",
+            "2018-s2-q01",
+            "2019-s1-q09",
+            "2019-s1-q17",
+            "2019-s1-q21",
+            "2019-s2-q33",
+            "2020-s1-q14",
+            "2020-s2-q07",
+            "2020-s3-q02",
+            "2020-s3-q23",
+            "2021-s2-q06",
+            "2021-s3-q01",
+            "2022-s2-q08",
+            "2022-s3-q24",
+            "2023-s1-q18",
+            "2023-s2-q07",
+            "2023-s3-q14",
+            "2024-s1-q03",
+            "2024-s2-q14",
+            "2024-s2-q24",
+            "2024-s3-q19",
+            "2025-s1-q17",
+            "2025-s2-q05",
+            "2025-s2-q23",
+            "2025-s3-q07"
+          ],
+          "shown_in": [
+            "example 1, choice 3",
+            "example 2, choice 3",
+            "the try, choice 4"
+          ]
+        },
+        {
+          "mistake": "Letting a link run the wrong way: a pointing word landing on the thing a line was set against, a turn set after a line it does not turn from, or a case, a result or a verdict put before the claim, cause or matter it rests on.",
+          "fault": "twist or reversal",
+          "seen_in": 15,
+          "ids": [
+            "2017-s1-q27",
+            "2018-s1-q21",
+            "2018-s2-q26",
+            "2019-s1-q17",
+            "2019-s1-q21",
+            "2019-s2-q17",
+            "2020-s1-q14",
+            "2021-s1-q15",
+            "2021-s2-q06",
+            "2021-s3-q24",
+            "2022-s1-q11",
+            "2022-s2-q08",
+            "2022-s3-q01",
+            "2022-s3-q24",
+            "2024-s3-q19"
+          ],
+          "shown_in": [
+            "example 1, choice 1",
+            "example 2, choice 1",
+            "example 3, choice 2"
+          ]
+        },
+        {
+          "mistake": "Joining two sentences because one link between them holds, without testing the rest: the pair splits two lines that must stay together, or leaves another sentence's pointing word with nothing, or with the wrong thing.",
+          "fault": "half right",
+          "seen_in": 13,
+          "ids": [
+            "2017-s1-q27",
+            "2018-s1-q21",
+            "2018-s2-q26",
+            "2019-s1-q21",
+            "2019-s2-q17",
+            "2021-s1-q15",
+            "2021-s3-q24",
+            "2022-s1-q11",
+            "2022-s3-q01",
+            "2022-s3-q24",
+            "2023-s2-q07",
+            "2023-s2-q24",
+            "2025-s2-q23"
+          ],
+          "shown_in": [
+            "example 3, choice 3",
+            "the try, choice 1"
+          ]
+        },
+        {
+          "mistake": "Taking a link as met before what it needs has been given: a pointing word, a but or a yet, a term or a name read as known before the sentence that brings it in, or a relation, a cause or a turn, that the lines do not hold.",
+          "fault": "outside the text",
+          "seen_in": 12,
+          "ids": [
+            "2017-s1-q27",
+            "2018-s2-q26",
+            "2019-s1-q21",
+            "2019-s2-q17",
+            "2021-s2-q06",
+            "2021-s3-q01",
+            "2021-s3-q24",
+            "2022-s2-q08",
+            "2022-s3-q01",
+            "2023-s2-q07",
+            "2023-s2-q24",
+            "2025-s2-q23"
+          ],
+          "shown_in": [
+            "example 1, choice 4",
+            "example 2, choice 2",
+            "the try, choice 2"
+          ]
+        },
+        {
+          "mistake": "Taking two things that are truly linked, or true of the passage, for the ones the question asks about: a term from a later line, a sentence on the subject but on another step, or a pair that belongs in one paragraph but not side by side.",
+          "fault": "true but not what is asked",
+          "seen_in": 8,
+          "ids": [
+            "2019-s1-q17",
+            "2020-s3-q02",
+            "2022-s2-q13",
+            "2023-s2-q07",
+            "2023-s2-q24",
+            "2024-s3-q19",
+            "2025-s2-q05",
+            "2025-s2-q23"
+          ],
+          "shown_in": [
+            "example 3, choice 4"
+          ]
+        },
+        {
+          "mistake": "Reading a choice's place in the list as the number it names, where the choices name places or sentences by numbers of their own; the answer is the choice's id, and the order a choice gives counts.",
+          "fault": "misread question",
+          "seen_in": 1,
+          "ids": [
+            "2023-s2-q24"
+          ],
+          "shown_in": [
+            "example 3"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "try",
+      "subject": "two people stepping the same way",
+      "passage": "1. The trouble is that the guess is the same on both sides, so every polite correction is met by an equal correction from the other. 2. Courtesy, in such a moment, turns out to need a little of the bluntness it is usually meant to soften. 3. Two people who meet head-on in a narrow corridor will often step aside the same way, then both step back, and go on like this for several rounds before one of them simply stops. 4. The dance ends not when either of them guesses better but when one stops guessing altogether, plants a foot, and leaves the other a single plain move to make. 5. It is tempting to call this clumsiness, but each of them is doing something quite sensible: guessing which way the other will go, and moving to leave room.",
+      "question": "The five numbered sentences below, given out of order, make one paragraph when put in order. Which two of them must sit side by side, in the order the choice gives? In each choice the first sentence named comes just before the second.",
+      "choices": [
+        {
+          "id": "1",
+          "text": "5 then 4"
+        },
+        {
+          "id": "2",
+          "text": "3 then 1"
+        },
+        {
+          "id": "3",
+          "text": "1 then 4"
+        },
+        {
+          "id": "4",
+          "text": "3 then 4"
+        }
+      ],
+      "kept_apart": {
+        "answer": "3",
+        "steps": [
+          "Read the stem: what link is asked about. The stem asks for the one pair that must sit side by side, in the order the choice gives: the first sentence named comes just before the second. A pair that may sit near each other is not enough. The answer is the choice's id, not the numbers of the sentences it names.",
+          "Mark every link word in the sentences in play. Sentence 3 opens on two people meeting, a start that leans on nothing. Sentence 5 has 'this clumsiness', a 'but', and 'guessing'. Sentence 1 opens on 'The trouble is' and has 'the guess'. Sentence 4 opens on 'The dance' and has 'not when ... but when', 'guesses' and 'stops guessing'. Sentence 2 has 'such a moment' and 'the bluntness'.",
+          "For each, say what it needs on the other side. 'This' in 5 needs something one might call clumsy: the stepping of 3. 'The guess' in 1 needs guessing already named, and 'The trouble' needs something sensible that goes wrong: 5 gives both. 'Not when either guesses better' in 4 needs a trouble with the guesses, that they match: only 1 gives it; and 'The dance' needs the rounds of stepping, kept going by 1's matched corrections. 'Such a moment' and 'the bluntness' in 2 need the planted foot of 4.",
+          "Test each choice against those needs, and strike each that leaves a need unmet or lands a link on the wrong thing, naming it. Choice 2, 3 then 1: 'the guess' in 1 would come before any guessing is named; 3 tells only of stepping. Choice 4, 3 then 4: 'The dance' can name the stepping, and 'stops' echoes the end of 3; but that is all that joins them, since 'guesses better' and 'stops guessing' need the guessing of 5 and the trouble of 1, and 5's 'this' would then fall on a planted foot. Choice 1, 5 then 4, the close one: 'guessing' in 4 finds the guessing of 5, so that side holds; but 'not when either guesses better' answers a trouble, matched guesses, that only 1 tells, and 1 would be left to name a trouble after it has ended. Choice 3, 1 then 4: 'not when either guesses better but when one stops guessing' answers just the trouble 1 names.",
+          "Take the one choice where every need is met, and read the lines through once with it. Choice 3. Two people step the same way (3); it looks clumsy but is sensible guessing (5); the trouble is that both guess alike (1); the dance ends when one stops guessing (4); and courtesy then needs a little bluntness (2). Each line takes up the one before, and only the join of 4 and 2 leans mostly on a pointing word."
+        ],
+        "wrong": [
+          {
+            "choice": "1",
+            "why": "The close one: 'guessing' in 4 finds the guessing of 5, so that side holds; but 'not when either guesses better' answers the trouble that only 1 tells, and 1 would be left to name a trouble after it has ended.",
+            "fault": "half right"
+          },
+          {
+            "choice": "2",
+            "why": "'The guess' in 1 is used as known, but 3 tells only of stepping; the guessing it needs is not brought in until 5.",
+            "fault": "outside the text"
+          },
+          {
+            "choice": "4",
+            "why": "Only an echo joins them, 'stops' at the end of 3 and again in 4, with the stepping that 'the dance' might name; what 4 says of guessing finds nothing in 3.",
+            "fault": "part for the whole"
+          }
+        ]
+      }
+    }
+  ]
+}
