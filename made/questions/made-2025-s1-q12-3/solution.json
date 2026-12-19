@@ -1,0 +1,39 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "Map the argument from its two charges",
+      "steps": [
+        "Note the two charges set out in the first sentence: the chair's work is not massage, and it leaves out the person.",
+        "See that the first three paragraphs answer the first charge and the last paragraph answers the second.",
+        "So the writer's aim is to defend the chair against those two charges.",
+        "Choose the choice that names answering the charges."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the contrast fills much of the first paragraph, but it only serves the answer to the first charge; the passage goes on to the new names, the chair's own pleasures and the second charge"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the masseurs are praised only in passing, for the programs they worked out; the council's definition is cited in support of the chair, not against the masseurs, and the party defended is the chair"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the passage argues the reverse: by the council's definition the chair's work falls within the word massage, and the last line keeps it as care of another kind, not a practice apart"
+    }
+  ],
+  "check": "the first sentence sets out two charges; the second paragraph says much of the first charge falls; the last paragraph opens on the second charge and answers it; the chosen choice says the passage answers both, and adds nothing",
+  "sure": "sure",
+  "doubt": null
+}
