@@ -1,0 +1,56 @@
+{
+  "id": "2024-s3-q06",
+  "of": "question",
+  "note": "0259",
+  "status": "draft",
+  "kind_of_writing": "explains growth over time: a system is built early, overbuilt, then trimmed",
+  "kind": "odd-one-out",
+  "sentences": 5,
+  "words": 151,
+  "joins": [
+    "an opener: the links between two parts of a system form long before the system is used, so it can work from its first moment. It opens by sense: it states the early building the rest take up; it points back to nothing.",
+    "a line that names that early building a rehearsal before the parts work, with a gloss after a dash that restates the opener, and says it is vital to how the system later works. Joined by sense: a restatement of the opener in new words, with a weight added; its pointing word does not settle it alone, since the gloss repeats the opener's own claim.",
+    "a line that, during that rehearsal, the links are made far in excess, only to be cut back later. Joined by a pointing word alone in the parent: its pointing phrase takes up the label just given, and only the line before gives it. The made one may keep this one join so.",
+    "a closer that the reason for the cutting back is unknown, but it is thought to strengthen the right links and drop the weak ones. Joined by a pointing word alone in the parent: its pointing phrase renames the cutting just told. The made one must earn this join by sense instead: a reason sought for the cutting, put so that only the line on excess can lead to it, with no bare pointer to settle it.",
+    "the odd sentence: how one single link is built, part by part, at a much finer grain. Told apart by sense: the four tell how the whole is built and trimmed over time, and this one zooms to the make-up of one link, which none of them needs; it shares their key term, which is its lure. In the parent it also points back to nothing and nothing points to it; the made one is told apart by sense, not by a missing pointer."
+  ],
+  "pointer_joins": 2,
+  "skills": [
+    "S-odd-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-reference-words",
+    "K-paragraph-unity"
+  ],
+  "steps": [
+    "The opener states that the links form long before use.",
+    "The rehearsal line renames that early building; the excess line follows it; the closer asks why the excess is cut.",
+    "These four tell the growth of the whole over time; the line on how one link is built is not needed: it is the odd one."
+  ],
+  "form": "typed: five numbered sentences, the answer the number of the odd one",
+  "asks": "which of five sentences does not belong in the paragraph the other four make",
+  "right_answer": "the line on how one link is built: a finer grain than the run of growth over time, sharing its key term but needed by none of the four",
+  "traps": [
+    {
+      "parent_choice": "2",
+      "trap": "the reader takes its claim that the early stage is vital as a remark from outside the account; but it renames the opener's early building, and the next line takes up that new name",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader sees it turn to an open question and drops it as a drift; but it closes the run by asking why the excess is cut",
+      "fault": "a closing line taken for one that stands alone"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader finds its broad claim loose beside the detailed lines; but it opens the paragraph, and the others build on it",
+      "fault": "a general opener taken for a stray"
+    },
+    {
+      "parent_choice": "5",
+      "trap": "the reader sees a term defined in passing and thinks a new topic starts; but it ties the rehearsal to the cutting the closer explains",
+      "fault": "a needed link taken for a stray"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "2024-s3-q18",
+  "of": "question",
+  "note": "0259",
+  "status": "draft",
+  "kind_of_writing": "sets a private form against a demand for change, then turns to a reading that reconciles them",
+  "kind": "summary",
+  "sentences": 4,
+  "words": 118,
+  "joins": [
+    "an opener that places a kind of work on the private side: it is inward reflection, not a public pledge",
+    "a line that brings in a body of thought bent on remaking a society it finds wrong at root, and says it would seem to ask of that work what the work, small and personal and odd by nature, could never give",
+    "a turn by a word of contrast: one strand inside that same body of thought sees in the work other ways of seeing, which picture worlds set against a harsh order, or lay bare how the ruling ideas work",
+    "a closer that weighs both sides: the work may turn away from wider concerns, but may also be quietly critical and hopeful of a better world"
+  ],
+  "skills": [
+    "S-judge-summary",
+    "S-main-point"
+  ],
+  "knowledge": [
+    "K-summary-tests",
+    "K-signal-words"
+  ],
+  "steps": [
+    "Find the text's move: the work is private, so it seems unfit for a creed of change; but a strand of that creed finds in it a vision against a harsh order.",
+    "A summary must keep the seeming clash and the turn after it.",
+    "Choose the one choice that keeps both, adding nothing."
+  ],
+  "form": "four choices, each a summary of one or two sentences",
+  "asks": "the summary that best keeps the essence of a short text",
+  "right_answer": "the only choice that keeps the seeming misfit of a private work with a creed of change, and the turn: the work can be seen as a form of resistance to a harsh order",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader finds the private work, the creed of change and a word from the close, and accepts it; but it adds a condition the text never sets and makes the hopeful strength of the work a fault",
+      "fault": "twist or reversal"
+    },
+    {
+      "parent_choice": "2",
+      "trap": "the reader sees two strands and takes the text as about a split inside the body of thought; but the text never says one strand finds no worth in the work, and its point is the work, not the split",
+      "fault": "too strong"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader finds the demand too great and the work's own worth, and accepts it; but it says the body of thought ignores that worth, where the text says a strand of it finds it",
+      "fault": "twist or reversal"
+    }
+  ]
+}

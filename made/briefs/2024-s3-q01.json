@@ -1,0 +1,47 @@
+{
+  "id": "2024-s3-q01",
+  "of": "question",
+  "note": "0259",
+  "status": "draft",
+  "kind_of_writing": "a short text that finds rules lagging behind a fast power and doubts any can keep up",
+  "kind": "summary",
+  "sentences": 3,
+  "words": 91,
+  "joins": [
+    "an opener that grants a new power: people have learned to alter how certain things work at root, and now make new products that way",
+    "a line joined by a word of contrast: ruling those products is hard, because the frame of rules is old and too stiff to bend to what is new",
+    "a closer put as an open question: whether rules can ever keep pace, given that the things ruled are unpredictable and each unlike the last, and given the risks when they are let loose or pass their changes on"
+  ],
+  "skills": [
+    "S-judge-summary",
+    "S-main-point"
+  ],
+  "knowledge": [
+    "K-summary-tests"
+  ],
+  "steps": [
+    "Find the text's two moves: the rules now in force are old and stiff; and it is an open question whether any rules can ever keep pace.",
+    "A summary must keep both: the fault, and the doubt that a fix could cover every risk.",
+    "Choose the one choice that keeps the fault and leaves the doubt open."
+  ],
+  "form": "four choices, each a one-sentence summary",
+  "asks": "the summary that best keeps the essence of a short text",
+  "right_answer": "the only choice that keeps both halves: the present rules lag behind, and whether a frame bold and supple enough to meet every risk can be made stays in doubt",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader sees the unpredictable nature of the things and a call to keep the rules adjusted, and accepts it; but it hands the writing of the rules to one group, which the text never proposes",
+      "fault": "outside the text"
+    },
+    {
+      "parent_choice": "2",
+      "trap": "the reader finds the old rules and the need for new ones and accepts it; but it drops the doubt that any rules can keep up, which is the text's point",
+      "fault": "half right"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader hears the text's doubt about foreseeing every risk and accepts it; but it turns an open question into a flat claim that it cannot be done",
+      "fault": "too strong"
+    }
+  ]
+}

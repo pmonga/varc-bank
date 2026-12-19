@@ -1,0 +1,53 @@
+{
+  "id": "2024-s3-q19",
+  "of": "question",
+  "note": "0259",
+  "status": "draft",
+  "kind_of_writing": "report of a crisis: a short text that gives its cause, its toll, its harm to livelihoods and its lasting effect",
+  "kind": "place-sentence",
+  "sentences": 7,
+  "words": 151,
+  "joins": [
+    "an opener: one place faces a vast crisis, driven by its one root cause at the worst it has been in a long span",
+    "a line that tells the cause at work, again and again in a row, with its result: want spread across a large part of the people",
+    "a line on the toll of lives, with the young among the worst hit",
+    "a short line that the harm reaches far: a general claim that opens a narrowing",
+    "a line, the narrowing: two groups who earn their living in different ways lose it, whole communities brought near ruin",
+    "a closer: some, like one of those two groups, may never return, their way of living gone for good; it needs people who have left, and no line before it says so",
+    "the given sentence: a great number forced from home by the crisis, people uprooted in large numbers",
+    "the gaps: one after the opener, one after the line on want, one after the short general line, one before the closer; the choices list them out of their order"
+  ],
+  "skills": [
+    "S-place-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-reference-words",
+    "K-signal-words"
+  ],
+  "steps": [
+    "The closer speaks of some who may never return: it needs people who have left, and no line of the paragraph says so.",
+    "The given sentence tells of people forced from home; its cause, the lost livelihoods, comes in the line just before the last gap.",
+    "So it goes in the last gap: find the choice that names that gap."
+  ],
+  "form": "four choices, each naming a gap, listed out of their order",
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "right_answer": "the last gap: after the loss of livelihoods that drives people out, and just before the closer that needs people gone",
+  "traps": [
+    {
+      "parent_choice": "2",
+      "trap": "the reader sees the toll and puts one more harm among the toll; but it splits the want from the deaths, and nothing after it takes up those who left",
+      "fault": "a gap chosen by a shared theme, not by a link"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader takes the leaving as a first case of the harm that reaches far; but it comes before the lost livelihoods that drive people out, and far from the closer that needs it",
+      "fault": "too early: before what it rests on"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader sees the crisis named and puts its first effect straight after; but the cause has not yet been told, so a result comes too soon",
+      "fault": "too early: before what it rests on"
+    }
+  ]
+}
