@@ -1,20 +1,20 @@
 {
   "id": "2025-s2-p1",
   "of": "passage",
-  "note": "0099",
+  "note": "0237",
   "status": "draft",
-  "kind_of_writing": "popular science feature on an adaptation in nature, built on quotes from researchers",
+  "kind_of_writing": "a costly part shed, called unavoidable, reasons given; a test unlinks two qualities; a likely use after a dropped guess",
   "words": 519,
   "paragraphs": 5,
-  "reading_weight": "middling: plain sentences, quoted speech, about ten technical words",
+  "reading_weight": "middling: plain sentences; about ten technical words",
   "tone": "lively, curious, with a light joke",
   "features": [
-    "a seeming waste that the text calls unavoidable, and a reason given next, which rests on a premise left unstated: that at first the creature does as its relatives do",
-    "a main reason the text gives for losing costly parts (scarce resources), which a wrong choice of one question borrows",
-    "a passage on gains that balance a loss, which a wrong choice of one question borrows",
-    "an experiment and a researcher's conclusion from it that two traits are not linked; a question asks which result would undo it, and the answer is the one result that ties the two traits",
-    "a substance whose likely use the text gives as a researcher's view, after a first guess that a test set aside; that use ties back to a harm the text explains elsewhere",
-    "lines on the creature's own changes and on the conditions it meets, beside a line on a harm to living things in general, which it escapes; a question quotes four such lines"
+    "a loss that looks like waste, which the text calls unavoidable, and a reason given next; the reason rests on a premise left unstated: that the changed thing starts out as others of its kind, which keep the old way, still do",
+    "a main reason the text gives for shedding costly parts (means in short supply), which a wrong choice of one question borrows",
+    "a stretch on gains that balance the loss, which a wrong choice of one question borrows",
+    "a test, and a conclusion drawn from it by someone the text quotes, that two qualities are not linked; who draws it, and how many persons the text has, if any, is the maker's; a question asks which result would undo the conclusion, and the answer is the one result that ties the two qualities",
+    "a further element of the changed thing whose likely use the text gives as a quoted view, after a first guess that a test set aside; that use ties back to a harm the text explains elsewhere",
+    "lines on how the changed thing itself shifted and on the conditions it meets, beside a line on a harm that strikes others generally, which the changed thing escapes; a question quotes four such lines"
   ],
   "questions": [
     {
@@ -29,28 +29,28 @@
         "K-question-stems"
       ],
       "steps": [
-        "Restate the stem: find the one line that does not tell how the creature adapted.",
+        "Restate the stem: find the one line that does not tell how the changed thing shifted to meet its conditions.",
         "Check each line for what it is about.",
-        "Find the line about living things in general, not this creature.",
+        "Find the line about a harm to others generally, not about the changed thing.",
         "Choose it."
       ],
       "form": "four choices, each a line quoted from the text",
-      "asks": "which of four quoted lines does not describe the creature's adaptation (a stem that asks for the one that does not fit)",
-      "right_answer": "the one line whose subject is a harm to other living things in general, which the creature has escaped, not a change in the creature",
+      "asks": "which of four quoted lines does not describe how the changed thing shifted to meet its conditions (a stem that asks for the one that does not fit)",
+      "right_answer": "the one line whose subject is a harm that strikes others generally, which the changed thing has escaped, not a shift in the changed thing",
       "traps": [
         {
           "parent_choice": "1",
-          "trap": "speaks of a cost, not of a change, so it can seem not to describe adaptation",
+          "trap": "speaks of a cost, not of a shift, so it can seem not to describe the change",
           "fault": "true but not what is asked"
         },
         {
           "parent_choice": "2",
-          "trap": "describes the setting and what it lacks rather than the body, so it can look like scene, not adaptation",
+          "trap": "describes the conditions met and what they lack rather than the changed thing itself, so it can look like scene, not change",
           "fault": "true but not what is asked"
         },
         {
           "parent_choice": "4",
-          "trap": "a fact about the creature's body that can sound like a mere happening, not a trait",
+          "trap": "a fact about the changed thing itself that can sound like a mere happening, not a lasting shift",
           "fault": "true but not what is asked"
         }
       ]
@@ -66,18 +66,18 @@
         "K-signal-words"
       ],
       "steps": [
-        "Find the seeming waste.",
+        "Find the loss that looks like waste.",
         "Read the reason given next.",
-        "Match the choice the reason rests on.",
+        "Match the choice that states the premise the reason rests on.",
         "Choose it."
       ],
       "form": "four choices, each one sentence",
-      "asks": "why a seeming waste the text names cannot be avoided; the stem quotes the text's two words for it",
-      "right_answer": "the premise the text's reason rests on: at the start the creature develops as its relatives do",
+      "asks": "why a loss that looks like waste cannot be avoided; the stem quotes the text's own two words for it",
+      "right_answer": "the unstated premise the text's reason rests on: at the start the changed thing begins as the others of its kind do",
       "traps": [
         {
           "parent_choice": "1",
-          "trap": "the text's main reason for losing costly parts, so it feels like the reason for any loss; it explains the cost, not why the waste is forced",
+          "trap": "the text's main reason for shedding costly parts, so it feels like the reason for any loss; it explains the cost, not why the waste is forced",
           "fault": "true but not what is asked"
         },
         {
@@ -87,7 +87,7 @@
         },
         {
           "parent_choice": "3",
-          "trap": "the gains that balance the loss, which offset it but do not explain it",
+          "trap": "the gains that balance the loss, which offset it but do not explain why it is forced",
           "fault": "half right"
         }
       ]
@@ -103,28 +103,28 @@
         "K-argument-support"
       ],
       "steps": [
-        "Find the researcher's conclusion from the experiment: two traits are not linked.",
+        "Find the conclusion the text quotes from the test: two qualities are not linked.",
         "Say what kind of result would undo it: one that ties them.",
         "Find the choice that ties them.",
         "Choose it."
       ],
       "form": "four choices, each a short result of the experiment",
-      "asks": "which result of the experiment would invalidate the researcher's inference",
-      "right_answer": "the only result in which one trait appears only with the other, so the two go together",
+      "asks": "which result of the test would undo the quoted conclusion drawn from it",
+      "right_answer": "the only result in which one quality shows up only where the other does, so the two go together",
       "traps": [
         {
           "parent_choice": "1",
-          "trap": "mixes the two traits in a way that can look like a pattern, but both views expect it",
+          "trap": "mixes the two qualities in a way that can look like a pattern, but both the conclusion and its denial expect it",
           "fault": "true but not what is asked"
         },
         {
           "parent_choice": "2",
-          "trap": "pairs the traits so it seems to show a tie, but it shows the second trait apart from the first, which backs the conclusion",
+          "trap": "pairs the qualities so it seems to show a tie, but it shows the second quality apart from the first, which backs the conclusion",
           "fault": "twist or reversal"
         },
         {
           "parent_choice": "4",
-          "trap": "repeats a finding the text gives in support, which feels safe",
+          "trap": "repeats a finding the text gives in support of the conclusion, which feels safe",
           "fault": "twist or reversal"
         }
       ]
@@ -139,14 +139,14 @@
         "K-question-stems"
       ],
       "steps": [
-        "Find the substance.",
-        "Read the researcher's view of its use.",
-        "Tie it to the harm the text explains elsewhere.",
+        "Find the further element of the changed thing.",
+        "Read the quoted view of its use.",
+        "Tie that use to the harm the text explains elsewhere.",
         "Choose the choice that names that use."
       ],
       "form": "four choices, each a short phrase of purpose",
-      "asks": "the most likely use of a substance in the creature, on the text's evidence",
-      "right_answer": "the use the researcher proposes, joined to the harm the text explains elsewhere",
+      "asks": "the most likely use of the further element, on the text's evidence",
+      "right_answer": "the use the quoted view puts forward, joined to the harm the text explains elsewhere",
       "traps": [
         {
           "parent_choice": "1",
@@ -160,7 +160,7 @@
         },
         {
           "parent_choice": "3",
-          "trap": "a visible sign of the substance that the text does state, taken for its use",
+          "trap": "an outward mark of the element that the text does state, taken for its use",
           "fault": "true but not what is asked"
         }
       ]
