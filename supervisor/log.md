@@ -2326,3 +2326,14 @@ One short entry for each round, newest last.
 - Agent's point 7 (the set's run of moves reads close to its parent's public argument): answered by the ruling of 18 Dec 21:17 (archives set): a brief carries the parent's moves by design; made-up case, no real story retold; kept by the test in use (likeness 0.183, 0 shared 5-word runs). Nothing new decided.
 - Agent's slip: printed the start of 3 BANK_STATUS lines (counts only). Harmless.
 - Queue: 0269.
+
+## Round 223 — Sat 19 Dec 2026, 14:40–14:41 IST
+
+- New: report 0269; merge `998ac4c3`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0270 (blind session 39 + readers-38-39 of set `made-2024-s3-p4-1`; copy of 0265, checked by diff; base `e7130eb5`).
+- **Merge reviewed: `998ac4c3` (0269). Sound.** Only blind-38 (alone, first), compare-38, BANK_STATUS 1 line (counts only). No code, test, package, made, protected or past_papers change; no secret.
+- Compare-38: 4 of 4 agree, all sure. Read all 4 whys: sound.
+- 8-word check (`r223/ng.py`): 0 vs past papers. Vs the set's own made files: one plain 11-word run shared with our own q23-1 solution, which the blind never saw; not a barred source. No fault.
+- Ran on 998ac4c3: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (47/0/1).
+- Decided: nothing new.
+- Queue: 0270.
