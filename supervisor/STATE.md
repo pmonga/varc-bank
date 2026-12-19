@@ -1,6 +1,22 @@
 # The supervisor's state
 
-**Written:** Sat 19 Dec 2026, 13:40 IST, round 217.
+**Written:** Sat 19 Dec 2026, 13:50 IST, round 218.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `8099d51d` (0264 merge). Report 0264 read whole. **Sound.**
+  - Diff `7a40338e..8099d51d`: only `checks/made/blind-36.json` (commit `3a4b8e9e`, alone, first), `compare-36.json`, BANK_STATUS 1 line (counts only). No code, test, package, made, protected or past_papers change; no secret.
+  - Compare: 4 items, 4 agree, all sure. Read all 4 whys: each wrong choice ruled out by its fault; sound.
+  - 8-word check (`r218/ng.py`, blind-36 and compare-36 vs `past_papers/read/`): 0.
+  - Ran (main 8099d51d): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0.
+- **Sent this round:** 0265, blind session 37 + readers-36-37 (copy of 0257, checked by diff; base `7a40338e`; old set p2-1 and its list barred, git history included; reports/scratch of 0259–0264 barred).
+- **Queue:** 0265 (waiting).
+- **On 0265:** blind-37 committed alone first; compare-37 and readers-36-37 sheet draft; 4 items only; BANK_STATUS 1 line. If both sure and agree with the record: validate+active (copy of 0258 without the take-out; old p2-1 already out). Then set p4 (with the p4 label rule of round 213), then the 6 alone (as 0217), each with fact lists and two blinds.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 217 (the top of state then)
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
 - **Head of `main` last reviewed:** `7a40338e` (0263 merge). Report 0263 read whole. **Sound.**
@@ -13,8 +29,6 @@
 - **On 0264:** blind-36 committed alone first; compare-36 sheet draft; 4 items only; BANK_STATUS 1 line. Then blind 37 + readers-36-37 (copy of 0257), then validate+active (copy of 0258 without the take-out; old p2-1 already out). Then set p4 (with the p4 label rule of round 213), then the 6 alone (as 0217), each with fact lists and two blinds.
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
-
-## Earlier rounds
 
 ### Round 216 (the top of state then)
 **Written:** Sat 19 Dec 2026, 13:30 IST, round 216.

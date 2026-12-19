@@ -2272,3 +2272,13 @@ One short entry for each round, newest last.
 - Ran on 7a40338e: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
 - Decided: nothing new.
 - Sent 0264 (blind session 36; copy of 0256, checked by diff). Queue: 0264.
+
+## Round 218 — Sat 19 Dec 2026, 13:43–13:50 IST
+
+- New: report 0264; merge `8099d51d`. Agent idle. No new owner entry (newest is 16).
+- **Merge reviewed: `8099d51d` (0264). Sound.** Blind answers committed alone first (`3a4b8e9e`); then compare-36 + BANK_STATUS 1 line. No code, test, package, made, protected or past_papers change; no secret.
+- Compare-36: 4 items, 4 agree, all sure. Read all 4 whys (whole file): sound.
+- 8-word check (`r218/ng.py`): 0.
+- Ran on 8099d51d: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0.
+- Decided: nothing new.
+- Sent 0265 (blind session 37 + readers 36-37; copy of 0257, checked by diff). Queue: 0265.
