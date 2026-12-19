@@ -1,0 +1,30 @@
+[
+  {
+    "item": "set 1, question 1",
+    "answer": "4",
+    "why": "Choice 1 has support: the text sets a two-mile ride by road against a nearby club cut off by a locked bridge over the rail yards. Choice 2 has support: players chose their clubs, yet the works team's men were scattered when it shut, and the writer calls the moving both lively and hard. Choice 3 has support: the writer says no map fixed the edges, only the shared rule book, cup and lending. Choice 4 finds none: nothing says the best Ring players went mainly to the big club; the text speaks of men swapped among the small clubs themselves.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 2",
+    "answer": "3",
+    "why": "Choice 1 is a mark: the writer calls movement between the small clubs hard as well as lively. Choice 2 is a mark: the second view is said to look outward. Choice 4 is a mark: the club's own books were sold to pay for the stand, the real work that view did. Choice 3 is the odd pair: crossing is what marks the outward Ring view, not the inward club view, so the relation is one of contrast, not a mark.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 3",
+    "answer": "1",
+    "why": "The contrast is that most histories look from the big club's boardroom and count gates, cups and stars, while the gathered minutes look away from it and count games, loans and debts, without a rosy gloss. Choice 1 only restates the first half of that contrast, so it does not weaken it. Choice 2 denies that most histories took that standpoint, undoing the first half. Choice 3 would make the records the big club's own view after all. Choice 4 would make them rosy and stripped of quarrels, against the writer's word that they show the rows and debts.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 4",
+    "answer": "4",
+    "why": "The closing lines list what the records show: a view wider than one ground (choice 2), player swapping among the small clubs long before, so not the big club's own business (choice 1), and the first league born in the pavilion of a small club in 1909 (choice 3). Choice 4 is never said; the shared rule book is given as the small clubs' own, and a start at the big ground would run against the whole point of unseating it.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
