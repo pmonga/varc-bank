@@ -2463,3 +2463,14 @@ One short entry for each round, newest last.
 - Ran on 3593b744 (logs `~/scratch-varc/r235`): types 0; tests 502; check-notes, check-made, check.ts, check-copy, lists --check 0.
 - Decided: nothing new.
 - Queue: 0282.
+
+## Round 236 — Sat 19 Dec 2026, 17:29–17:31 IST
+
+- New: report 0282; merge `a40aa633`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0283 (learning note of S-odd-sentence, draft; check-notes rule 4 takes five choices for that skill only, four for every other, tests first; mistakes from every second of the 48 first-way ids = 24).
+- **Merge reviewed: `3593b744..a40aa633` (0282). Sound.** Only the blind file (alone first, `9dd54f15`), compare.json, note status draft→validated, BANK_STATUS 1 line. No code, test, protected, package, past_papers or made change; no secret.
+- Blind 4 of 4 agree, all sure, equal to my own answers of round 235. compare.json by code: 52 old rows unchanged, 4 added, totals 56/56/0/0.
+- Ran on a40aa633 (logs `~/scratch-varc/r236`): types 0; tests 502; check-notes, check-made, check.ts, check-copy, lists --check 0.
+- S-order-sentences validated; 14 notes validated.
+- Decided: nothing new (0283 uses the 16:47 decision).
+- Queue: 0283.

@@ -8,6 +8,10 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 17:31 IST. The learning note of `S-order-sentences` is validated (0282). Sound.** All checks pass (502 tests) on `main` `a40aa633`.
+  - A fresh session answered its 4 items blind: 4 of 4 agree, all sure, and the same as my own answers. Fourteen notes' items compared: 56 of 56 agree.
+  - **Sent:** 0283, the last learning note, `S-odd-sentence`: five choices an item, as decided at 16:47, with the notes' check changed for that skill only, tests first. Then its blind reading. After it, every skill has a note.
+
 - **19 Dec 2026, 17:24 IST. The learning note of `S-order-sentences` is written, draft (0281). Sound.** All checks pass (502 tests) on `main` `3593b744`.
   - Three examples and a try, on made-up subjects: which sentence opens; the order after a given opener; then twice, the whole order of five. The grade climbs. I answered all four myself first: 4 of 4 agree, and each set has one order only.
   - Four usual mistakes, from 32 of the 63 past questions that use this skill (chosen by my rule). Counts checked by code.

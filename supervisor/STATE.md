@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 17:31 IST, round 236.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `a40aa633` (0282 merge). Report 0282 read whole. **Sound.**
+  - Diff `3593b744..a40aa633`: only the blind file (alone first, `9dd54f15`), compare.json, note status draft→validated, BANK_STATUS 1 line. No code, test, protected, package, past_papers or made change; no secret.
+  - Blind 4/4 agree, sure; equal to my own answers of round 235. compare.json by code: 52 old rows unchanged, 4 added, totals 56/56/0/0.
+  - Ran (logs `~/scratch-varc/r236`): types 0; tests 502; check-notes, check-made, check.ts, check-copy, lists --check 0.
+- **S-order-sentences validated.** 14 notes validated. Left: S-odd-sentence.
+- **Sent this round:** 0283, learning note of S-odd-sentence (draft) + check-notes rule 4: five choices for S-odd-sentence only, four for every other skill; tests first (a) five passes, (b) four fails for odd, (c) five fails for others. Items: ex1 other point of the subject; ex2 shares a key word; ex3 + try CAT grade (shift of focus/time/scale/speaker, or not needed); close wrong choice of ex3 = a sentence that looks like the stray but another needs it. One-odd-only test: take out each in turn. Mistakes: 48 first-way ids (all odd-one-out), every second = 24 (`~/scratch-varc/r234/mk.py S-odd-sentence`; STATE earlier said 47, the code says 48).
+- **Queue:** 0283 (waiting).
+- **On 0283:** diff only check-notes.ts (rule 4 + one constant + head comment), tests/check-notes.test.ts (3+ added, none removed; failing tests committed first), the new note, BANK_STATUS 1 line. Read the check change whole. Read the note whole; answer every item myself first; take out each sentence in turn: one odd only; each wrong choice's tie-in true; faults fit, not stretched (four wrong per item: watch for forced faults); mistake counts by code (24 ids); 8-word check vs past_papers/read, made/, other notes (copy `~/scratch-varc/r233/ng.py`). Then its blind reading (copy of 0282, rule 4 steps for the odd-one item; 15 notes, 56 items before), then validated.
+- **Next after S-odd-sentence:** all 15 skills have a note. Agent's 0279 point: ex3/try framing ("which two side by side") may want a look. Then back by year (2023), making for assumption first (entry 15 order).
+- **CAT 2024 is done** (4 parents of slot 3 on the person list wait). CAT 2025 done earlier. Entry 13/16 items done (log line 2219). Fable trial waits on the planning chat.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed this round; still watched.
+
+## Earlier rounds
+
+### Round 235 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 17:24 IST, round 235.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -17,7 +37,6 @@
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed this round; still watched.
 
-## Earlier rounds
 
 ### Round 234 (the top of state then)
 
