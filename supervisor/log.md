@@ -2550,3 +2550,13 @@ One short entry for each round, newest last.
 - Ran on 9c52f5e6 (logs `~/scratch-varc/r243`): types 0; tests 510; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 54/0/1.
 - Decided: nothing new.
 - Queue: 0290.
+
+## Round 244 — Sat 19 Dec 2026, 19:09–19:10 IST
+
+- New: report 0290; merge `03a86647`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0291 (set `made-2023-s1-p1-1` validated and made active; copy of 0271).
+- **Merge reviewed: `9c52f5e6..03a86647` (0290). Sound.** Only blind-43.json (committed alone first), compare-43.json, readers-42-43.json, BANK_STATUS 1 line (no answer). No code, test, made, protected, package or past_papers change; no secret.
+- Blind 43: 4 of 4 sure, equal to my own answers; readers-42-43 all agree and sure on 4 of 4. 8-word check (`r244/ng.py`): 0 in each of 3 files.
+- Ran on 03a86647 (logs `~/scratch-varc/r244`): types 0; tests 510; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 54/0/1.
+- Decided: nothing new.
+- Queue: 0291.

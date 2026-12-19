@@ -1,5 +1,25 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 19:10 IST, round 244.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `03a86647` (0290 merge). Report 0290 read whole. **Sound.**
+  - Diff `9c52f5e6..03a86647`: only `checks/made/blind-43.json` (commit 8f45c1c4, alone and first), `compare-43.json`, `readers-42-43.json`, BANK_STATUS 1 line (no answer). No code, test, made, protected, package or past_papers change; no secret.
+  - Blind 43: 4 of 4 sure, equal to my answers (round 241). readers-42-43: all_agree and all_sure true on all 4 (read by code).
+  - 8-word check (`~/scratch-varc/r244/ng.py`: past_papers/read + made/) on the 3 files: 0, 0, 0.
+  - Ran (logs `~/scratch-varc/r244`): types 0; tests 510; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 54/0/1.
+- **Sent this round:** 0291: set `made-2023-s1-p1-1` validated and made active (copy of 0271, ids and counts changed).
+- **Queue:** 0291 (waiting).
+- **On 0291:** diff only the set's passage.json + 4 metadata.json + BANK_STATUS 1 line; review entries name blinds 42,43; made-active after: 55/0/0. Then next: set p2 of 2023 slot 1 (brief first, as 0286, then set as 0287).
+- **Next after p1:** sets p2, p3 (p3's q16 not sure: parent_doubt; made unit must not be close the same way); then the 5 alone in one note (as 0272), fact lists, two blind readings, active.
+- **Assumption (under three live):** no assumption parent in 2023 (all 3 in the bank: 2017-s2-q26, 2025-s1-q23, 2025-s3-q12). Go on by year; 2017-s2-q26 can be made out of turn if the planning chat wants.
+- **CAT 2024 is done** (4 parents of slot 3 on the person list wait). CAT 2025 done earlier. Fable trial waits on the planning chat.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed this round; still watched.
+
+## Earlier rounds
+
+### Round 243 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 19:03 IST, round 243.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -15,8 +35,6 @@
 - **Assumption (under three live):** no assumption parent in 2023 (all 3 in the bank: 2017-s2-q26, 2025-s1-q23, 2025-s3-q12). Go on by year; 2017-s2-q26 can be made out of turn if the planning chat wants.
 - **CAT 2024 is done** (4 parents of slot 3 on the person list wait). CAT 2025 done earlier. Fable trial waits on the planning chat.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed this round; still watched.
-
-## Earlier rounds
 
 ### Round 242 (the top of state then)
 
