@@ -1,0 +1,58 @@
+[
+  {
+    "item": "set 1, question 1",
+    "answer": "1",
+    "why": "The essay opens by naming two doubts, spends the first three paragraphs meeting the first (the definition, the word barrier that lifts, the new results) and the last paragraph meeting the second; so its aim from start to end is to reply to both. (2) is wrong because the essay leans on the Verrow wording rather than defending anyone against it. (3) is the reverse of the essay's case, which counts the bath as cooking. (4) is only the work of the first paragraph, a part taken for the whole.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 2",
+    "answer": "2",
+    "why": "The second paragraph ends by saying that once the bath's working is grasped the strangeness goes, and with it the suspicion that its food is not cooked: the word gap feeds the first doubt and lasts only until understanding comes. (1) is wrong because the paragraph itself ties the gap to that first doubt. (3) brings in a claim that true cooking must be hard to follow, which the essay never makes, and the essay settles nothing in the doubters' favour. (4) says the doubt can never lift, against the essay's word that the barrier is not permanent.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 3",
+    "answer": "2",
+    "why": "The definition is set against the warm idea of a meal as affection (so (1) is one of its jobs), it moves whoever accepts it partway towards the bath (so (3) is one), and on it a dish holds only a change, not feeling (so (4) is one). Nothing in the first paragraph uses it to sort skilled cooks from weak ones; it says what cooking is, not how well it is done, so (2) is the one it does not do.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 4",
+    "answer": "3",
+    "why": "The sense rests on the words around it: the careful cooks do not copy the stove, and the results listed are ones the stove seldom or never gives, owing nothing to copying it; so the phrase marks them as one of a kind. (1) generic is the opposite of that. (2) soulless clashes with the praise the author gives these cooks for seeking such results. (4) indescribable fails because the essay goes straight on to describe the beef, the egg and the textures plainly.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 2, question 1",
+    "answer": "3",
+    "why": "The keystone school works from the top down: one first rule, and every narrower rule deduced from it. Its contrary works from the bottom up with no rule over the cases, which is (3), comparing each instrument with remembered ones; wanting like cases treated alike is a call for consistency, not deduction. (1), (2) and (4) each wear a name that sounds unlike the school (open door, custom, the ear), but each still derives its rulings from one master or founding rule, so each is close kin to the school, not its contrary.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 2, question 2",
+    "answer": "1",
+    "why": "(1) follows the essay in order: the book's appeal against the doubt that it grasps what it grades, the loss of depth when judgement is turned into rules, the book's worth when given premises, and the map likeness of rival traditions that keep diverging yet share one structure. (2) says careful rules keep the depth, which the third paragraph denies, and predicts the traditions will merge, against the essay's word that they go on diverging. (3) treats the book's likeness to a master as grounds for trust, when the essay calls that likeness a danger. (4) says formal grading has no worth at all, while the essay says the book is not useless and could follow any one tradition.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 2, question 3",
+    "answer": "2",
+    "why": "The book can only reason from premises it is handed and cannot supply them; the essay leaves the choice of tradition to knowledge of who plays an instrument and where. For the map likeness to help in actual grading, there must be some sound way of matching each kind of instrument to its tradition's premises before the book starts, which is (2). (1) is stronger than needed: a fiddle sharing features with two kinds could still be assigned one. (3) and (4) both deny the lasting rivalry of traditions that the likeness rests on.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 2, question 4",
+    "answer": "2",
+    "why": "(2) is the one without ground: the essay says the rival accounts will keep diverging and that the right account depends on who will play the fiddle and where, so it expects neither a merger nor an end to asking about player and place. (1) restates the map comparison of the last paragraph. (3) follows the second paragraph on the clerk who has the numbers but not the hearing. (4) matches the first paragraph's praise of the book's steadiness and fairness and the second paragraph's doubt about its grasp.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
