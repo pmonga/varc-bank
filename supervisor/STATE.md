@@ -1,5 +1,26 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 18:11 IST, round 239.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `8649f334` (0285 merge). Report 0285 read whole. **Sound.**
+  - Diff `68486620..8649f334`: only 7 briefs (2023-s1-p2, p3, q06, q08, q17, q18, q23) + BANK_STATUS 1 line. No code, test, protected, package, past_papers or made-unit change; no secret.
+  - My 5-word check (`~/scratch-varc/r239/ng6.py N <dir> files`; parent question text in `r239/qt/`): 0 vs parents' text. Ran: types 0; tests 507; check-made (61 briefs), check-notes, check.ts, check-copy, lists --check 0.
+  - Not sure parents (my STATE had said all sure; elig.py does not read sure): q16 (in p3, parent_doubt), q17 and q18 (parent_close). Key agrees on q16, q17.
+  - Place/odd briefs carry fault words, not exact K labels (code and RULES ask exact only for reading/summary). Accepted.
+- **Sent this round:** 0286: check-made name test passes over known field names (BRIEF_P/Q/ALONE + parent_close, parent_doubt, pointer_joins, parent_choice, trap, fault); five/eight-word tests unchanged; tests first (a) name-in-field-name passes, (b) in value fails, (c) in unknown key fails. Then the p1 brief (from agent's scratch-0285 or afresh). Decided, owner's to overrule (for-owner 18:10).
+- **Queue:** 0286 (waiting).
+- **On 0286:** diff only check-made.ts (name test + one constant + head comment line), its test file (3 added, failing commit first), made/briefs/2023-s1-p1.json, BANK_STATUS 1 line. Read the mend whole: not loosened (values and unknown keys still read). Read the p1 brief whole; 5-word check vs p1 parent (`r239/ng6.py 5 passages/2023-slot1` and `r239/qt`); 62 briefs.
+- **Next after 0286:** make the 3 sets, one a note (as 0260/0267): p1, p2, p3, each with fact list and two blind readings; p3's q16 is not sure (parent_doubt): made unit must not be close the same way. Then the 5 alone in one note (as 0272), fact lists, two blind readings, active.
+- **Assumption (under three live):** no assumption parent in 2023 (all 3 in the bank: 2017-s2-q26, 2025-s1-q23, 2025-s3-q12). Go on by year; 2017-s2-q26 can be made out of turn if the planning chat wants.
+- **Agent's 0279 point** (ex3/try framing): left as is.
+- **CAT 2024 is done** (4 parents of slot 3 on the person list wait). CAT 2025 done earlier. Fable trial waits on the planning chat.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed this round; still watched.
+
+## Earlier rounds
+
+### Round 238 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 17:56 IST, round 238.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -16,8 +37,6 @@
 - **CAT 2024 is done** (4 parents of slot 3 on the person list wait). CAT 2025 done earlier. Entry 13/16 items done (log line 2219). Fable trial waits on the planning chat.
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed this round; still watched.
-
-## Earlier rounds
 
 ### Round 237 (the top of state then)
 

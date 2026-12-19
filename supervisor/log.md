@@ -2496,3 +2496,15 @@ One short entry for each round, newest last.
 - Sent: 0285 (briefs of 2023 slot 1, 8 briefs, shape of 0259; fault labels exact, by code).
 - Decided: nothing new.
 - Queue: 0285.
+
+## Round 239 — Sat 19 Dec 2026, 18:05–18:11 IST
+
+- New: report 0285; merge `8649f334`. Agent idle. No new owner entry (newest is 16).
+- **Merge reviewed: `68486620..8649f334` (0285). Sound.** Only 7 new briefs (p2, p3; q06, q08, q17, q18, q23) + BANK_STATUS 1 line. No code, test, protected, package, past_papers or made-unit change; no secret.
+- My 5-word check (`r239/ng6.py`) vs the 2023-slot1 passages' text and the questions' direction/text/choices/sentences: 0 in each brief (one 5-gram matched our own reading.json, our words). Read p2 and q18 field by field: moves not cast; q18 joins by sense/pointer, pointer_joins 1, parent_close fits.
+- Ran on 8649f334 (logs `~/scratch-varc/r239`): types 0; tests 507; check-made (61 briefs), check-notes, check.ts, check-copy, lists --check 0.
+- My slip: STATE said all 17 parents sure; q16, q17, q18 were "not sure" (key agrees on q16, q17). elig.py did not read sure. The briefs carry parent_doubt/parent_close.
+- Place/odd briefs (q08, q18, q23) use fault words, not K-choice-faults labels, as code and RULES ask only for reading/summary; as 2024-s3-q19/q06. Accepted.
+- p1 held: check-made name test reads keys (`strings()` pushes keys); `kind_of_writing` hits a word p1 writes only capitalised. **Decided, the owner's to overrule:** the name test passes over known field names only; five/eight-word tests unchanged. In for-owner.
+- Sent: 0286 (name-test mend, tests first (a)(b)(c); then the p1 brief).
+- Queue: 0286.

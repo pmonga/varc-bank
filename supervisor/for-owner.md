@@ -8,6 +8,13 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 18:10 IST. Seven of the eight briefs of CAT 2023 slot 1 are in (0285). Sound.** All checks pass (507 tests) on `main` `8649f334`.
+  - Two reading sets and five questions that stand alone. No run of 5 words from the parent's passage or question in any of them, by my code.
+  - Three parents were solved "not sure" (q16, q17, q18); I had counted them sure. The briefs say so, as the rules ask. My slip.
+  - The eighth brief (set p1) could not pass the name check: the check read the brief's own field names, and one of them holds a word the parent writes only in a title.
+  - **Decided for you (overrule if you wish):** the name check passes over the field names the check itself asks for. Every word the maker writes is still read. Tests first.
+  - **Sent:** 0286, that mend and the p1 brief. Then the three sets are made, one a note.
+
 - **19 Dec 2026, 17:57 IST. Every skill now has a validated learning note: 15 of 15 (0284). Sound.** All checks pass (507 tests) on `main` `68486620`.
   - A fresh session answered the `S-odd-sentence` note blind: 4 of 4 agree, all sure, the same as my own answers. All notes: 60 of 60 items agree.
   - **Next, by your order: back by year.** CAT 2023 slot 1 gives 3 reading sets and 5 questions that stand alone; 4 of its questions wait on the list for a person.
