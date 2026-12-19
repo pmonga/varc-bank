@@ -1976,3 +1976,12 @@ One short entry for each round, newest last.
 - Ran on bcd8fb7d: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 files (46/0/1 set).
 - Decided: nothing.
 - Queue: 0232.
+
+## Round 186 — Sat 19 Dec 2026, 07:43–07:47 IST
+
+- New: report 0232; merge `603929eb`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0233 (the Fable trial, entry 15: trial sets of briefs 2025-s1-p3 and 2025-s3-p2, made by fresh sub-agents on model `fable`, kept in `trial/fable/`, ids `-91`; blind pairs, key by code; makers' time and tokens).
+- **Merge reviewed: `603929eb` (0232). Sound.** p3-3 set active (5 files), old p3-2 set out (17 files), BANK_STATUS 1 line. No code, test, package, protected or past_papers change; no secret.
+- Ran on 603929eb: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 files (46/0/0).
+- Decided, the owner's to overrule: the two trial passages are 2025-s1-p3 (newest brief, moves only) and 2025-s3-p2 (the hard abstract set the planning chat praised); the trial sets checked by the bank's own check on a copy of the repo, not in `made/`.
+- Queue: 0233.

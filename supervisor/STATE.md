@@ -1,5 +1,21 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 07:47 IST, round 186.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `603929eb` (0232 merge). Report 0232 read whole. **Sound.**
+  - Diff `bcd8fb7d..603929eb`: p3-3 passage.json + 4 metadata.json (status active, version 3, review lines by supervisor 0232 and owner 0143); old p3-2 set out (17 files); BANK_STATUS 1 line. No code, test, package, protected or past_papers change; no secret.
+  - Ran (main 603929eb): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46 active, 0 validated, 0 draft).
+- **Sent this round:** 0233, the Fable trial (entry 15): two trial sets made by fresh Agent-tool sub-agents on model `fable`, from briefs 2025-s1-p3 and 2025-s3-p2, ids `-91`, kept in `trial/fable/made/` (never `made/`); each checked by check-made --root on a scratch root built from `git archive main`; prompts committed; blind pairs A/B by `crypto.randomInt`, `key.json`; `makers.json` with minutes and tokens.
+- **Queue:** 0233 (waiting).
+- **On 0233:** only `trial/fable/` + BANK_STATUS 1 line; no `made/` change; 46 active still; each set 17 files; prompts carry no live-set or past text; pairs hold no answers/ids; key by code; check-copy over `trial/`? (report says). If the agent cannot start a Fable sub-agent: it stops; then ask the planning chat how the trial should start.
+- **Next trial notes, one at a time:** fact lists of the two trial sets (as 0229, on a scratch root, facts written into `trial/fable/`); blind A and B of the trial sheet (made-blind --draft --root on a scratch root holding only the 2 trial sets as draft: 8 items), compares and readers copied into `trial/fable/checks/`; then for-owner: the pairs ready for the planning chat. Then: the other live sets with a one-for-one cast (2025 s2 p1, s2 p4, s3 p3): loosen brief, remake; CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+### Round 185 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 07:33 IST, round 185.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -12,8 +28,6 @@
 - **On 0232:** only p3-3 passage.json + 4 metadata.json changed (status/version/updated/review, owner entry by made-active); old passage dir + 4 question dirs removed; BANK_STATUS 1 line. Expected 46 active, 0 validated, 0 draft. made-blind --draft 0 items.
 - **Next notes, one at a time, each on reading the last report:** the Fable trial (entry 15); the other live sets with a one-for-one cast (2025 s2 p1, s2 p4, s3 p3): loosen brief, remake; then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
-
-## Earlier rounds
 
 ### Round 184 (the top of state then)
 

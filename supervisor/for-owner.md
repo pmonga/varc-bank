@@ -8,6 +8,11 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 07:47 IST. The Fable trial is sent (0233).** All checks pass (500 tests) on `main` `603929eb`. 46 made units live; none waiting.
+  - The remade set of 2025 slot 1 passage 3 is live (both blind readings agree, both sure); its old set is taken out.
+  - **Decided for you (overrule if you wish):** the two passages are 2025 slot 1 passage 3 (its brief is the newest, moves only) and 2025 slot 3 passage 2 (the hard set on comparing two fields).
+  - Each Fable set is made by a fresh session that never sees our live set, kept in `trial/fable/`, never live. Its fact list and two blind readings follow, one note at a time. Then the two pairs (A and B, key by code) come to you.
+
 - **19 Dec 2026, 03:40 IST. Entry 15 taken in: the pace is set.** All checks pass (500 tests) on `main` `7baa312d`.
   - The first blind reading of the 16 new draft items: 16 of 16 agree with the makers, none unsure. The second (0225) is running; that is the last reading these get.
   - From now: one note waiting at a time, the next sent no sooner than 15 minutes after a report. I took back one queued note (0226, unstarted) to keep to this; it goes again after 0225.
