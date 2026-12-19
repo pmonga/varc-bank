@@ -2140,3 +2140,12 @@ One short entry for each round, newest last.
 - Ran on 7dfd375a: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
 - Decided: nothing.
 - Queue: 0250.
+
+## Round 204 — Sat 19 Dec 2026, 11:04–11:06 IST
+
+- New: report 0250; merge `dbafaa23`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0251 (set p4-2 validated and active; old set p4-1 taken out; copy of 0242).
+- **Merge reviewed: `dbafaa23` (0250). Sound.** Only blind-33, compare-33, readers-32-33 + BANK_STATUS 1 line; blind commit alone first. Readers 32-33: 4 all agree with the record and sure, by my code. No made, code, test, package, protected or past_papers change; no secret. 8-word check by my code: 0.
+- Ran on dbafaa23: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
+- Decided: nothing new.
+- Queue: 0251.

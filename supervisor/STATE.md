@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 11:06 IST, round 204.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `dbafaa23` (0250 merge). Report 0250 read whole. **Sound.**
+  - Diff `7dfd375a..dbafaa23`: only blind-33, compare-33, readers-32-33 + BANK_STATUS 1 line; blind commit `d03de454` alone first. No code, test, package, protected, made or past_papers change; no secret.
+  - readers-32-33 read by code: q18-2, q19-2, q20-3, q21-2 all agree with the record and both sure. 8-word check (`r204/ng.py`, copy of r203's): 0 in all three files.
+  - Ran (main dbafaa23): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/1).
+- **Sent this round:** 0251, set p4-2 (passage + q18-2, q19-2, q20-3, q21-2) validated and active; old p4-1 + q18-1..q21-1 taken out (17 files, active now). Copy of 0242 with names changed; stop if 0250 not on main or readers-32-33 not all agree and sure.
+- **Queue:** 0251 (waiting).
+- **On 0251:** only the 5 units' passage.json/metadata.json (+ what made-active writes), the 17 old files removed by `git rm`, BANK_STATUS 1 line. After: 46 active, 0 validated, 0 draft. No text, answer, checks/ or code change.
+- **Next, one note at a time:** the same cycle for s3 p3 (loosen brief first). Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 203 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 10:59 IST, round 203.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
