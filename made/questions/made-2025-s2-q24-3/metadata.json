@@ -11,18 +11,24 @@
   },
   "made": "written by AI",
   "note": "0214",
-  "status": "draft",
+  "status": "validated",
   "review": [
     {
       "by": "agent",
       "note": "0214",
       "what": "made afresh from the brief alone, blind to the parent, on a new subject; no join on a pointing word alone; every pointing word has one home",
       "on": "2026-12-18"
+    },
+    {
+      "by": "supervisor",
+      "note": "0227",
+      "what": "validated: fact list holds no doubted claim; blinds 24,25 agree and sure; the supervisor's read",
+      "on": "2026-12-19"
     }
   ],
-  "version": 1,
+  "version": 2,
   "created": "2026-12-18",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "facts": {
     "checked_by": "fresh session",
     "note": "0218",
