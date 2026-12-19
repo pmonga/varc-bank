@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 10:34 IST. The new reading set of 2025 slot 2 passage 4: second blind reading done (0247). Sound.** All checks pass (500 tests) on `main` `15f254ca`.
+  - Both readers agree with the maker on all 4 questions. On 3 of them both are sure.
+  - On question 3 (2025 slot 2, made q20-2) both are unsure, for the same reason: its stem points to "the example in the last paragraph", and that paragraph adds one more point after the example, which a wrong choice repeats. I had the same doubt.
+  - **Decided for you (overrule if you wish):** that one question is made again with its stem naming the example by what it holds (four kinds of rider at the morning rush). The choices, the passage and the other three questions stay as they are. Then two blind readings, and the set goes live in place of the old one.
+  - **Sent:** 0248, that remake.
+
 - **19 Dec 2026, 10:20 IST. The new reading set of 2025 slot 2 passage 4 has its fact list (0245). Sound.** All checks pass (500 tests) on `main` `f34a3601`.
   - 22 claims about the real world, all true; none cut. The text says its tower is made up.
   - **Decided for you (overrule if you wish):** a made question's number of steps follows its parent's, as the check counts it; a brief's step lines only guide the moves. The agent asked (0244); nothing changes in the code.

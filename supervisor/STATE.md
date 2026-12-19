@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 10:34 IST, round 201.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `15f254ca` (0247 merge). Report 0247 read whole. **Sound.**
+  - Diff `d9f709d7..15f254ca`: only blind-31, compare-31, readers-30-31 + BANK_STATUS 1 line; blind commit `21360103` alone first. No code, test, package, protected, made or past_papers change; no secret.
+  - readers-30-31 (read whole): q18-2, q19-2, q21-2 all agree and both sure; q20-2 all agree, both not sure, same doubt (the "Moreover" sentence counted in the example or not). 8-word check (`r200/ng.py`): 0 in all three files.
+  - Ran (main 15f254ca): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/1).
+- **Agent's question (0247): a ruling on q20-2.** Decided, the owner's to overrule: made again as q20-3; the stem names the example by its four riders in place of "the example in the last paragraph"; choices word for word (choice-1 trap stays as the brief has it); passage and other three questions unchanged; passage lists q20-3, version +1. Precedent 0215.
+- **Sent this round:** 0248 (that remake; stop if 0247 not on main; live p4-1 + q18-1..q21-1 barred).
+- **Queue:** 0248 (waiting).
+- **On 0248:** only q20-2 out (own commit), q20-3 in, p4-2 passage.json `questions`/version/updated, BANK_STATUS 1 line. By my code: passage text and the 4 choices' words unchanged, stem differs only in the example's words; traps' parent_choice/fault unchanged; step count 4. Read q20-3 myself, answer first. made-active --dry 46/0/1.
+- **Next, one note at a time:** 0249 blind 32 of the draft sheet (as 0246; the whole set is on the sheet), 0250 blind 33 + readers-32-33 (as 0247). No new fact list needed (passage text unchanged; stem holds no claim) unless 0248 says otherwise. If both sure and agree on all 4: validate p4-2 + q18-2, q19-2, q20-3, q21-2, take out p4-1 (as 0242). If readers part on q20-3 or are not sure again: entry 15 (made again once; if again, dropped and its parent waits). Then the same cycle for s3 p3 (loosen brief first). Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 200 (the top of state then)
 **Written:** Sat 19 Dec 2026, 10:35 IST, round 200.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -15,7 +33,6 @@
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
 
-## Earlier rounds
 
 ### Round 199 (the top of state then)
 

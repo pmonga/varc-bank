@@ -2113,3 +2113,12 @@ One short entry for each round, newest last.
 - Ran on d9f709d7: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
 - My read of q20-2: the doubt is real (choice 1 restates a sentence inside the example's paragraph). It cannot validate; made again after 0247, by the round-105 rule. Nothing new decided.
 - Queue: 0247.
+
+## Round 201 — Sat 19 Dec 2026, 10:33–10:34 IST
+
+- New: report 0247; merge `15f254ca`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0248 (q20-2 made again as q20-3; the stem names the example by its four riders; choices, passage and other questions unchanged; as 0215).
+- **Merge reviewed: `15f254ca` (0247). Sound.** Only blind-31, compare-31, readers-30-31 + BANK_STATUS 1 line; blind commit alone first. Readers 30-31: 3 all agree and sure; q20-2 agree, both not sure (same doubt). No made, code, test, package, protected or past_papers change; no secret. 8-word check by my code: 0.
+- Ran on 15f254ca: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
+- Decided, the owner's to overrule: q20-2 made again with its stem naming the example (answer to the agent's question in 0247).
+- Queue: 0248.
