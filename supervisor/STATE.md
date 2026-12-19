@@ -1,5 +1,22 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 07:26 IST, round 184.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `ad398c3c` (0230 merge). Report 0230 read whole. **Sound.**
+  - Diff `cbc1fa4b..ad398c3c`: only blind-26.json, compare-26.json, BANK_STATUS 1 line. Blind commit `4948a7b8` alone first. No code, test, package, made, protected or past_papers change; no secret.
+  - Compare: 4 items, 4 agree, all sure (agrees with my own solve of round 182).
+  - Ran (main ad398c3c): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46 active, 0 validated, 1 draft set).
+- **Sent this round:** 0231 (blind 27 + readers-26-27, 4 items, set `made-2025-s1-p3-3`; copy of 0225 with ids changed; live p3-2 barred). Last reading of this set.
+- **Queue:** 0231 (waiting).
+- **On 0231:** only blind-27.json, compare-27.json, readers-26-27.json, BANK_STATUS 1 line; blind commit alone first; sheet 4 items.
+- **Next notes, one at a time, each on reading the last report:** validate + active p3-3 set and take out old `made-2025-s1-p3-2` (as 0227; if the two readers part: made again once, then dropped). Then the Fable trial (entry 15); the other live sets with a one-for-one cast (2025 s2 p1, s2 p4, s3 p3): loosen brief, remake; then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
+
+## Earlier rounds
+
+### Round 183 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 07:13 IST, round 183.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -12,8 +29,6 @@
 - **On 0230:** only blind-26.json, compare-26.json, BANK_STATUS 1 line; blind answers committed alone first; sheet 4 items.
 - **Next notes, one at a time, each on reading the last report:** blind 27 + readers-26-27 (copy of 0225, 4 items, ids changed); then validate + active p3-3 set and take out old `made-2025-s1-p3-2` (as 0227; if the two readers part: made again once, then dropped). Then the Fable trial (entry 15); the other live sets with a one-for-one cast (2025 s2 p1, s2 p4, s3 p3): loosen brief, remake; then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only.
-
-## Earlier rounds
 
 ### Round 182 (the top of state then)
 
