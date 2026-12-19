@@ -2540,3 +2540,13 @@ One short entry for each round, newest last.
 - Sent: 0289 (blind session 42 of the set; copy of 0269).
 - Decided: nothing new.
 - Queue: 0289.
+
+## Round 243 — Sat 19 Dec 2026, 19:01–19:03 IST
+
+- New: report 0289; merge `9c52f5e6`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0290 (blind session 43 + readers-42-43; copy of 0270).
+- **Merge reviewed: `fe9d0d26..9c52f5e6` (0289). Sound.** Only blind-42.json (committed alone first), compare-42.json, BANK_STATUS 1 line (no answer, appended without printing). No code, test, made, protected, package or past_papers change; no secret.
+- Blind 42: 4 of 4 agree, all sure; equal to my own answers. 8-word check (`r243/ng.py`, past papers + made/): 0.
+- Ran on 9c52f5e6 (logs `~/scratch-varc/r243`): types 0; tests 510; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 54/0/1.
+- Decided: nothing new.
+- Queue: 0290.
