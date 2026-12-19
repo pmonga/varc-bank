@@ -1,0 +1,30 @@
+[
+  {
+    "item": "set 1, question 1",
+    "answer": "4",
+    "why": "The essay opens by naming two complaints about the chair and then spends its paragraphs meeting them in turn: the cool definition, the vocabulary barrier and the new pleasures meet the first, and the last paragraph meets the second. Choice 1 is too narrow: the contrast of the warm picture with the council's wording is only one step inside the reply to the first complaint. Choice 2 is false: the writer never sides with the masseurs against the council; the council's wording is used in the chair's favour. Choice 3 reverses the stance: the writer argues the chair's work falls within massage, not apart from it.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 2",
+    "answer": "2",
+    "why": "The second paragraph calls the vocabulary the one barrier left for doubters who already grant the definition, and ends by saying that once the methods are grasped it falls and takes much of the first complaint with it; so it belongs to the first complaint and is passing. Choice 1 invents a test (the guest following how it is given) and a link to the second complaint that the text never makes. Choice 3 contradicts the paragraph, which says the barrier falls, not that it lasts. Choice 4 is wrong because the paragraph itself ties its fall to the first complaint.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 3",
+    "answer": "4",
+    "why": "The definition leaves out care and whose hands work (choice 1 is done), lets the rollers count as massage (choice 2 is done), and is offered as the cooler reading set against the sentimental warmth picture (choice 3 is done). Nowhere is it used to rank one massage above another; it only says what counts as massage, with no measure of quality, so choice 4 is the one way it does not serve.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 4",
+    "answer": "1",
+    "why": "The word rests on its setting: the pleasures are said to be what only the chair can do, things no masseur with two hands could give, and set against being poor copies of the hand; so they cannot be copied, which is to say one of a kind. Choice 2 fails because the paragraph describes them plainly and exactly (the unbroken spinal pass, the steady kneading, the neck-to-heel wave). Choice 3 is the reverse: they are contrasted with copies. Choice 4 brings in a coldness the paragraph does not hold; these pleasures are prized.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
