@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 12:18 IST, round 211.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `b724ec61` (0257 merge). Report 0257 read whole. **Sound.**
+  - Diff `8b68d5c7..b724ec61`: only `checks/made/blind-35.json` (own commit `f59716c6`, first), `compare-35.json`, `readers-34-35.json`, BANK_STATUS 1 line (counts only). No code, test, package, protected, made or past_papers change; no secret; no answer in BANK_STATUS or commits.
+  - readers-34-35 by code: 4 items, all_agree and all_sure true on q17-2, q18-2, q19-2, q20-3; part 0, not sure 0.
+  - 8-word check (`r211/ng.py`, blind-35, compare-35, readers-34-35 vs the set's 17 files and all of `past_papers/read/`): 0, 0, 0.
+  - Ran (main b724ec61): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/1).
+- **Sent this round:** 0258, set `made-2025-s3-p3-2` validated and made active; old set p3-1 (passage + q17-1..q20-1, 17 files, checked) taken out. Copy of 0251, checked by diff: only set, ids, history notes, readers file, blinds, note number, branch and scratch differ.
+- **Queue:** 0258 (waiting).
+- **On 0258:** 4 commits (validated 5 files; made-active 5 files; take-out 17 files; BANK_STATUS 1 line); review entry note "0258", blinds 34,35; after: 46 active, 0 validated, 0 draft; made-blind --draft 0 items; old units still named only in earlier checks/ and BANK_STATUS lines.
+- **Next, one note at a time (entry 16 order):** after 0258, the remake of the 2025 slot 1 passage; the trial on the other model (`claude-fable-5-2`, entry 15); other live sets whose cast stands one for one with the parent's; then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes. Check against round 93 findings before choosing.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 210 (the top of state then)
 **Written:** Sat 19 Dec 2026, 12:11 IST, round 210.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
