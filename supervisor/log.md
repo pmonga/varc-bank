@@ -2337,3 +2337,14 @@ One short entry for each round, newest last.
 - Ran on 998ac4c3: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (47/0/1).
 - Decided: nothing new.
 - Queue: 0270.
+
+## Round 224 — Sat 19 Dec 2026, 14:46–14:48 IST
+
+- New: report 0270; merge `f32c1b6b`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0271 (set `made-2024-s3-p4-1` validated by rule and made active; copy of 0266, checked by diff; no older set of this parent; expected 48/0/0).
+- **Merge reviewed: `f32c1b6b` (0270). Sound.** Only blind-39 (commit `4a2fbc54`, alone, first), compare-39, readers-38-39, BANK_STATUS 1 line (counts only). No code, test, package, made, protected or past_papers change; no secret.
+- Blind-39: 4 of 4 agree with the record, all sure. Read all 4 whys: each wrong choice ruled out by its fault; sound. Readers-38-39 by code: 4 of 4 all agree and all sure.
+- 8-word check (`r224/ng.py`, the 3 new files vs `past_papers/read/`): 0.
+- Ran on f32c1b6b: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (47/0/1).
+- Decided: nothing new.
+- Queue: 0271.
