@@ -2250,3 +2250,15 @@ One short entry for each round, newest last.
 - Ran on 43548e37: types 0; tests 500; check-made 0 (lists s3-p2-1 to make again), check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0.
 - Decided: nothing new (round 159's rule: one doubted wrong choice → that choice alone rewritten).
 - Sent 0262 (set made again as `made-2024-s3-p2-2`; copy of 0205). Queue: 0262.
+
+## Round 216 — Sat 19 Dec 2026, 13:24–13:30 IST
+
+- New: report 0262; merge `892fc72d`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0263 (fact list of set `made-2024-s3-p2-2`; copy of 0261, checked by diff: only set, ids, note numbers, branch, scratch differ, plus a bar on the old set and its list in git history).
+- **Merge reviewed: `892fc72d` (0262). Sound.** Old set out, new set in (draft), BANK_STATUS 1 line. No code, test, package, protected or past_papers change; no secret.
+- By code: passage and q09-2..q11-2 word for word but places and ids; q12-2 differs in one choice; each answer the same choice text.
+- I solved q12-2 first: agrees with the record. New choice claims nothing of the world.
+- 8-word check (`r216/ng.py`, 17 files vs past_papers/read): 0.
+- Ran on 892fc72d: types 0; tests 500; check-made 0 (p2-2 without list), check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/1).
+- Decided: nothing new.
+- Queue: 0263.

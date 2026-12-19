@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 13:30 IST, round 216.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `892fc72d` (0262 merge). Report 0262 read whole. **Sound.**
+  - Diff `43548e37..892fc72d`: old set p2-1 + q09-1..q12-1 out, new set p2-2 + q09-2..q12-2 in (draft), BANK_STATUS 1 line (counts only). No code, test, package, protected or past_papers change; no secret.
+  - By code (`r216/cmp.py`): passage same but id, questions, note, (facts dropped); stems same; q09-2..q11-2 choices same set of 4; q12-2 shares 3 of 4; each answer the same choice text; all sure.
+  - I solved q12-2 first: my answer agrees with the record. New choice 2 speaks only of the made building ("always/never"): no world claim; its why-wrong sound.
+  - 8-word check (`r216/ng.py`, 17 files vs `past_papers/read/`): 0.
+  - Ran (main 892fc72d): types 0; npm test 500 pass; check-made 0 (p2-2 without facts list, none to make again); check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/1).
+- **Sent this round:** 0263, fact list of `made-2024-s3-p2-2` (copy of 0261; bars the old set and its list in git history; BANK_STATUS line shape from the note).
+- **Queue:** 0263 (waiting).
+- **On 0263:** only the set's `facts` (+ text by rule 6) + BANK_STATUS 1 line; I judge each claim; q12-2 choice 2 should be left off (made case only); check-made shows no make-again. Then two blind readings (copies of 0256/0257, base = the 0263 merge), validate+active (copy of 0258 without the take-out; old p2-1 is already out). Then set p4 (with the p4 label rule of round 213), then the 6 alone (as 0217), each with fact lists and two blinds.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 215 (the top of state then)
 **Written:** Sat 19 Dec 2026, 13:14 IST, round 215.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
