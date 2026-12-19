@@ -58,5 +58,109 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-19",
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0288",
+    "on": "2026-12-19",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "A football club's own published history may be sold at its turnstiles to raise money, such as for a new stand.",
+        "mark": "true",
+        "why": "Clubs have long sold handbooks, histories and programmes at the gate to raise funds; the club and its stand fund are made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "A football club can lend a poor district a pride it otherwise lacks.",
+        "mark": "true",
+        "why": "That a local club is a focus of a working district's pride is a common and fair account; set here in the made-up case.",
+        "done": "kept"
+      },
+      {
+        "claim": "A club's own histories tend to dwell on its board, captains, cups and quarrels, and look inward.",
+        "mark": "true",
+        "why": "The writer's view of the made-up club's books; as a general view of club-written histories it is fair.",
+        "done": "kept"
+      },
+      {
+        "claim": "Small clubs may share one pitch on the same day, playing in turn.",
+        "mark": "true",
+        "why": "Shared pitches with games one after another are usual in amateur football; the clubs are made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "Goalposts could be taken from one ground to another, or lent between clubs.",
+        "mark": "true",
+        "why": "Portable and removable goalposts were common where pitches were not a club's own; the clubs are made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "A player could move from one small club to another between seasons, and a trainer could coach a second club on another day.",
+        "mark": "true",
+        "why": "Such movement is common in amateur and local football; set only in the made-up case.",
+        "done": "kept"
+      },
+      {
+        "claim": "A railway goods yard with one footbridge, often locked, can cut off a place a field away, so a longer road round is easier.",
+        "mark": "true",
+        "why": "Railway yards are well known as barriers that split districts; the streets and yards here are made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "Small clubs of a district may keep a rule book of their own and play yearly for a shared trophy such as a shield.",
+        "mark": "true",
+        "why": "Local football associations and leagues with their own rules and yearly cups or shields are common; these are made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "When a works closed, its works team could lose its pitch, since the ground belonged to the works.",
+        "mark": "true",
+        "why": "Works teams usually played on ground the firm owned; the works, its closing and its year are made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "The grounds of poor small clubs were often stony and badly drained.",
+        "mark": "true",
+        "why": "Rough, ill-drained pitches are a well-known lot of poor amateur clubs; set in the made-up case.",
+        "done": "kept"
+      },
+      {
+        "claim": "Accounts written from a big club tend to measure football by gate money, cups and famous names.",
+        "mark": "true",
+        "why": "The writer's view, given as such; those are the usual measures of a big club's history, and a fair account.",
+        "done": "kept"
+      },
+      {
+        "claim": "A small club's minute books, team sheets and a player's diary are records a historian can draw on.",
+        "mark": "true",
+        "why": "Such papers are ordinary sources of local sporting history; the records named here are made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "Small clubs could quarrel over lent gear, fold in debt, and lure players with small sums.",
+        "mark": "true",
+        "why": "Rows, debts and small payments to players are a known part of local football's past; set in the made-up case.",
+        "done": "kept"
+      },
+      {
+        "claim": "Clubs bought and swapped players among themselves.",
+        "mark": "true",
+        "why": "Players changing clubs for money or in exchange is an ordinary part of football; the clubs here are made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "A league can be a set of fixtures in which every club meets every other twice.",
+        "mark": "true",
+        "why": "Home-and-away play, each club meeting each other twice, is the common form of a football league.",
+        "done": "kept"
+      },
+      {
+        "claim": "Records gathered from many small clubs can move the centre of a city's football story away from its one great club.",
+        "mark": "true",
+        "why": "The writer's argument, given as such; a fair and common view in local and social history; the city is made up.",
+        "done": "kept"
+      }
+    ]
+  }
 }
