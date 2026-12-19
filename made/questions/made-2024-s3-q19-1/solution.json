@@ -1,0 +1,38 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "Those who left, and why",
+      "steps": [
+        "The closer speaks of some who may never come back: it needs people who have left, and no line of the paragraph says so.",
+        "The given sentence tells of families driven out with both trades gone; those two lost trades, of the splitters and the hauliers, come in the line just before the last gap.",
+        "So it goes in the last gap, between the lost trades and the closer: find the choice that names that gap."
+      ],
+      "skills": [
+        "S-place-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "gap 3 comes straight after 'The harm runs wider still', which opens a narrowing the next line fills; there the sentence's 'both trades' comes before the two trades are named and lost, and the line on the splitters and hauliers would stand between those who left and the closer's 'come back'"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "gap 2 parts the spread of hardship from the loss of jobs that follows it; no two trades have been named or lost yet for 'both trades' to take up, and nothing after the gap goes on with those who left"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "gap 1 comes straight after the crisis is named, before its working is told; families driven out with both trades gone would be a result told before its cause, and no trade has yet been named"
+    }
+  ],
+  "check": "the opener names the crisis and its one cause, a slump in the slate trade; the next line tells that cause at work year after year, with hardship spreading; the loss of jobs follows, the young hit hardest; a short general line, 'The harm runs wider still', opens a narrowing; the narrowing names two groups, the splitters and the hauliers, who have lost their living; the closer's 'Some ... may never come back' needs people who have left, and no line but the given sentence says so. The given sentence's 'both trades gone' needs those two lost trades just before it. At gap 4 both hold; at gap 1 a result would come before its cause; at gap 2 it would part the hardship from the loss of jobs, with no trade lost yet; at gap 3 it would split the general line from its narrowing and come before the trades are lost. The sentence tells of one effect, people driven out, so it cannot sum up any later part",
+  "sure": "sure",
+  "doubt": null
+}

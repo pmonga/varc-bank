@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s3-q19-1",
+  "answer_form": "choice",
+  "text": "One sentence has been taken out of the paragraph below. Pick the gap, 1 to 4, where it fits best.\nSentence: With both trades gone, whole families have been driven out of the town to look for work elsewhere, uprooted in great numbers.\nParagraph: The made-up hill town of Callow Edge faces its gravest crisis in living memory, driven by a slump in the slate trade deeper than any in sixty years. ____(1)____ For three years running, the builders who bought its slate have turned to cheaper roof tiles, and with each fall in orders hardship has spread, until it now reaches two homes in three. ____(2)____ The loss of jobs is heavy: some nine hundred have gone, and the young have been hit hardest, since the works shed their newest hands first. The harm runs wider still. ____(3)____ The splitters who shaped the slate and the hauliers who drove it down the valley have both lost their living, and whole streets stand near ruin. ____(4)____ Some, like the hauliers, may never come back, their way of earning gone for good.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Gap 3"
+    },
+    {
+      "id": "2",
+      "text": "Gap 2"
+    },
+    {
+      "id": "3",
+      "text": "Gap 1"
+    },
+    {
+      "id": "4",
+      "text": "Gap 4"
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}
