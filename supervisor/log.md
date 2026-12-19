@@ -2390,3 +2390,14 @@ One short entry for each round, newest last.
 - Decided: nothing new.
 - Sent: 0275 (blind session 41 + readers-40-41, the six alone of 2024 slot 3).
 - Queue: 0275.
+
+## Round 229 — Sat 19 Dec 2026, 16:00–16:05 IST
+
+- New: report 0275; merge `215a3f63`. Agent idle. No new owner entry (newest is 16).
+- **Merge reviewed: `215a3f63` (0275). Sound.** Only blind-41.json (committed alone first), compare-41.json, readers-40-41.json, BANK_STATUS 1 line (counts only). No code, test, package, made, protected or past_papers change; no secret.
+- Blind-41: 6 agree, 0 differ, 0 not sure. Readers-40-41 by code: 6 of 6 all agree and sure. Read all 6 whys: sound.
+- 8-word check (3 new files vs `past_papers/read/`): 0.
+- Ran on 215a3f63: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (48/0/6).
+- Decided: nothing new.
+- Sent: 0276 (the six alone of 2024 slot 3 validated and made active; copy of 0271, checked by diff).
+- Queue: 0276.

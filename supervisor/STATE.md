@@ -1,16 +1,17 @@
 # The supervisor's state
 
-**Written:** Sat 19 Dec 2026, 15:49 IST, round 228.
+**Written:** Sat 19 Dec 2026, 16:05 IST, round 229.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
-- **Head of `main` last reviewed:** `9108b098` (0274 merge). Report 0274 read whole. **Sound.**
-  - Diff `59aed848..9108b098`: only `checks/made/blind-40.json` (commit `d03b7a47`, alone, first), `compare-40.json` (sheet draft), BANK_STATUS 1 line (counts only). No code, test, package, made, protected or past_papers change; no secret.
-  - Blind-40: 6 of 6 agree, all sure (compare totals by code). Read all 6 whys against the sheet: sound (alone 5 and 6 choices map to gaps; checked).
-  - 8-word check (`r227/ng.py`, 2 new files vs `past_papers/read/`): 0.
-  - Ran (main 9108b098, logs in `~/scratch-varc/r228`): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (48/0/6). Draft sheet: 6 items.
-- **Sent this round:** 0275, blind session 41 + readers-40-41 (the six alone; built from 0274 by the same changes as 0269→0270, checked by diff).
-- **Queue:** 0275 (waiting).
-- **On 0275:** blind-41 committed alone first; compare-41 sheet draft; readers-40-41.json; only those 3 + BANK_STATUS 1 line. If all 6 agree, both sure: validate + active (copy of 0271 for six alone, as 0227 did alone units). Then the next step of the owner's order (entry 16: CAT 2024 done → notes for the skills with none; then back by year): check what of entry 13/16 is still owed before choosing.
+- **Head of `main` last reviewed:** `215a3f63` (0275 merge). Report 0275 read whole. **Sound.**
+  - Diff `9108b098..215a3f63`: only `checks/made/blind-41.json` (commit `ea98c360`, alone, first), `compare-41.json` (sheet draft), `readers-40-41.json`, BANK_STATUS 1 line (counts only). No code, test, package, made, protected or past_papers change; no secret.
+  - Blind-41: 6 of 6 agree, all sure. Readers-40-41 by code: 6 of 6 all agree and all sure. Read all 6 whys: sound.
+  - 8-word check (`r227/ng.py`, 3 new files vs `past_papers/read/`): 0.
+  - Ran (main 215a3f63, logs in `~/scratch-varc/r229`): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (48/0/6).
+- **Sent this round:** 0276, the six alone of 2024 slot 3 validated by rule and made active (copy of 0271, for units that stand alone as 0227; no -0/-2 units exist, checked).
+- **Queue:** 0276 (waiting).
+- **On 0276:** only the six `metadata.json` (+ any file made-active.ts writes) and BANK_STATUS 1 line; review entry note "0276"; expected 54 active, 0 validated, 0 draft; draft sheet 0 items.
+- **Next after 0276:** CAT 2024 slot 3 is then done (its 4 parents on the person list wait). Next step of the owner's order (entry 15/16: CAT 2024 done → notes for the skills that have none; then back by year). Before choosing, check what of entries 13/15/16 is still owed (2025 s1 passage remake, trial on the other model, one-for-one cast look, the count by kind and skill, pointer-chain order/odd-one questions) by grep of log/STATE below, and which 2024 slots are done.
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
 
