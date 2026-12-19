@@ -58,5 +58,121 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-19",
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0234",
+    "on": "2026-12-19",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "A written schedule of tests, applied by rule, does not tire, does not favour a friend's work, and gives the same verdict each time.",
+        "mark": "true",
+        "why": "A general claim of what fixed written rules offer over a judge's verdict: sameness and freedom from fatigue and favour; the usual and fair case for them.",
+        "done": "kept"
+      },
+      {
+        "claim": "A plate's thickness and the set of a neck are matters a maker of fiddles must get right.",
+        "mark": "true",
+        "why": "The thickness of the top and back plates and the angle and fit of the neck are standard concerns of violin making.",
+        "done": "kept"
+      },
+      {
+        "claim": "An expert's judgement can rest on tacit knowledge, never wholly put into words, and not on an inference from measurements.",
+        "mark": "true",
+        "why": "A general claim of how skilled judgement works; tacit knowledge is a well-established idea in the study of expertise, and the writer gives it as the ground of the doubt.",
+        "done": "kept"
+      },
+      {
+        "claim": "One who has the measurements but does not know what they are for may copy the form of a judgement without its ground.",
+        "mark": "true",
+        "why": "The writer's argument, given as such; a familiar and fair point about following rules without understanding.",
+        "done": "kept"
+      },
+      {
+        "claim": "A ruling that sounds like understanding tends to be trusted as though it were understanding.",
+        "mark": "true",
+        "why": "A general claim of how people behave; that people trust what has the look of expertise is well known, and the writer gives it as a danger.",
+        "done": "kept"
+      },
+      {
+        "claim": "To put a judgement into a rule cuts it down to what a rule can carry, since a rule must speak beforehand and in general.",
+        "mark": "true",
+        "why": "The writer's argument, a familiar one from the debate of rules against discretion; a written rule is fixed in advance and general by its nature.",
+        "done": "kept"
+      },
+      {
+        "claim": "A fiddle built heavier than usual may be the right build for one meant to be played in a dance band.",
+        "mark": "not sure",
+        "why": "Set in the made-up guild's case, but it reads as a claim of how fiddles are built for their use. Folk and classical players use the same instrument, set up differently; I know of no settled practice of heavier plates for dance-band fiddles, and cannot say it is so.",
+        "done": "make again"
+      },
+      {
+        "claim": "What suits an instrument can depend on its purpose, its player and the occasion it is made for.",
+        "mark": "true",
+        "why": "A broad, general claim; instruments are chosen and set up for player, music and room, and the writer gives it as the master's reasoning.",
+        "done": "kept"
+      },
+      {
+        "claim": "A set of fixed premises can be reasoned from by rule, without fatigue or partiality, across a great many cases.",
+        "mark": "true",
+        "why": "A general claim of what formal, rule-bound reasoning does; fair, and given by the writer as the book's use.",
+        "done": "kept"
+      },
+      {
+        "claim": "A rule-book that reasons from premises cannot itself supply those premises.",
+        "mark": "true",
+        "why": "The writer's argument, given as such; a reasoning system starts from what it is given.",
+        "done": "kept"
+      },
+      {
+        "claim": "No flat map can keep every property of the globe.",
+        "mark": "true",
+        "why": "A sphere cannot be laid flat without distortion (Gauss's result); no projection keeps shape, area, distance and direction all at once.",
+        "done": "kept"
+      },
+      {
+        "claim": "Cartographers use many projections, whose pictures of the same lands do not agree.",
+        "mark": "true",
+        "why": "Many projections are in use, and they draw the same lands with different shapes and sizes.",
+        "done": "kept"
+      },
+      {
+        "claim": "One kind of projection keeps compass bearings as straight lines and swells the lands near the poles.",
+        "mark": "true",
+        "why": "The Mercator projection: lines of constant bearing are straight, and areas grow greatly towards the poles.",
+        "done": "kept"
+      },
+      {
+        "claim": "Another kind of projection keeps areas true and bends the shapes of lands.",
+        "mark": "true",
+        "why": "Equal-area projections, such as the Mollweide or Gall-Peters, keep areas in proportion at the cost of shape.",
+        "done": "kept"
+      },
+      {
+        "claim": "Each projection serves its own part of the work, and none is expected to replace the rest.",
+        "mark": "true",
+        "why": "Projections are chosen for the task, navigation, area comparison and so on; no one projection serves all.",
+        "done": "kept"
+      },
+      {
+        "claim": "Every map projection shares one structure: a set rule carrying each point of the globe to a point on the sheet.",
+        "mark": "true",
+        "why": "A projection is by definition a systematic rule from the globe's points to the plane, given by formula or, for a few, by table.",
+        "done": "kept"
+      },
+      {
+        "claim": "Fiddles for dance music and for chamber music may answer to different ideas of what makes a good instrument.",
+        "mark": "true",
+        "why": "Given as a likely account ('may be like this'); folk and classical players do prize different things in tone and response, so the hedged claim holds.",
+        "done": "kept"
+      },
+      {
+        "claim": "Which idea of a good instrument applies depends on who will play it and where.",
+        "mark": "true",
+        "why": "The writer's view, given as the essay's conclusion; a fair general claim of how fitness for use is judged.",
+        "done": "kept"
+      }
+    ]
+  }
 }
