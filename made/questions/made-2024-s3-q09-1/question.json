@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s3-q09-1",
+  "answer_form": "choice",
+  "text": "The writer would raise no objection to any of the views below, EXCEPT the view that:",
+  "choices": [
+    {
+      "id": "1",
+      "text": "the heating firm took no care when it cut holes for its pipes in 1998."
+    },
+    {
+      "id": "2",
+      "text": "opening every cellar wall would do more than strain the Board's accounts."
+    },
+    {
+      "id": "3",
+      "text": "the front cellars should be split, part kept as they are and part cut into storerooms."
+    },
+    {
+      "id": "4",
+      "text": "no cellar wall should be cut until it is shown there is no strongroom."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2024-s3-p2-1"
+}

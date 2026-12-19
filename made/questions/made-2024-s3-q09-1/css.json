@@ -1,0 +1,46 @@
+{
+  "asks": "the one view, of four, the writer would disagree with",
+  "kind": "author-agrees",
+  "rests_on": {
+    "paragraphs": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "in_our_words": "the first paragraph quotes the Five's rule and mocks it; the second to fourth give the grounds against it, grant that the heating firm took no care, and say the price would ruin the accounts; the fifth offers a split of the front cellars by use"
+  },
+  "entry_point": "the Five's rule, quoted in the first paragraph",
+  "ways": [
+    "Find the view the whole run argues against"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "a writer so sure of the case may seem unlikely to grant any fault in the earlier works",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "the strong word on cost may seem more than the writer would say",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the split by use reads like a curb on the storerooms, so it may seem a thing the writer would resist",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "the whole passage",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: a split of the cellars reads like a curb, but it is the writer's own compromise"
+    }
+  }
+}
