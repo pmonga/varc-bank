@@ -2379,3 +2379,14 @@ One short entry for each round, newest last.
 - Ran on 59aed848: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (48/0/6); draft sheet 6 items.
 - Decided: nothing new.
 - Queue: 0274.
+
+## Round 228 — Sat 19 Dec 2026, 15:47–15:49 IST
+
+- New: report 0274; merge `9108b098`. Agent idle. No new owner entry (newest is 16).
+- **Merge reviewed: `9108b098` (0274). Sound.** Only blind-40.json (committed alone first), compare-40.json, BANK_STATUS 1 line (counts only). No code, test, package, made, protected or past_papers change; no secret.
+- Blind-40: 6 agree, 0 differ, 0 not sure (by code). Read all 6 whys: sound.
+- 8-word check (2 new files vs `past_papers/read/`): 0.
+- Ran on 9108b098: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (48/0/6); draft sheet 6 items.
+- Decided: nothing new.
+- Sent: 0275 (blind session 41 + readers-40-41, the six alone of 2024 slot 3).
+- Queue: 0275.
