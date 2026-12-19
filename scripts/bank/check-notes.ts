@@ -20,6 +20,8 @@
  *      check-records.ts, the same test check-records runs on our records).
  * And, from note 0092, over a note's examples and try together (its items):
  *   9. the right choice is the longest of its item's choices (by words, wordCount; a tie for longest counts) in more than one item;
+ *      an item whose choices all have the same number of words (the labels of a gap question) is not counted, a part tie still is
+ *      (note 0277, the rule of check-made's longestIsRight from note 0138);
  *  10. a choice id is the answer of more than two items;
  *  11. a mistake has no fault, or one that is neither of the seven nor "misread question" (allowed in mistakes only); a mistake's
  *      shown_in names a place that is not "example N, choice C" or "the try, choice C", or a choice that is not a wrong choice of that
@@ -128,7 +130,12 @@ function checkItems(at: string, skill: string, pieces: any[]): string[] {
   const longest = items.filter((it) => {
     const right = it.choices.find((c) => c.id === it.answer);
     if (!right) return false;
-    return wordCount(right.text) >= Math.max(...it.choices.map((c) => wordCount(c.text)));
+    const counts = it.choices.map((c) => wordCount(c.text));
+    // (note 0277, as check-made's longestIsRight in note 0138) where every choice has the same number of words (the labels of a gap
+    // question), the right one is "the longest" only because all tie; nothing in the choices gives the answer away, so the item is not
+    // counted. A part tie still counts.
+    if (counts.every((n) => n === counts[0])) return false;
+    return wordCount(right.text) >= Math.max(...counts);
   });
   if (longest.length > MOST_RIGHT_LONGEST)
     problems.push(`${at}: the right choice is the longest (by words, ties counted) in ${longest.length} items (${longest.map((x) => x.name).join(", ")}), more than ${MOST_RIGHT_LONGEST}`);
