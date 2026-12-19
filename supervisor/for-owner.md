@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 12:50 IST. The briefs of CAT 2024 slot 3 are written (0259). Sound.** All checks pass (500 tests) on `main` `bfd9324f`.
+  - 8 briefs: 2 reading sets and 6 questions that stand alone. 4 parents wait, as they are on the list for a person.
+  - No run of 8 words from any past paper in them, by my code.
+  - **Decided for you (overrule if you wish):** in one brief a fault is worded "true but not the thing asked", as the name check would not take the exact words there. The brief stays; the maker of that set writes the exact label. No code change.
+  - **Sent:** 0260, the first set made from its brief, on another walk of life. Then its fact list, two blind readings, and it goes live.
+
 - **19 Dec 2026, 11:38 IST. The reading set of 2025 slot 3 passage 3 is made again (0253). Sound.** All checks pass (500 tests) on `main` `0289f67b`.
   - New subject: a family firm's produce market and its shared crates, all made up, and the text says so. Outside public life.
   - I answered its 4 questions myself first: 4 of 4 agree with the maker.

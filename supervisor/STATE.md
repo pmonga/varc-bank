@@ -1,5 +1,22 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 12:51 IST, round 213.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `bfd9324f` (0259 merge). Report 0259 read whole. **Sound.**
+  - Diff `bcf559c9..bfd9324f`: only 8 new briefs (`made/briefs/2024-s3-{p2,p4,q01,q06,q08,q18,q19,q20}.json`) and BANK_STATUS 1 line (counts only). No code, test, package, protected, config, made unit or past_papers change; no secret.
+  - 8-word check (`r213/ng.py`, briefs vs all of `past_papers/read/`): 0 on all 8. Standalone briefs read whole: roles, no names. q08's brief is the closest to its parent's cast (a trained body vs pooled untrained guessers): its maker note must bar that world. q19 (a crisis and two livelihoods) likewise.
+  - Ran (main bfd9324f): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/0).
+- **Decided, the owner's to overrule:** p4 brief's fault label "true but not the thing asked" (6 traps) stays; the maker of `made-2024-s3-p4-1` writes the exact "true but not what is asked". Put in 0260 and for-owner 12:50. **Repeat it in the p4 make note.**
+- **Sent this round:** 0260, set `made-2024-s3-p2-1` from its brief (copy of 0253; rule 3 reads q11's "nothing shown to live" as move only; rule 5 bars space, life, science, state, and all made subjects and the brief's three test worlds).
+- **Queue:** 0260 (waiting).
+- **On 0260:** only the set's 17 files + BANK_STATUS 1 line; check-made 0; made-active --dry 46/0/1; subject off rule 5's bars; I answer its 4 questions myself first, then the 8-word check vs past_papers/read. Then: its fact list (copy of 0254), two blind readings (copies of 0256/0257), validate+active (copy of 0258 without the take-out). Then set p4 (with the label rule), then the 6 alone (as 0217), each with fact lists and two blinds.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 212 (the top of state then)
 **Written:** Sat 19 Dec 2026, 12:31 IST, round 212.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -14,7 +31,6 @@
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
 
-## Earlier rounds
 
 ### Round 211 (the top of state then)
 **Written:** Sat 19 Dec 2026, 12:18 IST, round 211.

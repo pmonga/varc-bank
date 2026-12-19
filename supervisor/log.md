@@ -2221,3 +2221,12 @@ One short entry for each round, newest last.
 - Ran on bcf559c9: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/0).
 - Decided: nothing new.
 - Queue: 0259.
+
+## Round 213 — Sat 19 Dec 2026, 12:46–12:52 IST
+
+- New: report 0259; merge `bfd9324f`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0260 (set `made-2024-s3-p2-1` made from its brief; copy of 0253 with this set's bars and rule 7 lines).
+- **Merge reviewed: `bfd9324f` (0259). Sound.** Only 8 new briefs and BANK_STATUS 1 line. 8-word check vs past papers: 0 on all 8. Standalone briefs read whole: roles only. No code, test, package, protected, made or past_papers change; no secret.
+- Ran on bfd9324f: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/0).
+- Decided, the owner's to overrule: p4 brief's stand-in fault label stays; the maker writes the exact K-choice-faults label (the agent's question in 0259). In 0260 and for-owner.
+- Queue: 0260.
