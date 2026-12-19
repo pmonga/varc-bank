@@ -1,5 +1,5 @@
 {
-  "note": "0282",
+  "note": "0284",
   "items": [
     {
       "skill": "S-apply-idea",
@@ -190,6 +190,38 @@
       "item": "try",
       "note_answer": "3",
       "blind_answer": "3",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-odd-sentence",
+      "item": "example 1",
+      "note_answer": "3",
+      "blind_answer": "3",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-odd-sentence",
+      "item": "example 2",
+      "note_answer": "5",
+      "blind_answer": "5",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-odd-sentence",
+      "item": "example 3",
+      "note_answer": "1",
+      "blind_answer": "1",
+      "agree": true,
+      "blind_sure": "sure"
+    },
+    {
+      "skill": "S-odd-sentence",
+      "item": "try",
+      "note_answer": "2",
+      "blind_answer": "2",
       "agree": true,
       "blind_sure": "sure"
     },
@@ -451,8 +483,8 @@
     }
   ],
   "totals": {
-    "items": 56,
-    "agree": 56,
+    "items": 60,
+    "agree": 60,
     "differ": 0,
     "not_sure": 0
   },
@@ -498,6 +530,14 @@
       "may_be_validated": true
     },
     "S-map-argument": {
+      "items": 4,
+      "agree": 4,
+      "differ": 0,
+      "not_sure": 0,
+      "list": [],
+      "may_be_validated": true
+    },
+    "S-odd-sentence": {
       "items": 4,
       "agree": 4,
       "differ": 0,
