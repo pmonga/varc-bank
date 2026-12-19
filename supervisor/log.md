@@ -2529,3 +2529,14 @@ One short entry for each round, newest last.
 - Sent: 0288 (fact list of the set; copy of 0268).
 - Decided: nothing new.
 - Queue: 0288.
+
+## Round 242 — Sat 19 Dec 2026, 18:49–18:55 IST
+
+- New: report 0288; merge `fe9d0d26`. Agent idle. No new owner entry (newest is 16).
+- **Merge reviewed: `a169cabd..fe9d0d26` (0288). Sound.** Only the set's passage.json (`facts`, 16 claims, all true, made_up true; text unchanged) + BANK_STATUS 1 line, no answer. No code, test, protected, package or past_papers change; no secret.
+- Read all 16 claims: general, fair; I agree with each mark.
+- Report's slip: printed parts of three BANK_STATUS lines its note forbade it to read. No answer there. Guard added in 0289.
+- Ran on fe9d0d26 (logs `~/scratch-varc/r242`): types 0; tests 510; check-made, check-notes, lists --check, check.ts, check-copy 0; made-active --dry 54/0/1.
+- Sent: 0289 (blind session 42 of the set; copy of 0269).
+- Decided: nothing new.
+- Queue: 0289.
