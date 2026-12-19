@@ -1,0 +1,39 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "The two doubts and where each is answered",
+      "steps": [
+        "Note the two doubts the first sentence sets out: whether the bath's food has been cooked at all, and whether the bath leaves any place for the cook.",
+        "See that the first three paragraphs meet the first doubt (the handbook's definition, the barrier of words that lifts, the results that are the bath's own) and the last paragraph meets the second.",
+        "So the whole is a defence of the water bath against those two doubts.",
+        "Choose the choice that says the passage answers the doubts about the bath."
+      ],
+      "skills": [
+        "S-map-argument",
+        "S-main-point"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "the passage praises the thoughtful cooks only in passing, in the third paragraph, and it cites the handbook's definition in its own support; the handbook is never their opponent"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the passage brings the bath in under the name of cooking: a bag at a steady heat changes raw food as surely as any flame, and what leaves the bag is cooked food"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the warm idea and the cooler definition fill part of the first paragraph only, and are there to meet the first doubt; the barrier, the bath's own results and the cook's part lie outside that contrast"
+    }
+  ],
+  "check": "the first sentence names two doubts; the second paragraph ends with the first suspicion dissolving, and the fourth opens 'As for the second doubt' and answers it; only the chosen choice covers all four paragraphs",
+  "sure": "sure",
+  "doubt": null
+}

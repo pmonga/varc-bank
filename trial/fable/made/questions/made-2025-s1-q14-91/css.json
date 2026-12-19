@@ -1,0 +1,42 @@
+{
+  "asks": "which of four jobs the quoted definition does not do in the first paragraph",
+  "kind": "purpose-of-part",
+  "rests_on": {
+    "paragraphs": [
+      1
+    ],
+    "in_our_words": "the handbook's cooler definition, set against the older idea; what a dish carries on each view; the doubter moved nearer the bath"
+  },
+  "entry_point": "the three sentences that follow the definition in the first paragraph",
+  "ways": [
+    "Tick off each job against the first paragraph"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "'challenge' seems stronger than a definition merely set beside another, so a strict reader strikes it",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "the paragraph says such a person still finds the method strange, so the drawing-in seems not to happen",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "'drain' sounds like a fault found with the definition rather than a job it does",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 3,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: its verb is strong, but 'Against it stands' bears it out"
+    }
+  }
+}

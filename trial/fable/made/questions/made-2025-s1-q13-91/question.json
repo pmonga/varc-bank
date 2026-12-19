@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s1-q13-91",
+  "answer_form": "choice",
+  "text": "How does the 'barrier' of the second paragraph stand to the two doubts with which the passage opens?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "It is a separate difficulty of wording, and bears on neither of the doubts set out at the start."
+    },
+    {
+      "id": "2",
+      "text": "It bears on the first doubt: until the bath's methods are understood, its terms keep doubters from counting its food as cooked."
+    },
+    {
+      "id": "3",
+      "text": "It bears on the first doubt: real cooking must be hard to follow, and the bath's new terms make it so, which settles the matter."
+    },
+    {
+      "id": "4",
+      "text": "It bears on the first doubt: the old words are gone, so the doubters can never again count the bath's food as cooked."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s1-p3-91"
+}
