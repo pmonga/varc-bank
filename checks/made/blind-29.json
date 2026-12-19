@@ -1,0 +1,30 @@
+[
+  {
+    "item": "set 1, question 1",
+    "answer": "3",
+    "why": "Choice 1 names the condition the essay gives as the chief cause of the change: little floor and dear rent. Choice 2 tells one step of the change itself, the sale of the machines at a loss. Choice 4 tells another step: the washing is sent nightly to the big works instead of being done in the shop. Choice 3 is a closing remark on fires in hot driers; it names neither a cause the shops answered nor a step they took, only a side gain that came after.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 2",
+    "answer": "1",
+    "why": "The essay says the loss on the machines must be borne because the town trusts only a laundry it has seen washing. That holds only if a new dry shop has to start out washing in its own room, with machines of its own, to earn that trust; choice 1 is that missing link. Choice 2 speaks of whether the loss is repaid, not of why it cannot be dodged. Choice 3 is said outright in the essay and is the reason for selling, not for buying first. Choice 4 brings in banks, which the essay never mentions, and gives a different cause from the one the writer offers.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 3",
+    "answer": "3",
+    "why": "The Board claims that losing items has no tie to whether a shop kept its machines. If every loss came from the shops without machines, a tie would show plainly, so choice 3 strikes hardest. Choice 1 is one shop only and, if anything, points the other way, so it does not show that selling the machines brings losses. Choice 2 says nothing on how the two kinds of shop compare. Choice 4 is the very finding the Board reported, so it backs the claim.",
+    "sure": "sure",
+    "doubt": null
+  },
+  {
+    "item": "set 1, question 4",
+    "answer": "3",
+    "why": "The worker's remark ties the colours to getting each shop's share apart again once all of it has been washed together at the works; choice 3 says this. Choice 2 is the Board's first guess, which its survey of customers undid, since hardly anyone saw the loops. Choice 1 has no ground: the loops are tied to shops, not to care with heat. Choice 4 only says what the loop is, not what it is for.",
+    "sure": "sure",
+    "doubt": null
+  }
+]
