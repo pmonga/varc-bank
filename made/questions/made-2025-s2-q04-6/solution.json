@@ -1,0 +1,37 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Join the quoted view to the harm it answers",
+      "steps": [
+        "Find the further habit of the dry shops: the loop of coloured cloth sewn into everything they take in.",
+        "Read the quoted view of its use, from the old hand at the works: washing goes in together and the colours bring it out apart.",
+        "Tie that use to the harm the fourth paragraph explains: forty shops' washing in the same machines could end in a muddle and lost things.",
+        "Choose the choice that names that use."
+      ],
+      "skills": [
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-question-stems"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the drier is spoken of just after the loop, but only as a danger to other laundries; the passage never gives the loop any part in it"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "this was the Board's first guess, and its own asking of a hundred customers set it aside: hardly one had noticed a loop"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "this is what the loop is, a loop in the shop's own colour, not what it is for"
+    }
+  ],
+  "check": "the chosen use is the old hand's view and it meets the fear of a muddle in the fourth paragraph; the first guess was set aside, the drier is never tied to the loop, and a colour is what the loop is, not its use",
+  "sure": "sure",
+  "doubt": null
+}

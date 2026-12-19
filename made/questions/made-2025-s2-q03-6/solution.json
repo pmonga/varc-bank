@@ -1,0 +1,38 @@
+{
+  "answer": "3",
+  "ways": [
+    {
+      "name": "Find the result that ties the two qualities",
+      "steps": [
+        "Find the conclusion the Board wrote: keeping the machines and losing washing are not linked.",
+        "Say what kind of result would undo it: one in which losing washing goes with having sold the machines.",
+        "Find the choice in which losses come only where the machines are gone.",
+        "Choose it."
+      ],
+      "skills": [
+        "S-test-argument",
+        "S-locate-and-read"
+      ],
+      "knowledge": [
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "it shows heavy losses at a laundry that kept its machines, so losing washing turns up apart from selling the machines; that backs the Board"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "it speaks only of dry shops, so it says nothing of how they stand against the laundries; whether the two qualities are linked or not, some dry shops might lose an item and some none"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "this is the very finding the passage gives in support of the Board's words, so it cannot weaken them"
+    }
+  ],
+  "check": "only the chosen result makes losses turn up where the machines are gone and nowhere else, so the two qualities go together and the Board's words fail; each other result fits those words",
+  "sure": "sure",
+  "doubt": null
+}

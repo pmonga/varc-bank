@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s2-q03-6",
+  "answer_form": "choice",
+  "text": "Suppose the Board's year of counting had come out differently. Which of these results would most weaken what the Board wrote?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "The laundry that lost the most items had kept all of its machines."
+    },
+    {
+      "id": "2",
+      "text": "Some of the dry shops lost an item during the year, and some lost none."
+    },
+    {
+      "id": "3",
+      "text": "Items were reported lost only at shops that had sold their machines."
+    },
+    {
+      "id": "4",
+      "text": "The dry shops lost no more items over the year than the laundries did."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s2-p1-6"
+}

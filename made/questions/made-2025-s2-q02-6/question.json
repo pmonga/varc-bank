@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s2-q02-6",
+  "answer_form": "choice",
+  "text": "The writer says the \"dead money\" cannot be avoided. On which unstated point does the reason given for this depend?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "A dry shop begins as an ordinary laundry, washing on its premises as most do."
+    },
+    {
+      "id": "2",
+      "text": "The rent saved and the longer hours soon win back all that the machines cost."
+    },
+    {
+      "id": "3",
+      "text": "Floor on Marrowick's shopping streets is far too scarce and too dear to spend on machines."
+    },
+    {
+      "id": "4",
+      "text": "The banks of Marrowick will lend to a new laundry only against machines it owns."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s2-p1-6"
+}

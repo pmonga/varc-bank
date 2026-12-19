@@ -1,0 +1,42 @@
+{
+  "asks": "which result of the Board's count would undo its conclusion that keeping the machines and losing washing are not linked",
+  "kind": "strengthen-weaken",
+  "rests_on": {
+    "paragraphs": [
+      4
+    ],
+    "in_our_words": "the doubters expected shops without machines to lose things; the Board counted losses for a year at both kinds and wrote that keeping the machines has nothing to do with losing washing"
+  },
+  "entry_point": "the Board's quoted words at the end of the fourth paragraph",
+  "ways": [
+    "Find the result that ties the two qualities"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "it puts machines and losses together in one shop, so it seems to show a tie",
+      "parent_choice": "2",
+      "fault": "twist or reversal"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "it sets losses beside shops with no machines, which can look like a pattern",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "4",
+      "why_tempting": "it repeats what the Board found, which feels safe",
+      "parent_choice": "4",
+      "fault": "twist or reversal"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "one paragraph",
+    "best_wrong": {
+      "choice": "1",
+      "closeness": "near: it pairs machines and losses in one case"
+    }
+  }
+}

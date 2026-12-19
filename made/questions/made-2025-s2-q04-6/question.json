@@ -1,0 +1,25 @@
+{
+  "id": "made-2025-s2-q04-6",
+  "answer_form": "choice",
+  "text": "On the evidence of the passage, what is the coloured loop most likely for?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "to mark each garment that must be kept well away from a hot drier"
+    },
+    {
+      "id": "2",
+      "text": "to remind customers which shop to bring their washing back to"
+    },
+    {
+      "id": "3",
+      "text": "to let the works sort each shop's washing back out from the rest"
+    },
+    {
+      "id": "4",
+      "text": "to give every garment a loop in its own shop's colour"
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2025-s2-p1-6"
+}
