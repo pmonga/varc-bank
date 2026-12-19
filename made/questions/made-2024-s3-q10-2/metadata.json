@@ -10,16 +10,28 @@
   },
   "made": "written by AI",
   "note": "0262",
-  "status": "draft",
+  "status": "active",
   "review": [
     {
       "by": "agent",
       "note": "0262",
       "what": "made again from the brief alone, blind to the parent: kept from made-2024-s3-q10-1 word for word, the choices placed by made.ts for the new id; no facts list yet",
       "on": "2026-12-19"
+    },
+    {
+      "by": "supervisor",
+      "note": "0266",
+      "what": "validated: fact list holds no doubted claim; blinds 36,37 agree and sure; the supervisor's read",
+      "on": "2026-12-19"
+    },
+    {
+      "by": "owner",
+      "note": "0143",
+      "what": "active: the owner's word, 18 Dec 2026, 1:22 pm: only our sets are shown",
+      "on": "2026-12-19"
     }
   ],
-  "version": 1,
+  "version": 3,
   "created": "2026-12-19",
   "updated": "2026-12-19"
 }
