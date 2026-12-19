@@ -58,5 +58,73 @@
   "status": "draft",
   "version": 1,
   "created": "2026-12-19",
-  "updated": "2026-12-19"
+  "updated": "2026-12-19",
+  "facts": {
+    "checked_by": "fresh session",
+    "note": "0261",
+    "on": "2026-12-19",
+    "made_up": true,
+    "claims": [
+      {
+        "claim": "Builders may tap a wall and listen for a hollow sound to find a space hidden behind it.",
+        "mark": "true",
+        "why": "Sounding a wall for a hollow is an old and common way to find a void; the text itself grants it can miss one.",
+        "done": "kept"
+      },
+      {
+        "claim": "Where a floor is one slab of concrete poured with the foundations, no room can be dug out under it later without breaking the slab.",
+        "mark": "true",
+        "why": "A solid slab cast with the footings leaves nothing to dig into from above without cutting it; the writer's wider inference about the made-up building is its own argument, not listed.",
+        "done": "kept"
+      },
+      {
+        "claim": "The rules a body makes for its own building do not bind the owners of the building next door.",
+        "mark": "true",
+        "why": "A board's rules reach only what it governs; a neighbouring property is under its own owner and the general law.",
+        "done": "kept"
+      },
+      {
+        "claim": "A firm laying heating pipes may cut holes through a building's walls to carry them.",
+        "mark": "true",
+        "why": "Pipe runs are commonly taken through walls by cutting or boring holes for them.",
+        "done": "kept"
+      },
+      {
+        "claim": "A rule kept loosely for some and strictly for others is not one that can be relied on to hold.",
+        "mark": "true",
+        "why": "The writer's view, drawn from the made-up doorways; that a rule applied unevenly loses its force is a fair and common judgment.",
+        "done": "kept"
+      },
+      {
+        "claim": "A single cost larger than many years of a body's income would ruin a body that lives on that income.",
+        "mark": "true",
+        "why": "Plain arithmetic of accounts; the nine years and the Board are made up.",
+        "done": "kept"
+      },
+      {
+        "claim": "Letting space for rent brings in money that can pay for repairs such as a leaking roof.",
+        "mark": "true",
+        "why": "Rent is the usual way a building pays for its upkeep.",
+        "done": "kept"
+      },
+      {
+        "claim": "A building that earns nothing towards its upkeep falls into disrepair.",
+        "mark": "true",
+        "why": "The writer's view, put as a figure; that buildings decay without money spent on their upkeep is plainly so.",
+        "done": "kept"
+      },
+      {
+        "claim": "A reliquary is a vessel for keeping holy relics, kept for reverence and not for use.",
+        "mark": "true",
+        "why": "The word's meaning; a reliquary is a casket or shrine that holds relics.",
+        "done": "kept"
+      },
+      {
+        "claim": "Everywhere in the world, newcomers to a building are judged more harshly than those long settled in it.",
+        "mark": "not sure",
+        "why": "A choice of the fourth question states it as a fact of the world; favour to one's own group is well known, but a rule holding in every building the world over is more than I would stake the bank's name on. It is wrong in the question because the text does not say it, not because it is false, so note 0119's rule does not take it off the list. A choice is never mended by a fact change, so the text is left and the set is to be made again.",
+        "done": "make again"
+      }
+    ]
+  }
 }
