@@ -1,0 +1,48 @@
+{
+  "answer": "4",
+  "right_order": [
+    2,
+    5,
+    1,
+    3
+  ],
+  "ways": [
+    {
+      "name": "The appeal and its proof",
+      "steps": [
+        "The conceding sentence needs the two sides of the test, the valuers and the untrained: the test comes just before it.",
+        "The test is the case of the general claim that pooled untrained dates beat pooled trained ones; that claim is the ground of the opener's appeal.",
+        "These four are about the untrained doing better than the trained; the sentence on why the Assay House first took an interest is the odd one."
+      ],
+      "skills": [
+        "S-odd-sentence",
+        "S-sentence-links"
+      ],
+      "knowledge": [
+        "K-reference-words",
+        "K-paragraph-unity"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "it is the case that proves the general claim: the pooled untrained dates came closer than the trained valuers', and the conceding sentence needs its two sides"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "it opens the paragraph: it states the appeal, a method that seems to work and seems open to the untrained, which the rest bear out"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "it adds the concession that sharpens the test's finding: the valuers lost even with books nobody else could open"
+    },
+    {
+      "choice": "5",
+      "why_wrong": "it states the general claim the test backs, and it gives the ground of the opener's appeal: skill that is open to anyone really does pay"
+    }
+  ],
+  "check": "opener: in an imagined town, dating pewter by eye draws newcomers because it seems to work and seems open to the untrained; the general claim gives the ground of that appeal (a claim and its backing, by sense); the test is the case that proves the claim (a claim and its case, by sense); 'They won even though the valuers' (the one join by a pointing word alone) needs the two sides just compared. The sentence on why the Assay House first took an interest turns to a tie with keeping a picture of the town's past, which no other sentence names; it fits no place: first, it would open on the interest of one body before the appeal to newcomers is set out, and nothing after takes up the town's past; after the opener, it would part the appeal from the claim that grounds it; after the general claim, it would part the claim from the test that proves it; after the test, it would stand between the test and the concession, whose 'They won' and 'the valuers' need the test just before; last, it would close on why one body first took an interest, a point the paragraph never raised. Its naming of the Assay House, as the test does, is its lure",
+  "sure": "sure",
+  "doubt": null
+}

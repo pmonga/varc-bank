@@ -1,0 +1,29 @@
+{
+  "id": "made-2024-s3-q08-1",
+  "answer_form": "typed",
+  "text": "Five sentences are given below, numbered 1 to 5. Four of them, put in order, make one paragraph. Key in the number of the sentence that does not belong.\n1. Lanmore's best-known trial, as made up as the town, set forty pieces before its twenty keenest hobbyists and before the valuers of the Lanmore Assay House, each working alone, and the hobbyists' averaged dates won.\n2. Newcomers in the made-up town of Lanmore flock to dating old pewter by eye, both because it appears to give good results and because it appears to need no special training.\n3. They won even though the valuers alone could consult the makers' old order books.\n4. The Lanmore Assay House took up dating by eye before anyone else in the town, since the method suited its long work of building a full picture of the town's past.\n5. Averaged over many guesses, the dates offered by untrained townsfolk have come nearer a piece's true age than the averaged dates of trained valuers.",
+  "choices": [],
+  "sentences": [
+    {
+      "number": 1,
+      "text": "Lanmore's best-known trial, as made up as the town, set forty pieces before its twenty keenest hobbyists and before the valuers of the Lanmore Assay House, each working alone, and the hobbyists' averaged dates won."
+    },
+    {
+      "number": 2,
+      "text": "Newcomers in the made-up town of Lanmore flock to dating old pewter by eye, both because it appears to give good results and because it appears to need no special training."
+    },
+    {
+      "number": 3,
+      "text": "They won even though the valuers alone could consult the makers' old order books."
+    },
+    {
+      "number": 4,
+      "text": "The Lanmore Assay House took up dating by eye before anyone else in the town, since the method suited its long work of building a full picture of the town's past."
+    },
+    {
+      "number": 5,
+      "text": "Averaged over many guesses, the dates offered by untrained townsfolk have come nearer a piece's true age than the averaged dates of trained valuers."
+    }
+  ],
+  "passage": null
+}
