@@ -1,0 +1,25 @@
+{
+  "id": "made-2024-s3-q20-1",
+  "answer_form": "choice",
+  "text": "One sentence has been taken out of the paragraph below. Pick the gap, 1 to 4, where it fits best.\nSentence: That shortfall of takings against fees bears hardest on buskers who must pay for a pitch permit, a hired stand, amplifier batteries and storage for their gear, outlays that never arose in the four years the pier was shut.\nParagraph: ____(1)____ The made-up town of Saltby has reopened its pier, and the pier company's fees have risen so fast that busking there again now costs far more. ____(2)____ What buskers take in their hats, though, has not kept up, even with the larger crowds the reopening drew. ____(3)____ It is harder still for those who saved through those idle years, free of any such outlays, and now see their savings drain away. ____(4)____ One juggler says nearly a third of each day's takings goes on these costs before a ball is thrown.",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Gap 3"
+    },
+    {
+      "id": "2",
+      "text": "Gap 1"
+    },
+    {
+      "id": "3",
+      "text": "Gap 2"
+    },
+    {
+      "id": "4",
+      "text": "Gap 4"
+    }
+  ],
+  "sentences": [],
+  "passage": null
+}
