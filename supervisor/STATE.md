@@ -1,5 +1,23 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 09:10 IST, round 192.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `d52ed7c4` (0238 merge). Report 0238 read whole. **Sound.**
+  - Diff `d11ceecd..d52ed7c4`: only made/passages/made-2025-s2-p1-6/passage.json + 4 question folders q01-6..q04-6 (16 files) + BANK_STATUS 1 line. No code, test, package, protected, brief or past_papers change; p1-5 untouched; no secret.
+  - Read the passage and 4 questions myself, answer first: 3, 1, 3, 3. 4 of 4 agree with the maker, each sure. Subject: laundries in a made-up town (a trade; not living things/nature/science/arts). Town and Board said in text to be made up; the works' worker unnamed. q01 is quoted lines that each stand alone (not a chain of pointing words).
+  - Small finding (not a fault, no note): q03 solution says wrong choice 1 "backs the Board"; it is nearer neutral (one laundry's figure). The answer stands; the blind readings will show if it troubles a reader.
+  - Ran (main d52ed7c4): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46 active/0 validated/1 draft; a set counts as one, as in 0228; my 0238 note expected 5, my slip).
+- **Sent this round:** 0239, fact list of made-2025-s2-p1-6 (copy of 0229; live p1-5 barred).
+- **Queue:** 0239 (waiting).
+- **On 0239:** only the set's `facts` (and text only where rule 6 allows) + BANK_STATUS 1 line; check-made 0 and no unit to make again; rule 7 answer. Check the lint-fire claim (general, real world) is listed and judged.
+- **Next, one note at a time:** blinds of p1-6 (as 0230/0231, two only); validate + take out p1-5 (as 0232). Then the same for 2025 s2 p4 and s3 p3 (loosen brief, remake). Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 191 (the top of state then)
 **Written:** Sat 19 Dec 2026, 08:51 IST, round 191.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -15,8 +33,6 @@
 - **Next, one note at a time:** fact list of p1-6 (as 0229); blinds (as 0230/0231, two only); validate + take out p1-5 (as 0232). Then the same for 2025 s2 p4 and s3 p3 (loosen brief, remake). Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
-
-## Earlier rounds
 
 ### Round 190 (the top of state then)
 **Written:** Sat 19 Dec 2026, 08:46 IST, round 190.

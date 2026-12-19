@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 09:10 IST. The reading set of 2025 slot 2 passage 1 is made again (0238). Sound.** All checks pass (500 tests) on `main` `d52ed7c4`.
+  - New subject: a trade (laundries in a made-up town), not living things. The town and its board are said in the text to be made up.
+  - I answered its 4 questions myself first: 4 of 4 agree with the maker, each sure.
+  - It is a draft; the live set stays until the new one is validated.
+  - **Sent:** 0239, its fact list. Then two blind readings, then it goes live in place of the old.
+
 - **19 Dec 2026, 08:51 IST. The brief of 2025 slot 2 passage 1 is loosened (0237). Sound.** All checks pass (500 tests) on `main` `d11ceecd`.
   - It now names the moves of the argument, not its cast. The fields that must not change are unchanged (73 checked by my own code).
   - **Sent:** 0238, the set made again from it, on another walk of life, as a draft. The live set stays until the new one is validated.

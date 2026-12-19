@@ -2029,3 +2029,13 @@ One short entry for each round, newest last.
 - **Merge reviewed: `d11ceecd` (0237). Sound.** Diff only the brief and BANK_STATUS 1 line. Brief read whole: moves, no cast. Rule-4 fields by my own code: 73 compared, 0 differ. Ran on main: types 0; npm test 500 pass; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 46/0/0. Agent's own slip: status line says 12 trap lines loosened, 8 changed; left as is.
 - Sent 0238: remake of 2025-s2-p1 as made-2025-s2-p1-6 (as 0228).
 - Queue: 0238.
+
+## Round 192 — Sat 19 Dec 2026, 09:04–09:10 IST
+
+- New: report 0238; merge `d52ed7c4`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0239 (fact list of made-2025-s2-p1-6, as 0229; live p1-5 barred).
+- **Merge reviewed: `d52ed7c4` (0238). Sound.** Only the new set (passage + 4 question folders, 16 files) + BANK_STATUS 1 line; p1-5 untouched; no code, test, package, protected or past_papers change; no secret. Read passage and 4 questions, my answer first: 4 of 4 agree, each sure. Trade subject; made-up town and Board said so in text; q01 lines stand alone.
+- Small finding, no note: q03-6 solution's reason for wrong choice 1 overstates ("backs the Board"); answer stands.
+- Ran on d52ed7c4: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 files (46/0/1; a set counts as one; my note's "5" was my slip).
+- Decided: nothing.
+- Queue: 0239.
