@@ -1,5 +1,22 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 12:31 IST, round 212.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `bcf559c9` (0258 merge). Report 0258 read whole. **Sound.**
+  - Diff `b724ec61..bcf559c9`: set p3-2's 5 files status draft→active, version up, review entries (validated 0258; active 0143); old set p3-1 + q17-1..q20-1 out (17 files, git rm); BANK_STATUS 1 line (counts only). No code, test, package, protected, other unit or past_papers change; no secret. Old ids named only in earlier `checks/made/` files (grep).
+  - Ran (main bcf559c9): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/0).
+- **Entry 13/16 order now done:** units in hand; 2025-s1-p3 remake (0228–0232); Fable trial (0233–0235, waits on the planning chat); the four one-for-one sets all made again and live (s1-p3-3, s2-p1-6, s2-p4-2, s3-p3-2). Count by kind/skill and the chain look were given (for-owner 19:11, 19:58, 22:13 of 18 Dec).
+- **Sent this round:** 0259, briefs of CAT 2024 slot 3 (copy of 0212 + moves-not-cast from the first write, a three-worlds test per set brief).
+  - Parents by my code (`r212/par.py`, rule 2): sets p2 (q09–q12), p4 (q21–q24; q22 not sure, key agrees → `parent_doubt`); alone q01, q18 (summary), q19, q20 (place), q06, q08 (odd one out → joins rule). Blocked: p1 (q03 listed), p3 (q14 listed), q07, q17 (listed).
+- **Queue:** 0259 (waiting).
+- **On 0259:** only 8 new briefs + BANK_STATUS 1 line; check-made 0 with 8 more briefs; read each brief whole for cast and for parent words; q06/q08 `pointer_joins`; q22's `parent_doubt`; three worlds per set. Then: make the 2 sets (as 0216, with 0221's cast check; one set a note) and the 6 alone (as 0217), fact lists, two blinds each.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 211 (the top of state then)
 **Written:** Sat 19 Dec 2026, 12:18 IST, round 211.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.

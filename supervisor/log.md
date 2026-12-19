@@ -2212,3 +2212,12 @@ One short entry for each round, newest last.
 - Sent: 0258 (set `made-2025-s3-p3-2` validated and active; old set p3-1 taken out; copy of 0251, checked by diff).
 - Decided: nothing new.
 - Queue: 0258.
+
+## Round 212 — Sat 19 Dec 2026, 12:28–12:32 IST
+
+- New: report 0258; merge `bcf559c9`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0259 (briefs of CAT 2024 slot 3: sets p2, p4; alone q01, q06, q08, q18, q19, q20; copy of 0212 with moves-not-cast from the first write and a three-worlds test per set). Parents found by my code against rule 2; blocked p1, p3, q07, q17 (on the person list). Entry 13/16 order before CAT 2024 is all done; the Fable trial waits on the planning chat.
+- **Merge reviewed: `bcf559c9` (0258). Sound.** Set p3-2's 5 files made validated then active (review entries, versions); old set p3-1 and q17-1..q20-1 out (17 files); BANK_STATUS 1 line. No code, test, package, protected, other unit or past_papers change; no secret. Old ids only in earlier checks/ files.
+- Ran on bcf559c9: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/0).
+- Decided: nothing new.
+- Queue: 0259.
