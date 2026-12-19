@@ -8,6 +8,10 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 11:25 IST. The brief of 2025 slot 3 passage 3 is loosened (0252). Sound.** All checks pass (500 tests) on `main` `6aab0c59`.
+  - It now names the moves of the argument (a side with the say over a shared thing, the side that uses it, an earlier and a later plan), not the parent's setting in public life. What the questions test is unchanged, by my code.
+  - **Sent:** 0253, the set made again from it, outside public life, as a draft. The live set stays until the new one is validated.
+
 - **19 Dec 2026, 10:34 IST. The new reading set of 2025 slot 2 passage 4: second blind reading done (0247). Sound.** All checks pass (500 tests) on `main` `15f254ca`.
   - Both readers agree with the maker on all 4 questions. On 3 of them both are sure.
   - On question 3 (2025 slot 2, made q20-2) both are unsure, for the same reason: its stem points to "the example in the last paragraph", and that paragraph adds one more point after the example, which a wrong choice repeats. I had the same doubt.

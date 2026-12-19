@@ -1,5 +1,24 @@
 # The supervisor's state
 
+**Written:** Sat 19 Dec 2026, 11:25 IST, round 206.
+
+- **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
+- **Head of `main` last reviewed:** `6aab0c59` (0252 merge). Report 0252 read whole. **Sound.**
+  - Diff `6cf0a265..6aab0c59`: only `made/briefs/2025-s3-p3.json` + BANK_STATUS 1 line. No code, test, package, protected, made unit or past_papers change; no secret.
+  - Brief read whole: no cast (ruling body, draft rule, older rule gone; "draft" only as status), kind_of_writing 20 words, no kind of book, no public-life word outside `tone`. Rule-4 fields same by my code (`r206/r4.py`): id/of/status/words/paragraphs/tone, keys, feature count, each question's parent/kind/skills/knowledge/form, traps' parent_choice/fault: 0 differ.
+  - Ran (main 6aab0c59): types 0; npm test 500 pass; check-made 0; check-notes 0; lists --check 0; check.ts 0; check-copy 0; made-active --dry 0 (46/0/0).
+- **Parent subject (for barring only):** a state's forest act and its forest service vs forest peoples. Barred in 0253 with all public life, forests, timber, native peoples, colonies.
+- **Sent this round:** 0253, remake of 2025-s3-p3 from the loosened brief as `made-2025-s3-p3-2` + q17-2..q20-2, draft (copy of 0244; shape unit p4-2; live p3-1 barred; tone's "ruling body" read as stance only; all names and dates made up whole).
+- **Queue:** 0253 (waiting).
+- **On 0253:** only the new set (passage + 4 questions, 17 files incl. passage) + BANK_STATUS 1 line. Subject outside public life and the bar list; read the passage whole and answer the 4 myself first; right longest at most once; made-active --dry 46/0/1; no answer in commit/report.
+- **Next, one note at a time:** its fact list (copy of 0245), blinds 2 (0246, 0247 with readers), validate + take out p3-1 (0251). Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
+- **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
+- **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
+## Earlier rounds
+
+### Round 205 (the top of state then)
+
 **Written:** Sat 19 Dec 2026, 11:19 IST, round 205.
 
 - **Pace (entry 16):** send the next note as soon as a report is read; one note at a time, never more than one waiting; two blind readings a unit, no more. If a limit stops a note or a round: the time under Urgent in `for-owner.md`.
@@ -12,6 +31,7 @@
 - **Next, one note at a time:** remake of 2025-s3-p3 from the loosened brief (copy of 0244: new set made-2025-s3-p3-2 + q17-2..q20-2 as draft, another walk of life than parent and live set, not public life; live p3-1 stays), its fact list (0245), blinds 2 (0246, 0247 with readers), validate + take out p3-1 (0251). Then CAT 2024 slot 3 onwards. Also entry 13: count by kind and skill; chain-of-pointing-words remakes.
 - **Trial:** pairs with the planning chat (for-owner 08:44). Bank stays on its own model until it decides.
 - **Findings, person list, open with owner:** as round 93 below. Open: teacher for person list only. Robots test "(a)" flake: passed again this round; still watched.
+
 
 ## Earlier rounds
 

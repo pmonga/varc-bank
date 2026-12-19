@@ -2158,3 +2158,12 @@ One short entry for each round, newest last.
 - Ran on 6cf0a265: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/0).
 - Decided: nothing new.
 - Queue: 0252.
+
+## Round 206 — Sat 19 Dec 2026, 11:23–11:25 IST
+
+- New: report 0252; merge `6aab0c59`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0253 (set of 2025-s3-p3 made again from the loosened brief as `made-2025-s3-p3-2`, draft; copy of 0244; outside public life, forests and native peoples barred; live p3-1 stays).
+- **Merge reviewed: `6aab0c59` (0252). Sound.** Only the brief + BANK_STATUS 1 line. Brief read whole: no cast, no public-life word outside `tone`, kind_of_writing 20 words. Rule-4 fields same by my code (0 differ). No code, test, package, protected, made unit or past_papers change; no secret.
+- Ran on 6aab0c59: types 0; tests 500; check-made, check-notes, lists --check, check.ts, check-copy all 0; made-active --dry 0 (46/0/0).
+- Decided: nothing new.
+- Queue: 0253.
