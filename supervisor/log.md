@@ -2474,3 +2474,14 @@ One short entry for each round, newest last.
 - S-order-sentences validated; 14 notes validated.
 - Decided: nothing new (0283 uses the 16:47 decision).
 - Queue: 0283.
+
+## Round 237 — Sat 19 Dec 2026, 17:47–17:49 IST
+
+- New: report 0283; merge `4d66e698`. Agent idle. No new owner entry (newest is 16).
+- Sent first: 0284 (blind reading of the S-odd-sentence note; copy of 0282 by sed, checked by diff; rule 4 steps: take out each of the five in turn).
+- **Merge reviewed: `a40aa633..4d66e698` (0283). Sound.** check-notes.ts (five choices for S-odd-sentence only, four for every other; read whole, not loosened), tests 5 added first (a25c8c23 before f9e06466), none removed, no skip/only/todo; the new note (draft); BANK_STATUS 1 line. No protected, package, past_papers or made change; no secret.
+- Answered the 4 items first from the sheet: ex1 3, ex2 5, ex3 1, try 2: 4 of 4 agree. Each sentence taken out in turn: one odd only in each. Faults fit.
+- Mistakes by code: 48 ids, every second = 24; entry counts 23/8/7/6/4 = seen_in, all inside the 24. 8-word: 0 vs past papers; vs made only 2 fault-label grams; items 0 vs other notes.
+- Ran on 4d66e698 (logs `~/scratch-varc/r237`): types 0; tests 507; check-notes, check-made, check.ts, check-copy, lists --check 0.
+- Decided: nothing new (0283 used the 16:47 decision).
+- Queue: 0284.

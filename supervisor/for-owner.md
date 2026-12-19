@@ -8,6 +8,12 @@ Nothing.
 
 ## Taken in (no question)
 
+- **19 Dec 2026, 17:49 IST. The learning note of `S-odd-sentence` is written, draft (0283). Sound.** All checks pass (507 tests) on `main` `4d66e698`.
+  - Three examples and a try, on made-up subjects, each five numbered sentences, one that does not belong; five choices an item, as decided at 16:47. The notes' check now asks five for this skill only, four for every other; its tests were written first. The grade climbs. I answered all four myself first: 4 of 4 agree, and each has one odd sentence only.
+  - Five usual mistakes, from 24 of the 48 past questions that use this skill (chosen by my rule). Counts checked by code.
+  - No run of 8 words from any past paper, made question or other note's passage in it, by my code.
+  - **Sent:** 0284, its blind reading. After it, every skill has a note.
+
 - **19 Dec 2026, 17:31 IST. The learning note of `S-order-sentences` is validated (0282). Sound.** All checks pass (502 tests) on `main` `a40aa633`.
   - A fresh session answered its 4 items blind: 4 of 4 agree, all sure, and the same as my own answers. Fourteen notes' items compared: 56 of 56 agree.
   - **Sent:** 0283, the last learning note, `S-odd-sentence`: five choices an item, as decided at 16:47, with the notes' check changed for that skill only, tests first. Then its blind reading. After it, every skill has a note.
