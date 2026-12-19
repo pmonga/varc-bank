@@ -1,0 +1,170 @@
+{
+  "id": "2023-s1-p2",
+  "of": "passage",
+  "note": "0285",
+  "status": "draft",
+  "kind_of_writing": "looks back on a famous argument: its claim, its real aim, the case it rests on, then where it aged",
+  "words": 495,
+  "paragraphs": 5,
+  "reading_weight": "dense: long sentences, quoted phrases and quips, several names and dates, bracketed insertions; about eight hard words",
+  "tone": "admiring and fair, with a measured fault-finding at the close",
+  "features": [
+    "a paragraph that says the argument's point lay less in its facts than in a challenge to present-day life, and one that says it made that challenge by showing real groups who chose to want less rather than get more; a question asks the arguer's main aim, and the answer joins the two: a mirror held up to a getting society, with real cases of groups who chose otherwise",
+    "one case of a group living beside another way of life, knowing it, and turning it down, which the arguer takes as proof that ways of living are chosen; a question asks what the case is there to show",
+    "an earlier critic's work, nodded to in the argument's title, that doubted the wealth and unfairness of its own age; the argument is said to bring that same critical view to bear on the present; a question asks why the earlier work is named, and the answer is that the two critiques go together",
+    "a closing paragraph on what has not aged well: the argument grants the harms done by the powerful but dwells little on them, and it falls into the very habit it scolded others for; a question asks what the writer faults it for"
+  ],
+  "questions": [
+    {
+      "parent": "2023-s1-q09",
+      "kind": "main-idea",
+      "skills": [
+        "S-main-point",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-paragraph-roles",
+        "K-signal-words"
+      ],
+      "steps": [
+        "Go to the paragraph that says the point lay not in the facts but in a challenge to present-day life.",
+        "Go to the next, which says the challenge was made by showing real groups who chose to want less.",
+        "Choose the choice that joins both: a mirror held to a getting society, with cases of groups who chose otherwise.",
+        "Keep it."
+      ],
+      "form": "four choices, each an infinitive phrase completing the stem",
+      "asks": "the arguer's main aim, by inference from the text",
+      "right_answer": "to show a society bent on getting more its own face, through real groups that chose to live without that drive",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader takes the rise of unfairness after a change of livelihood, one point of the opening, as the aim of the whole",
+          "fault": "part for the whole"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "the reader builds a story of a steady fall from contented beginnings into greed, which the text never tells",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "the reader takes the argument as an answer to the earlier critic; but the text says it shared that critic's doubting view",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2023-s1-q10",
+      "kind": "purpose-of-part",
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-paragraph-roles"
+      ],
+      "steps": [
+        "Go to the paragraph where the one group is named.",
+        "It lived beside another way of life, knew of it, and turned it down.",
+        "The arguer takes this to show that ways of living are truly chosen.",
+        "Choose the choice that says the group's way came from choice, not from not knowing."
+      ],
+      "form": "four choices, each a clause completing the stem",
+      "asks": "what the case of one group is offered to show",
+      "right_answer": "that the group lived as it did by its own choice, knowing the other way, not from ignorance of it",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader takes the group's lasting into the present, a fact of the case, as the reason it is named; but it is named for its choice",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "the reader asks whether the group held its neighbours back, a question the text never raises",
+          "fault": "outside the text"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "the reader sees two ways of life side by side and takes that detail as the point, with a span of time the text never gives",
+          "fault": "half right"
+        }
+      ]
+    },
+    {
+      "parent": "2023-s1-q11",
+      "kind": "purpose-of-part",
+      "skills": [
+        "S-locate-and-read",
+        "S-map-argument"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-signal-words"
+      ],
+      "steps": [
+        "Go to the paragraph where the argument's title nods to the earlier work.",
+        "That work is called doubting of its age's wealth and unfairness, and the argument brought this critical view to bear on the present.",
+        "So the argument carries the same critique further: choose the choice that says the two go together."
+      ],
+      "form": "four choices, each an infinitive phrase completing the stem",
+      "asks": "why the writer names an earlier critic's work",
+      "right_answer": "to show that the argument added to the earlier critic's charge against the getting and the unfairness of its day",
+      "traps": [
+        {
+          "parent_choice": "1",
+          "trap": "the reader takes a named earlier work as a rebuttal; but the text sets the two as allies in one critique",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "2",
+          "trap": "the reader recalls the text's contrast of two ways of living and takes it as the reason for the mention, with a trait the choice adds; but the mention links the two works, it does not contrast ways of life",
+          "fault": "true but not what is asked"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the reader reads the shared view as an influence on the argument's picture of the distant past; but the text says it was brought to bear on the present",
+          "fault": "twist or reversal"
+        }
+      ]
+    },
+    {
+      "parent": "2023-s1-q12",
+      "kind": "fact-stated",
+      "skills": [
+        "S-locate-and-read",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-question-stems",
+        "K-choice-faults"
+      ],
+      "steps": [
+        "Go to the closing paragraph, which lists what has not aged well.",
+        "First: it grants the harms done by the powerful but does not dwell on them as one would now.",
+        "Choose the choice that names that light handling.",
+        "The other fault named, a slip of method, is not what the nearest wrong choice says."
+      ],
+      "form": "four choices, each a noun phrase completing the stem",
+      "asks": "what the writer faults the argument for",
+      "right_answer": "a light, passing handling of the harms done by the powerful to the groups it speaks of",
+      "traps": [
+        {
+          "parent_choice": "2",
+          "trap": "the reader matches the second fault named, using groups of now as stand-ins for those of long ago, to a charge of dated values; but that fault is a slip of method, not values gone stale",
+          "fault": "half right"
+        },
+        {
+          "parent_choice": "3",
+          "trap": "the reader recalls that the argument scolded others and takes the scolding as the fault; but the writer faults it for falling into the same habit, not for scolding",
+          "fault": "twist or reversal"
+        },
+        {
+          "parent_choice": "4",
+          "trap": "the reader expects a call for firmer facts; but the text sets the facts aside as beside the point",
+          "fault": "twist or reversal"
+        }
+      ]
+    }
+  ]
+}

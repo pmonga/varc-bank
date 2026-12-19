@@ -1,0 +1,54 @@
+{
+  "id": "2023-s1-q23",
+  "of": "question",
+  "note": "0285",
+  "status": "draft",
+  "kind_of_writing": "reports a finding, how it came to light, what it explains, and a closing verdict that widens it",
+  "kind": "place-sentence",
+  "sentences": 6,
+  "words": 124,
+  "joins": [
+    "an opener: an unexpected tie is found between two far-apart groups",
+    "a line on a branch: in a span of change, another group set out from a shared source to a third place",
+    "a quoted line of surprise: the same source also fed the third place's stock, most of all its first dwellers",
+    "a line, joined by a bare plural pointer, that those groups shared a way of making one kind of thing",
+    "a quoted closer: the old tie among the places was not only of ways of making but of a deeper kind",
+    "the given sentence: the finding helps explain likenesses in old things made in the three places",
+    "the gaps: one after the opener, one after the line on the branch, one after the quoted line of surprise, one after the line on the shared way of making; the choices list them out of their order",
+    "how the right gap is found: by sense, backed by a pointing word. The given sentence is a general claim, that the finding explains likenesses in old things made, and the line after the third gap is its case, the shared way of making; that line's bare plural pointer needs the groups the given sentence names, which backs the place but is not the whole of it"
+  ],
+  "skills": [
+    "S-place-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-reference-words",
+    "K-signal-words"
+  ],
+  "steps": [
+    "The given sentence says a finding explains likenesses in old things made in three places.",
+    "The line after the third gap spells out those likenesses, and its plural pointer needs the groups just named.",
+    "Before the third gap comes the finding itself, that the shared source reached the third place too.",
+    "So the third gap: find the choice that names it."
+  ],
+  "form": "four choices, each naming a gap, listed out of their order",
+  "asks": "where a given sentence best fits among four gaps of a paragraph",
+  "right_answer": "the third gap: after the finding is stated, and just before the line that spells out the likenesses it explains",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader puts it after the branch to the third place; but the finding about that place's stock is not yet stated, so there is nothing yet to explain",
+      "fault": "too early: before what it rests on"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader puts it straight after the first word of a tie; but the next line goes on to the branch, not to likenesses in things made",
+      "fault": "too early: before what it rests on"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader sees the likenesses just told and puts the explaining line after them; but then it would bring in what has already been described",
+      "fault": "too late: after what should follow it"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "2023-s1-q17",
+  "of": "question",
+  "note": "0285",
+  "status": "draft",
+  "kind_of_writing": "a short text that traces an old practice to an early case, then shows its new scale and new tools",
+  "kind": "summary",
+  "sentences": 6,
+  "words": 116,
+  "joins": [
+    "an opener: a harmful practice is far older than the rules later set against it",
+    "a line that gives one early case as the first record of it",
+    "a line on the case's result: the one who used it gained greatly by it",
+    "a line joined by a word of contrast: the present has seen the practice used as a weapon at a scale never seen before",
+    "a line on why: new tools make making things up easy, and networks spread the false claims of several kinds of powerful makers",
+    "a closer: those networks have become rich ground for organised forms of it"
+  ],
+  "skills": [
+    "S-judge-summary",
+    "S-main-point"
+  ],
+  "knowledge": [
+    "K-summary-tests",
+    "K-choice-faults"
+  ],
+  "steps": [
+    "Find the text's run: twisting what people are told, to gain power, is old, as an early case shows; today new tools have made it a weapon at a new scale.",
+    "Find the choice that keeps the old practice, its use for power and its present fuel in new tools.",
+    "Weigh the near rival: it keeps old and new too, but its main clause stresses only that the practice is old.",
+    "Choose the first."
+  ],
+  "form": "four choices, each a one-sentence summary",
+  "asks": "the summary that best keeps the essence of a short text",
+  "right_answer": "the choice that keeps the practice as old, its use for gaining power, and its present fuel in new tools, giving the present turn its main clause",
+  "parent_close": "our solve was marked not sure. The rival is the choice that also keeps both halves, old and now carried by new tools, but puts the present in a side clause and stresses only the age of the practice; it does not tie the practice to gaining power, and the text also names makers whose aim is not power. We chose the one that gives the present turn its main clause and keeps the power aim of both the early case and those of now; neither choice says the new scale outright. The made unit must not be close this way: the right summary must keep the text's turn plainly, and the half-right rival must drop or play down a half a reader can see.",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader sees both the old and the new and accepts; but its main claim is only that the practice is old, with the present in a side clause, so the text's turn is played down",
+      "fault": "half right"
+    },
+    {
+      "parent_choice": "2",
+      "trap": "the reader hears a warning in the text and accepts a call to be wary; but it adds that call and a link to rot that the text never makes",
+      "fault": "outside the text"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader sees the early case told at length and accepts a summary built on it; but it keeps that one case and only likens it to today",
+      "fault": "part for the whole"
+    }
+  ]
+}

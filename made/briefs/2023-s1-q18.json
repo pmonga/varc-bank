@@ -1,0 +1,58 @@
+{
+  "id": "2023-s1-q18",
+  "of": "question",
+  "note": "0285",
+  "status": "draft",
+  "kind_of_writing": "introduces an ability, says why it matters, then traces it through one life and back through the kind",
+  "kind": "odd-one-out",
+  "sentences": 5,
+  "words": 129,
+  "joins": [
+    "an opener: names one ability and calls it among the most striking. It opens by sense: it states the topic the rest take up; it points back to nothing.",
+    "a line on why the ability matters: it is held to be needed first for several larger feats of mind and of life with others, listed. Joined by sense: a general point given its weight, the ability restated in new words; no pointing word ties it.",
+    "a line that follows the ability through one life, from first signs to easy mastery. Joined by a pointing word alone in the parent: its pointing phrase takes up the ability just named. The made one may keep this one join so.",
+    "a closer that goes further back, from one life to the kind: its origin must be guessed at, but there are signs of a rough span. Joined by sense: a widening of time, from a single life's span to the deep past of the kind, an order a reader must work out; its 'the' takes up the ability but does not settle where it goes, as any line after the opener could have it.",
+    "the odd sentence: gives the ability a label and two other labels some prefer, and says loosely that it matters. Told apart by sense: it repeats, vaguely, the weight the line on why it matters gives in full, so the four read whole without it; its bare pointer back is its lure, since it could follow the opener."
+  ],
+  "pointer_joins": 1,
+  "skills": [
+    "S-odd-sentence",
+    "S-sentence-links"
+  ],
+  "knowledge": [
+    "K-paragraph-unity",
+    "K-reference-words"
+  ],
+  "steps": [
+    "The opener names the ability.",
+    "The line on why it matters gives its weight in full.",
+    "The line on one life follows the ability from first signs to mastery; the closer goes back further, to the kind.",
+    "The line of names only renames the ability and says, more loosely, what the weight line says better: it is the odd one."
+  ],
+  "form": "typed: five numbered sentences, the answer the number of the odd one",
+  "asks": "which of five sentences does not belong in the paragraph the other four make",
+  "right_answer": "the line of names: it adds only labels and a looser copy of a weight another line gives in full, and the four read whole without it",
+  "parent_close": "our solve was marked not sure. The rival is the line on why the ability matters: with the line of names kept instead, an order of naming, then labels and weight, then growth in a life, then origin, also reads, and the weight line becomes the spare. Both lines do the same job, giving the ability's weight, so a careful reader can drop either; we chose by the line of names' loose build and the other's fuller weight. The made unit must not be close this way: only one line may do any one job, and the odd one must be told apart by a sense no kept line shares.",
+  "traps": [
+    {
+      "parent_choice": "1",
+      "trap": "the reader sees two lines that both say the ability matters and drops the fuller one; but it gives the weight the later lines build on",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "parent_choice": "3",
+      "trap": "the reader sees a jump from one life to the deep past and drops it as a drift; but it closes the run by widening the span of time",
+      "fault": "a closing line taken for one that stands alone"
+    },
+    {
+      "parent_choice": "4",
+      "trap": "the reader finds a run of growth stages a new topic; but its pointer takes up the ability and it carries the account through a life",
+      "fault": "a needed link taken for a stray"
+    },
+    {
+      "parent_choice": "5",
+      "trap": "the reader finds its broad praise of the ability loose beside the detailed lines; but it opens the paragraph, and the others build on it",
+      "fault": "a general opener taken for a stray"
+    }
+  ]
+}
