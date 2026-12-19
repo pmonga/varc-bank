@@ -1,0 +1,25 @@
+{
+  "id": "made-2023-s1-q01-1",
+  "answer_form": "choice",
+  "text": "Three of the claims below, about players moving among the Ring's clubs, find support in the passage. Which one finds none?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "Because of how the grounds lay, a club far round the road could be easier for a player to get to than a near one."
+    },
+    {
+      "id": "2",
+      "text": "Players moved there both by their own choice and by force, and the movement was lively as well as full of hardship."
+    },
+    {
+      "id": "3",
+      "text": "The bounds of the world players moved in were drawn less by any map than by the rules and habits its clubs shared."
+    },
+    {
+      "id": "4",
+      "text": "The Ring's best players moved chiefly to Garrow Park, whose ground drew them in from every club along the road."
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2023-s1-p1-1"
+}

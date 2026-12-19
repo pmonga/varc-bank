@@ -1,0 +1,39 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "Tick off what the third paragraph says of movement",
+      "steps": [
+        "The stem is turned: three claims about players moving among the Ring's clubs have a line behind them, and the task is the one with none.",
+        "One choice ties the Ring's players to Garrow Park, but the passage speaks only of ties among the Ring's own clubs, and moves the centre of the story away from Garrow Park.",
+        "The third paragraph backs the other three: Corvel End, two miles round, easier to get to than Pike Street beyond the goods yards; edges drawn by what the clubs held and did in common, not by a map; players picking their sides beside men scattered when the Brassworks closed, lively yet full of hardship.",
+        "The claim that sends the Ring's players to Garrow Park is the unsupported one: pick it."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the third paragraph says a Kettle Lane player could reach Corvel End, two miles round the road, more easily than Pike Street, a field away beyond the goods yards with their often locked footbridge"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the third paragraph calls moving between the Ring clubs lively, with players picking their sides, and full of hardship, with the Brassworks men scattered when the works closed"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the third paragraph says no map drew the Ring's edges; what its clubs held and did in common drew them: a rule book, a yearly shield, the lending of boots"
+    }
+  ],
+  "check": "no line of the passage sends the Ring's players to Garrow Park or links the two at all; the second paragraph has Garrow Park slip from the middle of the picture, with the Ring's clubs and their ties in its place",
+  "sure": "sure",
+  "doubt": null
+}

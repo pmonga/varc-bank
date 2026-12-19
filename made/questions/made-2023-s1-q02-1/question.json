@@ -1,0 +1,25 @@
+{
+  "id": "made-2023-s1-q02-1",
+  "answer_form": "choice",
+  "text": "Each pair below joins a view or a world in the passage to a second term. In three of the pairs, the passage gives the second term as a mark of the first. Which pair stands in a different relation?",
+  "choices": [
+    {
+      "id": "1",
+      "text": "moving between the Ring clubs : hardship"
+    },
+    {
+      "id": "2",
+      "text": "the Ring view : facing outward"
+    },
+    {
+      "id": "3",
+      "text": "the Garrow Park view : crossing"
+    },
+    {
+      "id": "4",
+      "text": "the Garrow Park view : the stand fund"
+    }
+  ],
+  "sentences": [],
+  "passage": "made-2023-s1-p1-1"
+}

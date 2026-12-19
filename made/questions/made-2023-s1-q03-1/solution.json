@@ -1,0 +1,39 @@
+{
+  "answer": "1",
+  "ways": [
+    {
+      "name": "State the contrast, then test each fact against it",
+      "steps": [
+        "Set out the contrast first: most accounts come from Garrow Park and take its yardsticks for granted; the gathered records face elsewhere, count what the Ring clubs counted, and do not paint the Ring rosy.",
+        "A fond longing behind the records, or Garrow Park's own scornful eye behind them, would undo the contrast; those two weaken.",
+        "Few histories written at Garrow Park, or few taking its yardsticks, would cut against what the passage says of most accounts; that weakens too.",
+        "Accounts written from Garrow Park and judging the game by its yardsticks are what the passage itself describes; that fact leaves the contrast standing and is the exception."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-test-argument"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-argument-support"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "2",
+      "why_wrong": "the fourth paragraph says most accounts are written from Garrow Park's boardroom and trophy cabinet and take its yardsticks for granted; few such histories would undo that side of the contrast"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the fourth paragraph says the records face elsewhere than Garrow Park; records written by Garrow Park men who scorned the small clubs would see the Ring through Garrow Park's own eye"
+    },
+    {
+      "choice": "4",
+      "why_wrong": "the fourth paragraph says the records do not paint the Ring rosy and tell of rows and debts; records written by fond old players who left out every quarrel would paint it rosy"
+    }
+  ],
+  "check": "the fourth paragraph says most accounts are written from Garrow Park's boardroom and trophy cabinet and take gate money and cups for granted; the choice repeats this and so leaves the contrast whole",
+  "sure": "sure",
+  "doubt": null
+}

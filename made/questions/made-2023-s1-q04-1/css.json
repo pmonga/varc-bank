@@ -1,0 +1,43 @@
+{
+  "asks": "the one claim, of four, that does not serve the unseating of Garrow Park the passage describes",
+  "kind": "inference",
+  "rests_on": {
+    "paragraphs": [
+      3,
+      5
+    ],
+    "in_our_words": "the fifth paragraph names the unseating and gives its grounds: beyond a tale told from one ground, the buying and swapping of players never Crown's alone, the first league begun at Kettle Lane; the third calls the rule book the Ring clubs' own"
+  },
+  "entry_point": "the fifth paragraph's word and its grounds",
+  "ways": [
+    "Name what the unseating moves, then test each choice"
+  ],
+  "traps": [
+    {
+      "choice": "2",
+      "why_tempting": "seeing beyond a tale told from one ground may read as a point about the Garrow Park view only; but leaving that tale behind is where the unseating starts",
+      "parent_choice": "1",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "1",
+      "why_tempting": "who took part in the buying and swapping of players may read as a side fact; but widening who acts in the city's football is part of the unseating",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "a first league begun in a small club's pavilion may seem too bold to be the passage's claim; but the fifth paragraph says just that",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "two paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: a bold claim of a first league, but the fifth paragraph makes it"
+    }
+  }
+}

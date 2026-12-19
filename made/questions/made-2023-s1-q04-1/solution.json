@@ -1,0 +1,39 @@
+{
+  "answer": "4",
+  "ways": [
+    {
+      "name": "Name what the unseating moves, then test each choice",
+      "steps": [
+        "Unseating Garrow Park means taking it out of the middle of the picture and putting the Ring's clubs and their ties there, beyond the tale told from one ground.",
+        "The fifth paragraph gives three grounds for the word: a reach beyond a tale told from a single ground; the buying and swapping of players never Crown's alone; the first league begun in the Kettle Lane pavilion.",
+        "One claim has the Ring's rule book born at Garrow Park and spreading out to the Ring, which would put Garrow Park back in the middle; the third paragraph calls that rule book the Ring clubs' own.",
+        "That claim gives no ground for the word: it is the exception."
+      ],
+      "skills": [
+        "S-untangle-stem",
+        "S-supported-or-not"
+      ],
+      "knowledge": [
+        "K-negative-stems",
+        "K-choice-faults"
+      ]
+    }
+  ],
+  "wrong": [
+    {
+      "choice": "1",
+      "why_wrong": "the fifth paragraph says the buying and swapping of players, treated as Crown's own affair, was never Crown's alone, since the Ring's clubs swapped men among themselves; widening who traded serves the unseating"
+    },
+    {
+      "choice": "2",
+      "why_wrong": "the fifth paragraph says the records carry us beyond a tale told from a single ground; leaving that tale behind is where the unseating starts"
+    },
+    {
+      "choice": "3",
+      "why_wrong": "the fifth paragraph says Dunmarrow's first league, a web of fixtures binding eleven clubs, began not at Garrow Park but in the Kettle Lane pavilion; a first web begun in the Ring serves the unseating"
+    }
+  ],
+  "check": "the third paragraph says the Ring's clubs held a rule book of their own; no line has anything start at Garrow Park and spread out to the Ring",
+  "sure": "sure",
+  "doubt": null
+}

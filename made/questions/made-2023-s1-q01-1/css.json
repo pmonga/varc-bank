@@ -1,0 +1,43 @@
+{
+  "asks": "the one claim about movement among the Ring's clubs that the passage does not support",
+  "kind": "fact-stated",
+  "rests_on": {
+    "paragraphs": [
+      2,
+      3
+    ],
+    "in_our_words": "the second paragraph puts the Ring's clubs and their ties where Garrow Park stood; the third gives the Ring's odd shape, what drew its edges, and moving within it as both lively and hard"
+  },
+  "entry_point": "the third paragraph's picture of the Ring",
+  "ways": [
+    "Tick off what the third paragraph says of movement"
+  ],
+  "traps": [
+    {
+      "choice": "1",
+      "why_tempting": "the far club easier to reach than the near one may sound odd enough to be unsupported; but the third paragraph says just that of Corvel End and Pike Street, because of where they stood",
+      "parent_choice": "2",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "3",
+      "why_tempting": "no line says in so many words what shaped the space players moved in, so a reader may pick it; but the third paragraph says what its clubs held and did in common drew the Ring's edges, not a map",
+      "parent_choice": "3",
+      "fault": "true but not what is asked"
+    },
+    {
+      "choice": "2",
+      "why_tempting": "the warm tone may make a reader doubt a mixed picture; but the third paragraph sets players' own choices beside the forced scattering of the Brassworks men: lively, and full of hardship",
+      "parent_choice": "4",
+      "fault": "true but not what is asked"
+    }
+  ],
+  "measures": {
+    "steps": 4,
+    "reading_needed": "two paragraphs",
+    "best_wrong": {
+      "choice": "3",
+      "closeness": "near: no line names what bounded the players' world in so many words, but the third paragraph says what drew its edges"
+    }
+  }
+}
